@@ -52,6 +52,12 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 
 Os roteiros de `src/content/roteiros` foram pesquisados por IA e não passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
 
+## Sobre as traduções
+
+Muitos jogos só têm conquistas em inglês na Steam. As de `src/content/traducoes` foram traduzidas uma a uma por IA. Nas outras, o app traduz a descrição no seu PC, sem mandar nada para a internet, e deixa o nome como está na Steam. A tradução automática pode errar.
+
+Ela usa o motor [Bergamot](https://github.com/browsermt/bergamot-translator) e o modelo inglês-português do [Firefox](https://github.com/mozilla/translations), os dois com licença MPL-2.0.
+
 ## Para desenvolver
 
 Precisa do [Node.js](https://nodejs.org) 24 ou mais novo e, para gerar o instalador, do [NSIS](https://nsis.sourceforge.io).

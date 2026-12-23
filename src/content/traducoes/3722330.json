@@ -1,0 +1,12 @@
+{
+  "ACH_FIRST_BLOOD": ["Primeiro Sangue", "Mate seu primeiro cliente"],
+  "ACH_STILL_BREATHING": ["Ainda Respirando", "Sobreviva à sua primeira Caçada"],
+  "ACH_SILENCED": ["Silenciada", "Mate uma Shrieking Doll"],
+  "ACH_FREED": ["Liberto", "Mate um Demented"],
+  "ACH_LAST_PERFORMANCE": ["Última Apresentação", "Mate uma Marionette"],
+  "ACH_RELENTLESS": ["Implacável", "Termine uma Caçada em até 30 segundos"],
+  "ACH_LOCKED_AND_LOADED": ["Armado até os Dentes", "Compre todas as armas brancas e complete o arsenal"],
+  "ACH_GRAVE_DECISION": ["Decisão Grave", "Deixe o Clyde morrer em troca da vida do seu pet"],
+  "ACH_EMPTY_HOME": ["Casa Vazia", "Deixe seu pet morrer em troca da vida do Clyde"],
+  "ACH_TRUE_ENDING": ["Final Verdadeiro", "Mantenha seu pet e o Clyde vivos"]
+}

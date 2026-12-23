@@ -1,0 +1,190 @@
+{
+  "ACHIEVEMENT_All_Started": [
+    "Trem Concluído",
+    "Conclua o trem."
+  ],
+  "ACHIEVEMENT_In_The_Sky": [
+    "Centro de Treinamento Concluído",
+    "Conclua o centro de treinamento."
+  ],
+  "ACHIEVEMENT_Crazy": [
+    "Laboratório Concluído",
+    "Conclua o laboratório."
+  ],
+  "ACHIEVEMENT_Abyss": [
+    "Fábrica Concluída",
+    "Conclua a fábrica."
+  ],
+  "ACHIEVEMENT_Monster": [
+    "Estação de Tratamento Concluída",
+    "Conclua a estação de tratamento."
+  ],
+  "ACHIEVEMENT_Rank_S": [
+    "S de S.T.A.R.S.",
+    "Termine o jogo com nota S."
+  ],
+  "ACHIEVEMENT_STARS": [
+    "De Zero a Herói",
+    "Termine o jogo no Difícil."
+  ],
+  "ACHIEVEMENT_Material": [
+    "Quem Tá com a Erva?",
+    "Termine o jogo sem combinar ervas."
+  ],
+  "ACHIEVEMENT_Hand_To_Mouth": [
+    "Salve-se Quem Puder",
+    "Termine o jogo sem salvar."
+  ],
+  "ACHIEVEMENT_Weak": [
+    "Alergia a Spray",
+    "Termine o jogo sem usar nenhum spray de primeiros socorros."
+  ],
+  "ACHIEVEMENT_To_Walk": [
+    "Agora o Negócio é Sério",
+    "Termine o jogo sem usar nenhum item de recuperação (Green Chemicals também contam)."
+  ],
+  "ACHIEVEMENT_Illegal_Ride": [
+    "Ferrão Arrancado",
+    "Derrote o Stinger."
+  ],
+  "ACHIEVEMENT_Cul_De_Sac": [
+    "Disciplina para o Centurião",
+    "Derrote o Centurion."
+  ],
+  "ACHIEVEMENT_Unbecoming": [
+    "Morra, Ave do Demônio!",
+    "Derrote o Infected Bat."
+  ],
+  "ACHIEVEMENT_Crazy_Wandering": [
+    "Proto Tyrant no Chão",
+    "Rechace o Proto Tyrant."
+  ],
+  "ACHIEVEMENT_The_Ends_Of_Crazy": [
+    "Proto Tyrant no Chão, de Novo",
+    "Derrote o Proto Tyrant."
+  ],
+  "ACHIEVEMENT_Revenge": [
+    "Ei, Rainha! Engole Essa!",
+    "Derrote a Queen Leech."
+  ],
+  "ACHIEVEMENT_Miss": [
+    "Para Você, é Oficial Chambers",
+    "Derrote todos os chefes, menos o Centurion, com Rebecca."
+  ],
+  "ACHIEVEMENT_Wandering": [
+    "Na Mosca",
+    "Derrote um inimigo com um tiro crítico na cabeça."
+  ],
+  "ACHIEVEMENT_Sacred_Fire": [
+    "Queimado Vivo",
+    "Derrote um inimigo com fogo."
+  ],
+  "ACHIEVEMENT_Do_Not_Touch": [
+    "Mortinho da Silva",
+    "Derrote um zumbi pisando nele."
+  ],
+  "ACHIEVEMENT_Impovisation": [
+    "É Assim que se Recicla",
+    "Crie um coquetel molotov."
+  ],
+  "ACHIEVEMENT_The_Mood": [
+    "Ícone da Moda",
+    "Vista um traje."
+  ],
+  "ACHIEVEMENT_Fellow": [
+    "Vim Salvar o Dia",
+    "Ataque um inimigo para salvar o parceiro que ele está agarrando."
+  ],
+  "ACHIEVEMENT_Joker": [
+    "Armas São Rápidas Demais",
+    "Derrote um inimigo com a faca."
+  ],
+  "ACHIEVEMENT_Do_Not_Walk": [
+    "Hostilidade Mal Direcionada",
+    "Destrua as pernas de um zumbi."
+  ],
+  "ACHIEVEMENT_King_Shot_Down": [
+    "Ponte Aérea!",
+    "Acerte um Hunter ou um Eliminator no ar, durante o ataque com salto."
+  ],
+  "ACHIEVEMENT_Not_Play": [
+    "Senta, Garoto, Senta! Bom Menino",
+    "Escape de um Cerberus enquanto ele morde você ou tenta derrubar você."
+  ],
+  "ACHIEVEMENT_Force": [
+    "Sob Medida para Arrebentar",
+    "Crie uma pistola personalizada."
+  ],
+  "ACHIEVEMENT_Afficacy": [
+    "Verde é a Cor",
+    "Use um Green Chemical."
+  ],
+  "ACHIEVEMENT_Hellfire": [
+    "Tem Fogo Aí, Amigo?",
+    "Derrote o Mimicry Marcus com um coquetel molotov ou uma granada de napalm."
+  ],
+  "ACHIEVEMENT_Fileophile": [
+    "Arquivófilo",
+    "Leia todos os arquivos."
+  ],
+  "ACHIEVEMENT_Apprentice": [
+    "Aprendiz de Fechaduras",
+    "Obtenha todas as chaves e use todas elas."
+  ],
+  "ACHIEVEMENT_Whiz": [
+    "Eu Tenho o Toque",
+    "Derrote o Mimicry Marcus pela primeira vez usando apenas a faca."
+  ],
+  "ACHIEVEMENT_Body_Capital": [
+    "Hora de Combinar",
+    "Combine todos os tipos de erva entre si."
+  ],
+  "ACHIEVEMENT_With": [
+    "Eu Sei Atirar, Sabia?",
+    "Obtenha todas as armas."
+  ],
+  "ACHIEVEMENT_Henchmen": [
+    "Cria Alada de Satã",
+    "Derrote 16 morcegos na igreja."
+  ],
+  "ACHIEVEMENT_Dress": [
+    "Boas-vindas à Equipe Wesker",
+    "Vista o traje da Equipe Wesker."
+  ],
+  "ACHIEVEMENT_Wich_Practice": [
+    "Acalmando os Nervos dos Zumbis",
+    "Toque piano com Rebecca."
+  ],
+  "ACHIEVEMENT_Maiden": [
+    "Sou Médica, Não Fisiculturista",
+    "Tente empurrar algo pesado com Rebecca."
+  ],
+  "ACHIEVEMENT_Heaven": [
+    "Em Asas de Couro",
+    "Seja agarrado pelo Infected Bat."
+  ],
+  "ACHIEVEMENT_New_Hell": [
+    "Experimentando Coisas Novas",
+    "Jogue Leech Hunter."
+  ],
+  "ACHIEVEMENT_Bell_Fight_Back": [
+    "Um Interesse Estranho por Sanguessugas",
+    "Termine Leech Hunter com nota A."
+  ],
+  "ACHIEVEMENT_Continuation": [
+    "Um Buraco em Forma de Sanguessuga no Coração",
+    "Termine Leech Hunter com nota E ou maior."
+  ],
+  "ACHIEVEMENT_Baggage": [
+    "Quem Precisa de Parceiro?",
+    "Colete todos os Leech Charms de uma única cor."
+  ],
+  "ACHIEVEMENT_Sweeper": [
+    "Distração na Caçada",
+    "Derrote todos os inimigos em Leech Hunter."
+  ],
+  "ACHIEVEMENT_God": [
+    "Visão 20/20",
+    "Mate 50 inimigos com o Death Stare em carga máxima."
+  ]
+}

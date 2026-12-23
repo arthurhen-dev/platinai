@@ -90,7 +90,7 @@ export function AchievementList({
   const shown = useMemo(() => {
     const test = FILTERS.find((f) => f.id === filter)!.test;
     return achievements
-      .filter((a) => test(a) && matches(`${a.name} ${a.description ?? ""} ${a.how ?? ""}`, query))
+      .filter((a) => test(a) && matches(`${a.name} ${a.description ?? ""} ${a.how ?? ""} ${a.original?.name ?? ""}`, query))
       .sort((a, b) => Number(a.unlocked) - Number(b.unlocked) || (a.unlocked ? (b.unlockedAt ?? "").localeCompare(a.unlockedAt ?? "") : (b.percent ?? -1) - (a.percent ?? -1)) || a.position - b.position);
   }, [achievements, filter, query]);
 

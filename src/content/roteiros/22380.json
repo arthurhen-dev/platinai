@@ -1,0 +1,539 @@
+{
+  "appId": 22380,
+  "name": "Fallout: New Vegas",
+  "updatedAt": "2026-12-23",
+  "summary": "Só o jogo principal leva de 60 a 80 horas, e ainda há cinco pacotes extras. O que mais pega são os quatro finais, um para cada lado da guerra, e as várias conquistas de 10.000 de dano, uma para cada tipo de arma. Comece já no Hardcore e guarde saves antes de cada escolha grande.",
+  "playthroughs": null,
+  "estHours": 80,
+  "stages": [
+    {
+      "title": "Comece no Hardcore e explore",
+      "body": "Crie o personagem com o Hardcore ligado e não desligue até o fim. Entre em todo lugar que aparecer no caminho e recrute companheiros assim que puder. Níveis e locais vêm naturalmente.",
+      "achievements": [
+        "A30",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "warnings": [
+        "Se você desligar o Hardcore em qualquer momento, perde a conquista Hardcore."
+      ]
+    },
+    {
+      "title": "Perícias, criação e dano",
+      "body": "Troque de arma por fases: use um tipo até a conquista de 10.000 de dano sair e passe para o próximo. Tente abrir toda fechadura e todo terminal que encontrar.",
+      "achievements": [
+        "A15",
+        "A19",
+        "A20",
+        "A21",
+        "A06",
+        "A07",
+        "A18",
+        "A11",
+        "A16",
+        "A22",
+        "A14",
+        "A12",
+        "A13",
+        "A17",
+        "A23"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Cassinos e Caravan",
+      "body": "Jogue um pouco de cada jogo de azar antes de sair ganhando, porque ganhar demais faz o cassino expulsar você. Deixe para quebrar a banca por último.",
+      "achievements": [
+        "A25",
+        "A26",
+        "A27",
+        "A29",
+        "A24",
+        "A28"
+      ],
+      "warnings": [
+        "Faça as rodadas de caça-níqueis, roleta e blackjack antes de ser banido dos cassinos da Strip."
+      ]
+    },
+    {
+      "title": "História principal e os quatro lados",
+      "body": "As primeiras missões são iguais para todos. Depois cada lado tem as suas: NCR, Legião de César, Mr. House ou independente. Guarde um save separado antes de se comprometer e volte a ele para fazer os outros finais.",
+      "achievements": [
+        "A31",
+        "A32",
+        "A33",
+        "A34",
+        "A38",
+        "A35",
+        "A46",
+        "A40",
+        "A36",
+        "A45",
+        "A39",
+        "A37",
+        "A41"
+      ],
+      "warnings": [
+        "Cada final só abre para quem está aliado àquele lado. Sem um save antes da escolha, os outros ficam para uma nova campanha."
+      ]
+    },
+    {
+      "title": "Missões secundárias",
+      "body": "São sete missões específicas. Faça cedo, antes de fechar com um lado da guerra.",
+      "achievements": [
+        "A42",
+        "A43",
+        "A44",
+        "A47",
+        "A48",
+        "A49",
+        "A50"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dead Money, Honest Hearts, Old World Blues e Lonesome Road",
+      "body": "São as quatro histórias extras. Faça uma por vez, até o fim, e resolva todas as conquistas dela antes de ir embora.",
+      "achievements": [
+        "A51",
+        "A53",
+        "A52",
+        "A54",
+        "A55",
+        "A59",
+        "A57",
+        "A60",
+        "A56",
+        "A58",
+        "A61",
+        "A65",
+        "A62",
+        "A63",
+        "A64",
+        "A66",
+        "A70",
+        "A69",
+        "A67",
+        "A68"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Gun Runners' Arsenal",
+      "body": "O pacote traz armas novas e uma lista de desafios de uma, duas e três estrelas. São três de cada nível, então escolha os mais fáceis para você.",
+      "achievements": [
+        "A71",
+        "A72",
+        "A73",
+        "A74",
+        "A75"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "A30": {
+      "how": "Ligue o modo Hardcore no começo e termine o jogo sem desligar em nenhum momento. Salve bastante.",
+      "missable": true,
+      "online": null
+    },
+    "A01": {
+      "how": "Suba até o nível 10. Vem jogando.",
+      "missable": null,
+      "online": null
+    },
+    "A02": {
+      "how": "Suba até o nível 20.",
+      "missable": null,
+      "online": null
+    },
+    "A03": {
+      "how": "Suba até o nível 30. As missões secundárias e os pacotes extras ajudam a chegar lá.",
+      "missable": null,
+      "online": null
+    },
+    "A04": {
+      "how": "Recrute qualquer companheiro. O robô ED-E fica no balcão da Mojave Express, na cidade de Primm.",
+      "missable": null,
+      "online": null
+    },
+    "A05": {
+      "how": "São oito: seis pessoas e dois robôs. Só dá para andar com uma pessoa e um robô por vez, então recrute um, dispense e vá atrás do próximo. Alguns pedem que você faça uma missão antes.",
+      "missable": null,
+      "online": null
+    },
+    "A08": {
+      "how": "Descubra 50 locais no mapa.",
+      "missable": null,
+      "online": null
+    },
+    "A09": {
+      "how": "Descubra 125 locais. Desvie do caminho sempre que aparecer um marcador novo na bússola.",
+      "missable": null,
+      "online": null
+    },
+    "A10": {
+      "how": "São sete globos de neve no jogo principal, e dá para pegar em qualquer momento. Um deles fica no balcão da recepção do alojamento de Jacobstown. Use um guia para os outros.",
+      "missable": false,
+      "online": null
+    },
+    "A15": {
+      "how": "Tente abrir toda porta e todo cofre trancado. Suba a perícia Lockpick e leia revistas de perícia antes das difíceis.",
+      "missable": null,
+      "online": null
+    },
+    "A19": {
+      "how": "Tente hackear todo terminal que achar. Suba a perícia Science e leia revistas de perícia para ajudar.",
+      "missable": null,
+      "online": null
+    },
+    "A20": {
+      "how": "Furte o bolso de pessoas 50 vezes. Salve antes de cada tentativa.",
+      "missable": null,
+      "online": null
+    },
+    "A21": {
+      "how": "Passe em 50 desafios de conversa. Os de Science também contam, então deixe Speech e Science altas e aceite todos que aparecerem.",
+      "missable": null,
+      "online": null
+    },
+    "A06": {
+      "how": "Crie 20 itens nas bancadas.",
+      "missable": null,
+      "online": null
+    },
+    "A07": {
+      "how": "Compre ou ache modificações e instale 20 em armas.",
+      "missable": null,
+      "online": null
+    },
+    "A18": {
+      "how": "Conserte 30 itens. Vá consertando o equipamento que você recolhe pelo caminho.",
+      "missable": null,
+      "online": null
+    },
+    "A11": {
+      "how": "Venda mercadorias até somar 10.000 tampinhas. Leve para os vendedores tudo de valor que não for usar.",
+      "missable": null,
+      "online": null
+    },
+    "A16": {
+      "how": "Cure 10.000 pontos no total usando Stimpaks.",
+      "missable": null,
+      "online": null
+    },
+    "A22": {
+      "how": "Cure 10.000 pontos no total comendo. Fora das lutas, use comida no lugar de Stimpak.",
+      "missable": null,
+      "online": null
+    },
+    "A14": {
+      "how": "Cause 10.000 de dano com armas de fogo comuns (Guns).",
+      "missable": null,
+      "online": null
+    },
+    "A12": {
+      "how": "Cause 10.000 de dano com armas de energia (Energy Weapons).",
+      "missable": null,
+      "online": null
+    },
+    "A13": {
+      "how": "Cause 10.000 de dano com explosivos (Explosives).",
+      "missable": null,
+      "online": null
+    },
+    "A17": {
+      "how": "Cause 10.000 de dano com armas brancas (Melee Weapons).",
+      "missable": null,
+      "online": null
+    },
+    "A23": {
+      "how": "Cause 10.000 de dano com armas de punho (Unarmed). É separado das armas brancas.",
+      "missable": null,
+      "online": null
+    },
+    "A25": {
+      "how": "Jogue 10 vezes no caça-níqueis. Não precisa ganhar.",
+      "missable": null,
+      "online": null
+    },
+    "A26": {
+      "how": "Jogue 10 rodadas de roleta. Não precisa ganhar.",
+      "missable": null,
+      "online": null
+    },
+    "A27": {
+      "how": "Jogue 10 mãos de blackjack. Não precisa ganhar.",
+      "missable": null,
+      "online": null
+    },
+    "A29": {
+      "how": "Ganhe nos jogos de cada cassino da Strip até ser proibido de jogar. Repita em todos.",
+      "missable": null,
+      "online": null
+    },
+    "A24": {
+      "how": "Vença 3 partidas de Caravan, o jogo de cartas do deserto.",
+      "missable": null,
+      "online": null
+    },
+    "A28": {
+      "how": "Vença 30 partidas de Caravan no total. As 3 da outra conquista já contam.",
+      "missable": null,
+      "online": null
+    },
+    "A31": {
+      "how": "É Ain't That a Kick in the Head, a primeira missão da história. Vem sozinha.",
+      "missable": null,
+      "online": null
+    },
+    "A32": {
+      "how": "Missão da história. Siga os marcadores do mapa.",
+      "missable": null,
+      "online": null
+    },
+    "A33": {
+      "how": "Missão da história. Siga os marcadores do mapa.",
+      "missable": null,
+      "online": null
+    },
+    "A34": {
+      "how": "Missão do lado do Mr. House. Aceite trabalhar para ele e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A38": {
+      "how": "Final do lado do Mr. House. Alie-se a ele e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A35": {
+      "how": "É For the Republic, missão do lado da NCR. Trabalhe para eles e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A46": {
+      "how": "Missão do lado da NCR. Continue trabalhando para eles.",
+      "missable": null,
+      "online": null
+    },
+    "A40": {
+      "how": "Final do lado da NCR. Alie-se a eles e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A36": {
+      "how": "Missão do lado da Legião de César. Alie-se a ele e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A45": {
+      "how": "Missão do lado da Legião de César. Alie-se a ele e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A39": {
+      "how": "Final do lado da Legião de César. Alie-se a ele e siga os marcadores.",
+      "missable": null,
+      "online": null
+    },
+    "A37": {
+      "how": "Missão da rota independente, sem se aliar à NCR, à Legião ou ao Mr. House.",
+      "missable": null,
+      "online": null
+    },
+    "A41": {
+      "how": "Final da rota independente, sem se aliar a nenhum dos três lados.",
+      "missable": null,
+      "online": null
+    },
+    "A42": {
+      "how": "Conclua a missão secundária Come Fly With Me.",
+      "missable": null,
+      "online": null
+    },
+    "A43": {
+      "how": "Conclua a missão secundária Talent Pool.",
+      "missable": null,
+      "online": null
+    },
+    "A44": {
+      "how": "Conclua a missão secundária Return to Sender.",
+      "missable": null,
+      "online": null
+    },
+    "A47": {
+      "how": "Conclua a missão secundária G.I. Blues.",
+      "missable": null,
+      "online": null
+    },
+    "A48": {
+      "how": "Conclua a missão secundária That Lucky Old Sun.",
+      "missable": null,
+      "online": null
+    },
+    "A49": {
+      "how": "Conclua a missão secundária Volare!",
+      "missable": null,
+      "online": null
+    },
+    "A50": {
+      "how": "É The Legend of the Star. Junte 50 tampinhas de estrela (Star Caps) e entregue ao Festus. Essa missão vai aparecer como falha, e é assim mesmo: começa outra, A Valuable Lesson. Termine essa e a conquista sai.",
+      "missable": null,
+      "online": null
+    },
+    "A51": {
+      "how": "Em Dead Money, recrute os três companheiros: Dean Domino, Christine e Dog.",
+      "missable": null,
+      "online": null
+    },
+    "A53": {
+      "how": "Em Dead Money, conclua o evento de gala do cassino Sierra Madre.",
+      "missable": null,
+      "online": null
+    },
+    "A52": {
+      "how": "Em Dead Money, chegue ao cofre do Sierra Madre e confronte o Father Elijah.",
+      "missable": null,
+      "online": null
+    },
+    "A54": {
+      "how": "Em Dead Money, em vez de matar o Father Elijah, deixe ele preso dentro do cofre. Salve antes do confronto.",
+      "missable": null,
+      "online": null
+    },
+    "A55": {
+      "how": "Em Dead Money, junte 500 fichas do Sierra Madre (Sierra Madre Chips).",
+      "missable": null,
+      "online": null
+    },
+    "A59": {
+      "how": "É o começo de Honest Hearts: basta chegar a Zion.",
+      "missable": null,
+      "online": null
+    },
+    "A57": {
+      "how": "Em Honest Hearts, explore o vale de Zion atrás de sinais da tribo White Legs.",
+      "missable": null,
+      "online": null
+    },
+    "A60": {
+      "how": "Em Honest Hearts, leve os suprimentos que o Daniel e os Sorrows precisam.",
+      "missable": null,
+      "online": null
+    },
+    "A56": {
+      "how": "Em Honest Hearts, escolha evacuar Zion. É uma decisão, então salve antes dela para fazer também O Daughter of Babylon.",
+      "missable": null,
+      "online": null
+    },
+    "A58": {
+      "how": "Em Honest Hearts, escolha acabar com os White Legs em vez de evacuar Zion. Use o save de antes da decisão.",
+      "missable": null,
+      "online": null
+    },
+    "A61": {
+      "how": "Em Old World Blues, vá atrás do seu coração. No Xbox a mesma conquista é descrita como recuperar o traje furtivo X-13, que regula o coração.",
+      "missable": null,
+      "online": null
+    },
+    "A65": {
+      "how": "Em Old World Blues, recupere a frequência X-8, a que diz respeito à sua coluna.",
+      "missable": null,
+      "online": null
+    },
+    "A62": {
+      "how": "Em Old World Blues, reative todos os assistentes robóticos do Sink.",
+      "missable": null,
+      "online": null
+    },
+    "A63": {
+      "how": "Em Old World Blues, decida o que fazer com o seu cérebro.",
+      "missable": null,
+      "online": null
+    },
+    "A64": {
+      "how": "Termine Old World Blues, que leva umas 4 a 5 horas.",
+      "missable": null,
+      "online": null
+    },
+    "A66": {
+      "how": "Em Lonesome Road, ache todas as melhorias do robô ED-E no Divide.",
+      "missable": null,
+      "online": null
+    },
+    "A70": {
+      "how": "Em Lonesome Road, exploda todas as ogivas espalhadas pelo Divide. Confira cada área antes de seguir.",
+      "missable": null,
+      "online": null
+    },
+    "A69": {
+      "how": "Em Lonesome Road, consiga todas as melhorias da arma característica do Divide.",
+      "missable": null,
+      "online": null
+    },
+    "A67": {
+      "how": "Em Lonesome Road, decida o destino de todos os moradores do Divide, sem deixar nenhum grupo de fora.",
+      "missable": null,
+      "online": null
+    },
+    "A68": {
+      "how": "Termine Lonesome Road.",
+      "missable": null,
+      "online": null
+    },
+    "A71": {
+      "how": "Cause 10.000 de dano com as armas únicas do Mojave. As comuns não contam.",
+      "missable": null,
+      "online": null
+    },
+    "A72": {
+      "how": "Cause 10.000 de dano com armas do pacote. Elas aparecem com a sigla GRA.",
+      "missable": null,
+      "online": null
+    },
+    "A73": {
+      "how": "Conclua três desafios GRA de uma estrela, à sua escolha.",
+      "missable": null,
+      "online": null
+    },
+    "A74": {
+      "how": "Conclua três desafios GRA de duas estrelas, à sua escolha.",
+      "missable": null,
+      "online": null
+    },
+    "A75": {
+      "how": "Conclua três desafios GRA de três estrelas, à sua escolha.",
+      "missable": null,
+      "online": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/",
+      "title": "PlayStation LifeStyle: Fallout New Vegas Trophy Guide"
+    },
+    {
+      "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/2/",
+      "title": "PlayStation LifeStyle: Fallout New Vegas Trophy Guide, página 2"
+    },
+    {
+      "url": "https://www.playstationlifestyle.net/2010/11/15/fallout-new-vegas-trophy-guide/3/",
+      "title": "PlayStation LifeStyle: Fallout New Vegas Trophy Guide, página 3"
+    },
+    {
+      "url": "https://strategywiki.org/wiki/Fallout:_New_Vegas/Factions",
+      "title": "StrategyWiki: Fallout New Vegas, Factions"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Fallout-New-Vegas/achievements",
+      "title": "TrueAchievements: Fallout New Vegas, tempo e lista"
+    }
+  ]
+}

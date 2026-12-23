@@ -1,0 +1,206 @@
+{
+  "BBQ_ANA_01": [
+    "Purificação",
+    "Usando a habilidade Pain is Nothing, elimine 4 efeitos de veneno."
+  ],
+  "BBQ_PLAYERLEVEL": [
+    "Totalmente Texano",
+    "Alcance o nível de jogador 50."
+  ],
+  "BBQ_ALLCHARACTERLEVELS": [
+    "Texano da Cabeça aos Pés",
+    "Alcance o nível 5 com todos os personagens."
+  ],
+  "BBQ_FULLPERKS": [
+    "Turbinado",
+    "Comece uma partida com uma habilidade no nível máximo e três vantagens de nível 3 equipadas."
+  ],
+  "BBQ_FIRSTEXECUTION": [
+    "Bem-vindo à Família",
+    "Execute a sua primeira vítima."
+  ],
+  "BBQ_TOTALKILLS": [
+    "Assassino em Série",
+    "Execute 100 vítimas no total."
+  ],
+  "BBQ_TEAMKILL": [
+    "É Tudo Meu",
+    "Execute as quatro vítimas em uma única partida."
+  ],
+  "BBQ_FEEDGRANDPA": [
+    "Ele Era o Melhor de Todos.",
+    "Alimente o Vovô 10 vezes no total."
+  ],
+  "BBQ_MATCHFIRSTKILL": [
+    "Primeiro Sangue",
+    "Execute a primeira vítima de uma partida."
+  ],
+  "BBQ_SEARCHINGSUCCESS": [
+    "Sai Já Daí",
+    "Arraste 20 vítimas para fora de esconderijos."
+  ],
+  "BBQ_CLOSETOEXIT": [
+    "Foi Por Pouco…",
+    "Mate uma vítima bem perto de uma saída, em qualquer mapa."
+  ],
+  "BBQ_LASTVICTIM": [
+    "A Última Vítima de Pé",
+    "Como a última vítima de pé, sobreviva por 3 minutos e fuja em uma única partida."
+  ],
+  "BBQ_ESCAPETOTAL": [
+    "O Sortudo?",
+    "Fuja 100 vezes."
+  ],
+  "BBQ_SILENT": [
+    "Shhhhhh",
+    "Como vítima, fuja de um mapa sem fazer nenhum barulho."
+  ],
+  "BBQ_CLOSEENCOUNTERWINVICTIM": [
+    "Pode Vir",
+    "Vença 4 confrontos corpo a corpo como vítima no total."
+  ],
+  "BBQ_CLOSEENCOUNTERWINFAMILY": [
+    "Vorta Aqui",
+    "Vença 4 confrontos corpo a corpo como membro da família no total."
+  ],
+  "BBQ_SNEAKATTACKTOTAL": [
+    "Contra-ataque",
+    "Acerte 3 ataques furtivos em membros da família no total."
+  ],
+  "BBQ_TEAMHEALTOTAL": [
+    "Espírito de Equipe",
+    "Cure 4 companheiros no total."
+  ],
+  "BBQ_SNEAKATTACKALLFAMILY": [
+    "Agora é a Minha Vez",
+    "Acerte um ataque furtivo em todos os membros da família em uma única partida."
+  ],
+  "BBQ_HOUSEROUTE": [
+    "Igual à Sally",
+    "Fuja pela entrada de carros depois de pular pela janela da frente da casa da família."
+  ],
+  "BBQ_CONNIE_01": [
+    "Foco Total",
+    "Use a habilidade de foco para destrancar 10 portas na hora, no total."
+  ],
+  "BBQ_COOK_01": [
+    "Trancado a Sete Chaves",
+    "Coloque cadeados extras em 10 portas no total."
+  ],
+  "BBQ_COOK_02": [
+    "Tô Te Ouvindo",
+    "Localize 10 vítimas no total."
+  ],
+  "BBQ_HITCHHIKER_01": [
+    "Peguei Um!",
+    "Pegue 5 vítimas em armadilhas no total."
+  ],
+  "BBQ_HITCHHIKER_02": [
+    "Tô Indo Te Pegar",
+    "Como Hitchhiker, use uma fresta, uma passagem baixa e uma escada em uma única partida."
+  ],
+  "BBQ_JOHNNY_01": [
+    "De Mim Ninguém Se Esconde",
+    "Analise 5 pegadas de vítimas no total."
+  ],
+  "BBQ_JOHNNY_02": [
+    "Ninguém Me Deixa de Fora",
+    "Arrombe 10 portas trancadas com trinco no total."
+  ],
+  "BBQ_JULIE_01": [
+    "Indetectável",
+    "Use a habilidade Ultimate Escape no nível 3 um total de 5 vezes."
+  ],
+  "BBQ_CHAINSAWDESTROY": [
+    "Esse Cão Vai Caçar",
+    "Como Leatherface, destrua 10 objetos com a motosserra (barricada, passagem baixa, porta)."
+  ],
+  "BBQ_LF_GALLOWS": [
+    "Pendurado em Você",
+    "Execute 10 vítimas na forca como Leatherface, no total."
+  ],
+  "BBQ_LELAND_01": [
+    "Nosso Herói",
+    "Dê uma ombrada e atordoe 10 membros da família."
+  ],
+  "BBQ_SISSY_01": [
+    "Não Toque",
+    "Envenene 15 itens de vítima (Unlock Tool, Bone Scraps, frasco de vida)."
+  ],
+  "BBQ_SISSY_02": [
+    "Levantando Poeira",
+    "Confunda duas ou mais vítimas ao mesmo tempo."
+  ],
+  "BBQ_SONNY_01": [
+    "Onisciente",
+    "Rastreie todos os membros da família em uma única partida."
+  ],
+  "BBQ_QUICKKILL": [
+    "Você Escreveu Campeão Errado",
+    "Como membro da família, mate uma vítima em menos de 30 segundos do início da partida."
+  ],
+  "BBQ_PERFECTWIN_FAMILY": [
+    "Enchendo o Vovô de Orgulho",
+    "Consiga uma vitória perfeita da família nos mapas Family House, Gas Station e Slaughterhouse."
+  ],
+  "BBQ_PERFECTWIN_VICTIM": [
+    "Mestres da Fuga",
+    "Consiga uma vitória perfeita das vítimas nos mapas Family House, Gas Station e Slaughterhouse."
+  ],
+  "BBQ_ALLESCAPES_HOUSE": [
+    "Saindo de Casa",
+    "Fuja usando cada uma das saídas do mapa Family House."
+  ],
+  "BBQ_ALLESCAPES_GAS": [
+    "Sem Gasolina",
+    "Fuja usando cada uma das saídas do mapa Gas Station."
+  ],
+  "BBQ_ALLESCAPES_SLAUGHTER": [
+    "A Caminho do Mercado",
+    "Fuja usando cada uma das saídas do mapa Slaughterhouse."
+  ],
+  "BBQ_BONDMAX": [
+    "A Serra é da Família",
+    "Leve o laço da família ao máximo e mantenha assim pela partida inteira."
+  ],
+  "BBQ_TEAMEXIT": [
+    "Quebra-galho",
+    "Em uma única partida, desligue o gerador, conserte a caixa de fusíveis e abra a válvula de pressão."
+  ],
+  "BBQ_ALLHIDING": [
+    "Sem Lugar para Se Esconder",
+    "Como vítima, esconda-se em um freezer, um armário de metal, um guarda-roupa, um baú e um porta-malas de carro."
+  ],
+  "BBQ_WELLJUMP": [
+    "No Fundo do Poço",
+    "Pule em um poço 10 vezes no total."
+  ],
+  "BBQ_CHARACTERRESPEC": [
+    "Redistribuição",
+    "Redefina a árvore de habilidades de um personagem depois de alcançar o nível máximo."
+  ],
+  "BBQ_UNLOCKTREE_SPEND": [
+    "Correr, Pular, Subir em Árvores",
+    "Gaste pontos na árvore de habilidades pela primeira vez."
+  ],
+  "BBQ_UNLOCKABLE": [
+    "Por Trás da Cortina",
+    "Consiga o seu primeiro item desbloqueável."
+  ],
+  "BBQ_USEALLEXECUTIONS": [
+    "Carrasco",
+    "Faça as execuções Gutted Like A Deer, Clobbered, Sliced Meat, Sticky End e Killing Tease como Leatherface, Cook, Hitchhiker, Johnny e Sissy."
+  ],
+  "BBQ_GRANDPANODETECT": [
+    "Pise de Leve",
+    "Não seja detectado pelo Vovô durante uma partida inteira."
+  ],
+  "BBQ_TOTALMATCHES": [
+    "O que Vai Sobrar de Você?",
+    "Jogue 74 partidas públicas."
+  ],
+  "BBQ_SINGLECHARACTERLEVEL": [
+    "Estrela Solitária",
+    "Alcance o nível 5 com um personagem."
+  ]
+}

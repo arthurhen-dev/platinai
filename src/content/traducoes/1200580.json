@@ -1,0 +1,21 @@
+{
+  "beat_game_normal": ["Venci!", "Zere o jogo na dificuldade normal."],
+  "beat_game_hard": ["Venci Mesmo!", "Zere o jogo no modo difícil."],
+  "no_deaths_normal": ["Imortal!", "Zere o jogo sem morrer, na dificuldade normal."],
+  "no_deaths_hard": ["Divino!", "Zere o jogo sem morrer, no modo difícil."],
+  "no_hits_normal": ["Intocável!", "Zere o jogo sem levar dano, no modo normal."],
+  "invincible": ["Momento de Glória!", "Fique invencível com um poder."],
+  "coins_50": ["Trocadinho!", "Colete 50 moedas."],
+  "coins_150": ["Dinheiro do Lanche!", "Colete 150 moedas."],
+  "coins_250": ["Paga Meu Jantar!", "Colete 250 moedas."],
+  "coins_500": ["Jantar Cinco Estrelas!", "Colete 500 moedas."],
+  "secret_area_1": ["Explorador", "Você encontrou uma área escondida!"],
+  "secret_area_2": ["Viajante", "Você encontrou uma área escondida!"],
+  "secret_area_3": ["Descobridor", "Você encontrou uma área escondida!"],
+  "secret_area_4": ["Navegante", "Você encontrou uma área escondida!"],
+  "secret_area_5": ["Andarilho", "Você encontrou uma área escondida!"],
+  "secret_area_6": ["Cidadão do Mundo", "Você encontrou uma área escondida!"],
+  "secret_area_7": ["Batedor", "Você encontrou uma área escondida!"],
+  "secret_area_8": ["Pioneiro", "Você encontrou uma área escondida!"],
+  "secret_area_9": ["Aventureiro", "Você encontrou uma área escondida!"]
+}

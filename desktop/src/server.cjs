@@ -33,6 +33,7 @@ class LocalServer {
         LOCAL_DIR: app.getPath("userData"),
         LOCAL_SECRET: this.secret,
         STEAM_DIR: this.steamDir ?? "",
+        TRADUTOR_DIR: path.join(dir, "tradutor"),
         OLD_SUPABASE_URL: this.old?.url ?? "",
         OLD_SUPABASE_KEY: this.old?.key ?? "",
         PLATIFY_TEST_API: TEST.steamApi ?? "",

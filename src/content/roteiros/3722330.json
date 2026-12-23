@@ -1,0 +1,132 @@
+{
+  "appId": 3722330,
+  "name": "Shift At Midnight",
+  "updatedAt": "2026-12-23",
+  "summary": "São só 10 conquistas em uma história de 13 turnos. As de combate saem jogando; o que alonga são os três finais, que se excluem. Dá para encurtar com uma cópia do save feita depois do turno 12.",
+  "playthroughs": 3,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeiros turnos",
+      "body": "Atenda conferindo os documentos e aprenda a sobreviver às Caçadas. As mortes mais simples saem aqui. Vá comprando uma arma nova sempre que o dinheiro permitir.",
+      "achievements": [
+        "ACH_FIRST_BLOOD",
+        "ACH_STILL_BREATHING",
+        "ACH_SILENCED",
+        "ACH_FREED"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Arsenal e turnos finais",
+      "body": "Do turno 9 em diante aparece a Marionette. Feche o arsenal, mas guarde o dinheiro da cirurgia: limpar manchas e jogar ratos no lixo ajuda. Faça uma cópia do save depois do turno 12.",
+      "achievements": [
+        "ACH_LAST_PERFORMANCE",
+        "ACH_LOCKED_AND_LOADED",
+        "ACH_TRUE_ENDING"
+      ],
+      "warnings": [
+        "O final é decidido depois do turno 12, na ligação para o Clyde, e no fim do turno 13, pelo dinheiro. Cada partida dá só um dos três."
+      ]
+    },
+    {
+      "title": "Os outros finais e a Caçada rápida",
+      "body": "Volte à cópia do save, ou jogue de novo, para os dois finais que faltam. Em um save novo, tente a Caçada de menos de 30 segundos logo na primeira.",
+      "achievements": [
+        "ACH_GRAVE_DECISION",
+        "ACH_EMPTY_HOME",
+        "ACH_RELENTLESS"
+      ],
+      "warnings": [
+        "Sem uma cópia do save de antes da ligação, cada final pede uma partida inteira."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACH_FIRST_BLOOD": {
+      "how": "Mate um cliente qualquer, humano ou não. Vai sair sozinha, então confira nome, data de nascimento e profissão antes de atirar: matar gente de verdade custa a venda e parte do ganho do turno.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_STILL_BREATHING": {
+      "how": "Sobreviva a uma Caçada (Hunt) inteira. Ela começa depois que você atende um Doppelganger ou em noite de Blood Moon. Arme armadilhas, escolha um canto fácil de defender e espere acabar.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_SILENCED": {
+      "how": "Durante uma Caçada, atire na Shrieking Doll assim que ela aparecer. Ela sempre vem junto com a entidade.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_FREED": {
+      "how": "Atraia o Demented para uma armadilha de urso. Ele congela quando você olha e anda quando você desvia. Em dupla fica bem mais fácil: um encara, o outro coloca a armadilha.",
+      "steps": [
+        "Coloque a armadilha de urso antes de ele chegar.",
+        "Olhe para o Demented para congelar.",
+        "Ande até a armadilha ficar entre você e ele.",
+        "Desvie o olhar: ele avança e cai nela."
+      ],
+      "missable": null,
+      "online": null
+    },
+    "ACH_LAST_PERFORMANCE": {
+      "how": "Do turno 9 em diante, mate uma Marionette durante uma Caçada. Ela sai da caixa-surpresa em que você precisa dar corda a tempo.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_LOCKED_AND_LOADED": {
+      "how": "Compre cada arma uma vez, ao longo dos turnos, e coloque no arsenal. Se ainda houver um espaço vazio no painel, falta alguma.",
+      "steps": [
+        "Armas brancas: tijolo, taco de beisebol e marreta.",
+        "Armas de fogo: SMG, escopeta e lança-chamas. A pistola já vem liberada.",
+        "Coloque todas no arsenal e confira se não sobrou espaço."
+      ],
+      "missable": null,
+      "online": null
+    },
+    "ACH_TRUE_ENDING": {
+      "how": "Não ligue para o Clyde e termine o turno 13 com pelo menos $250 seus, que é o preço da cirurgia. Só recusar a ligação não basta.",
+      "missable": true,
+      "online": null
+    },
+    "ACH_GRAVE_DECISION": {
+      "how": "Depois do turno 12, ligue para o Clyde. Ele se sacrifica e o pet sobrevive, tenha você o dinheiro ou não.",
+      "missable": true,
+      "online": null
+    },
+    "ACH_EMPTY_HOME": {
+      "how": "Não ligue para o Clyde e termine o turno 13 com menos de $250. Se o dinheiro estiver sobrando, gaste antes.",
+      "missable": true,
+      "online": null
+    },
+    "ACH_RELENTLESS": {
+      "how": "Use um save novo, em que a primeira Caçada é fraca. Deixe um Doppelganger passar de propósito para escolher a hora e descarregue tudo assim que ele cair na armadilha.",
+      "steps": [
+        "Comece um save novo.",
+        "Ponha uma armadilha na entrada e deixe a linha de tiro livre.",
+        "Deixe um Doppelganger passar.",
+        "Quando ele cair na armadilha, atire sem parar."
+      ],
+      "missable": null,
+      "online": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://allthings.how/shift-at-midnight-how-to-unlock-all-10-achievements/",
+      "title": "AllThings.How: Shift At Midnight, How to Unlock All 10 Achievements"
+    },
+    {
+      "url": "https://www.destructoid.com/all-shift-at-midnight-achievements-and-how-to-complete-them/",
+      "title": "Destructoid: All Shift at Midnight achievements and how to complete them"
+    },
+    {
+      "url": "https://www.keengamer.com/articles/guides/shift-at-midnight-how-to-get-all-endings/",
+      "title": "KeenGamer: Shift at Midnight, How to Get All Endings"
+    },
+    {
+      "url": "https://games.gg/shift-at-midnight/guides/shift-at-midnight-trophy-list/",
+      "title": "GAMES.GG: Shift At Midnight Trophy List"
+    }
+  ]
+}

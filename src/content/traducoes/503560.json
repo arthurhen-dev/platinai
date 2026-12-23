@@ -1,0 +1,74 @@
+{
+  "achiv_heart": [
+    "Coração Púrpura",
+    "Concedida aos feridos ou mortos em serviço."
+  ],
+  "achiv_field": [
+    "Medalha de Oficial Instrutor",
+    "Conclua o treinamento."
+  ],
+  "achiv_meritorius": [
+    "Medalha de Serviço Meritório",
+    "Acumule um longo tempo de serviço (30 plantões)."
+  ],
+  "achiv_valor": [
+    "Medalha de Bravura",
+    "Termine 3 plantões seguidos sem nenhuma morte nem erro grave (menos de -3 de reputação)."
+  ],
+  "achiv_community": [
+    "Medalha de Policiamento Comunitário",
+    "Ganhe 100 pontos de reputação em um único plantão."
+  ],
+  "achiv_lifesaving": [
+    "Medalha de Salvamento",
+    "Salve uma vida dando as instruções certas de primeiros socorros."
+  ],
+  "achiv_driving": [
+    "Medalha de Direção Segura",
+    "Mantenha as estradas seguras (resolva 50 ocorrências de trânsito)."
+  ],
+  "achiv_tactical": [
+    "Medalha de Serviço do Esquadrão Tático",
+    "Mostre habilidade tática especial (reúna 3 equipes de polícia antes de o tiroteio começar)."
+  ],
+  "achiv_advanced": [
+    "Medalha de Certificação Avançada",
+    "Alcance um nível alto de experiência (qualquer membro da equipe)."
+  ],
+  "achiv_sacrefice": [
+    "Medalha do Sacrifício",
+    "Resolva um caso apesar da morte de um membro da sua equipe."
+  ],
+  "achiv_honor": [
+    "Medalha de Honra",
+    "Termine a campanha."
+  ],
+  "achiv_smile": [
+    "Ordem do Sorriso",
+    "Mostre que tem senso de humor ;)"
+  ],
+  "achiv_meds": [
+    "Medalha de Serviço Médico Exemplar",
+    "Salve 50 pessoas levando-as para um hospital."
+  ],
+  "achiv_fires": [
+    "Medalha de Serviço Exemplar dos Bombeiros",
+    "Resolva 50 casos de incêndio ou casos técnicos."
+  ],
+  "achiv_intern": [
+    "Medalha de Serviço Internacional",
+    "Trabalhe em 15 cidades diferentes."
+  ],
+  "achiv_honorary": [
+    "Cidadania Honorária",
+    "Complete o modo Single City Run."
+  ],
+  "achiv_above": [
+    "Além do Dever",
+    "Zere o jogo na dificuldade Expert."
+  ],
+  "achiv_overtime": [
+    "Mestre da Pontualidade",
+    "Conclua um plantão sem hora extra na dificuldade Difícil ou Expert."
+  ]
+}

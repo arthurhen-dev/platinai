@@ -1,0 +1,282 @@
+{
+  "ACH_CHAPTER11_CLEAR": [
+    "Capítulo 1-1 Concluído",
+    "Conclua o Capítulo 1-1 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER12_CLEAR": [
+    "Capítulo 1-2 Concluído",
+    "Conclua o Capítulo 1-2 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER21_CLEAR": [
+    "Capítulo 2-1 Concluído",
+    "Conclua o Capítulo 2-1 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER22_CLEAR": [
+    "Capítulo 2-2 Concluído",
+    "Conclua o Capítulo 2-2 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER23_CLEAR": [
+    "Capítulo 2-3 Concluído",
+    "Conclua o Capítulo 2-3 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER31_CLEAR": [
+    "Capítulo 3-1 Concluído",
+    "Conclua o Capítulo 3-1 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER32_CLEAR": [
+    "Capítulo 3-2 Concluído",
+    "Conclua o Capítulo 3-2 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER33_CLEAR": [
+    "Capítulo 3-3 Concluído",
+    "Conclua o Capítulo 3-3 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER41_CLEAR": [
+    "Capítulo 4-1 Concluído",
+    "Conclua o Capítulo 4-1 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER42_CLEAR": [
+    "Capítulo 4-2 Concluído",
+    "Conclua o Capítulo 4-2 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER51_CLEAR": [
+    "Capítulo 5-1 Concluído",
+    "Conclua o Capítulo 5-1 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER52_CLEAR": [
+    "Capítulo 5-2 Concluído",
+    "Conclua o Capítulo 5-2 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER53_CLEAR": [
+    "Capítulo 5-3 Concluído",
+    "Conclua o Capítulo 5-3 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER61_CLEAR": [
+    "Capítulo 6-1 Concluído",
+    "Conclua o Capítulo 6-1 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER62_CLEAR": [
+    "Capítulo 6-2 Concluído",
+    "Conclua o Capítulo 6-2 em qualquer dificuldade."
+  ],
+  "ACH_CHAPTER63_CLEAR": [
+    "Capítulo 6-3 Concluído",
+    "Conclua o Capítulo 6-3 em qualquer dificuldade."
+  ],
+  "ACH_AMATEUR_PLAYER": [
+    "Recruta",
+    "Conclua todos os capítulos no Amador."
+  ],
+  "ACH_NORMAL_PLAYER": [
+    "Soldado",
+    "Conclua todos os capítulos no Normal."
+  ],
+  "ACH_PROFESSIONAL_PLAYER": [
+    "Veterano",
+    "Conclua todos os capítulos no Veterano."
+  ],
+  "ACH_AGENT_PLAYER": [
+    "Herói de Guerra",
+    "Conclua todos os capítulos no Profissional."
+  ],
+  "ACH_EGG_COMPLETE": [
+    "Caça aos Ovos",
+    "Encontre os 4 tipos de ovo."
+  ],
+  "ACH_COSTUME_COMPLETE": [
+    "Vestido para Matar",
+    "Compre todos os trajes alternativos disponíveis nos Recursos de Bônus."
+  ],
+  "ACH_WEAPON_COMPLETE": [
+    "Arsenal Completo",
+    "Obtenha todas as armas disponíveis."
+  ],
+  "ACH_UPGRADE_COMPLETE": [
+    "No Nível Máximo",
+    "Melhore todas as armas ao máximo."
+  ],
+  "ACH_TREASURE_COMPLETE": [
+    "Isso Devia Estar em um Museu",
+    "Obtenha todos os tesouros do jogo."
+  ],
+  "ACH_COIN_COMPLETE": [
+    "Distintivo de Honra",
+    "Encontre todos os emblemas da BSAA."
+  ],
+  "ACH_FIGURE_COMPLETE": [
+    "São Figuras de AÇÃO!",
+    "Colecione todas as miniaturas."
+  ],
+  "ACH_HELPER": [
+    "Amigo na Hora do Aperto",
+    "Salve o parceiro 10 vezes quando HELP aparecer."
+  ],
+  "ACH_LIFESAVER": [
+    "Salva-vidas",
+    "Salve o parceiro 10 vezes quando DYING aparecer."
+  ],
+  "ACH_CRITICAL_SNIPE": [
+    "Cabeças Explosivas",
+    "Acerte 20 tiros na cabeça."
+  ],
+  "ACH_KNIFE_MANIA": [
+    "Afiadíssimo",
+    "Derrote 5 inimigos com a faca."
+  ],
+  "ACH_THUNDERBOLT": [
+    "Choque no Gado",
+    "Derrote 30 inimigos com o bastão de choque."
+  ],
+  "ACH_GATLING_SOLDIER": [
+    "Controle de Multidão",
+    "Derrote 30 inimigos com a metralhadora giratória."
+  ],
+  "ACH_BOW_SOLDIER": [
+    "Na Mosca",
+    "Derrote 30 inimigos com o arco longo."
+  ],
+  "ACH_MATERIAL_COMBAT": [
+    "Partindo para a Briga",
+    "Derrote 20 inimigos com ataques físicos."
+  ],
+  "ACH_COMBO_ATTACK": [
+    "Serviço Completo",
+    "Encadeie o número máximo de golpes de uma vez."
+  ],
+  "ACH_ASCENSION": [
+    "Aspirina de Chumbo",
+    "Derrote um Majini com um tiro na cabeça enquanto ele pula."
+  ],
+  "ACH_HOTSHOT": [
+    "Fogos de Artifício",
+    "Acerte um tiro no coquetel molotov, na dinamite ou na granada de um inimigo."
+  ],
+  "ACH_INSIGHT": [
+    "Seja a Faca",
+    "Desvie uma flecha de besta com a faca."
+  ],
+  "ACH_MEAT_SHOWER": [
+    "Chuva de Carne",
+    "Derrote 3 Majini com uma granada ou bomba de proximidade."
+  ],
+  "ACH_WEAK_POINT": [
+    "Vá em Direção à Luz",
+    "Derrote 2 inimigos com uma granada de luz."
+  ],
+  "ACH_ELECTRO_SHOCK": [
+    "Cavalgando o Raio",
+    "Derrote um Majini usando a corrente elétrica de um transformador."
+  ],
+  "ACH_SEA_OF_FIRE": [
+    "Pare, Deite e Role",
+    "Derrote 3 Majini de uma vez botando fogo em galões de óleo."
+  ],
+  "ACH_EXPLOSION": [
+    "Batismo de Fogo",
+    "Derrote 3 Majini de uma vez com a explosão de um barril ou tanque de gás."
+  ],
+  "ACH_STAND_PLAY": [
+    "Mestres da Remoção",
+    "Trabalhem juntos para salvar alguém especial."
+  ],
+  "ACH_FATE": [
+    "Rixa Antiga",
+    "Na primeira luta contra Wesker, cause dano nele um certo número de vezes."
+  ],
+  "ACH_CRASH_MAKER": [
+    "Atirando de Passagem",
+    "Pare um caminhão blindado eliminando o motorista."
+  ],
+  "ACH_KILLER_SMELL": [
+    "Ovo na Cara",
+    "Derrote um Majini com um ovo podre."
+  ],
+  "ACH_HEART_ATTACK": [
+    "De Parar o Coração",
+    "Derrote um certo inimigo com uma facada no coração."
+  ],
+  "ACH_TRUE_TRUST": [
+    "Em Quem Você Confia?",
+    "Alcance um certo nível de confiança com o seu parceiro."
+  ],
+  "ACH_SLAYERS": [
+    "Exército de Um Só",
+    "Vença 30 partidas de Slayers."
+  ],
+  "ACH_SURVIVORS": [
+    "Olho de Tigre",
+    "Vença 30 partidas de Survivors."
+  ],
+  "ACH_TEAM_SLAYERS": [
+    "Equipe que Mata Unida...",
+    "Vença 30 partidas de Team Slayers."
+  ],
+  "ACH_TEAM_SURVIVORS": [
+    "Nós Vamos Sobreviver",
+    "Vença 30 partidas de Team Survivors."
+  ],
+  "ACH_COMBO_MASTER": [
+    "Que a Festa Continue",
+    "Encadeie um combo de 20 mortes em Slayers."
+  ],
+  "ACH_COMBO_MASTER_DUO": [
+    "Tango se Dança a Dois",
+    "Encadeie um combo de 40 mortes em Team Slayers."
+  ],
+  "ACH_SCORE_ATTACK": [
+    "O Que Vale São os Pontos",
+    "Marque pelo menos 40.000 pontos em Survivors."
+  ],
+  "ACH_SCORE_ATTACK_DUO": [
+    "Não Existe \"Eu\" em Equipe",
+    "Marque pelo menos 80.000 pontos em Team Survivors."
+  ],
+  "ACH_CHARACTER_COMPLETE": [
+    "Vamos Começar Essa Festa!",
+    "Libere todos os personagens selecionáveis no Versus."
+  ],
+  "ACH_VAIR_KNUCKLE": [
+    "Distribuindo Dor",
+    "Derrote 100 jogadores com ataques físicos no Versus."
+  ],
+  "ACH_LN_CLEAR": [
+    "Devo Ter Me Perdido",
+    "Conclua \"Lost in Nightmares\" em qualquer dificuldade."
+  ],
+  "ACH_LN_CLEAR_S": [
+    "É Só um Pesadelo!",
+    "Conclua \"Lost in Nightmares\" com nota S."
+  ],
+  "ACH_LN_CLEAR_PRO": [
+    "Terror Noturno",
+    "Conclua \"Lost in Nightmares\" no Profissional."
+  ],
+  "ACH_WESKERS_FURY": [
+    "Lutando Kung Fu",
+    "Cause uma certa quantidade de dano em Wesker em \"Lost in Nightmares\"."
+  ],
+  "ACH_SCORE_HANTER": [
+    "Faça um Pedido às Estrelas",
+    "Destrua as 18 estrelas de pontuação espalhadas por \"Lost in Nightmares\"."
+  ],
+  "ACH_DE_CLEAR": [
+    "A Fuga",
+    "Conclua \"Desperate Escape\" em qualquer dificuldade."
+  ],
+  "ACH_DE_CLEAR_S": [
+    "Fugindo do Inferno",
+    "Conclua \"Desperate Escape\" com nota S."
+  ],
+  "ACH_DE_CLEAR_PRO": [
+    "Corredor Polonês",
+    "Conclua \"Desperate Escape\" no Profissional."
+  ],
+  "ACH_BATTLE_MASTER": [
+    "O Caminho do Guerreiro",
+    "Derrote 150 inimigos por conta própria em uma mesma partida de \"Desperate Escape\"."
+  ],
+  "ACH_HEAD_HUNTING": [
+    "Atire no Mensageiro",
+    "Derrote 3 Agitator Majini em uma mesma partida de \"Desperate Escape\"."
+  ]
+}

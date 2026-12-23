@@ -11,6 +11,7 @@ import { Empty } from "@/components/page";
 import { ProgressBar } from "@/components/progress-bar";
 import { ReadNow, SyncButton } from "@/components/sync";
 import { JourneyToggle } from "@/components/toggles";
+import { TranslateNow } from "@/components/translate-now";
 import { Button } from "@/components/ui/button";
 import { dateTime, hours } from "@/lib/format";
 import { gameState, percent } from "@/lib/progress";
@@ -108,6 +109,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
       ) : (
         <>
           {game.provisional && <ReadNow appId={game.appId} />}
+          {achievements.some((a) => a.untranslated) && <TranslateNow appId={game.appId} />}
           {(game.achStatus === "error" || game.achStatus === "private") && (
             <p className="mb-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
               A última atualização falhou. Este é o progresso da leitura anterior.

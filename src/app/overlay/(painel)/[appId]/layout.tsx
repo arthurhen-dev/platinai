@@ -5,6 +5,7 @@ import { Celebration } from "@/components/celebration";
 import { MissingList, SessionPanel } from "@/components/overlay-game";
 import { ProgressBar } from "@/components/progress-bar";
 import { ReadNow, SyncButton } from "@/components/sync";
+import { TranslateNow } from "@/components/translate-now";
 import { buildActivity } from "@/lib/activity";
 import { gameState, percent } from "@/lib/progress";
 import { nextSteps } from "@/lib/roadmap";
@@ -32,6 +33,7 @@ export default async function OverlayGameLayout({ children, params }: LayoutProp
     <>
       {party && <Celebration game={game} overlay />}
       {(game.provisional || (achievements.length === 0 && game.achStatus === "pending")) && <ReadNow appId={game.appId} />}
+      {achievements.some((a) => a.untranslated) && <TranslateNow appId={game.appId} />}
       <header className="flex shrink-0 items-center gap-4 border-b border-line px-4 py-3">
         <GameCover game={game} small className="hidden w-10 shrink-0 sm:block" />
         <div className="min-w-0 flex-1">

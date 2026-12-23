@@ -1,4 +1,5 @@
 import "server-only";
+import { nameOf } from "../traducao";
 import { adminClient, type Admin } from "../supabase/server";
 import { sendPush, unlockMessages, type FreshUnlock } from "../push";
 import { localMode } from "../env";
@@ -304,7 +305,7 @@ export async function syncGame(
       if (rarity.length) check(await db.rpc("save_rarity", { p_app: appId, p_items: rarity }));
     }
     const row = (await apply("ok", await (localMode() ? localUnlocks(db, userId, steamId, appId, force) : getUnlocks(steamId, appId))))?.[0];
-    if (row?.fresh.length) await sendPush(userId, unlockMessages({ appId, name: game.name, unlocked: row.unlocked, total: row.total }, row.fresh));
+    if (row?.fresh.length) await sendPush(userId, unlockMessages({ appId, name: game.name, unlocked: row.unlocked, total: row.total }, row.fresh.map((f) => ({ ...f, name: nameOf(appId, f.api_name, f.name) }))));
     return row?.just_completed ? "completed" : "ok";
   } catch (error) {
     if (error instanceof SteamError) {

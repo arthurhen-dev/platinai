@@ -1,0 +1,502 @@
+{
+  "appId": 21690,
+  "name": "Resident Evil 5",
+  "updatedAt": "2026-12-23",
+  "summary": "São a campanha nas quatro dificuldades, todos os colecionáveis e nota S em todos os capítulos, mais as duas histórias extras. O que mais pega é o modo Versus: são 10 conquistas, e quatro delas pedem 30 vitórias cada em partidas contra outras pessoas.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Campanha 1: a história",
+      "body": "Jogue no Amador ou no Normal até o fim. Agradeça o parceiro sempre que ele curar você, salve ele quando pedir ajuda e vá pegando o que encontrar de emblema e tesouro.",
+      "achievements": [
+        "ACH_CHAPTER11_CLEAR",
+        "ACH_CHAPTER12_CLEAR",
+        "ACH_CHAPTER21_CLEAR",
+        "ACH_CHAPTER22_CLEAR",
+        "ACH_CHAPTER23_CLEAR",
+        "ACH_CHAPTER31_CLEAR",
+        "ACH_CHAPTER32_CLEAR",
+        "ACH_CHAPTER33_CLEAR",
+        "ACH_CHAPTER41_CLEAR",
+        "ACH_CHAPTER42_CLEAR",
+        "ACH_CHAPTER51_CLEAR",
+        "ACH_CHAPTER52_CLEAR",
+        "ACH_CHAPTER53_CLEAR",
+        "ACH_CHAPTER61_CLEAR",
+        "ACH_CHAPTER62_CLEAR",
+        "ACH_CHAPTER63_CLEAR",
+        "ACH_TRUE_TRUST",
+        "ACH_HELPER",
+        "ACH_LIFESAVER",
+        "ACH_CRITICAL_SNIPE",
+        "ACH_CRASH_MAKER",
+        "ACH_HEART_ATTACK",
+        "ACH_FATE",
+        "ACH_STAND_PLAY"
+      ],
+      "warnings": [
+        "Mestres da Remoção só sai em cooperação, com outra pessoa no lugar do parceiro."
+      ]
+    },
+    {
+      "title": "Combate: repita os capítulos fáceis",
+      "body": "Volte aos capítulos e junte as mortes que faltam. O Capítulo 1-1 serve para quase tudo, porque os inimigos chegam em bando. Troque de personagem quando a arma pedir.",
+      "achievements": [
+        "ACH_KNIFE_MANIA",
+        "ACH_THUNDERBOLT",
+        "ACH_GATLING_SOLDIER",
+        "ACH_BOW_SOLDIER",
+        "ACH_MATERIAL_COMBAT",
+        "ACH_ELECTRO_SHOCK",
+        "ACH_SEA_OF_FIRE",
+        "ACH_EXPLOSION",
+        "ACH_MEAT_SHOWER",
+        "ACH_COMBO_ATTACK",
+        "ACH_ASCENSION",
+        "ACH_WEAK_POINT",
+        "ACH_HOTSHOT",
+        "ACH_INSIGHT",
+        "ACH_EGG_COMPLETE",
+        "ACH_KILLER_SMELL"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Colecionáveis, armas e nota S",
+      "body": "Procure os 30 emblemas e os tesouros com um guia por capítulo. Depois repita cada capítulo no Amador atrás da nota S. Use o dinheiro para comprar e melhorar as armas.",
+      "achievements": [
+        "ACH_COIN_COMPLETE",
+        "ACH_TREASURE_COMPLETE",
+        "ACH_WEAPON_COMPLETE",
+        "ACH_UPGRADE_COMPLETE",
+        "ACH_FIGURE_COMPLETE",
+        "ACH_COSTUME_COMPLETE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dificuldades",
+      "body": "Suba aos poucos, já com as armas melhoradas. Deixe o Profissional por último.",
+      "achievements": [
+        "ACH_AMATEUR_PLAYER",
+        "ACH_NORMAL_PLAYER",
+        "ACH_PROFESSIONAL_PLAYER",
+        "ACH_AGENT_PLAYER"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Histórias extras: Lost in Nightmares e Desperate Escape",
+      "body": "São duas histórias à parte. Em cada uma, termine primeiro como quiser, depois atrás da nota S e por fim no Profissional.",
+      "achievements": [
+        "ACH_LN_CLEAR",
+        "ACH_SCORE_HANTER",
+        "ACH_WESKERS_FURY",
+        "ACH_LN_CLEAR_S",
+        "ACH_LN_CLEAR_PRO",
+        "ACH_DE_CLEAR",
+        "ACH_HEAD_HUNTING",
+        "ACH_BATTLE_MASTER",
+        "ACH_DE_CLEAR_S",
+        "ACH_DE_CLEAR_PRO"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Versus",
+      "body": "Tudo aqui é no modo Versus, contra outras pessoas. São 30 vitórias em cada um dos quatro modos, então é a parte mais demorada. Combine com amigos para achar partida.",
+      "achievements": [
+        "ACH_CHARACTER_COMPLETE",
+        "ACH_SLAYERS",
+        "ACH_SURVIVORS",
+        "ACH_TEAM_SLAYERS",
+        "ACH_TEAM_SURVIVORS",
+        "ACH_COMBO_MASTER",
+        "ACH_COMBO_MASTER_DUO",
+        "ACH_SCORE_ATTACK",
+        "ACH_SCORE_ATTACK_DUO",
+        "ACH_VAIR_KNUCKLE"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_CHAPTER11_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 1-1. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER12_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 1-2. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER21_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 2-1. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER22_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 2-2. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER23_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 2-3. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER31_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 3-1. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER32_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 3-2. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER33_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 3-3. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER41_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 4-1. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER42_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 4-2. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER51_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 5-1. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER52_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 5-2. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER53_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 5-3. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER61_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 6-1. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER62_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 6-2. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_CHAPTER63_CLEAR": {
+      "how": "Vem na história, ao terminar o Capítulo 6-3. Qualquer dificuldade vale.",
+      "missable": false,
+      "online": null
+    },
+    "ACH_TRUE_TRUST": {
+      "how": "Agradeça o parceiro toda vez que ele curar você. Repita durante a campanha até a confiança subir o bastante.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_HELPER": {
+      "how": "Salve o parceiro 10 vezes quando aparecer HELP, ou seja, quando um inimigo estiver agarrando ele.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_LIFESAVER": {
+      "how": "Socorra o parceiro 10 vezes quando aparecer DYING.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_CRITICAL_SNIPE": {
+      "how": "Acerte 20 tiros na cabeça. Uma campanha sobra para isso.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_CRASH_MAKER": {
+      "how": "No Capítulo 2-3, com a arma do jipe, mire no motorista do caminhão blindado, e não na lataria.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_HEART_ATTACK": {
+      "how": "Atire em um Licker β até ele virar de barriga para cima, chegue perto e aperte o botão de ação quando aparecer.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_FATE": {
+      "how": "Na primeira luta com o Wesker, no Capítulo 5-3, pegue ele pelas costas com uma magnum. Dê três tiros, se esconda e repita.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_STAND_PLAY": {
+      "how": "Na luta com a Jill, em cooperação, uma pessoa segura a Jill enquanto a outra arranca o dispositivo.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_KNIFE_MANIA": {
+      "how": "Mate 5 inimigos com a faca. O Capítulo 1-1 é o mais tranquilo.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_THUNDERBOLT": {
+      "how": "Mate 30 inimigos com o Stun Rod, o bastão de choque. Repita o Capítulo 1-1.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_GATLING_SOLDIER": {
+      "how": "Mate 30 inimigos com a Gatling gun. Só o Chris usa essa arma. Faça no Capítulo 1-1.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_BOW_SOLDIER": {
+      "how": "Mate 30 inimigos com o Longbow. Só a Sheva usa o arco. Faça no Capítulo 1-1.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_MATERIAL_COMBAT": {
+      "how": "Atire na perna de um Majini e use o golpe corpo a corpo que aparece. Repita até 20 mortes.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_ELECTRO_SHOCK": {
+      "how": "No Capítulo 1-1, atire no transformador do poste para ele cair e dar choque em um Majini.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_SEA_OF_FIRE": {
+      "how": "No Capítulo 1-1, espere três Majini se juntarem perto dos galões de óleo e ponha fogo.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_EXPLOSION": {
+      "how": "No Capítulo 2-1, depois que o caminhão capota, exploda um barril com três Majini em volta.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_MEAT_SHOWER": {
+      "how": "No Capítulo 2-1, depois que o caminhão capota, espere três Majini se juntarem e jogue uma granada só.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_COMBO_ATTACK": {
+      "how": "É mais fácil no Capítulo 2-1, contra o primeiro inimigo grandão.",
+      "steps": [
+        "Tire todas as armas da Sheva",
+        "Jogue uma granada de luz no grandão",
+        "Dê os três golpes corpo a corpo em sequência"
+      ],
+      "missable": null,
+      "online": null
+    },
+    "ACH_ASCENSION": {
+      "how": "No Capítulo 3-2, depois que a ponte é destruída, os Majini chegam pulando. Acerte a cabeça de um no ar com a escopeta Ithaca.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_WEAK_POINT": {
+      "how": "No Capítulo 4-1, jogue uma granada de luz no meio do bando de aranhas.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_HOTSHOT": {
+      "how": "Quando um inimigo for jogar molotov, dinamite ou granada, atire no que ele tem na mão.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_INSIGHT": {
+      "how": "Quando um inimigo atirar com a besta, dê um golpe de faca na hora em que a flecha chegar.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_EGG_COMPLETE": {
+      "how": "Junte os quatro tipos de ovo no inventário. O dourado é bem raro, então repita o Capítulo 3-1.",
+      "steps": [
+        "Branco e marrom: das galinhas do Capítulo 3-1",
+        "Dourado: raramente, das mesmas galinhas",
+        "Podre: raramente, dos Majini do Capítulo 5-1 em diante"
+      ],
+      "missable": null,
+      "online": null
+    },
+    "ACH_KILLER_SMELL": {
+      "how": "Guarde um ovo podre, que cai de Majini do Capítulo 5-1 em diante. Enfraqueça um Majini, por exemplo congelando com munição de nitrogênio, e acabe com ele jogando o ovo.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_COIN_COMPLETE": {
+      "how": "São 30 emblemas da BSAA. Siga um guia por capítulo.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_TREASURE_COMPLETE": {
+      "how": "Pegue todos os tesouros. Muitos têm lugar fixo, alguns caem de inimigos, e as pedras preciosas (pera, quadrada, oval, trilliant, brilhante e marquise) estão espalhadas por vários capítulos. O Heart of Africa você ganha no Capítulo 5-3, ao causar dano suficiente para o Wesker ir embora.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_WEAPON_COMPLETE": {
+      "how": "Algumas armas você acha nos capítulos, outras aparecem na loja depois de certos capítulos, e as últimas só abrem quando você melhora por completo uma arma base.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_UPGRADE_COMPLETE": {
+      "how": "Compre todas as melhorias de todas as armas. Faça junto com a conquista de ter todas, porque melhorar também libera armas novas.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_FIGURE_COMPLETE": {
+      "how": "Para abrir todas, termine o jogo uma vez, junte os 30 emblemas da BSAA e tire S em todos os capítulos. No Amador a nota sai mais fácil.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_COSTUME_COMPLETE": {
+      "how": "São seis trajes, três para cada um, comprados em Bonus Features.",
+      "steps": [
+        "Dois já vêm liberados",
+        "Um abre ao terminar o jogo",
+        "O terceiro do Chris abre com 26 emblemas da BSAA",
+        "O terceiro da Sheva abre com os 30 emblemas"
+      ],
+      "missable": null,
+      "online": null
+    },
+    "ACH_AMATEUR_PLAYER": {
+      "how": "Termine todos os capítulos no Amador. Aproveite a busca pela nota S.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_NORMAL_PLAYER": {
+      "how": "Termine todos os capítulos no Normal.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_PROFESSIONAL_PLAYER": {
+      "how": "Termine todos os capítulos no Veterano.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_AGENT_PLAYER": {
+      "how": "Termine todos os capítulos no Profissional, a dificuldade mais alta.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_LN_CLEAR": {
+      "how": "Termine Lost in Nightmares em qualquer dificuldade.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_SCORE_HANTER": {
+      "how": "Ache e destrua as 18 estrelas de pontuação de Lost in Nightmares.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_WESKERS_FURY": {
+      "how": "Na luta com o Wesker em Lost in Nightmares, não fique só fugindo: bata nele o quanto der até a conquista sair.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_LN_CLEAR_S": {
+      "how": "Termine Lost in Nightmares com nota S. A descrição não exige dificuldade.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_LN_CLEAR_PRO": {
+      "how": "Termine Lost in Nightmares no Profissional.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_DE_CLEAR": {
+      "how": "Termine Desperate Escape em qualquer dificuldade.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_HEAD_HUNTING": {
+      "how": "Mate 3 Agitator Majini na mesma partida de Desperate Escape.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_BATTLE_MASTER": {
+      "how": "Mate você mesmo 150 inimigos em uma só partida de Desperate Escape. As mortes do parceiro não contam, então chegue antes dele.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_DE_CLEAR_S": {
+      "how": "Termine Desperate Escape com nota S.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_DE_CLEAR_PRO": {
+      "how": "Termine Desperate Escape no Profissional.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_CHARACTER_COMPLETE": {
+      "how": "Libere todos os personagens que dá para escolher no Versus.",
+      "missable": null,
+      "online": null
+    },
+    "ACH_SLAYERS": {
+      "how": "Vença 30 partidas no modo Slayers.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_SURVIVORS": {
+      "how": "Vença 30 partidas no modo Survivors.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_TEAM_SLAYERS": {
+      "how": "Vença 30 partidas no modo Team Slayers, em equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_TEAM_SURVIVORS": {
+      "how": "Vença 30 partidas no modo Team Survivors, em equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_COMBO_MASTER": {
+      "how": "Em Slayers, faça um combo de 20 mortes seguidas, sem deixar a sequência cair.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_COMBO_MASTER_DUO": {
+      "how": "Em Team Slayers, some um combo de 40 mortes com a sua equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_SCORE_ATTACK": {
+      "how": "Faça 40.000 pontos ou mais em uma partida de Survivors.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_SCORE_ATTACK_DUO": {
+      "how": "Faça 80.000 pontos ou mais com a equipe em Team Survivors.",
+      "missable": null,
+      "online": true
+    },
+    "ACH_VAIR_KNUCKLE": {
+      "how": "Derrube 100 jogadores com golpes corpo a corpo no Versus.",
+      "missable": null,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.playstationlifestyle.net/2009/04/04/resident-evil-5-trophy-guide/amp/",
+      "title": "PlayStation LifeStyle: Trophy Guide, Resident Evil 5"
+    },
+    {
+      "url": "https://www.playstationlifestyle.net/?p=17136",
+      "title": "PlayStation LifeStyle: Resident Evil 5 (página do guia)"
+    }
+  ]
+}

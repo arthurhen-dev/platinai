@@ -1,0 +1,427 @@
+{
+  "appId": 641990,
+  "name": "The Escapists 2",
+  "updatedAt": "2026-12-23",
+  "summary": "São 58 conquistas: 40 do jogo base e 18 de três prisões vendidas como DLC. Muita coisa sai só vivendo a rotina da cadeia antes de fugir. O que mais pega são as que dependem de gente, como vencer 10 partidas Versus on-line, e os contadores de favores e nocautes.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Centre Perks 2.0: rotina e atributos",
+      "body": "Fique alguns dias nesta prisão antes de fugir. Siga a rotina, pegue favores, marque paredes e use o tempo livre na academia e na biblioteca. Faça os três dias sem suspeita logo no começo, antes de aprontar.",
+      "achievements": [
+        "AllModCons",
+        "ArtfulDodger",
+        "GoodIntentions",
+        "NakedLunch",
+        "MusicMaestro",
+        "TheOlympian",
+        "RippedOnTheInside",
+        "CriminalMastermind",
+        "Statistician",
+        "KeepItClean",
+        "SoapOnARope"
+      ],
+      "warnings": [
+        "Boas Intenções vale em uma única sessão: se a suspeita subir ou você sair, os três dias recomeçam."
+      ]
+    },
+    {
+      "title": "Confusão e fuga",
+      "body": "Terminada a parte de bom moço, é hora de brigar, provocar os cães e bater em guarda com bolo. Passe uns dias na solitária e depois fuja.",
+      "achievements": [
+        "DrLove",
+        "TheCakeIsALie",
+        "PourUsABrew",
+        "MansWorstFriend",
+        "AreYouLonesomeTonight",
+        "HolidayBlues"
+      ],
+      "warnings": [
+        "Brigar e perder leva o contrabando que estiver com você. Guarde o que importa antes."
+      ]
+    },
+    {
+      "title": "Trabalhos em quatro prisões",
+      "body": "Vá passando pela H.M.P. Offshore, Area 17 e U.S.S. Anomaly fazendo os trabalhos que faltam. Em cada uma, resolva a conquista própria do lugar e só então fuja.",
+      "achievements": [
+        "MansBestFriend",
+        "CallOfSnooty",
+        "DryingOut",
+        "ImTheDaddy",
+        "IWantToBelieve",
+        "TheNakedChef",
+        "OnePixellatedStep",
+        "CrookOfAllTrades"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Restante das prisões do jogo base",
+      "body": "Feche as clássicas que faltam e as três de transporte. Varie o método de fuga para chegar às 7 fugas especiais, e complete aqui os contadores.",
+      "achievements": [
+        "EscapingIsMyForte",
+        "ACampDeparture",
+        "ChilledOut",
+        "TheGreatEscape",
+        "IveGotACunningPlan",
+        "TheMobileEscapist",
+        "LetsCraft",
+        "TellMeWhatsYourFavour",
+        "BadIntentions",
+        "Bad Intentions2"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Com outras pessoas",
+      "body": "Chame um amigo para tudo de uma vez: a área de dois jogadores, o duelo de espadas e as partidas on-line. As 10 vitórias no Versus são o que mais demora.",
+      "achievements": [
+        "ToMeToYou",
+        "IAmYourFather",
+        "OpenPrison",
+        "RiotAct",
+        "OnlineEnforcer"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Prisões dos DLCs",
+      "body": "Cada DLC é uma prisão com fuga de um jogador, fuga de dois, duas missões e uma brincadeira. Faça as missões e a brincadeira antes de fugir.",
+      "achievements": [
+        "WhatItDoesInTheShadowsDLC02",
+        "BumpInTheNightDLC02",
+        "AintAfraidOfNoGhostDLC02",
+        "SingleEscapeDLC02",
+        "EscapeDLC02",
+        "MultiplayerEscapeDLC02",
+        "ClowningAroundDLC04",
+        "IllusionNotTrickDLC04",
+        "StageFrightDLC04",
+        "LongShotDLC04",
+        "NotEntertainedDLC04",
+        "WindUpMerchantDLC04",
+        "00005E",
+        "00005B",
+        "00005F",
+        "00005S",
+        "00005K",
+        "00005D"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "AllModCons": {
+      "how": "Personalize um personagem no menu principal e comece uma prisão com ele.",
+      "missable": null,
+      "online": null
+    },
+    "ArtfulDodger": {
+      "how": "Fabrique qualquer item uma vez.",
+      "missable": null,
+      "online": null
+    },
+    "GoodIntentions": {
+      "how": "Passe 3 dias seguidos do jogo com a suspeita em zero, sem fechar a partida. Siga a rotina no horário, não brigue e não mexa em mesas.",
+      "missable": null,
+      "online": null
+    },
+    "NakedLunch": {
+      "how": "Na hora do jantar, vá ao refeitório e tire o uniforme.",
+      "missable": null,
+      "online": null
+    },
+    "MusicMaestro": {
+      "how": "Na Centre Perks 2.0, toque os instrumentos do canto sudeste do primeiro andar por 1 hora do jogo. Dá mais ou menos um minuto real.",
+      "missable": null,
+      "online": null
+    },
+    "TheOlympian": {
+      "how": "Chegue a 100 de Condicionamento no elíptico, alternando os dois botões sem parar. Quando cansar, tome um banho e volte.",
+      "missable": null,
+      "online": null
+    },
+    "RippedOnTheInside": {
+      "how": "Chegue a 100 de Força no supino da academia, alternando os dois botões até a barra encher e repetindo. O chuveiro recupera a energia.",
+      "missable": null,
+      "online": null
+    },
+    "CriminalMastermind": {
+      "how": "Chegue a 100 de Intelecto na estante da biblioteca. Segure o botão para subir a barra e mantenha ela dentro da área que se move.",
+      "missable": null,
+      "online": null
+    },
+    "Statistician": {
+      "how": "Deixe Força, Intelecto e Condicionamento em 100. Use todo tempo livre para academia ou biblioteca.",
+      "missable": null,
+      "online": null
+    },
+    "KeepItClean": {
+      "how": "Marque 200 lugares com o X vermelho. Vá marcando tudo enquanto segue a rotina e nem vai perceber.",
+      "missable": null,
+      "online": null
+    },
+    "SoapOnARope": {
+      "how": "Some 3 dias no chuveiro. Na Centre Perks 2.0, fique lá da chamada da manhã até a da noite, durma na cela e repita.",
+      "missable": null,
+      "online": null
+    },
+    "DrLove": {
+      "how": "Perca uma briga para um guarda ou detento. O médico aparece e carrega você para a enfermaria.",
+      "missable": null,
+      "online": null
+    },
+    "TheCakeIsALie": {
+      "how": "Junte torrões de açúcar, leite e farinha, fabrique o bolo, equipe como arma e bata em um guarda.",
+      "missable": null,
+      "online": null
+    },
+    "PourUsABrew": {
+      "how": "Junte um saquinho de chá, uma xícara e torrões de açúcar. Fabrique o chá e entregue pelo menu de presente de um detento ou guarda.",
+      "missable": null,
+      "online": null
+    },
+    "MansWorstFriend": {
+      "how": "Pegue a chave de um guarda para disparar o alerta e corra. Os cachorros vão alcançar você.",
+      "missable": null,
+      "online": null
+    },
+    "AreYouLonesomeTonight": {
+      "how": "Some 3 dias na solitária. Não descasque batatas, porque isso encurta a pena. Quando sair, renda-se de novo para voltar.",
+      "missable": null,
+      "online": null
+    },
+    "HolidayBlues": {
+      "how": "Fuja da Centre Perks 2.0 por qualquer método. Antes de sair, aproveite: é a melhor prisão para as conquistas de rotina.",
+      "missable": null,
+      "online": null
+    },
+    "MansBestFriend": {
+      "how": "Agrade um cachorro até a opinião dele sobre você ficar alta. O trabalho no canil, na H.M.P. Offshore, é o jeito indicado.",
+      "missable": null,
+      "online": null
+    },
+    "CallOfSnooty": {
+      "how": "Na H.M.P. Offshore, fuja montado no golfinho Snooty. É uma das fugas especiais da prisão, então ajuda também em Eu Tenho um Plano Genial.",
+      "missable": null,
+      "online": null
+    },
+    "DryingOut": {
+      "how": "Fuja da H.M.P. Offshore por qualquer método. Se for do jeito do golfinho, já leva Call of Snooty junto.",
+      "missable": null,
+      "online": null
+    },
+    "ImTheDaddy": {
+      "how": "Nocauteie cada detento da mesma prisão pelo menos uma vez. Faça na Area 17, que só tem outros quatro.",
+      "missable": null,
+      "online": null
+    },
+    "IWantToBelieve": {
+      "how": "Fuja da Area 17 por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "TheNakedChef": {
+      "how": "Consiga o trabalho da cozinha na U.S.S. Anomaly ou na K.A.P.O.W. Camp, tire o uniforme e faça a cota, que é de 4 tortas.",
+      "missable": null,
+      "online": null
+    },
+    "OnePixellatedStep": {
+      "how": "Fuja da U.S.S. Anomaly por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "CrookOfAllTrades": {
+      "how": "Cumpra a cota de cada trabalho pelo menos uma vez. São doze e cada prisão oferece quatro, então quatro prisões bastam.",
+      "steps": [
+        "Centre Perks 2.0: sapataria, correio, lixo e pintura.",
+        "H.M.P. Offshore: marcenaria e canil.",
+        "Area 17: encanamento e ferraria.",
+        "U.S.S. Anomaly: fazenda, mineração, engenharia e cozinha.",
+        "Se a vaga já tiver dono, prenda ele na conversa durante o horário de trabalho. Ele perde a cota e a vaga abre."
+      ],
+      "missable": null,
+      "online": null
+    },
+    "EscapingIsMyForte": {
+      "how": "Fuja da Rattlesnake Springs por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "ACampDeparture": {
+      "how": "Fuja da K.A.P.O.W. Camp por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "ChilledOut": {
+      "how": "Fuja da Fort Tundra por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "TheGreatEscape": {
+      "how": "Fuja uma vez de cada prisão clássica. Qualquer método de fuga serve, então comece pelo mais simples de cada uma.",
+      "missable": null,
+      "online": null
+    },
+    "IveGotACunningPlan": {
+      "how": "Faça 7 fugas especiais diferentes nas prisões clássicas. Quando for repetir uma prisão, escolha sempre um método novo.",
+      "missable": null,
+      "online": null
+    },
+    "TheMobileEscapist": {
+      "how": "Fuja das 3 prisões de transporte que vêm no jogo base.",
+      "missable": null,
+      "online": null
+    },
+    "LetsCraft": {
+      "how": "Fabrique 50 itens diferentes ao longo do jogo. Chaves e cartões contam por cor, e armas de nível alto ajudam a completar.",
+      "missable": null,
+      "online": null
+    },
+    "TellMeWhatsYourFavour": {
+      "how": "Aceite favores dos detentos com exclamação verde; dá para ter até 6 ao mesmo tempo. Use os itens com fundo de cor especial, que são os do favor.",
+      "missable": null,
+      "online": null
+    },
+    "BadIntentions": {
+      "how": "Nocauteie 100 detentos no total. Use uma arma razoável, mas nada precioso: se você cair, perde o contrabando.",
+      "missable": null,
+      "online": null
+    },
+    "Bad Intentions2": {
+      "how": "Nocauteie 50 guardas no total. Vá com arma e roupa decentes, sem investir demais, porque perder a briga leva tudo embora.",
+      "missable": null,
+      "online": null
+    },
+    "ToMeToYou": {
+      "how": "Jogue com outra pessoa e entre em uma área que só abre no multijogador.",
+      "missable": null,
+      "online": null
+    },
+    "IAmYourFather": {
+      "how": "Na U.S.S. Anomaly, jogue com outra pessoa. Os dois equipam espadas de energia e lutam um contra o outro.",
+      "missable": null,
+      "online": null
+    },
+    "OpenPrison": {
+      "how": "Entre em uma partida Clássica on-line, criando a sala ou indo na de alguém.",
+      "missable": null,
+      "online": true
+    },
+    "RiotAct": {
+      "how": "Entre em uma partida Versus on-line. Não precisa vencer.",
+      "missable": null,
+      "online": true
+    },
+    "OnlineEnforcer": {
+      "how": "Vença 10 partidas no modo Versus on-line. Se não achar gente, combine com amigos.",
+      "missable": null,
+      "online": true
+    },
+    "WhatItDoesInTheShadowsDLC02": {
+      "how": "Na Wicked Ward, pegue e termine a missão What it does in the shadows….",
+      "missable": null,
+      "online": null
+    },
+    "BumpInTheNightDLC02": {
+      "how": "Na Wicked Ward, pegue e termine a missão Bump in the night.",
+      "missable": null,
+      "online": null
+    },
+    "AintAfraidOfNoGhostDLC02": {
+      "how": "Na Wicked Ward, siga o fantasma até ele atravessar uma parede na sua frente.",
+      "missable": null,
+      "online": null
+    },
+    "SingleEscapeDLC02": {
+      "how": "Na Wicked Ward, faça a fuga especial de um jogador. Ela termina em um caixão: entre no prédio com a chave equipada e interaja com ele.",
+      "missable": null,
+      "online": null
+    },
+    "EscapeDLC02": {
+      "how": "Fuja da Wicked Ward. Fazendo a fuga especial de um jogador, esta cai junto.",
+      "missable": null,
+      "online": null
+    },
+    "MultiplayerEscapeDLC02": {
+      "how": "Na Wicked Ward, com duas pessoas, leve 4 Wires, volte ao laboratório do professor e coloque os dois jogadores no ponto de fuga. Segundo o guia, dois controles na mesma tela bastam.",
+      "missable": null,
+      "online": false
+    },
+    "ClowningAroundDLC04": {
+      "how": "Na Big Top Breakout, pegue e termine a missão No Laughing Matter.",
+      "missable": null,
+      "online": null
+    },
+    "IllusionNotTrickDLC04": {
+      "how": "Na Big Top Breakout, pegue e termine a missão Smoke and Mirrors.",
+      "missable": null,
+      "online": null
+    },
+    "StageFrightDLC04": {
+      "how": "Na Big Top Breakout, falte ao horário do Show Time por 3 dias seguidos. Se for em um deles, a conta recomeça.",
+      "missable": null,
+      "online": null
+    },
+    "LongShotDLC04": {
+      "how": "Na Big Top Breakout, faça a fuga especial de um jogador.",
+      "missable": null,
+      "online": null
+    },
+    "NotEntertainedDLC04": {
+      "how": "Fuja da Big Top Breakout por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "WindUpMerchantDLC04": {
+      "how": "Na Big Top Breakout, faça a fuga especial do multijogador com outra pessoa.",
+      "missable": null,
+      "online": null
+    },
+    "00005E": {
+      "how": "Na Dungeons and Duct Tape, pegue e termine a missão It Belongs In A Museum.",
+      "missable": null,
+      "online": null
+    },
+    "00005B": {
+      "how": "Na Dungeons and Duct Tape, pegue e termine a missão Eternally Grateful.",
+      "missable": null,
+      "online": null
+    },
+    "00005F": {
+      "how": "Na Dungeons and Duct Tape, ache o trono real e use.",
+      "missable": null,
+      "online": null
+    },
+    "00005S": {
+      "how": "Na Dungeons and Duct Tape, faça a fuga especial de um jogador.",
+      "missable": null,
+      "online": null
+    },
+    "00005K": {
+      "how": "Fuja da Dungeons and Duct Tape por qualquer método.",
+      "missable": null,
+      "online": null
+    },
+    "00005D": {
+      "how": "Na Dungeons and Duct Tape, faça a fuga especial do multijogador com outra pessoa.",
+      "missable": null,
+      "online": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.trueachievements.com/game/The-Escapists-2/walkthrough/4",
+      "title": "TrueAchievements: The Escapists 2 Walkthrough, página 4"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/The-Escapists-2/walkthrough/6",
+      "title": "TrueAchievements: The Escapists 2 Walkthrough, página 6 (DLC)"
+    },
+    {
+      "url": "https://www.magicgameworld.com/?p=10087",
+      "title": "Magic Game World: The Escapists 2, Achievement Guide"
+    }
+  ]
+}

@@ -13,6 +13,7 @@ import { ClassifyDialog } from "./classify";
 import { GenerateGuide } from "./generate-guide";
 import { GuideView, SearchLinks } from "./guides";
 import { FocusToggle } from "./toggles";
+import { TranslateNow } from "./translate-now";
 
 /** Mesma tela no app e no overlay; no overlay ela fica em uma coluna estreita. */
 export async function AchievementDetail({ repo, appId, apiName, base, dense }: { repo: Repo; appId: number; apiName: string; base: string; dense?: boolean }) {
@@ -58,6 +59,8 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
         <div className="min-w-0">
           <h1 className={cn("display", dense ? "text-xl" : "text-2xl sm:text-3xl")}>{a.name}</h1>
           <p className="mt-1.5 max-w-[60ch] text-ink-2">{describe(a)}</p>
+          {a.original && a.original.name !== a.name && <p className="mt-1.5 text-sm text-ink-3">Na Steam: {a.original.name}</p>}
+          {a.untranslated && <TranslateNow appId={appId} />}
           <p className={cn("mt-2 text-sm font-medium", a.unlocked ? "text-done" : "text-blue-ink")}>
             {a.unlocked ? `Desbloqueada${a.unlockedAt ? ` em ${dateTime(a.unlockedAt)}` : ""}` : "Bloqueada"}
           </p>
@@ -83,7 +86,7 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
             </div>
           )}
           <h3 className="mb-3 mt-8 font-medium">Pesquisar esta conquista</h3>
-          <SearchLinks game={game.name} achievement={a.name} />
+          <SearchLinks game={game.name} achievement={a.original?.name ?? a.name} />
           {a.facts?.sourceUrl && (
             <p className="mt-4 text-sm text-ink-2">
               Classificação confirmada em{" "}

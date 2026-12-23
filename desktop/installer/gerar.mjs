@@ -49,9 +49,26 @@ if (server === "interno") {
   cpSync(path.join(site, ".next", "static"), path.join(to, ".next", "static"), { recursive: true });
   cpSync(path.join(site, "public"), path.join(to, "public"), { recursive: true });
   cpSync(path.join(site, "supabase", "migrations"), path.join(to, "supabase", "migrations"), { recursive: true });
+  // Tradutor de conquistas: motor Bergamot e modelo inglês-português do Firefox. As assinaturas são as que a Mozilla publica.
+  const translator = path.join(to, "tradutor");
+  mkdirSync(translator, { recursive: true });
+  cpSync(path.join(root, "tradutor", "worker.cjs"), path.join(translator, "worker.cjs"));
+  const [model, engine] = ["@langle/mt-en-pt", "@anylang/bergamot-wasm"].map((name) => path.join(root, "node_modules", name));
+  cpSync(path.join(engine, "build", "bergamot-translator-worker.cjs"), path.join(translator, "motor.cjs"));
+  cpSync(path.join(engine, "build", "bergamot-translator-worker.wasm"), path.join(translator, "motor.wasm"));
+  cpSync(path.join(model, "LICENSE"), path.join(translator, "LICENCA-MPL-2.0.txt"));
+  for (const [name, pieces, wanted] of [
+    ["modelo.bin", [1, 2, 3, 4].map((n) => `model.enpt.intgemm.alphas.bin.${n}`), "07892fd2544ee79dcb643615d8f2debb9793fae16842e87c328e27a3dd26a770"],
+    ["lexico.bin", ["lex.50.50.enpt.s2t.bin"], "ccb4c31c9e1899d77a200e71a86958e6ef6c8649627d0bbf3f873b57d9f236bd"],
+    ["vocabulario.spm", ["vocab.enpt.spm"], "d9f46182823d5bbc84201252b2dfcac28f63e561f0ec827ed858f241864c9def"],
+  ]) {
+    const bytes = Buffer.concat(pieces.map((p) => readFileSync(path.join(model, p))));
+    if (createHash("sha256").update(bytes).digest("hex") !== wanted) throw new Error(`${name} não é o arquivo da Mozilla`);
+    writeFileSync(path.join(translator, name), bytes);
+  }
   // Extensões do banco que o app não usa.
-  const engine = path.join(to, "node_modules", "@electric-sql", "pglite", "dist");
-  for (const f of readdirSync(engine)) if (f.endsWith(".tar.gz") || ["contrib", "live", "node-postgres"].includes(f)) rmSync(path.join(engine, f), { recursive: true });
+  const database = path.join(to, "node_modules", "@electric-sql", "pglite", "dist");
+  for (const f of readdirSync(database)) if (f.endsWith(".tar.gz") || ["contrib", "live", "node-postgres"].includes(f)) rmSync(path.join(database, f), { recursive: true });
   // O Next liga pacotes externos por atalhos de pasta. No instalador eles viram uma ponte de verdade:
   // um atalho apontaria para a máquina que gerou o programa.
   const links = readdirSync(path.join(to, ".next"), { recursive: true, withFileTypes: true }).filter((e) => e.isSymbolicLink());

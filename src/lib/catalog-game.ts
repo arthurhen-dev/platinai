@@ -4,6 +4,7 @@ import { enrich, type RawAchievement } from "./classify";
 import { getRarity, getSchema, getStore } from "./steam/api";
 import { roteiroFacts, withHow } from "./roteiros";
 import { adminClient } from "./supabase/server";
+import { inPortuguese } from "./traducao";
 import type { Achievement, Game } from "./types";
 
 const WEEK = 7 * 86_400_000;
@@ -33,7 +34,7 @@ export async function openCatalogGame(appId: number, mayFetch: () => Promise<boo
   }
   if (!row) return null;
   const { data } = await db.from("achievements").select("*").eq("app_id", appId).order("position").order("api_name").limit(1000);
-  const achievements = withHow((data ?? []).map((r) =>
+  const list = (data ?? []).map((r) =>
     enrich(
       {
         appId,
@@ -50,7 +51,8 @@ export async function openCatalogGame(appId: number, mayFetch: () => Promise<boo
       undefined,
       roteiroFacts(appId, r.api_name),
     ),
-  ));
+  );
+  const achievements = withHow(inPortuguese(appId, list, data ?? []));
   return {
     achievements,
     game: {

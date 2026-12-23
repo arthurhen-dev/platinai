@@ -1,0 +1,368 @@
+{
+  "appId": 304240,
+  "name": "Resident Evil HD Remaster",
+  "updatedAt": "2026-12-23",
+  "summary": "É preciso terminar o jogo várias vezes: com o Chris e com a Jill, salvando todo mundo e sem salvar ninguém, no Difícil, em menos de 3 horas, só na faca, sem salvar e nos modos Real Survival e Invisible Enemy. O que mais pega são os desafios da campanha inteira, então combine vários na mesma partida.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Campanha com a Jill: melhor final",
+      "body": "Jogue com a Jill, que tem oito espaços no inventário. Devolva a arma do Barry, mantenha ele vivo até o fim e tire o Chris da cela no laboratório. Aproveite para limpar cada sala até ela ficar verde no mapa.",
+      "achievements": [
+        "ACHIEVEMENT_17",
+        "ACHIEVEMENT_18",
+        "ACHIEVEMENT_19",
+        "ACHIEVEMENT_22",
+        "ACHIEVEMENT_23",
+        "ACHIEVEMENT_33",
+        "ACHIEVEMENT_12",
+        "ACHIEVEMENT_13",
+        "ACHIEVEMENT_14",
+        "ACHIEVEMENT_32",
+        "ACHIEVEMENT_20",
+        "ACHIEVEMENT_34",
+        "ACHIEVEMENT_35",
+        "ACHIEVEMENT_25",
+        "ACHIEVEMENT_15",
+        "ACHIEVEMENT_27",
+        "ACHIEVEMENT_16",
+        "ACHIEVEMENT_29",
+        "ACHIEVEMENT_43"
+      ],
+      "warnings": [
+        "Ser salvo pelo Barry só acontece se você pegar a escopeta sem usar a escopeta quebrada.",
+        "Para o melhor final, devolva a arma do Barry. Se ele morrer para a Lisa ou para o Tyrant, o final muda.",
+        "Não esqueça de soltar o Chris das celas do laboratório. Sem ele, o melhor final não vem."
+      ]
+    },
+    {
+      "title": "Campanha com o Chris: melhor final",
+      "body": "Agora com o Chris. Salve a Rebecca do Hunter, proteja ela do Tyrant na luta final e solte a Jill do laboratório.",
+      "achievements": [
+        "ACHIEVEMENT_21",
+        "ACHIEVEMENT_7",
+        "ACHIEVEMENT_8",
+        "ACHIEVEMENT_24",
+        "ACHIEVEMENT_9",
+        "ACHIEVEMENT_10",
+        "ACHIEVEMENT_26",
+        "ACHIEVEMENT_11",
+        "ACHIEVEMENT_28",
+        "ACHIEVEMENT_4"
+      ],
+      "warnings": [
+        "Quando a Rebecca gritar por socorro, vá na hora. Se o Hunter matar ela, você perde o melhor final.",
+        "A cena da Rebecca com o soro depende de sair envenenado da luta com a Yawn e de ter salvado o Richard."
+      ]
+    },
+    {
+      "title": "Corridas: 3 horas e finais solitários",
+      "body": "Já conhecendo o mapa, corra. Terminar em menos de 5 horas no Normal ou no Difícil dá a Samurai Edge, e em menos de 3 horas dá o lança-foguetes, as duas com munição infinita. Na mesma corrida, ignore todo mundo para tirar os finais sem salvar ninguém, uma vez com cada personagem.",
+      "achievements": [
+        "ACHIEVEMENT_37",
+        "ACHIEVEMENT_36",
+        "ACHIEVEMENT_31",
+        "ACHIEVEMENT_30"
+      ],
+      "warnings": [
+        "Para não salvar ninguém com a Jill, não devolva a arma do Barry e deixe o Chris preso. Com o Chris, deixe a Rebecca morrer para o Hunter e a Jill presa."
+      ]
+    },
+    {
+      "title": "Dificuldades, roupas e armas",
+      "body": "Suba a dificuldade até o Difícil. Terminar nela já conta para as mais baixas. As roupas e as armas de bônus vão saindo conforme você termina o jogo com cada um.",
+      "achievements": [
+        "ACHIEVEMENT_0",
+        "ACHIEVEMENT_1",
+        "ACHIEVEMENT_2",
+        "ACHIEVEMENT_3",
+        "ACHIEVEMENT_42",
+        "ACHIEVEMENT_41"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Faca e fogo",
+      "body": "Uma campanha só na faca e um truque com o isqueiro. São desafios à parte: escolha a dificuldade mais baixa e desvie do que não for obrigatório.",
+      "achievements": [
+        "ACHIEVEMENT_38",
+        "ACHIEVEMENT_40"
+      ],
+      "warnings": [
+        "Na campanha da faca, um tiro, uma arma de defesa, o isqueiro ou um pisão na cabeça de zumbi já estraga a conquista."
+      ]
+    },
+    {
+      "title": "Modos especiais",
+      "body": "Terminar no Normal abre o Real Survival, onde os baús não são ligados entre si. Terminar esse modo abre o Invisible Enemy, com inimigos invisíveis. A campanha sem salvar pode ser feita junto com ele ou separada, com o lança-foguetes infinito, que não vale no Invisible Enemy.",
+      "achievements": [
+        "ACHIEVEMENT_5",
+        "ACHIEVEMENT_6",
+        "ACHIEVEMENT_39"
+      ],
+      "warnings": [
+        "Um único save já perde a conquista de terminar sem salvar."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT_17": {
+      "how": "Morra uma vez. Costuma sair sem querer.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_18": {
+      "how": "Derrote qualquer zumbi.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_19": {
+      "how": "Queime o corpo de um zumbi.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_22": {
+      "how": "Com a Jill, pegue a escopeta e saia da sala sem colocar a escopeta quebrada no lugar. O Barry aparece e salva você.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_23": {
+      "how": "Pegue o soro e leve para o Richard.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_33": {
+      "how": "Sobreviva à primeira luta com a Yawn, a cobra gigante. Aqui não precisa matar.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_12": {
+      "how": "Com a Jill, derrote o Crimson Head Prototype 1.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_13": {
+      "how": "Com a Jill, pegue a Helmet Key, a chave com o desenho de um elmo.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_14": {
+      "how": "Com a Jill, derrote a Yawn. É a luta que vale matar a cobra, não só sobreviver.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_32": {
+      "how": "Derrote um Crimson Head.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_20": {
+      "how": "Derrote um Hunter.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_34": {
+      "how": "Derrote a Neptune mãe, o tubarão gigante.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_35": {
+      "how": "Derrote a Black Tiger, a aranha gigante.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_25": {
+      "how": "Com a Jill, devolva a arma do Barry na luta com a Lisa Trevor. Sem a arma ele morre ali.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_15": {
+      "how": "Com a Jill, entre no laboratório.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_27": {
+      "how": "Com a Jill, solte o Chris das celas do laboratório antes de fugir.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_16": {
+      "how": "Termine o jogo com a Jill, com qualquer final.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_29": {
+      "how": "É o melhor final da Jill.",
+      "steps": [
+        "Devolva a arma do Barry",
+        "Mantenha o Barry vivo até o fim, inclusive na luta com o Tyrant",
+        "Solte o Chris das celas do laboratório"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_43": {
+      "how": "Faça na campanha do final bom. Entre em todos os lugares, pegue tudo e só siga quando a sala ficar verde no mapa. Não esqueça a caixa de munição que só dá para abrir depois de soltar o parceiro.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_21": {
+      "how": "Salve o Richard com o soro. Depois, na luta com a Yawn, deixe ela morder o Chris para ele ficar envenenado. Ao sair da sala, a Rebecca aparece e busca o soro.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_7": {
+      "how": "Com o Chris, pegue o Stone & Metal Object, o objeto de pedra e metal.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_8": {
+      "how": "Com o Chris, derrote a Plant 42.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_24": {
+      "how": "Com o Chris, corra até a Rebecca quando ela gritar por socorro e mate o Hunter.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_9": {
+      "how": "Com o Chris, pegue o item \"Last Book Vol. 2\".",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_10": {
+      "how": "Com o Chris, derrote a Lisa Trevor.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_26": {
+      "how": "Com o Chris, solte a Jill das celas do laboratório antes de fugir.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_11": {
+      "how": "Termine o jogo com o Chris, com qualquer final.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_28": {
+      "how": "É o melhor final do Chris.",
+      "steps": [
+        "Salve a Rebecca do Hunter",
+        "Proteja a Rebecca do Tyrant na luta final",
+        "Solte a Jill das celas do laboratório"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_4": {
+      "how": "Termine uma vez com a Jill e uma com o Chris. No Normal ou acima e no mesmo save, você ainda libera o modo One Dangerous Zombie.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_37": {
+      "how": "Termine em menos de 5 horas. No Normal ou no Difícil isso libera a Samurai Edge com munição infinita.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_36": {
+      "how": "Termine em menos de 3 horas. No Normal ou no Difícil isso libera o lança-foguetes com munição infinita, que ajuda muito nas campanhas que faltam.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_31": {
+      "how": "É o pior final da Jill.",
+      "steps": [
+        "Não devolva a arma do Barry e deixe ele morrer para a Lisa",
+        "Não solte o Chris do laboratório"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_30": {
+      "how": "É o pior final do Chris.",
+      "steps": [
+        "Deixe a Rebecca morrer para o Hunter",
+        "Não solte a Jill do laboratório"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_0": {
+      "how": "Termine o jogo em qualquer dificuldade.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_1": {
+      "how": "Termine o jogo no Fácil ou acima.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_2": {
+      "how": "Termine o jogo no Normal ou acima.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_3": {
+      "how": "Termine o jogo no Difícil. O lança-foguetes com munição infinita da corrida de 3 horas é a melhor ajuda.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_42": {
+      "how": "As roupas saem ao terminar o jogo. Carregue o save do fim, vá à sala do espelho grande no segundo andar da mansão, abra a porta dos fundos com a chave especial e escolha a roupa no fim do armário.",
+      "steps": [
+        "Jill: termine 1 vez para a roupa de Sarah Connor e 2 vezes para a de Resident Evil 3",
+        "Chris: termine 1 vez para a de The Mexican e 2 vezes para a de Code Veronica",
+        "Rebecca: abra o armário com o Chris primeiro, depois ela pode trocar"
+      ],
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_41": {
+      "how": "Junte todas as armas do jogo. As de bônus vêm das corridas: Samurai Edge por menos de 5 horas e lança-foguetes por menos de 3 horas, no Normal ou no Difícil.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_38": {
+      "how": "Termine o jogo só com a faca. Também não pode usar isqueiro, itens de defesa nem pisar na cabeça dos zumbis. A Plant 42 cai com umas 12 facadas.",
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_40": {
+      "how": "Queime dois zumbis de uma vez com o isqueiro. Os dois precisam pegar fogo juntos, então um depois do outro não vale.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_5": {
+      "how": "Termine no Normal para abrir o modo Real Survival. Nele cada baú guarda só o que você deixou ali. Jogue com a Jill, pelos oito espaços, planeje as voltas e salve antes das áreas perigosas.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_6": {
+      "how": "Termine o Real Survival para abrir este modo, em que não dá para ver nenhum inimigo. O lança-foguetes infinito não vale aqui.",
+      "missable": null,
+      "online": null
+    },
+    "ACHIEVEMENT_39": {
+      "how": "Termine sem salvar nenhuma vez. Faça em uma campanha separada com o lança-foguetes infinito, ou junto com o Invisible Enemy se você já conhece bem o caminho.",
+      "missable": true,
+      "online": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cheatcc.com/?p=79713",
+      "title": "Cheat Code Central: Resident Evil HD Remaster Cheats & Unlockables"
+    },
+    {
+      "url": "https://www.videogamer.com/guides/resident-evil-hd-remaster-how-to-unlock-every-ending",
+      "title": "VideoGamer: Resident Evil HD Remaster, how to unlock every ending"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Resident-Evil/walkthrough/7",
+      "title": "TrueAchievements: Resident Evil Walkthrough, Invisible Enemy and Ink Is For Squids"
+    }
+  ]
+}

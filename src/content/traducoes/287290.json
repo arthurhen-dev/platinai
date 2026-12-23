@@ -1,0 +1,174 @@
+{
+  "ACH_ALL_EP1_CLEAR": [
+    "Três Mulheres e um Barry",
+    "Conclua o primeiro episódio."
+  ],
+  "ACH_SURVIVAL_ALL_EP1_CLEAR": [
+    "\"Fale Menos, Ande Mais\"",
+    "Conclua o primeiro episódio no modo de contagem regressiva."
+  ],
+  "ACH_INVISIBLE_ALL_EP1_CLEAR": [
+    "\"Nem de Longe Fácil\"",
+    "Conclua o primeiro episódio no modo invisível."
+  ],
+  "ACH_CHALLENGE_MEDAL_EP1_COMP": [
+    "Só os Mocinhos Ganham Medalha",
+    "Obtenha todas as medalhas no primeiro episódio."
+  ],
+  "ACH_CAMPAINF_PT_MEDIUM": [
+    "Caçador de Recompensas",
+    "Consiga um total de 50.000 PB."
+  ],
+  "ACH_FLAME_NOT_USED": [
+    "Quem Precisa de Fogo?",
+    "Fuja do centro de detenção no primeiro episódio da Claire sem usar o busto lança-chamas."
+  ],
+  "ACH_PROGRESSOR_KILL": [
+    "A Cura para os Aflitos",
+    "Derrote 100 aflitos na campanha principal."
+  ],
+  "ACH_HOMUNCULUS_KILL": [
+    "Ceifador de Aparições",
+    "Derrote 100 aparições na campanha principal."
+  ],
+  "ACH_KNIFE_WEAPON_KILL": [
+    "Passando a Faca",
+    "Derrote 100 inimigos com a faca na campanha principal."
+  ],
+  "ACH_BLOW_ATK_KILL": [
+    "Cai na Porrada!",
+    "Derrote 50 inimigos com ataques físicos na campanha principal."
+  ],
+  "ACH_GRAP_BLOW_KILL": [
+    "E Fica no CHÃO",
+    "Faça 50 ataques de sequência na campanha principal."
+  ],
+  "ACH_BACK_ATK_KILL": [
+    "Vindo das Sombras",
+    "Derrote 20 inimigos com ataques furtivos na campanha principal."
+  ],
+  "ACH_LIGHT_ATK": [
+    "Plantão da Lanterna",
+    "Use a luz da Moira para atordoar 50 inimigos na campanha principal."
+  ],
+  "ACH_BAR_WEAPON_KILL": [
+    "Com Pé de Cabra Eu Me Viro",
+    "Use o pé de cabra da Moira para derrotar 50 inimigos na campanha principal."
+  ],
+  "ACH_STONE_KILL": [
+    "Tijolada",
+    "Derrote 20 inimigos com um tijolo como Natalia na campanha principal."
+  ],
+  "ACH_KNIFE_CLEAR": [
+    "No Fio da Navalha",
+    "Conclua o primeiro episódio usando somente a faca."
+  ],
+  "ACH_SHOT_TWO_KILL": [
+    "Em Fila!",
+    "Derrote dois inimigos com um tiro na campanha principal."
+  ],
+  "ACH_HOMU_WEAPON_DEST": [
+    "Desarmado",
+    "Destrua 30 braços armados de aparições."
+  ],
+  "ACH_PROG_JUMPATK_STOP": [
+    "Céus Hostis",
+    "Derrube a tiros 30 aflitos no meio do pulo na campanha principal."
+  ],
+  "ACH_GRAP_COMBINATION": [
+    "Isso é que é Trabalho em Equipe!",
+    "Faça Moira atordoar um inimigo e Claire emendar um ataque físico na campanha principal."
+  ],
+  "ACH_ASSIST_HOLD_HELP": [
+    "Amigo de Verdade",
+    "Salve o seu parceiro capturado dez vezes na campanha principal."
+  ],
+  "ACH_BOTTLE_FIVE_KILL": [
+    "Mamão com Açúcar",
+    "Derrote cinco inimigos com uma garrafa explosiva ou uma garrafa incendiária na campanha principal."
+  ],
+  "ACH_SYS_RAID_MISSION_CLEAR": [
+    "Invasores do Mal",
+    "Conclua uma missão no modo de raide."
+  ],
+  "ACH_SYS_RAID_USE_JUDGMENT": [
+    "Soltando o Som",
+    "Avalie um item no modo de raide."
+  ],
+  "ACH_SYS_RAID_DUNGEON_CLEAR": [
+    "Vi e Venci",
+    "Conclua um desafio no modo de raide."
+  ],
+  "ACH_ALL_EP2_CLEAR": [
+    "Morrendo de Medo",
+    "Conclua o segundo episódio."
+  ],
+  "ACH_SURVIVAL_ALL_EP2_CLEAR": [
+    "\"Corra, Moira, Corra!\"",
+    "Conclua o segundo episódio no modo de contagem regressiva."
+  ],
+  "ACH_INVISIBLE_ALL_EP2_CLEAR": [
+    "\"Isso Vai Ser Divertido\"",
+    "Conclua o segundo episódio no modo invisível."
+  ],
+  "ACH_CHALLENGE_MEDAL_EP2_COMP": [
+    "Tem uma Medalha para Isso",
+    "Obtenha todas as medalhas no segundo episódio."
+  ],
+  "ACH_PEDRO_PAST_KILL": [
+    "Sinto Muito, Pedro...",
+    "Derrote o Pedro Mutante no segundo episódio da Claire."
+  ],
+  "ACH_GHOST_KILL": [
+    "\"Não Gosto de Garretéreas\", Garanti",
+    "Derrote 20 garretéreas na campanha principal."
+  ],
+  "ACH_ALL_EP3_CLEAR": [
+    "Medo Vencido",
+    "Conclua o terceiro episódio."
+  ],
+  "ACH_SURVIVAL_ALL_EP3_CLEAR": [
+    "Pé na Tábua",
+    "Conclua o terceiro episódio no modo de contagem regressiva."
+  ],
+  "ACH_INVISIBLE_ALL_EP3_CLEAR": [
+    "Eu Vejo Gente Morta-Viva",
+    "Conclua o terceiro episódio no modo invisível."
+  ],
+  "ACH_CHALLENGE_MEDAL_EP3_COMP": [
+    "Linda Medalha de Ouro",
+    "Obtenha todas as medalhas no terceiro episódio."
+  ],
+  "ACH_MOIRA_NEIL_KILLED": [
+    "Aqui Está Meu Pedido de Demissão",
+    "Moira derrota Neil no terceiro episódio da Claire."
+  ],
+  "ACH_FLOOD_GATE_ITEM_GET": [
+    "Uma Agitação no Tempo",
+    "Pegue o item que está além do portão nos esgotos no terceiro episódio de Barry."
+  ],
+  "ACH_ALL_EP4_CLEAR": [
+    "Verdadeiro ou Falso",
+    "Conclua o quarto episódio."
+  ],
+  "ACH_SURVIVAL_ALL_EP4_CLEAR": [
+    "\"Pânico Autorizado\"",
+    "Conclua o quarto episódio no modo de contagem regressiva."
+  ],
+  "ACH_INVISIBLE_ALL_EP4_CLEAR": [
+    "\"Tem Alguma Coisa Aqui\"",
+    "Conclua o quarto episódio no modo invisível."
+  ],
+  "ACH_CHALLENGE_MEDAL_EP4_COMP": [
+    "Não Saio Daqui sem a Minha Medalha",
+    "Obtenha todas as medalhas no quarto episódio."
+  ],
+  "ACH_PAST_GHOST_KILL": [
+    "O que os Olhos Não Veem Pode Matar",
+    "Derrote seis ou mais garretéreas no monumento no quarto episódio da Claire, na dificuldade Normal ou superior."
+  ],
+  "ACH_FLOOD_GATE_USED": [
+    "Rotas de um Futuro Passado",
+    "Conclua os dois caminhos pelo aterro de lixo no quarto episódio de Barry."
+  ]
+}

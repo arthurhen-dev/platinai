@@ -656,11 +656,22 @@ ipcMain.handle("settings:save", (e, value) => {
 
 // ───────────── Steam ─────────────
 
+/** O arquivo da Steam pode ter a conquista só em inglês. Se a tradução demorar, o aviso sai com o texto original. */
+async function inPortuguese(unlock) {
+  const query = new URLSearchParams({ jogo: unlock.appId, conquista: unlock.apiName });
+  const found = await session
+    .fromPartition(PARTITION)
+    .fetch(`${config.serverUrl}/api/traducao?${query}`, { signal: AbortSignal.timeout(2500) })
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null);
+  return found?.name ? (cleanUnlock({ ...unlock, name: found.name, detail: found.description ?? unlock.detail }) ?? unlock) : unlock;
+}
+
 const watcher = new UnlockWatcher({
   onUnlock(u) {
     const unlock = cleanUnlock({ ...u, detail: u.description });
     if (!unlock) return;
-    toasts.add(unlock);
+    void inPortuguese(unlock).then((known) => toasts.add(known));
     // A página pede ao servidor para conferir na Steam, o que atualiza o progresso e avisa o celular.
     if (fromServer(overlay.webContents.getURL())) overlay.webContents.send("overlay:unlock", { appId: unlock.appId, apiName: unlock.apiName });
   },

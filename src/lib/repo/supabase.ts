@@ -2,6 +2,7 @@ import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { enrich, type Mark, type RawAchievement } from "../classify";
 import { roteiroFacts, roteiroGuide, roteiroMissable, roteiroStep, withHow } from "../roteiros";
+import { inPortuguese, nameOf } from "../traducao";
 import type { AchStatus, Category, Facts, Game, GoalMark, Guide, PlatinumGuide, Preferences, Profile } from "../types";
 import type { Repo } from "./index";
 
@@ -179,7 +180,8 @@ export class SupabaseRepo implements Repo {
       marks.map((m) => [m.api_name, { isGoal: m.is_goal, category: m.category, missable: m.missable }]),
     );
     const factBy = new Map(facts.map((f) => [f.api_name as string, toFacts(f)]));
-    return withHow(raw.map((r) => enrich(toRaw(r), unlockBy.get(r.api_name), markBy.get(r.api_name), factBy.get(r.api_name) ?? roteiroFacts(appId, r.api_name))));
+    const list = raw.map((r) => enrich(toRaw(r), unlockBy.get(r.api_name), markBy.get(r.api_name), factBy.get(r.api_name) ?? roteiroFacts(appId, r.api_name)));
+    return withHow(inPortuguese(appId, list, raw as { api_name: string; description: string | null }[]));
   }
 
   async setMark(appId: number, apiName: string, patch: { isGoal?: boolean; category?: Category | null; missable?: boolean | null }) {
@@ -242,7 +244,7 @@ export class SupabaseRepo implements Repo {
         {
           appId: r.app_id,
           apiName: r.api_name,
-          name: a.display_name,
+          name: nameOf(r.app_id, r.api_name, a.display_name),
           iconUrl: a.icon_url,
           percent: numeric(a.global_percent),
           gameName: a.games.name,
@@ -295,7 +297,7 @@ export class SupabaseRepo implements Repo {
     return rows.map((r) => ({
       appId: r.app_id,
       apiName: r.api_name,
-      name: r.display_name,
+      name: nameOf(r.app_id, r.api_name, r.display_name),
       iconUrl: r.icon_url,
       percent: numeric(r.global_percent),
       gameName: r.game_name,

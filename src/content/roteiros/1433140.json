@@ -1,0 +1,385 @@
+{
+  "appId": 1433140,
+  "name": "The Texas Chain Saw Massacre",
+  "updatedAt": "2026-12-23",
+  "summary": "Jogo de partidas online, com vítimas de um lado e a família do outro. Não é difícil, mas é longo: de 90 a 120 horas. O que mais pega são as contagens grandes, como 100 fugas e 100 execuções, e subir todos os personagens. Nada dá para perder.",
+  "playthroughs": null,
+  "estHours": 120,
+  "stages": [
+    {
+      "title": "Primeiras partidas",
+      "body": "Jogue dos dois lados para aprender os mapas e as regras. Gaste os pontos que for ganhando e deixe as conquistas simples virem.",
+      "achievements": [
+        "BBQ_TOTALMATCHES",
+        "BBQ_UNLOCKTREE_SPEND",
+        "BBQ_UNLOCKABLE",
+        "BBQ_WELLJUMP",
+        "BBQ_TEAMHEALTOTAL",
+        "BBQ_CLOSEENCOUNTERWINVICTIM",
+        "BBQ_CLOSEENCOUNTERWINFAMILY",
+        "BBQ_SNEAKATTACKTOTAL",
+        "BBQ_ALLHIDING"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Vítimas: habilidades de cada uma",
+      "body": "Alterne entre as vítimas. Cada uma tem uma conquista ligada à própria habilidade, e alternar já ajuda no nível 5 de todas.",
+      "achievements": [
+        "BBQ_ANA_01",
+        "BBQ_CONNIE_01",
+        "BBQ_JULIE_01",
+        "BBQ_LELAND_01",
+        "BBQ_SONNY_01"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Vítimas: fugas",
+      "body": "São 100 fugas no total, por qualquer saída e em qualquer mapa. Use uma saída diferente por partida para completar as listas dos mapas enquanto soma.",
+      "achievements": [
+        "BBQ_ESCAPETOTAL",
+        "BBQ_HOUSEROUTE",
+        "BBQ_ALLESCAPES_HOUSE",
+        "BBQ_ALLESCAPES_GAS",
+        "BBQ_ALLESCAPES_SLAUGHTER",
+        "BBQ_TEAMEXIT",
+        "BBQ_LASTVICTIM",
+        "BBQ_SILENT",
+        "BBQ_GRANDPANODETECT",
+        "BBQ_SNEAKATTACKALLFAMILY",
+        "BBQ_PERFECTWIN_VICTIM"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Família: habilidades de cada um",
+      "body": "Passe por todos os membros da família. As contagens deles saem jogando normalmente.",
+      "achievements": [
+        "BBQ_COOK_01",
+        "BBQ_COOK_02",
+        "BBQ_HITCHHIKER_01",
+        "BBQ_HITCHHIKER_02",
+        "BBQ_JOHNNY_01",
+        "BBQ_JOHNNY_02",
+        "BBQ_SISSY_01",
+        "BBQ_SISSY_02",
+        "BBQ_CHAINSAWDESTROY"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Família: execuções",
+      "body": "Execute 100 vítimas no total. No caminho, use cada execução pedida, mate vítimas perto da saída e alimente o Vovô sempre que der.",
+      "achievements": [
+        "BBQ_FIRSTEXECUTION",
+        "BBQ_MATCHFIRSTKILL",
+        "BBQ_TOTALKILLS",
+        "BBQ_FEEDGRANDPA",
+        "BBQ_SEARCHINGSUCCESS",
+        "BBQ_CLOSETOEXIT",
+        "BBQ_LF_GALLOWS",
+        "BBQ_USEALLEXECUTIONS",
+        "BBQ_QUICKKILL",
+        "BBQ_TEAMKILL",
+        "BBQ_BONDMAX",
+        "BBQ_PERFECTWIN_FAMILY"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Níveis no máximo",
+      "body": "É a parte longa. Escolha sempre um personagem que ainda não chegou ao nível 5 e deixe a conta subir.",
+      "achievements": [
+        "BBQ_SINGLECHARACTERLEVEL",
+        "BBQ_CHARACTERRESPEC",
+        "BBQ_FULLPERKS",
+        "BBQ_PLAYERLEVEL",
+        "BBQ_ALLCHARACTERLEVELS"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "BBQ_TOTALMATCHES": {
+      "how": "Jogue 74 partidas públicas, como vítima ou como família. Partida privada não conta.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_UNLOCKTREE_SPEND": {
+      "how": "Gaste os seus primeiros pontos na árvore de habilidades de um personagem.",
+      "missable": false,
+      "online": null
+    },
+    "BBQ_UNLOCKABLE": {
+      "how": "Libere o primeiro item desbloqueável, de qualquer tipo.",
+      "missable": false,
+      "online": null
+    },
+    "BBQ_WELLJUMP": {
+      "how": "Como vítima, pule em poços até somar 10.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_TEAMHEALTOTAL": {
+      "how": "Como vítima, cure outras vítimas machucadas. São 4 no total, em quantas partidas precisar.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_CLOSEENCOUNTERWINVICTIM": {
+      "how": "Quando um membro da família agarrar você, vença a disputa (Close Encounter). São 4 no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_CLOSEENCOUNTERWINFAMILY": {
+      "how": "Jogando com a família, vença 4 disputas (Close Encounter) contra vítimas.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SNEAKATTACKTOTAL": {
+      "how": "Como vítima, chegue por trás de alguém da família sem ser visto e ataque. São 3 no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ALLHIDING": {
+      "how": "Entre uma vez em cada tipo de esconderijo: freezer, armário de metal, guarda-roupa, baú e porta-malas. A descrição não pede que seja na mesma partida.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ANA_01": {
+      "how": "Com a Ana, espere ficar envenenada e use a habilidade Pain is Nothing para tirar o veneno. São 4 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_CONNIE_01": {
+      "how": "Com a Connie, use a habilidade dela nas portas trancadas para abrir na hora. São 10 no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_JULIE_01": {
+      "how": "Com a Julie, suba Ultimate Escape até o nível 3 e só depois use 5 vezes. Usos em nível mais baixo não contam.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_LELAND_01": {
+      "how": "Com o Leland, use a ombrada para atordoar membros da família. São 10.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SONNY_01": {
+      "how": "Com o Sonny, use a habilidade de rastrear nos três membros da família na mesma partida.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ESCAPETOTAL": {
+      "how": "Fuja 100 vezes. Qualquer combinação de saída e mapa vale.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_HOUSEROUTE": {
+      "how": "No mapa Family House, pule pela janela da frente da casa e corra até sair pela entrada de carros.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ALLESCAPES_HOUSE": {
+      "how": "No mapa Family House, fuja pelo menos uma vez por cada saída.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ALLESCAPES_GAS": {
+      "how": "No mapa Gas Station, fuja pelo menos uma vez por cada saída.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ALLESCAPES_SLAUGHTER": {
+      "how": "No mapa Slaughterhouse, fuja pelo menos uma vez por cada saída.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_TEAMEXIT": {
+      "how": "Faça você mesmo as três coisas na mesma partida: gerador, caixa de fusíveis e válvula de pressão. Combine com o time para ninguém fazer antes.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_LASTVICTIM": {
+      "how": "Quando só sobrar você, aguente 3 minutos vivo e depois fuja. Tudo na mesma partida.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SILENT": {
+      "how": "Não faça nenhum barulho, do começo até a fuga. Desvie das galinhas, que entregam a sua posição.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_GRANDPANODETECT": {
+      "how": "Passe a partida inteira, do começo à fuga, sem o Vovô detectar você nenhuma vez. No lançamento houve relato de que ela falhava, então tente de novo se não sair.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SNEAKATTACKALLFAMILY": {
+      "how": "Na mesma partida, acerte um ataque furtivo em cada um dos três da família. Combinar com amigos ajuda muito.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_PERFECTWIN_VICTIM": {
+      "how": "As quatro vítimas precisam fugir na mesma partida, uma vez em cada um dos três mapas. Jogue com o grupo fechado e com voz.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_COOK_01": {
+      "how": "Com o Cook, ponha cadeado extra nas portas do mapa. São 10 no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_COOK_02": {
+      "how": "Com o Cook, use a audição para localizar vítimas. São 10 no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_HITCHHIKER_01": {
+      "how": "Com o Hitchhiker, arme armadilhas nos lugares por onde as vítimas passam. São 5 capturas no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_HITCHHIKER_02": {
+      "how": "Com o Hitchhiker, passe por uma fresta (gap), uma passagem baixa (crawl space) e uma escada na mesma partida.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_JOHNNY_01": {
+      "how": "Com o Johnny, use a habilidade de rastrear e analise as pegadas que aparecem no chão. São 5.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_JOHNNY_02": {
+      "how": "Com o Johnny, arrombe portas que as vítimas fecharam com o trinco. São 10.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SISSY_01": {
+      "how": "Com a Sissy, envenene os itens que as vítimas pegam: ferramenta de destrancar, restos de osso e frasco de vida. São 15.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SISSY_02": {
+      "how": "Com a Sissy, espere duas vítimas juntas e sopre o pó nas duas de uma vez.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_CHAINSAWDESTROY": {
+      "how": "Com o Leatherface, use a motosserra em barricadas, passagens baixas e portas. São 10 objetos.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_FIRSTEXECUTION": {
+      "how": "Jogando com a família, execute uma vítima.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_MATCHFIRSTKILL": {
+      "how": "Seja você a fazer a primeira execução da partida.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_TOTALKILLS": {
+      "how": "Some 100 execuções com qualquer membro da família.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_FEEDGRANDPA": {
+      "how": "Alimente o Vovô 10 vezes, somando as partidas com a família.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SEARCHINGSUCCESS": {
+      "how": "Reviste os esconderijos por perto quando perder uma vítima de vista. São 20 no total.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_CLOSETOEXIT": {
+      "how": "Espere perto de uma saída que as vítimas já abriram e mate quem tentar passar.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_LF_GALLOWS": {
+      "how": "Com o Leatherface, leve vítimas até a forca (gallows) e execute ali. São 10.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_USEALLEXECUTIONS": {
+      "how": "É uma execução para cada personagem, na ordem da descrição. Mate uma vítima com cada uma.",
+      "steps": [
+        "Leatherface: Gutted Like A Deer",
+        "Cook: Clobbered",
+        "Hitchhiker: Sliced Meat",
+        "Johnny: Sticky End",
+        "Sissy: Killing Tease"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "BBQ_QUICKKILL": {
+      "how": "Vá direto atrás de uma vítima assim que a partida começar e mate antes de dar 30 segundos.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_TEAMKILL": {
+      "how": "Você mesmo precisa executar as quatro vítimas da partida. Combine com o time para deixar as mortes com você.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_BONDMAX": {
+      "how": "Suba o laço da família (family bond) ao máximo e não deixe cair até o fim. Combine com os outros dois.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_PERFECTWIN_FAMILY": {
+      "how": "Nenhuma vítima pode escapar: matem as quatro na mesma partida, uma vez em cada um dos três mapas.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_SINGLECHARACTERLEVEL": {
+      "how": "Leve um personagem ao nível 5.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_CHARACTERRESPEC": {
+      "how": "Com um personagem no nível máximo, redefina a árvore de habilidades dele.",
+      "missable": false,
+      "online": null
+    },
+    "BBQ_FULLPERKS": {
+      "how": "Leve a habilidade de um personagem ao máximo, equipe três vantagens (perks) de nível 3 e entre em uma partida com ele.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_PLAYERLEVEL": {
+      "how": "Chegue ao nível de jogador 50. Vem com o tempo, somando partidas dos dois lados.",
+      "missable": false,
+      "online": true
+    },
+    "BBQ_ALLCHARACTERLEVELS": {
+      "how": "Leve todos os personagens ao nível 5, das vítimas e da família. Reveze desde o começo para não cansar.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://knoef.info/trophy-guides/ps5/the-texas-chainsaw-massacre-trophy-guide/",
+      "title": "Knoef: The Texas Chainsaw Massacre Trophy Guide"
+    },
+    {
+      "url": "https://www.pcgamesn.com/the-texas-chainsaw-massacre/tips-beginner",
+      "title": "PCGamesN: dicas para começar em The Texas Chain Saw Massacre"
+    },
+    {
+      "url": "https://n4g.com/articles/texas-chain-saw-massacre-trophies-full-list",
+      "title": "N4G: Texas Chain Saw Massacre Trophies, lista completa"
+    },
+    {
+      "url": "https://www.trueachievements.com/a363003/tread-softly-achievement",
+      "title": "TrueAchievements: Tread Softly"
+    }
+  ]
+}

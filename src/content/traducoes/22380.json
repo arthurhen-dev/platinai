@@ -1,0 +1,302 @@
+{
+  "A01": [
+    "Novato",
+    "Alcance o nível 10."
+  ],
+  "A02": [
+    "Em Ascensão",
+    "Alcance o nível 20."
+  ],
+  "A03": [
+    "O Chefe",
+    "Alcance o nível 30."
+  ],
+  "A04": [
+    "Meu Velho Amigo",
+    "Recrute um companheiro."
+  ],
+  "A05": [
+    "A Turma Toda Reunida",
+    "Recrute todos os companheiros."
+  ],
+  "A06": [
+    "Mãos Habilidosas",
+    "Crie 20 itens."
+  ],
+  "A07": [
+    "Mestre dos Mods",
+    "Instale 20 modificações em armas."
+  ],
+  "A08": [
+    "Andarilho do Mojave",
+    "Descubra 50 locais."
+  ],
+  "A09": [
+    "Mestre do Mojave",
+    "Descubra 125 locais."
+  ],
+  "A10": [
+    "Volta ao Globo",
+    "Descubra todos os globos de neve."
+  ],
+  "A11": [
+    "Você Manda em Bartertown",
+    "Venda 10.000 tampinhas em mercadorias."
+  ],
+  "A12": [
+    "Mestre dos Raios",
+    "Cause 10.000 de dano com Energy Weapons."
+  ],
+  "A13": [
+    "Amar a Bomba",
+    "Cause 10.000 de dano com Explosives."
+  ],
+  "A14": [
+    "Distribuidor de Chumbo",
+    "Cause 10.000 de dano com Guns."
+  ],
+  "A15": [
+    "Mestre das Fechaduras",
+    "Arrombe 25 fechaduras."
+  ],
+  "A16": [
+    "Estimplesmente Incrível",
+    "Recupere 10.000 pontos de vida com Stimpaks."
+  ],
+  "A17": [
+    "Samurai de New Vegas",
+    "Cause 10.000 de dano com Melee Weapons."
+  ],
+  "A18": [
+    "Rei da Gambiarra",
+    "Conserte 30 itens."
+  ],
+  "A19": [
+    "Hackeando o Mojave",
+    "Hackeie 25 terminais."
+  ],
+  "A20": [
+    "Mão Leve",
+    "Bata 50 carteiras."
+  ],
+  "A21": [
+    "Orador Excepcional",
+    "Passe em 50 desafios de Speech."
+  ],
+  "A22": [
+    "Sobrevivente do Deserto",
+    "Recupere 10.000 pontos de vida com comida."
+  ],
+  "A23": [
+    "Brigão à Moda Antiga",
+    "Cause 10.000 de dano com armas Unarmed."
+  ],
+  "A24": [
+    "A Hora de Largar as Cartas",
+    "Vença 3 partidas de Caravan."
+  ],
+  "A25": [
+    "Bandido de Um Braço Só",
+    "Jogue 10 rodadas de caça-níqueis."
+  ],
+  "A26": [
+    "Rodinha da Sorte",
+    "Jogue 10 rodadas de roleta."
+  ],
+  "A27": [
+    "Dobrando a Aposta",
+    "Jogue 10 mãos de blackjack."
+  ],
+  "A28": [
+    "Mestre do Caravan",
+    "Vença 30 partidas de Caravan."
+  ],
+  "A29": [
+    "O Mensageiro que Quebrou a Banca",
+    "Seja banido de todos os cassinos da Strip."
+  ],
+  "A30": [
+    "Hardcore",
+    "Jogue do começo ao fim no modo Hardcore."
+  ],
+  "A31": [
+    "Que Pancada na Cabeça",
+    "Conclua a missão Que Pancada na Cabeça."
+  ],
+  "A32": [
+    "Eles Foram por Ali",
+    "Conclua a missão They Went That-a-Way."
+  ],
+  "A33": [
+    "Ring-a-Ding-Ding",
+    "Conclua a missão Ring-a-Ding-Ding."
+  ],
+  "A34": [
+    "A Casa Sempre Vence",
+    "Conclua a missão The House Always Wins."
+  ],
+  "A35": [
+    "Pela República",
+    "Conclua a missão Pela República."
+  ],
+  "A36": [
+    "A César o que É de César",
+    "Conclua a missão Render Unto Caesar."
+  ],
+  "A37": [
+    "Curinga",
+    "Conclua a missão Wild Card."
+  ],
+  "A38": [
+    "Tudo ou Nada",
+    "Conclua a missão All or Nothing."
+  ],
+  "A39": [
+    "Veni, Vidi, Vici",
+    "Conclua a missão Veni, Vidi, Vici."
+  ],
+  "A40": [
+    "Eureka!",
+    "Conclua a missão Eureka!"
+  ],
+  "A41": [
+    "Nem Deuses, Nem Mestres",
+    "Conclua a missão No Gods, No Masters."
+  ],
+  "A42": [
+    "Vem Voar Comigo",
+    "Conclua a missão Come Fly With Me."
+  ],
+  "A43": [
+    "Banco de Talentos",
+    "Conclua a missão Talent Pool."
+  ],
+  "A44": [
+    "Devolver ao Remetente",
+    "Conclua a missão Return to Sender."
+  ],
+  "A45": [
+    "Assassino do Arizona",
+    "Conclua a missão Arizona Killer."
+  ],
+  "A46": [
+    "Na Hora Você Vai Saber",
+    "Conclua a missão You'll Know It When It Happens."
+  ],
+  "A47": [
+    "Saudades de um Pracinha",
+    "Conclua a missão G.I. Blues."
+  ],
+  "A48": [
+    "Aquele Velho Sol Sortudo",
+    "Conclua a missão That Lucky Old Sun."
+  ],
+  "A49": [
+    "Volare!",
+    "Conclua a missão Volare!"
+  ],
+  "A50": [
+    "A Lenda da Estrela",
+    "Conclua a missão A Lenda da Estrela."
+  ],
+  "A51": [
+    "Monte a Sua Equipe",
+    "Recrute Dean Domino, Christine e Dog."
+  ],
+  "A52": [
+    "Hora de Sacar",
+    "Confronte o Padre Elijah no cofre do Sierra Madre."
+  ],
+  "A53": [
+    "Curtindo o Baile",
+    "Conclua o evento de gala do Sierra Madre."
+  ],
+  "A54": [
+    "Trancado no Cofre",
+    "Prenda o Padre Elijah no cofre do Sierra Madre."
+  ],
+  "A55": [
+    "Colecionador de Lembranças da Sierra",
+    "Junte 500 fichas do Sierra Madre."
+  ],
+  "A56": [
+    "Que Minha Mão Se Esqueça da Sua Destreza",
+    "Evacue Zion."
+  ],
+  "A57": [
+    "Em Terra Estranha",
+    "Explore o vale de Zion em busca de sinais dos White Legs."
+  ],
+  "A58": [
+    "Ó Filha da Babilônia",
+    "Esmague os White Legs."
+  ],
+  "A59": [
+    "Quando Nos Lembramos de Zion",
+    "Chegue a Zion."
+  ],
+  "A60": [
+    "Restaura a Nossa Sorte",
+    "Reabasteça Daniel e os Sorrows."
+  ],
+  "A61": [
+    "Parada Cardíaca!",
+    "Procure nos seus sentimentos... pelo seu coração."
+  ],
+  "A62": [
+    "Fazendo Amigos",
+    "Reative todos os assistentes robóticos do Sink."
+  ],
+  "A63": [
+    "Faça a Sua Cabeça",
+    "Faça a sua cabeça... quanto ao seu cérebro."
+  ],
+  "A64": [
+    "Mais Esperto que Eles",
+    "Conclua Old World Blues."
+  ],
+  "A65": [
+    "Um Frio na Espinha",
+    "Recupere a frequência X-8 do dessensibilizador de pulso das vértebras!"
+  ],
+  "A66": [
+    "Bem ED-Educado",
+    "Encontre todas as melhorias do ED-E no Divide."
+  ],
+  "A67": [
+    "Condenados a Repetir",
+    "Decida o destino de todos os habitantes do Divide."
+  ],
+  "A68": [
+    "Herói da Terra Natal",
+    "Conclua Lonesome Road."
+  ],
+  "A69": [
+    "O Clarão dos Foguetes",
+    "Melhore ao máximo a arma característica do Divide."
+  ],
+  "A70": [
+    "Caçador de Ogivas",
+    "Detone todas as ogivas do Divide."
+  ],
+  "A71": [
+    "Curiosidades e Relíquias",
+    "Cause 10.000 de dano com armas únicas do deserto do Mojave."
+  ],
+  "A72": [
+    "Mestre do Arsenal",
+    "Cause 10.000 de dano com armas do Gun Runners' Arsenal (GRA)."
+  ],
+  "A73": [
+    "À Altura do Desafio",
+    "Conclua três desafios de uma estrela (*) do Gun Runners' Arsenal (GRA)."
+  ],
+  "A74": [
+    "Veterano de Combate",
+    "Conclua três desafios de duas estrelas (**) do Gun Runners' Arsenal (GRA)."
+  ],
+  "A75": [
+    "Só para Profissionais",
+    "Conclua três desafios de três estrelas (***) do Gun Runners' Arsenal (GRA)."
+  ]
+}

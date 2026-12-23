@@ -1,0 +1,19 @@
+{
+  "ACH_FIRST_TAKE": ["Primeira Tomada", "Termine sua primeira dublagem e assista à estreia dela."],
+  "ACH_SEASON_ONE": ["Primeira Temporada", "Termine 10 dublagens."],
+  "ACH_SYNDICATION": ["Em Todos os Canais", "Termine 50 dublagens."],
+  "ACH_CHANNEL_SURFER": ["Zapeando", "Duble clipes de 3 criadores diferentes da Oficina."],
+  "ACH_SOLID_TAKE": ["Boa Tomada", "Faça 70% ou mais em uma dublagem."],
+  "ACH_MASTER_DUBBER": ["Mestre da Dublagem", "Faça 85% ou mais em uma dublagem."],
+  "ACH_ONE_TAKE_WONDER": ["De Primeira", "Faça 80% ou mais sem regravar nenhuma vez."],
+  "ACH_OPENING_NIGHT": ["Noite de Estreia", "Assista à sua primeira estreia em grupo."],
+  "ACH_SHOWRUNNER": ["Produtor da Série", "Comande 10 programas até o fim."],
+  "ACH_MARATHON_NIGHT": ["Noite de Maratona", "Termine um programa de 5 episódios com um único grupo."],
+  "ACH_HEAD_TO_HEAD": ["Frente a Frente", "Jogue seu primeiro duelo."],
+  "ACH_PEOPLES_CHOICE": ["Escolha do Público", "Vença uma votação de duelo."],
+  "ACH_DIRECTORS_CHAIR": ["Cadeira de Diretor", "Monte seu primeiro clipe na Sala de Edição."],
+  "ACH_PRIME_TIME": ["Horário Nobre", "Publique um clipe na Oficina."],
+  "ACH_STUDIO_REGULAR": ["Figurinha Carimbada do Estúdio", "Publique 5 clipes na Oficina."],
+  "ACH_RERUN_JUNKIE": ["Viciado em Reprises", "Junte 20 cortes na prateleira de Reprises."],
+  "ACH_SHARE_THE_STAGE": ["Divida o Palco", "Revele um corte exportado com DOWNLOAD & SHARE."]
+}

@@ -1,0 +1,154 @@
+{
+  "appId": 254700,
+  "name": "Resident Evil 4 (2005)",
+  "updatedAt": "2026-12-23",
+  "summary": "São duas campanhas e o modo Separate Ways: uma no Normal pegando as conquistas perdíveis, a história da Ada para liberar roupas e a última no Profissional. O que mais pega é o que passa rápido na primeira campanha: o lago, o Verdugo e as tampinhas de garrafa.",
+  "playthroughs": 2,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Campanha 1 no Normal: vila e lago",
+      "body": "Jogue a primeira campanha no Normal, sem pressa. Toque o sino, encare o El Gigante e, perto do fim do capítulo 1-3, faça a conquista do lago antes de começar a luta de verdade. Salve logo antes, porque ela termina em game over.",
+      "achievements": [
+        "ACHIEVEMENT_1",
+        "ACHIEVEMENT_2",
+        "ACHIEVEMENT_3",
+        "ACHIEVEMENT_4",
+        "ACHIEVEMENT_5"
+      ],
+      "warnings": [
+        "A conquista do lago só dá para fazer no capítulo 1-3, antes da luta com o monstro. Salve antes de subir no barco."
+      ]
+    },
+    {
+      "title": "Campanha 1 no Normal: castelo e ilha",
+      "body": "No castelo aparecem as galerias de tiro das tampinhas: faça cada uma assim que abrir. Perto do fim do capítulo 4-1 vem o Verdugo, que precisa ser derrotado de verdade. Depois é seguir a história até o Saddler.",
+      "achievements": [
+        "ACHIEVEMENT_6",
+        "ACHIEVEMENT_7",
+        "ACHIEVEMENT_8",
+        "ACHIEVEMENT_11",
+        "ACHIEVEMENT_9"
+      ],
+      "warnings": [
+        "Verdugo: a porta do elevador abre depois de uns 4 minutos. Se você fugir por ela, perde a conquista.",
+        "Tampinhas: as galerias só existem em alguns capítulos. A última chance é no capítulo 5-3."
+      ]
+    },
+    {
+      "title": "Separate Ways: as roupas",
+      "body": "Com o jogo terminado uma vez, jogue Separate Ways, a história da Ada. Ela libera o segundo conjunto de roupas do Leon e da Ashley.",
+      "achievements": [
+        "ACHIEVEMENT_12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Campanha 2: Profissional",
+      "body": "Deixe a dificuldade mais alta por último. Comece no New Game+ com as armas já melhoradas e as de munição infinita que você liberou terminando o jogo.",
+      "achievements": [
+        "ACHIEVEMENT_10"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT_1": {
+      "how": "Vem ao tocar o sino misterioso, na parte da vila.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_2": {
+      "how": "Perto do fim do capítulo 1-3 você chega a um lago grande com um barco. Atire na água para acordar o monstro antes da hora: ele engole o Leon com barco e tudo, e a conquista sai mesmo com o game over.",
+      "steps": [
+        "Salve o jogo antes de subir no barco",
+        "Entre no barco e atire algumas vezes na água",
+        "Depois do game over, carregue o save e siga a história"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_3": {
+      "how": "Vem na história, ao vencer o El Gigante.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_4": {
+      "how": "Vem na história, ao resgatar a Ashley.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_5": {
+      "how": "Vem na história, ao derrotar o chefe da vila.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_6": {
+      "how": "O Verdugo aparece no fim do capítulo 4-1, no corredor do elevador sem energia. Congele ele com um tanque de nitrogênio líquido e atire com o lança-foguetes: um foguete nele congelado acaba com a luta.",
+      "steps": [
+        "Compre um lança-foguetes no mercador antes de chegar ao elevador",
+        "Ligue a energia no fim do corredor, desviando dos ataques com os botões que aparecem na tela",
+        "Atraia o Verdugo para perto de um tanque de nitrogênio e derrube o tanque",
+        "Com ele congelado, atire o foguete"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_7": {
+      "how": "Vem na história, ao derrotar o Salazar e sair do castelo.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_8": {
+      "how": "Vem na história, ao derrotar o Krauser.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_11": {
+      "how": "São 24 tampinhas, 6 em cada uma das quatro galerias de tiro (A, B, C e D). Use a TMP. As cinco primeiras de cada galeria pedem 3.000 pontos em uma rodada; a sexta pede mais de 4.000, ou acertar os 25 alvos sem acertar a Ashley.",
+      "steps": [
+        "Capítulo 3-1: galeria A",
+        "Capítulo 4-1: galeria B",
+        "Capítulo 4-2: galeria C",
+        "Capítulos 5-1 e 5-3: galeria D, com as outras três também abertas",
+        "Acerte cinco alvos seguidos para aparecer a cabeça do Salazar, que vale 500 pontos",
+        "Acertou a Ashley? Ela tira 1.000 pontos, então recomece a rodada"
+      ],
+      "missable": true,
+      "online": null
+    },
+    "ACHIEVEMENT_9": {
+      "how": "Vem na história, ao derrotar o Saddler e escapar. Terminar também libera o primeiro conjunto de roupas.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_12": {
+      "how": "São dois conjuntos de roupas. O primeiro sai ao terminar o jogo pela primeira vez, e o segundo, para o Leon e a Ashley, ao terminar Separate Ways.",
+      "missable": false,
+      "online": null
+    },
+    "ACHIEVEMENT_10": {
+      "how": "Termine o jogo no Profissional. Usar o New Game+ com armas melhoradas e de munição infinita deixa bem mais tranquilo.",
+      "missable": false,
+      "online": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://criticalhits.com.br/dicas/resident-evil-4-guia-de-platina/",
+      "title": "Critical Hits: Resident Evil 4, Guia de Platina"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/resident-evil-4-como-conseguir-o-trofeu-do-not-shoot-the-water/",
+      "title": "Critical Hits: como conseguir o troféu Do Not Shoot the Water!"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/resident-evil-4-como-conseguir-o-trofeu-what-are-they-worth/",
+      "title": "Critical Hits: como conseguir o troféu What Are They Worth?"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/resident-evil-4-como-conseguir-o-trofeu-a-terrifying-assassin/",
+      "title": "Critical Hits: como conseguir o troféu A Terrifying Assassin"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import { Backdrop } from "@/components/backdrop";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTags } from "@/components/game-tags";
 import { Empty } from "@/components/page";
+import { TranslateNow } from "@/components/translate-now";
 import { Button } from "@/components/ui/button";
 import { CATALOG_NAMES } from "@/lib/catalog";
 import { openCatalogGame } from "@/lib/catalog-game";
@@ -95,6 +96,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
         <Empty title="Este jogo não tem conquistas na Steam">Não há o que platinar aqui.</Empty>
       ) : (
         <>
+          {achievements.some((a) => a.untranslated) && <TranslateNow appId={appId} />}
           <nav className="segmented mb-7" aria-label="Seções do jogo">
             {[
               { id: "roteiro", label: "Roteiro", on: guide },
