@@ -1,0 +1,55 @@
+# Dependências
+node_modules/
+
+# Gerado ao compilar
+/.next/
+/out/
+/build/
+/coverage/
+/desktop/dist/
+/desktop/server/
+/android/out/
+/android/gen/
+*.tsbuildinfo
+next-env.d.ts
+
+# Instaladores e pacotes: vão em Releases, não no código
+*.exe
+*.apk
+*.aab
+*.idsig
+*.zip
+platify-atualizacao.json
+
+# Chaves e senhas: nunca no repositório
+.env*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+chaves.bin
+dados-antigos.json
+
+# Dados de quem usa o app
+/banco/
+biblioteca.json
+servidor.log
+
+# Registros e testes
+*.log
+/shots/
+/test-results/
+/playwright-report/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.vercel/

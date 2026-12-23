@@ -1,0 +1,441 @@
+{
+  "appId": 2483190,
+  "name": "Forza Horizon 6",
+  "updatedAt": "2026-12-22",
+  "summary": "São 57 conquistas, nenhuma se perde e a dificuldade não atrapalha. Entre 40 e 60 horas você fecha a parte offline; o 100% fica na faixa de 100 a 150 horas. O que mais pega é o nível 100 no Horizon Play, as 81 estrelas de Histórias e umas 12 semanas de Lista de Reprodução.",
+  "playthroughs": 1,
+  "estHours": 125,
+  "stages": [
+    {
+      "title": "Primeiras horas no Japão",
+      "body": "Faça o Primeiro Ato e a primeira Qualificatória, e siga até a Pulseira Azul. No caminho, compre um carro barato na Concessionária, a casa Yashiki e um carro de segunda mão. Dê uma volta na Tomada de Tempo, corra um Encontro de Arrancada e faça uma entrega. Tudo aqui sai jogando normal.",
+      "achievements": [
+        "ACHIEVEMENT_56",
+        "ACHIEVEMENT_57",
+        "ACHIEVEMENT_1",
+        "ACHIEVEMENT_21",
+        "ACHIEVEMENT_2",
+        "ACHIEVEMENT_41",
+        "ACHIEVEMENT_20",
+        "ACHIEVEMENT_17",
+        "ACHIEVEMENT_15",
+        "ACHIEVEMENT_10",
+        "ACHIEVEMENT_11",
+        "ACHIEVEMENT_12",
+        "ACHIEVEMENT_3",
+        "ACHIEVEMENT_4",
+        "ACHIEVEMENT_7",
+        "ACHIEVEMENT_5",
+        "ACHIEVEMENT_14",
+        "ACHIEVEMENT_6",
+        "ACHIEVEMENT_18",
+        "ACHIEVEMENT_8"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Campanha do Festival até a Dourada",
+      "body": "Siga os eventos principais do Festival e vá pegando as pulseiras. Jogue no Turista se quiser só avançar. Continue vencendo corridas até somar 57. O fim da campanha abre a Legend Island, que falta para as 10 regiões.",
+      "achievements": [
+        "ACHIEVEMENT_22",
+        "ACHIEVEMENT_23",
+        "ACHIEVEMENT_33",
+        "ACHIEVEMENT_49",
+        "ACHIEVEMENT_42",
+        "ACHIEVEMENT_54",
+        "ACHIEVEMENT_43",
+        "ACHIEVEMENT_26"
+      ],
+      "warnings": [
+        "Não venda carros por enquanto: você vai precisar de 100 modelos diferentes."
+      ]
+    },
+    {
+      "title": "Histórias, Touge e trabalho",
+      "body": "Separe umas sessões só para as Histórias: 3 estrelas nos 27 capítulos. É o que mais rende no Diário de Coleção. Feche os 5 Touge e vá subindo um trabalho até o nível 9 nos intervalos.",
+      "achievements": [
+        "ACHIEVEMENT_16",
+        "ACHIEVEMENT_55",
+        "ACHIEVEMENT_24",
+        "ACHIEVEMENT_29",
+        "ACHIEVEMENT_25",
+        "ACHIEVEMENT_46"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Garagem e carros",
+      "body": "Compre os carros que resolvem conquista sozinhos: um Classe R, um Brinquedo de Pista e o GR GT Prototype. Passe nos três Encontros de Carros. Depois junte 3.000.000 CR para a casa de Tóquio e complete os 100 modelos.",
+      "achievements": [
+        "ACHIEVEMENT_9",
+        "ACHIEVEMENT_35",
+        "ACHIEVEMENT_39",
+        "ACHIEVEMENT_38",
+        "ACHIEVEMENT_34",
+        "ACHIEVEMENT_31",
+        "ACHIEVEMENT_32"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Limpeza do mapa",
+      "body": "Vá região por região quebrando mascotes e placas, pegando os Carros-tesouro e fazendo as proezas. Com isso o Diário de Coleção chega no Dourado. Deixe Ohtani e o Lançamento de Irokawa para depois da Pulseira Roxa.",
+      "achievements": [
+        "ACHIEVEMENT_27",
+        "ACHIEVEMENT_37",
+        "ACHIEVEMENT_28",
+        "ACHIEVEMENT_47",
+        "ACHIEVEMENT_52",
+        "ACHIEVEMENT_53",
+        "ACHIEVEMENT_44",
+        "ACHIEVEMENT_48",
+        "ACHIEVEMENT_45"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Online e Lista de Reprodução",
+      "body": "Não deixe para o fim: a recompensa do Histórico da Série leva umas 12 semanas de calendário, então faça a Lista de Reprodução toda semana desde o começo. As rápidas são a Habilidade de LINK, a visita à Propriedade e a Corrida Restrita. O resto do tempo é subir o Horizon Play até 100.",
+      "achievements": [
+        "ACHIEVEMENT_13",
+        "ACHIEVEMENT_30",
+        "ACHIEVEMENT_36",
+        "ACHIEVEMENT_19",
+        "ACHIEVEMENT_40",
+        "ACHIEVEMENT_51",
+        "ACHIEVEMENT_50"
+      ],
+      "warnings": [
+        "A Lista de Reprodução tem prazo: perdeu a semana, só na próxima estação. A conquista continua possível."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT_1": {
+      "how": "Vença o evento Horizon Invitational, logo no começo da campanha. A Pulseira Amarela vem junto e a conquista cai sozinha.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_2": {
+      "how": "O Carimbo Amarelo é o primeiro nível do Diário de Coleção. Sai cedo, só de fazer as primeiras atividades de exploração, sem precisar focar nisso.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_3": {
+      "how": "Faça um Evento de Touge, o duelo de descida de serra. Basta concluir o primeiro; os outros quatro ficam para a conquista dos 5 eventos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_4": {
+      "how": "Pegue um trabalho de entrega de comida em Tóquio e termine uma única entrega.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_5": {
+      "how": "Continue vencendo os eventos do Festival até a Pulseira Verde, que chega depois da segunda etapa do Festival. Desbloqueio automático.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_6": {
+      "how": "A Pulseira Azul vem na sequência da Verde, ao fechar a terceira etapa do Festival. Não dá para pular nem perder.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_7": {
+      "how": "Some pontos no Diário de Coleção até o Carimbo Verde. Corridas de rua, Touge, Histórias, trabalhos, casas e mascotes contam.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_8": {
+      "how": "Terceiro carimbo do Diário de Coleção. Se travar, as Histórias e os Eventos de Touge são o caminho mais rápido para somar pontos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_9": {
+      "how": "Ache um Carro-tesouro no mapa e reivindique. Um só já libera, e ele conta para a conquista dos 9.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_10": {
+      "how": "Os Carros de Segunda Mão ficam espalhados pelo mapa e ganham um ícone verde quando você chega perto. Pare ao lado de um e compre.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_11": {
+      "how": "Entre em um Circuito de Tomada de Tempo e feche uma volta. Qualquer tempo vale. Se já tiver um Brinquedo de Pista, use nele e mate a conquista Dia de Pista na mesma volta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_12": {
+      "how": "Vá até um Encontro de Arrancada no mapa e termine a prova. Só precisa concluir.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_13": {
+      "how": "Você e outro jogador de verdade precisam fazer a mesma manobra pontuada ao mesmo tempo, no online. As Horizon Stunt Parties são o lugar mais fácil, porque todo mundo está fazendo manobra no mesmo ponto.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_14": {
+      "how": "O primeiro Corre-Corre Horizon abre depois da Pulseira Verde e faz parte da campanha. Termine o percurso e pronto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_15": {
+      "how": "A casa Yashiki aparece à venda depois do Carimbo Amarelo, ao norte de Tóquio. Compre assim que puder.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_16": {
+      "how": "Tire 3 estrelas em qualquer capítulo de um Rolezinho. Quem vai atrás das 81 estrelas de Histórias pega essa no caminho.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_17": {
+      "how": "Abra a Concessionária, ordene por preço e compre o carro mais barato.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_18": {
+      "how": "Evento de Exibição da campanha, liberado depois da Pulseira Azul. Conclua e a conquista sai na hora.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_19": {
+      "how": "Jogue corridas do Horizon Play até o nível 10. Só o que você faz nesse modo online conta para esse nível, então a experiência da campanha não ajuda.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_20": {
+      "how": "Atropele qualquer Mascote Regional que aparecer pelo caminho. São 200 para a conquista grande, então já vá batendo em todas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_21": {
+      "how": "Depois do Primeiro Ato, vença uma corrida do Festival Horizon. Se estiver difícil, coloque os Drivatars no nível Turista.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_22": {
+      "how": "Quarta pulseira do Festival. Continue pelos eventos principais e ela vem sozinha.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_23": {
+      "how": "Quinta pulseira do Festival, automática na campanha. Ela também abre a Exibição do Clube da Luta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_24": {
+      "how": "Quarto carimbo do Diário de Coleção. Vá intercalando Histórias, corridas de rua e mascotes com as corridas do Festival.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_25": {
+      "how": "Quinto carimbo do Diário de Coleção. Comprar casas e quebrar mascotes também soma, bom para quando cansar de corrida.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_26": {
+      "how": "Pise em todas as regiões do mapa. Nove dá para visitar cedo; a última, a Legend Island, só abre no fim da campanha do Festival.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_27": {
+      "how": "Tóquio tem 125 atividades e você só precisa de 33. Corridas, placas, mascotes e proezas da região contam, então escolha as mais rápidas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_28": {
+      "how": "Ohtani tem 13 Proezas, cada uma valendo até 3 estrelas, e você precisa de 36. Ou seja, é 3 estrelas em quase todas. Algumas só abrem depois da Pulseira Roxa. Zonas de drift pedem direção manual.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_29": {
+      "how": "São exatamente 5 Eventos de Touge no jogo. Conclua todos.",
+      "steps": [
+        "Hakone Nanamagari",
+        "Bandai Azuma",
+        "Arashiyama Takao",
+        "Mt. Haruna",
+        "Norikura Skyline"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_30": {
+      "how": "No Creative Hub, abra a parte de Propriedades (Estates) e entre na de qualquer outro jogador. A visita já conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_31": {
+      "how": "Você precisa da casa de Tóquio, que tem a garagem com vagas de exposição. Ela custa 3.000.000 CR (vem de graça na edição Premium). Coloque 3 carros diferentes à mostra.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_32": {
+      "how": "Junte 100 modelos diferentes; repetido não conta. Prêmios do Festival, roletas e Carros-tesouro enchem boa parte, e o resto você completa com carros baratos da Concessionária. O progresso aparece no menu de Badges. Não venda carros antes de bater os 100.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_33": {
+      "how": "Evento de Exibição que abre depois da Pulseira Laranja. É parte da campanha, só concluir.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_34": {
+      "how": "Pare o carro nos três Encontros de Carros do mapa.",
+      "steps": [
+        "Daikoku",
+        "Festival Horizon",
+        "Okuibuki"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_35": {
+      "how": "Dirija qualquer Classe R por um instante. Se não ganhou nenhum, o mais barato é o Yokohama Alpha, por 65.000 CR.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_36": {
+      "how": "Entre em um campeonato de Corrida Restrita no Horizon Play e participe de um evento. Não precisa ganhar.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_37": {
+      "how": "Essa Placa de Perigo abre com a Pulseira Roxa. Para 1 estrela o salto precisa chegar a 243,8 m, então vá com um carro rápido e pegue bastante distância para acelerar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_38": {
+      "how": "Compre o GR GT Prototype 2025 (250.000 CR), leve até um Encontro de Carros e estacione.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_39": {
+      "how": "Faça uma volta em um Circuito de Tomada de Tempo com um carro da categoria Brinquedos de Pista. O mais em conta é o Mazda MX-5 Cup 2017, por 60.000 CR.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_40": {
+      "how": "Feche todos os pontos da Lista de Reprodução em uma única estação, que dura uma semana. São 45 pontos, somando várias atividades. Reserve a semana inteira, porque os desafios diários precisam ser feitos dia a dia.",
+      "steps": [
+        "Desafios diários e semanais",
+        "Desafio de foto e caça ao tesouro",
+        "Campeonatos sazonais e proezas da semana",
+        "Atividade multijogador da semana",
+        "Volta limpa em Rivais, uma por mês"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_41": {
+      "how": "Passe dirigindo perto dos Pontos Turísticos. Com 10 descobertos ela sai, normalmente sem você perceber.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_42": {
+      "how": "Sexta pulseira do Festival, perto do fim da campanha. Libera também proezas que ficam presas até aqui, como o Lançamento de Irokawa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_43": {
+      "how": "Chegue ao fim da campanha do Festival e pegue a Pulseira Dourada. Não precisa correr todos os eventos do mapa, porque sobram corridas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_44": {
+      "how": "Sexto carimbo do Diário de Coleção. Se estiver com as Histórias em dia, falta pouco.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_45": {
+      "how": "Último nível do Diário de Coleção. Some pontos com Histórias, corridas de rua, Touge, trabalhos, casas e as 200 mascotes. Fazer as outras conquistas de exploração já leva você até aqui.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_46": {
+      "how": "Escolha um trabalho e fique nele até o nível 9 de promoção. O nível sobe com o dinheiro que as entregas rendem, então são muitas. Dá para dividir em sessões curtas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_47": {
+      "how": "São 9 Carros-tesouro no mapa e você precisa reivindicar todos. Cada um também conta para os 100 carros diferentes.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_48": {
+      "how": "Tire a névoa do mapa inteiro. Não precisa rodar todas as estradas, só cobrir todas as áreas. Costuma cair no fim, com uma volta pela Legend Island depois da última corrida.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_49": {
+      "how": "Os três eventos Corre-Corre Horizon vão abrindo com as pulseiras do Festival. Termine cada um.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_50": {
+      "how": "Chegue ao nível 100 do Horizon Play. Só corridas desse modo online dão a experiência certa. A atualização de 15 de junho de 2026 cortou muito a exigência entre os níveis 26 e 100, então ignore as estimativas antigas de mil horas.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_51": {
+      "how": "Junte pontos na Lista de Reprodução do Festival até liberar uma recompensa do Histórico da Série. A primeira custa 500 pontos e cada semana dá uns 45, o que significa cerca de 12 semanas reais. Comece já na primeira semana de jogo.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_52": {
+      "how": "Quebre 200 mascotes. Depois de limpar a névoa do mapa, use viagem rápida para ir de grupo em grupo. Um mapa de colecionáveis ajuda a não rodar em círculo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_53": {
+      "how": "Destrua 200 Placas de Bônus. Faça junto com as mascotes, região por região, para não passar duas vezes no mesmo lugar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_54": {
+      "how": "Vença 57 corridas do Festival. Correr não basta, tem que chegar em primeiro. Dificuldade Turista vale normalmente, e a direção automática também ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_55": {
+      "how": "São 27 capítulos de Histórias e você precisa de 3 estrelas em todos. Dá para repetir quantas vezes quiser, e o rebobinar costuma ser permitido. Nos capítulos de tempo a direção automática resolve; nos de radar e de pontos de habilidade é você no volante.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_56": {
+      "how": "Jogue a abertura até o fim. Leva uns 20 minutos e não tem como perder.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_57": {
+      "how": "Logo depois do Primeiro Ato o jogo manda você para a primeira Qualificatória. Termine a corrida e ela cai.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/forza-horizon-6-achievement-guide-roadmap",
+      "title": "PowerPyx: Forza Horizon 6 Achievement Guide & Roadmap"
+    },
+    {
+      "url": "https://godisageek.com/2026/08/forza-horizon-6-achievement-guide/",
+      "title": "God is a Geek: Forza Horizon 6 Achievements Guide & Roadmap"
+    },
+    {
+      "url": "https://www.redbull.com/int-en/forza-horizon-6-achievement-guide-all-achievements",
+      "title": "Red Bull: Forza Horizon 6 achievement guide"
+    },
+    {
+      "url": "https://www.trueachievements.com/a633432/playedlist-achievement",
+      "title": "TrueAchievements: Played-List achievement in Forza Horizon 6"
+    },
+    {
+      "url": "https://support.forza.net/hc/en-us/articles/52554154006547-FH6-Release-Notes-June-15th-2026",
+      "title": "Forza Support: FH6 Release Notes, June 15th 2026"
+    }
+  ]
+}

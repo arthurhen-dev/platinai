@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="purple">#5a36b0</color>
+  <color name="night">#150f24</color>
+  <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/night</item>
+    <item name="android:colorPrimary">#5a36b0</item>
+    <item name="android:colorAccent">#a58ee6</item>
+    <item name="android:statusBarColor">@color/night</item>
+    <item name="android:navigationBarColor">@color/night</item>
+  </style>
+</resources>

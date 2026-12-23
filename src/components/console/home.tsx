@@ -1,0 +1,293 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { hours, plural } from "@/lib/format";
+import { gameHref } from "@/lib/links";
+import { gameState, percent } from "@/lib/progress";
+import type { Skin } from "@/lib/theme";
+import type { Game } from "@/lib/types";
+import { cn } from "@/lib/utils";
+import { GameCover, GeneratedCover, useScene } from "../art";
+import { Button } from "../ui/button";
+import { Mark } from "../logo";
+import { FadingArt } from "./fading-art";
+
+export interface ConsoleItem {
+  game: Game;
+  /** Por que está aqui: "Quase lá", "Da sua lista"… */
+  why: string;
+}
+
+function Art({ game, className }: { game: Game; className?: string }) {
+  const { image } = useScene(game);
+  return (
+    <span className={cn("absolute inset-0 block overflow-hidden", className)} aria-hidden="true">
+      {image ? <span className="fade-in block size-full">{image}</span> : <GeneratedCover appId={game.appId} name={game.name} title={false} />}
+    </span>
+  );
+}
+
+const remaining = (g: Game) => (gameState(g) === "completed" ? "Platinado" : `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}`);
+
+export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] }) {
+  const [at, setAt] = useState(0);
+  const box = useRef<HTMLDivElement>(null);
+  const go = (i: number) => box.current?.querySelector<HTMLElement>(`[data-i="${(i + items.length) % items.length}"]`)?.focus({ preventScroll: true });
+  useEffect(() => {
+    box.current?.querySelector<HTMLElement>("[data-i]")?.focus({ preventScroll: true });
+  }, []);
+  // Roda do mouse passa os jogos, um por vez.
+  const turned = useRef(0);
+  const wheel = (e: React.WheelEvent) => {
+    const force = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if (Math.abs(force) < 8 || e.timeStamp - turned.current < 140) return;
+    turned.current = e.timeStamp;
+    go(at + Math.sign(force));
+  };
+  const view = { items, at, select: setAt, current: items[Math.min(at, items.length - 1)] };
+  if (skin === "esmeralda") {
+    return (
+      <div ref={box} data-first className="hidden lg:block">
+        <Emerald {...view} />
+      </div>
+    );
+  }
+  return (
+    <div ref={box} data-first data-fixed onWheel={skin === "fliperama" ? undefined : wheel} className="hidden h-dvh overflow-hidden lg:block">
+      {skin === "vidro" ? <Stage {...view} /> : skin === "locadora" ? <Rental {...view} /> : <Cabinet {...view} />}
+    </div>
+  );
+}
+
+interface View {
+  items: ConsoleItem[];
+  at: number;
+  select: (i: number) => void;
+  current: ConsoleItem;
+}
+
+/** Primeiro clique escolhe, o segundo abre. */
+const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
+  if (chosen) return;
+  e.preventDefault();
+  e.currentTarget.focus();
+};
+const spoken = (g: Game) => `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`;
+
+/** Principal: a capa escolhida de frente, as vizinhas viradas para ela, e só o essencial escrito. */
+function Stage({ items, at, select, current: { game } }: View) {
+  const p = percent(game.unlocked, game.total);
+  return (
+    <section className="relative flex h-full flex-col items-center" aria-label="Seus jogos">
+      <FadingArt game={game} near={[1, -1].map((d) => items[(at + d + items.length) % items.length].game)} className="stage-art" />
+      <ul className="relative mt-[12dvh] h-[44dvh] w-full [perspective:1400px]">
+        {items.map(({ game: g }, i) => {
+          // Fila em círculo: sempre há capas dos dois lados.
+          let d = i - at;
+          if (d > items.length / 2) d -= items.length;
+          else if (d < -items.length / 2) d += items.length;
+          const far = Math.abs(d);
+          return (
+            <li
+              key={g.appId}
+              className="absolute left-1/2 top-0 h-full [transition:transform_480ms_var(--ease-out),opacity_480ms,filter_480ms]"
+              style={{
+                aspectRatio: "2 / 3",
+                transform: `translateX(calc(-50% + ${d === 0 ? 0 : Math.sign(d) * (62 + far * 58)}%)) translateZ(${d === 0 ? 0 : -140 - far * 60}px) rotateY(${d === 0 ? 0 : Math.sign(d) * -34}deg)`,
+                zIndex: 50 - far,
+                filter: `brightness(${1 - Math.min(far, 5) * 0.15})`,
+                opacity: far > 5 ? 0 : 1,
+                visibility: far > 5 ? "hidden" : undefined,
+              }}
+            >
+              <Link data-i={i} href={gameHref(g.appId)} onFocus={() => select(i)} onClick={pick(d === 0)} aria-label={spoken(g)} className={cn("block h-full rounded-lg", d === 0 && "shadow-[0_36px_70px_-24px_#000]")}>
+                <GameCover game={g} className="h-full rounded-lg" />
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center" aria-live="polite">
+        {/* Nome comprido diminui para caber em uma linha. */}
+        <h1 className="brutal w-full truncate" style={{ fontSize: `clamp(1.75rem, min(8.4dvh, ${Math.round(1420 / Math.max(12, game.name.length)) / 10}vw), 6.75rem)` }}>
+          {game.name}
+        </h1>
+        <div className="mt-[1.8dvh] flex items-center gap-4 text-lg">
+          <span className="nums font-semibold">{p}%</span>
+          <span className="h-1.5 w-56 overflow-hidden rounded-full bg-ink/20">
+            <span className={cn("block h-full rounded-full transition-[width] duration-300", p === 100 ? "plate" : "bg-ink")} style={{ width: `${p}%` }} />
+          </span>
+          <span className="nums text-ink-2">{remaining(game)}</span>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Tom da lombada: sempre o mesmo para o mesmo jogo. */
+const hue = (appId: number) => (appId * 47) % 360;
+
+/**
+ * Locadora: as caixas ficam de lombada na prateleira. A escolhida sai da fila e vira de frente,
+ * com a ficha de empréstimo ao lado e a placa do corredor acesa em cima.
+ */
+function Rental({ items, at, select, current: { game, why } }: View) {
+  const p = percent(game.unlocked, game.total);
+  const done = p === 100;
+  return (
+    <section className="relative h-full overflow-hidden" aria-label="Seus jogos">
+      <Art key={game.appId} game={game} className="opacity-25 blur-2xl saturate-125 [mask-image:linear-gradient(#000,transparent_72%)]" />
+      <p key={why} className="neon brutal absolute left-10 top-[16dvh] text-[clamp(2.5rem,7.5dvh,5rem)]">
+        {why}
+      </p>
+      {/* A prateleira começa encostada na esquerda e só anda quando a caixa escolhida passa do meio da tela. */}
+      <div
+        className="absolute inset-x-0 bottom-[15dvh] top-[30dvh] [--box:calc(55dvh*0.6667)] [--spine:3.25rem]"
+        style={{ "--x": `min(2.5rem, 50vw - var(--box) / 2 - ${at} * var(--spine))` } as React.CSSProperties}
+      >
+        <ul className="absolute inset-y-0 left-0 flex items-end [transition:transform_420ms_var(--ease-out)]" style={{ transform: "translateX(var(--x))" }}>
+          {items.map(({ game: g }, i) => {
+            const on = i === at;
+            return (
+              <li key={g.appId} className={cn("relative h-full shrink-0 [transition:width_420ms_var(--ease-out),translate_420ms_var(--ease-out),padding_420ms_var(--ease-out)]", on ? "z-10 w-(--box) -translate-y-[1.5dvh]" : "w-(--spine) pt-[5dvh]")}>
+                <Link
+                  data-i={i}
+                  href={gameHref(g.appId)}
+                  onFocus={() => select(i)}
+                  onClick={pick(on)}
+                  aria-label={spoken(g)}
+                  className={cn("relative block h-full overflow-hidden", on ? "rounded-sm shadow-[0_30px_60px_-10px_#000]" : "spine mx-px rounded-[2px] hover:brightness-125")}
+                  style={on ? undefined : ({ "--hue": hue(g.appId) } as React.CSSProperties)}
+                >
+                  {on ? (
+                    <GameCover game={g} className="fade-in h-full w-full rounded-sm" />
+                  ) : (
+                    <>
+                      <span className="absolute inset-x-0 top-3 text-center">
+                        <Mark className="mx-auto size-5 opacity-80" complete={gameState(g) === "completed"} />
+                      </span>
+                      <span className="spine-title absolute inset-x-0 bottom-14 top-12">{g.name}</span>
+                      <span className="nums absolute inset-x-1 bottom-2.5 rounded-[2px] bg-[#f3e6c8] py-0.5 text-center text-xs font-bold text-[#2a1212]">{percent(g.unlocked, g.total)}</span>
+                    </>
+                  )}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+        {/* A ficha acompanha a caixa que está fora da prateleira. */}
+        <div
+          key={game.appId}
+          className="ticket slip-in absolute bottom-[7dvh] z-20 w-60 px-5 pb-5 pt-4"
+          style={{ left: `calc(var(--x) + ${at} * var(--spine) + var(--box) + 1.75rem)` }}
+          aria-live="polite"
+        >
+          <h1 className="text-lg font-bold leading-tight">{game.name}</h1>
+          <dl className="nums mt-3 text-[0.9375rem]">
+            <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
+              <dt>Feitas</dt>
+              <dd className="font-bold">
+                {game.unlocked} de {game.total}
+              </dd>
+            </div>
+            {game.playtimeMinutes > 0 && (
+              <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
+                <dt>Tempo</dt>
+                <dd className="font-bold">{hours(game.playtimeMinutes)}</dd>
+              </div>
+            )}
+          </dl>
+          <p className="stamp brutal mt-2 text-2xl">{done ? "Platinado" : remaining(game)}</p>
+        </div>
+      </div>
+      <div className="wood absolute inset-x-0 bottom-0 h-[15dvh]" aria-hidden="true" />
+    </section>
+  );
+}
+
+/** Esmeralda: tudo em grade. O foco acende a borda e aproxima o cartão. */
+function Emerald({ items, at, select }: View) {
+  return (
+    <section aria-label="Seus jogos" className="px-10 pb-20 pt-28">
+      <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-5 2xl:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">
+        {items.map(({ game: g }, i) => {
+          const p = percent(g.unlocked, g.total);
+          return (
+            <li key={g.appId}>
+              <Link data-i={i} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} className={cn("neon-card relative block overflow-hidden rounded-md", i === at && "is-last")}>
+                <GameCover game={g} small className="w-full rounded-md" />
+                <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
+                  <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
+                  <span className="nums text-[0.9375rem] font-semibold">{p}%</span>
+                </span>
+                <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
+                  <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+const LIGHTS = 24;
+
+/** Fliperama: a lista de jogos fica de um lado, e o escolhido toma o resto da tela em um corte diagonal. */
+function Cabinet({ items, at, select, current: { game, why } }: View) {
+  const list = useRef<HTMLUListElement>(null);
+  useEffect(() => {
+    list.current?.children[at]?.scrollIntoView({ block: "center" });
+  }, [at]);
+  const p = percent(game.unlocked, game.total);
+  const lit = Math.floor((p / 100) * LIGHTS);
+  return (
+    <section className="relative grid h-full grid-cols-[minmax(20rem,30rem)_1fr] pt-16" aria-label="Seus jogos">
+      <div className="absolute inset-y-0 right-0 top-16 left-[24rem] [clip-path:polygon(9rem_0,100%_0,100%_100%,0_100%)]">
+        <Art key={game.appId} game={game} />
+        <span className="absolute inset-0 bg-linear-to-t from-bg via-bg/55 via-45% to-bg/5" />
+      </div>
+      <ul ref={list} className="scroll-hide relative overflow-y-auto py-[36dvh] pl-8 [mask-image:linear-gradient(#0000,#000_22%,#000_78%,#0000)]">
+        {items.map(({ game: g }, i) => (
+          <li key={g.appId}>
+            <Link
+              data-i={i}
+              href={gameHref(g.appId)}
+              onFocus={() => select(i)}
+              onClick={pick(i === at)}
+              className={cn("display flex -skew-x-12 items-center justify-between gap-4 pl-6 pr-5 transition-[padding,font-size] duration-150", i === at ? "bg-cta py-4 text-2xl text-on-cta" : "py-2.5 text-lg text-ink-2 hover:text-ink")}
+            >
+              <span className="line-clamp-1 skew-x-12">{g.name}</span>
+              <span className="nums skew-x-12 text-base">{percent(g.unlocked, g.total)}%</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <div className="relative flex flex-col justify-end pb-16 pl-24 pr-12" aria-live="polite">
+        <p className="text-lg text-blue-ink">{why}</p>
+        <h1 className="display mt-1 line-clamp-2 text-6xl">{game.name}</h1>
+        <div className="mt-6 flex items-end gap-6">
+          <span className="display nums text-7xl leading-none">{p}%</span>
+          <span className="pb-1">
+            <span className="block text-lg">{remaining(game)}</span>
+            {game.playtimeMinutes > 0 && <span className="nums block text-ink-2">{hours(game.playtimeMinutes)}</span>}
+          </span>
+        </div>
+        {/* Cada luz acesa vale cerca de 4% do jogo. */}
+        <div className="mt-6 flex max-w-2xl -skew-x-12 gap-1" aria-hidden="true">
+          {Array.from({ length: LIGHTS }, (_, i) => (
+            <span key={i} className={cn("h-5 flex-1", i < lit ? (p === 100 ? "plate" : "bg-blue") : "bg-raise")} />
+          ))}
+        </div>
+        <div className="mt-7 flex items-center gap-5">
+          <Button asChild variant="primary" size="lg">
+            <Link href={gameHref(game.appId)}>{gameState(game) === "completed" ? "Abrir o jogo" : "Ver o que falta"}</Link>
+          </Button>
+          <span className="nums text-ink-2">{plural(game.total, "conquista", "conquistas")} no total</span>
+        </div>
+      </div>
+    </section>
+  );
+}

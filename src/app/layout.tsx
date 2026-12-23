@@ -1,0 +1,53 @@
+import type { Metadata, Viewport } from "next";
+import { cookies } from "next/headers";
+import { Toaster } from "sonner";
+import { ServiceWorker } from "@/components/pwa";
+import { UpdateCard } from "@/components/update-card";
+import { MOTION_COOKIE, parseTheme, THEME_BG, THEME_COOKIE } from "@/lib/theme";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: { default: "Platin.aí", template: "%s | Platin.aí" },
+  description: "Conecte sua Steam, veja o que falta em cada jogo e siga o guia até 100%.",
+  applicationName: "Platin.aí",
+  appleWebApp: { capable: true, title: "Platin.aí", statusBarStyle: "black-translucent" },
+};
+
+const readTheme = async () => parseTheme((await cookies()).get(THEME_COOKIE)?.value);
+
+export async function generateViewport(): Promise<Viewport> {
+  const theme = await readTheme();
+  return {
+    width: "device-width",
+    initialScale: 1,
+    viewportFit: "cover",
+    themeColor:
+      theme === "system"
+        ? [
+            { media: "(prefers-color-scheme: light)", color: THEME_BG.light },
+            { media: "(prefers-color-scheme: dark)", color: THEME_BG.dark },
+          ]
+        : THEME_BG[theme],
+  };
+}
+
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const still = (await cookies()).get(MOTION_COOKIE)?.value === "nao";
+  return (
+    <html lang="pt-BR" data-theme={await readTheme()} data-motion={still ? "off" : undefined}>
+      <body>
+        {children}
+        <Toaster
+          position="top-center"
+          offset="calc(1rem + env(safe-area-inset-top))"
+          mobileOffset={{ top: "calc(4rem + env(safe-area-inset-top))" }}
+          toastOptions={{
+            style: { background: "var(--color-pop)", border: "1px solid var(--color-edge)", color: "var(--color-ink)", fontFamily: "inherit", borderRadius: 7 },
+          }}
+        />
+        <ServiceWorker />
+        <UpdateCard />
+      </body>
+    </html>
+  );
+}

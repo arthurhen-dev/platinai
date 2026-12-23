@@ -1,0 +1,81 @@
+// Gera o instalador do Windows. Precisa do makensis (NSIS).
+//   npm run instalador                          servidor dentro do programa, só neste PC
+//   npm run instalador -- https://endereco      programa ligado a um servidor publicado
+//
+// Além do instalador, sai o platify-atualizacao.json, que o programa procura na pasta "Claude Downloads" do usuário.
+// Ele é assinado com a chave particular em PLATIFY_CHAVE (padrão: platify-chave/atualizacao.pem, ao lado do projeto).
+// O que mudou em cada versão fica em desktop/novidades.json.
+//   --pasta                                     para antes do instalador, só com a pasta do programa
+//   --linux                                     pasta para Linux, usada nos testes
+import { execFileSync } from "node:child_process";
+import { createHash, sign } from "node:crypto";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import path from "node:path";
+
+const { cleanUrl } = createRequire(import.meta.url)("../src/config.cjs");
+const args = process.argv.slice(2);
+const address = args.find((a) => !a.startsWith("--"));
+const server = address ? cleanUrl(address) : "interno";
+if (!server) {
+  console.error("Endereço inválido. Exemplo: npm run instalador -- https://platify.exemplo.com");
+  process.exit(1);
+}
+const root = path.resolve(import.meta.dirname, "..");
+const site = path.resolve(root, "..");
+const { version } = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
+const linux = args.includes("--linux");
+const app = path.join(root, "dist", linux ? "linux-unpacked" : "win-unpacked");
+const file = `Instalar Platify ${version}.exe`;
+const out = path.join(root, "dist", file);
+const signingKey = process.env.PLATIFY_CHAVE ?? path.resolve(site, "..", "platify-chave", "atualizacao.pem");
+const run = (file, list, cwd = root, env = {}) =>
+  execFileSync(file, list, { cwd, stdio: "inherit", env: { ...process.env, ...env }, shell: process.platform === "win32" && file === "npx" });
+
+mkdirSync(path.join(root, "dist"), { recursive: true });
+rmSync(app, { recursive: true, force: true });
+run("npx", ["electron-builder", linux ? "--linux" : "--win", "dir", `-c.extraMetadata.platifyServer=${server}`]);
+
+if (server === "interno") {
+  run("npx", ["next", "build"], site, { STANDALONE: "on", NEXT_TELEMETRY_DISABLED: "1" });
+  const to = path.join(app, "resources", "server");
+  const from = path.join(site, ".next", "standalone");
+  // Só o que o servidor usa: nada de .env, fontes ou testes.
+  for (const f of ["server.js", "package.json", "node_modules", ".next"]) cpSync(path.join(from, f), path.join(to, f), { recursive: true, dereference: true });
+  // O sharp é específico de cada sistema e só serve ao next/image, que não é usado.
+  for (const f of ["@img", "sharp"]) rmSync(path.join(to, "node_modules", f), { recursive: true, force: true });
+  cpSync(path.join(site, ".next", "static"), path.join(to, ".next", "static"), { recursive: true });
+  cpSync(path.join(site, "public"), path.join(to, "public"), { recursive: true });
+  cpSync(path.join(site, "supabase", "migrations"), path.join(to, "supabase", "migrations"), { recursive: true });
+  // Extensões do banco que o app não usa.
+  const engine = path.join(to, "node_modules", "@electric-sql", "pglite", "dist");
+  for (const f of readdirSync(engine)) if (f.endsWith(".tar.gz") || ["contrib", "live", "node-postgres"].includes(f)) rmSync(path.join(engine, f), { recursive: true });
+  // O Next liga pacotes externos por atalhos de pasta. No instalador eles viram uma ponte de verdade:
+  // um atalho apontaria para a máquina que gerou o programa.
+  const links = readdirSync(path.join(to, ".next"), { recursive: true, withFileTypes: true }).filter((e) => e.isSymbolicLink());
+  for (const link of links) {
+    const at = path.join(link.parentPath, link.name);
+    const name = path.relative(path.join(to, ".next", "node_modules"), at).split(path.sep).join("/").replace(/-[0-9a-f]{16}$/, "");
+    if (!existsSync(path.join(to, "node_modules", name, "package.json"))) throw new Error(`Atalho sem pacote: ${at}`);
+    rmSync(at);
+    mkdirSync(at);
+    writeFileSync(path.join(at, "package.json"), JSON.stringify({ name: path.basename(at), type: "module", exports: "./index.js" }));
+    writeFileSync(path.join(at, "index.js"), `export * from ${JSON.stringify(name)};\n`);
+  }
+  const left = readdirSync(to, { recursive: true, withFileTypes: true }).filter((e) => e.isSymbolicLink());
+  if (left.length) throw new Error(`Sobrou atalho no pacote: ${path.join(left[0].parentPath, left[0].name)}`);
+  for (const f of [".env", ".env.local", ".env.production"]) if (existsSync(path.join(to, f))) throw new Error(`${f} não pode ir no programa`);
+}
+
+if (!linux && !args.includes("--pasta")) {
+  run("makensis", ["-V2", "-INPUTCHARSET", "UTF8", `-DVERSION=${version}`, `-DAPP=${app}`, `-DOUT=${out}`, path.join(root, "installer", "platify.nsi")]);
+  console.log(`Pronto: ${out}`);
+  if (existsSync(signingKey)) {
+    const notes = JSON.parse(readFileSync(path.join(root, "novidades.json"), "utf8"))[version] ?? [];
+    const dados = JSON.stringify({ version, file, sha256: createHash("sha256").update(readFileSync(out)).digest("hex"), notes });
+    const assinatura = sign(null, Buffer.from(dados), readFileSync(signingKey, "utf8")).toString("base64");
+    writeFileSync(path.join(root, "dist", "platify-atualizacao.json"), JSON.stringify({ dados, assinatura }, null, 2));
+    console.log("Atualização assinada");
+  } else console.warn(`Sem a chave ${signingKey}: esta versão não chega como atualização, só instalando na mão.`);
+}
+console.log(`Servidor: ${server}`);

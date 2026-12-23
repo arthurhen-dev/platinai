@@ -1,0 +1,66 @@
+{
+  "0.9.1": [
+    "Ícone novo em roxo, no PC e no celular",
+    "Sem chaves e sem criar conta: é só conectar a Steam",
+    "Tudo fica guardado no seu PC. Seus dados antigos vêm junto",
+    "Use no celular pelo Wi-Fi: Ajustes, Celular",
+    "Atualizações também pelo GitHub",
+    "Nome do jogo mais alto e fácil de ler",
+    "Fundo do Início troca bem mais rápido"
+  ],
+  "0.9.0": [
+    "Sem chaves e sem criar conta: é só conectar a Steam",
+    "Tudo fica guardado no seu PC. Seus dados antigos vêm junto",
+    "Use no celular pelo Wi-Fi: Ajustes, Celular",
+    "Atualizações também pelo GitHub",
+    "Nome do jogo mais alto e fácil de ler",
+    "Fundo do Início troca bem mais rápido"
+  ],
+  "0.8.3": [
+    "Início: a imagem de fundo de um jogo derrete suavemente na do outro"
+  ],
+  "0.8.2": [
+    "Página dos jogos mais limpa: saíram o aviso do roteiro e a lista de fontes",
+    "Texto e imagem não ficam mais selecionados ao clicar e arrastar"
+  ],
+  "0.8.1": [
+    "Fundo dos jogos com imagens no formato da sua tela, em até 4K",
+    "Borrão mais leve e na tela inteira ao rolar a página",
+    "Melhor leitura das conquistas por cima da imagem"
+  ],
+  "0.8.0": [
+    "Início novo, com as capas em destaque e a imagem do jogo ao fundo",
+    "Barra de navegação em vidro líquido",
+    "Fonte nova, foto de perfil redonda e bem menos texto na tela",
+    "Tema Locadora: seus jogos na prateleira, com ficha de aluguel",
+    "Tema Esmeralda: jogos em grade, fundo cinza-chumbo e foco em verde neon",
+    "O controle agora funciona em todos os temas"
+  ],
+  "0.7.0": [
+    "Fundo roxo suave no lugar do azul forte",
+    "Roteiros completos de 10 jogos da sua biblioteca, com fontes",
+    "Imagem do jogo em 4K atrás da página, que embaça ao rolar",
+    "Conquistas ocultas com descrição, e data e hora em cada uma",
+    "Explorar por categoria, tags em cada jogo e botão de comprar na Steam",
+    "Dois temas de console, Palco e Fliperama, que funcionam com controle",
+    "Dá para desligar as animações"
+  ],
+  "0.6.0": [
+    "Início novo: o jogo do momento e os que estão quase no 100%",
+    "Jogos sem guia abrem direto no que falta, da conquista mais comum para a mais rara",
+    "A busca acha nomes mesmo sem acento",
+    "Só dois botões: Quero platinar e Mostrar no jogo",
+    "Por cima do jogo: links abrem na frente e o 100% é comemorado ali",
+    "Os gráficos foram para Estatísticas"
+  ],
+  "0.5.0": [
+    "Nome novo: Platin.aí",
+    "Tema escuro com degradê azul elétrico e tema claro mais suave",
+    "Fonte nova no app todo",
+    "Textos mais simples",
+    "A assistente de IA saiu"
+  ],
+  "0.4.0": [
+    "O app agora avisa quando há versão nova e atualiza com um clique."
+  ]
+}

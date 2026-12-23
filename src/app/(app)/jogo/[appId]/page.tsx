@@ -1,0 +1,131 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { AchievementList } from "@/components/achievement-list";
+import { GameCover } from "@/components/art";
+import { Backdrop } from "@/components/backdrop";
+import { ReplayCelebration } from "@/components/celebration";
+import { GameRoteiro } from "@/components/game-roteiro";
+import { GameTags } from "@/components/game-tags";
+import { Empty } from "@/components/page";
+import { ProgressBar } from "@/components/progress-bar";
+import { SyncButton } from "@/components/sync";
+import { JourneyToggle } from "@/components/toggles";
+import { Button } from "@/components/ui/button";
+import { dateTime, hours } from "@/lib/format";
+import { gameState, percent } from "@/lib/progress";
+import { requireRepo } from "@/lib/session";
+import { cn } from "@/lib/utils";
+
+const TABS = [
+  { id: "conquistas", label: "Conquistas" },
+  { id: "roteiro", label: "Roteiro" },
+] as const;
+
+async function load(params: Promise<{ appId: string }>) {
+  const { appId } = await params;
+  if (!/^\d{1,10}$/.test(appId)) notFound();
+  const repo = await requireRepo();
+  const game = await repo.game(Number(appId));
+  if (!game) notFound();
+  return { repo, game };
+}
+
+export async function generateMetadata({ params }: PageProps<"/jogo/[appId]">): Promise<Metadata> {
+  return { title: (await load(params)).game.name };
+}
+
+export default async function GamePage({ params, searchParams }: PageProps<"/jogo/[appId]">) {
+  const { repo, game } = await load(params);
+  const asked = (await searchParams).aba;
+  const state = gameState(game);
+  const [achievements, journey, guide] = await Promise.all([repo.achievements(game.appId), repo.journey(), repo.platinumGuide(game.appId)]);
+  // Sem roteiro pesquisado, abre no que falta.
+  const tab = TABS.find((t) => t.id === asked)?.id ?? (guide && state !== "completed" ? "roteiro" : "conquistas");
+  const done = state === "completed";
+
+  return (
+    <>
+      <Backdrop game={game} />
+      <div>
+        <div className="flex flex-col gap-6 pb-8 pt-[34dvh] sm:flex-row sm:items-end lg:pt-[44dvh]">
+          <span className={cn("hidden w-40 shrink-0 rounded-md p-1 sm:block", done && "plate")}>
+            <GameCover game={game} />
+          </span>
+          <div className="min-w-0 flex-1">
+            <h1 className="brutal text-[2.125rem] sm:text-6xl">{game.name}</h1>
+            {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)}</p>}
+            {game.total > 0 && (
+              <div className="mt-5 max-w-xl">
+                <div className="nums mb-2 flex items-baseline justify-between gap-4">
+                  <span className="display text-3xl">{percent(game.unlocked, game.total)}%</span>
+                  <span className="text-right text-sm text-ink-2">
+                    {game.unlocked} de {game.total}
+                  </span>
+                </div>
+                <ProgressBar unlocked={game.unlocked} total={game.total} label="Progresso nas conquistas" className="h-1.5" />
+              </div>
+            )}
+            <GameTags tags={game.tags.slice(0, 4)} className="mt-4" />
+            <div className="mt-5 flex flex-wrap gap-2">
+              {!done && state !== "unavailable" && <JourneyToggle appId={game.appId} inJourney={journey.some((j) => j.appId === game.appId && !j.archivedAt)} />}
+              {done && <ReplayCelebration game={game} />}
+              {state !== "unavailable" && <SyncButton appId={game.appId} />}
+            </div>
+            {done && game.completedAt && <p className="mt-3 text-sm text-done-2">Desde {dateTime(game.completedAt)}.</p>}
+          </div>
+        </div>
+      </div>
+
+      {state === "unavailable" ? (
+        <Empty title="Este jogo não tem conquistas na Steam">
+          A Steam não publica conquistas para {game.name}. Ele fica na sua biblioteca, mas não entra nas contas de 100%.
+        </Empty>
+      ) : achievements.length === 0 ? (
+        <Empty
+          title={game.achStatus === "private" ? "A Steam escondeu as conquistas deste jogo" : "As conquistas ainda não foram lidas"}
+          action={
+            <>
+              <SyncButton appId={game.appId} />
+              {game.achStatus === "private" && (
+                <Button asChild>
+                  <a href="https://steamcommunity.com/my/edit/settings" target="_blank" rel="noreferrer">
+                    Abrir privacidade da Steam
+                  </a>
+                </Button>
+              )}
+            </>
+          }
+        >
+          {game.achStatus === "private"
+            ? "Deixe “Meu perfil” e “Detalhes dos jogos” públicos na Steam e atualize."
+            : game.achStatus === "error"
+              ? "A Steam não respondeu na última tentativa. Atualize para tentar de novo."
+              : "Este jogo está na fila. Se quiser, atualize só ele agora."}
+        </Empty>
+      ) : (
+        <>
+          {(game.achStatus === "error" || game.achStatus === "private") && (
+            <p className="mb-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
+              A última atualização falhou. Este é o progresso da leitura anterior.
+            </p>
+          )}
+          <nav className="segmented mb-7" aria-label="Seções do jogo">
+            {TABS.map((t) => (
+              <Link
+                key={t.id}
+                href={`/jogo/${game.appId}?aba=${t.id}`}
+                scroll={false}
+                aria-current={tab === t.id ? "page" : undefined}
+              >
+                {t.label}
+              </Link>
+            ))}
+          </nav>
+          {tab === "conquistas" && <AchievementList achievements={achievements} gameName={game.name} active={game.activeApiName} />}
+          {tab === "roteiro" && <GameRoteiro repo={repo} game={game} achievements={achievements} base="/jogo" />}
+        </>
+      )}
+    </>
+  );
+}

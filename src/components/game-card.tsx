@@ -1,0 +1,62 @@
+import Link from "next/link";
+import { ago, hours } from "@/lib/format";
+import { gameHref } from "@/lib/links";
+import { gameState, percent } from "@/lib/progress";
+import type { Game } from "@/lib/types";
+import { cn } from "@/lib/utils";
+import { GameCover } from "./art";
+import { ProgressBar } from "./progress-bar";
+
+export function stateText(g: Game): string {
+  const s = gameState(g);
+  if (s === "unavailable") return "Sem conquistas na Steam";
+  if (s === "unread") {
+    return g.achStatus === "private" ? "Perfil privado na Steam" : g.achStatus === "error" ? "A Steam não respondeu" : "Buscando conquistas";
+  }
+  if (s === "completed") return `${g.total} de ${g.total}`;
+  return `${g.unlocked} de ${g.total}`;
+}
+
+/** `left` troca "13 de 16" por "Faltam 3". */
+export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; tags?: boolean }) {
+  const done = gameState(g) === "completed";
+  return (
+    <Link href={gameHref(g.appId)} className="game-card group block min-w-0">
+      {/* Jogo em 100% ganha uma moldura no lugar da barra azul. */}
+      <span className={cn("cover block rounded-md p-[3px]", done ? "plate" : "bg-transparent")}>
+        <GameCover game={g} className="transition-[filter] duration-200 group-hover:brightness-110" />
+      </span>
+      <span className="mt-2 block px-[3px]">
+        <span className="line-clamp-2 text-sm font-medium leading-snug">{g.name}</span>
+      </span>
+      <span className="nums mt-1 flex justify-between gap-2 px-[3px] text-[0.8125rem] text-ink-2">
+        <span>{left && g.total > g.unlocked ? `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}` : stateText(g)}</span>
+        {g.total > 0 && <span className={done ? "font-semibold text-done" : "text-ink"}>{percent(g.unlocked, g.total)}%</span>}
+      </span>
+      {g.total > 0 && !done && <ProgressBar unlocked={g.unlocked} total={g.total} label={`Progresso em ${g.name}`} className="mx-[3px] mt-2 w-auto" />}
+      {tags && g.tags.length > 0 && <span className="mt-2 block truncate px-[3px] text-xs text-ink-3">{g.tags.slice(0, 2).join(", ")}</span>}
+    </Link>
+  );
+}
+
+export function GameRow({ game: g }: { game: Game }) {
+  const done = gameState(g) === "completed";
+  return (
+    <Link href={gameHref(g.appId)} className="grid grid-cols-[2.5rem_1fr_auto] items-center gap-x-4 border-b border-line py-2.5 hover:bg-panel md:grid-cols-[2.5rem_minmax(0,1fr)_7rem_6rem_12rem_3.5rem] md:px-2">
+      <GameCover game={g} small className={cn("w-10", done && "ring-2 ring-done-2")} />
+      <span className="min-w-0">
+        <span className="block truncate font-medium">{g.name}</span>
+        <span className="nums text-[0.8125rem] text-ink-2 md:hidden">{stateText(g)}</span>
+      </span>
+      <span className="nums hidden text-sm text-ink-2 md:block">{g.lastPlayedAt ? ago(g.lastPlayedAt) : g.playtimeMinutes ? "" : "Nunca jogado"}</span>
+      <span className="nums hidden text-right text-sm text-ink-2 md:block">{g.playtimeMinutes > 0 ? hours(g.playtimeMinutes) : ""}</span>
+      <span className="hidden md:block">
+        <span className="nums block text-[0.8125rem] text-ink-2">{stateText(g)}</span>
+        {g.total > 0 && <ProgressBar unlocked={g.unlocked} total={g.total} label={`Progresso em ${g.name}`} className="mt-1.5" />}
+      </span>
+      <span className={cn("nums text-right font-semibold", done ? "text-done" : "text-ink")}>
+        {g.total > 0 ? `${percent(g.unlocked, g.total)}%` : ""}
+      </span>
+    </Link>
+  );
+}

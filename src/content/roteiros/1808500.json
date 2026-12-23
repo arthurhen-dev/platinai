@@ -1,0 +1,401 @@
+{
+  "appId": 1808500,
+  "name": "ARC Raiders",
+  "updatedAt": "2026-12-22",
+  "summary": "O jogo é todo online e pede entre 60 e 120 horas ou mais, conforme sua habilidade e seu grupo. O que mais pega é chegar ao nível 75, dar o golpe final na Rainha e os truques envolvendo outros jogadores. Só uma conquista tem armadilha: não parta na Expedição antes do nível 75.",
+  "playthroughs": null,
+  "estHours": 90,
+  "stages": [
+    {
+      "title": "Primeiras rodadas",
+      "body": "Jogue na Represa com equipamento grátis até pegar o ritmo e volte vivo sempre que der. Nos intervalos, instale e melhore sua primeira estação e passe no Campo de Treinamento. Priorize a árvore de Survival e aumente o baú cedo.",
+      "achievements": [
+        "Expl04",
+        "Expl01",
+        "PvE01",
+        "PvE02",
+        "PvE13",
+        "PvE10",
+        "Meta08",
+        "Meta10",
+        "Meta09",
+        "Misc03",
+        "PvE11",
+        "Expl06",
+        "Misc04"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Oficina, armas e mapas",
+      "body": "Com Cidade Soterrada e Espaçoporto liberados, saqueie pensando nas peças que as estações pedem. Melhore uma arma até o Nível IV e leve duas de Nível II para a mesma rodada. O valor extraído vai somando no fundo.",
+      "achievements": [
+        "Expl02",
+        "Meta04",
+        "Meta03",
+        "Meta01",
+        "Meta02",
+        "Meta07"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Truques de extração e do mapa",
+      "body": "Reserve rodadas com equipamento barato só para estes objetivos. Vários dependem de esperar o relógio ou de cair de propósito, então não leve nada que faça falta.",
+      "achievements": [
+        "Expl05",
+        "Misc01",
+        "Misc02",
+        "Misc06",
+        "PvP02",
+        "Misc08",
+        "Misc11",
+        "Misc05",
+        "Meta11",
+        "Misc07",
+        "Misc12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Time e desconhecidos",
+      "body": "Chame amigos para as conquistas de reviver e de abandonar um colega. Com estranhos, vá na paz: extraia junto, ajude e leve um Desfibrilador sobrando.",
+      "achievements": [
+        "Meta05",
+        "Misc09",
+        "PvP06",
+        "PvP08",
+        "Misc10"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Combate entre Combatentes",
+      "body": "Aqui o alvo são outros jogadores. Granadas em lugar fechado e a Ferramenta de Combatente para finalizar cobrem quase tudo; o Detector Dedo-duro exige paciência e um pouco de sorte.",
+      "achievements": [
+        "PvP04",
+        "PvP01",
+        "PvP03",
+        "PvP05",
+        "PvP07"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Caça aos ARCs grandes",
+      "body": "Comece por Fogueteiro e Baluarte, que também rendem peças para a Oficina. Junte Hullcracker, munição e Matilhas antes de encarar a Rainha.",
+      "achievements": [
+        "PvE03",
+        "PvE05",
+        "PvE12",
+        "PvE06",
+        "PvE04",
+        "PvE07",
+        "PvE09",
+        "PvE08"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Reta final",
+      "body": "Sobram as marcas longas: 100 extrações e o nível 75. Continue saqueando e derrubando ARCs grandes até fechar as duas.",
+      "achievements": [
+        "Expl03",
+        "Meta06"
+      ],
+      "warnings": [
+        "Não conclua a partida da Expedição antes do nível 75: ela zera o seu nível."
+      ]
+    }
+  ],
+  "achievements": {
+    "Expl01": {
+      "how": "Abra e vasculhe 50 contentores. Conta no total, não por rodada, então sai sozinho nas primeiras horas.",
+      "missable": false,
+      "online": true
+    },
+    "Expl02": {
+      "how": "Volte vivo pelo menos uma vez de cada um dos três mapas: Represa, Cidade Soterrada e Espaçoporto. No começo só a Represa está aberta; a Cidade Soterrada libera após 6 partidas e o Espaçoporto após 12.",
+      "missable": false,
+      "online": true
+    },
+    "Expl04": {
+      "how": "Complete sua primeira extração. Qualquer ponto de retorno serve.",
+      "missable": false,
+      "online": true
+    },
+    "Meta09": {
+      "how": "Suba até o nível 10. Saquear contentores já dá XP, então basta jogar normalmente.",
+      "missable": false,
+      "online": true
+    },
+    "Meta08": {
+      "how": "Na Oficina, em Speranza, construa qualquer estação nova.",
+      "missable": false,
+      "online": true
+    },
+    "Meta10": {
+      "how": "Junte os materiais pedidos e melhore uma estação qualquer da Oficina para o nível 2.",
+      "missable": false,
+      "online": true
+    },
+    "PvE01": {
+      "how": "Some 1.000 de dano em inimigos ARC. É cumulativo e vem cedo.",
+      "missable": false,
+      "online": true
+    },
+    "PvE02": {
+      "how": "Destrua 50 inimigos ARC no total. Vai caindo naturalmente enquanto você saqueia.",
+      "missable": false,
+      "online": true
+    },
+    "PvE13": {
+      "how": "Mire em um dos propulsores da Vespa, não no corpo, até a peça se soltar. As Vespas da Represa aparecem logo no início do jogo.",
+      "missable": false,
+      "online": true
+    },
+    "PvE10": {
+      "how": "Leve um Costurador, arma inicial que você fabrica ou recebe no equipamento grátis, e derrube um Dedo-duro com ele. Atire no centro do drone em vez de mirar nas hélices.",
+      "missable": false,
+      "online": true
+    },
+    "PvE11": {
+      "how": "No Campo de Treinamento, pegue armas básicas na estação do local e acerte os alvos com quatro modelos diferentes.",
+      "missable": false,
+      "online": true
+    },
+    "Misc03": {
+      "how": "Entre no Campo de Treinamento, que abre depois de 4 rodadas na Represa. Houve relatos de a conquista não vir de primeira; se acontecer, saia e entre de novo.",
+      "missable": false,
+      "online": true
+    },
+    "Misc04": {
+      "how": "Escolha uma arma que aceite quatro tipos de acessório e encaixe um de cada tipo nela.",
+      "missable": false,
+      "online": true
+    },
+    "Expl06": {
+      "how": "Abra uma sala trancada com a chave certa. A missão inicial Greasing Her Palms já entrega uma chave da Represa, e a porta do Water Treatment Control é uma das mais usadas.",
+      "missable": false,
+      "online": true
+    },
+    "Meta04": {
+      "how": "Entre em uma rodada com duas armas de Nível II ou mais equipadas. Dá para melhorar armas de Nível I na bancada de armas da Oficina ou usar as que achar no saque.",
+      "missable": false,
+      "online": true
+    },
+    "Meta03": {
+      "how": "Melhore uma arma na bancada de armas até o Nível IV. Partir de uma arma que já esteja no Nível III encurta o caminho, mas receber uma Nível IV pronta de missão não conta.",
+      "missable": false,
+      "online": true
+    },
+    "Meta07": {
+      "how": "Leve cinco estações da Oficina ao nível 3. Valem Gunsmith, Gear Bench, Explosives, Refiner, Utility e Medical Lab; a bancada inicial e o Scrappy ficam de fora. As melhorias pedem peças de ARCs grandes, como Leaper, Baluarte, Bombardier e Fogueteiro.",
+      "missable": false,
+      "online": true
+    },
+    "Meta06": {
+      "how": "Chegue ao nível 75. O XP se acumula entre partidas: saqueie tudo, inclusive contentores vazios, e derrube Baluartes e Bombardiers. Partir na Expedição zera o seu nível, então só aceite depois da conquista.",
+      "missable": true,
+      "online": true
+    },
+    "Expl03": {
+      "how": "Extraia 100 vezes, por ponto de retorno ou Escotilha de Combatente. Sair caído também conta, desde que não tenha sido nocauteado. Se faltar pouco no fim, entre e vá direto para a saída mais próxima.",
+      "missable": false,
+      "online": true
+    },
+    "Meta01": {
+      "how": "Em uma única rodada, saia com 50.000 a mais em itens do que levou. Entre com equipamento barato e a mochila vazia; os cestos de comida do evento Lush Blooms ajudam a encher.",
+      "missable": false,
+      "online": true
+    },
+    "Meta02": {
+      "how": "Acumule 1.000.000 em valor de itens extraídos somando todas as rodadas.",
+      "missable": false,
+      "online": true
+    },
+    "Meta05": {
+      "how": "Reviva colegas do seu próprio time dez vezes, segurando o comando de reviver ou usando Desfibrilador. É a conquista que obriga a jogar em grupo.",
+      "missable": false,
+      "online": true
+    },
+    "PvP06": {
+      "how": "Encontre um Combatente de fora do seu time em um ponto de retorno e saiam juntos. Chegue sem atacar quem já está esperando a extração.",
+      "missable": false,
+      "online": true
+    },
+    "PvP08": {
+      "how": "Receba dez agradecimentos por coisas que você fez. Largar itens para os colegas, curar e reviver são as formas mais fáceis de ganhar um obrigado.",
+      "missable": false,
+      "online": true
+    },
+    "Misc09": {
+      "how": "Jogue em grupo e extraia deixando um colega do time na superfície. Combine com alguém.",
+      "missable": false,
+      "online": true
+    },
+    "Misc10": {
+      "how": "Leve um Desfibrilador e use em um Combatente caído que não seja do seu time. O item aparece no saque, no equipamento grátis e na loja da clínica por 3.000 moedas, a partir do nível 12.",
+      "missable": false,
+      "online": true
+    },
+    "Expl05": {
+      "how": "Saia por uma Escotilha de Combatente, que precisa de chave própria. Ela é vendida pelo comerciante de segurança por 9.000 moedas a partir do nível 12, ou feita na estação Utility nível 2. As escotilhas não aparecem em Night Raid nem em Electromagnetic Storm.",
+      "missable": false,
+      "online": true
+    },
+    "Misc01": {
+      "how": "Extraia com menos de 5 segundos no relógio da rodada, que começa em 30 minutos. A escotilha é a forma mais tranquila.",
+      "steps": [
+        "Leve a chave e espere ao lado de uma Escotilha de Combatente.",
+        "Abra o painel com cerca de 20 segundos restantes.",
+        "Entre na escotilha quando o relógio marcar menos de 5."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Misc02": {
+      "how": "Extraia estando caído, mas ainda não nocauteado.",
+      "steps": [
+        "Chame a extração e fique dentro da área do ponto de retorno.",
+        "Com uns 15 segundos no terminal, jogue uma granada nos seus pés para cair.",
+        "Espere a contagem acabar sem ser finalizado."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Misc06": {
+      "how": "Continue na superfície até o tempo da rodada zerar. Se quiser sobreviver, fique colado em um ponto de retorno já ativado; quem está longe morre e perde o que carrega.",
+      "missable": false,
+      "online": true
+    },
+    "PvP02": {
+      "how": "Você precisa cair e ser nocauteado por outro jogador dentro de um ponto de retorno. Se não vier por azar, peça para alguém finalizar você no elevador, usando equipamento barato.",
+      "missable": false,
+      "online": true
+    },
+    "Misc08": {
+      "how": "Corra e agache em uma ladeira longa e íngreme para escorregar 80 metros sem parar. As encostas da Represa entre o Pipeline e a torre de controle servem bem.",
+      "missable": false,
+      "online": true
+    },
+    "Misc11": {
+      "how": "No Espaçoporto, religue o gerador de uma Torre de Lançamento e suba pela tirolesa até o topo.",
+      "steps": [
+        "Ache uma bateria retangular perto dos bunkers com escada ou dentro dos propulsores do foguete.",
+        "Leve a bateria pela rampa da torre até a sala embaixo da passarela.",
+        "Encaixe no gerador e puxe a alavanca.",
+        "Use a tirolesa de uma das salas que se abriram ao lado."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Misc05": {
+      "how": "Cause dano em qualquer inimigo a mais de 250 metros. Marque o alvo para ver a distância. O Dedo-duro perto da torre de controle da Represa é um alvo bom, mas ele vem atrás de você depois.",
+      "missable": false,
+      "online": true
+    },
+    "Meta11": {
+      "how": "Dispare o alarme de dois carros diferentes na mesma rodada; repetir o mesmo carro não vale. Procure veículos com faróis e lanternas acesos e encoste neles.",
+      "missable": false,
+      "online": true
+    },
+    "Misc07": {
+      "how": "Use uma estação de pedido de Entrega de Suprimentos, dispare o sinalizador e fique parado no lugar onde a carga vai cair.",
+      "missable": false,
+      "online": true
+    },
+    "Misc12": {
+      "how": "O jeito mais simples é sofrer os três efeitos você mesmo, com equipamento que não faça falta.",
+      "steps": [
+        "Leve Jolt Mine, Gas Grenade e uma Blaze Grenade ou Fireball Burner.",
+        "Fique de costas para uma parede e coloque a Jolt Mine no chão.",
+        "Jogue a Gas Grenade na parede à sua frente.",
+        "Troque rápido para a granada de fogo e jogue na mina, para tomar choque e queimar dentro do gás."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "PvE03": {
+      "how": "Chegue a 100 inimigos ARC destruídos no total. É a continuação natural da conquista de 50.",
+      "missable": false,
+      "online": true
+    },
+    "PvE05": {
+      "how": "Junte três ARCs e acerte todos com a mesma granada Matilha. A missão Out of the Shadows, da Shani, dá três granadas dessas. Deixar um Dedo-duro chamar reforços ajuda a agrupar os alvos.",
+      "missable": false,
+      "online": true
+    },
+    "PvE06": {
+      "how": "Quebre os dois propulsores do Fogueteiro para derrubá-lo e termine o serviço. Só quem dá o golpe final leva a conquista.",
+      "missable": false,
+      "online": true
+    },
+    "PvE04": {
+      "how": "Fique em pé sobre um Fogueteiro e cause 50 de dano em qualquer inimigo. Pule nele a partir de um telhado, como os do oeste da Cidade Soterrada, ou atordoe o bicho e suba depois que ele cair.",
+      "missable": false,
+      "online": true
+    },
+    "PvE07": {
+      "how": "Mire nas juntas das pernas do Baluarte e no cilindro das costas. Explosivos, Matilha e Hullcracker aceleram muito.",
+      "missable": false,
+      "online": true
+    },
+    "PvE09": {
+      "how": "Chegue por trás da Sentinela e bata nela com a Ferramenta de Combatente. Ela costuma aparecer na muralha rompida da Represa e no telhado do prédio Departure, no Espaçoporto.",
+      "missable": false,
+      "online": true
+    },
+    "PvE12": {
+      "how": "Com dois drones ARC próximos um do outro, acerte um deles com a Granada de Chamariz para o vizinho atirar nele. A granada vem do saque ou do projeto recebido na missão Greasing Her Palms.",
+      "missable": false,
+      "online": true
+    },
+    "PvE08": {
+      "how": "A Rainha aparece no evento Harvester, na Represa, no Espaçoporto ou em Blue Gate. Você precisa dar o golpe final.",
+      "steps": [
+        "Leve um Hullcracker com munição e granadas Matilha.",
+        "Atire de um lugar coberto: a sala Power Generation na Represa, ou a torre e os prédios do sudoeste no Espaçoporto.",
+        "Saia da frente do laser azul e dos foguetes.",
+        "Guarde as Matilhas para o fim e garanta o último dano."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "PvP04": {
+      "how": "Derrube outro jogador e finalize até o nocaute.",
+      "missable": false,
+      "online": true
+    },
+    "PvP01": {
+      "how": "Nocauteie 10 Combatentes no total. O contador soma todas as rodadas.",
+      "missable": false,
+      "online": true
+    },
+    "PvP03": {
+      "how": "Derrube um jogador de fora do time com dano de granada. Granadas com pavio em salas pequenas funcionam melhor; a sala de segurança subterrânea de Blue Gate é um ponto conhecido.",
+      "missable": false,
+      "online": true
+    },
+    "PvP05": {
+      "how": "Deixe um Combatente caído e finalize com a Ferramenta de Combatente em vez da arma.",
+      "missable": false,
+      "online": true
+    },
+    "PvP07": {
+      "how": "Pegue um Detector Dedo-duro nos restos de um Dedo-duro destruído. Use o item perto de outro jogador e deixe os ARCs chamados por ele derrubarem o alvo; o seu tiro não pode ser o que derruba.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/arc-raiders-trophy-guide-roadmap/",
+      "title": "PowerPyx: Arc Raiders Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://space4games.com/en/games-en/arc-raiders-trophy-guide/",
+      "title": "Space4Games: Arc Raiders Trophy Guide"
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "appId": 3764200,
+  "name": "Resident Evil Requiem",
+  "updatedAt": "2026-12-22",
+  "summary": "São cerca de 20 horas em três campanhas: uma no Casual pegando tudo, uma rápida sem cura nem coletor de sangue e uma no Insano com armas infinitas. O que mais pega são os coletáveis, porque não existe seleção de capítulos. Saves manuais por área salvam o seu 100%.",
+  "playthroughs": 3,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "1ª campanha: Centro de Cuidados com a Grace",
+      "body": "Jogue no Casual com um guia de coletáveis aberto. Mantenha um save manual por área. Resolva o analisador de sangue, guarde um injetor hemolítico para o Chef e só saia com cofres, arquivos e bonecos conferidos.",
+      "achievements": [
+        "1",
+        "15",
+        "17",
+        "18",
+        "19",
+        "20",
+        "2",
+        "33",
+        "34",
+        "35",
+        "36",
+        "39",
+        "3",
+        "4"
+      ],
+      "warnings": [
+        "Não existe seleção de capítulos: ao deixar o Centro de Cuidados, o que ficou para trás só volta com um save antigo ou outra campanha."
+      ]
+    },
+    {
+      "title": "1ª campanha: Leon em Raccoon City",
+      "body": "Explore tudo com o Leon antes de cada saída de área. Compre, melhore armas e fabrique cada receita dele. As ações rápidas de combate também cabem aqui.",
+      "achievements": [
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "5",
+        "38",
+        "40",
+        "30",
+        "29",
+        "6",
+        "7"
+      ],
+      "warnings": [
+        "Os brotos da Planta 43 e os contêineres da BSAA ficam em áreas que você deixa para trás."
+      ]
+    },
+    {
+      "title": "1ª campanha: ARK e final",
+      "body": "Feche as últimas listas de arquivos e bonecos e tente a língua do Carnífice. Guarde um save manual antes da escolha final e libere Elpis.",
+      "achievements": [
+        "22",
+        "8",
+        "9",
+        "32",
+        "31",
+        "41",
+        "42",
+        "10",
+        "11"
+      ],
+      "warnings": [
+        "Escolha liberar Elpis no final.",
+        "Confira 75 arquivos e 25 bonecos antes de terminar."
+      ]
+    },
+    {
+      "title": "Sangue antes da segunda campanha",
+      "body": "Volte a um save da primeira campanha e complete os contadores de sangue, já que na próxima você não vai usar o coletor. Aproveite para comprar a faca inquebrável por 5.000 CP.",
+      "achievements": [
+        "21",
+        "45"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "2ª campanha: Casual rápida e limpa",
+      "body": "Junte três desafios em uma só corrida: menos de 4 horas, sem cura e sem coletor de sangue. Salve bastante e recarregue se levar muito dano.",
+      "achievements": [
+        "43",
+        "48",
+        "49"
+      ],
+      "warnings": [
+        "Uma erva, um injetor vital ou um uso do coletor de sangue já estraga a corrida: recarregue o save anterior.",
+        "O final precisa ser liberar Elpis."
+      ]
+    },
+    {
+      "title": "3ª campanha: Insano",
+      "body": "Compre munição infinita e lança-foguetes infinito antes de começar. Use uma fita de tinta em qualquer máquina de escrever e siga pela história. Terminar aqui também cobre os modos Moderno e Clássico.",
+      "achievements": [
+        "16",
+        "14",
+        "13",
+        "12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Extras e contadores",
+      "body": "Gaste os CP que sobraram em modelos e artes e abra cada um na galeria. As duas coleções juntas custam 10.000 CP. Se inimigos ou créditos ainda faltarem, qualquer campanha soma.",
+      "achievements": [
+        "46",
+        "47",
+        "37",
+        "44"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "1": {
+      "how": "Vem sozinha na história, depois do primeiro trecho com o Leon em Wrenwood.",
+      "missable": false,
+      "online": false
+    },
+    "2": {
+      "how": "Avance na história até descer ao Porão do Centro de Cuidados.",
+      "missable": false,
+      "online": false
+    },
+    "3": {
+      "how": "Avance na história até sair no pátio do Centro de Cuidados.",
+      "missable": false,
+      "online": false
+    },
+    "4": {
+      "how": "Vem quando você escapa do Centro de Cuidados na história.",
+      "missable": false,
+      "online": false
+    },
+    "5": {
+      "how": "Com o Leon, desça na plataforma suspensa até o térreo. Faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "6": {
+      "how": "Continue a história com o Leon até chegar à delegacia, o R.P.D.",
+      "missable": false,
+      "online": false
+    },
+    "7": {
+      "how": "Vença a luta obrigatória contra o Supertirano.",
+      "missable": false,
+      "online": false
+    },
+    "8": {
+      "how": "Siga a história até encontrar a ARK.",
+      "missable": false,
+      "online": false
+    },
+    "9": {
+      "how": "Vem quando você começa a explorar os andares inferiores da ARK.",
+      "missable": false,
+      "online": false
+    },
+    "10": {
+      "how": "No final, escolha liberar Elpis. A outra opção leva a um desfecho que não dá esta conquista, então faça um save manual antes da decisão.",
+      "missable": true,
+      "online": false
+    },
+    "11": {
+      "how": "Termine a história em qualquer dificuldade, até na Casual. Ela também libera o modo Insano.",
+      "missable": null,
+      "online": false
+    },
+    "12": {
+      "how": "Termine a história no Padrão (Moderno) ou acima. A campanha no Insano já cobre esta.",
+      "missable": null,
+      "online": false
+    },
+    "13": {
+      "how": "Termine a história no Padrão (Clássico) ou acima. A campanha no Insano já cobre esta.",
+      "missable": null,
+      "online": false
+    },
+    "14": {
+      "how": "Termine a história no Insano, liberado após zerar uma vez. Compre antes, com os pontos CP dos desafios, a munição infinita e o lança-foguetes infinito: com eles a campanha leva cerca de 3 horas.",
+      "missable": null,
+      "online": false
+    },
+    "15": {
+      "how": "Jogando com a Grace, guarde qualquer item em uma Caixa de Itens.",
+      "missable": true,
+      "online": false
+    },
+    "16": {
+      "how": "Salve na máquina de escrever usando uma fita de tinta. As fitas só são usadas no Clássico e no Insano, então faça na campanha Insana.",
+      "missable": true,
+      "online": false
+    },
+    "17": {
+      "how": "Com a Grace, use uma gazua em uma gaveta trancada no começo do Centro de Cuidados. Há gazuas perto da sala do pesquisador-chefe e nos corredores das alas leste e oeste.",
+      "missable": true,
+      "online": false
+    },
+    "18": {
+      "how": "Chegue por trás de um zumbi sem ser visto e aplique o injetor hemolítico. O que você acha na sala de exames já serve.",
+      "missable": true,
+      "online": false
+    },
+    "19": {
+      "how": "Com a Grace, resolva o analisador do laboratório de sangue deixando todos os átomos vermelhos. Isso também abre caminho para as conquistas de criação com sangue.",
+      "missable": true,
+      "online": false
+    },
+    "20": {
+      "how": "Depois de liberar uma receita no analisador, fabrique um item que use o sangue do coletor.",
+      "missable": true,
+      "online": false
+    },
+    "21": {
+      "how": "Gaste 300 microamostras de sangue infectado em fabricação. Se faltar pouco, faça um save, gaste e recarregue para repetir.",
+      "missable": true,
+      "online": false
+    },
+    "22": {
+      "how": "Acerte a Garota com o revólver Requiem até ela ficar atordoada. O melhor momento é na estação de tratamento de água, durante a parte dos interruptores de energia.",
+      "missable": true,
+      "online": false
+    },
+    "23": {
+      "how": "Quebre um boneco do Mr. Raccoon com tiro ou golpe. O primeiro aparece cedo.",
+      "missable": true,
+      "online": false
+    },
+    "24": {
+      "how": "Com o Leon, use o comando de aparar com o machado no instante em que o zumbi ataca. Um inimigo sozinho é o melhor treino.",
+      "missable": true,
+      "online": false
+    },
+    "25": {
+      "how": "Com o Leon, pegue a arma que um inimigo derrubou e arremesse. Dá para fazer já no prólogo em Wrenwood.",
+      "missable": true,
+      "online": false
+    },
+    "26": {
+      "how": "Com o Leon, finalize três zumbis com o Machado Tático. Costuma sair naturalmente.",
+      "missable": true,
+      "online": false
+    },
+    "27": {
+      "how": "Com o Leon, compre qualquer coisa em uma Caixa de Suprimentos. O acampamento central de Raccoon City é um bom lugar.",
+      "missable": true,
+      "online": false
+    },
+    "28": {
+      "how": "Com o Leon, encaixe uma peça em uma arma. O Compensador fica em um armário empenado no sótão do Centro de Cuidados.",
+      "missable": true,
+      "online": false
+    },
+    "29": {
+      "how": "Na perseguição de moto, atire para interromper um dos disparos de lança-foguetes do Victor. Existem duas chances; se perder ambas, recarregue o salvamento automático.",
+      "missable": true,
+      "online": false
+    },
+    "30": {
+      "how": "Com o Leon, fabrique pelo menos uma vez cada um dos 9 itens da lista dele. Os materiais que faltarem aparecem no centro de Raccoon City.",
+      "missable": true,
+      "online": false
+    },
+    "31": {
+      "how": "Espere três zumbis se alinharem em um corredor e dispare a Requiem uma vez. Todos precisam morrer com o mesmo tiro.",
+      "missable": true,
+      "online": false
+    },
+    "32": {
+      "how": "Com o Leon na ARK, encare um Carnífice β2 e apare com o machado quando ele lançar a língua. Pede paciência; faça um save antes.",
+      "missable": true,
+      "online": false
+    },
+    "33": {
+      "how": "Mate o Chef Zumbi na cozinha do Centro de Cuidados. O injetor hemolítico aplicado por trás resolve de uma vez; sem ele, mire na cabeça.",
+      "missable": true,
+      "online": false
+    },
+    "34": {
+      "how": "Derrote as duas zumbis cantoras do Centro de Cuidados: uma no bar e lounge, a outra na sala de conferências.",
+      "missable": true,
+      "online": false
+    },
+    "35": {
+      "how": "Com a Grace, mate o Chunk da ala leste do Centro de Cuidados. Se ficar difícil, deixe para uma campanha com munição infinita.",
+      "missable": true,
+      "online": false
+    },
+    "36": {
+      "how": "No Centro de Cuidados, faça o zumbi cego atacar outro zumbi.",
+      "steps": [
+        "Pegue uma garrafa vazia no refeitório da ala oeste.",
+        "Vá até a sala de espera, onde o cego divide espaço com outro zumbi.",
+        "Use a garrafa para atrair o cego na direção do outro.",
+        "Se não der certo, tente na sala de arquivos."
+      ],
+      "missable": true,
+      "online": false
+    },
+    "37": {
+      "how": "Some 300 inimigos derrotados. O contador junta todas as campanhas e fecha sozinho.",
+      "missable": null,
+      "online": false
+    },
+    "38": {
+      "how": "Com o Leon, destrua os 9 brotos da Planta 43 nos trechos do trem e das cavernas. Só o primeiro é obrigatório, então explore as cavernas por completo antes de sair.",
+      "missable": true,
+      "online": false
+    },
+    "39": {
+      "how": "Com a Grace, abra os 5 cofres da história. Siga uma lista de localizações e códigos na primeira campanha.",
+      "missable": true,
+      "online": false
+    },
+    "40": {
+      "how": "Com o Leon, abra os 3 contêineres da BSAA na parte leste de Raccoon City.",
+      "missable": true,
+      "online": false
+    },
+    "41": {
+      "how": "Leia os 75 arquivos da história. Confira a lista a cada área, porque não existe seleção de capítulos.",
+      "missable": true,
+      "online": false
+    },
+    "42": {
+      "how": "Destrua os 25 bonecos do Mr. Raccoon. Tiro ou golpe valem; siga uma lista por área.",
+      "missable": true,
+      "online": false
+    },
+    "43": {
+      "how": "Termine em até 4 horas escolhendo liberar Elpis no final. No Casual, com o mapa já conhecido, dá para fechar por volta de 3 horas.",
+      "missable": true,
+      "online": false
+    },
+    "44": {
+      "how": "Some 200.000 créditos. É cumulativo entre campanhas, então vem com o tempo.",
+      "missable": null,
+      "online": false
+    },
+    "45": {
+      "how": "Recolha 5.000 microamostras com o coletor de sangue, somando todas as campanhas. Para acelerar, use bolsas de transfusão e recarregue um save perto de bastante sangue.",
+      "missable": null,
+      "online": false
+    },
+    "46": {
+      "how": "Compre os 44 modelos por 100 CP cada e abra todos na galeria. Deixe para o fim, quando os pontos sobrarem.",
+      "missable": null,
+      "online": false
+    },
+    "47": {
+      "how": "Compre as 56 artes conceituais por 100 CP cada e veja uma por uma. Também fica para o fim.",
+      "missable": null,
+      "online": false
+    },
+    "48": {
+      "how": "Termine a história sem usar nenhuma erva ou injetor vital. Faça no Casual e confira o contador, que precisa ficar em zero.",
+      "missable": true,
+      "online": false
+    },
+    "49": {
+      "how": "Termine a história sem usar o coletor de sangue. O mais seguro é nem pegar o aparelho com a Grace.",
+      "missable": true,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/resident-evil-requiem-trophy-guide-roadmap/",
+      "title": "PowerPyx: Resident Evil Requiem Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://space4games.com/en/games-en/resident-evil-requiem-trophy-guide/",
+      "title": "Space4Games: Resident Evil Requiem Trophy Guide"
+    }
+  ]
+}

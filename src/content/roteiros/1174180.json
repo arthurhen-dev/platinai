@@ -1,0 +1,418 @@
+{
+  "appId": 1174180,
+  "name": "Red Dead Redemption 2",
+  "updatedAt": "2026-12-22",
+  "summary": "É uma das platinas mais longas: cerca de 200 horas no Modo História e mais umas 100 no Red Dead Online. Uma campanha basta, mas cinco conquistas se perdem se você avançar sem cuidado, quase todas até o Capítulo 4. O que mais pega são os 70 ouros, o 100% e o nível 50 online.",
+  "playthroughs": 1,
+  "estHours": 300,
+  "stages": [
+    {
+      "title": "Capítulos 1 a 4: tudo o que se perde",
+      "body": "Jogue honrado: cumprimente gente e solte os peixes que pescar. Faça as missões opcionais de Honra, uma atividade com companheiro em cada acampamento, a doação de $250, os 5 pedidos e as 4 propriedades. Tente os ouros já na primeira vez. Escolha um cavalo e fique com ele.",
+      "achievements": [
+        "Achievement2",
+        "Achievement1",
+        "Achievement19",
+        "Achievement16",
+        "Achievement26",
+        "Achievement14",
+        "Achievement3",
+        "Achievement34",
+        "Achievement32",
+        "Achievement18",
+        "Achievement4",
+        "Achievement5"
+      ],
+      "warnings": [
+        "Doação, pedidos e atividades com companheiros acabam junto com o Capítulo 4. Salve à parte no início de cada capítulo.",
+        "Uma missão opcional de Honra perdida em qualquer capítulo pode custar a conquista Dando uma Mãozinha.",
+        "Usar códigos de trapaça desativa as conquistas."
+      ]
+    },
+    {
+      "title": "Capítulos 5 e 6",
+      "body": "Feche as últimas missões opcionais de Honra no Capítulo 6. Antes do final, resolva a recompensa nos cinco estados. Passe em Saint Denis para a história do Marko Dragic, que abre no Capítulo 4.",
+      "achievements": [
+        "Achievement6",
+        "Achievement17",
+        "Achievement21",
+        "Achievement23",
+        "Achievement7",
+        "Achievement11",
+        "Achievement8"
+      ],
+      "warnings": [
+        "As missões de Honra do Capítulo 6 somem quando a história do Arthur termina."
+      ]
+    },
+    {
+      "title": "Epílogo e medalhas",
+      "body": "Termine o Epílogo e aproveite os ouros fáceis dele. Depois repita missões curtas até somar 70 medalhas. Já dá para visitar os túmulos e fechar a história do esquilo.",
+      "achievements": [
+        "Achievement9",
+        "Achievement10",
+        "Achievement13",
+        "Achievement25",
+        "Achievement27"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dinheiro, minijogos e estranhos",
+      "body": "Agora com o mapa livre, faça as linhas de desconhecidos, sente nos quatro minijogos e complete as gravuras rupestres. Salve, gaste $5.000 e volte o save.",
+      "achievements": [
+        "Achievement15",
+        "Achievement20",
+        "Achievement22",
+        "Achievement24",
+        "Achievement28"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Animais e 100%",
+      "body": "Estude e esfole cada espécie, com o compêndio aberto para saber o que falta. Pegue um peixe lendário e enfrente os 18 ursos. Com isso, sobra pouco para os 100%.",
+      "achievements": [
+        "Achievement31",
+        "Achievement33",
+        "Achievement29",
+        "Achievement30",
+        "Achievement12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Red Dead Online",
+      "body": "São 17 conquistas e umas 100 horas, quase tudo por causa do nível 50. Comece pela introdução e pelas compras. Depois jogue missões e eventos com um Bando, e as contagens pequenas caem no caminho.",
+      "achievements": [
+        "Achievement35",
+        "Achievement36",
+        "Achievement47",
+        "Achievement51",
+        "Achievement50",
+        "Achievement49",
+        "Achievement48",
+        "Achievement42",
+        "Achievement37",
+        "Achievement38",
+        "Achievement39",
+        "Achievement45",
+        "Achievement41",
+        "Achievement46",
+        "Achievement44",
+        "Achievement40",
+        "Achievement43"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "Achievement1": {
+      "how": "Termine o Capítulo 1, a parte da neve. É tudo missão obrigatória.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement2": {
+      "how": "Conclua a missão Assombrado por uma Lembrança, ainda no Capítulo 1.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement3": {
+      "how": "Termine o Capítulo 2. Antes de fechar, confira se já fez uma atividade com companheiro neste acampamento.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement4": {
+      "how": "Termine o Capítulo 3. De novo, faça antes uma atividade com alguém do acampamento.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement5": {
+      "how": "Termine o Capítulo 4. É o ponto sem volta das conquistas de acampamento, então só avance com doação, pedidos e atividades em dia.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement6": {
+      "how": "Termine o Capítulo 5. É curto e bem linear.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement7": {
+      "how": "Conclua a missão Adeus, Caro Amigo, no Capítulo 6.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement8": {
+      "how": "Conclua Sangue, Morte e Redenção, a missão que fecha o Capítulo 6 e leva ao Epílogo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement9": {
+      "how": "No Epílogo, conclua Uma Nova Jerusalém.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement10": {
+      "how": "Termine as duas partes do Epílogo. Os créditos marcam o fim da história.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement11": {
+      "how": "Faça todas as missões opcionais de Honra na mesma campanha. Elas somem conforme a história anda, e a \"Do Not Seek Absolution\", no Capítulo 6, só aparece com honra boa. Jogue honrado desde o início e confira a lista antes de fechar cada capítulo.",
+      "steps": [
+        "Cap. 2: Money Lending and Other Sins I, II e III; Good, Honest, Snake Oil; We Loved Once and True; Pouring Forth Oil",
+        "Cap. 3: The Course of True Love I, II e III; Money Lending and Other Sins IV",
+        "Cap. 4: Help a Brother Out; Brothers and Sisters, One and All; Fatherhood and Other Dreams; Money Lending and Other Sins V",
+        "Cap. 6: Do Not Seek Absolution; Of Men and Angels; The Course of True Love IV e V; Archaeology for Beginners",
+        "Cap. 6: Honor, Amongst Thieves; Money Lending and Other Sins VI e VII; Mrs. Sadie Adler, Widow"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "Achievement12": {
+      "how": "Chegue a 100% no total de conclusão, que só fecha depois da história. Abra o menu de progresso e vá riscando o que falta: missões, estranhos, colecionáveis, desafios e afins. As outras conquistas já cobrem boa parte.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement13": {
+      "how": "São 70 ouros entre as 104 missões que dão medalha, então pode pular as chatas. Para valer, os objetivos precisam sair todos na mesma tentativa. Olhe a lista antes de cada missão e tente na primeira vez, porque na repetição você joga com cavalo e armas piores. O Epílogo tem ouros fáceis.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement14": {
+      "how": "Faça pelo menos uma atividade com companheiro em cada um dos acampamentos dos Capítulos 2, 3 e 4. Pôquer e dominó no acampamento não contam.",
+      "steps": [
+        "Cap. 2: roubo a casa com o Javier ou caçada com o Charles",
+        "Cap. 3: assalto a diligência com Sean ou Bill, ou pescaria com Javier ou Kieran",
+        "Cap. 4: assalto a diligência com Micah ou Lenny, ou caçada com o Pearson"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "Achievement15": {
+      "how": "Jogue os quatro minijogos. Só sentar e começar a partida já conta.",
+      "steps": [
+        "Five Finger Fillet (faca): Strawberry ou Valentine",
+        "Blackjack: Rhodes ou Van Horn",
+        "Dominó: Saint Denis ou Emerald Ranch",
+        "Pôquer: Valentine ou Saint Denis"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement16": {
+      "how": "Pegue o esconderijo de dinheiro de 4 propriedades. São 7 possíveis, entre elas Chez Porter, a Aberdeen Pig Farm, a cabana Watson's Cabin e a Catfish Jacksons. Resolva nos Capítulos 2 e 3 e não mate os donos antes de descobrir onde está a reserva. Leve tudo, porque às vezes o item não conta.",
+      "missable": true,
+      "online": false
+    },
+    "Achievement17": {
+      "how": "Faça a missão de desconhecido \"A Bright Bouncing Boy\", do professor Marko Dragic, em Saint Denis, a partir do Capítulo 4. A primeira parte é de dia e a segunda de noite. Espere uns 2 dias no jogo e volte ao laboratório para ver o que aconteceu.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement18": {
+      "how": "Some $250 em roubos e saques. Reviste todo corpo depois dos tiroteios e isso vem sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement19": {
+      "how": "Coloque $250 na caixa de doações do acampamento, de uma vez ou aos poucos. A caixa só existe do Capítulo 2 ao 4. Uma barra de ouro da missão \"All That Glitters\" vale $500 na caixa e resolve de uma vez.",
+      "missable": true,
+      "online": false
+    },
+    "Achievement20": {
+      "how": "Gaste $5.000 em lojas; o valor vai somando. Dica: junte dinheiro, faça um save manual, gaste tudo no armeiro e no estábulo e, depois que a conquista cair, carregue o save para ter o dinheiro de volta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement21": {
+      "how": "Leve a honra ao extremo, para o bem ou para o mal. O limite máximo só abre no Capítulo 5, depois de \"Paradise Mercifully Escaped\". Se quiser ir pelo lado ruim, faça um save manual antes e volte nele, para não perder as missões de Honra.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement22": {
+      "how": "Termine 10 linhas inteiras de missões de desconhecidos, os pontos de interrogação brancos no mapa. Nem todas contam, então pode cair só lá pela 12ª.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement23": {
+      "how": "Tenha $250 de recompensa em todos os cinco estados ao mesmo tempo e aguente 3 dias. Um dos guias recomenda fazer antes do fim do Capítulo 6, porque em New Austin o Arthur já é procurado desde o começo. Ambarino é o estado mais chato.",
+      "steps": [
+        "Faça um save manual",
+        "Cometa crimes com testemunha em cada estado até dar $250",
+        "Em Ambarino, ande pela estrada com um corpo no cavalo até a lei aparecer",
+        "Durma até passarem 72 horas no jogo",
+        "Pague tudo no correio ou volte ao save"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement24": {
+      "how": "Complete uma única coleção. A mais rápida é a das gravuras rupestres: são 10, disponíveis desde o Capítulo 2. Cartões de cigarro, ossos de dinossauro e itens exóticos também servem, mas dão mais trabalho.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement25": {
+      "how": "Depois de terminar a história, visite os 9 túmulos dos companheiros que morreram e interaja com cada um.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement26": {
+      "how": "Entregue 5 itens pedidos por gente do acampamento, entre os Capítulos 2 e 4. Os pedidos surgem ao conversar, em geral de dia. Comece pelos fáceis e pegue cada pedido assim que aparecer.",
+      "steps": [
+        "Sean: um bourbon da loja geral",
+        "Bill: pomada de cabelo da loja geral",
+        "Pearson: um coelho",
+        "Hosea: 2 ginsengs americanos",
+        "Jack: um livro barato (Penny Dreadful)"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "Achievement27": {
+      "how": "Só dá para fechar no Epílogo. Conclua os 5 pedidos de caça da Sra. Hobbs, que ficam em cartazes perto dos correios, mandando os animais em estado perfeito. Ela convida você e entrega a estátua do esquilo. Coloque na lareira de Beecher's Hope; a estátua some e reaparece em outros lugares, e a conquista sai na sexta vez que você a encontrar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement28": {
+      "how": "Crie 30 itens diferentes. Repetir o mesmo não conta. Carne com orégano e carne com tomilho valem como receitas separadas, e munições especiais também entram.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement29": {
+      "how": "Esfole um exemplar de cada espécie que dá para esfolar. Animais lendários e os bichos de Guarma, no Capítulo 5, não são necessários. Já vá esfolando tudo o que caçar durante a história e use o compêndio para ver o que falta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement30": {
+      "how": "Estude cada animal com o binóculo ou mirando e apertando o botão de estudar, antes de atirar. Faça junto com a conquista de esfolar. Os lendários ficam de fora e você não precisa dos animais de Guarma.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement31": {
+      "how": "A pesca abre no Capítulo 2, com a missão \"A Fisher of Men\". O caminho garantido é um peixe lendário, ligado à missão de desconhecido \"A Fisher of Fish\".",
+      "missable": false,
+      "online": false
+    },
+    "Achievement32": {
+      "how": "Escolha uma arma no armeiro e compre todos os componentes: cabo, cano, raiamento e mira. Pistolas e revólveres saem mais baratos. Dá para salvar antes e recarregar depois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement33": {
+      "how": "Deixe o urso atacar você, escape do agarrão e mate ele, 18 vezes. A região entre Wallace Station e a Watson's Cabin tem bastante urso. Reserve algumas horas.",
+      "steps": [
+        "Acampe perto de Wallace Station e salve",
+        "Procure um urso e atire para provocar",
+        "Quando ele agarrar, aperte o botão indicado para se soltar",
+        "Mate com uma arma forte e recarregue ou durma para outro aparecer"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement34": {
+      "how": "Fique com o mesmo cavalo até o vínculo nível 4. Alimente, escove e faça carinho sempre que o ícone aparecer, e cavalgue muito com ele.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement35": {
+      "how": "Entre no Red Dead Online e jogue a introdução até o fim, já de volta ao acampamento.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement36": {
+      "how": "Entre em qualquer Série, como confronto ou corrida, e jogue até a partida acabar.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement37": {
+      "how": "Aceite 10 missões de personagens no modo livre. Vá variando de personagem para garantir a contagem.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement38": {
+      "how": "Participe de 5 Eventos do Modo Livre. Os convites aparecem na tela de tempos em tempos; aceite e fique até o evento terminar.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement39": {
+      "how": "Consiga 5 fivelas de ouro nos prêmios do online. Os de pontaria, combate e caça são os mais simples.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement40": {
+      "how": "Seja o MVP em 3 partidas com 4 jogadores ou mais. A Série de confronto comum é a mais fácil: jogue pela maior pontuação.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement41": {
+      "how": "Compre vagas no estábulo até ter 5 e encha todas com cavalos. Sai por volta de $1.700 no total, então guarde dinheiro.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement42": {
+      "how": "Suba até o nível 10. Vem naturalmente enquanto você faz as outras do online.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement43": {
+      "how": "Suba até o nível 50. É a conquista mais longa do online: 175.300 XP. Intercale missões, eventos e prêmios para não enjoar.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement44": {
+      "how": "Monte um Bando e atrapalhe a missão de modo livre de um Bando rival, com o seu grupo fazendo a ação que a derruba. Fique perto das estações de trem, onde essas missões passam bastante.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement45": {
+      "how": "Compre 5 melhorias de acampamento com o Cripps. As bandeiras de $50 são as mais baratas e contam.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement46": {
+      "how": "Fabrique 25 munições. As receitas são vendidas pelo receptador e vão abrindo conforme você sobe de nível.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement47": {
+      "how": "Crie um Bando Permanente. Custa $200 e a conquista sai na criação, sem precisar de mais ninguém.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement48": {
+      "how": "Crie 20 itens que não sejam munição. Cozinhar carne na fogueira do acampamento é o jeito mais simples.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement49": {
+      "how": "Cace, esfole e venda 20 itens ao açougueiro. Vendendo as partes separadas a conta sobe mais rápido.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement50": {
+      "how": "Colha 25 plantas pelo mapa. Vá pegando enquanto viaja de uma missão para outra.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement51": {
+      "how": "Junte um Bando com pelo menos 2 pessoas e termine uma missão de modo livre.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/",
+      "title": "PowerPyx: Red Dead Redemption 2 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://gamerguides.com/red-dead-redemption-2/guide/extras/trophy-guide/single-player-trophies-achievements",
+      "title": "Gamer Guides: RDR2 Single Player Trophies/Achievements"
+    },
+    {
+      "url": "https://www.gamerguides.com/red-dead-redemption-2/guide/extras/trophy-guide",
+      "title": "Gamer Guides: RDR2 Trophy Guide"
+    }
+  ]
+}

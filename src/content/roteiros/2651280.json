@@ -1,0 +1,352 @@
+{
+  "appId": 2651280,
+  "name": "Marvel's Spider-Man 2",
+  "updatedAt": "2026-12-22",
+  "summary": "A dificuldade não conta e nada se perde: é zerar, limpar os 14 distritos e comprar tudo, coisa de 25 a 35 horas. No PC entra também a conquista de terminar a história de novo no Novo Jogo+, o que leva o total para perto de 50 horas. O que mais toma tempo é o 100% da cidade.",
+  "playthroughs": 2,
+  "estHours": 50,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Vá pela campanha primeiro, porque trajes, poderes e coletáveis vão abrindo com ela. A dificuldade é livre. Aproveite as lutas grandes para puxar 6 inimigos com o Fluxo Reverso.",
+      "achievements": [
+        "DefeatSandman",
+        "EquipSuitVariant",
+        "CompleteAct1",
+        "ReverseFluxTargetCount",
+        "DefeatLizard",
+        "DefeatLi",
+        "DefeatKraven",
+        "VenomModeKills",
+        "VenoMJ",
+        "AntiVenomSymbioteKill",
+        "GoldenPath"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Passeio pela cidade",
+      "body": "São conquistas de poucos minutos cada. Caia de propósito, faça a sequência de acrobacias, visite o túmulo e a igreja, dê a volta no estádio e faça o voo até Astoria com as asas já melhoradas.",
+      "achievements": [
+        "FailAirTrick",
+        "AirTricksInARow",
+        "VisitMayGrave",
+        "FindMilesAndPhinTrophy",
+        "ConeyIslandHomeRun",
+        "WingsuitConeyIslandToQueens"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Linhas de missões secundárias",
+      "body": "Termine cada linha até a última missão, porque é sempre ela que dá a conquista. O último Experimento da FEM depende de ter zerado a história.",
+      "achievements": [
+        "HarlemArc",
+        "BrooklynVisions",
+        "FNSM_Howard",
+        "CompleteAllFNSM",
+        "WraithBoss",
+        "CompleteAllMysterioChallenges",
+        "FalconChases",
+        "EmilyMayFoundationQuests"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Distritos em 100%",
+      "body": "Limpe um distrito por vez, olhando o contador no mapa a cada item. É umas 10 horas de coleta e já deixa você no nível 60 com material de sobra. Deixe os Ninhos de Simbionte para o fim, quando todos tiverem aparecido.",
+      "achievements": [
+        "SandmanCollectibles",
+        "ProwlerTechStashes",
+        "AllPhotoLocations",
+        "HunterBases",
+        "SymbioteNests",
+        "CompleteAllSpiderBots",
+        "CompleteAllDistricts",
+        "MaxLevel",
+        "CollectTechParts"
+      ],
+      "warnings": [
+        "Faça um save manual de vez em quando: em casos raros um coletável não é contado e trava o 100% do distrito."
+      ]
+    },
+    {
+      "title": "Compras e combate",
+      "body": "Gaste os recursos em dispositivos, tecnologia e trajes. Depois feche as contagens de combate nos crimes da cidade: abates na Linha de Teia, Spider-Braços, Venom evoluído e Onda Simbionte.",
+      "achievements": [
+        "UpgradeAllGadgets",
+        "AllSuitTech",
+        "AllSuits",
+        "WebLineTakedowns",
+        "IronArmKills",
+        "BlueVenomKills",
+        "SymbiotePowersDuringRageMode"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+",
+      "body": "Comece o Novo Jogo+ com o save terminado e jogue só a história, sem parar em secundária. Com tudo liberado, essa volta é bem mais tranquila.",
+      "achievements": [
+        "NewGamePlusComplete",
+        "PlatinumTrophy"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "DefeatSandman": {
+      "how": "Conclua a missão de abertura, Tensão Superficial, contra o Homem-Areia. É a primeira conquista do jogo e não tem como passar sem ela.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAct1": {
+      "how": "Vem na história, quando o Peter ganha o Traje Preto no fim da missão \"Good Men\".",
+      "missable": false,
+      "online": false
+    },
+    "DefeatLizard": {
+      "how": "Conclua a missão principal O Escolhido, a do Lagarto. Automática.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatLi": {
+      "how": "Conclua a missão principal Sem Escapatória. Automática.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatKraven": {
+      "how": "Conclua a missão principal Nada É Inquebrável, já na parte final da história.",
+      "missable": false,
+      "online": false
+    },
+    "VenomModeKills": {
+      "how": "Conclua a missão principal Não Tenha Medo. Só seguir a história.",
+      "missable": false,
+      "online": false
+    },
+    "VenoMJ": {
+      "how": "Conclua a missão principal Você Não É Assim, perto do fim da história.",
+      "missable": false,
+      "online": false
+    },
+    "AntiVenomSymbioteKill": {
+      "how": "Derrote um simbionte que esteja sob efeito Anti-Venom. Na reta final da história o jogo obriga você a usar esse poder, então sai sozinha.",
+      "missable": false,
+      "online": false
+    },
+    "GoldenPath": {
+      "how": "Termine a história principal. A dificuldade não muda nada nas conquistas, então jogue no nível que quiser. São umas 20 horas.",
+      "missable": false,
+      "online": false
+    },
+    "EquipSuitVariant": {
+      "how": "No menu de trajes, troque o estilo (a variação de cor) de qualquer traje. A história já leva você até esse menu, então costuma sair cedo.",
+      "missable": false,
+      "online": false
+    },
+    "FailAirTrick": {
+      "how": "No ar, segure o botão de acrobacia e não solte até bater no chão. O tombo é a conquista.",
+      "missable": false,
+      "online": false
+    },
+    "AirTricksInARow": {
+      "how": "Faça 30 acrobacias sem encostar no chão. Balançar não quebra a sequência, então encadeie 3 ou 4 no topo do balanço, volte para a teia e repita.",
+      "steps": [
+        "Comece no Harlem, no norte do mapa",
+        "Balance rumo ao Financial District para ter bastante espaço",
+        "Solte a teia no ponto mais alto e faça 3 ou 4 acrobacias",
+        "Balance de novo antes de chegar perto do chão"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "WingsuitConeyIslandToQueens": {
+      "how": "Vá do Financial District até Astoria só com as Asas de Teia, em um voo só e sem balançar. O texto em português fala em exceção dos túneis de vento, mas os guias confirmam que dá para usar os túneis. Melhore as asas antes para perder menos altura.",
+      "steps": [
+        "Comece na parte sul do Financial District, perto da água",
+        "Dê um salto carregado e abra as asas",
+        "Siga para o norte pegando correntes de ar e túneis de vento",
+        "Cruze o rio e pouse em Astoria"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ConeyIslandHomeRun": {
+      "how": "Vá ao estádio Big Apple Ballers, no sudeste de Downtown Brooklyn, e corra por todas as bases, saindo da principal e voltando nela.",
+      "missable": false,
+      "online": false
+    },
+    "FindMilesAndPhinTrophy": {
+      "how": "Com o Miles, vá à igreja Trinity, no sul do Financial District. O troféu de ciência está no alto da torre, com cara de cubo azul. Chegue perto e interaja.",
+      "missable": false,
+      "online": false
+    },
+    "VisitMayGrave": {
+      "how": "Com o Peter, vá ao cemitério no Harlem, no canto noroeste do mapa, e interaja com o túmulo da tia May.",
+      "missable": false,
+      "online": false
+    },
+    "WebLineTakedowns": {
+      "how": "Estique uma Linha de Teia entre dois pontos acima dos inimigos e faça 25 abates furtivos a partir dela. O recurso aparece na missão \"Bad Guys on the Block\". Se faltar no fim, dá para completar em crimes pela cidade com o Miles, que fica invisível.",
+      "missable": false,
+      "online": false
+    },
+    "ReverseFluxTargetCount": {
+      "how": "Jogando com o Miles, deixe juntar gente e use Fluxo Reverso para puxar 6 ou mais de uma vez. Lutas cheias da história servem bem; crimes grandes na cidade também.",
+      "missable": false,
+      "online": false
+    },
+    "SymbiotePowersDuringRageMode": {
+      "how": "Com o Peter, depois do Traje Preto, encha a barra de Onda Simbionte lutando, ative e gaste Habilidades de Simbionte durante o efeito. O total é 25 e vai somando de uma luta para outra. Dá para terminar em crimes depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "BlueVenomKills": {
+      "how": "Dê o golpe final em 100 inimigos com as habilidades evoluídas do Miles, as azuis. Os desafios do Mysterio têm muitos inimigos e adiantam bastante a conta.",
+      "missable": false,
+      "online": false
+    },
+    "IronArmKills": {
+      "how": "Dê o golpe final em 100 inimigos com as quatro habilidades dos Spider-Braços do Peter. Se terminar a história sem fechar, complete em crimes pela cidade.",
+      "missable": false,
+      "online": false
+    },
+    "HarlemArc": {
+      "how": "Faça a linha do museu cultural no Harlem até a última atividade, Ritmo Acelerado.",
+      "missable": false,
+      "online": false
+    },
+    "BrooklynVisions": {
+      "how": "Faça as atividades da escola Brooklyn Visions. A última da linha se chama Um Presente e é ela que libera.",
+      "missable": false,
+      "online": false
+    },
+    "FNSM_Howard": {
+      "how": "Faça o pedido do Howard no app do Amigo da Vizinhança. Ele fica no Financial District.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllFNSM": {
+      "how": "Conclua todos os pedidos do SMAV, que são 6 no contador da Steam. O do Howard entra nessa conta.",
+      "missable": false,
+      "online": false
+    },
+    "ProwlerTechStashes": {
+      "how": "Ache e abra os 10 Esconderijos de Tecnologia do Prowler espalhados pela cidade.",
+      "missable": false,
+      "online": false
+    },
+    "SandmanCollectibles": {
+      "how": "Colete as 14 memórias do Marko. Elas liberam logo no começo do jogo, então vá pegando no caminho.",
+      "missable": false,
+      "online": false
+    },
+    "AllPhotoLocations": {
+      "how": "Tire as 23 Fotos Espontâneas marcadas no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "HunterBases": {
+      "how": "Limpe as 4 Bases de Caçadores. Para elas aparecerem, você também passa pelos 11 pontos menores dos caçadores.",
+      "missable": false,
+      "online": false
+    },
+    "SymbioteNests": {
+      "how": "Destrua os 10 Ninhos de Simbionte. Eles só surgem nas últimas horas da história, então é tarefa de pós-jogo.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllMysterioChallenges": {
+      "how": "Conclua todos os desafios do Mysterio, com pelo menos bronze em cada, e a missão Grande Final, que só abre depois deles.",
+      "missable": false,
+      "online": false
+    },
+    "FalconChases": {
+      "how": "Persiga e pegue os alvos não identificados pela cidade. Depois de todos, abre a última missão, Alvo Identificado, que dá a conquista.",
+      "missable": false,
+      "online": false
+    },
+    "WraithBoss": {
+      "how": "Siga a linha de missões do culto The Flame até a última, Ideal para Mim.",
+      "missable": false,
+      "online": false
+    },
+    "EmilyMayFoundationQuests": {
+      "how": "Conclua os 9 Experimentos da FEM. O último só aparece depois da história principal.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllSpiderBots": {
+      "how": "Pegue os 42 Spider-Bots. Eles não ficam marcados no mapa de cara: procure o sinal colorido em paredes, telhados e embaixo de estruturas. Com todos na mão, vá ao ponto indicado e termine a missão que explica de onde eles vieram.",
+      "missable": false,
+      "online": false
+    },
+    "CollectTechParts": {
+      "how": "Junte 10.000 Peças Avançadas no total ao longo do jogo. Pode gastar à vontade, o que conta é o acumulado. Quem faz 100% dos distritos passa disso.",
+      "missable": false,
+      "online": false
+    },
+    "MaxLevel": {
+      "how": "Chegue ao nível 60. Limpar todos os distritos dá experiência suficiente.",
+      "missable": false,
+      "online": false
+    },
+    "UpgradeAllGadgets": {
+      "how": "Compre os 25 aprimoramentos: 5 dispositivos com 5 melhorias cada.",
+      "missable": false,
+      "online": false
+    },
+    "AllSuitTech": {
+      "how": "Complete as 4 árvores de Tecnologia de Traje. São 8 melhorias em cada uma.",
+      "missable": false,
+      "online": false
+    },
+    "AllSuits": {
+      "how": "Compre todos os trajes; a Steam conta 62. Os estilos de cor não entram na conta. Alguns só liberam depois da história e do último Experimento da FEM.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllDistricts": {
+      "how": "Deixe os 14 distritos em 100%. No mapa, passe por cima de cada um para ver o que falta. Confira o contador logo depois de cada coletável, porque há relatos raros de item que não conta.",
+      "missable": false,
+      "online": false
+    },
+    "PlatinumTrophy": {
+      "how": "Cai quando as outras conquistas estiverem completas. Se ela não vier depois do 100%, o que falta é o Novo Jogo+.",
+      "missable": false,
+      "online": false
+    },
+    "NewGamePlusComplete": {
+      "how": "Depois dos créditos, volte ao menu principal, escolha o save terminado e comece um Novo Jogo+. Trajes e habilidades voltam depois do prólogo. Só a história principal conta, então pule as secundárias, e a dificuldade não importa.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/marvels-spider-man-2-trophy-guide-roadmap/",
+      "title": "PowerPyx: Marvel's Spider-Man 2 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://twinfinite.net/guides/spider-man-2-trophy-guide-how-to-get-the-platinum-trophy/",
+      "title": "Twinfinite: Spider-Man 2 Trophy Guide"
+    },
+    {
+      "url": "https://www.gamepressure.com/marvels-spider-man-2/trophies/z011059",
+      "title": "Gamepressure: Spider-Man 2 All Trophies"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/marvels-spider-man-2/",
+      "title": "Nerd Burglars: Marvel's Spider-Man 2 Trophy Guide"
+    },
+    {
+      "url": "https://game8.co/games/Marvels-Spider-Man-2/archives/430501",
+      "title": "Game8: Marvel's Spider-Man 2 Trophy Guide"
+    },
+    {
+      "url": "https://sportskeeda.com/esports/how-start-marvel-s-spider-man-2-ng-new-game-plus",
+      "title": "Sportskeeda: How to start Marvel's Spider-Man 2 NG+"
+    }
+  ]
+}

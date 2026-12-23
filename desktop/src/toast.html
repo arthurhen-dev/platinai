@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; style-src 'self'; script-src 'self'; img-src https://*.steamstatic.com https://steamcdn-a.akamaihd.net https://media.steampowered.com" />
+<title>Aviso</title>
+<link rel="stylesheet" href="toast.css" />
+<div id="toast" role="status" hidden>
+  <span id="photo"><svg viewBox="0 0 32 32" fill="none" stroke-width="4.6" aria-hidden="true"><path d="M17.4 4.3a9 9 0 1 1-9 9V30" stroke="#fff" /><path d="M8.75 10.6a9 9 0 0 1 5.9-5.9" stroke="#a58ee6" /></svg><img id="icon" alt="" /></span>
+  <div id="text">
+    <p id="kicker">Conquista desbloqueada</p>
+    <p id="name"></p>
+    <p id="detail"></p>
+  </div>
+  <span id="line"></span>
+</div>
+<script src="toast.js"></script>
+</html>

@@ -1,0 +1,561 @@
+{
+  "appId": 1817070,
+  "name": "Marvel's Spider-Man Remastered",
+  "updatedAt": "2026-12-22",
+  "summary": "É um 100% tranquilo: cerca de 25 horas no jogo base, umas 3 horas em cada um dos três DLCs e mais uma campanha rápida em Novo Jogo+ na dificuldade Suprema. O jogo base e os DLCs não têm nada perdível. O que mais cansa são os desafios da Screwball e a segunda campanha.",
+  "playthroughs": 2,
+  "estHours": 42,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Jogue na dificuldade que quiser, porque nada do jogo base depende dela. Ative torres e pegue mochilas pelo caminho, mas segure as fichas de base e de desafio para gastar depois com calma.",
+      "achievements": [
+        "knockingdownkingpin",
+        "shockandawe",
+        "cat_soutofthebag",
+        "demonsemerge",
+        "thesixassemble",
+        "grounded",
+        "stingandsmash",
+        "stayingpositive",
+        "endgame",
+        "lostandfound",
+        "thescientificmethod",
+        "snappydresser",
+        "spidersensible",
+        "kingofswing",
+        "andstaydown!",
+        "wingit"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Secundárias e limpeza de Manhattan",
+      "body": "Comece pelas missões secundárias e depois vá distrito por distrito até 100%. As fichas dessa etapa pagam trajes e melhorias.",
+      "achievements": [
+        "friendlyneighbourhoodspiderman",
+        "tombstonetakedown",
+        "schooled",
+        "pigeonhunter",
+        "amazingcoverage",
+        "backpacker",
+        "sightseeing",
+        "catprints",
+        "r&d",
+        "alltheking_smen",
+        "innersanctuary",
+        "mercenarytactics",
+        "backintheslammer",
+        "acethebase",
+        "neighbourhoodwatch",
+        "overdrive",
+        "iheartmanhattan",
+        "arachnophobia",
+        "superiorspiderman",
+        "scienceftw!",
+        "asuitforallseasons"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios do Taskmaster",
+      "body": "Faça os 16 desafios uma vez, buscando Espetacular em um de cada tipo e Suprema em pelo menos um. Depois disso o próprio Taskmaster aparece.",
+      "achievements": [
+        "shortfuse",
+        "fistsoffury",
+        "ninja",
+        "spyhunter",
+        "challengefinder",
+        "master_seducation",
+        "masterofmasters"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Conquistas avulsas",
+      "body": "Sobram pedidos pequenos que você faz de propósito. As bases repetíveis ajudam no combo de 100, na base sem dano e na Mina a Laser.",
+      "achievements": [
+        "abitofafixerupper",
+        "withgreatpower",
+        "heroforhigher",
+        "borntoride",
+        "stickyandtricky",
+        "spidermanabouttown",
+        "hugitout",
+        "grindingalltheway",
+        "fullarsenal",
+        "somanyhits",
+        "theuntouchablespiderman"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC O Assalto",
+      "body": "Siga a história até o fim e pegue as obras de arte no caminho. Feche com os desafios da Screwball e os crimes. São cerca de 3 horas.",
+      "achievements": [
+        "thecatcameback",
+        "herekittykitty",
+        "byefelicia",
+        "thelongcon",
+        "screwy",
+        "disorganisedcrime",
+        "seducedbythecity"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLCs Guerras Territoriais e Comando Silver",
+      "body": "Cada um leva umas 3 horas. Em ambos, termine a história e só então limpe esconderijos, desafios da Screwball e crimes, que surgem ao acaso.",
+      "achievements": [
+        "pullingthetrigger",
+        "crossingthethinblueline",
+        "steelskull,glassjaw",
+        "prohibition",
+        "thegangwar",
+        "turningthescrew",
+        "thecityismyfamily",
+        "frenemies",
+        "terminated",
+        "screwballed",
+        "unplugged",
+        "thewagesofwar",
+        "unacceptable",
+        "thecitysleeps"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+ na dificuldade Suprema",
+      "body": "Crie o Novo Jogo+ já em Suprema e siga direto pela história, com todo o seu arsenal. Assim uma campanha só atende às duas condições. Não precisa limpar a cidade de novo.",
+      "achievements": [
+        "onemoretime",
+        "powerandresponsibility"
+      ],
+      "warnings": [
+        "Evite mudar a dificuldade no meio da campanha: nenhuma fonte confirma que a conquista da Suprema continua valendo."
+      ]
+    }
+  ],
+  "achievements": {
+    "knockingdownkingpin": {
+      "how": "Vença Fisk na luta da história. Destrua as torretas primeiro, depois prenda ele com teia e encaixe os combos.",
+      "missable": false,
+      "online": false
+    },
+    "shockandawe": {
+      "how": "Luta da história em três fases. Esquive dos choques e arremesse objetos do cenário no Shocker até ele abrir a guarda.",
+      "missable": false,
+      "online": false
+    },
+    "demonsemerge": {
+      "how": "Vem automaticamente quando você termina o Ato 1 da história.",
+      "missable": false,
+      "online": false
+    },
+    "thesixassemble": {
+      "how": "Vem automaticamente quando você termina o Ato 2 da história.",
+      "missable": false,
+      "online": false
+    },
+    "grounded": {
+      "how": "Luta aérea da história contra Electro e Vulture. Destrua os geradores para enfraquecer o Electro e ataque nas aberturas.",
+      "missable": false,
+      "online": false
+    },
+    "stingandsmash": {
+      "how": "Na luta dupla da história, derrube o Scorpion primeiro e use objetos do cenário contra o Rhino.",
+      "missable": false,
+      "online": false
+    },
+    "stayingpositive": {
+      "how": "Vale o terceiro confronto com Li, perto do fim do Ato 3. Só esquive até ele cansar e então bata.",
+      "missable": false,
+      "online": false
+    },
+    "endgame": {
+      "how": "Termine o Ato 3, ou seja, a história principal.",
+      "missable": false,
+      "online": false
+    },
+    "cat_soutofthebag": {
+      "how": "Pegue o primeiro boneco da Black Cat durante a missão de história Stakeout.",
+      "missable": false,
+      "online": false
+    },
+    "lostandfound": {
+      "how": "Recolha 5 mochilas. Elas aparecem no mapa quando você ativa as torres.",
+      "missable": false,
+      "online": false
+    },
+    "thescientificmethod": {
+      "how": "Crie sua primeira melhoria de dispositivo com as fichas que ganhar.",
+      "missable": false,
+      "online": false
+    },
+    "scienceftw!": {
+      "how": "Crie 15 melhorias de dispositivos. Modificações de traje não entram na conta.",
+      "missable": false,
+      "online": false
+    },
+    "snappydresser": {
+      "how": "Vista cinco trajes novos diferentes. Libere cinco e troque um por um no menu.",
+      "missable": false,
+      "online": false
+    },
+    "spidersensible": {
+      "how": "Compre a habilidade de Esquiva Perfeita e desvie no último instante de 10 ataques.",
+      "missable": false,
+      "online": false
+    },
+    "kingofswing": {
+      "how": "Complete o primeiro nível de qualquer Marco de Travessia. Balançar pela cidade já resolve.",
+      "missable": false,
+      "online": false
+    },
+    "andstaydown!": {
+      "how": "Complete o primeiro nível de qualquer Marco de Combate. Sai nas primeiras brigas.",
+      "missable": false,
+      "online": false
+    },
+    "wingit": {
+      "how": "Atravesse a cidade pelos terraços. Continue se deslocando por cima dos prédios que ela vem.",
+      "missable": false,
+      "online": false
+    },
+    "arachnophobia": {
+      "how": "Some 75 abates furtivos. As bases e trechos furtivos cobrem quase tudo; se faltar, refaça desafios de furtividade.",
+      "missable": false,
+      "online": false
+    },
+    "superiorspiderman": {
+      "how": "Chegue ao nível 50 e compre todas as habilidades. O XP das missões e atividades da cidade basta.",
+      "missable": false,
+      "online": false
+    },
+    "friendlyneighbourhoodspiderman": {
+      "how": "Faça todas as missões secundárias do jogo base. O guia que usei conta 16.",
+      "missable": false,
+      "online": false
+    },
+    "tombstonetakedown": {
+      "how": "Siga a linha secundária do Tombstone, em três partes. Na luta final, use o antídoto da droga dele e arremesse objetos.",
+      "missable": false,
+      "online": false
+    },
+    "schooled": {
+      "how": "Conclua as cinco missões dos Estudantes Corrompidos em Greenwich, que começam depois da missão Spider-Hack. Nem todas têm marcador no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "pigeonhunter": {
+      "how": "Fale com Howard na missão secundária de Chinatown e capture os 12 pombos espalhados pela cidade.",
+      "missable": false,
+      "online": false
+    },
+    "amazingcoverage": {
+      "how": "Ative todas as torres de vigilância. Faça isso cedo, porque elas revelam o que existe em cada distrito.",
+      "missable": false,
+      "online": false
+    },
+    "backpacker": {
+      "how": "Recolha as 55 mochilas marcadas no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "sightseeing": {
+      "how": "Fotografe os 47 monumentos marcados no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "catprints": {
+      "how": "Resolva as 11 vigias da Black Cat e depois faça a missão que elas liberam, Cat's Cradle.",
+      "missable": false,
+      "online": false
+    },
+    "r&d": {
+      "how": "Conclua as 17 estações de pesquisa.",
+      "missable": false,
+      "online": false
+    },
+    "alltheking_smen": {
+      "how": "Limpe os 6 Esconderijos do Fisk.",
+      "missable": false,
+      "online": false
+    },
+    "innersanctuary": {
+      "how": "Limpe os 5 Galpões dos Demônios.",
+      "missable": false,
+      "online": false
+    },
+    "mercenarytactics": {
+      "how": "Limpe os 4 Postos da Sable.",
+      "missable": false,
+      "online": false
+    },
+    "backintheslammer": {
+      "how": "Limpe os 4 Acampamentos de Prisioneiros.",
+      "missable": false,
+      "online": false
+    },
+    "acethebase": {
+      "how": "Em uma base qualquer, cumpra também os objetivos extras. Dá para repetir a base se falhar.",
+      "missable": false,
+      "online": false
+    },
+    "neighbourhoodwatch": {
+      "how": "Em um único distrito, complete cinco crimes de cada tipo de facção.",
+      "missable": false,
+      "online": false
+    },
+    "overdrive": {
+      "how": "Pare 10 veículos nas perseguições de carro que surgem como crimes. Vem junto enquanto você limpa os distritos.",
+      "missable": false,
+      "online": false
+    },
+    "shortfuse": {
+      "how": "Consiga Espetacular ou melhor em um Desafio de Bomba. Os desafios do Taskmaster abrem depois da missão Streets of Poison.",
+      "missable": false,
+      "online": false
+    },
+    "fistsoffury": {
+      "how": "Consiga Espetacular ou melhor em um Desafio de Combate do Taskmaster.",
+      "missable": false,
+      "online": false
+    },
+    "ninja": {
+      "how": "Consiga Espetacular ou melhor em um Desafio de Furtividade do Taskmaster.",
+      "missable": false,
+      "online": false
+    },
+    "spyhunter": {
+      "how": "Consiga Espetacular ou melhor em um Desafio de Drone do Taskmaster.",
+      "missable": false,
+      "online": false
+    },
+    "challengefinder": {
+      "how": "Conclua uma vez cada um dos 16 desafios do Taskmaster. Mire pelo menos em Incrível (Amazing), que é o que o guia recomenda.",
+      "missable": false,
+      "online": false
+    },
+    "masterofmasters": {
+      "how": "Depois dos 16 desafios, o Taskmaster aparece para lutar. Se perder, refaça um desafio para ganhar a revanche.",
+      "missable": false,
+      "online": false
+    },
+    "asuitforallseasons": {
+      "how": "Compre todos os trajes. Eles custam fichas de atividades diferentes, então só dá para fechar com boa parte da cidade limpa.",
+      "missable": false,
+      "online": false
+    },
+    "iheartmanhattan": {
+      "how": "Feche 100% em todos os distritos, incluindo os crimes. Novos tipos de atividade só aparecem com o avanço da história, então faça a limpeza depois de terminá-la.",
+      "missable": false,
+      "online": false
+    },
+    "abitofafixerupper": {
+      "how": "Resolva os 20 projetos opcionais do laboratório. Há relato de que pular o quebra-cabeça pela opção de acessibilidade também conta.",
+      "missable": false,
+      "online": false
+    },
+    "withgreatpower": {
+      "how": "Vá ao cemitério do Harlem, encontre o túmulo de Ben Parker e use o comando que aparece.",
+      "missable": false,
+      "online": false
+    },
+    "heroforhigher": {
+      "how": "Suba na Torre dos Avengers, no Upper East Side, até as luzes vermelhas do topo e se empoleire ali. Revele o distrito antes.",
+      "missable": false,
+      "online": false
+    },
+    "borntoride": {
+      "how": "Use a viagem rápida de metrô cinco vezes. Pode ser uma atrás da outra.",
+      "missable": false,
+      "online": false
+    },
+    "stickyandtricky": {
+      "how": "Compre a habilidade de acrobacias aéreas, pule de um prédio alto e faça quatro movimentos diferentes antes de tocar em algo.",
+      "missable": false,
+      "online": false
+    },
+    "spidermanabouttown": {
+      "how": "Chegue perto de pedestres na rua e use o comando de cumprimentar com 10 deles.",
+      "missable": false,
+      "online": false
+    },
+    "hugitout": {
+      "how": "Use a Mina a Laser para juntar 10 pares de inimigos. O Esconderijo do Fisk no Harlem é bom para repetir, reiniciando o ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "grindingalltheway": {
+      "how": "Leve um tipo de Marco até o último nível. Basta completar um deles, então concentre esforço no que já estiver mais adiantado.",
+      "missable": null,
+      "online": false
+    },
+    "fullarsenal": {
+      "how": "Compre todas as melhorias de todos os dispositivos. As melhorias já feitas passam para o Novo Jogo+.",
+      "missable": null,
+      "online": false
+    },
+    "master_seducation": {
+      "how": "Tire a classificação Suprema em um desafio qualquer do Taskmaster. Só um já serve, então insista no tipo em que você vai melhor.",
+      "missable": null,
+      "online": false
+    },
+    "somanyhits": {
+      "how": "Chegue a 100 acertos em um único combo, sem deixar a contagem zerar.",
+      "missable": null,
+      "online": false
+    },
+    "theuntouchablespiderman": {
+      "how": "Termine qualquer Base Inimiga sem levar nenhum dano. Como as bases podem ser repetidas, escolha uma que você já conhece.",
+      "missable": null,
+      "online": false
+    },
+    "thecatcameback": {
+      "how": "Conclua A Maria, a primeira missão de O Assalto.",
+      "missable": false,
+      "online": false
+    },
+    "herekittykitty": {
+      "how": "Conclua a perseguição à Black Cat em O Assalto.",
+      "missable": false,
+      "online": false
+    },
+    "byefelicia": {
+      "how": "Conclua Siga a Grana, a missão que encerra a história de O Assalto.",
+      "missable": false,
+      "online": false
+    },
+    "thelongcon": {
+      "how": "Conclua a missão secundária Como um Pato. Ela só abre depois que você junta as obras de arte roubadas dos Hardy: uma vem na missão Long Lost Loot e as outras nove ficam pelo mapa.",
+      "missable": false,
+      "online": false
+    },
+    "screwy": {
+      "how": "Vale para os desafios da Screwball de O Assalto, liberados na missão Something is Screwy. Tire Espetacular ou melhor em todos.",
+      "missable": false,
+      "online": false
+    },
+    "disorganisedcrime": {
+      "how": "Em um distrito com crimes de O Assalto, complete todos os que ele pede.",
+      "missable": false,
+      "online": false
+    },
+    "seducedbythecity": {
+      "how": "Feche tudo de O Assalto: missões, obras de arte, desafios da Screwball e crimes em cada distrito.",
+      "missable": false,
+      "online": false
+    },
+    "pullingthetrigger": {
+      "how": "Conclua a missão Surpresa na história de Guerras Territoriais.",
+      "missable": false,
+      "online": false
+    },
+    "crossingthethinblueline": {
+      "how": "Conclua a missão Depósito na história de Guerras Territoriais.",
+      "missable": false,
+      "online": false
+    },
+    "steelskull,glassjaw": {
+      "how": "Conclua a missão Abaixe as Cortinas, na história de Guerras Territoriais.",
+      "missable": false,
+      "online": false
+    },
+    "prohibition": {
+      "how": "Limpe as quatro Fachadas do Hammerhead, que surgem no mapa depois da segunda missão do DLC. Cada uma tem seis ondas; os objetivos extras não são necessários para esta conquista.",
+      "missable": false,
+      "online": false
+    },
+    "thegangwar": {
+      "how": "Os crimes do Hammerhead começam depois da terceira missão. Complete os cinco de um mesmo distrito. Eles surgem ao acaso, então pode demorar.",
+      "missable": false,
+      "online": false
+    },
+    "turningthescrew": {
+      "how": "A Screwball dá uma missão lá pela metade da história e libera cinco desafios. Tire Espetacular ou melhor nos cinco; o mapa mostra sua nota atual em cada um.",
+      "missable": false,
+      "online": false
+    },
+    "thecityismyfamily": {
+      "how": "Deixe todos os distritos em 100% dentro de Guerras Territoriais: missões, Fachadas, crimes e desafios. Vários distritos não têm nada novo, então é rápido.",
+      "missable": false,
+      "online": false
+    },
+    "frenemies": {
+      "how": "Conclua a missão Velhos Amigos na história de Comando Silver.",
+      "missable": false,
+      "online": false
+    },
+    "terminated": {
+      "how": "Conclua a missão A União Faz a Vitória, na história de Comando Silver.",
+      "missable": false,
+      "online": false
+    },
+    "screwballed": {
+      "how": "Depois da primeira missão do DLC, a missão da Screwball libera cinco desafios. Tire Espetacular ou melhor em todos.",
+      "missable": false,
+      "online": false
+    },
+    "unplugged": {
+      "how": "Complete os cinco desafios da Screwball de Comando Silver com qualquer nota. Isso libera uma missão secundária de perseguição; termine essa missão.",
+      "missable": false,
+      "online": false
+    },
+    "thewagesofwar": {
+      "how": "Limpe os três esconderijos da Olympus, com seis ondas cada. Uma ligação leva à missão Ajudando um Humano, nas docas do Distrito Financeiro.",
+      "missable": false,
+      "online": false
+    },
+    "unacceptable": {
+      "how": "Encontre os nove gravadores nas cenas de crime. O primeiro é indicado por uma fita amarela e os outros aparecem como lupas azuis no mapa. Depois faça a missão Balanças da Justiça.",
+      "missable": false,
+      "online": false
+    },
+    "thecitysleeps": {
+      "how": "Feche 100% de Comando Silver: história, gravações, desafios da Screwball, secundárias, esconderijos da Olympus e crimes do Hammerhead. Se os crimes demorarem, faça viagem rápida entre distritos para tentar forçar outro.",
+      "missable": false,
+      "online": false
+    },
+    "onemoretime": {
+      "how": "Com a história concluída, crie um Novo Jogo+ a partir desse save e termine a campanha outra vez. Trajes, habilidades, dispositivos e fichas continuam com você.",
+      "missable": null,
+      "online": false
+    },
+    "powerandresponsibility": {
+      "how": "Termine a história na dificuldade Suprema, que abre depois da primeira conclusão. Escolha Suprema ao criar o Novo Jogo+ para tentar juntar com a outra conquista.",
+      "missable": null,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/marvels-spider-man-2018-trophy-guide-roadmap",
+      "title": "PowerPyx: Marvel's Spider-Man 2018 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://platget.com/guides/marvels-spider-man-the-heist-trophy-guide",
+      "title": "Platget: The Heist DLC Trophy Guide"
+    },
+    {
+      "url": "https://platget.com/guides/marvels-spider-man-turf-wars-trophy-guide",
+      "title": "Platget: Turf Wars DLC Trophy Guide"
+    },
+    {
+      "url": "https://platget.com/guides/marvels-spider-man-silver-lining-trophy-guide",
+      "title": "Platget: Silver Lining DLC Trophy Guide"
+    },
+    {
+      "url": "https://game8.co/games/Marvels-Spider-Man/archives/383120",
+      "title": "Game8: The Heist DLC Walkthrough"
+    },
+    {
+      "url": "https://game8.co/games/Marvels-Spider-Man/archives/383623",
+      "title": "Game8: Like a Fiddle"
+    },
+    {
+      "url": "https://game8.co/games/Marvels-Spider-Man/archives/382915",
+      "title": "Game8: New Game Plus"
+    }
+  ]
+}

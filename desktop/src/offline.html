@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+<title>Platin.aí</title>
+<link rel="stylesheet" href="page.css" />
+<style>body::before { border-radius: 10px; } html { height: 100%; background: transparent; } body { overflow: hidden; display: grid; align-content: center; gap: 12px; width: min(440px, 90vw); margin: 0; position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); box-sizing: border-box; border: 1px solid var(--edge); border-radius: 11px; }</style>
+<h1>Sem conexão com o Platin.aí</h1>
+<p>Não consegui abrir <strong id="server"></strong>. Confira sua internet e tente de novo.</p>
+<div class="row"><button class="primary" id="retry">Tentar de novo</button><button id="settings">Configurações</button><button id="hide" hidden>Fechar</button></div>
+<script src="offline.js"></script>
+</html>

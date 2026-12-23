@@ -1,0 +1,24 @@
+import { fail, sameOrigin } from "@/lib/http";
+import { allow } from "@/lib/limits";
+import { getRepo } from "@/lib/session";
+import { steamFailure } from "@/lib/steam/failure";
+import { syncLibrary } from "@/lib/steam/sync";
+
+export const maxDuration = 60;
+
+export async function POST(request: Request) {
+  if (!sameOrigin(request)) return fail(403, "Origem não permitida.");
+  const repo = await getRepo();
+  if (!repo) return fail(401, "Entre na sua conta para atualizar.");
+  if (repo.mode === "demo") return fail(409, "A demonstração não está ligada a uma conta Steam.", "demo");
+  const { id, steamId } = await repo.profile();
+  if (!steamId) return fail(409, "Conecte sua Steam primeiro.", "steam");
+  const full = new URL(request.url).searchParams.get("completa") === "1";
+  if (!(await allow("biblioteca", id, 6, 600))) return fail(429, "Você atualizou há pouco. Espere alguns minutos.");
+  if (full && !(await allow("reler-tudo", id, 1, 3 * 3600))) return fail(429, "“Atualizar tudo” pode ser usado uma vez a cada 3 horas.");
+  try {
+    return Response.json(await syncLibrary(id, steamId, full));
+  } catch (error) {
+    return steamFailure(error);
+  }
+}

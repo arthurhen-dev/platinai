@@ -1,0 +1,728 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter/opsz.css";
+@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource-variable/outfit/wght.css";
+
+/*
+  No tema escuro o fundo é um roxo suave que cai para o preto, e o que se toca fica lilás bem claro.
+  No claro o fundo é branco suave e o que se toca fica azul. "blue" é o nome da cor de destaque, seja qual for o tema.
+  "bg" e "pop" são opacos; "panel" e "raise" deixam o fundo aparecer.
+*/
+@theme {
+  --color-bg: #0c0915;
+  --color-pop: #1b1529;
+  --color-bar: rgb(16 12 27 / 0.93);
+  --color-panel: rgb(255 255 255 / 0.045);
+  --color-raise: rgb(214 198 255 / 0.12);
+  --color-line: rgb(214 198 255 / 0.13);
+  --color-edge: rgb(214 198 255 / 0.32);
+  --color-ink: #f4f0fb;
+  --color-ink-2: #cfc6e2;
+  --color-ink-3: #aba0c4;
+  --color-blue: #a58ee6;
+  --color-blue-ink: #c6b5f7;
+  --color-blue-deep: rgb(98 73 160 / 0.2);
+  --color-cta: #ebe3ff;
+  --color-on-cta: #2a1a4a;
+  --color-done: #ffffff;
+  --color-done-2: #e4dcf5;
+  --color-rose: #ffb3bf;
+  --color-rose-deep: rgb(92 22 48 / 0.62);
+  /* Em aparelho da Apple vale a letra do sistema; nos outros, a Inter, que é livre e tem o mesmo jeito. */
+  --font-sans: -apple-system, "Inter Variable", system-ui, sans-serif;
+  --radius-sm: 7px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-control: 999px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* O tema vem do cookie, escrito pelo servidor em <html data-theme>. */
+@utility light-tokens {
+  color-scheme: light;
+  --color-bg: #fafbff;
+  --color-pop: #ffffff;
+  --color-bar: rgb(255 255 255 / 0.94);
+  --color-panel: #f1f3fc;
+  --color-raise: #e8ebf9;
+  --color-line: #e5e8f4;
+  --color-edge: #b9c0dc;
+  --color-ink: #0b0e24;
+  --color-ink-2: #434966;
+  --color-ink-3: #5b617f;
+  --color-blue: #000de8;
+  --color-blue-ink: #000de8;
+  --color-blue-deep: #eceeff;
+  --color-cta: #000de8;
+  --color-on-cta: #ffffff;
+  --color-done: #0b0e24;
+  --color-done-2: #4b5170;
+  --color-rose: #b8183a;
+  --color-rose-deep: #ffeef1;
+  --glow: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%);
+}
+/* Ilustrações do overlay continuam escuras no tema claro. */
+@utility dark-tokens {
+  color-scheme: dark;
+  --color-bg: #0c0915;
+  --color-pop: #1b1529;
+  --color-bar: rgb(16 12 27 / 0.93);
+  --color-panel: rgb(255 255 255 / 0.045);
+  --color-raise: rgb(214 198 255 / 0.12);
+  --color-line: rgb(214 198 255 / 0.13);
+  --color-edge: rgb(214 198 255 / 0.32);
+  --color-ink: #f4f0fb;
+  --color-ink-2: #cfc6e2;
+  --color-ink-3: #aba0c4;
+  --color-blue: #a58ee6;
+  --color-blue-ink: #c6b5f7;
+  --color-blue-deep: rgb(98 73 160 / 0.2);
+  --color-cta: #ebe3ff;
+  --color-on-cta: #2a1a4a;
+  --color-done: #ffffff;
+  --color-done-2: #e4dcf5;
+  --color-rose: #ffb3bf;
+  --color-rose-deep: rgb(92 22 48 / 0.62);
+  --glow: radial-gradient(70rem 44rem at 88% -12%, #3a2a5e 0%, rgb(58 42 94 / 0) 64%), linear-gradient(160deg, #1f1633 0%, #150f24 42%, #0a0712 100%);
+}
+/* Os outros temas: o layout muda em src/components/console, as cores ficam aqui. */
+:root[data-theme="locadora"] {
+  color-scheme: dark;
+  --font-sans: "Archivo Variable", system-ui, sans-serif;
+  --color-bg: #1a0b10;
+  --color-pop: #33161d;
+  --color-bar: rgb(26 11 16 / 0.93);
+  --color-panel: rgb(255 226 190 / 0.055);
+  --color-raise: rgb(255 226 190 / 0.13);
+  --color-line: rgb(255 226 190 / 0.15);
+  --color-edge: rgb(255 226 190 / 0.36);
+  --color-ink: #fdf3e2;
+  --color-ink-2: #e2cbb6;
+  --color-ink-3: #c0a192;
+  --color-blue: #f0c34a;
+  --color-blue-ink: #f6d57c;
+  --color-blue-deep: rgb(240 195 74 / 0.13);
+  --color-cta: #f3e6c8;
+  --color-on-cta: #2a1212;
+  --color-done-2: #f3e6c8;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-control: 4px;
+  --glow: radial-gradient(80rem 30rem at 50% -10%, #5a2430 0%, rgb(90 36 48 / 0) 70%), linear-gradient(180deg, #2b1118 0%, #14080c 100%);
+}
+:root[data-theme="esmeralda"] {
+  color-scheme: dark;
+  --color-bg: #26292c;
+  --color-pop: #33373b;
+  --color-bar: rgb(38 41 44 / 0.93);
+  --color-panel: rgb(255 255 255 / 0.05);
+  --color-raise: rgb(255 255 255 / 0.11);
+  --color-line: rgb(255 255 255 / 0.11);
+  --color-edge: rgb(255 255 255 / 0.3);
+  --color-ink: #f4f6f6;
+  --color-ink-2: #c3c9cc;
+  --color-ink-3: #b3bbc0;
+  --color-blue: #12d68b;
+  --color-blue-ink: #3ff0ab;
+  --color-blue-deep: rgb(18 214 139 / 0.12);
+  --color-cta: #24e39a;
+  --color-on-cta: #04281a;
+  --color-done-2: #dfe6e4;
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+  --radius-control: 7px;
+  --glow: linear-gradient(180deg, #33373b 0%, #232629 100%);
+}
+:root[data-theme="fliperama"] {
+  color-scheme: dark;
+  --font-sans: "Outfit Variable", system-ui, sans-serif;
+  --radius-control: 2px;
+  --color-bg: #130b04;
+  --color-pop: #24160a;
+  --color-bar: rgb(19 11 4 / 0.92);
+  --color-panel: rgb(255 214 150 / 0.055);
+  --color-raise: rgb(255 214 150 / 0.13);
+  --color-line: rgb(255 214 150 / 0.16);
+  --color-edge: rgb(255 214 150 / 0.38);
+  --color-ink: #fff6e8;
+  --color-ink-2: #e0cbaa;
+  --color-ink-3: #bca27c;
+  --color-blue: #ffb12e;
+  --color-blue-ink: #ffc868;
+  --color-blue-deep: rgb(255 177 46 / 0.13);
+  --color-cta: #ffb12e;
+  --color-on-cta: #2a1700;
+  --color-done-2: #f2e4cb;
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --glow: linear-gradient(100deg, #2b1806 0%, #160c04 46%, #0c0602 100%);
+}
+:root[data-theme="light"] {
+  @apply light-tokens;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] {
+    @apply light-tokens;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+  :root {
+    color-scheme: dark;
+    --glow: radial-gradient(70rem 44rem at 88% -12%, #3a2a5e 0%, rgb(58 42 94 / 0) 64%), linear-gradient(160deg, #1f1633 0%, #150f24 42%, #0a0712 100%);
+  }
+  html {
+    background-color: var(--color-bg);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-padding-top: 4.5rem;
+  }
+  body {
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Nada de selecionar ou arrastar texto e imagem, como em um programa comum. Só os campos de digitar aceitam seleção. */
+  html {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  img,
+  svg,
+  a {
+    -webkit-user-drag: none;
+  }
+  input,
+  textarea,
+  [contenteditable="true"] {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+  /* Camada própria: o iPhone ignora fundo fixo, e assim o degradê fica parado enquanto a página rola. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: var(--glow);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* Barra de rolagem discreta, principalmente dentro do overlay */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-edge) transparent;
+  }
+  button,
+  [role="button"],
+  select {
+    cursor: pointer;
+  }
+  a,
+  button,
+  summary,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+  button,
+  summary,
+  [role="tab"] {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  /* Abaixo de 16px o iPhone dá zoom na página ao focar o campo. */
+  @media (pointer: coarse) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-blue-ink);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+  }
+}
+
+@utility display {
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  line-height: 1.12;
+}
+/* Letra pesada e larga, só para nome de jogo e número grande. */
+@utility brutal {
+  font-family: "Archivo Variable", system-ui, sans-serif;
+  font-stretch: 94%;
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+  text-transform: uppercase;
+}
+@utility rounded-control {
+  border-radius: var(--radius-control);
+}
+/* Lista agrupada, com o fundo de um tom acima e cantos bem redondos. */
+@utility group-box {
+  border-radius: var(--radius-lg);
+  background: var(--color-panel);
+}
+/* Controle segmentado: uma escolha entre poucas. */
+@utility segmented {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-control);
+  background: var(--color-raise);
+  & > * {
+    display: flex;
+    height: 2.125rem;
+    align-items: center;
+    border-radius: calc(var(--radius-control) - 2px);
+    padding-inline: 1.25rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-ink-2);
+  }
+  & > :hover {
+    color: var(--color-ink);
+  }
+  & > [aria-current="page"] {
+    background: var(--color-cta);
+    color: var(--color-on-cta);
+    font-weight: 600;
+  }
+}
+@utility glow {
+  background-color: var(--color-bg);
+  background-image: var(--glow);
+}
+/* Barras que ficam por cima do conteúdo que rola. */
+@utility bar {
+  background-color: var(--color-bar);
+  backdrop-filter: blur(16px);
+}
+@utility nums {
+  font-variant-numeric: tabular-nums;
+}
+@utility plate {
+  background: var(--color-done);
+}
+@utility scroll-hide {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Celebração de 100%: a barra azul termina e troca de cor uma única vez. */
+@keyframes fill-up {
+  from {
+    transform: scaleX(0.86);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes to-plate {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fleck {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) rotate(var(--r));
+  }
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Overlay do PC: a janela é transparente e o jogo aparece por trás. */
+html:has([data-overlay]) {
+  background: transparent;
+  overflow: hidden;
+}
+html:has([data-overlay]) body::before {
+  display: none;
+}
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+}
+.overlay-in {
+  animation: overlay-in 160ms var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .flecks {
+    display: none;
+  }
+}
+/* Animações desligadas em Configurações. */
+[data-motion="off"] *,
+[data-motion="off"] *::before,
+[data-motion="off"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+[data-motion="off"] .flecks {
+  display: none;
+}
+
+/* Imagem de tela cheia do jogo. */
+.scene {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+/* Fundo da página do jogo: duas cópias embaçadas entram conforme a página rola. O borrão é leve: o jogo continua reconhecível. */
+.backdrop {
+  --s: 0;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+/* Todas as camadas têm a mesma medida, para não duplicar a imagem na troca, e passam da borda para o borrão cobrir a tela inteira. */
+.backdrop .scene,
+.backdrop .soft {
+  position: absolute;
+  top: -16px;
+  left: -16px;
+  width: calc(100% + 32px);
+  max-width: none;
+  height: calc(100% + 32px);
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.backdrop svg {
+  filter: blur(calc(var(--s) * 5px));
+}
+.backdrop .soft-1 {
+  filter: blur(2px);
+  opacity: clamp(0, calc(var(--s) * 2.5), 1);
+}
+.backdrop .soft-2 {
+  filter: blur(5px);
+  opacity: clamp(0, calc(var(--s) * 2 - 1), 1);
+}
+.backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, transparent 14%, color-mix(in srgb, var(--color-bg) calc(var(--fade, 92%) - var(--s) * 36%), transparent) var(--end, 76%)),
+    linear-gradient(to right, transparent, color-mix(in srgb, var(--color-bg) calc(var(--s) * 50%), transparent) 27% 73%, transparent),
+    color-mix(in srgb, var(--color-bg) min(var(--veil-max, 66%), calc(var(--veil, 18%) + var(--s) * 130%)), transparent);
+}
+/* No tema claro o texto é escuro: a imagem precisa clarear bem mais atrás dele. */
+[data-theme="light"] .backdrop {
+  --veil-max: 93%;
+  --veil: 34%;
+  --fade: 97%;
+  --end: 56%;
+}
+@media (prefers-color-scheme: light) {
+  [data-theme="system"] .backdrop {
+    --veil-max: 93%;
+    --veil: 34%;
+    --fade: 97%;
+    --end: 56%;
+  }
+}
+
+[data-theme="fliperama"] .display {
+  font-weight: 800;
+  letter-spacing: -0.028em;
+}
+/* Com o controle ou as setas, o foco precisa aparecer do outro lado da sala. */
+[data-pad] :focus {
+  outline: 3px solid var(--color-cta);
+  outline-offset: 4px;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.fade-in {
+  animation: fade-in 420ms ease-out;
+}
+
+.menu-in {
+  transform-origin: var(--radix-dropdown-menu-content-transform-origin);
+  animation: menu-in 180ms var(--ease-out);
+}
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+/* O conteúdo some por trás do topo em vez de bater em uma faixa. */
+.veil-top {
+  background: linear-gradient(to bottom, var(--color-bg) 30%, transparent);
+  opacity: 0.86;
+}
+
+/* ───── Vidro líquido ───── */
+.glass {
+  position: relative;
+  isolation: isolate;
+  background: color-mix(in srgb, var(--color-bg) 56%, transparent);
+  backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow:
+    0 18px 44px -14px rgb(0 0 0 / 0.55),
+    0 2px 8px rgb(0 0 0 / 0.2),
+    inset 0 0 14px rgb(255 255 255 / 0.07);
+}
+/* Fio de luz na borda: forte em cima à esquerda e embaixo à direita, como a luz corre em um vidro curvo. */
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 1.25px;
+  background: linear-gradient(118deg, rgb(255 255 255 / 0.85) 0%, rgb(255 255 255 / 0.16) 26%, rgb(255 255 255 / 0.06) 52%, rgb(255 255 255 / 0.2) 76%, rgb(255 255 255 / 0.7) 100%);
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  pointer-events: none;
+}
+.glass-pill {
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.24), rgb(255 255 255 / 0.13));
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.5),
+    inset 0 -1px 0 rgb(255 255 255 / 0.14),
+    0 6px 16px -8px rgb(0 0 0 / 0.5);
+  transition: transform 460ms cubic-bezier(0.3, 1.25, 0.5, 1);
+}
+@utility light-glass {
+  & .glass {
+    background: rgb(255 255 255 / 0.64);
+    box-shadow:
+      0 18px 44px -16px rgb(20 24 70 / 0.35),
+      0 1px 4px rgb(20 24 70 / 0.12),
+      inset 0 0 14px rgb(255 255 255 / 0.5);
+  }
+  & .glass-pill {
+    background: rgb(11 14 36 / 0.09);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass {
+    background: var(--color-pop);
+  }
+}
+
+/* ───── Início principal ───── */
+.melt-in {
+  animation: fade-in 550ms cubic-bezier(0.45, 0, 0.3, 1) both;
+}
+.stage-art {
+  opacity: 0.62;
+  mask-image: linear-gradient(to bottom, #000 30%, rgb(0 0 0 / 0.34) 66%, rgb(0 0 0 / 0.6));
+}
+@utility light-stage {
+  & .stage-art {
+    opacity: 0.4;
+    mask-image: linear-gradient(to bottom, #000 26%, rgb(0 0 0 / 0.3) 62%, rgb(0 0 0 / 0.75));
+  }
+}
+[data-theme="light"] {
+  @apply light-glass light-stage;
+}
+@media (prefers-color-scheme: light) {
+  [data-theme="system"] {
+    @apply light-glass light-stage;
+  }
+}
+
+/* ───── Locadora ───── */
+[data-theme="locadora"] .display {
+  font-weight: 800;
+  font-stretch: 108%;
+}
+.sign {
+  box-shadow: 0 10px 18px -8px rgb(0 0 0 / 0.7);
+}
+.sign::before,
+.sign::after {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  width: 1px;
+  height: 4rem;
+  background: var(--color-edge);
+}
+.sign::before {
+  left: 14%;
+}
+.sign::after {
+  right: 14%;
+}
+.neon {
+  color: #ffe9b8;
+  text-shadow:
+    0 0 6px rgb(255 190 80 / 0.75),
+    0 0 26px rgb(255 120 60 / 0.6),
+    0 0 70px rgb(255 80 60 / 0.45);
+  animation: neon-on 520ms steps(1) both;
+}
+@keyframes neon-on {
+  0%,
+  28%,
+  52% {
+    opacity: 0.25;
+  }
+  14%,
+  40%,
+  64%,
+  100% {
+    opacity: 1;
+  }
+}
+.spine {
+  background:
+    linear-gradient(90deg, rgb(255 255 255 / 0.2), transparent 12%, transparent 82%, rgb(0 0 0 / 0.5)),
+    linear-gradient(180deg, hsl(var(--hue) 42% 34%), hsl(var(--hue) 46% 20%));
+}
+.spine-title {
+  writing-mode: vertical-rl;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 1.125rem;
+  font-weight: 800;
+  font-stretch: 78%;
+  color: #fff8ea;
+  mask-image: linear-gradient(to bottom, #000 86%, transparent);
+}
+.wood {
+  background:
+    linear-gradient(180deg, rgb(255 220 170 / 0.32) 0 3px, transparent 3px 26px, rgb(0 0 0 / 0.55) 26px 30px, transparent 30px),
+    repeating-linear-gradient(91deg, rgb(0 0 0 / 0.1) 0 2px, transparent 2px 19px, rgb(255 210 160 / 0.05) 19px 21px, transparent 21px 47px),
+    linear-gradient(180deg, #6b3d22, #34190d 70%, #200e07);
+  box-shadow: 0 -24px 40px -20px rgb(0 0 0 / 0.8);
+}
+.ticket {
+  rotate: 2deg;
+  color: #2a1212;
+  background: #f3e6c8;
+  box-shadow: 0 20px 40px -12px rgb(0 0 0 / 0.75);
+  /* Borda picotada em cima e embaixo. */
+  mask:
+    radial-gradient(5px at 50% 0, transparent 96%, #000) 0 0 / 14px 51% repeat-x,
+    radial-gradient(5px at 50% 100%, transparent 96%, #000) 0 100% / 14px 51% repeat-x;
+}
+.stamp {
+  width: fit-content;
+  rotate: -5deg;
+  border: 3px solid #b3202c;
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  color: #b3202c;
+}
+.slip-in {
+  animation: slip-in 460ms 120ms var(--ease-out) both;
+}
+@keyframes slip-in {
+  from {
+    opacity: 0;
+    transform: translateX(-3.5rem);
+  }
+}
+
+/* ───── Esmeralda ───── */
+.neon-card {
+  background: var(--color-pop);
+  outline: none !important;
+  transition:
+    transform 260ms var(--ease-out),
+    box-shadow 260ms var(--ease-out);
+}
+.neon-card .caption {
+  opacity: 0;
+  background: linear-gradient(to top, rgb(8 12 11 / 0.94) 30%, transparent);
+  transition: opacity 200ms;
+}
+.neon-card:hover,
+.neon-card:focus,
+[data-theme="esmeralda"] .game-card:hover .cover,
+[data-theme="esmeralda"] .game-card:focus-visible .cover {
+  z-index: 2;
+  transform: scale(1.07);
+  box-shadow:
+    0 0 0 3px #1df0a0,
+    0 0 22px 3px rgb(29 240 160 / 0.6),
+    0 0 64px 8px rgb(29 240 160 / 0.26);
+}
+.neon-card:hover .caption,
+.neon-card:focus .caption {
+  opacity: 1;
+}
+[data-theme="esmeralda"] .game-card {
+  outline: none;
+}
+[data-theme="esmeralda"] .game-card .cover {
+  border-radius: var(--radius-md);
+  transition:
+    transform 260ms var(--ease-out),
+    box-shadow 260ms var(--ease-out);
+}

@@ -1,0 +1,709 @@
+const crypto = require("node:crypto");
+const fs = require("node:fs");
+const path = require("node:path");
+const { app, BrowserWindow, dialog, globalShortcut, ipcMain, Menu, nativeImage, Notification, screen, session, shell, Tray } = require("electron");
+const store = require("./config.cjs");
+const { oldKeys } = require("./keys.cjs");
+const { parseLibrary } = require("./library.cjs");
+const { PhoneDoor, newSecret } = require("./phone.cjs");
+const { LocalServer } = require("./server.cjs");
+const { Updater } = require("./updater.cjs");
+const { runningAppId, steamInfo } = require("./steam.cjs");
+const { Toasts, cleanUnlock } = require("./toasts.cjs");
+const { UnlockWatcher } = require("./unlocks.cjs");
+
+const PARTITION = "persist:platify";
+const STEAM_HOSTS = /^(steamcommunity\.com|([a-z0-9-]+\.)*steampowered\.com)$/;
+const CARD = { width: 420, height: 212, margin: 16 };
+const PEEK = 5000;
+const RELEASES = `https://github.com/${require("../package.json").platifyRepo}/releases`;
+const icon = path.join(__dirname, "../assets/icon.png");
+
+// O app já se chamou Platify. A pasta continua a mesma para a conta, as chaves e as preferências não se perderem.
+app.setPath("userData", path.join(app.getPath("appData"), "Platify"));
+
+let config;
+let main = null;
+let overlay = null;
+let toasts = null;
+let settingsWindow = null;
+let loginWindow = null;
+let tray = null;
+let quitting = false;
+let failed = [];
+let signedIn = false;
+/** Entrada dos celulares pareados pelo Wi-Fi. */
+let phone = null;
+/** Só existe quando o servidor roda dentro do programa. */
+let server = null;
+let updater = null;
+let peek = null;
+/** Para onde voltar quando o painel fecha: escondido ou cartão. */
+let resting = "hidden";
+/** mode: hidden (nada na tela), panel (por cima do jogo, com mouse) ou card (cartão fixado, os cliques passam) */
+const state = { appId: null, since: null, mode: "hidden" };
+
+const snapshot = () => ({ ...state, corner: config.corner, shortcuts: config.shortcuts });
+const originOf = (url) => {
+  try {
+    return new URL(url).origin;
+  } catch {
+    return null;
+  }
+};
+const fromServer = (url) => originOf(url) === config.serverUrl;
+const openOutside = (url) => {
+  // Em desenvolvimento o próprio servidor pode ser http://localhost.
+  if (!/^https:\/\//.test(url) && !fromServer(url)) return false;
+  void shell.openExternal(url).catch(() => {});
+  return true;
+};
+
+const offline = (win) => void win.loadFile(path.join(__dirname, "offline.html"), { query: server && !server.ready ? { interno: "1" } : { servidor: config.serverUrl } });
+const waiting = () => server && !server.ready;
+const pathOf = (url) => {
+  const u = new URL(url);
+  return u.pathname + u.search;
+};
+
+// ───────────── Janela principal ─────────────
+
+/** O Platin.aí em uma janela comum: jogos, gráficos, guias e conta. */
+function showMain(to) {
+  if (main) {
+    if (to || main.webContents.getURL().startsWith("file:")) loadMain(to);
+    if (main.isMinimized()) main.restore();
+    main.show();
+    main.focus();
+    return;
+  }
+  const { width, height } = screen.getPrimaryDisplay().workAreaSize;
+  main = new BrowserWindow({
+    width: Math.min(1280, width),
+    height: Math.min(860, height),
+    minWidth: 380,
+    minHeight: 560,
+    show: false,
+    title: "Platin.aí",
+    icon,
+    autoHideMenuBar: true,
+    backgroundColor: "#150f24",
+    webPreferences: { preload: path.join(__dirname, "preload-app.cjs"), partition: PARTITION, sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
+  });
+  main.once("ready-to-show", () => main?.show());
+  main.on("page-title-updated", (e) => e.preventDefault());
+  const wc = main.webContents;
+  wc.setWindowOpenHandler(({ url }) => {
+    if (fromServer(url)) showMain(pathOf(url));
+    else openOutside(url);
+    return { action: "deny" };
+  });
+  const guard = (event, url) => {
+    if (!fromServer(url)) {
+      event.preventDefault();
+      openOutside(url);
+    } else if (new URL(url).pathname === "/api/auth/steam") {
+      // O login da Steam tem janela própria, com o endereço à vista.
+      event.preventDefault();
+      openLogin("app", new URL(url).searchParams.get("lista") === "1");
+    } else if (new URL(url).pathname === "/") {
+      // A página inicial apresenta o app a quem ainda não o tem.
+      event.preventDefault();
+      loadMain();
+    }
+  };
+  wc.on("will-navigate", guard);
+  wc.on("will-redirect", guard);
+  wc.on("did-fail-load", (_e, code, _d, url, isMain) => {
+    if (isMain && code !== -3 && url !== "about:blank" && main) offline(main);
+  });
+  main.on("close", (event) => {
+    if (quitting) return;
+    event.preventDefault();
+    main.hide();
+    if (config.trayHint) return;
+    config = { ...config, trayHint: true };
+    store.save(app.getPath("userData"), config);
+    if (Notification.isSupported()) {
+      new Notification({ title: "O Platin.aí continua ligado", body: `${config.shortcuts.toggle} abre o guia durante o jogo. Para sair, use o ícone perto do relógio.`, icon }).show();
+    }
+  });
+  loadMain(to);
+}
+
+/** Com sessão aberta, /entrar leva direto ao painel. */
+const loadMain = (to) => {
+  if (waiting()) void main?.loadFile(path.join(__dirname, "abrindo.html"));
+  else openMain(to);
+};
+const openMain = (to) => void main?.loadURL(`${config.serverUrl}${to ?? (server ? "/painel" : config.returning ? "/entrar" : "/criar-conta")}`).catch(() => {});
+
+/** As duas janelas dividem a sessão: entrar ou sair em uma atualiza a outra. */
+async function followSession() {
+  // Com tudo neste PC não há conta para entrar ou sair.
+  if (server) return;
+  const jar = session.fromPartition(PARTITION).cookies;
+  const read = async () => (await jar.get({ url: config.serverUrl }).catch(() => [])).some((c) => /^sb-.+-auth-token/.test(c.name) && c.value);
+  signedIn = await read();
+  let timer = null;
+  jar.on("changed", () => {
+    clearTimeout(timer);
+    timer = setTimeout(async () => {
+      const now = await read();
+      if (now === signedIn) return;
+      signedIn = now;
+      if (now && !config.returning) {
+        config = { ...config, returning: true };
+        store.save(app.getPath("userData"), config);
+      }
+      if (state.mode !== "panel") loadOverlay();
+      if (main && !main.isFocused()) loadMain();
+    }, 500);
+  });
+}
+
+// ───────────── Janela sobre o jogo ─────────────
+
+function bounds(mode) {
+  // Abre no monitor onde o jogador está.
+  const display = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
+  if (mode !== "card") return display.bounds;
+  const a = display.workArea;
+  return {
+    x: config.corner.endsWith("left") ? a.x + CARD.margin : a.x + a.width - CARD.width - CARD.margin,
+    y: config.corner.startsWith("top") ? a.y + CARD.margin : a.y + a.height - CARD.height - CARD.margin,
+    width: CARD.width,
+    height: CARD.height,
+  };
+}
+
+/**
+ * Link de fora clicado no painel: ele fica sempre na frente, então precisa sair para o navegador aparecer.
+ * Só some quando o navegador assume o foco (ou logo depois): esconder antes devolveria o foco ao jogo.
+ */
+function leaveTo(url) {
+  if (!openOutside(url) || state.mode !== "panel") return;
+  const leave = () => {
+    clearTimeout(timer);
+    overlay.off("blur", leave);
+    if (state.mode === "panel") setMode("hidden");
+  };
+  const timer = setTimeout(leave, 1500);
+  overlay.once("blur", leave);
+}
+
+function createOverlay() {
+  overlay = new BrowserWindow({
+    ...bounds("panel"),
+    show: false,
+    frame: false,
+    transparent: true,
+    hasShadow: false,
+    resizable: false,
+    maximizable: false,
+    fullscreenable: false,
+    skipTaskbar: true,
+    title: "Guia do Platin.aí",
+    icon,
+    webPreferences: {
+      preload: path.join(__dirname, "preload.cjs"),
+      partition: PARTITION,
+      sandbox: true,
+      contextIsolation: true,
+      nodeIntegration: false,
+      spellcheck: false,
+      // Escondida, a página ainda registra a sessão e recebe as conquistas.
+      backgroundThrottling: false,
+    },
+  });
+  // Acima de janelas comuns e de jogos em janela ou tela cheia sem bordas.
+  overlay.setAlwaysOnTop(true, "screen-saver");
+  overlay.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+
+  overlay.on("page-title-updated", (e) => e.preventDefault());
+  const wc = overlay.webContents;
+  wc.setWindowOpenHandler(({ url }) => {
+    if (fromServer(url)) {
+      setMode("hidden");
+      showMain(pathOf(url));
+    } else leaveTo(url);
+    return { action: "deny" };
+  });
+  // A ponte com o programa só existe em páginas do servidor configurado.
+  const guard = (event, url) => {
+    if (!fromServer(url)) {
+      event.preventDefault();
+      leaveTo(url);
+    }
+  };
+  wc.on("will-navigate", guard);
+  wc.on("will-redirect", guard);
+  wc.on("did-fail-load", (_e, code, _d, url, isMain) => {
+    if (isMain && code !== -3 && url !== "about:blank") offline(overlay);
+  });
+  overlay.on("close", (event) => {
+    if (!quitting) {
+      event.preventDefault();
+      setMode("hidden");
+    }
+  });
+  loadOverlay();
+}
+
+const loadOverlay = (to) => {
+  if (!waiting()) openOverlay(to);
+};
+const openOverlay = (to) => void overlay.loadURL(`${config.serverUrl}${to ?? `/overlay${state.appId ? `/${state.appId}` : ""}`}`).catch(() => {});
+const publish = () => overlay && fromServer(overlay.webContents.getURL()) && overlay.webContents.send("overlay:state", snapshot());
+
+function setMode(mode) {
+  clearTimeout(peek);
+  if (mode !== "hidden" && overlay.webContents.getURL().startsWith("file:")) loadOverlay();
+  const changed = state.mode !== mode;
+  state.mode = mode;
+  if (mode === "hidden") {
+    overlay.hide(); // no Windows, o foco volta para o jogo
+    publish();
+    return;
+  }
+  // A página troca de conteúdo antes de a janela mudar de tamanho, para o painel não piscar cortado.
+  if (changed) overlay.setOpacity(0);
+  publish();
+  const card = mode === "card";
+  overlay.setBounds(bounds(mode));
+  overlay.setIgnoreMouseEvents(card);
+  overlay.setFocusable(!card);
+  overlay.setSkipTaskbar(true);
+  if (card) {
+    overlay.showInactive();
+    overlay.blur();
+  } else {
+    overlay.show();
+    overlay.focus();
+  }
+  setTimeout(() => !overlay.isDestroyed() && overlay.setOpacity(card ? config.cardOpacity : 1), changed ? 70 : 0);
+}
+
+const closePanel = () => setMode(resting);
+const togglePanel = () => (state.mode === "panel" ? closePanel() : setMode("panel"));
+function toggleCard() {
+  // Espiando pelo atalho de concluir, fixar mantém o cartão na tela.
+  resting = state.mode === "card" && resting === "card" ? "hidden" : "card";
+  setMode(resting);
+}
+/** Sem nada na tela, o primeiro toque só mostra o cartão: nenhuma tecla age às cegas. */
+function step() {
+  if (state.mode === "hidden") {
+    setMode("card");
+  } else overlay.webContents.send("overlay:step");
+  if (state.mode === "card" && resting === "hidden") {
+    clearTimeout(peek);
+    peek = setTimeout(() => state.mode === "card" && resting === "hidden" && setMode("hidden"), PEEK);
+  }
+}
+
+// ───────────── Login na Steam ─────────────
+
+/** Janela com moldura e endereço no título, para dar para ver que a senha vai para a Steam. */
+function openLogin(from, again = false) {
+  if (loginWindow) return loginWindow.focus();
+  setMode("hidden");
+  loginWindow = new BrowserWindow({
+    width: 920,
+    height: 760,
+    icon,
+    title: "Entrar com a Steam",
+    autoHideMenuBar: true,
+    alwaysOnTop: true,
+    webPreferences: { partition: PARTITION, sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
+  });
+  const wc = loginWindow.webContents;
+  const allowed = (url) => {
+    try {
+      const u = new URL(url);
+      return u.origin === config.serverUrl || (u.protocol === "https:" && STEAM_HOSTS.test(u.hostname));
+    } catch {
+      return false;
+    }
+  };
+  const block = (event, url) => {
+    if (!allowed(url)) {
+      event.preventDefault();
+      openOutside(url);
+    }
+  };
+  wc.on("will-navigate", block);
+  wc.on("will-redirect", block);
+  wc.setWindowOpenHandler(({ url }) => {
+    openOutside(url);
+    return { action: "deny" };
+  });
+  let back = null;
+  loginWindow.on("page-title-updated", (event) => event.preventDefault());
+  wc.on("did-navigate", (_e, url) => {
+    loginWindow?.setTitle(`Entrar com a Steam (${new URL(url).hostname})`);
+    // Qualquer volta ao servidor encerra o login; o painel mostra o resultado.
+    if (fromServer(url)) {
+      const u = new URL(url);
+      back = from === "app" || u.pathname.startsWith("/overlay/entrar") ? u.pathname + u.search : null;
+      if (server && !u.searchParams.has("erro")) {
+        // Enquanto a sessão da Steam ainda existe, guarda a lista de jogos que ela mostra à própria pessoa.
+        const win = loginWindow;
+        win.hide();
+        if (main) void main.loadFile(path.join(__dirname, "abrindo.html"));
+        void saveLibrary().finally(() => !win.isDestroyed() && win.close());
+      } else loginWindow.close();
+    }
+  });
+  loginWindow.on("closed", () => {
+    loginWindow = null;
+    void forgetSteam();
+    if (from === "app") {
+      loadOverlay();
+      // Fechada no meio, a página de onde a pessoa saiu continua lá.
+      showMain(back ?? undefined);
+    } else {
+      loadOverlay(back ?? undefined);
+      if (main) loadMain();
+      setMode("panel");
+    }
+  });
+  void loginWindow.loadURL(`${config.serverUrl}/api/auth/steam${from !== "app" ? "?destino=overlay" : again ? "?lista=1" : ""}`).catch(() => {});
+}
+
+/** Lê uma vez a página "Todos os jogos". Se a Steam mudar a página, os jogos já abertos neste PC ainda aparecem. */
+async function saveLibrary() {
+  const s = session.fromPartition(PARTITION);
+  for (const query of ["?tab=all&xml=1", "?tab=all"]) {
+    try {
+      const res = await s.fetch(`https://steamcommunity.com/my/games/${query}`, { signal: AbortSignal.timeout(12_000), bypassCustomProtocolHandlers: true });
+      const found = res.ok && parseLibrary(await res.text());
+      if (!found) continue;
+      const file = path.join(app.getPath("userData"), "biblioteca.json");
+      await fs.promises.writeFile(`${file}.tmp`, JSON.stringify(found));
+      await fs.promises.rename(`${file}.tmp`, file);
+      return;
+    } catch (error) {
+      console.error("Lista de jogos não lida", error.message);
+    }
+  }
+}
+
+/** A sessão da Steam não precisa ficar guardada neste programa depois do login. */
+async function forgetSteam() {
+  const jar = session.fromPartition(PARTITION).cookies;
+  const cookies = await jar.get({}).catch(() => []);
+  for (const c of cookies) {
+    const host = c.domain.replace(/^\./, "");
+    if (STEAM_HOSTS.test(host) || host === "steamcommunity.com") await jar.remove(`https://${host}${c.path}`, c.name).catch(() => {});
+  }
+}
+
+// ───────────── Configurações ─────────────
+
+function openSettings() {
+  if (settingsWindow) return settingsWindow.focus();
+  const before = state.mode;
+  setMode("hidden");
+  settingsWindow = new BrowserWindow({
+    width: 540,
+    height: 800,
+    icon,
+    title: "Configurações do Platin.aí",
+    autoHideMenuBar: true,
+    backgroundColor: "#150f24",
+    alwaysOnTop: true,
+    webPreferences: { preload: path.join(__dirname, "preload-settings.cjs"), sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
+  });
+  settingsWindow.webContents.on("will-navigate", (e) => e.preventDefault());
+  settingsWindow.webContents.setWindowOpenHandler(() => ({ action: "deny" }));
+  settingsWindow.on("closed", () => {
+    settingsWindow = null;
+    registerShortcuts();
+    // Volta para onde a pessoa estava quando abriu as configurações.
+    if (!quitting && before !== "hidden") setMode(before);
+  });
+  // Solta os atalhos enquanto a tela está aberta, para que possam ser digitados.
+  globalShortcut.unregisterAll();
+  void settingsWindow.loadFile(path.join(__dirname, "settings.html"));
+}
+
+function registerShortcuts() {
+  globalShortcut.unregisterAll();
+  const actions = { toggle: togglePanel, pin: toggleCard, step };
+  failed = Object.entries(actions).flatMap(([name, run]) => {
+    try {
+      return globalShortcut.register(config.shortcuts[name], run) ? [] : [config.shortcuts[name]];
+    } catch {
+      return [config.shortcuts[name]];
+    }
+  });
+  updateTray();
+  if (failed.length && Notification.isSupported()) {
+    new Notification({ title: "Atalho em uso por outro programa", body: `${failed.join(", ")} não funcionou. Escolha outro nas configurações.`, icon }).show();
+  }
+}
+
+function applyConfig(next) {
+  const moved = next.serverUrl !== config.serverUrl;
+  config = next;
+  store.save(app.getPath("userData"), config);
+  if (app.isPackaged) app.setLoginItemSettings({ openAtLogin: config.openAtLogin });
+  if (moved) {
+    loadOverlay();
+    loadMain();
+  }
+  publish();
+}
+
+const isOverlay = (event) =>
+  overlay && event.sender === overlay.webContents && event.senderFrame === overlay.webContents.mainFrame && (fromServer(event.senderFrame?.url ?? "") || event.sender.getURL().startsWith("file:"));
+const isMain = (event) => main && event.sender === main.webContents && event.senderFrame === main.webContents.mainFrame && (fromServer(event.senderFrame?.url ?? "") || event.sender.getURL().startsWith("file:"));
+const isSettings = (event) => settingsWindow && event.sender === settingsWindow.webContents;
+
+ipcMain.handle("overlay:state", (e) => (isOverlay(e) ? snapshot() : null));
+ipcMain.on("overlay:pin", (e) => isOverlay(e) && toggleCard());
+ipcMain.on("overlay:hide", (e) => isOverlay(e) && closePanel());
+ipcMain.on("overlay:settings", (e) => isOverlay(e) && openSettings());
+function retry(load) {
+  if (waiting()) {
+    server.crashes = 0;
+    server.start();
+    loadMain();
+  } else load();
+}
+ipcMain.on("overlay:retry", (e) => isOverlay(e) && retry(loadOverlay));
+ipcMain.on("overlay:login", (e) => isOverlay(e) && openLogin("overlay"));
+ipcMain.on("app:settings", (e) => isMain(e) && openSettings());
+ipcMain.on("app:retry", (e) => isMain(e) && retry(loadMain));
+// Reserva: o servidor também vê a conquista pela Steam. A que já foi avisada pelo arquivo local não repete.
+ipcMain.on("overlay:unlocks", (e, list) => {
+  if (!isOverlay(e) || !Array.isArray(list)) return;
+  for (const raw of list.slice(0, 20)) {
+    const unlock = cleanUnlock(raw);
+    if (unlock && unlock.appId === state.appId && unlock.at >= (state.since ?? Infinity) - 60_000) toasts.add(unlock);
+  }
+});
+ipcMain.handle("settings:get", (e) => (isSettings(e) ? { ...config, embedded: store.EMBEDDED, version: app.getVersion(), update: publicUpdate() } : null));
+
+// ───────────── Celular ─────────────
+
+async function phoneState(error) {
+  return { ...(phone ? await phone.state() : { on: false }), ...(error && { error }) };
+}
+async function openPhone() {
+  try {
+    await phone.start();
+    return null;
+  } catch (error) {
+    console.error("Celular", error.message);
+    return "Não consegui abrir a entrada do celular. Reinicie o Platin.aí e tente de novo.";
+  }
+}
+const remember = (patch) => {
+  config = { ...config, ...patch };
+  store.save(app.getPath("userData"), config);
+};
+ipcMain.handle("app:phone", (e) => (isMain(e) && phone ? phoneState() : null));
+ipcMain.handle("app:phone-set", async (e, action) => {
+  if (!isMain(e) || !phone) return null;
+  if (action === "on") {
+    const error = await openPhone();
+    if (!error) remember({ phone: true });
+    return phoneState(error);
+  }
+  if (action === "off") {
+    phone.stop();
+    remember({ phone: false });
+  }
+  if (action === "renew") remember({ phoneSecret: phone.renew() });
+  return phoneState();
+});
+
+// ───────────── Atualização ─────────────
+
+const publicUpdate = () => (updater?.ready ? { version: updater.ready.version, notes: updater.ready.notes } : null);
+
+/** O app mostra o cartão. Sem ele na tela (erro ao ligar), a pergunta vem do próprio programa, para ninguém ficar preso numa versão com defeito. */
+async function announceUpdate() {
+  updateTray();
+  const update = publicUpdate();
+  if (main && fromServer(main.webContents.getURL())) return main.webContents.send("app:update", update);
+  const parent = main?.isVisible() ? main : null;
+  if (!parent) return;
+  const { response } = await dialog.showMessageBox(parent, {
+    type: "info",
+    title: "Platin.aí",
+    message: `Platin.aí ${update.version} está pronto`,
+    detail: update.notes.join("\n"),
+    buttons: ["Reiniciar para atualizar", "Depois"],
+    defaultId: 0,
+    cancelId: 1,
+    noLink: true,
+  });
+  if (response !== 0) return;
+  const { error } = await install();
+  if (error) dialog.showErrorBox("Platin.aí", error);
+}
+
+async function install() {
+  const error = updater ? await updater.launch() : "Nenhuma atualização pronta.";
+  if (error) return { error };
+  setTimeout(() => app.quit(), 300);
+  return {};
+}
+
+ipcMain.handle("app:update", (e) => (isMain(e) ? publicUpdate() : null));
+ipcMain.handle("app:install", (e) => (isMain(e) ? install() : null));
+ipcMain.handle("settings:install", (e) => (isSettings(e) ? install() : null));
+ipcMain.handle("settings:update", async (e) => {
+  if (!isSettings(e)) return null;
+  await updater.check(true);
+  return publicUpdate();
+});
+
+ipcMain.on("settings:close", (e) => isSettings(e) && settingsWindow.close());
+ipcMain.on("settings:test", (e, corner) => {
+  if (!isSettings(e)) return;
+  const { corner: safe } = store.normalize({ corner }, config);
+  toasts.push({ kicker: "Aviso de teste", name: "Nome da conquista", detail: "É assim que ela aparece durante o jogo.", iconUrl: null, corner: safe });
+});
+ipcMain.handle("settings:save", (e, value) => {
+  if (!isSettings(e)) return null;
+  if (!store.cleanUrl(value?.serverUrl)) return { error: "Endereço inválido. Use https://, ou http:// só para este PC ou a rede de casa.", field: "serverUrl" };
+  const keys = Object.entries(value?.shortcuts ?? {});
+  const bad = keys.find(([, k]) => !store.validShortcut(k));
+  if (bad) return { error: "Esse atalho não serve. Use uma tecla F ou combine com Ctrl, Alt ou Shift.", field: bad[0] };
+  if (new Set(keys.map(([, k]) => k)).size !== keys.length) return { error: "Cada ação precisa de um atalho diferente.", field: "toggle" };
+  const taken = keys.find(([, k]) => {
+    const free = globalShortcut.register(k, () => {});
+    globalShortcut.unregister(k);
+    return !free;
+  });
+  if (taken) return { error: `${taken[1]} já é usado por outro programa. Escolha outro.`, field: taken[0] };
+  applyConfig(store.normalize(value, config));
+  return { ok: true };
+});
+
+// ───────────── Steam ─────────────
+
+const watcher = new UnlockWatcher({
+  onUnlock(u) {
+    const unlock = cleanUnlock({ ...u, detail: u.description });
+    if (!unlock) return;
+    toasts.add(unlock);
+    // A página pede ao servidor para conferir na Steam, o que atualiza o progresso e avisa o celular.
+    if (fromServer(overlay.webContents.getURL())) overlay.webContents.send("overlay:unlock", { appId: unlock.appId, apiName: unlock.apiName });
+  },
+});
+
+async function watchSteam() {
+  const appId = await runningAppId();
+  if (appId !== state.appId) {
+    state.appId = appId;
+    state.since = appId ? Date.now() : null;
+    publish();
+    if (appId) void steamInfo().then((info) => state.appId === appId && watcher.start({ ...info, appId }));
+    else watcher.stop();
+  }
+  setTimeout(watchSteam, 3000);
+}
+
+// ───────────── Bandeja e início ─────────────
+
+function updateTray() {
+  if (!tray) return;
+  tray.setToolTip(`Platin.aí (${config.shortcuts.toggle})`);
+  tray.setContextMenu(
+    Menu.buildFromTemplate([
+      { label: "Abrir o Platin.aí", click: () => showMain() },
+      { label: `Guia por cima do jogo\t${config.shortcuts.toggle}`, click: () => setMode("panel") },
+      { label: "Configurações", click: openSettings },
+      ...(updater?.ready ? [{ label: `Atualizar para ${updater.ready.version}`, click: () => void install() }] : []),
+      { type: "separator" },
+      { label: "Sair do Platin.aí", click: () => app.quit() },
+    ]),
+  );
+}
+
+if (!app.requestSingleInstanceLock()) app.quit();
+else {
+  app.on("second-instance", () => overlay && showMain());
+  app.on("before-quit", () => {
+    quitting = true;
+    watcher.stop();
+    server?.stop();
+    phone?.stop();
+    updater?.stop();
+    toasts?.close();
+  });
+  app.on("window-all-closed", () => {}); // continua na bandeja
+  app.on("will-quit", () => globalShortcut.unregisterAll());
+  // Nenhuma janela pode carregar conteúdo embutido de fora.
+  app.on("web-contents-created", (_e, contents) => contents.on("will-attach-webview", (event) => event.preventDefault()));
+  app.whenReady().then(async () => {
+    app.setAppUserModelId("app.platify.overlay");
+    Menu.setApplicationMenu(null);
+    config = store.load(app.getPath("userData"));
+    for (const s of [session.fromPartition(PARTITION), session.defaultSession]) {
+      // Só a tela cheia, pedida por um botão do app.
+      s.setPermissionRequestHandler((wc, permission, done) => done(permission === "fullscreen" && wc === main?.webContents));
+      s.setPermissionCheckHandler((_wc, permission) => permission === "fullscreen");
+    }
+    updater = new Updater({
+      folder: path.join(app.getPath("home"), "Claude Downloads"),
+      store: path.join(app.getPath("userData"), "atualizacao"),
+      current: app.getVersion(),
+      publicKey: store.TEST.updateKey,
+      releases: store.TEST.releases ?? RELEASES,
+      onReady: () => void announceUpdate(),
+    });
+    if (app.isPackaged) setTimeout(() => updater.start(), 4000);
+    if (store.EMBEDDED) {
+      const secret = crypto.randomBytes(32).toString("hex");
+      const { steamDir } = store.TEST.steamDir ? { steamDir: store.TEST.steamDir } : await steamInfo();
+      server = new LocalServer({
+        secret,
+        steamDir,
+        old: oldKeys(),
+        onReady: () => {
+          if (!overlay) return;
+          openOverlay();
+          openMain();
+        },
+        onFail: () => {
+          if (main) offline(main);
+        },
+      });
+      // Só as janelas do programa recebem o segredo que abre os dados.
+      await session.fromPartition(PARTITION).cookies.set({ url: config.serverUrl, name: "platin_local", value: secret, httpOnly: true, sameSite: "lax" });
+      server.start();
+      if (!config.phoneSecret) remember({ phoneSecret: newSecret() });
+      phone = new PhoneDoor({ port: store.PHONE_PORT, target: store.PORT, local: () => secret, secret: config.phoneSecret, ...(store.TEST.lan && { address: async () => store.TEST.lan }) });
+      if (config.phone) void openPhone();
+    }
+    begin();
+  });
+
+  /** Tudo que vem depois de ter um servidor para abrir. */
+  function begin() {
+    void followSession();
+    toasts = new Toasts({
+      icon,
+      config: () => config,
+      // A mesma escolha de Configurações vale para o aviso.
+      still: async () => (await session.fromPartition(PARTITION).cookies.get({ url: config.serverUrl, name: "platify_animacoes" }))[0]?.value === "nao",
+    });
+    createOverlay();
+    try {
+      tray = new Tray(nativeImage.createFromPath(icon).resize({ width: 32, height: 32 }));
+      tray.on("click", () => showMain());
+    } catch (error) {
+      console.error("Bandeja indisponível", error);
+    }
+    registerShortcuts();
+    void watchSteam();
+    // Aberto pelo usuário: mostra a janela. Aberto junto com o Windows: fica quieto na bandeja.
+    if (!app.getLoginItemSettings().wasOpenedAtLogin) showMain();
+  }
+}

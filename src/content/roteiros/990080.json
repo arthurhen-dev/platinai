@@ -1,0 +1,389 @@
+{
+  "appId": 990080,
+  "name": "Hogwarts Legacy",
+  "updatedAt": "2026-12-22",
+  "summary": "Platina de paciência: 60 a 80 horas entre uma campanha completa e três começos curtos, um para cada outra casa. Quase nada se perde, só não dá para trocar de casa no mesmo personagem. O que mais pega são os 603 itens de coleção, as 95 Provas de Merlim e a Magia Ancestral nos 34 tipos de inimigo.",
+  "playthroughs": 4,
+  "estHours": 70,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Siga a história com a casa que você quiser e use Magia Ancestral em cada inimigo novo desde Hogsmeade. É o único cuidado importante. A primeira conquista de casa também sai aqui.",
+      "achievements": [
+        "PFA_1",
+        "PFA_6",
+        "PFA_23",
+        "PFA_7",
+        "PFA_30",
+        "PFA_24",
+        "PFA_8",
+        "PFA_16",
+        "PFA_39",
+        "PFA_10",
+        "PFA_12",
+        "PFA_11",
+        "PFA_13"
+      ],
+      "warnings": [
+        "Não dá para trocar de casa depois da Seleção."
+      ]
+    },
+    {
+      "title": "Feitiços e colegas",
+      "body": "Faça as tarefas dos professores para ter todos os feitiços. Depois feche as linhas da Natsai, da Poppy e do Sebastian, as do Deek e as corridas de vassoura. Termine com o resto das secundárias.",
+      "achievements": [
+        "PFA_44",
+        "PFA_33",
+        "PFA_15",
+        "PFA_17",
+        "PFA_18",
+        "PFA_9",
+        "PFA_19",
+        "PFA_20"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Sala Precisa",
+      "body": "Compre sementes e receitas em Hogsmeade e deixe plantas e poções rodando. Enquanto isso, capture criaturas para o viveiro. Guarde material raro para a terceira melhoria.",
+      "achievements": [
+        "PFA_28",
+        "PFA_27",
+        "PFA_25",
+        "PFA_26",
+        "PFA_29"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Combate",
+      "body": "Vá às arenas para o combo de 100 e limpe acampamentos com Petrificus Totalus. Compare a lista de inimigos com os que você já acertou com Magia Ancestral e procure os que faltam.",
+      "achievements": [
+        "PFA_42",
+        "PFA_36",
+        "PFA_41",
+        "PFA_43"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coleta do mapa",
+      "body": "Vá região por região com a vassoura, usando Revelio sem parar. Chamas de Flu, Provas de Merlim, masmorras e estátuas na mesma passada. As coleções fecham por último.",
+      "achievements": [
+        "PFA_35",
+        "PFA_21",
+        "PFA_32",
+        "PFA_40",
+        "PFA_38",
+        "PFA_34",
+        "PFA_37",
+        "PFA_22"
+      ],
+      "warnings": [
+        "Ao aceitar a missão das borboletas em Hogsmeade, termine logo: seguir outras borboletas antes pode fazer você perder uma conjuração."
+      ]
+    },
+    {
+      "title": "Nível 40 e Taça das Casas",
+      "body": "Com o mapa limpo você já deve estar perto do 40. Faça a missão da taça no nível 34 em diante e gaste todos os talentos.",
+      "achievements": [
+        "PFA_14",
+        "PFA_45",
+        "PFA_31"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "As outras três casas",
+      "body": "Crie um personagem para cada casa que falta e vá só pela história até a Câmara do Mapa. São umas 2 horas por personagem, sem precisar de secundária nenhuma.",
+      "achievements": [
+        "PFA_2",
+        "PFA_3",
+        "PFA_4",
+        "PFA_5"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "PFA_1": {
+      "how": "Jogue a introdução e passe pela Cerimônia de Seleção. Não tem como perder.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_2": {
+      "how": "Escolha a Sonserina na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Pulando diálogos e secundárias, dá umas 2 horas.",
+      "missable": true,
+      "online": false
+    },
+    "PFA_3": {
+      "how": "Escolha a Lufa-Lufa na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. É a casa menos escolhida entre os jogadores da Steam, então quase sempre sobra para um personagem extra.",
+      "missable": true,
+      "online": false
+    },
+    "PFA_4": {
+      "how": "Escolha a Grifinória na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Se for um personagem extra, vá só de missão principal e leva umas 2 horas.",
+      "missable": true,
+      "online": false
+    },
+    "PFA_5": {
+      "how": "Escolha a Corvinal na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Num personagem extra, ignore tudo que não for missão principal e fecha em umas 2 horas.",
+      "missable": true,
+      "online": false
+    },
+    "PFA_6": {
+      "how": "Assista à primeira aula do ano, Feitiços ou Defesa Contra as Artes das Trevas. Faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_7": {
+      "how": "Vença o trasgo que ataca Hogsmeade na primeira visita ao vilarejo. Missão principal, sem risco de perder.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_8": {
+      "how": "Conheça Charles Rookwood na Câmara do Mapa. Sai na missão principal \"Percival Rackham's Trial\".",
+      "missable": false,
+      "online": false
+    },
+    "PFA_9": {
+      "how": "Faça a série de missões do Deek, que começa na Sala Precisa. A fênix aparece na última.",
+      "steps": [
+        "The Plight of the House-Elf",
+        "Foal of the Dead",
+        "Phoenix Rising"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PFA_10": {
+      "how": "Dome o Senhor do Litoral na missão principal \"San Bakar's Trial\". É uma luta de chefe obrigatória.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_11": {
+      "how": "Veja todas as memórias da Penseira. Elas vêm com a missão principal, sem coleta extra.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_12": {
+      "how": "Use uma Relíquia da Morte na missão principal \"Niamh Fitzgerald's Trial\". Automática.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_13": {
+      "how": "Derrote Ranrok na missão \"The Final Repository\", o fim da história principal.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_14": {
+      "how": "Depois dos créditos ainda tem jogo: faça \"Weasley's Watchful Eye\" e, no nível 34, \"The House Cup\". A conquista sai quando sua casa leva a taça.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_15": {
+      "how": "Termine as 7 missões da Natsai Onai.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_16": {
+      "how": "Conclua a missão \"Fire and Vice\", em que você solta um dragão.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_17": {
+      "how": "Termine as 8 missões da Poppy Sweeting.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_18": {
+      "how": "Termine as 9 missões do Sebastian Sallow. Vá fazendo uma por vez conforme aparecerem no diário.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_19": {
+      "how": "Bata o tempo da Imelda nas três corridas de vassoura.",
+      "steps": [
+        "Faça a aula de voo, na história",
+        "Compre uma vassoura na loja Spintwitches por 600",
+        "Corra a primeira pista e fale com Albie Weekes para melhorar a vassoura",
+        "Repita entre uma corrida e outra, e a última fica bem mais fácil"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PFA_20": {
+      "how": "Conclua todas as missões secundárias; o PowerPyx conta 57. Olhe o diário e o mapa depois da história, para ver o que ficou para trás.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_21": {
+      "how": "Feche todos os níveis de um desafio. Qualquer um serve, e sai naturalmente jogando.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_22": {
+      "how": "Complete todas as coleções, um total de 603 itens entre inimigos, aparências, páginas, características, varinhas e conjurações. Pegue as recompensas dos desafios, porque muitas entram na conta. Há relatos de contador travado, principalmente no PS5, então vá conferindo.",
+      "steps": [
+        "Termine história, secundárias e desafios",
+        "Resgate todas as recompensas no menu de desafios",
+        "Veja em Coleções qual categoria falta",
+        "Use Revelio em cada sala e área nova",
+        "Conclua a missão das borboletas em Hogsmeade assim que aceitar"
+      ],
+      "missable": null,
+      "online": false
+    },
+    "PFA_23": {
+      "how": "Use Magia Ancestral pela primeira vez. Vem na história, na missão \"Secrets of the Restricted Section\".",
+      "missable": false,
+      "online": false
+    },
+    "PFA_24": {
+      "how": "Melhore qualquer peça no Tear Encantado da Sala Precisa. A história ensina na missão \"The Elf, the Nab-Sack, and the Loom\".",
+      "missable": false,
+      "online": false
+    },
+    "PFA_25": {
+      "how": "Atordoe 10 inimigos com mandrágoras. Leve várias de uma vez e solte uma no meio de um acampamento cheio.",
+      "steps": [
+        "Compre a semente na Dogweed and Deathcap",
+        "Plante em um vaso pequeno na Sala Precisa",
+        "Espere uns 10 minutos e colha",
+        "Use perto de um grupo de inimigos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PFA_26": {
+      "how": "Crie filhotes das 12 criaturas que se reproduzem no viveiro. A fênix fica de fora. Vá capturando para o viveiro sempre que passar por uma toca, para não ter que voltar.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_27": {
+      "how": "Prepare pelo menos uma de cada poção. As receitas que faltarem você compra na J. Pippin's, em Hogsmeade. Cada preparo leva tempo real, então deixe rodando enquanto faz outra coisa na Sala Precisa.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_28": {
+      "how": "Cultive os 8 tipos de planta. As sementes vêm da The Magic Neep e da Dogweed and Deathcap. Plante na Sala Precisa e espere crescer.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_29": {
+      "how": "Melhore a mesma peça três vezes no Tear Encantado. Peças verdes não aceitam melhoria. A terceira pede material de criatura lendária, tirado das que vivem no seu viveiro.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_30": {
+      "how": "Gaste 5 pontos de talento no menu. Você ganha um por nível a partir do 5.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_31": {
+      "how": "Chegue ao nível 40 e gaste os 36 pontos de talento. Se não aparecer na hora, mude de área ou recarregue o save.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_32": {
+      "how": "Chegue ao topo do escritório do diretor. Dá para entrar durante a missão \"The Polyjuice Plot\" ou subir a torre mais alta por fora, até a sacada. Alohomora no nível 3 também abre caminho por dentro.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_33": {
+      "how": "Aprenda Flipendo na segunda tarefa da professora Garlick. Depois vá até as vacas de Hogsmeade, perto do vendedor Leopold Babcocke, e use o feitiço 10 vezes. Pode ser sempre na mesma vaca.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_34": {
+      "how": "Ative as 83 Chamas de Flu. Vá por região, e use Revelio se alguma não aparecer no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_35": {
+      "how": "Ache um grupo de borboletas e siga até elas pararem em círculo. Lance Revelio ali e abra o baú.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_36": {
+      "how": "Lute nas arenas de batalha do mapa. São duas segundo os guias, e você só precisa derrotar inimigos em cada uma.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_37": {
+      "how": "Complete as 95 Provas de Merlim. Aprenda todos os feitiços antes, senão algumas ficam para depois, e vá limpando uma região por vez.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_38": {
+      "how": "Encontre e entre nas 5 masmorras de pedra (cairn) do mapa.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_39": {
+      "how": "Visite a Costa de Poidsear. A história leva você até lá em \"In the Shadow of the Mountain\".",
+      "missable": false,
+      "online": false
+    },
+    "PFA_40": {
+      "how": "Ache as 33 estátuas de seminviso. A missão \"The Man Behind the Moons\" apresenta a coleta e usa as estátuas para melhorar o Alohomora até o nível 3.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_41": {
+      "how": "Derrote 50 inimigos com Petrificus Totalus. Use Desilusão para ficar invisível, chegue por trás e lance.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_42": {
+      "how": "Chegue a um combo de 100 acertos. As arenas de batalha são o melhor lugar: ataque com o básico e bloqueie ou desvie assim que o aviso aparecer.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_43": {
+      "how": "Acerte Magia Ancestral em 34 tipos de inimigo. Não precisa matar com ela. Faça desde a primeira visita a Hogsmeade, em todo inimigo novo. O Animago caçador precisa ser atingido na forma humana e na de lobo, e quem só aparece em missão única não conta.",
+      "steps": [
+        "Ashwinders: Assassin, Scout, Duellist, Executioner, Ranger e Soldier",
+        "Poachers: Animagus (humano e lobo), Duellist, Executioner, Ranger, Stalker e Tracker",
+        "Loyalists: Assassin, Commander, Warrior, Ranger e Sentinel, além de Inferius",
+        "Aranhas Thornback e Venomous: Ambusher, Shooter, Scurriour e Matriarch de cada",
+        "Trasgos da floresta, da montanha e do rio; os três tipos de Dugbog",
+        "Lobos: Dark Mongrel e Mongrel, que aparece na Floresta Proibida"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PFA_44": {
+      "how": "Aprenda todos os feitiços fazendo as tarefas dos professores e a história. As três Maldições Imperdoáveis não são exigidas, segundo o PowerPyx.",
+      "missable": false,
+      "online": false
+    },
+    "PFA_45": {
+      "how": "Chegue ao nível 40, o máximo. Se sobrar nível depois de limpar o mapa, repita as arenas de batalha para ganhar experiência.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/hogwarts-legacy-trophy-guide-roadmap/",
+      "title": "PowerPyx: Hogwarts Legacy Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://hogwartslegacy.wiki.fextralife.com/Trophy+&+Achievement+Guide",
+      "title": "Fextralife: Hogwarts Legacy Trophy & Achievement Guide"
+    },
+    {
+      "url": "https://gamingbolt.com/hogwarts-legacy-guide-how-to-unlock-all-trophies-and-achievements",
+      "title": "GamingBolt: How to Unlock All Trophies and Achievements"
+    },
+    {
+      "url": "https://digitaltrends.com/gaming/hogwarts-legacy-finishing-touches-achievement",
+      "title": "Digital Trends: Finishing Touches achievement"
+    },
+    {
+      "url": "https://www.gamerguides.com/hogwarts-legacy/guide/trophy-guide/road-map/hogwarts-legacy-roadmap",
+      "title": "Gamer Guides: Hogwarts Legacy Roadmap"
+    }
+  ]
+}

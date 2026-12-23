@@ -1,0 +1,51 @@
+{
+  "name": "platify-overlay",
+  "productName": "Platin.aí",
+  "version": "0.9.1",
+  "description": "Suas conquistas da Steam, com guias em uma janela normal e por cima do jogo.",
+  "author": "Platify",
+  "private": true,
+  "platifyServer": "http://localhost:3000",
+  "platifyRepo": "arthurhen-dev/Platin-ai",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win dir",
+    "instalador": "node installer/gerar.mjs",
+    "dist:linux": "electron-builder --linux AppImage"
+  },
+  "build": {
+    "appId": "app.platify.overlay",
+    "productName": "Platin.aí",
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "executableName": "Platify",
+      "target": [
+        "dir"
+      ],
+      "icon": "assets/icon.png"
+    },
+    "linux": {
+      "icon": "assets/icon.png",
+      "category": "Game"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
