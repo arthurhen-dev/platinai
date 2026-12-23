@@ -1,4 +1,12 @@
 {
+  "1.2.0": [
+    "Fundo dos jogos só com arte oficial de divulgação, em 4K sempre que ela existe",
+    "Todas as capas aparecem no Explorar e na biblioteca",
+    "Botão Voltar em todas as telas de dentro",
+    "Lista: minimize um jogo ou todos de uma vez",
+    "Perdíveis em mais 5 jogos, e um aviso claro quando o jogo ainda não foi pesquisado",
+    "Animações funcionam mesmo com os efeitos do Windows desligados"
+  ],
   "1.1.0": [
     "Resident Evil 4, Terraria, Raft e mais 11 jogos com cada conquista traduzida e explicada",
     "Em qualquer outro jogo em inglês, a descrição das conquistas sai em português sozinha, sem internet",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BackButton } from "@/components/back-button";
 import { Logo } from "@/components/logo";
 import { env } from "@/lib/env";
 
@@ -28,6 +29,7 @@ const PARTS: { title: string; items: string[] }[] = [
     items: [
       "Supabase, que guarda o banco de dados e as contas, e a empresa que hospeda este servidor.",
       "Steam, de onde vêm os jogos e as conquistas. As imagens carregam direto dos servidores dela, que recebem seu endereço de IP.",
+      "Lojas da Microsoft e da PlayStation, de onde vêm algumas imagens de fundo. Elas também recebem seu endereço de IP.",
       "O serviço de notificação do seu navegador (Google, Apple, Mozilla ou Microsoft), se você ligar os avisos.",
     ],
   },
@@ -60,6 +62,7 @@ const LOCAL: { title: string; items: string[] }[] = [
     title: "Com quem o programa fala",
     items: [
       "Com a Steam, para ler seu perfil público, as conquistas e as imagens. Ela recebe seu endereço de IP, como em qualquer visita.",
+      "Com as lojas da Microsoft e da PlayStation, só para as imagens de fundo. A da Microsoft recebe o nome do jogo; as duas recebem seu endereço de IP.",
       "Com o GitHub, para saber se há versão nova.",
       "Com o seu celular, só pelo Wi-Fi de casa e só se você ligar isso em Ajustes.",
     ],
@@ -74,7 +77,10 @@ export default function PrivacyPage() {
       <Link href="/" aria-label="Platin.aí, início">
         <Logo />
       </Link>
-      <h1 className="display mt-12 text-3xl sm:text-4xl">Política de privacidade</h1>
+      <div className="mt-8">
+        <BackButton />
+      </div>
+      <h1 className="display mt-4 text-3xl sm:text-4xl">Política de privacidade</h1>
       <p className="mt-3 text-ink-2">Atualizada em 23 de dezembro de 2026. O Platin.aí é um projeto independente, sem vínculo com a Valve.</p>
       {(local ? LOCAL : PARTS).map((p) => (
         <section key={p.title} className="mt-10">

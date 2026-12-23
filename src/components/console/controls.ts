@@ -47,7 +47,8 @@ export function move(direction: Direction): boolean {
   if (!best) return false;
   best.el.focus({ preventScroll: true });
   if (!best.el.closest("[data-fixed]")) {
-    const still = document.documentElement.dataset.motion === "off" || matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const { motion } = document.documentElement.dataset;
+    const still = motion === "off" || (motion !== "on" && matchMedia("(prefers-reduced-motion: reduce)").matches);
     best.el.scrollIntoView({ block: "center", inline: "nearest", behavior: still ? "auto" : "smooth" });
   }
   return true;

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { GeneratedCover, sceneUrl, useScene } from "../art";
+import { GeneratedCover, preloadScene, useScene } from "../art";
 
 interface Layer {
   id: number;
@@ -48,13 +48,15 @@ export function FadingArt({ game, near, className }: { game: Game; near: Game[];
   }, [game]);
 
   // Adianta as imagens dos vizinhos, para a troca começar na hora.
-  const ahead = near.map(sceneUrl).join("\n");
+  const ahead = useRef(near);
+  const key = near.map((g) => g.appId).join();
   useEffect(() => {
-    const timer = setTimeout(() => {
-      for (const url of ahead.split("\n").filter(Boolean)) new Image().src = url;
-    }, 500);
+    ahead.current = near;
+  });
+  useEffect(() => {
+    const timer = setTimeout(() => ahead.current.forEach(preloadScene), 500);
     return () => clearTimeout(timer);
-  }, [ahead]);
+  }, [key]);
 
   const show = (id: number) => setLayers((all) => all.map((l) => (l.id === id ? { ...l, shown: true } : l)));
   const settle = (id: number) => setLayers((all) => all.slice(Math.max(0, all.findIndex((l) => l.id === id))));

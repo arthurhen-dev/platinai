@@ -47,10 +47,11 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 - O login acontece na página da Steam. O programa não vê sua senha e apaga a sessão da Steam logo depois.
 - Ele só lê. Não desbloqueia conquistas.
 - Em **Ajustes** dá para baixar uma cópia ou excluir tudo.
+- As imagens de fundo vêm da Steam e das lojas da Microsoft e da PlayStation. A da Microsoft recebe o nome do jogo para achar a arte dele.
 
 ## Sobre os roteiros
 
-Os roteiros de `src/content/roteiros` foram pesquisados por IA e não passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
+Os roteiros de `src/content/roteiros` foram pesquisados por IA e não passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. A Steam não informa quais conquistas dá para perder: o app só marca as que têm fonte, em `src/content/roteiros` e `src/content/perdiveis.ts`. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
 
 ## Sobre as traduções
 

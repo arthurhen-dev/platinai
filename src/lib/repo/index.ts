@@ -51,11 +51,14 @@ export interface Repo {
   updateChecklistItem(id: string, patch: { done?: boolean; body?: string }): Promise<void>;
   removeChecklistItem(id: string): Promise<void>;
 
+  /** Capas já guardadas de jogos de fora da biblioteca. */
+  covers(appIds: number[]): Promise<Map<number, string>>;
+
   journey(): Promise<JourneyEntry[]>;
   addToJourney(appId: number): Promise<void>;
   updateJourney(
     appId: number,
-    patch: { priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean },
+    patch: { priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean; compact?: boolean },
   ): Promise<void>;
   reorderJourney(appIds: number[]): Promise<void>;
   removeFromJourney(appId: number): Promise<void>;

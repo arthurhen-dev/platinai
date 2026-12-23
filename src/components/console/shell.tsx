@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import type { Skin } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { Mark } from "../logo";
+import { BackButton, useBack } from "../back-button";
 import { ITEMS, type Me, TABS, useActive } from "../nav";
 import { Clock, Dock, ProfileMenu, TopBar } from "./chrome";
 import { useControls } from "./controls";
@@ -42,12 +43,13 @@ export function Shell({ skin, me, children }: { skin: Skin; me: Me; children: Re
   const router = useRouter();
   const path = usePathname();
   const active = useActive();
+  const back = useBack();
   const home = path.startsWith("/painel");
   const glass = skin === "vidro";
   const list = glass ? TABS : ITEMS;
   const at = list.findIndex(active);
   const pad = useControls({
-    back: () => router.back(),
+    back,
     section: (step) => router.push(list[(Math.max(0, at) + step + list.length) % list.length].href),
     // No tema principal, fora do Início, as setas continuam rolando a página.
     arrows: !glass || home,
@@ -65,6 +67,7 @@ export function Shell({ skin, me, children }: { skin: Skin; me: Me; children: Re
           home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-32",
         )}
       >
+        <BackButton />
         {children}
       </main>
       <Dock className={glass ? undefined : "lg:hidden"} hint={glass && pad && <Hints />} />

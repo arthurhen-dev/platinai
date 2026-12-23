@@ -706,6 +706,8 @@ function updateTray() {
   );
 }
 
+// Os efeitos desligados no Windows não param as animações daqui: para isso existe a chave em Ajustes.
+app.commandLine.appendSwitch("force-prefers-no-reduced-motion");
 if (!app.requestSingleInstanceLock()) app.quit();
 else {
   app.on("second-instance", () => overlay && showMain());

@@ -34,6 +34,7 @@ function fresh(): State {
     targetDate: null,
     addedAt: new Date(start - (position + 3) * DAY).toISOString(),
     archivedAt: null,
+    compact: false,
   });
   return {
     touched: start,
@@ -282,6 +283,10 @@ export class DemoRepo implements Repo {
     for (const [k, items] of this.s.checklist) this.s.checklist.set(k, items.filter((i) => i.id !== itemId));
   }
 
+  async covers() {
+    return new Map<number, string>();
+  }
+
   async journey() {
     return [...this.s.journey].sort((a, b) => a.position - b.position);
   }
@@ -290,14 +295,15 @@ export class DemoRepo implements Repo {
     const current = this.s.journey.find((e) => e.appId === appId);
     if (current) Object.assign(current, { archivedAt: null, position });
     else {
-      this.s.journey.push({ appId, position, priority: 2, targetDate: null, addedAt: new Date().toISOString(), archivedAt: null });
+      this.s.journey.push({ appId, position, priority: 2, targetDate: null, addedAt: new Date().toISOString(), archivedAt: null, compact: false });
     }
   }
-  async updateJourney(appId: number, patch: { priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean }) {
+  async updateJourney(appId: number, patch: { priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean; compact?: boolean }) {
     const e = this.s.journey.find((j) => j.appId === appId);
     if (!e) return;
     if (patch.priority) e.priority = patch.priority;
     if (patch.targetDate !== undefined) e.targetDate = patch.targetDate;
+    if (patch.compact !== undefined) e.compact = patch.compact;
     if (patch.archived !== undefined) e.archivedAt = patch.archived ? new Date().toISOString() : null;
   }
   async reorderJourney(appIds: number[]) {

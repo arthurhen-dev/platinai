@@ -1,0 +1,38 @@
+import { findPoster } from "@/lib/arte";
+import { CATALOG_NAMES } from "@/lib/catalog";
+import { localMode } from "@/lib/env";
+import { fail, sameOrigin } from "@/lib/http";
+import { allow } from "@/lib/limits";
+import { getRepo } from "@/lib/session";
+import { getStore } from "@/lib/steam/api";
+import { adminClient } from "@/lib/supabase/server";
+
+const MAX = 60;
+
+/** Capas cujo endereço guardado ou padrão parou de funcionar: pergunta à Steam o de agora e guarda. */
+export async function POST(request: Request) {
+  if (!sameOrigin(request)) return fail(403, "Origem não permitida.");
+  const repo = await getRepo();
+  if (!repo || repo.mode === "demo") return fail(401, "Entre na sua conta.");
+  const body = (await request.json().catch(() => null)) as { ids?: unknown } | null;
+  const ids = Array.isArray(body?.ids) ? [...new Set(body.ids.filter((n): n is number => Number.isInteger(n) && n > 0 && n < 2 ** 31))].slice(0, MAX) : [];
+  if (!ids.length) return fail(400, "Jogos inválidos.");
+  if (localMode() === null && !(await allow("capas", (await repo.profile()).id, 120, 600))) return fail(429, "Muitos pedidos. Espere um pouco.");
+
+  const found = await getStore(ids).catch(() => null);
+  if (!found) return fail(502, "A Steam não respondeu.");
+  const db = adminClient();
+  const art_synced_at = new Date().toISOString();
+  const games = await Promise.all(
+    ids.map(async (id) => {
+      const art = found.find((a) => a.app_id === id);
+      const name = art?.name ?? CATALOG_NAMES.get(id);
+      const cover = art?.cover_url ?? (name ? await findPoster(name) : null);
+      if (art && name) {
+        await db.from("games").upsert({ app_id: id, name, cover_url: cover, header_url: art.header_url, hero_url: art.hero_url, tags: art.tags, art_synced_at });
+      }
+      return [id, { cover, header: art?.header_url ?? null, hero: art?.hero_url ?? null }] as const;
+    }),
+  );
+  return Response.json(Object.fromEntries(games));
+}

@@ -3,6 +3,7 @@ import { nameOf } from "../traducao";
 import { adminClient, type Admin } from "../supabase/server";
 import { sendPush, unlockMessages, type FreshUnlock } from "../push";
 import { localMode } from "../env";
+import { findArt } from "../arte";
 import { getStore, getOwnedGames, getPlayer, getRarity, getSchema, getUnlocks, SteamError, type OwnedGame } from "./api";
 import { cooling, countsHere, gamesHere, localGames, publicUnlocks } from "./local";
 
@@ -52,6 +53,7 @@ export async function syncLibrary(userId: string, steamId: string, full: boolean
     if (games === null) return { status: "private" };
     const pending = check(await db.rpc("import_library", { p_user: userId, p_games: games, p_full: full })) as number;
     await refreshArt(db, games.map((g) => g.app_id));
+    await refreshBackdrops(db, games.slice(0, 40).map((g) => g.app_id));
     return { status: "ok", games: games.length, pending };
   });
   return result === "busy" ? { status: "busy" } : result;
@@ -78,6 +80,10 @@ async function localLibrary(userId: string, steamId: string, full: boolean, now:
     const { data } = await db.from("profiles").select("library_synced_at").eq("id", userId).maybeSingle();
     if (data?.library_synced_at && Date.now() - Date.parse(data.library_synced_at) < 60_000) {
       const { count } = await db.from("user_games").select("app_id", { count: "exact", head: true }).eq("user_id", userId).eq("sync_pending", true);
+      // Depois de uma atualização do programa, as imagens podem ter que ser trocadas mesmo com a lista em dia.
+      const { data: mine } = await db.from("user_games").select("app_id").eq("user_id", userId).order("last_played_at", { ascending: false, nullsFirst: false }).limit(1000);
+      const ids = (mine ?? []).map((g) => g.app_id as number);
+      void once("art", () => refreshArt(db, ids).then(() => refreshBackdrops(db, ids)));
       return { status: "ok", games: 0, pending: count ?? 0 };
     }
   }
@@ -105,7 +111,7 @@ async function localLibrary(userId: string, steamId: string, full: boolean, now:
   const recent = [...games].sort((a, b) => (b.last_played ?? "").localeCompare(a.last_played ?? "") || b.playtime - a.playtime);
   const ids = recent.map((g) => g.app_id);
   const shown = refreshArt(db, ids.slice(0, 50));
-  void once("art", () => shown.then(() => refreshArt(db, ids.slice(50))));
+  void once("art", () => shown.then(() => refreshBackdrops(db, ids.slice(0, 50))).then(() => refreshArt(db, ids.slice(50))).then(() => refreshBackdrops(db, ids.slice(50))));
   // O nome e as capas que aparecem primeiro valem uma espera curta; mais que isso, não.
   await Promise.race([Promise.all([named, shown]), new Promise((done) => setTimeout(done, 1500))]);
   return { status: "ok", games: games.length, pending };
@@ -191,11 +197,15 @@ export async function recordUnlock(userId: string, appId: number, apiName: strin
   check(await db.rpc("apply_progress", { p_user: userId, p_app: appId, p_status: "ok", p_unlocks: [...done, { api_name: apiName, unlocked_at: new Date().toISOString() }] }));
 }
 
+/** De tempos em tempos a Steam troca o endereço das capas, e o antigo para de funcionar. */
+const ART_DAYS = 7;
+
 async function refreshArt(db: Admin, appIds: number[]) {
+  const old = new Date(Date.now() - ART_DAYS * DAY).toISOString();
   try {
     const missing: number[] = [];
     for (let i = 0; i < appIds.length; i += 300) {
-      const rows = check(await db.from("games").select("app_id").or("art_synced_at.is.null,tags.eq.{},wide_url.is.null").in("app_id", appIds.slice(i, i + 300)));
+      const rows = check(await db.from("games").select("app_id").or(`art_synced_at.is.null,art_synced_at.lt.${old},tags.eq.{}`).in("app_id", appIds.slice(i, i + 300)));
       missing.push(...(rows ?? []).map((r) => r.app_id as number));
     }
     const chunks: number[][] = [];
@@ -203,13 +213,34 @@ async function refreshArt(db: Admin, appIds: number[]) {
     await pool(chunks, PARALLEL, async (ids) => {
       const art = await getStore(ids);
       const now = new Date().toISOString();
-      await Promise.all(art.map(({ app_id, cover_url, header_url, hero_url, wide_url, tags }) => db.from("games").update({ cover_url, header_url, hero_url, wide_url, tags, art_synced_at: now }).eq("app_id", app_id)));
+      await Promise.all(art.map(({ app_id, cover_url, header_url, hero_url, tags }) => db.from("games").update({ cover_url, header_url, hero_url, tags, art_synced_at: now }).eq("app_id", app_id)));
       // Jogos que saíram da loja não voltam na resposta: marca para não perguntar de novo a cada abertura.
       const gone = ids.filter((id) => !art.some((a) => a.app_id === id));
-      if (art.length && gone.length) await db.from("games").update({ wide_url: "" }).in("app_id", gone);
+      if (art.length && gone.length) await db.from("games").update({ art_synced_at: now }).in("app_id", gone);
     });
   } catch {
     // Capas são um extra; nunca interrompem a sincronização.
+  }
+}
+
+/** Troca o fundo de cada jogo pela arte de divulgação em 4K, por trás, um pouco por vez. */
+async function refreshBackdrops(db: Admin, appIds: number[]) {
+  try {
+    for (let i = 0; i < appIds.length; i += 300) {
+      const rows = (check(await db.from("games").select("app_id, name, hero_url").is("wide_url", null).in("app_id", appIds.slice(i, i + 300))) ?? []) as { app_id: number; name: string; hero_url: string | null }[];
+      const order = new Map(appIds.map((id, at) => [id, at]));
+      rows.sort((a, b) => order.get(a.app_id)! - order.get(b.app_id)!);
+      let down = 0;
+      await pool(rows, PARALLEL, async (g) => {
+        // Sem resposta algumas vezes seguidas: para e tenta na próxima abertura.
+        if (down > 5) return;
+        const wide_url = await findArt({ appId: g.app_id, name: g.name, heroUrl: g.hero_url });
+        if (wide_url === null) down++;
+        else await db.from("games").update({ wide_url }).eq("app_id", g.app_id);
+      });
+    }
+  } catch {
+    // Sem a arte, fica a imagem da Steam.
   }
 }
 

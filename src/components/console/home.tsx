@@ -184,10 +184,7 @@ function Rental({ items, at, select, current: { game, why } }: View) {
                         {unread(g) ? (
                           "…"
                         ) : (
-                          <>
-                            <Medal className="size-3" />
-                            {percent(g.unlocked, g.total)}
-                          </>
+                          `${percent(g.unlocked, g.total)}%`
                         )}
                       </span>
                     </>

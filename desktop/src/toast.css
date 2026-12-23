@@ -26,9 +26,5 @@ body[data-left] #toast { --from: -40px; }
 @keyframes enter { from { opacity: 0; transform: translateX(var(--from)); } }
 @keyframes leave { to { opacity: 0; transform: translateX(var(--from)); } }
 @keyframes drain { to { transform: scaleX(0); } }
-@media (prefers-reduced-motion: reduce) {
-  #toast, #toast.leaving { --from: 0px; }
-  #line { animation: none; }
-}
 body[data-still] #toast, body[data-still] #toast.leaving { --from: 0px; animation-duration: 1ms; }
 body[data-still] #line { animation: none; }

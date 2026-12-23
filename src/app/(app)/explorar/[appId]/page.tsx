@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowLeft, ShoppingCart } from "lucide-react";
+import { ShoppingCart } from "lucide-react";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
@@ -12,6 +12,7 @@ import { TranslateNow } from "@/components/translate-now";
 import { Button } from "@/components/ui/button";
 import { CATALOG_NAMES } from "@/lib/catalog";
 import { openCatalogGame } from "@/lib/catalog-game";
+import { localMode } from "@/lib/env";
 import { plural } from "@/lib/format";
 import { allow } from "@/lib/limits";
 import { gameHref, storeHref } from "@/lib/links";
@@ -26,7 +27,8 @@ const load = cache(async (value: string) => {
   if (repo.mode === "demo") return { repo, appId, opened: "demo" as const };
   const { id } = await repo.profile();
   try {
-    const opened = await openCatalogGame(appId, () => allow("explorar", id, 30, 600));
+    // O limite protege um servidor dividido por muita gente. No programa de PC, a conexão é só da própria pessoa.
+    const opened = await openCatalogGame(appId, async () => localMode() !== null || (await allow("explorar", id, 30, 600)));
     if (!opened) notFound();
     return { repo, appId, opened };
   } catch (error) {
@@ -48,11 +50,6 @@ const WHY = {
 
 export default async function CatalogGamePage({ params, searchParams }: PageProps<"/explorar/[appId]">) {
   const { repo, appId, opened } = await load((await params).appId);
-  const back = (
-    <Link href="/explorar" className="-ml-3 inline-flex h-10 items-center gap-2 rounded-md bg-bg/70 px-3 text-sm hover:bg-bg">
-      <ArrowLeft className="size-4" aria-hidden="true" /> Explorar jogos
-    </Link>
-  );
   const offer = repo.mode === "steam" ? await getOffer(appId).catch(() => null) : null;
   const store = (
     <div className="flex flex-wrap items-center gap-3">
@@ -67,8 +64,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
   if (typeof opened === "string") {
     return (
       <>
-        {back}
-        <h1 className="display mb-6 mt-3 text-[1.75rem]">{CATALOG_NAMES.get(appId) ?? "Jogo"}</h1>
+        <h1 className="display mb-6 text-[1.75rem]">{CATALOG_NAMES.get(appId) ?? "Jogo"}</h1>
         <Empty title="Não deu para abrir as conquistas" action={store}>
           {WHY[opened]}
         </Empty>
@@ -83,8 +79,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
       <Backdrop game={game} />
       <div>
         <div className="pb-8">
-          {back}
-          <h1 className="brutal mt-[26dvh] text-[2.125rem] sm:text-6xl lg:mt-[34dvh]">{game.name}</h1>
+          <h1 className="brutal mt-[25dvh] text-[2.125rem] sm:text-6xl lg:mt-[33dvh]">{game.name}</h1>
           <p className="nums mt-2 text-ink-2">
             {achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}
           </p>

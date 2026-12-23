@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { Toaster } from "sonner";
 import { ServiceWorker } from "@/components/pwa";
 import { UpdateCard } from "@/components/update-card";
@@ -32,9 +32,13 @@ export async function generateViewport(): Promise<Viewport> {
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const still = (await cookies()).get(MOTION_COOKIE)?.value === "nao";
+  const choice = (await cookies()).get(MOTION_COOKIE)?.value;
+  // No programa de PC quem manda é a chave de Ajustes. Muita gente desliga os efeitos do Windows para ganhar
+  // desempenho, e isso parava as animações daqui sem avisar. No navegador e no celular, vale o aparelho até a pessoa escolher.
+  const program = /\bElectron\//.test((await headers()).get("user-agent") ?? "");
+  const motion = choice === "nao" ? "off" : choice === "sim" || program ? "on" : undefined;
   return (
-    <html lang="pt-BR" data-theme={await readTheme()} data-motion={still ? "off" : undefined}>
+    <html lang="pt-BR" data-theme={await readTheme()} data-motion={motion}>
       <body>
         {children}
         <Toaster

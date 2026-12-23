@@ -86,6 +86,9 @@ export function AchievementList({
 }) {
   const [filter, setFilter] = useState<FilterId>(initial ?? (base !== null && achievements.some((a) => !a.unlocked) ? "locked" : "all"));
   const [query, setQuery] = useState("");
+  // Zero só quer dizer "nenhuma" quando alguém pesquisou o jogo: a Steam não informa quais dá para perder.
+  const known = achievements.some((a) => a.missable !== null);
+  const whole = achievements.every((a) => a.missable !== null);
   const counts = useMemo(() => Object.fromEntries(FILTERS.map((f) => [f.id, achievements.filter(f.test).length])), [achievements]);
   const shown = useMemo(() => {
     const test = FILTERS.find((f) => f.id === filter)!.test;
@@ -109,7 +112,7 @@ export function AchievementList({
                 filter === f.id ? "bg-cta font-medium text-on-cta" : "text-ink-2 hover:bg-raise hover:text-ink",
               )}
             >
-              {f.label} <span className={filter === f.id ? "" : "text-ink-3"}>{counts[f.id]}</span>
+              {f.label} <span className={filter === f.id ? "" : "text-ink-3"}>{f.id === "missable" && !known ? "?" : counts[f.id]}</span>
             </button>
           ))}
         </div>
@@ -122,10 +125,19 @@ export function AchievementList({
       {filter === "locked" && shown.length > 1 && <p className="mt-4 text-sm text-ink-2">Da mais comum para a mais rara.</p>}
       {filter === "missable" && (
         <p className="mt-4 max-w-[70ch] border-l-2 border-rose pl-3 text-sm text-ink-2">
-          Pode faltar alguma: a Steam não diz quais são.{" "}
-          <a className="text-ink underline underline-offset-3" href={missableSearch(gameName)} target="_blank" rel="noreferrer">
-            Pesquisar na internet
-          </a>
+          {!known
+            ? "A Steam não informa quais conquistas dá para perder, e este jogo ainda não foi pesquisado."
+            : whole
+              ? shown.length
+                ? "Pesquisadas uma a uma. Faça estas antes de avançar na história."
+                : "Pesquisamos este jogo: nenhuma dá para perder."
+              : "Pode faltar alguma: a Steam não diz quais são."}{" "}
+          {!whole && (
+            <a className="text-ink underline underline-offset-3" href={missableSearch(gameName)} target="_blank" rel="noreferrer">
+              Pesquisar na internet
+            </a>
+          )}
+          {base !== null && !known && " Se achar alguma, abra a conquista e marque em Classificar."}
         </p>
       )}
       {shown.length ? (
@@ -135,7 +147,7 @@ export function AchievementList({
           ))}
         </ul>
       ) : (
-        <p className="mt-6 text-ink-2">{query ? `Nenhuma conquista com “${query}” neste filtro.` : "Nada por aqui."}</p>
+        (query || filter !== "missable") && <p className="mt-6 text-ink-2">{query ? `Nenhuma conquista com “${query}” neste filtro.` : "Nada por aqui."}</p>
       )}
     </div>
   );

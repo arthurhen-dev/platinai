@@ -148,6 +148,8 @@ export interface JourneyEntry {
   targetDate: string | null;
   addedAt: string;
   archivedAt: string | null;
+  /** Minimizado na lista */
+  compact: boolean;
 }
 
 export interface GoalMark {

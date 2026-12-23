@@ -391,16 +391,18 @@ html:has([data-overlay]) body::before {
   animation: overlay-in 160ms var(--ease-out);
 }
 
+/* Vale o aparelho, a não ser que a pessoa tenha ligado as animações aqui dentro. */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  html:not([data-motion="on"]),
+  html:not([data-motion="on"]) *,
+  html:not([data-motion="on"]) *::before,
+  html:not([data-motion="on"]) *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-  .flecks {
+  html:not([data-motion="on"]) .flecks {
     display: none;
   }
 }

@@ -79,17 +79,24 @@ export async function addToJourney(id: number) {
 export async function removeFromJourney(id: number) {
   return run(appId, id, (repo, i) => repo.removeFromJourney(i));
 }
-export async function updateJourney(input: { appId: number; priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean }) {
+export async function updateJourney(input: { appId: number; priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean; compact?: boolean }) {
   return run(
     z.object({
       appId,
       priority: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
       targetDate: ymd.nullable().optional(),
       archived: z.boolean().optional(),
+      compact: z.boolean().optional(),
     }),
     input,
     (repo, { appId, ...patch }) => repo.updateJourney(appId, patch),
   );
+}
+/** Minimiza ou abre vários jogos da lista de uma vez. */
+export async function compactJourney(input: { ids: number[]; compact: boolean }) {
+  return run(z.object({ ids: z.array(appId).max(500), compact: z.boolean() }), input, async (repo, { ids, compact }) => {
+    await Promise.all(ids.map((id) => repo.updateJourney(id, { compact })));
+  });
 }
 export async function reorderJourney(ids: number[]) {
   return run(z.array(appId).max(500), ids, (repo, i) => repo.reorderJourney(i));

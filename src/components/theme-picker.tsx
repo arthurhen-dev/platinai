@@ -80,8 +80,7 @@ export function MotionToggle({ initial }: { initial: boolean }) {
         onCheckedChange={(v) => {
           setOn(v);
           remember(MOTION_COOKIE, v ? "sim" : "nao");
-          if (v) delete document.documentElement.dataset.motion;
-          else document.documentElement.dataset.motion = "off";
+          document.documentElement.dataset.motion = v ? "on" : "off";
         }}
       />
     </div>

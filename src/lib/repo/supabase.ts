@@ -409,6 +409,15 @@ export class SupabaseRepo implements Repo {
     check(await this.db.from("checklist_items").delete().eq("id", id).eq("user_id", this.uid).select("id"));
   }
 
+  async covers(appIds: number[]) {
+    const found = new Map<number, string>();
+    for (let i = 0; i < appIds.length; i += 300) {
+      const rows = check(await this.db.from("games").select("app_id, cover_url").not("cover_url", "is", null).in("app_id", appIds.slice(i, i + 300))) as Row[];
+      for (const r of rows) found.set(r.app_id, r.cover_url);
+    }
+    return found;
+  }
+
   async journey() {
     const rows = await all((a, b) =>
       this.db.from("journey_games").select("*").eq("user_id", this.uid).order("position").order("app_id").range(a, b),
@@ -420,6 +429,7 @@ export class SupabaseRepo implements Repo {
       targetDate: r.target_date,
       addedAt: r.added_at,
       archivedAt: r.archived_at,
+      compact: r.compact === true,
     }));
   }
 
@@ -434,10 +444,11 @@ export class SupabaseRepo implements Repo {
     );
   }
 
-  async updateJourney(appId: number, patch: { priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean }) {
+  async updateJourney(appId: number, patch: { priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean; compact?: boolean }) {
     const values: Row = {};
     if (patch.priority) values.priority = patch.priority;
     if (patch.targetDate !== undefined) values.target_date = patch.targetDate;
+    if (patch.compact !== undefined) values.compact = patch.compact;
     if (patch.archived !== undefined) values.archived_at = patch.archived ? new Date().toISOString() : null;
     check(await this.db.from("journey_games").update(values).eq("user_id", this.uid).eq("app_id", appId).select("app_id"));
   }

@@ -1,0 +1,47 @@
+/**
+ * Arte de divulgação em 4K (3840×2160) de jogos que não têm uma nem na Steam nem na loja da Microsoft.
+ * Endereços públicos da PlayStation Store, conferidos um a um: sem gameplay, sem faixa preta.
+ */
+const ROOT = "https://image.api.playstation.com/vulcan/";
+const FILES: Record<number, string> = {
+  221040: "ap/rnd/202010/0509/Si3EHSCizVGTLWLzpOFYO63a.png",
+  414700: "img/rnd/202010/1520/m88d4I6Tqm2P2EPOpFyBQIpz.png",
+  418370: "ap/rnd/202010/0509/XhJB07xH50P8jRQO7L0kOqgQ.png",
+  924970: "ap/rnd/202011/1900/dOdJhp5Rk8hvMDSQD0oLpdop.jpg",
+  952060: "ap/rnd/202206/0307/wIVJREWyBg8SyXvXYuBPG6je.png",
+  976310: "ap/rnd/202010/2000/aPVbncDz3LjjQpNQW6LhzNSK.jpg",
+  1850570: "img/rnd/202009/2921/v61ziXt5jfWEg1YqJYJP4CCG.png",
+  489830: "ap/rnd/202009/2820/h12URI7MdswtFPFHpkppNh2z.png",
+  814380: "img/rnd/202010/1700/qXXuF7MIHi4PlruR9bhsymzh.png",
+  1888930: "ap/rnd/202206/0720/JKqkaz5Sy6AvH2fZAVdjTxR8.png",
+  414340: "ap/rnd/202508/0511/9f3aa958e24667b975d7da39007a72c8e074f1f128dabe6e.png",
+  1151640: "ap/rnd/202010/0221/1jE1dG7sSfbJnhoRfAeVc2rs.png",
+  2420110: "ap/rnd/202010/2915/SqRcyLjZbpK26ej6TnWf43xp.jpg",
+  208650: "ap/rnd/202010/2822/1AecTg1xPBgt4dEFi5t2dvgx.png",
+  287700: "ap/rnd/202010/0205/py83aZ8UeX2JxGuQZjBy22T5.png",
+  752590: "ap/rnd/202106/2216/ZAIadbeOcklw9LD0PQKUzIcJ.jpg",
+  1139900: "img/rnd/202101/2502/vqZqtaeHQ5B3boqNn95dARtP.jpg",
+  403640: "img/rnd/202011/0204/QYCtbu72q9KSvxzn13eX9qEd.png",
+  337000: "img/rnd/202010/0822/dDwTFsb5XNjlWTGMi0PJrhwa.jpg",
+  460790: "ap/rnd/202104/1300/RrOzrFf7TAHFboPRYCSDGtdJ.jpg",
+  557340: "ap/rnd/202003/1806/STNuBctzq4hjOWTBgXMh6OW0.png",
+  249130: "ap/rnd/202010/2822/98Ql9nz8R3h1niLZDnl1ibBa.png",
+  220440: "ap/rnd/202009/3007/4jwBalW88wRaxxaVK6pwCtxF.PNG",
+  388410: "img/rnd/202010/1612/XKxtT7CTNcbnhq5W9K1TIda5.jpg",
+  606280: "img/rnd/202010/1612/eM7TZM6reGmPxwyURzJN4e3U.jpg",
+  462780: "ap/rnd/202605/1921/9006fcd9e2d540b83a00201baa35ef3b3784773a09f0642f.jpg",
+  423230: "ap/rnd/202111/2916/WrXqoDy3b41QO2MJwlnLBcFK.jpg",
+  2144740: "ap/rnd/202308/0121/b8c685da41fe9e1573879c83ede4b2e15eca3c20d407fe22.jpg",
+  803330: "img/rnd/202011/0204/U8uhpPv5KvDAzHcNMr1WbDs3.png",
+  812140: "img/rnd/202010/0220/cwEkE2LWQOaYiIGDIvI222OS.jpg",
+  225540: "img/rnd/202011/0516/x4rhN66Q4leINwps2dDO8Lb9.jpg",
+  356190: "img/rnd/202011/0204/gGVIKtflEFMM3yj0aJJQA5hX.png",
+  307690: "img/rnd/202010/0921/5ksz2KENAivDQYNCw1UwC16N.jpg",
+  234140: "ap/rnd/202010/3021/ymqnwGYgmiTPvG3E9IJbc6WG.png",
+  243470: "img/rnd/202010/0919/c5hGXITrBuuQZgY2yvX3oyQV.jpg",
+  517630: "img/rnd/202010/0921/XGzcxPsqVQNPdDyDiTyqOVtO.jpg",
+  597820: "ap/rnd/202102/0418/PUORZ4vlyiiMU86Ok6Bzc0YC.jpg",
+  911400: "img/rnd/202010/0220/a5wZxPH0cqOQ1bx3webAYZGz.jpg",
+  367500: "ap/rnd/202009/2910/Z5olzJTfcMKTaI1QxVVcnDI7.png",
+};
+export const ARTES: ReadonlyMap<number, string> = new Map(Object.entries(FILES).map(([id, file]) => [Number(id), ROOT + file]));

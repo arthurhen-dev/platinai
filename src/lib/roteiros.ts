@@ -1,3 +1,4 @@
+import { PERDIVEIS } from "@/content/perdiveis";
 import { ROTEIROS } from "@/content/roteiros";
 import type { Achievement, Facts, Guide, GuideSource, PlatinumGuide, PlatinumStage } from "./types";
 
@@ -47,11 +48,21 @@ export function roteiroStep(appId: number, apiName: string): Guide | null {
 export function roteiroFacts(appId: number, apiName: string): Facts | null {
   const r = find(appId);
   const a = r?.achievements[apiName];
-  if (!r || !a || (a.missable === null && a.online === null)) return null;
-  return { missable: a.missable, online: a.online, category: null, difficulty: null, estMinutes: null, note: null, sourceUrl: r.sources[0].url };
+  const list = PERDIVEIS.get(appId);
+  const known = list ? (list.ids.includes(apiName) ? true : list.all || list.safe?.includes(apiName) ? false : null) : null;
+  const missable = a?.missable ?? known;
+  const online = a?.online ?? null;
+  if (missable === null && online === null) return null;
+  return { missable, online, category: null, difficulty: null, estMinutes: null, note: null, sourceUrl: a?.missable != null || !list ? r!.sources[0].url : list.source };
 }
 
-export const roteiroMissable = (appId: number) =>
-  Object.entries(find(appId)?.achievements ?? {}).flatMap(([api_name, a]) => (a.missable ? [{ app_id: appId, api_name }] : []));
+export const roteiroMissable = (appId: number) => [
+  ...new Map(
+    [
+      ...Object.entries(find(appId)?.achievements ?? {}).flatMap(([api_name, a]) => (a.missable ? [api_name] : [])),
+      ...(PERDIVEIS.get(appId)?.ids ?? []),
+    ].map((api_name) => [api_name, { app_id: appId, api_name }]),
+  ).values(),
+];
 
 export const withHow = (list: Achievement[]): Achievement[] => list.map((a) => ({ ...a, how: find(a.appId)?.achievements[a.apiName]?.how ?? null }));

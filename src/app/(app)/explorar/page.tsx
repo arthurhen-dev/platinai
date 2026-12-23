@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Search } from "lucide-react";
 import Link from "next/link";
 import { GameCover } from "@/components/art";
+import { HoverLink } from "@/components/hover-link";
 import { PageHeader } from "@/components/page";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/field";
@@ -21,18 +22,18 @@ export const metadata: Metadata = { title: "Explorar jogos" };
 /** Quantas capas cada categoria mostra antes do "Ver os…". A primeira lista, dos mais jogados, mostra o dobro. */
 const preview = (i: number) => (i === 0 ? 12 : 6);
 
-function Grid({ games, owned }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game> }) {
+function Grid({ games, owned, covers }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game>; covers: Map<number, string> }) {
   return (
     <ul className="grid grid-cols-3 gap-x-3 gap-y-5 sm:grid-cols-4 lg:grid-cols-6">
       {games.map(([appId, name]) => {
         const mine = owned.get(appId);
         return (
           <li key={appId}>
-            <Link href={mine ? gameHref(appId) : `/explorar/${appId}`} className="group block">
-              <GameCover game={{ appId, name, coverUrl: mine?.coverUrl ?? null, headerUrl: mine?.headerUrl ?? null }} className="transition-[filter] duration-200 group-hover:brightness-110" />
+            <HoverLink href={mine ? gameHref(appId) : `/explorar/${appId}`} className="group block">
+              <GameCover game={{ appId, name, coverUrl: mine?.coverUrl ?? covers.get(appId) ?? null, headerUrl: mine?.headerUrl ?? null }} className="transition-[filter] duration-200 group-hover:brightness-110" />
               <span className="mt-1.5 line-clamp-2 text-sm font-medium leading-snug">{name}</span>
               {mine && <span className="nums block text-[0.8125rem] text-blue-ink">{mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca"}</span>}
-            </Link>
+            </HoverLink>
           </li>
         );
       })}
@@ -63,6 +64,9 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
     results = [...new Map([...local, ...(remote ?? [])]).entries()].slice(0, 60);
   }
 
+  const lists = category ? [category.games] : CATALOG.map((s, i) => s.games.slice(0, preview(i)));
+  const covers = await repo.covers([...new Set((term ? results : lists.flat()).map(([id]) => id))].filter((id) => !owned.has(id)));
+
   return (
     <>
       <PageHeader title="Explorar" />
@@ -90,7 +94,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
               {repo.mode === "demo" ? "Na demonstração, a busca olha só os jogos em destaque." : "A busca da Steam não respondeu. Aqui estão só os seus jogos e os destaques."}
             </p>
           )}
-          {results.length > 0 ? <Grid games={results} owned={owned} /> : <p className="text-ink-2">Tente só uma palavra do nome.</p>}
+          {results.length > 0 ? <Grid games={results} owned={owned} covers={covers} /> : <p className="text-ink-2">Tente só uma palavra do nome.</p>}
         </section>
       ) : (
         <>
@@ -119,7 +123,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
                   </Link>
                 )}
               </div>
-              <Grid games={category ? s.games : s.games.slice(0, preview(i))} owned={owned} />
+              <Grid games={lists[i]} owned={owned} covers={covers} />
             </section>
           ))}
         </>

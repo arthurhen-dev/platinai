@@ -3,6 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
+import { useFreshArt } from "./repair-art";
 
 type Palette = [bg: string, far: string, mid: string, near: string];
 const PALETTES: Palette[] = [
@@ -102,24 +103,27 @@ export function GeneratedCover({ appId, name, title = true }: { appId: number; n
   );
 }
 
-/** Tenta cada endereço em ordem; quando todos falham, mostra a alternativa. Com minWidth, a primeira também é trocada se for pequena demais para a tela. */
-export function useFallback(urls: (string | null | undefined)[], minWidth = 0) {
+/** Tenta cada endereço em ordem; quando todos falham, src fica vazio. */
+export function useFallback(urls: (string | null | undefined)[], onFail?: () => void) {
   const list = urls.filter((u): u is string => Boolean(u));
   // Guarda os endereços que falharam, não a posição: um endereço novo pode entrar na frente depois.
   const [failed, setFailed] = useState<string[]>([]);
   const [settled, setSettled] = useState("");
   const ref = useRef<HTMLImageElement>(null);
   const src = list.find((u) => !failed.includes(u));
-  const least = src === list[0] ? Math.max(1, minWidth) : 1;
-  const skip = useCallback(() => src && setFailed((f) => [...f, src]), [src, setFailed]);
+  const skip = useCallback(() => {
+    if (!src) return;
+    setFailed((f) => [...f, src]);
+    onFail?.();
+  }, [src, setFailed, onFail]);
   const check = useCallback(
     (img: HTMLImageElement) => {
-      if (img.naturalWidth < least) return skip();
+      if (!img.naturalWidth) return skip();
       // Decodifica antes de avisar: uma imagem 4K ainda crua apareceria de uma vez no meio da transição.
       const done = () => setSettled(src ?? "");
       void img.decode().then(done, done);
     },
-    [least, skip, src, setSettled],
+    [skip, src, setSettled],
   );
   useEffect(() => {
     // A imagem pode ter carregado, ou falhado, antes da hidratação.
@@ -138,26 +142,64 @@ interface SceneGame {
   wideUrl: string | null;
 }
 
-/** Versão de 1920 px das imagens 16:9 da loja; o endereço sem medida é o original, que chega a 4K. */
-const medium = (url: string) => url.replace(/(\/ss_[0-9a-f]+)\.jpg/, "$1.1920x1080.jpg");
-
-/** O endereço que a tela atual vai usar, para adiantar o carregamento. */
-export function sceneUrl(game: SceneGame) {
-  const url = isDemo(game.appId) ? null : game.wideUrl || game.heroUrl;
-  return url ? (typeof window !== "undefined" && innerWidth > 1920 ? url : medium(url)) : "";
+/**
+ * A mesma imagem em dois tamanhos: o navegador baixa a de 3840 px quando a tela tem mais de 1920.
+ * A faixa da Steam é três vezes mais larga que alta e sobra dos lados, então pede sempre a grande.
+ */
+export function scene(url: string): { src: string; srcSet?: string; sizes?: string; soft: string } {
+  const at = (small: string, large: string, soft: string, sizes = "100vw") => ({ src: small, srcSet: `${small} 1920w, ${large} 3840w`, sizes, soft });
+  if (/\/\/store-images\.s-microsoft\.com\//.test(url)) {
+    const size = (w: number, h: number) => `${url}?w=${w}&h=${h}&q=90&mode=scale&format=jpg`;
+    return at(size(1920, 1080), size(3840, 2160), size(1280, 720));
+  }
+  if (/\/\/image\.api\.playstation\.com\//.test(url)) {
+    const size = (w: number) => `${url}?w=${w}&thumb=false`;
+    return at(size(1920), size(3840), size(1280));
+  }
+  if (url.includes("library_hero_2x.")) {
+    const small = url.replace("library_hero_2x.", "library_hero.");
+    return at(small, url, small, "175vw");
+  }
+  return { src: url, soft: url };
 }
 
-/** Imagem de tela cheia do jogo: a 16:9 da loja, que encaixa no monitor, e a faixa da biblioteca como reserva. */
+/** Adianta o carregamento da imagem que a tela atual vai usar. */
+export function preloadScene(game: SceneGame) {
+  const url = isDemo(game.appId) ? null : game.wideUrl || game.heroUrl;
+  if (!url) return;
+  const { src, srcSet, sizes } = scene(url);
+  const image = new Image();
+  if (sizes) image.sizes = sizes;
+  if (srcSet) image.srcset = srcSet;
+  image.src = src;
+}
+
+/** Imagem de tela cheia do jogo: a arte de divulgação em 4K e, na falta dela, a da biblioteca da Steam. */
 export function useScene(game: SceneGame) {
-  const hero = [game.heroUrl, cdn(game.appId, "library_hero_2x.jpg"), cdn(game.appId, "library_hero.jpg"), game.headerUrl, cdn(game.appId, "header.jpg")];
-  const { src, ref, ready, onError, onLoad } = useFallback(isDemo(game.appId) ? [] : game.wideUrl ? [game.wideUrl, ...hero] : hero, game.wideUrl ? 1600 : 0);
-  const image = src && (
-    <picture key={src}>
-      {medium(src) !== src && <source media="(min-width: 1921px)" srcSet={src} />}
-      <img ref={ref} src={medium(src)} onError={onError} onLoad={onLoad} alt="" fetchPriority="high" className="scene" />
-    </picture>
+  // O endereço guardado parou de funcionar: enquanto tenta os outros, pergunta o de agora.
+  const [broken, setBroken] = useState(false);
+  const failed = useCallback(() => setBroken(true), []);
+  const fresh = useFreshArt(game.appId, broken);
+  const urls = isDemo(game.appId)
+    ? []
+    : [game.wideUrl, game.heroUrl, fresh?.hero, cdn(game.appId, "library_hero_2x.jpg"), cdn(game.appId, "library_hero.jpg"), game.headerUrl, fresh?.header, cdn(game.appId, "header.jpg")];
+  const { src, ref, ready, onError, onLoad } = useFallback(urls, failed);
+  const show = src ? scene(src) : null;
+  const image = show && (
+    <img
+      key={src}
+      ref={ref}
+      sizes={show.sizes}
+      srcSet={show.srcSet}
+      src={show.src}
+      onError={onError}
+      onLoad={onLoad}
+      alt=""
+      fetchPriority="high"
+      className="scene"
+    />
   );
-  return { image, ready, soft: src && medium(src).replace("library_hero_2x.", "library_hero.") };
+  return { image, ready, soft: show?.soft };
 }
 
 interface CoverGame {
@@ -168,15 +210,18 @@ interface CoverGame {
 }
 
 export function GameCover({ game, className, small }: { game: CoverGame; className?: string; small?: boolean }) {
-  const urls = isDemo(game.appId)
-    ? []
-    : [game.coverUrl, cdn(game.appId, "library_600x900.jpg"), game.headerUrl, cdn(game.appId, "header.jpg")];
-  const { src, ref, onError } = useFallback(urls);
+  const demo = isDemo(game.appId);
+  const [broken, setBroken] = useState(false);
+  const failed = useCallback(() => setBroken(true), []);
+  const fresh = useFreshArt(game.appId, broken);
+  // A capa deitada só entra depois de saber que não existe uma em pé.
+  const { src, ref, onError, onLoad } = useFallback(demo ? [] : [game.coverUrl, cdn(game.appId, "library_600x900.jpg"), fresh?.cover, ...(fresh === undefined ? [] : [game.headerUrl, fresh?.header, cdn(game.appId, "header.jpg")])], failed);
+  const asking = !src && !demo && fresh === undefined;
   return (
     <span className={cn("relative block aspect-2/3 overflow-hidden rounded-sm bg-raise", className)}>
       {src ? (
-        <img ref={ref} src={src} onError={onError} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
-      ) : (
+        <img key={src} ref={ref} src={src} onError={onError} onLoad={onLoad} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
+      ) : asking ? null : (
         <GeneratedCover appId={game.appId} name={game.name} title={!small} />
       )}
     </span>

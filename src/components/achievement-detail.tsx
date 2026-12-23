@@ -49,8 +49,9 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
 
   return (
     <article>
+      {/* No app, o botão de voltar já está em cima: aqui fica só o caminho para o jogo. */}
       <Link href={`${base}/${appId}`} data-chrome className="inline-flex h-9 items-center gap-2 text-sm text-ink-2 hover:text-ink">
-        <ArrowLeft className="size-4" /> {game.name}
+        {dense && <ArrowLeft className="size-4" />} {game.name}
       </Link>
       <header className={cn("mt-3 flex items-start gap-4", !dense && "sm:gap-6")}>
         <span className={cn("shrink-0 rounded-md p-[3px]", a.unlocked && "plate")}>

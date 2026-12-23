@@ -204,7 +204,7 @@ export const storeItems = async (appIds: number[], data_request: Dict) => {
 
 /** Imagens e tags oficiais. São um complemento: se falhar, a interface usa endereços padrão e depois uma capa gerada. */
 export async function getStore(appIds: number[]) {
-  const [found, names] = await Promise.all([storeItems(appIds, { include_assets: true, include_screenshots: true, include_tag_count: 10 }), getTagNames().catch(() => new Map<number, string>())]);
+  const [found, names] = await Promise.all([storeItems(appIds, { include_assets: true, include_tag_count: 10 }), getTagNames().catch(() => new Map<number, string>())]);
   return found.flatMap((item) => {
     const assets = dict(item.assets);
     const format = str(assets.asset_url_format);
@@ -218,19 +218,13 @@ export async function getStore(appIds: number[]) {
       .sort((a, b) => Number(b.weight) - Number(a.weight))
       .flatMap((t) => names.get(Number(t.tagid)) ?? [])
       .slice(0, 8);
-    // A primeira imagem da loja, em 16:9. As de nome numérico são antigas e pequenas; as adultas ficam de fora.
-    const shot = list(dict(item.screenshots).all_ages_screenshots)
-      .sort((a, b) => Number(a.ordinal) - Number(b.ordinal))
-      .map((s) => str(s.filename))
-      .find((name) => name && /\/ss_[0-9a-f]+\.jpg/.test(name));
     return {
       app_id,
       name: str(item.name),
       cover_url: file(assets.library_capsule),
       header_url: file(assets.header),
-      // A versão 2x tem 3840 px de largura.
+      // Arte de divulgação, sem logo. A versão 2x tem 3840 px de largura.
       hero_url: file(assets.library_hero_2x, assets.library_hero),
-      wide_url: shot ? ASSETS + shot : "",
       tags,
     };
   });

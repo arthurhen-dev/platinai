@@ -1,6 +1,7 @@
 import "server-only";
 import { CATALOG_NAMES } from "./catalog";
 import { enrich, type RawAchievement } from "./classify";
+import { findArt } from "./arte";
 import { getRarity, getSchema, getStore } from "./steam/api";
 import { roteiroFacts, withHow } from "./roteiros";
 import { adminClient } from "./supabase/server";
@@ -23,12 +24,20 @@ export async function openCatalogGame(appId: number, mayFetch: () => Promise<boo
       const name = art?.name ?? row?.name ?? CATALOG_NAMES.get(appId);
       if (!name) return null;
       const schema = await getSchema(appId);
-      const covers = art && { cover_url: art.cover_url, header_url: art.header_url, hero_url: art.hero_url, wide_url: art.wide_url, tags: art.tags, art_synced_at: new Date().toISOString() };
+      const covers = art && { cover_url: art.cover_url, header_url: art.header_url, hero_url: art.hero_url, tags: art.tags, art_synced_at: new Date().toISOString() };
+      const backdrop = row?.wide_url == null ? findArt({ appId, name, heroUrl: art?.hero_url ?? row?.hero_url ?? null }) : null;
       await db.from("games").upsert({ app_id: appId, name, ...covers });
       const { error } = await db.rpc("save_schema", { p_app: appId, p_items: schema });
       if (error) throw new Error(error.message);
       const rarity = schema.length ? await getRarity(appId).catch(() => []) : [];
       if (rarity.length) await db.rpc("save_rarity", { p_app: appId, p_items: rarity });
+      if (backdrop) {
+        // A página espera pouco pela arte. Se ela demorar, fica guardada para a próxima vez.
+        const saved = backdrop.then(async (wide_url) => {
+          if (wide_url !== null) await db.from("games").update({ wide_url }).eq("app_id", appId);
+        });
+        await Promise.race([saved, new Promise((done) => setTimeout(done, 2500))]);
+      }
       row = await read();
     } else if (!row) return "limit";
   }
