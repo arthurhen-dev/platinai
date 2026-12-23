@@ -65,28 +65,3 @@ npm test
 npm run instalador     # sai em desktop/dist
 ```
 
-O servidor e o banco (PostgreSQL em WebAssembly) vão dentro do programa e só atendem este PC. A lista de jogos vem da página que a Steam mostra no login; o resto vem do perfil público e dos arquivos do cliente da Steam.
-
-| Pasta | O que tem |
-|---|---|
-| `src/app` | Telas e rotas |
-| `src/lib/local` | Banco neste PC |
-| `src/lib/steam` | Leitura da Steam, com e sem chave |
-| `src/content/roteiros` | Roteiros, um arquivo por jogo |
-| `desktop/src` | Programa de Windows: janela, overlay, celular e atualização |
-| `android` | App de Android |
-| `supabase/migrations` | Estrutura do banco |
-
-Também dá para publicar como site, com contas: veja [docs/servidor.md](docs/servidor.md).
-
-### Lançar uma versão
-
-1. Aumente a versão em `desktop/package.json` e escreva o que mudou em `desktop/novidades.json`.
-2. Rode `npm run instalador` em `desktop`.
-3. Crie a release `vX.Y.Z` com `Instalar.Platify.X.Y.Z.exe` (pontos no lugar dos espaços) e `platify-atualizacao.json`.
-
-A atualização é assinada com uma chave que não está no repositório (`PLATIFY_CHAVE`). Sem ela, os programas instalados recusam a versão nova.
-
----
-
-Projeto independente, sem vínculo com a Valve. Steam e os nomes dos jogos pertencem aos seus donos.
