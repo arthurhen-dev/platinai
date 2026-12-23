@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 import { env, localMode, steamReady } from "@/lib/env";
 import { allow, clientIp } from "@/lib/limits";
 import { linkSteam, signInWithSteam } from "@/lib/steam/login";
-import { getRepo, STATE_COOKIE } from "@/lib/session";
+import { getRepo, linked, STATE_COOKIE } from "@/lib/session";
 import { verifyLogin } from "@/lib/steam/openid";
 
 export async function GET(request: Request) {
@@ -15,8 +15,10 @@ export async function GET(request: Request) {
   const [state, target, intent] = (store.get(STATE_COOKIE)?.value ?? "").split(".");
   store.delete({ name: STATE_COOKIE, path: "/api/auth/steam" });
   const overlay = target === "overlay";
-  const local = localMode() !== null;
-  const back = overlay ? "/overlay/entrar" : intent === "ligar" ? (local ? "/configuracoes" : "/conectar") : "/entrar";
+  // Repetir o login começa em Configurações. No primeiro, o aviso aparece na tela de conectar.
+  const mine = localMode() !== null ? await getRepo() : null;
+  const again = mine !== null && (await linked(mine));
+  const back = overlay ? "/overlay/entrar" : intent === "ligar" ? (again ? "/configuracoes" : "/conectar") : "/entrar";
 
   const query = new URL(request.url).searchParams;
   // O state prende a resposta ao navegador que iniciou o login.

@@ -1,7 +1,7 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.aí",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "Suas conquistas da Steam, com guias em uma janela normal e por cima do jogo.",
   "author": "Platify",
   "private": true,

@@ -1,4 +1,10 @@
 {
+  "0.9.2": [
+    "Corrigida a tela preta depois de conectar a Steam",
+    "Se uma tela falhar, ela volta sozinha",
+    "Os jogos aparecem bem mais rápido no primeiro uso",
+    "Se o login na Steam falhar, o app diz o motivo"
+  ],
   "0.9.1": [
     "Ícone novo em roxo, no PC e no celular",
     "Sem chaves e sem criar conta: é só conectar a Steam",

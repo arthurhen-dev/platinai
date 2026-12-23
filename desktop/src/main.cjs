@@ -59,8 +59,19 @@ const openOutside = (url) => {
   return true;
 };
 
-const offline = (win) => void win.loadFile(path.join(__dirname, "offline.html"), { query: server && !server.ready ? { interno: "1" } : { servidor: config.serverUrl } });
+const offline = (win) => void win.loadFile(path.join(__dirname, "offline.html"), { query: server ? { interno: "1" } : { servidor: config.serverUrl } });
 const waiting = () => server && !server.ready;
+/** Uma página que cai deixa a janela preta. Ela volta sozinha; se cair de novo logo em seguida, aparece a tela de erro. */
+function revive(win, reload) {
+  let falls = [];
+  win.webContents.on("render-process-gone", (_e, { reason }) => {
+    if (quitting || reason === "clean-exit" || win.isDestroyed()) return;
+    console.error("A página caiu", reason);
+    falls = [...falls.filter((at) => Date.now() - at < 60_000), Date.now()];
+    // Recarregar dentro do próprio evento não funciona.
+    setTimeout(() => !quitting && !win.isDestroyed() && (falls.length > 3 ? offline(win) : reload()), 300);
+  });
+}
 const pathOf = (url) => {
   const u = new URL(url);
   return u.pathname + u.search;
@@ -117,6 +128,7 @@ function showMain(to) {
   wc.on("did-fail-load", (_e, code, _d, url, isMain) => {
     if (isMain && code !== -3 && url !== "about:blank" && main) offline(main);
   });
+  revive(main, () => loadMain());
   main.on("close", (event) => {
     if (quitting) return;
     event.preventDefault();
@@ -241,6 +253,7 @@ function createOverlay() {
   wc.on("did-fail-load", (_e, code, _d, url, isMain) => {
     if (isMain && code !== -3 && url !== "about:blank") offline(overlay);
   });
+  revive(overlay, () => loadOverlay());
   overlay.on("close", (event) => {
     if (!quitting) {
       event.preventDefault();
@@ -332,28 +345,41 @@ function openLogin(from, again = false) {
       openOutside(url);
     }
   };
-  wc.on("will-navigate", block);
-  wc.on("will-redirect", block);
+  let back = null;
+  let done = false;
+  const inLogin = (url) => new URL(url).pathname.startsWith("/api/auth/steam");
+  /** O login acabou: esta janela nunca abre uma página do app, só diz à principal para onde ir. */
+  const finish = (url) => {
+    if (done) return;
+    done = true;
+    const u = new URL(url);
+    back = from === "app" || u.pathname.startsWith("/overlay/entrar") ? u.pathname + u.search : null;
+    const win = loginWindow;
+    if (!server || u.searchParams.has("erro")) return void setImmediate(() => !win.isDestroyed() && win.close());
+    // Enquanto a sessão da Steam ainda existe, guarda a lista de jogos que ela mostra à própria pessoa.
+    win.hide();
+    if (main) void main.loadFile(path.join(__dirname, "abrindo.html"), { query: { jogos: "1" } }).catch(() => {});
+    void saveLibrary().finally(() => !win.isDestroyed() && win.close());
+  };
+  const step = (event, url) => {
+    if (fromServer(url) && !inLogin(url)) {
+      event.preventDefault();
+      finish(url);
+    } else block(event, url);
+  };
+  wc.on("will-navigate", step);
+  wc.on("will-redirect", step);
   wc.setWindowOpenHandler(({ url }) => {
     openOutside(url);
     return { action: "deny" };
   });
-  let back = null;
+  const failed = () => finish(`${config.serverUrl}${from === "app" ? "/conectar" : "/overlay/entrar"}?erro=steam`);
+  wc.on("did-fail-load", (_e, code, _d, _url, isMain) => isMain && code !== -3 && failed());
+  wc.on("render-process-gone", (_e, { reason }) => reason !== "clean-exit" && failed());
   loginWindow.on("page-title-updated", (event) => event.preventDefault());
   wc.on("did-navigate", (_e, url) => {
     loginWindow?.setTitle(`Entrar com a Steam (${new URL(url).hostname})`);
-    // Qualquer volta ao servidor encerra o login; o painel mostra o resultado.
-    if (fromServer(url)) {
-      const u = new URL(url);
-      back = from === "app" || u.pathname.startsWith("/overlay/entrar") ? u.pathname + u.search : null;
-      if (server && !u.searchParams.has("erro")) {
-        // Enquanto a sessão da Steam ainda existe, guarda a lista de jogos que ela mostra à própria pessoa.
-        const win = loginWindow;
-        win.hide();
-        if (main) void main.loadFile(path.join(__dirname, "abrindo.html"));
-        void saveLibrary().finally(() => !win.isDestroyed() && win.close());
-      } else loginWindow.close();
-    }
+    if (fromServer(url) && !inLogin(url)) finish(url);
   });
   loginWindow.on("closed", () => {
     loginWindow = null;
@@ -376,7 +402,7 @@ async function saveLibrary() {
   const s = session.fromPartition(PARTITION);
   for (const query of ["?tab=all&xml=1", "?tab=all"]) {
     try {
-      const res = await s.fetch(`https://steamcommunity.com/my/games/${query}`, { signal: AbortSignal.timeout(12_000), bypassCustomProtocolHandlers: true });
+      const res = await s.fetch(`https://steamcommunity.com/my/games/${query}`, { signal: AbortSignal.timeout(10_000), bypassCustomProtocolHandlers: true });
       const found = res.ok && parseLibrary(await res.text());
       if (!found) continue;
       const file = path.join(app.getPath("userData"), "biblioteca.json");
@@ -675,6 +701,8 @@ else {
           if (main) offline(main);
         },
       });
+      // A 0.9.0 e a 0.9.1 instalavam aqui o modo offline do celular, que derrubava as janelas do programa.
+      await session.fromPartition(PARTITION).clearStorageData({ storages: ["serviceworkers", "cachestorage"] }).catch(() => {});
       // Só as janelas do programa recebem o segredo que abre os dados.
       await session.fromPartition(PARTITION).cookies.set({ url: config.serverUrl, name: "platin_local", value: secret, httpOnly: true, sameSite: "lax" });
       server.start();

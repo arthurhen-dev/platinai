@@ -45,9 +45,10 @@ export function SyncProvider({ mode, auto, children }: { mode: "steam" | "demo";
       for (;;) {
         const r = await post("/api/sync/achievements");
         if (r.status === "busy") {
-          // Outra aba ou o overlay já está sincronizando esta conta.
-          if (++waits > 20) throw new Error("Já estamos atualizando. Tente em um minuto.");
+          // Outra janela já está sincronizando esta conta: mostra aqui o que ela for trazendo.
+          if (++waits > 200) return sum;
           await wait(3000);
+          router.refresh();
           continue;
         }
         done += r.processed;
@@ -103,12 +104,14 @@ export function SyncProvider({ mode, auto, children }: { mode: "steam" | "demo";
           if (!quiet) toast("Já estamos atualizando.");
           return;
         }
+        // A lista de jogos já existe; as conquistas chegam aos poucos.
+        if (lib.pending > 0) router.refresh();
         const sum = lib.pending > 0 ? await batches(lib.pending) : null;
         if (sum?.privateGames) toast.error("Alguns jogos ficaram de fora porque seu perfil está privado na Steam.");
         else if (sum?.failed) toast.warning(`Alguns jogos não responderam (${sum.failed}). Eles entram na próxima atualização.`);
         else if (!quiet) toast.success("Jogos atualizados.");
       }),
-    [guard, batches],
+    [guard, batches, router],
   );
 
   const startGame = useCallback(
