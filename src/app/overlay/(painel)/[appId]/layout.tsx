@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import { GameCover } from "@/components/art";
+import { stateText } from "@/components/game-card";
 import { Celebration } from "@/components/celebration";
 import { MissingList, SessionPanel } from "@/components/overlay-game";
 import { ProgressBar } from "@/components/progress-bar";
-import { SyncButton } from "@/components/sync";
+import { ReadNow, SyncButton } from "@/components/sync";
 import { buildActivity } from "@/lib/activity";
 import { gameState, percent } from "@/lib/progress";
 import { nextSteps } from "@/lib/roadmap";
@@ -30,6 +31,7 @@ export default async function OverlayGameLayout({ children, params }: LayoutProp
   return (
     <>
       {party && <Celebration game={game} overlay />}
+      {(game.provisional || (achievements.length === 0 && game.achStatus === "pending")) && <ReadNow appId={game.appId} />}
       <header className="flex shrink-0 items-center gap-4 border-b border-line px-4 py-3">
         <GameCover game={game} small className="hidden w-10 shrink-0 sm:block" />
         <div className="min-w-0 flex-1">
@@ -38,7 +40,7 @@ export default async function OverlayGameLayout({ children, params }: LayoutProp
             <p className="text-sm text-ink-2">Sem conquistas na Steam</p>
           ) : (
             <p className="nums text-sm text-ink-2">
-              {game.unlocked} de {game.total} conquistas
+              {game.total > 0 ? `${game.unlocked} de ${game.total} conquistas` : stateText(game)}
             </p>
           )}
         </div>

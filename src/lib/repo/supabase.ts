@@ -36,7 +36,7 @@ export const toProfile = (r: Row, email: string | null): Profile => ({
 });
 
 const GAME_COLUMNS =
-  "app_id, playtime_minutes, playtime_2weeks, last_played_at, ach_status, unlocked_count, total_count, completed_at, celebrated_at, favorite, pinned, active_api_name, games(name, cover_url, header_url, hero_url, wide_url, tags)";
+  "app_id, playtime_minutes, playtime_2weeks, last_played_at, ach_status, unlocked_count, total_count, completed_at, celebrated_at, provisional, favorite, pinned, active_api_name, games(name, cover_url, header_url, hero_url, wide_url, tags)";
 const toGame = (r: Row): Game => ({
   appId: r.app_id,
   name: r.games.name,
@@ -53,6 +53,7 @@ const toGame = (r: Row): Game => ({
   total: r.total_count,
   completedAt: r.completed_at,
   celebratedAt: r.celebrated_at,
+  provisional: r.provisional,
   favorite: r.favorite,
   pinned: r.pinned,
   activeApiName: r.active_api_name,

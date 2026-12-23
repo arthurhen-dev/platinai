@@ -1,9 +1,12 @@
 import "server-only";
 import { adminClient, userClient } from "../supabase/server";
+import { localMode } from "../env";
 import { getPlayer } from "./api";
 
 /** Nome e foto são um extra: se a Steam demorar, o login segue e a sincronização completa depois. */
 async function details(steamId: string) {
+  // No programa de PC, a primeira leitura começa logo depois do login e já traz os dois.
+  if (localMode()) return {};
   const player = await Promise.race([getPlayer(steamId).catch(() => null), new Promise<null>((done) => setTimeout(done, 4000, null))]);
   return player ? { persona_name: player.name, avatar_url: player.avatarUrl, profile_public: player.isPublic } : {};
 }

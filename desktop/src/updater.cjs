@@ -10,6 +10,9 @@ const PUBLIC_KEY = "MCowBQYDK2VwAyEAuyz/ZZZ5gyJbvwkZdUTN4STFYNotoiK9wauX4M9C5xM=
 const MANIFEST = "platify-atualizacao.json";
 /** De quanto em quanto tempo pergunta ao GitHub. */
 const EVERY = 6 * 60 * 60_000;
+/** O instalador publicado leva o próprio aviso assinado no fim do arquivo: aviso, marca e tamanho do aviso. */
+const MARK = Buffer.from("PLATINAI-AVISO-1");
+const TAIL = 64 * 1024;
 const FILE = /^Instalar Platify \d+\.\d+\.\d+\.exe$/;
 
 /** "0.10.0" vem depois de "0.9.3". */
@@ -27,17 +30,33 @@ function readManifest(text, publicKey = PUBLIC_KEY) {
     if (!crypto.verify(null, Buffer.from(dados), key, Buffer.from(assinatura, "base64"))) return null;
     const m = JSON.parse(dados);
     if (!/^\d+\.\d+\.\d+$/.test(m.version) || m.file !== `Instalar Platify ${m.version}.exe` || !FILE.test(m.file) || !/^[0-9a-f]{64}$/.test(m.sha256)) return null;
-    return { version: m.version, file: m.file, sha256: m.sha256, notes: Array.isArray(m.notes) ? m.notes.filter((n) => typeof n === "string").slice(0, 8) : [] };
+    const size = Number.isSafeInteger(m.size) && m.size > 0 ? m.size : null;
+    return { version: m.version, file: m.file, sha256: m.sha256, size, notes: Array.isArray(m.notes) ? m.notes.filter((n) => typeof n === "string").slice(0, 8) : [] };
   } catch {
     return null;
   }
 }
 
+/** Junta o aviso assinado ao fim do instalador. O Windows ignora o que vem depois do programa. */
+const seal = (exe, manifest) => {
+  const text = Buffer.from(manifest);
+  const length = Buffer.alloc(4);
+  length.writeUInt32LE(text.length);
+  return Buffer.concat([exe, text, MARK, length]);
+};
+/** Acha o aviso no fim de um instalador. */
+function readSeal(tail, publicKey) {
+  const mark = tail.length - 4 - MARK.length;
+  if (mark < 0 || !tail.subarray(mark, mark + MARK.length).equals(MARK)) return null;
+  const length = tail.readUInt32LE(tail.length - 4);
+  return length <= mark ? readManifest(tail.subarray(mark - length, mark).toString("utf8"), publicKey) : null;
+}
+
 /** Vigia uma pasta deste PC e a página de versões do GitHub. A versão nova é copiada para uma pasta do programa e só essa cópia, já conferida, é executada. */
 class Updater {
-  /** `releases`: página de versões do GitHub, de onde vem a atualização de quem baixou por lá. */
-  constructor({ folder, releases, store, current, publicKey, onReady }) {
-    Object.assign(this, { folder, releases, store, current, publicKey, onReady });
+  /** `releases`: página de versões do GitHub, de onde vem a atualização de quem baixou por lá. `api`: a mesma lista, para programas. */
+  constructor({ folder, releases, api, store, current, publicKey, onReady }) {
+    Object.assign(this, { folder, releases, api, store, current, publicKey, onReady });
     this.asked = 0;
     this.ready = null;
     this.checking = null;
@@ -88,15 +107,32 @@ class Updater {
     return false;
   }
 
-  /** O GitHub troca os espaços do nome por pontos. A assinatura vale igual, venha de onde vier. */
+  /**
+   * Basta o instalador na release, com qualquer nome e qualquer tag: o aviso assinado vai dentro dele.
+   * Lê só o fim do arquivo para saber a versão e baixa o resto apenas quando ela é nova.
+   */
   async fromReleases(wanted) {
-    const get = (url, ms) => fetch(url, { signal: AbortSignal.timeout(ms), headers: { "user-agent": "Platin.ai" } });
-    const res = await get(`${this.releases}/latest/download/${MANIFEST}`, 15_000);
+    const get = (url, ms, headers) => fetch(url, { signal: AbortSignal.timeout(ms), headers: { "user-agent": "Platin.ai", ...headers } });
+    const res = await get(`${this.api}?per_page=5`, 15_000, { accept: "application/vnd.github+json" });
     if (!res.ok) return false;
-    const found = readManifest((await res.text()).slice(0, 20_000), this.publicKey);
-    if (!found || !newer(found.version, wanted)) return false;
-    const file = await get(`${this.releases}/download/v${found.version}/${found.file.replaceAll(" ", ".")}`, 20 * 60_000);
-    return file.ok && Boolean(file.body) && this.keep(found, Readable.fromWeb(file.body));
+    const list = await res.json();
+    const files = (Array.isArray(list) ? list : [])
+      .flatMap((r) => (Array.isArray(r?.assets) ? r.assets : []))
+      .filter((a) => /\.exe$/i.test(a?.name) && Number.isSafeInteger(a.size) && String(a.browser_download_url).startsWith(`${this.releases}/download/`))
+      .slice(0, 5);
+    let best = null;
+    for (const { browser_download_url: url, size } of files) {
+      const part = await get(url, 30_000, { range: `bytes=${Math.max(0, size - TAIL)}-${size - 1}` });
+      if (part.status !== 206) {
+        await part.body?.cancel();
+        continue;
+      }
+      const found = readSeal(Buffer.from(await part.arrayBuffer()), this.publicKey);
+      if (found?.size && newer(found.version, best?.found.version ?? wanted)) best = { found, url };
+    }
+    if (!best) return false;
+    const file = await get(best.url, 20 * 60_000);
+    return file.ok && Boolean(file.body) && this.keep(best.found, Readable.fromWeb(file.body));
   }
 
   /** Copia para a pasta do programa e só aceita se for exatamente o arquivo assinado. */
@@ -105,12 +141,17 @@ class Updater {
     await fs.promises.mkdir(this.store, { recursive: true });
     const to = path.join(this.store, found.file);
     const hash = crypto.createHash("sha256");
+    // O aviso no fim do arquivo não faz parte do que foi assinado: só o programa em si é guardado.
+    let left = found.size ?? Infinity;
     await pipeline(
       source,
       async function* (chunks) {
         for await (const chunk of chunks) {
-          hash.update(chunk);
-          yield chunk;
+          if (left <= 0) continue;
+          const own = chunk.length > left ? chunk.subarray(0, left) : chunk;
+          left -= own.length;
+          hash.update(own);
+          yield own;
         }
       },
       fs.createWriteStream(to, { mode: 0o700 }),
@@ -150,4 +191,4 @@ class Updater {
   }
 }
 
-module.exports = { MANIFEST, Updater, newer, readManifest };
+module.exports = { MANIFEST, Updater, newer, readManifest, readSeal, seal };

@@ -1,12 +1,12 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.aí",
-  "version": "0.9.2",
+  "version": "0.9.4",
   "description": "Suas conquistas da Steam, com guias em uma janela normal e por cima do jogo.",
   "author": "Platify",
   "private": true,
   "platifyServer": "http://localhost:3000",
-  "platifyRepo": "arthurhen-dev/Platin-ai",
+  "platifyRepo": "arthurhen-dev/platinai",
   "main": "src/main.cjs",
   "scripts": {
     "start": "electron .",

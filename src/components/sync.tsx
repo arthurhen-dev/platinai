@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { Button } from "./ui/button";
+import { Skeleton } from "./ui/skeleton";
 
 interface SyncState {
   running: boolean;
@@ -56,8 +57,10 @@ export function SyncProvider({ mode, auto, children }: { mode: "steam" | "demo";
         sum.privateGames += r.privateGames;
         sum.failed += r.failed;
         setState({ running: true, done, total: Math.max(total, done + r.remaining) });
-        if (r.remaining === 0 || r.processed === 0) return sum;
+        if (!r.more && !r.wait && (r.remaining === 0 || r.processed === 0)) return sum;
         router.refresh();
+        // A Steam pediu calma. O que já está na tela continua valendo.
+        if (r.wait) await wait(r.wait * 1000);
       }
     },
     [router],
@@ -108,22 +111,27 @@ export function SyncProvider({ mode, auto, children }: { mode: "steam" | "demo";
         if (lib.pending > 0) router.refresh();
         const sum = lib.pending > 0 ? await batches(lib.pending) : null;
         if (sum?.privateGames) toast.error("Alguns jogos ficaram de fora porque seu perfil está privado na Steam.");
-        else if (sum?.failed) toast.warning(`Alguns jogos não responderam (${sum.failed}). Eles entram na próxima atualização.`);
+        else if (sum?.failed && !quiet) toast.warning(`Alguns jogos não responderam (${sum.failed}). Eles entram na próxima atualização.`);
         else if (!quiet) toast.success("Jogos atualizados.");
       }),
     [guard, batches, router],
   );
 
+  // Um jogo só não espera a leitura da biblioteca, que pode estar em andamento.
   const startGame = useCallback(
-    (appId: number) =>
-      guard(async () => {
+    async (appId: number) => {
+      try {
         const r = await post(`/api/sync/achievements?jogo=${appId}`);
         if (r.status === "busy") toast("Já estamos atualizando.");
         else if (r.privateGames) toast.error("Seu perfil está privado na Steam.");
         else if (r.failed) toast.error("A Steam não respondeu para este jogo. Tente de novo.");
         else toast.success("Conquistas atualizadas.");
-      }),
-    [guard],
+      } catch (error) {
+        toast.error(error instanceof Error ? error.message : "Não deu para atualizar.");
+      }
+      router.refresh();
+    },
+    [router],
   );
 
   const fired = useRef(false);
@@ -137,13 +145,53 @@ export function SyncProvider({ mode, auto, children }: { mode: "steam" | "demo";
 }
 
 export function SyncButton({ appId, compact }: { appId?: number; compact?: boolean }) {
-  const { running, done, total, mode, start, startGame } = useSync();
+  const { running: all, done, total, mode, start, startGame } = useSync();
+  const [one, setOne] = useState(false);
   if (mode === "demo") return null;
-  const label = running ? (total ? `Buscando ${done} de ${total}` : "Atualizando") : appId ? "Atualizar conquistas" : "Atualizar";
+  const running = appId ? one : all;
+  const label = appId ? (one ? "Atualizando" : "Atualizar conquistas") : all ? (total ? `Buscando ${done} de ${total}` : "Atualizando") : "Atualizar";
+  const run = async () => {
+    if (!appId) return start();
+    setOne(true);
+    await startGame(appId);
+    setOne(false);
+  };
   return (
-    <Button onClick={() => (appId ? startGame(appId) : start())} disabled={running} size={compact ? "icon" : "md"} aria-label={compact ? label : undefined} title={label}>
+    <Button onClick={run} disabled={running} size={compact ? "icon" : "md"} aria-label={compact ? label : undefined} title={label}>
       <RefreshCw className={running ? "animate-spin" : undefined} />
       {!compact && <span className="nums">{label}</span>}
     </Button>
+  );
+}
+
+/** Abriu um jogo que ainda não foi conferido: ele passa na frente da fila, sem a pessoa pedir. */
+export function ReadNow({ appId, children }: { appId: number; children?: React.ReactNode }) {
+  const router = useRouter();
+  const { mode } = useSync();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    if (mode === "demo") return;
+    let here = true;
+    post(`/api/sync/achievements?jogo=${appId}`)
+      .then((r) => {
+        if (!here) return;
+        if (r.status === "busy" || r.failed) setFailed(true);
+        router.refresh();
+      })
+      .catch(() => here && setFailed(true));
+    return () => {
+      here = false;
+    };
+  }, [appId, mode, router]);
+  if (!children) return null;
+  return failed ? (
+    children
+  ) : (
+    <div role="status" className="grid gap-3">
+      <p className="text-ink-2">Buscando as conquistas</p>
+      {Array.from({ length: 5 }, (_, i) => (
+        <Skeleton key={i} className="h-16 w-full" />
+      ))}
+    </div>
   );
 }

@@ -3,11 +3,12 @@ import { adminClient, type Admin } from "../supabase/server";
 import { sendPush, unlockMessages, type FreshUnlock } from "../push";
 import { localMode } from "../env";
 import { getStore, getOwnedGames, getPlayer, getRarity, getSchema, getUnlocks, SteamError, type OwnedGame } from "./api";
-import { localGames, publicUnlocks } from "./local";
+import { cooling, countsHere, gamesHere, localGames, publicUnlocks } from "./local";
 
 const DAY = 86_400_000;
 const BATCH = 8;
 const PARALLEL = 4;
+const LOCAL_PARALLEL = 10;
 const stale = (iso: string | null, days: number) => !iso || Date.now() - Date.parse(iso) > days * DAY;
 
 function check<T>(result: { data: T; error: { message: string } | null }): T {
@@ -27,10 +28,11 @@ async function withLock<T>(db: Admin, userId: string, seconds: number, run: () =
   }
 }
 
-export async function syncLibrary(userId: string, steamId: string, full: boolean): Promise<LibraryResult> {
+export async function syncLibrary(userId: string, steamId: string, full: boolean, now = full): Promise<LibraryResult> {
+  if (localMode()) return once("library", () => localLibrary(userId, steamId, full, now));
   const db = adminClient();
   const result = await withLock<LibraryResult>(db, userId, 60, async () => {
-    const [player, games] = await Promise.all([getPlayer(steamId), localMode() ? knownGames(db, userId).then((known) => localGames(steamId, known)) : getOwnedGames(steamId)]);
+    const [player, games] = await Promise.all([getPlayer(steamId), getOwnedGames(steamId)]);
     if (player) {
       check(
         await db
@@ -54,6 +56,101 @@ export async function syncLibrary(userId: string, steamId: string, full: boolean
   return result === "busy" ? { status: "busy" } : result;
 }
 
+/** No programa de PC, janela e overlay pedem a mesma leitura: a segunda espera a primeira e recebe o mesmo resultado. */
+const running = ((globalThis as unknown as { platinRunning?: Map<string, Promise<unknown>> }).platinRunning ??= new Map());
+function once<T>(name: string, run: () => Promise<T>): Promise<T> {
+  const open = running.get(name) as Promise<T> | undefined;
+  if (open) return open;
+  const next = run().finally(() => running.delete(name));
+  running.set(name, next);
+  return next;
+}
+
+/**
+ * Leitura do programa de PC: a tela não espera a Steam. Entra a lista, entra o que os arquivos deste PC já dizem
+ * de cada jogo, e a conferência na Steam vem depois, em localBatch.
+ */
+async function localLibrary(userId: string, steamId: string, full: boolean, now: boolean): Promise<LibraryResult> {
+  const db = adminClient();
+  if (!now) {
+    // Acabou de ser lida, no login: só continua a fila.
+    const { data } = await db.from("profiles").select("library_synced_at").eq("id", userId).maybeSingle();
+    if (data?.library_synced_at && Date.now() - Date.parse(data.library_synced_at) < 60_000) {
+      const { count } = await db.from("user_games").select("app_id", { count: "exact", head: true }).eq("user_id", userId).eq("sync_pending", true);
+      return { status: "ok", games: 0, pending: count ?? 0 };
+    }
+  }
+  const named = getPlayer(steamId)
+    .then((p) => p && db.from("profiles").update({ persona_name: p.name, avatar_url: p.avatarUrl, profile_public: p.isPublic }).eq("id", userId))
+    .catch(() => null);
+  const games = await localGames(steamId, await knownGames(db, userId));
+  if (games === null) {
+    await named;
+    check(await db.from("profiles").update({ library_public: false }).eq("id", userId));
+    return { status: "private" };
+  }
+  const pending = check(await db.rpc("import_library", { p_user: userId, p_games: games, p_full: full })) as number;
+
+  const waiting = check(await db.from("user_games").select("app_id, playtime_minutes, last_played_at").eq("user_id", userId).eq("sync_pending", true).is("synced_at", null)) as { app_id: number; playtime_minutes: number; last_played_at: string | null }[];
+  if (waiting.length) {
+    const ids = new Set(waiting.map((w) => w.app_id));
+    const here = await gamesHere(steamId, waiting.map((w) => ({ app_id: w.app_id, played: w.playtime_minutes > 0 || w.last_played_at !== null })));
+    for (let i = 0; i < here.length; i += 40) check(await db.rpc("seed_progress", { p_user: userId, p_items: here.slice(i, i + 40) }));
+    const counts = (await countsHere(steamId)).filter((c) => ids.has(c.app_id));
+    if (counts.length) check(await db.rpc("seed_counts", { p_user: userId, p_items: counts }));
+  }
+  if (pending === 0) check(await db.from("profiles").update({ achievements_synced_at: new Date().toISOString() }).eq("id", userId));
+  // Imagens chegam por trás, dos jogos mais recentes para os mais antigos.
+  const recent = [...games].sort((a, b) => (b.last_played ?? "").localeCompare(a.last_played ?? "") || b.playtime - a.playtime);
+  const ids = recent.map((g) => g.app_id);
+  const shown = refreshArt(db, ids.slice(0, 50));
+  void once("art", () => shown.then(() => refreshArt(db, ids.slice(50))));
+  // O nome e as capas que aparecem primeiro valem uma espera curta; mais que isso, não.
+  await Promise.race([Promise.all([named, shown]), new Promise((done) => setTimeout(done, 1500))]);
+  return { status: "ok", games: games.length, pending };
+}
+
+/** Cada chamada trabalha por pouco tempo e devolve o que falta, para a tela ir se completando. */
+const BUDGET = 2500;
+async function localBatch(userId: string, steamId: string): Promise<BatchResult> {
+  const db = adminClient();
+  const out: BatchResult = { status: "ok", processed: 0, remaining: 0, completed: [], privateGames: 0, failed: 0 };
+  const rows = check(
+    await db.from("user_games").select("app_id, playtime_minutes, last_played_at, total_count, games(name, schema_synced_at, rarity_synced_at)").eq("user_id", userId).eq("owned", true).eq("sync_pending", true),
+  ) as unknown as { app_id: number; playtime_minutes: number; last_played_at: string | null; total_count: number; games: { name: string; schema_synced_at: string | null; rarity_synced_at: string | null } }[];
+  // Primeiro os jogados que ainda estão sem número, depois a conferência dos que já têm, por fim os nunca abertos.
+  const rank = (r: (typeof rows)[number]) => (r.playtime_minutes === 0 && !r.last_played_at ? 2 : r.total_count === 0 ? 0 : 1);
+  rows.sort((a, b) => rank(a) - rank(b) || (b.last_played_at ?? "").localeCompare(a.last_played_at ?? "") || b.playtime_minutes - a.playtime_minutes);
+  const next = rows.slice(0, 120);
+  const blank = next.length ? check(await db.from("achievements").select("app_id").in("app_id", next.map((r) => r.app_id)).eq("hidden", true).is("description", null)) : [];
+  const incomplete = new Set((blank ?? []).map((r) => r.app_id as number));
+
+  const end = Date.now() + BUDGET;
+  await pool(next, LOCAL_PARALLEL, async (row) => {
+    if (Date.now() > end) return;
+    try {
+      const status = await syncGame(db, userId, steamId, row.app_id, incomplete.has(row.app_id) ? { ...row.games, schema_synced_at: null } : row.games, false);
+      out.processed++;
+      if (status === "completed") out.completed.push(row.games.name);
+      if (status === "private") out.privateGames++;
+      if (status === "error") out.failed++;
+    } catch (error) {
+      // A Steam pediu calma: este jogo continua na fila e os que não dependem dela seguem.
+      if (!(error instanceof SteamError)) throw error;
+    }
+  });
+  out.remaining = rows.length - out.processed;
+  if (out.remaining === 0) {
+    check(await db.from("profiles").update({ achievements_synced_at: new Date().toISOString() }).eq("id", userId));
+    const art = running.get("art");
+    if (art) {
+      await Promise.race([art, new Promise((done) => setTimeout(done, BUDGET))]);
+      out.more = true;
+    }
+  } else if (out.processed === 0) out.wait = Math.max(3, Math.ceil(cooling() / 1000));
+  return out;
+}
+
 /** Jogos que o app já conhece: uma lista nova e incompleta nunca some com nenhum deles. */
 async function knownGames(db: Admin, userId: string): Promise<OwnedGame[]> {
   const rows = check(await db.from("user_games").select("app_id, playtime_minutes, playtime_2weeks, last_played_at, ach_status, games(name, icon_url)").eq("user_id", userId).eq("owned", true)) as unknown as {
@@ -71,12 +168,12 @@ async function knownGames(db: Admin, userId: string): Promise<OwnedGame[]> {
  * Conquistas feitas, sem chave de API. A página da Steam pode demorar a mostrar as mais novas,
  * então as que este PC viu no último dia continuam valendo.
  */
-async function localUnlocks(db: Admin, userId: string, steamId: string, appId: number) {
+async function localUnlocks(db: Admin, userId: string, steamId: string, appId: number, first: boolean) {
   const [{ data: game }, { data: mine }] = await Promise.all([
     db.from("user_games").select("playtime_minutes, last_played_at, unlocked_count").eq("user_id", userId).eq("app_id", appId).maybeSingle(),
     db.from("user_achievements").select("api_name, unlocked_at").eq("user_id", userId).eq("app_id", appId).gte("unlocked_at", new Date(Date.now() - DAY).toISOString()),
   ]);
-  const found = await publicUnlocks(steamId, appId, Boolean(game && (game.playtime_minutes || game.last_played_at || game.unlocked_count)));
+  const found = await publicUnlocks(steamId, appId, Boolean(game && (game.playtime_minutes || game.last_played_at || game.unlocked_count)), { lastPlayed: game?.last_played_at ?? null, first });
   const names = new Set(found.map((f) => f.api_name));
   return [...found, ...((mine ?? []) as { api_name: string; unlocked_at: string }[]).filter((m) => !names.has(m.api_name))];
 }
@@ -131,13 +228,18 @@ export interface BatchResult {
   completed: string[];
   privateGames: number;
   failed: number;
+  /** Jogos prontos, mas ainda há imagens chegando. */
+  more?: boolean;
+  /** Segundos até valer a pena pedir de novo. */
+  wait?: number;
 }
 
 /** Processa um lote curto por chamada, para caber no tempo limite de hospedagens serverless. */
 export async function syncBatch(userId: string, steamId: string, onlyApp?: number): Promise<BatchResult> {
+  if (localMode() && onlyApp === undefined) return once("batch", () => localBatch(userId, steamId));
   const db = adminClient();
   const empty = { processed: 0, remaining: 0, completed: [], privateGames: 0, failed: 0 };
-  const result = await withLock<BatchResult>(db, userId, 90, async () => {
+  const work = async () => {
     let query = db.from("user_games").select("app_id, games(name, schema_synced_at, rarity_synced_at)").eq("user_id", userId).eq("owned", true);
     query = onlyApp
       ? query.eq("app_id", onlyApp)
@@ -172,7 +274,10 @@ export async function syncBatch(userId: string, steamId: string, onlyApp?: numbe
       await db.from("profiles").update({ achievements_synced_at: new Date().toISOString() }).eq("id", userId);
     }
     return out;
-  });
+  };
+  // No PC, o jogo que a pessoa abriu não espera a leitura dos outros.
+  if (localMode()) return once(`game/${onlyApp}`, work);
+  const result = await withLock<BatchResult>(db, userId, 90, work);
   return result === "busy" ? { status: "busy", ...empty } : result;
 }
 
@@ -198,7 +303,7 @@ export async function syncGame(
       const rarity = await getRarity(appId).catch(() => []);
       if (rarity.length) check(await db.rpc("save_rarity", { p_app: appId, p_items: rarity }));
     }
-    const row = (await apply("ok", await (localMode() ? localUnlocks(db, userId, steamId, appId) : getUnlocks(steamId, appId))))?.[0];
+    const row = (await apply("ok", await (localMode() ? localUnlocks(db, userId, steamId, appId, force) : getUnlocks(steamId, appId))))?.[0];
     if (row?.fresh.length) await sendPush(userId, unlockMessages({ appId, name: game.name, unlocked: row.unlocked, total: row.total }, row.fresh));
     return row?.just_completed ? "completed" : "ok";
   } catch (error) {

@@ -12,7 +12,7 @@ const PHONE_PORT = 47616;
 const TEST =
   process.platform === "win32"
     ? {}
-    : { steamApi: process.env.PLATIFY_TEST_STEAM, community: process.env.PLATIFY_TEST_COMMUNITY, steamDir: process.env.PLATIFY_TEST_STEAMDIR, updateKey: process.env.PLATIFY_TEST_UPDATE_KEY, releases: process.env.PLATIFY_TEST_RELEASES, lan: process.env.PLATIFY_TEST_LAN };
+    : { steamApi: process.env.PLATIFY_TEST_STEAM, community: process.env.PLATIFY_TEST_COMMUNITY, steamDir: process.env.PLATIFY_TEST_STEAMDIR, updateKey: process.env.PLATIFY_TEST_UPDATE_KEY, releases: process.env.PLATIFY_TEST_RELEASES, releasesApi: process.env.PLATIFY_TEST_RELEASES_API, lan: process.env.PLATIFY_TEST_LAN };
 
 const DEFAULTS = {
   /** Endereço do servidor, gravado no pacote na hora de gerar o programa */

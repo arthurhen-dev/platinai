@@ -30,12 +30,14 @@ function readSchema(buffer) {
     for (const [bit, entry] of bits) {
       if (!isMap(entry) || typeof entry.get("name") !== "string") continue;
       const display = isMap(entry.get("display")) ? entry.get("display") : new Map();
-      const icon = display.get("icon");
+      const file = (key) => (typeof display.get(key) === "string" && /^[\w-]+\.(jpg|png)$/i.test(display.get(key)) ? display.get(key) : null);
       out.set(`${group}/${bit}`, {
         apiName: entry.get("name"),
         name: localized(display.get("name")) || entry.get("name"),
         description: localized(display.get("desc")),
-        icon: typeof icon === "string" && /^[\w-]+\.(jpg|png)$/i.test(icon) ? icon : null,
+        hidden: Number(display.get("hidden")) === 1,
+        icon: file("icon"),
+        iconGray: file("icon_gray"),
       });
     }
   }

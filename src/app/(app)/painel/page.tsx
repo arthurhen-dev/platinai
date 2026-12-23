@@ -68,15 +68,13 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
       {games.length === 0 ? (
         <div className="mt-8">
           <Empty title="Buscando seus jogos na Steam" action={<SyncButton />}>
-            A primeira vez pode levar alguns minutos. Se seu perfil estiver privado, a gente mostra como liberar.
+            Leva só um instante. Se seu perfil estiver privado, a gente mostra como liberar.
           </Empty>
         </div>
       ) : reading ? (
-        <div className="mt-8">
-          <Empty title="Buscando suas conquistas" action={<SyncButton />}>
-            Já achamos {plural(o.games, "jogo", "jogos")}. Os que estão mais perto do 100% aparecem aqui assim que a Steam responder.
-          </Empty>
-        </div>
+        <Section title="Seus jogos">
+          <Shelf games={items.slice(0, 12).map((i) => i.game)} />
+        </Section>
       ) : (
         <>
           {closest.length > 0 && (
@@ -135,12 +133,14 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
 /** Uma fila só, sem repetir: o jogo do momento, os quase prontos, a lista e os jogados há pouco. */
 function consoleItems(games: Game[], current: Game | null, closest: Game[], wanted: Game[], short: Game[], limit: number): ConsoleItem[] {
   const seen = new Set<number>();
-  const recent = sortGames(games, "recent").filter((g) => g.total > 0 && g.lastPlayedAt);
+  // Um jogo cujas conquistas ainda não chegaram já pode aparecer: a pessoa não espera por elas.
+  const ready = sortGames(games, "recent").filter((g) => gameState(g) !== "unavailable");
+  const recent = ready.filter((g) => g.lastPlayedAt || g.playtimeMinutes > 0);
   return [
     ...(current ? [{ game: current, why: "Agora" }] : []),
     ...closest.map((game) => ({ game, why: "Quase lá" })),
     ...wanted.map((game) => ({ game, why: "Sua lista" })),
-    ...recent.slice(0, limit).map((game) => ({ game, why: gameState(game) === "completed" ? "Platinados" : "Recentes" })),
+    ...(recent.length ? recent : ready).slice(0, limit).map((game) => ({ game, why: gameState(game) === "completed" ? "Platinados" : "Recentes" })),
     ...short.map((game) => ({ game, why: "Poucas conquistas" })),
   ].filter(({ game }) => !seen.has(game.appId) && seen.add(game.appId));
 }

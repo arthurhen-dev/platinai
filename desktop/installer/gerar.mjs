@@ -3,7 +3,8 @@
 //   npm run instalador -- https://endereco      programa ligado a um servidor publicado
 //
 // Além do instalador, sai o platify-atualizacao.json, que o programa procura na pasta "Claude Downloads" do usuário.
-// Ele é assinado com a chave particular em PLATIFY_CHAVE (padrão: platify-chave/atualizacao.pem, ao lado do projeto).
+// Para a release do GitHub basta o Instalar.Platify.exe, que é o mesmo instalador com esse aviso no fim do arquivo.
+// O aviso é assinado com a chave particular em PLATIFY_CHAVE (padrão: platify-chave/atualizacao.pem, ao lado do projeto).
 // O que mudou em cada versão fica em desktop/novidades.json.
 //   --pasta                                     para antes do instalador, só com a pasta do programa
 //   --linux                                     pasta para Linux, usada nos testes
@@ -14,6 +15,7 @@ import { createRequire } from "node:module";
 import path from "node:path";
 
 const { cleanUrl } = createRequire(import.meta.url)("../src/config.cjs");
+const { seal } = createRequire(import.meta.url)("../src/updater.cjs");
 const args = process.argv.slice(2);
 const address = args.find((a) => !a.startsWith("--"));
 const server = address ? cleanUrl(address) : "interno";
@@ -72,9 +74,17 @@ if (!linux && !args.includes("--pasta")) {
   console.log(`Pronto: ${out}`);
   if (existsSync(signingKey)) {
     const notes = JSON.parse(readFileSync(path.join(root, "novidades.json"), "utf8"))[version] ?? [];
-    const dados = JSON.stringify({ version, file, sha256: createHash("sha256").update(readFileSync(out)).digest("hex"), notes });
-    const assinatura = sign(null, Buffer.from(dados), readFileSync(signingKey, "utf8")).toString("base64");
-    writeFileSync(path.join(root, "dist", "platify-atualizacao.json"), JSON.stringify({ dados, assinatura }, null, 2));
+    const sha256 = (b) => createHash("sha256").update(b).digest("hex");
+    const signed = (m) => {
+      const dados = JSON.stringify(m);
+      return JSON.stringify({ dados, assinatura: sign(null, Buffer.from(dados), readFileSync(signingKey, "utf8")).toString("base64") }, null, 2);
+    };
+    const exe = readFileSync(out);
+    const whole = seal(exe, signed({ version, file, sha256: sha256(exe), size: exe.length, notes }));
+    // Um instalador só: com este nome para a pasta do PC, com o outro para a release.
+    writeFileSync(out, whole);
+    writeFileSync(path.join(root, "dist", "Instalar.Platify.exe"), whole);
+    writeFileSync(path.join(root, "dist", "platify-atualizacao.json"), signed({ version, file, sha256: sha256(whole), notes }));
     console.log("Atualização assinada");
   } else console.warn(`Sem a chave ${signingKey}: esta versão não chega como atualização, só instalando na mão.`);
 }

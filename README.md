@@ -11,7 +11,7 @@ Mostra o que falta em cada jogo da sua Steam e o caminho até os 100%, em uma ja
 
 ## Baixar
 
-Vá em [**Releases**](https://github.com/arthurhen-dev/Platin-ai/releases/latest):
+Vá em [**Releases**](https://github.com/arthurhen-dev/platinai/releases/latest):
 
 - **Windows:** `Instalar.Platify.exe`
 - **Android:** `Platin.apk`

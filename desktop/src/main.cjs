@@ -16,7 +16,9 @@ const PARTITION = "persist:platify";
 const STEAM_HOSTS = /^(steamcommunity\.com|([a-z0-9-]+\.)*steampowered\.com)$/;
 const CARD = { width: 420, height: 212, margin: 16 };
 const PEEK = 5000;
-const RELEASES = `https://github.com/${require("../package.json").platifyRepo}/releases`;
+const REPO = require("../package.json").platifyRepo;
+const RELEASES = `https://github.com/${REPO}/releases`;
+const RELEASES_API = `https://api.github.com/repos/${REPO}/releases`;
 const icon = path.join(__dirname, "../assets/icon.png");
 
 // O app já se chamou Platify. A pasta continua a mesma para a conta, as chaves e as preferências não se perderem.
@@ -359,7 +361,9 @@ function openLogin(from, again = false) {
     // Enquanto a sessão da Steam ainda existe, guarda a lista de jogos que ela mostra à própria pessoa.
     win.hide();
     if (main) void main.loadFile(path.join(__dirname, "abrindo.html"), { query: { jogos: "1" } }).catch(() => {});
-    void saveLibrary().finally(() => !win.isDestroyed() && win.close());
+    void saveLibrary()
+      .then(prepare)
+      .finally(() => !win.isDestroyed() && win.close());
   };
   const step = (event, url) => {
     if (fromServer(url) && !inLogin(url)) {
@@ -400,19 +404,37 @@ function openLogin(from, again = false) {
 /** Lê uma vez a página "Todos os jogos". Se a Steam mudar a página, os jogos já abertos neste PC ainda aparecem. */
 async function saveLibrary() {
   const s = session.fromPartition(PARTITION);
-  for (const query of ["?tab=all&xml=1", "?tab=all"]) {
+  const read = async (query) => {
     try {
       const res = await s.fetch(`https://steamcommunity.com/my/games/${query}`, { signal: AbortSignal.timeout(10_000), bypassCustomProtocolHandlers: true });
-      const found = res.ok && parseLibrary(await res.text());
-      if (!found) continue;
-      const file = path.join(app.getPath("userData"), "biblioteca.json");
-      await fs.promises.writeFile(`${file}.tmp`, JSON.stringify(found));
-      await fs.promises.rename(`${file}.tmp`, file);
-      return;
+      return (res.ok && parseLibrary(await res.text())) || null;
     } catch (error) {
       console.error("Lista de jogos não lida", error.message);
+      return null;
     }
+  };
+  // Os dois formatos ao mesmo tempo: vale o primeiro que vier, com uma chance curta para o que traz o progresso.
+  const tries = [read("?tab=all"), read("?tab=all&xml=1")];
+  const need = (t) => t.then((f) => f ?? Promise.reject(new Error("sem lista")));
+  let found = await Promise.any(tries.map(need)).catch(() => null);
+  if (!found) return;
+  if (!found.progress.length) {
+    const other = await Promise.race([Promise.all(tries), new Promise((done) => setTimeout(done, 1500, []))]);
+    found = other.find((f) => f?.progress.length) ?? found;
   }
+  const file = path.join(app.getPath("userData"), "biblioteca.json");
+  await fs.promises.writeFile(`${file}.tmp`, JSON.stringify(found));
+  await fs.promises.rename(`${file}.tmp`, file);
+}
+
+/** Importa os jogos antes de mostrar o Início, para ele já abrir cheio. Se demorar, abre assim mesmo e a página continua. */
+async function prepare() {
+  const origin = config.serverUrl;
+  await session
+    .fromPartition(PARTITION)
+    .fetch(`${origin}/api/sync/library?agora=1`, { method: "POST", headers: { origin, "sec-fetch-site": "same-origin" }, signal: AbortSignal.timeout(6000) })
+    .then((r) => r.ok || console.error("Primeira leitura recusada", r.status))
+    .catch((error) => console.error("Primeira leitura ainda em andamento", error.message));
 }
 
 /** A sessão da Steam não precisa ficar guardada neste programa depois do login. */
@@ -682,6 +704,7 @@ else {
       current: app.getVersion(),
       publicKey: store.TEST.updateKey,
       releases: store.TEST.releases ?? RELEASES,
+      api: store.TEST.releasesApi ?? RELEASES_API,
       onReady: () => void announceUpdate(),
     });
     if (app.isPackaged) setTimeout(() => updater.start(), 4000);

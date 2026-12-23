@@ -9,7 +9,7 @@ import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTags } from "@/components/game-tags";
 import { Empty } from "@/components/page";
 import { ProgressBar } from "@/components/progress-bar";
-import { SyncButton } from "@/components/sync";
+import { ReadNow, SyncButton } from "@/components/sync";
 import { JourneyToggle } from "@/components/toggles";
 import { Button } from "@/components/ui/button";
 import { dateTime, hours } from "@/lib/format";
@@ -81,6 +81,12 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
         <Empty title="Este jogo não tem conquistas na Steam">
           A Steam não publica conquistas para {game.name}. Ele fica na sua biblioteca, mas não entra nas contas de 100%.
         </Empty>
+      ) : achievements.length === 0 && game.achStatus !== "private" && game.achStatus !== "error" ? (
+        <ReadNow appId={game.appId}>
+          <Empty title="As conquistas ainda não foram lidas" action={<SyncButton appId={game.appId} />}>
+            A Steam não respondeu agora. Tente de novo em instantes.
+          </Empty>
+        </ReadNow>
       ) : achievements.length === 0 ? (
         <Empty
           title={game.achStatus === "private" ? "A Steam escondeu as conquistas deste jogo" : "As conquistas ainda não foram lidas"}
@@ -97,14 +103,11 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             </>
           }
         >
-          {game.achStatus === "private"
-            ? "Deixe “Meu perfil” e “Detalhes dos jogos” públicos na Steam e atualize."
-            : game.achStatus === "error"
-              ? "A Steam não respondeu na última tentativa. Atualize para tentar de novo."
-              : "Este jogo está na fila. Se quiser, atualize só ele agora."}
+          {game.achStatus === "private" ? "Deixe “Meu perfil” e “Detalhes dos jogos” públicos na Steam e atualize." : "A Steam não respondeu na última tentativa. Atualize para tentar de novo."}
         </Empty>
       ) : (
         <>
+          {game.provisional && <ReadNow appId={game.appId} />}
           {(game.achStatus === "error" || game.achStatus === "private") && (
             <p className="mb-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
               A última atualização falhou. Este é o progresso da leitura anterior.

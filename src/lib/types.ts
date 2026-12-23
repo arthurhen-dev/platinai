@@ -47,6 +47,8 @@ export interface Game {
   total: number;
   completedAt: string | null;
   celebratedAt: string | null;
+  /** Progresso vindo dos arquivos da Steam neste PC, ainda não conferido. */
+  provisional?: boolean;
   favorite: boolean;
   pinned: boolean;
   /** Conquista escolhida para acompanhar no overlay e no celular */

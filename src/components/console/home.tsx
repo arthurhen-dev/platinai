@@ -9,6 +9,7 @@ import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { GameCover, GeneratedCover, useScene } from "../art";
+import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { FadingArt } from "./fading-art";
@@ -28,10 +29,13 @@ function Art({ game, className }: { game: Game; className?: string }) {
   );
 }
 
-const remaining = (g: Game) => (gameState(g) === "completed" ? "Platinado" : `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}`);
+const unread = (g: Game) => g.total === 0;
+const remaining = (g: Game) => (unread(g) ? stateText(g) : gameState(g) === "completed" ? "Platinado" : `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}`);
 
 export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] }) {
-  const [at, setAt] = useState(0);
+  // A escolha é o jogo, não a posição: a fila pode mudar enquanto as conquistas chegam.
+  const [chosen, setChosen] = useState<number | null>(null);
+  const at = Math.max(0, items.findIndex((i) => i.game.appId === chosen));
   const box = useRef<HTMLDivElement>(null);
   const go = (i: number) => box.current?.querySelector<HTMLElement>(`[data-i="${(i + items.length) % items.length}"]`)?.focus({ preventScroll: true });
   useEffect(() => {
@@ -45,7 +49,7 @@ export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] 
     turned.current = e.timeStamp;
     go(at + Math.sign(force));
   };
-  const view = { items, at, select: setAt, current: items[Math.min(at, items.length - 1)] };
+  const view = { items, at, select: (i: number) => setChosen(items[i].game.appId), current: items[at] };
   if (skin === "esmeralda") {
     return (
       <div ref={box} data-first className="hidden lg:block">
@@ -73,7 +77,7 @@ const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
   e.preventDefault();
   e.currentTarget.focus();
 };
-const spoken = (g: Game) => `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`;
+const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase()}` : `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`);
 
 /** Principal: a capa escolhida de frente, as vizinhas viradas para ela, e só o essencial escrito. */
 function Stage({ items, at, select, current: { game } }: View) {
@@ -114,10 +118,14 @@ function Stage({ items, at, select, current: { game } }: View) {
           {game.name}
         </h1>
         <div className="mt-[1.8dvh] flex items-center gap-4 text-lg">
-          <span className="nums font-semibold">{p}%</span>
-          <span className="h-1.5 w-56 overflow-hidden rounded-full bg-ink/20">
-            <span className={cn("block h-full rounded-full transition-[width] duration-300", p === 100 ? "plate" : "bg-ink")} style={{ width: `${p}%` }} />
-          </span>
+          {!unread(game) && (
+            <>
+              <span className="nums font-semibold">{p}%</span>
+              <span className="h-1.5 w-56 overflow-hidden rounded-full bg-ink/20">
+                <span className={cn("block h-full rounded-full transition-[width] duration-300", p === 100 ? "plate" : "bg-ink")} style={{ width: `${p}%` }} />
+              </span>
+            </>
+          )}
           <span className="nums text-ink-2">{remaining(game)}</span>
         </div>
       </div>
@@ -168,7 +176,7 @@ function Rental({ items, at, select, current: { game, why } }: View) {
                         <Mark className="mx-auto size-5 opacity-80" complete={gameState(g) === "completed"} />
                       </span>
                       <span className="spine-title absolute inset-x-0 bottom-14 top-12">{g.name}</span>
-                      <span className="nums absolute inset-x-1 bottom-2.5 rounded-[2px] bg-[#f3e6c8] py-0.5 text-center text-xs font-bold text-[#2a1212]">{percent(g.unlocked, g.total)}</span>
+                      <span className="nums absolute inset-x-1 bottom-2.5 rounded-[2px] bg-[#f3e6c8] py-0.5 text-center text-xs font-bold text-[#2a1212]">{unread(g) ? "…" : percent(g.unlocked, g.total)}</span>
                     </>
                   )}
                 </Link>
@@ -185,12 +193,14 @@ function Rental({ items, at, select, current: { game, why } }: View) {
         >
           <h1 className="text-lg font-bold leading-tight">{game.name}</h1>
           <dl className="nums mt-3 text-[0.9375rem]">
-            <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
-              <dt>Feitas</dt>
-              <dd className="font-bold">
-                {game.unlocked} de {game.total}
-              </dd>
-            </div>
+            {!unread(game) && (
+              <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
+                <dt>Feitas</dt>
+                <dd className="font-bold">
+                  {game.unlocked} de {game.total}
+                </dd>
+              </div>
+            )}
             {game.playtimeMinutes > 0 && (
               <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
                 <dt>Tempo</dt>
@@ -219,7 +229,7 @@ function Emerald({ items, at, select }: View) {
                 <GameCover game={g} small className="w-full rounded-md" />
                 <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
                   <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
-                  <span className="nums text-[0.9375rem] font-semibold">{p}%</span>
+                  {!unread(g) && <span className="nums text-[0.9375rem] font-semibold">{p}%</span>}
                 </span>
                 <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
                   <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
@@ -260,7 +270,7 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
               className={cn("display flex -skew-x-12 items-center justify-between gap-4 pl-6 pr-5 transition-[padding,font-size] duration-150", i === at ? "bg-cta py-4 text-2xl text-on-cta" : "py-2.5 text-lg text-ink-2 hover:text-ink")}
             >
               <span className="line-clamp-1 skew-x-12">{g.name}</span>
-              <span className="nums skew-x-12 text-base">{percent(g.unlocked, g.total)}%</span>
+              <span className="nums skew-x-12 text-base">{unread(g) ? "" : `${percent(g.unlocked, g.total)}%`}</span>
             </Link>
           </li>
         ))}
@@ -269,7 +279,7 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
         <p className="text-lg text-blue-ink">{why}</p>
         <h1 className="display mt-1 line-clamp-2 text-6xl">{game.name}</h1>
         <div className="mt-6 flex items-end gap-6">
-          <span className="display nums text-7xl leading-none">{p}%</span>
+          {!unread(game) && <span className="display nums text-7xl leading-none">{p}%</span>}
           <span className="pb-1">
             <span className="block text-lg">{remaining(game)}</span>
             {game.playtimeMinutes > 0 && <span className="nums block text-ink-2">{hours(game.playtimeMinutes)}</span>}
@@ -285,7 +295,7 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
           <Button asChild variant="primary" size="lg">
             <Link href={gameHref(game.appId)}>{gameState(game) === "completed" ? "Abrir o jogo" : "Ver o que falta"}</Link>
           </Button>
-          <span className="nums text-ink-2">{plural(game.total, "conquista", "conquistas")} no total</span>
+          {!unread(game) && <span className="nums text-ink-2">{plural(game.total, "conquista", "conquistas")} no total</span>}
         </div>
       </div>
     </section>

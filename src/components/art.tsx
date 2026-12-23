@@ -105,24 +105,27 @@ export function GeneratedCover({ appId, name, title = true }: { appId: number; n
 /** Tenta cada endereço em ordem; quando todos falham, mostra a alternativa. Com minWidth, a primeira também é trocada se for pequena demais para a tela. */
 export function useFallback(urls: (string | null | undefined)[], minWidth = 0) {
   const list = urls.filter((u): u is string => Boolean(u));
-  const [index, setIndex] = useState(0);
-  const [settled, setSettled] = useState(-1);
+  // Guarda os endereços que falharam, não a posição: um endereço novo pode entrar na frente depois.
+  const [failed, setFailed] = useState<string[]>([]);
+  const [settled, setSettled] = useState("");
   const ref = useRef<HTMLImageElement>(null);
+  const src = list.find((u) => !failed.includes(u));
+  const least = src === list[0] ? Math.max(1, minWidth) : 1;
+  const skip = useCallback(() => src && setFailed((f) => [...f, src]), [src, setFailed]);
   const check = useCallback(
     (img: HTMLImageElement) => {
-      if (img.naturalWidth < (index === 0 ? Math.max(1, minWidth) : 1)) return setIndex(index + 1);
+      if (img.naturalWidth < least) return skip();
       // Decodifica antes de avisar: uma imagem 4K ainda crua apareceria de uma vez no meio da transição.
-      const done = () => setSettled(index);
+      const done = () => setSettled(src ?? "");
       void img.decode().then(done, done);
     },
-    [index, minWidth],
+    [least, skip, src, setSettled],
   );
   useEffect(() => {
     // A imagem pode ter carregado, ou falhado, antes da hidratação.
     if (ref.current?.complete) check(ref.current);
   }, [check]);
-  const src = list[index];
-  return { src, ref, ready: !src || settled === index, onError: () => setIndex(index + 1), onLoad: (e: React.SyntheticEvent<HTMLImageElement>) => check(e.currentTarget) };
+  return { src, ref, ready: !src || settled === src, onError: skip, onLoad: (e: React.SyntheticEvent<HTMLImageElement>) => check(e.currentTarget) };
 }
 
 export const cdn = (appId: number, file: string) => `https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/${appId}/${file}`;

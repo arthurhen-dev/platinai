@@ -7,6 +7,7 @@ import { localMode } from "@/lib/env";
 import { plural } from "@/lib/format";
 import { gameState } from "@/lib/progress";
 import { requireRepo } from "@/lib/session";
+import { unfinished } from "@/lib/progress";
 import { parseTheme, skinOf, THEME_COOKIE } from "@/lib/theme";
 
 const DAY = 86_400_000;
@@ -25,7 +26,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   // eslint-disable-next-line react-hooks/purity -- componente de servidor: roda uma vez por requisição
   const old = !never && Date.now() - Date.parse(profile.librarySyncedAt!) > DAY;
   const interrupted = games.some((g) => g.achStatus === "pending");
-  const auto = repo.mode === "steam" && profile.libraryPublic !== false && (never || interrupted || games.some((g) => g.wideUrl === null) || (prefs.autoSync && old));
+  const auto = repo.mode === "steam" && profile.libraryPublic !== false && (never || interrupted || (localMode() !== null && unfinished(profile)) || games.some((g) => g.wideUrl === null) || (prefs.autoSync && old));
   const skin = skinOf(parseTheme((await cookies()).get(THEME_COOKIE)?.value));
   const party = prefs.celebrations ? completed.find((g) => !g.celebratedAt) : undefined;
 

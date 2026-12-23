@@ -1,5 +1,5 @@
 import "server-only";
-import { readFile } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { readSchema, readUnlocked } from "../../../desktop/src/unlocks.cjs";
 import { env, localMode } from "../env";
@@ -13,31 +13,73 @@ const COMMUNITY = process.env.PLATIFY_TEST_COMMUNITY || "https://steamcommunity.
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const accountOf = (steamId: string) => String(BigInt(steamId) - BigInt("76561197960265728"));
 
-/** Uma leitura por vez, com um respiro: a comunidade da Steam bloqueia por alguns minutos quem pede rápido demais. */
-let line: Promise<unknown> = Promise.resolve();
-let last = 0;
-function queue<T>(run: () => Promise<T>): Promise<T> {
-  const next = line.then(async () => {
-    await wait(Math.max(0, last + 250 - Date.now()));
-    last = Date.now();
-    return run();
+/**
+ * Fila das páginas da comunidade. Vai em paralelo enquanto a Steam aceita; se ela pedir calma (429), para um pouco
+ * e segue bem mais devagar. Quem abriu um jogo agora passa na frente.
+ */
+const COOL = 45_000;
+interface Line {
+  waiting: (() => void)[];
+  active: number;
+  slots: number;
+  gap: number;
+  last: number;
+  until: number;
+  /** Respostas boas desde o último pedido de calma: aos poucos a fila volta a acelerar. */
+  good: number;
+  timer: ReturnType<typeof setTimeout> | null;
+}
+// O Next pode carregar este arquivo mais de uma vez; a fila é uma só.
+const line: Line = ((globalThis as unknown as { platinLine?: Line }).platinLine ??= { waiting: [], active: 0, slots: 4, gap: 120, last: 0, until: 0, good: 0, timer: null });
+/** Quanto falta, em ms, para a comunidade aceitar consultas de novo. */
+export const cooling = () => Math.max(0, line.until - Date.now());
+
+function pump() {
+  if (line.timer || line.waiting.length === 0 || line.active >= line.slots) return;
+  const delay = Math.max(0, line.last + line.gap - Date.now());
+  line.timer = setTimeout(() => {
+    line.timer = null;
+    line.last = Date.now();
+    line.active++;
+    line.waiting.shift()?.();
+    pump();
+  }, delay);
+}
+function queue<T>(run: () => Promise<T>, first: boolean): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const go = () =>
+      void run()
+        .then(resolve, reject)
+        .finally(() => {
+          line.active--;
+          pump();
+        });
+    if (first) line.waiting.unshift(go);
+    else line.waiting.push(go);
+    pump();
   });
-  line = next.catch(() => {});
-  return next;
 }
 
-async function xml(url: string): Promise<string> {
+async function xml(url: string, first = false): Promise<string> {
   for (let attempt = 0; ; attempt++) {
+    if (cooling() && !first) throw new SteamError("rate_limit", "A Steam pediu para esperar.");
     let status = 0;
     try {
-      const res = await queue(() => fetch(url, { cache: "no-store", signal: AbortSignal.timeout(15_000) }));
+      const res = await queue(() => fetch(url, { cache: "no-store", signal: AbortSignal.timeout(15_000) }), first);
       status = res.status;
-      if (res.ok) return await res.text();
+      if (res.ok) {
+        if (line.slots < 4 && ++line.good % 10 === 0) Object.assign(line, { slots: line.slots + 1, gap: Math.max(120, line.gap / 2) });
+        return await res.text();
+      }
     } catch {
       // Sem resposta: tenta de novo abaixo.
     }
-    if (attempt >= 2) throw new SteamError(status === 429 ? "rate_limit" : "unavailable", `A Steam não respondeu (HTTP ${status || "sem resposta"}).`);
-    await wait((status === 429 ? 5000 : 800) * 2 ** attempt);
+    if (status === 429) {
+      Object.assign(line, { slots: 1, gap: 1200, until: Date.now() + COOL, good: 0 });
+      throw new SteamError("rate_limit", "A Steam pediu para esperar (HTTP 429).");
+    }
+    if (attempt >= 2) throw new SteamError("unavailable", `A Steam não respondeu (HTTP ${status || "sem resposta"}).`);
+    await wait(800 * 2 ** attempt);
   }
 }
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" };
@@ -48,19 +90,22 @@ const tag = (text: string, name: string) => {
 };
 
 export async function publicPlayer(steamId: string) {
-  const text = await xml(`${COMMUNITY}/profiles/${steamId}/?xml=1`);
+  const text = await xml(`${COMMUNITY}/profiles/${steamId}/?xml=1`, true);
   const head = text.split("<mostPlayedGames>")[0];
   if (!head.includes("<steamID64>")) return null;
   const image = tag(head, "avatarFull");
   return { name: tag(head, "steamID") ?? "Jogador", avatarUrl: image?.startsWith("https://") ? image : null, isPublic: tag(head, "privacyState") === "public", playingAppId: null };
 }
 
+const iconOf = (appId: number, file: unknown) =>
+  typeof file === "string" && /^[\w-]+\.(jpg|png)$/i.test(file) ? `https://shared.fastly.steamstatic.com/community_assets/images/apps/${appId}/${file}` : null;
+
 /** O que a Steam publica sobre as conquistas de um jogo: nomes e descrições em português, ícones e raridade. */
 const published = new Map<number, { at: number; items: Promise<(SchemaItem & { percent: number | null })[]> }>();
 export function publicAchievements(appId: number) {
   const hit = published.get(appId);
   if (hit && Date.now() - hit.at < 10 * 60_000) return hit.items;
-  const icon = (file: unknown) => (typeof file === "string" && /^[\w-]+\.(jpg|png)$/i.test(file) ? `https://shared.fastly.steamstatic.com/community_assets/images/apps/${appId}/${file}` : null);
+  const icon = (file: unknown) => iconOf(appId, file);
   const items = call("IPlayerService/GetGameAchievements/v1", { appid: appId, language: env().steamLanguage }).then(({ body }) =>
     list(dict(dict(body).response).achievements).flatMap((a, position) => {
       const api_name = str(a.internal_name);
@@ -88,32 +133,76 @@ export function publicAchievements(appId: number) {
 }
 
 /** O que o cliente da Steam gravou neste PC. Vale mesmo com o perfil privado e sem esperar a Steam publicar. */
-async function cachedUnlocks(steamId: string, appId: number): Promise<Map<string, number>> {
-  const dir = localMode()?.steamDir;
-  if (!dir) return new Map();
+async function cachedUnlocks(steamId: string, appId: number): Promise<{ done: Map<string, number>; items: SchemaItem[]; at: number } | null> {
+  const dir = statsDir();
+  if (!dir) return null;
   try {
-    const stats = path.join(dir, "appcache", "stats");
-    const [done, schema] = await Promise.all([
-      readFile(path.join(stats, `UserGameStats_${accountOf(steamId)}_${appId}.bin`)).then(readUnlocked),
-      readFile(path.join(stats, `UserGameStatsSchema_${appId}.bin`)).then(readSchema),
-    ]);
-    return new Map([...done].flatMap(([key, at]) => (schema.has(key) ? [[schema.get(key)!.apiName, at] as const] : [])));
+    const mine = path.join(dir, `UserGameStats_${accountOf(steamId)}_${appId}.bin`);
+    const [done, schema, { mtimeMs }] = await Promise.all([readFile(mine).then(readUnlocked), readFile(path.join(dir, `UserGameStatsSchema_${appId}.bin`)).then(readSchema), stat(mine)]);
+    return { done: new Map([...done].flatMap(([key, at]) => (schema.has(key) ? [[schema.get(key)!.apiName, at] as const] : []))), items: schemaItems(appId, schema), at: mtimeMs };
   } catch {
     // Jogo que nunca abriu neste PC, ou arquivo sendo gravado agora.
-    return new Map();
+    return null;
   }
 }
+const statsDir = () => {
+  const dir = localMode()?.steamDir;
+  return dir ? path.join(dir, "appcache", "stats") : null;
+};
+const schemaItems = (appId: number, schema: ReturnType<typeof readSchema>): SchemaItem[] =>
+  [...schema.values()].map((a, position) => ({ api_name: a.apiName, display_name: a.name, description: a.description || null, hidden: a.hidden, icon_url: iconOf(appId, a.icon), icon_gray_url: iconOf(appId, a.iconGray), position }));
+const moment = (seconds: number) => (seconds > 0 ? new Date(seconds * 1000).toISOString() : null);
 
-export async function publicUnlocks(steamId: string, appId: number, played: boolean): Promise<{ api_name: string; unlocked_at: string | null }[]> {
+/** Tudo que dá para saber sem internet sobre estes jogos: a lista de conquistas e as que já estão feitas. */
+export async function gamesHere(steamId: string, games: { app_id: number; played: boolean }[]) {
+  const dir = statsDir();
+  const names = new Set(dir ? await readdir(dir).catch(() => [] as string[]) : []);
+  const out: { app_id: number; schema: SchemaItem[]; unlocks: { api_name: string; unlocked_at: string | null }[] }[] = [];
+  for (const { app_id, played } of games) {
+    if (!names.has(`UserGameStatsSchema_${app_id}.bin`)) continue;
+    if (names.has(`UserGameStats_${accountOf(steamId)}_${app_id}.bin`)) {
+      const here = await cachedUnlocks(steamId, app_id);
+      if (here?.items.length) out.push({ app_id, schema: here.items, unlocks: [...here.done].map(([api_name, at]) => ({ api_name, unlocked_at: moment(at) })) });
+    } else if (!played) {
+      const items = await readFile(path.join(dir!, `UserGameStatsSchema_${app_id}.bin`)).then((b) => schemaItems(app_id, readSchema(b)), () => []);
+      if (items.length) out.push({ app_id, schema: items, unlocks: [] });
+    }
+  }
+  return out;
+}
+
+/** Só os números de cada jogo: o resumo da página do login e o que o cliente da Steam guarda. */
+export async function countsHere(steamId: string): Promise<{ app_id: number; unlocked: number; total: number }[]> {
+  const { dir, steamDir } = localMode() ?? {};
+  const read = async (file: string) => JSON.parse(await readFile(file, "utf8")) as unknown;
+  const valid = (v: { app_id: number; unlocked: number; total: number }) => v.app_id > 0 && v.total > 0 && v.unlocked >= 0;
+  const [page, client] = await Promise.all([
+    dir ? read(path.join(dir, "biblioteca.json")).then((v) => (dict(v).steamId === steamId ? list(dict(v).progress).map((p) => ({ app_id: Number(p.appId), unlocked: Number(p.unlocked), total: Number(p.total) })) : []), () => []) : [],
+    steamDir
+      ? read(path.join(steamDir, "userdata", accountOf(steamId), "config", "librarycache", "achievement_progress.json")).then(
+          (v) => ((dict(v).mapCache ?? []) as unknown[]).map((e) => dict(Array.isArray(e) ? e[1] : null)).map((p) => ({ app_id: Number(p.appid), unlocked: Number(p.unlocked), total: Number(p.total) })),
+          () => [],
+        )
+      : [],
+  ]);
+  const best = new Map<number, { app_id: number; unlocked: number; total: number }>();
+  for (const c of [...client, ...page].filter(valid)) if (!best.has(c.app_id) || best.get(c.app_id)!.unlocked <= c.unlocked) best.set(c.app_id, c);
+  return [...best.values()];
+}
+
+/** `lastPlayed`: com o arquivo da Steam mais novo que a última partida, este PC já sabe tudo e a página não é consultada. */
+export async function publicUnlocks(steamId: string, appId: number, played: boolean, { lastPlayed = null as string | null, first = false } = {}): Promise<{ api_name: string; unlocked_at: string | null }[]> {
   const items = await publicAchievements(appId);
   if (items.length === 0) throw new SteamError("no_stats", "Jogo sem conquistas.");
-  const here = await cachedUnlocks(steamId, appId);
+  const cached = await cachedUnlocks(steamId, appId);
+  const here = cached?.done ?? new Map<string, number>();
   const found = new Map<string, number>(here);
+  const complete = cached !== null && !first && lastPlayed !== null && cached.at >= Date.parse(lastPlayed);
   // Quem nunca abriu o jogo não tem o que ler: poupa a fila da Steam.
-  if (played || here.size > 0) {
+  if (!complete && (played || here.size > 0)) {
     try {
       const url = `${COMMUNITY}/profiles/${steamId}/stats/${appId}/achievements/?xml=1`;
-      const text = await xml(url);
+      const text = await xml(url, first);
       const problem = tag(text, "error");
       if (problem && /private|privad/i.test(problem)) throw new SteamError("private", "Perfil privado.");
       if (!text.includes("<achievements>")) throw new SteamError("unavailable", "A Steam não devolveu as conquistas deste jogo.");
@@ -125,10 +214,10 @@ export async function publicUnlocks(steamId: string, appId: number, played: bool
       }
     } catch (error) {
       // Com o arquivo deste PC em mãos, a página da Steam é um complemento.
-      if (!(error instanceof SteamError) || here.size === 0 || error.kind === "rate_limit") throw error;
+      if (!(error instanceof SteamError) || cached === null || (error.kind === "rate_limit" && !first)) throw error;
     }
   }
-  return [...found].map(([api_name, at]) => ({ api_name, unlocked_at: at > 0 ? new Date(at * 1000).toISOString() : null }));
+  return [...found].map(([api_name, at]) => ({ api_name, unlocked_at: moment(at) }));
 }
 
 /** Blocos do localconfig.vdf em texto: { "chave" "valor" "bloco" { … } }. */
@@ -196,13 +285,23 @@ export async function localGames(steamId: string, known: OwnedGame[]): Promise<O
   const [saved, client] = await Promise.all([savedGames(steamId), clientGames(steamId)]);
   const games = new Map([...known, ...saved].map((g) => [g.app_id, g]));
   const unknown = [...client.keys()].filter((id) => !games.has(id));
+  const asked: Promise<void>[] = [];
   for (let i = 0; i < unknown.length; i += 50) {
-    for (const item of await storeItems(unknown.slice(i, i + 50), { include_basic_info: true }).catch(() => [])) {
-      const id = Number(item.appid ?? item.id);
-      // type 0 é jogo; demonstrações, trilhas e ferramentas ficam de fora.
-      if (item.visible === true && Number(item.type) === 0 && str(item.name)) games.set(id, { app_id: id, name: str(item.name)!, icon_url: null, playtime: 0, playtime_2weeks: 0, last_played: null, has_stats: true });
-    }
+    asked.push(
+      storeItems(unknown.slice(i, i + 50), { include_basic_info: true }).then(
+        (items) => {
+          for (const item of items) {
+            const id = Number(item.appid ?? item.id);
+            // type 0 é jogo; demonstrações, trilhas e ferramentas ficam de fora.
+            if (item.visible === true && Number(item.type) === 0 && str(item.name)) games.set(id, { app_id: id, name: str(item.name)!, icon_url: null, playtime: 0, playtime_2weeks: 0, last_played: null, has_stats: true });
+          }
+        },
+        () => {},
+      ),
+    );
   }
+  // Com a lista do login em mãos, os que faltam não seguram a abertura: entram na próxima leitura.
+  await (games.size ? Promise.race([Promise.all(asked), wait(2500)]) : Promise.all(asked));
   if (games.size === 0) return null;
   return [...games.values()].map((g) => {
     const c = client.get(g.app_id);

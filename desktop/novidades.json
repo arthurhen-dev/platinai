@@ -1,4 +1,13 @@
 {
+  "0.9.4": [
+    "As versões novas agora chegam sozinhas pelo GitHub"
+  ],
+  "0.9.3": [
+    "O app abre com seus jogos e o progresso na hora, sem ler um por um",
+    "O que falta chega sozinho, sem travar a tela",
+    "Jogo que você abre passa na frente",
+    "Corrigida a tela preta depois de conectar a Steam"
+  ],
   "0.9.2": [
     "Corrigida a tela preta depois de conectar a Steam",
     "Se uma tela falhar, ela volta sozinha",

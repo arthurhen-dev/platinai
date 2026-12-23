@@ -4,7 +4,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const test = require("node:test");
-const { MANIFEST, Updater, newer, readManifest } = require("../src/updater.cjs");
+const { MANIFEST, Updater, newer, readManifest, seal } = require("../src/updater.cjs");
 
 const pair = crypto.generateKeyPairSync("ed25519");
 const pub = pair.publicKey.export({ type: "spki", format: "der" }).toString("base64");
@@ -53,29 +53,69 @@ test("espera o arquivo chegar inteiro, recusa o trocado e confere antes de execu
   await same.check();
 });
 
-test("atualiza pelo GitHub com a mesma conferência", async (t) => {
+/** GitHub de mentira: lista de versões e arquivos com leitura por partes. */
+async function github(t, state) {
   const http = require("node:http");
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "rel-"));
-  let file = Buffer.from("trocado");
-  const asked = [];
   const server = http.createServer((req, res) => {
-    asked.push(req.url);
-    if (req.url === `/latest/download/${MANIFEST}`) return res.end(sign(good));
-    if (req.url === "/download/v0.10.0/Instalar.Platify.0.10.0.exe") return res.end(file);
-    res.writeHead(404).end();
+    const at = `http://127.0.0.1:${server.address().port}`;
+    state.asked.push(`${req.url}${req.headers.range ? " parte" : ""}`);
+    if (req.url.startsWith("/api")) return res.writeHead(state.status ?? 200).end(JSON.stringify(state.releases.map(({ tag, files }) => ({ tag_name: tag, assets: Object.entries(files).map(([name, b]) => ({ name, size: b.length, browser_download_url: `${state.host ?? at}/download/${tag}/${name}` })) }))));
+    const [, , tag, name] = req.url.split("/");
+    const file = state.releases.find((r) => r.tag === tag)?.files[name];
+    if (!file) return res.writeHead(404).end();
+    const range = /bytes=(\d+)-(\d+)/.exec(req.headers.range ?? "");
+    if (range && !state.whole) return res.writeHead(206).end(file.subarray(Number(range[1]), Number(range[2]) + 1));
+    res.end(file);
   });
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
   t.after(() => server.close());
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "rel-"));
   const seen = [];
-  const u = new Updater({ folder: path.join(dir, "nada"), releases: `http://127.0.0.1:${server.address().port}`, store: path.join(dir, "g"), current: "0.9.0", publicKey: pub, onReady: (r) => seen.push(r.version) });
+  const make = (current) => new Updater({ folder: path.join(dir, "nada"), releases: base, api: `${base}/api`, store: path.join(dir, `g${Math.random()}`), current, publicKey: pub, onReady: (r) => seen.push(r.version) });
+  return { make, seen };
+}
+const big = Buffer.alloc(300_000, 7);
+const release = (version, exe = big, key) => seal(exe, sign({ version, file: `Instalar Platify ${version}.exe`, sha256: sha(exe), size: exe.length, notes: ["Novo"] }, key));
+
+test("basta o instalador na release, com qualquer nome e qualquer tag", async (t) => {
+  const state = { asked: [], releases: [{ tag: "newrelease", files: { "leia.txt": Buffer.from("oi"), "MeuApp.exe": release("0.10.0") } }, { tag: "FirstRelease", files: { "velho.exe": big } }] };
+  const { make, seen } = await github(t, state);
+  const u = make("0.9.0");
   await u.check();
-  assert.deepEqual(seen, []); // o arquivo não é o assinado
-  await u.check();
-  assert.equal(asked.length, 2); // não insiste antes da hora
-  file = body;
-  await u.check(true);
   assert.deepEqual(seen, ["0.10.0"]);
+  assert.deepEqual(fs.readFileSync(u.ready.path), big); // guarda só o programa assinado, sem o aviso do fim
   assert.equal(await u.verified(), u.ready.path);
+  assert.deepEqual(state.asked, ["/api?per_page=5", "/download/newrelease/MeuApp.exe parte", "/download/FirstRelease/velho.exe parte", "/download/newrelease/MeuApp.exe"]);
+  await u.check();
+  assert.equal(state.asked.length, 4); // não insiste antes da hora
   await u.check(true);
   assert.deepEqual(seen, ["0.10.0"]);
+  state.asked.length = 0;
+  await make("0.10.0").check();
+  assert.ok(state.asked.every((a) => !a.startsWith("/download") || a.endsWith("parte"))); // já está em dia: não baixa o programa
+});
+
+test("escolhe a versão maior, mesmo fora de ordem", async (t) => {
+  const { make, seen } = await github(t, { asked: [], releases: [{ tag: "a", files: { "a.exe": release("0.9.9") } }, { tag: "b", files: { "b.exe": release("0.10.0") } }] });
+  await make("0.9.0").check();
+  assert.deepEqual(seen, ["0.10.0"]);
+});
+
+test("recusa instalador trocado, de outra chave, sem aviso ou de outro endereço", async (t) => {
+  const swapped = release("0.10.0");
+  swapped[1000] ^= 1;
+  const other = release("0.10.0", big, crypto.generateKeyPairSync("ed25519").privateKey);
+  const long = Buffer.from(release("0.10.0"));
+  long.writeUInt32LE(0xffffffff, long.length - 4);
+  for (const file of [swapped, other, long, big, Buffer.from("MZ"), Buffer.alloc(0)]) {
+    const { make, seen } = await github(t, { asked: [], releases: [{ tag: "x", files: { "x.exe": file } }] });
+    await make("0.9.0").check();
+    assert.deepEqual(seen, []);
+  }
+  for (const odd of [{ host: "https://exemplo.invalid" }, { status: 403 }, { whole: true }]) {
+    const { make, seen } = await github(t, { asked: [], releases: [{ tag: "x", files: { "x.exe": release("0.10.0") } }], ...odd });
+    await make("0.9.0").check();
+    assert.deepEqual(seen, []);
+  }
 });

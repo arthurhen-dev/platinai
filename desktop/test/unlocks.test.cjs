@@ -43,7 +43,7 @@ const stats = (data, times) => file({ cache: { crc: 1, 1: { data, AchievementTim
 
 test("lê nomes em português, com inglês de reserva, e recusa ícone com caminho", () => {
   const s = readSchema(schema);
-  assert.deepEqual(s.get("1/0"), { apiName: "ACH_A", name: "Primeira", description: "Do it", icon: "abc123.jpg" });
+  assert.deepEqual(s.get("1/0"), { apiName: "ACH_A", name: "Primeira", description: "Do it", hidden: false, icon: "abc123.jpg", iconGray: null });
   assert.equal(s.get("1/31").name, "Última");
   assert.equal(s.get("1/31").icon, null);
   assert.equal(s.size, 2);

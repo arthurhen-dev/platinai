@@ -9,6 +9,10 @@ export function gameState(g: Pick<Game, "achStatus" | "total" | "unlocked" | "pl
   return "not_started";
 }
 
+/** A última leitura da biblioteca ainda não foi conferida até o fim: o programa foi fechado no meio. */
+export const unfinished = (p: { librarySyncedAt: string | null; achievementsSyncedAt: string | null }) =>
+  Boolean(p.librarySyncedAt && (!p.achievementsSyncedAt || p.achievementsSyncedAt < p.librarySyncedAt));
+
 /** Arredonda para baixo e nunca mostra 100% antes da última conquista. */
 export function percent(unlocked: number, total: number): number {
   if (total <= 0) return 0;
