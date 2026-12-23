@@ -25,7 +25,7 @@ export default async function OverlayGame({ params, searchParams }: PageProps<"/
       </>
     );
   }
-  const [achievements, guide, query] = await Promise.all([repo.achievements(game.appId), repo.platinumGuide(game.appId), searchParams]);
+  const [achievements, query] = await Promise.all([repo.achievements(game.appId), searchParams]);
   if (gameState(game) === "unavailable") return <p className="text-ink-2">Este jogo não tem conquistas na Steam.</p>;
   if (achievements.length === 0) {
     return (
@@ -38,11 +38,11 @@ export default async function OverlayGame({ params, searchParams }: PageProps<"/
   const asked = ["faltam", "roteiro"].find((t) => t === query.aba);
   const done = gameState(game) === "completed";
   if (done && !asked) return <Done game={game} />;
-  const tab = asked ?? (guide ? "roteiro" : "faltam");
+  const tab = asked ?? "roteiro";
   return (
     <>
       <OverlayTabs appId={game.appId} current={tab} done={done} />
-      {tab === "roteiro" && <GameRoteiro repo={repo} game={game} achievements={achievements} base="/overlay" dense />}
+      {tab === "roteiro" && <GameRoteiro repo={repo} game={game} achievements={achievements} base="/overlay" />}
       {tab === "faltam" && (
         <AchievementList achievements={achievements} gameName={game.name} base="/overlay" dense active={game.activeApiName} />
       )}

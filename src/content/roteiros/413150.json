@@ -1,0 +1,364 @@
+{
+  "appId": 413150,
+  "name": "Stardew Valley",
+  "updatedAt": "2026-12-23",
+  "summary": "É uma platina de paciência: a maior parte vem de completar tudo em uma fazenda só, até os 100% de Perfeição. Você vai precisar de um segundo save, porque Centro Comunitário e Joja não cabem no mesmo. O que mais pega é o arcade Jornada do Rei da Pradaria sem morrer, que só 1,3% dos jogadores fez.",
+  "playthroughs": 2,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeiro ano: fazenda e rotina",
+      "body": "Plante o máximo que conseguir regar e crie hábitos: olhar o quadro de pedidos, falar com os moradores e mandar uma unidade de cada item novo pela caixa. Em dias de chuva, desça nas minas ou pesque.",
+      "achievements": [
+        "a0",
+        "1",
+        "18",
+        "24",
+        "27",
+        "6",
+        "11",
+        "20",
+        "32",
+        "29",
+        "Achievement_TheBottom",
+        "28",
+        "15"
+      ],
+      "warnings": [
+        "Decida logo entre Centro Comunitário e Joja. No mesmo save só dá para fazer um deles."
+      ]
+    },
+    {
+      "title": "Centro Comunitário e vida na vila",
+      "body": "Feche os conjuntos do Centro Comunitário, sempre guardando um item de cada estação. Use os festivais para a feira e a sopa do Governador. O dinheiro e as amizades sobem junto.",
+      "achievements": [
+        "Achievement_LocalLegend",
+        "2",
+        "3",
+        "37",
+        "38",
+        "12",
+        "7",
+        "19",
+        "21",
+        "25",
+        "16",
+        "Achievement_SingularTalent",
+        "36"
+      ],
+      "warnings": [
+        "Virar membro da Joja neste save faz perder Lenda Local.",
+        "Feira e Luau acontecem uma vez por ano. Se errar, é só no ano seguinte."
+      ]
+    },
+    {
+      "title": "Ilha Gengibre e desafios",
+      "body": "Conserte o barco e vá para a ilha. Com equipamento melhor, encare as minas perigosas, as metas da guilda e a arma infinita. Vá comprando os livros que aparecerem.",
+      "achievements": [
+        "40",
+        "Achievement_MasterOfTheFiveWays",
+        "41",
+        "42",
+        "Achievement_KeeperOfTheMysticRings",
+        "35",
+        "39"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Rumo à Perfeição",
+      "body": "Agora é lista. Abra a aba de coleções e feche o que falta por estação: peixes, remessas, receitas e criações. Mantenha as amizades e deixe a fazenda produzindo para os 10 milhões.",
+      "achievements": [
+        "13",
+        "9",
+        "Achievement_FullHouse",
+        "30",
+        "31",
+        "34",
+        "26",
+        "17",
+        "22",
+        "5",
+        "Achievement_Stardrop",
+        "4",
+        "44"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Arcade e segunda fazenda",
+      "body": "O arcade depende de treino, então jogue umas partidas por sessão. Depois abra um save novo só para a Joja, ignorando tudo que não dá dinheiro.",
+      "achievements": [
+        "Achievement_PrairieKing",
+        "Achievement_FectorsChallenge",
+        "Achievement_Joja"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "a0": {
+      "how": "Some 15.000 ouros ganhos na fazenda. O que conta é o total que entrou, então pode gastar à vontade. Sai no primeiro ano sem esforço.",
+      "missable": null,
+      "online": false
+    },
+    "1": {
+      "how": "Some 50.000 ouros ganhos. Continue vendendo as colheitas e o que pescar.",
+      "missable": null,
+      "online": false
+    },
+    "18": {
+      "how": "Peça a primeira ampliação da casa.",
+      "missable": null,
+      "online": false
+    },
+    "24": {
+      "how": "Pesque 10 tipos de peixe.",
+      "missable": null,
+      "online": false
+    },
+    "27": {
+      "how": "Pesque 100 peixes no total. Aqui repetidos contam.",
+      "missable": null,
+      "online": false
+    },
+    "6": {
+      "how": "Chegue a 5 corações com um morador. Converse todo dia e dê presentes de que a pessoa gosta.",
+      "missable": null,
+      "online": false
+    },
+    "11": {
+      "how": "Chegue a 5 corações com 4 moradores. Mantenha a rotina de conversa e presentes com um grupo pequeno.",
+      "missable": null,
+      "online": false
+    },
+    "20": {
+      "how": "Fabrique 15 itens diferentes pelo menu de criação.",
+      "missable": null,
+      "online": false
+    },
+    "32": {
+      "how": "Envie 300 unidades de uma mesma plantação pela caixa de remessas. Escolha uma que dê várias colheitas e venda sempre pela caixa.",
+      "missable": null,
+      "online": false
+    },
+    "29": {
+      "how": "Complete 10 pedidos do quadro Precisa-se de ajuda. Olhe o quadro toda manhã.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_TheBottom": {
+      "how": "Desça até o nível 120 das minas. O elevador guarda o progresso, então vá em etapas e leve comida.",
+      "missable": null,
+      "online": false
+    },
+    "28": {
+      "how": "Doe 40 itens diferentes ao museu. Artefatos e minerais aparecem cavando e explorando as minas; leve tudo que for novo.",
+      "missable": null,
+      "online": false
+    },
+    "15": {
+      "how": "Cozinhe 10 receitas diferentes. Repetir o mesmo prato não conta.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_LocalLegend": {
+      "how": "Complete os conjuntos do Centro Comunitário até restaurar o prédio. Neste save, não compre a carteirinha da Joja: isso fecha o caminho.",
+      "missable": true,
+      "online": false
+    },
+    "2": {
+      "how": "Some 250.000 ouros ganhos. Plantações maiores e produtos processados, em vez de itens crus, aceleram bastante.",
+      "missable": null,
+      "online": false
+    },
+    "3": {
+      "how": "Some 1.000.000 de ouros ganhos. Vem com o tempo, jogando para completar o resto.",
+      "missable": null,
+      "online": false
+    },
+    "37": {
+      "how": "Ganhe o primeiro lugar com a sua banca na Feira do Vale do Orvalho. Leve itens variados e de boa qualidade.",
+      "missable": null,
+      "online": false
+    },
+    "38": {
+      "how": "É no Luau, o festival da sopa coletiva. O Governador precisa adorar, então guarde um ingrediente de ótima qualidade para colocar nela.",
+      "missable": null,
+      "online": false
+    },
+    "12": {
+      "how": "Chegue a 5 corações com 10 moradores.",
+      "missable": null,
+      "online": false
+    },
+    "7": {
+      "how": "Chegue a 10 corações com um morador. Foque em uma pessoa e dê os presentes preferidos dela.",
+      "missable": null,
+      "online": false
+    },
+    "19": {
+      "how": "Faça também a segunda ampliação. O porão não é necessário para a conquista.",
+      "missable": null,
+      "online": false
+    },
+    "21": {
+      "how": "Fabrique 30 itens diferentes. Faça uma unidade de cada receita que for abrindo.",
+      "missable": null,
+      "online": false
+    },
+    "25": {
+      "how": "Pesque 24 tipos de peixe. Varie lugar, clima, horário e estação.",
+      "missable": null,
+      "online": false
+    },
+    "16": {
+      "how": "Cozinhe 25 receitas diferentes. Assim que aprender uma nova, faça uma vez e risque da lista.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_SingularTalent": {
+      "how": "Leve uma habilidade ao nível 10. Costuma sair sozinha com cultivo.",
+      "missable": null,
+      "online": false
+    },
+    "36": {
+      "how": "Assista a um filme no cinema da cidade. Ele só fica disponível mais para a frente no jogo.",
+      "missable": null,
+      "online": false
+    },
+    "40": {
+      "how": "Conclua o Centro Comunitário (ou as obras da Joja), conserte o barco nos fundos da loja do Willy e compre a passagem de 1.000 ouros para a Ilha Gengibre.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_MasterOfTheFiveWays": {
+      "how": "Leve as cinco habilidades ao nível 10: cultivo, mineração, coleta, pesca e combate. Pesca e combate são as que costumam ficar para trás.",
+      "missable": null,
+      "online": false
+    },
+    "41": {
+      "how": "Aceite a missão Danger in the Deep do Sr. Qi e desça até o fundo das minas na versão perigosa. Leve comida, bombas e sua melhor arma.",
+      "missable": null,
+      "online": false
+    },
+    "42": {
+      "how": "Consiga uma arma infinita. Você precisa de 3 Galaxy Souls e 60 Cinder Shards para melhorar uma arma da galáxia.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_KeeperOfTheMysticRings": {
+      "how": "Cumpra todas as metas de monstros da Guilda dos Aventureiros. O cartaz da guilda mostra quantos faltam de cada tipo.",
+      "missable": null,
+      "online": false
+    },
+    "35": {
+      "how": "Leia todos os livros. Segundo a wiki, só contam os que dão um poder permanente. O vendedor de livros que visita a vila é a principal fonte.",
+      "missable": null,
+      "online": false
+    },
+    "39": {
+      "how": "Ajude a família de vizinhos que mora na floresta. Atenda os pedidos deles, um depois do outro, até a família crescer.",
+      "missable": null,
+      "online": false
+    },
+    "13": {
+      "how": "Chegue a 5 corações com 20 moradores, quase a vila inteira. Aproveite festivais, quando todos estão no mesmo lugar, para conversar com cada um.",
+      "missable": null,
+      "online": false
+    },
+    "9": {
+      "how": "Chegue a 10 corações com 8 moradores. Escolha os que gostam de presentes fáceis de produzir na fazenda.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_FullHouse": {
+      "how": "Case com alguém e tenha dois filhos. Comece o namoro cedo, porque isso leva tempo de jogo.",
+      "missable": null,
+      "online": false
+    },
+    "30": {
+      "how": "Complete 40 pedidos do quadro Precisa-se de ajuda. Guarde um pouco de tudo em baús para entregar no mesmo dia.",
+      "missable": null,
+      "online": false
+    },
+    "31": {
+      "how": "Envie 15 unidades de cada plantação que conta. Grãos de café entram na lista. Flores, frutas de árvore, Fruta Ancestral e a baga de gema doce (Sweet Gem Berry) não entram.",
+      "missable": null,
+      "online": false
+    },
+    "34": {
+      "how": "Envie pelo menos uma unidade de cada item da lista de remessas. A aba de coleções mostra as silhuetas do que falta. Sempre que tiver algo novo, mande um antes de usar ou vender em loja.",
+      "missable": null,
+      "online": false
+    },
+    "26": {
+      "how": "Pesque todos os tipos de peixe. Como muitos só aparecem em certa estação ou clima, faça uma lista por estação e não deixe a virada do mês passar.",
+      "missable": null,
+      "online": false
+    },
+    "17": {
+      "how": "Cozinhe todas as receitas do jogo pelo menos uma vez. Guarde um pouco de cada ingrediente em um baú para não ficar esperando a estação certa.",
+      "missable": null,
+      "online": false
+    },
+    "22": {
+      "how": "Fabrique todos os itens que têm receita. Confira o menu de criação: o que nunca foi feito é o que falta.",
+      "missable": null,
+      "online": false
+    },
+    "5": {
+      "how": "Doe ao museu todos os itens da coleção. Os últimos artefatos dependem de sorte, então nunca venda um item antes de conferir se o museu já tem.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_Stardrop": {
+      "how": "Ache todas as Frutas-estrela, que aumentam sua energia máxima. Cada uma vem de um lugar ou objetivo diferente, então siga uma lista e marque as que já comeu.",
+      "missable": null,
+      "online": false
+    },
+    "4": {
+      "how": "Some 10.000.000 de ouros ganhos. É conquista de fim de jogo: monte uma produção grande e deixe rodar enquanto cuida da Perfeição.",
+      "missable": null,
+      "online": false
+    },
+    "44": {
+      "how": "Chegue ao pico, o que pede completar praticamente 100% do jogo. As conquistas de remessas, peixes, receitas e amizades já adiantam boa parte, então deixe esta para fechar tudo.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_PrairieKing": {
+      "how": "Vá até o fim do jogo de arcade Jornada do Rei da Pradaria. Aqui pode morrer e continuar com as vidas que tiver.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_FectorsChallenge": {
+      "how": "Termine o mesmo arcade sem perder nenhuma vida. Se conseguir de primeira, leva também Rei da Pradaria. É a mais difícil do jogo na mão, com 1,3% dos jogadores.",
+      "missable": null,
+      "online": false
+    },
+    "Achievement_Joja": {
+      "how": "Vire membro da Joja e compre todas as obras da comunidade. Não dá para ter esta e Lenda Local no mesmo save, então abra uma segunda fazenda só para isso e jogue pensando em dinheiro.",
+      "missable": true,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://stardewvalleywiki.com/Achievements",
+      "title": "Stardew Valley Wiki: Achievements"
+    },
+    {
+      "url": "https://www.gameskinny.com/tips/the-stardew-valley-complete-steam-achievement-guide/",
+      "title": "GameSkinny: The Complete Stardew Valley Steam Achievements Guide"
+    },
+    {
+      "url": "https://www.destructoid.com/all-new-achievements-for-stardew-valley-1-6-and-how-to-get-them/",
+      "title": "Destructoid: All new achievements for Stardew Valley 1.6"
+    },
+    {
+      "url": "https://dotesports.com/stardew-valley/news/all-stardew-valley-1-6-achievements-and-how-to-get-them",
+      "title": "Dot Esports: All Stardew Valley 1.6 achievements"
+    }
+  ]
+}

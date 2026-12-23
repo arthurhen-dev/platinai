@@ -1,0 +1,565 @@
+{
+  "appId": 271590,
+  "name": "Grand Theft Auto V Legacy",
+  "updatedAt": "2026-12-23",
+  "summary": "Uma campanha basta, mas é uma das listas mais longas da Steam: o guia fala em mais de 150 horas (50 a 60 no modo história e mais de 100 no Online), sem contar os Golpes e o Modo Diretor, que só entram nesta lista. Seis conquistas se perdem durante a história. O que mais pega é o nível 100 no GTA Online e os Golpes com equipe fixa.",
+  "playthroughs": 1,
+  "estHours": 150,
+  "stages": [
+    {
+      "title": "História e tudo o que se perde",
+      "body": "Jogue a história e, no meio dela, resolva as seis conquistas que dá para perder. Assim que o Trevor estiver livre, faça as Matanças, as entregas de armas, as recompensas da Maude e a carona do culto. Com o Michael, toque o Programa Epsilon. A dos três personagens juntos tem que sair antes das cinco últimas missões.",
+      "achievements": [
+        "ACH00",
+        "ACH01",
+        "ACH05",
+        "ACH02",
+        "ACH06",
+        "ACH42",
+        "ACH03",
+        "ACH07",
+        "ACH08",
+        "ACH18",
+        "ACH13",
+        "ACH27",
+        "ACH23",
+        "ACH21",
+        "ACH20"
+      ],
+      "warnings": [
+        "Se um personagem morrer no final, as missões dele acabam. Resolva as seis antes ou escolha a opção C.",
+        "Caronas e alvos de recompensa são só quatro de cada. Errar todos fecha a conquista.",
+        "Usar códigos de trapaça desativa as conquistas."
+      ]
+    },
+    {
+      "title": "Final da história e dinheiro",
+      "body": "Faça um save separado antes da última missão e escolha a opção C. Com o dinheiro do grande golpe, compre os negócios, equipe arma e carro e mexa na bolsa.",
+      "achievements": [
+        "ACH09",
+        "ACH04",
+        "ACH25",
+        "ACH26",
+        "ACH28",
+        "ACH12",
+        "ACH24"
+      ],
+      "warnings": [
+        "Nas opções A e B um dos protagonistas morre. Prefira a C."
+      ]
+    },
+    {
+      "title": "Mapa livre, ouros e 100%",
+      "body": "Com um mapa de colecionáveis aberto, limpe peças da nave, cartas, lixo nuclear, saltos e voos. Aproveite os trajetos aéreos para revelar o mapa. Depois repita as missões mais fáceis até somar 70 ouros e feche os 100%.",
+      "achievements": [
+        "ACH15",
+        "ACH16",
+        "ACH17",
+        "ACH19",
+        "ACH29",
+        "ACH50",
+        "ACH22",
+        "ACH14",
+        "ACH51",
+        "ACH10",
+        "ACH11"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Modo Diretor",
+      "body": "Deixe para depois da história, porque os atores vão abrindo com o progresso. Entre e saia 10 vezes, trocando o ator em cada entrada, e várias saem juntas. O que demora é comer as 21 plantas de peiote.",
+      "achievements": [
+        "ACHR4",
+        "ACHR5",
+        "ACHR7",
+        "ACHR6",
+        "ACHR3",
+        "ACHH11",
+        "ACHR2",
+        "ACHR8",
+        "ACHR10"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "GTA Online: começo e parceiro fixo",
+      "body": "Faça a introdução e as atividades soltas enquanto sobe de nível. Arrume um parceiro: vitórias em modos competitivos, recompensa, ladrão e corridas ficam muito mais simples combinadas em sessão fechada.",
+      "achievements": [
+        "ACH30",
+        "ACHR9",
+        "ACH49",
+        "ACH45",
+        "ACH46",
+        "ACH43",
+        "ACH35",
+        "ACH39",
+        "ACH36",
+        "ACH40",
+        "ACH34",
+        "ACH48",
+        "ACH38",
+        "ACH47"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "GTA Online: Golpes e Juízo Final",
+      "body": "Monte uma equipe fixa de quatro pessoas. Faça primeiro os Golpes originais, já dividindo 25% para cada um quando você for o líder. Depois passe pelos três atos do Juízo Final e só então tente os desafios.",
+      "achievements": [
+        "ACHH1",
+        "ACHH5",
+        "ACHH3",
+        "ACHH4",
+        "ACHH2",
+        "ACHH6",
+        "ACHH8",
+        "ACHH10",
+        "ACHH7",
+        "ACHGO1",
+        "ACHGO2",
+        "ACHGO3",
+        "ACHGO4",
+        "ACHGO5",
+        "ACHGO6",
+        "ACHGO7",
+        "ACHGO8"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "GTA Online: as longas",
+      "body": "O que sobra é tempo. Suba até o nível 100 repetindo os serviços que você mais gosta e escolha 30 prêmios de platina para fechar no caminho.",
+      "achievements": [
+        "ACH31",
+        "ACH32",
+        "ACH41",
+        "ACH33"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH00": {
+      "how": "Conclua Franklin and Lamar, a missão que abre o jogo com o Franklin.",
+      "missable": false,
+      "online": false
+    },
+    "ACH01": {
+      "how": "Vem na história, ao terminar a missão Fame or Shame.",
+      "missable": false,
+      "online": false
+    },
+    "ACH05": {
+      "how": "Faça o assalto à joalheria, a missão The Jewel Store Job. É parte obrigatória da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH02": {
+      "how": "Vem na história, ao terminar a missão Caida Libre.",
+      "missable": false,
+      "online": false
+    },
+    "ACH06": {
+      "how": "Conclua The Merryweather Heist, o golpe da Merryweather. É parte obrigatória da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH42": {
+      "how": "Vem na história, ao terminar a missão Blitz Play.",
+      "missable": false,
+      "online": false
+    },
+    "ACH03": {
+      "how": "Vem na história, ao terminar a missão Bury the Hatchet.",
+      "missable": false,
+      "online": false
+    },
+    "ACH07": {
+      "how": "Conclua The Paleto Score, o golpe em Paleto Bay. É parte obrigatória da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH08": {
+      "how": "Conclua The Bureau Raid, a invasão ao prédio federal. É parte obrigatória da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH18": {
+      "how": "Com o Trevor, faça as 5 Matanças. Elas começam a aparecer depois da missão Trevor Philips Industries. Sem o Trevor vivo não tem como terminar.",
+      "missable": true,
+      "online": false
+    },
+    "ACH13": {
+      "how": "Com o Trevor, compre o hangar da Pista de Pouso McKenzie por $150 mil e faça as 10 entregas de armas para o Oscar. Se o Trevor morrer no final do jogo, a conquista vai junto.",
+      "missable": true,
+      "online": false
+    },
+    "ACH27": {
+      "how": "Com o Trevor, depois de Mr. Philips, pegue as caçadas de recompensa da Maude e entregue um alvo vivo. São só quatro alvos: se matar todos, perdeu.",
+      "missable": true,
+      "online": false
+    },
+    "ACH23": {
+      "how": "Com o Trevor, dê carona a alguém na estrada e, em vez de ir ao destino, leve a pessoa ao acampamento do Culto Altruísta, a oeste do Monte Chiliad. São só quatro caronas que servem, então não gaste todas entregando no lugar certo.",
+      "missable": true,
+      "online": false
+    },
+    "ACH21": {
+      "how": "Junte Michael, Franklin e Trevor no mesmo lugar, fora de missão, pegue 3 estrelas e aguente 3 minutos. O aeroporto é o ponto recomendado. Só funciona com os três disponíveis: depois de Mr. Philips e antes das cinco últimas missões da história.",
+      "steps": [
+        "Reúna os três personagens fora de missão",
+        "Vá ao aeroporto",
+        "Chame a polícia até ter 3 estrelas",
+        "Sobreviva 3 minutos sem perder ninguém"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "ACH20": {
+      "how": "Com o Michael, faça toda a linha do Programa Epsilon. Guarde dinheiro: são $90.500 só em doações, mais o custo das túnicas. Salve em um espaço separado antes de cada etapa, porque o guia relata um bug no meio do caminho (etapa 7).",
+      "missable": true,
+      "online": false
+    },
+    "ACH09": {
+      "how": "Conclua The Big Score, o último grande golpe da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH04": {
+      "how": "Termine a missão final. O jogo deixa escolher entre três finais: fique com a opção C (The Third Way), que mantém os três personagens vivos e as conquistas deles abertas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH25": {
+      "how": "Compre uma ação e venda com lucro. As missões de assassinato do Lester mexem na bolsa e facilitam bastante.",
+      "missable": false,
+      "online": false
+    },
+    "ACH26": {
+      "how": "Escolha uma pistola e compre todas as modificações dela na loja de armas. Sai por volta de $3.400 e já dá para fazer com o Michael depois da missão Complications.",
+      "missable": false,
+      "online": false
+    },
+    "ACH28": {
+      "how": "Depois da missão Father/Son, compre um carro barato e coloque todas as melhorias da oficina. O Weeny Issi, de $18 mil, é a sugestão do guia. A conquista só sai quando você deixa a loja.",
+      "missable": false,
+      "online": false
+    },
+    "ACH12": {
+      "how": "Com o Franklin, depois da missão Nervous Ron, compre a Downtown Cab Co. por $200 mil. Espere o Raul ligar oferecendo uma corrida particular e leve o passageiro. Serve qualquer carro.",
+      "missable": false,
+      "online": false
+    },
+    "ACH24": {
+      "how": "A soma dos gastos dos três personagens precisa chegar a $200 milhões. O guia sugere comprar ações e vender logo em seguida, repetindo, porque a compra conta como gasto. Um leitor da página questiona se isso ainda funciona, então teste com pouco antes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH15": {
+      "how": "Ache as 50 peças da nave espalhadas pelo mapa e depois devolva todas. Use um mapa de colecionáveis e vá riscando.",
+      "missable": false,
+      "online": false
+    },
+    "ACH16": {
+      "how": "Junte os 50 pedaços de carta. Depois disso abre para o Franklin a missão que encerra o caso da Leonora Johnson.",
+      "missable": false,
+      "online": false
+    },
+    "ACH17": {
+      "how": "Compre a antiga doca e recolha os 30 barris de lixo nuclear no fundo do mar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH19": {
+      "how": "Complete os 50 Saltos Únicos do mapa.",
+      "missable": false,
+      "online": false
+    },
+    "ACH29": {
+      "how": "Voe por baixo de todas as pontes e faça todos os voos de faca, que são passagens entre prédios com o avião de lado.",
+      "missable": false,
+      "online": false
+    },
+    "ACH50": {
+      "how": "Revele cerca de 95% do mapa, incluindo o mar. O jeito mais rápido é passar por tudo com um caça de Fort Zancudo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH22": {
+      "how": "Seja morto por um tubarão. Pegue um barco ou jet ski até água funda, pule no mar e espere.",
+      "missable": false,
+      "online": false
+    },
+    "ACH14": {
+      "how": "Pegue ouro nos seis hobbies e passatempos. O estande de tiro é o mais difícil. As corridas de rua só abrem depois da missão do Hao, que aparece para o Franklin entre 20h e 5h.",
+      "missable": false,
+      "online": false
+    },
+    "ACH51": {
+      "how": "Some 15 horas jogando em primeira pessoa. Ative essa câmera cedo e use nas partes tranquilas para não ter que correr atrás depois.",
+      "missable": false,
+      "online": false
+    },
+    "ACH10": {
+      "how": "Existem 115 medalhas de ouro, 69 em missões da história e 46 em Estranhos e Doidos, e você só precisa de 70. Deixe as mais chatas de fora. Dá para repetir as missões depois da história, com a lista de objetivos na mão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH11": {
+      "how": "Chegue a 100% de conclusão. Entram as missões, 20 linhas de Estranhos e Doidos, colecionáveis e atividades. Boa parte das outras conquistas do modo história já conta para isso, então deixe para fechar no fim.",
+      "missable": false,
+      "online": false
+    },
+    "ACHR4": {
+      "how": "Abra o Modo Diretor pelo menu de interação (tecla M no PC), escolha um ator liberado e entre. Precisa estar fora de missão e sem estrelas de procurado.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR5": {
+      "how": "Coma uma planta de peiote no modo história para liberar o animal dela. Depois escolha esse animal na lista de atores e entre no Modo Diretor.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR7": {
+      "how": "Na lista de atores do Modo Diretor, escolha Cris Formage e entre no mapa com ele. Se ainda estiver bloqueado, avance no modo história.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR6": {
+      "how": "Os personagens da história vão abrindo conforme você faz as missões. Com todos liberados, entre no Modo Diretor como um deles.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR3": {
+      "how": "Libere todos os Personagens Especiais no modo história e depois entre no Modo Diretor como um deles. A lista de atores mostra quem ainda está bloqueado.",
+      "missable": null,
+      "online": false
+    },
+    "ACHH11": {
+      "how": "Crie e exporte um vídeo no Editor Rockstar ou, mais fácil, entre no Modo Diretor 5 vezes.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR2": {
+      "how": "Entre no Modo Diretor 10 vezes. Quem preferir pode exportar 10 vídeos pelo Editor Rockstar.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR8": {
+      "how": "Dentro do Modo Diretor, passe por cada local da lista de locações até visitar todos.",
+      "missable": null,
+      "online": false
+    },
+    "ACHR10": {
+      "how": "Coma as 21 plantas de peiote que ficam em terra. As de debaixo d'água não contam, porque esses animais não existem no Modo Diretor. Se não sair na última planta, entre no Modo Diretor como um dos animais: vários jogadores só receberam a conquista assim.",
+      "missable": null,
+      "online": false
+    },
+    "ACH30": {
+      "how": "Entre no GTA Online e jogue a introdução até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "ACHR9": {
+      "how": "Entre no Modo Diretor com um personagem seu do GTA Online, na categoria de Personagens Online. Você precisa já ter criado um.",
+      "missable": null,
+      "online": true
+    },
+    "ACH49": {
+      "how": "Abre no nível 5. Tenha ao mesmo tempo uma casa, uma garagem e um veículo com seguro. O guia indica um imóvel de $80 mil comprado pela internet do celular, e não pela placa na rua.",
+      "missable": false,
+      "online": true
+    },
+    "ACH45": {
+      "how": "Abre no nível 6. Faça pelo menos uma vez cada atividade da lista. Se não sair no fim, o guia recomenda fazer outra tatuagem no tronco.",
+      "steps": [
+        "Dança particular",
+        "Comprar roupa, cortar o cabelo e tatuar o tronco",
+        "Assaltar uma loja",
+        "Queda de braço e dardos",
+        "Golfe e tênis",
+        "Estande de tiro"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH46": {
+      "how": "Entre em um Comando e termine qualquer Serviço jogando com outro membro. Um Comando de duas pessoas já serve.",
+      "missable": false,
+      "online": true
+    },
+    "ACH43": {
+      "how": "Assalte as 20 lojas do mapa. Faça em sessão sozinho para ninguém atrapalhar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH35": {
+      "how": "Vença 5 corridas usando um veículo modificado seu. Não vale correr sozinho, então chame alguém e repita uma pista curta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH39": {
+      "how": "Abre no nível 10. Com uma recompensa pela sua cabeça, sobreviva 24 horas do jogo. Peça para um amigo colocar a recompensa e não fique parado demais: 15 minutos sem mexer tira você da sessão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH36": {
+      "how": "Abre no nível 15. Vá até o fim da 10ª onda em uma partida de Sobrevivência, de preferência em equipe e com bastante munição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH40": {
+      "how": "Abre no nível 18. Ache um Ataque de Gangue no mapa, mate pelo menos 10 inimigos e termine sem morrer. Sozinho é melhor, porque ninguém rouba suas mortes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH34": {
+      "how": "Fique em primeiro em cada um dos 15 modos competitivos. Combine com um parceiro em sessão só para convidados e alternem as vitórias. Dá para fechar a partir do nível 18.",
+      "missable": false,
+      "online": true
+    },
+    "ACH48": {
+      "how": "Abre no nível 20. Ligue para a Merryweather e peça o helicóptero de reforço, por $5.000.",
+      "missable": false,
+      "online": true
+    },
+    "ACH38": {
+      "how": "Seja o copiloto que orienta o motorista e chegue em primeiro em uma corrida de Rally. Precisa de 4 jogadores. A pista Criminal Records é a mais simples.",
+      "missable": false,
+      "online": true
+    },
+    "ACH47": {
+      "how": "Alguém precisa mandar um ladrão atrás de você. Combine com um amigo de nível 50 ou mais: ele liga para o Lamar e paga $1.000. Quando o ladrão roubar você, corra atrás e mate.",
+      "missable": false,
+      "online": true
+    },
+    "ACHH1": {
+      "how": "Termine uma missão de Planejamento de Golpe no GTA Online.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH5": {
+      "how": "Seja o líder e pague do seu bolso a preparação de um Golpe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH3": {
+      "how": "Complete o Golpe da Fleeca e o do Pacific Standard. Vale como líder ou como membro da equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH4": {
+      "how": "Complete o Golpe da Fuga da Prisão. Vale como líder ou como membro da equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH2": {
+      "how": "Complete os golpes Invasão ao Laboratório Humane e Financiamento - Série A. Vale como líder ou como membro da equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH6": {
+      "how": "Como líder, antes do Final do Golpe, coloque a divisão em 25% para cada um dos quatro jogadores. Combine isso com a equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH8": {
+      "how": "Termine o Final de um Golpe sem levar dano nenhum. Escolha o golpe e a função em que você fica menos exposto aos tiros.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH10": {
+      "how": "Junte 25 medalhas de platina, somando Planejamentos e Finais de Golpes.",
+      "missable": null,
+      "online": true
+    },
+    "ACHH7": {
+      "how": "Gaste $8.000.000 no total em veículos que vieram com a atualização Os Golpes. Confira se o veículo é dessa atualização antes de pagar.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO1": {
+      "how": "Prepare o Golpe do Juízo Final para começar a linha de missões dele.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO2": {
+      "how": "Complete o Ato I do Golpe do Juízo Final, como líder ou na equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO3": {
+      "how": "Complete o Ato II do Golpe do Juízo Final, como líder ou na equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO4": {
+      "how": "Complete o Ato III do Golpe do Juízo Final, como líder ou na equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO5": {
+      "how": "Feche o Golpe do Juízo Final inteiro, como líder ou na equipe.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO6": {
+      "how": "Mate outro jogador com um disparo do Canhão Espacial. Combine com um amigo para ele ser o alvo.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO7": {
+      "how": "Cumpra os 3 Desafios de Elite do Golpe do Juízo Final. Leia as exigências de cada um antes de começar e jogue com um time que já conheça as missões.",
+      "missable": null,
+      "online": true
+    },
+    "ACHGO8": {
+      "how": "Cumpra os 3 Desafios Mestre do Crime do Golpe do Juízo Final. É coisa para equipe fixa e com comunicação por voz.",
+      "missable": null,
+      "online": true
+    },
+    "ACH31": {
+      "how": "Chegue ao nível 25, o que pede 127.100 de RP. Vem sozinho enquanto você faz o resto do online.",
+      "missable": false,
+      "online": true
+    },
+    "ACH32": {
+      "how": "Chegue ao nível 50, com 448.000 de RP no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH41": {
+      "how": "Ganhe 30 Prêmios de Platina do GTA Online. Abra a lista de prêmios, escolha os que dá para repetir com um parceiro e vá fechando um por vez.",
+      "missable": false,
+      "online": true
+    },
+    "ACH33": {
+      "how": "Chegue ao nível 100, com 1.583.380 de RP. É a mais longa do jogo, com estimativa de mais de 100 horas. Jogar em equipe, com alguém do Comando e no difícil aumenta o RP por serviço.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/gta-v-trophy-guide-roadmap/",
+      "title": "PowerPyx: GTA V Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://trophieshunter.com/games/grand-theft-auto-v-xbox/achievements/cryptozoologist",
+      "title": "Trophies Hunter: Cryptozoologist (GTA V)"
+    },
+    {
+      "url": "https://www.trueachievements.com/a207278/cryptozoologist-achievement",
+      "title": "TrueAchievements: Cryptozoologist (GTA V)"
+    },
+    {
+      "url": "https://gtaintel.com/news/gta-5-director-mode-rockstar-editor-guide",
+      "title": "GTA Intel: GTA 5 Director Mode and Rockstar Editor"
+    },
+    {
+      "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666",
+      "title": "GTA BOOM: GTA 5 Director Mode Complete Guide"
+    }
+  ]
+}

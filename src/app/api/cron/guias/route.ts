@@ -1,5 +1,5 @@
 import { canResearch } from "@/lib/guides/provider";
-import { CATALOG } from "@/lib/catalog";
+import { CATALOG_NAMES } from "@/lib/catalog";
 import { openCatalogGame } from "@/lib/catalog-game";
 import { steamReady } from "@/lib/env";
 import { generatePlatinumGuide } from "@/lib/guides/generate";
@@ -16,7 +16,7 @@ export async function GET(request: Request) {
   const { data, error } = await adminClient().from("platinum_guides").select("app_id").limit(1000);
   if (error) return fail(500, "Não foi possível ler os guias.");
   const ready = new Set(data.map((r) => r.app_id));
-  for (const [appId, name] of CATALOG.flatMap((s) => s.games)) {
+  for (const [appId, name] of CATALOG_NAMES) {
     // Quem falhou ou não tem fonte confiável só volta para a fila depois de 30 dias.
     if (ready.has(appId) || !(await allow("guia-destaque", String(appId), 1, 30 * 86_400))) continue;
     const opened = await openCatalogGame(appId, async () => true);

@@ -1,0 +1,473 @@
+{
+  "appId": 367520,
+  "name": "Hollow Knight",
+  "updatedAt": "2026-12-23",
+  "summary": "São três jogadas: uma completa com as boas escolhas, uma curta com as ruins e uma correndo no modo Alma de Aço, em que morrer apaga o save. O que mais pega é o Panteão de Hallownest, uma sequência de chefes que passa de uma hora, e os 112% que dependem dele.",
+  "playthroughs": 3,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Jogada 1: chefes e Zote",
+      "body": "Comece no modo normal e explore com calma. Salve o Zote sempre que ele aparecer preso, porque duas conquistas dependem disso. Vença os chefes comuns conforme as áreas abrem e melhore o Ferrão antes dos mais fortes.",
+      "achievements": [
+        "CHARMED",
+        "FK_DEFEAT",
+        "HORNET_1",
+        "MANTIS_LORDS",
+        "SOUL_MASTER_DEFEAT",
+        "DUNG_DEFENDER",
+        "BROKEN_VESSEL",
+        "HORNET_2",
+        "COLLECTOR",
+        "TRAITOR_LORD",
+        "COLOSSEUM_1",
+        "COLOSSEUM_2",
+        "COLOSSEUM_3",
+        "ZOTE"
+      ],
+      "warnings": [
+        "Salve o Zote no Caminho Verde e de novo em Deepnest. Se ele morrer, você perde Rivalidade e Romance Sombrio neste save."
+      ]
+    },
+    {
+      "title": "Jogada 1: coleta e personagens",
+      "body": "Compre os mapas, abra as estações e vá pegando tudo no caminho. Use uma lista de 112% para marcar o que falta. Quando o Ferrão estiver no máximo, cuidado com o pedido do Forjador.",
+      "achievements": [
+        "MAP",
+        "STAG_STATION_HALF",
+        "STAG_STATION_ALL",
+        "PROTECTED",
+        "MASKED",
+        "SOULFUL",
+        "WORLDSOUL",
+        "GRUBFRIEND",
+        "METAMORPHOSIS",
+        "ENCHANTED",
+        "BLESSED",
+        "NAILSMITH_SPARE",
+        "MOURNER",
+        "QUIRREL_EPILOGUE",
+        "HUNTER_1",
+        "HUNTER_2"
+      ],
+      "warnings": [
+        "O Forjador pede para você matar ele quando o Ferrão fica pronto. Neste save, recuse e vá embora."
+      ]
+    },
+    {
+      "title": "Jogada 1: sonhos e Trupe Grimm",
+      "body": "Com o Ferrão dos Sonhos, junte Essência e enfrente as versões mais fortes de chefes que você já venceu. A trupe Grimm chega quando você acende a lanterna em Howling Cliffs. Aqui, leve o ritual até o fim.",
+      "achievements": [
+        "ATTUNEMENT",
+        "AWAKENING",
+        "ASCENSION",
+        "DREAM_FK",
+        "DREAM_SOUL_MASTER_DEFEAT",
+        "DREAM_BROKEN_VESSEL",
+        "WHITE_DEFENDER",
+        "GREY_PRINCE",
+        "GRIMM",
+        "NIGHTMARE_GRIMM"
+      ],
+      "warnings": [
+        "Não expulse a Trupe Grimm neste save. Ritual e Banimento não cabem na mesma jogada."
+      ]
+    },
+    {
+      "title": "Jogada 1: Sonhadores e finais",
+      "body": "Vença os três Sonhadores para abrir a luta final. Faça o primeiro final antes de mexer com o Coração do Vazio, depois os outros dois..",
+      "achievements": [
+        "BEAST",
+        "TEACHER",
+        "WATCHER",
+        "ENDING_A",
+        "VOID",
+        "ENDING_B",
+        "ENDING_C",
+        "MR_MUSHROOM",
+        "COMPLETION"
+      ],
+      "warnings": [
+        "Faça o final O Cavaleiro Vazio antes de pegar o amuleto Kingsoul e o Void Heart. Com eles, esse final não sai mais."
+      ]
+    },
+    {
+      "title": "Jogada 1: Panteões e 112%",
+      "body": "Agora só falta a parte mais dura. Treine cada chefe separado antes de tentar o Panteão inteiro. O último passa de uma hora sem descanso, então vá em dia tranquilo.",
+      "achievements": [
+        "PANTHEON1",
+        "PANTHEON2",
+        "PANTHEON3",
+        "PANTHEON4",
+        "ENDINGD",
+        "COMPLETIONGG"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Jogada 2: só as escolhas ruins",
+      "body": "Abra um save novo e jogue só o necessário para três conquistas. Não precisa coletar nada além do Ferrão no máximo. Depois pode abandonar o save.",
+      "achievements": [
+        "NEGLECT",
+        "NAILSMITH_KILL",
+        "BANISHMENT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Jogada 3: Alma de Aço correndo",
+      "body": "Comece no modo Alma de Aço e vá direto para o final em menos de 5 horas. Depois use o tempo que sobra, até as 20 horas, para chegar a 100% no mesmo save. Se achar arriscado, separe a corrida e a Alma de Aço em dois saves.",
+      "achievements": [
+        "SPEEDRUN_1",
+        "SPEEDRUN_2",
+        "STEELSOUL",
+        "SPEED_COMPLETION",
+        "STEELSOUL_COMPLETION"
+      ],
+      "warnings": [
+        "No Alma de Aço, uma morte acaba com o save. Só comece quando já dominar os chefes obrigatórios."
+      ]
+    }
+  ],
+  "achievements": {
+    "CHARMED": {
+      "how": "Pegue qualquer amuleto. O primeiro aparece logo nas áreas iniciais ou em loja.",
+      "missable": false,
+      "online": false
+    },
+    "FK_DEFEAT": {
+      "how": "Derrote o Falso Cavaleiro, um dos primeiros chefes do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "HORNET_1": {
+      "how": "Derrote a Hornet no fim do Caminho Verde. Espere ela terminar o ataque e bata uma ou duas vezes.",
+      "missable": false,
+      "online": false
+    },
+    "MANTIS_LORDS": {
+      "how": "Derrote os Lordes Louva-a-Deus. São golpes rápidos, mas bem marcados, então decore a sequência.",
+      "missable": false,
+      "online": false
+    },
+    "SOUL_MASTER_DEFEAT": {
+      "how": "Derrote o Mestre das Almas. Chegue com o Ferrão melhorado e guarde alma para curar.",
+      "missable": false,
+      "online": false
+    },
+    "DUNG_DEFENDER": {
+      "how": "Derrote o Defensor do Esterco. Ele volta mais forte na etapa dos sonhos.",
+      "missable": false,
+      "online": false
+    },
+    "BROKEN_VESSEL": {
+      "how": "Vença a luta contra o Receptáculo Quebrado. Ele volta mais forte na etapa dos sonhos.",
+      "missable": false,
+      "online": false
+    },
+    "HORNET_2": {
+      "how": "Derrote a Hornet pela segunda vez, na Borda do Reino.",
+      "missable": false,
+      "online": false
+    },
+    "COLLECTOR": {
+      "how": "Derrote o Colecionador. É opcional para a história, mas precisa para a lista.",
+      "missable": false,
+      "online": false
+    },
+    "TRAITOR_LORD": {
+      "how": "Vença a luta contra o Lorde Traidor. Vá com o Ferrão já melhorado.",
+      "missable": false,
+      "online": false
+    },
+    "COLOSSEUM_1": {
+      "how": "Vença a Provação do Guerreiro no Coliseu dos Tolos.",
+      "missable": false,
+      "online": false
+    },
+    "COLOSSEUM_2": {
+      "how": "Vença a Provação do Conquistador, a segunda do Coliseu. Vá com o Ferrão já melhorado.",
+      "missable": false,
+      "online": false
+    },
+    "COLOSSEUM_3": {
+      "how": "Vença a Provação do Tolo, a última e mais longa do Coliseu. Deixe para quando tiver mais vida e amuletos.",
+      "missable": false,
+      "online": false
+    },
+    "ZOTE": {
+      "how": "Derrote o Zote no Coliseu dos Tolos. Ele só aparece lá se você tiver salvado no Caminho Verde e em Deepnest.",
+      "missable": true,
+      "online": false
+    },
+    "MAP": {
+      "how": "Compre ou pegue o mapa de cada área. Procure o cartógrafo sempre que entrar em um lugar novo.",
+      "missable": false,
+      "online": false
+    },
+    "STAG_STATION_HALF": {
+      "how": "Abra metade das Estações de Besouro. Sai no caminho, só não passe reto por nenhuma.",
+      "missable": false,
+      "online": false
+    },
+    "STAG_STATION_ALL": {
+      "how": "Abra todas as Estações de Besouro e depois ache o Ninho dos Besouros.",
+      "missable": false,
+      "online": false
+    },
+    "PROTECTED": {
+      "how": "Junte 4 Fragmentos de Máscara, o que dá uma máscara de vida a mais.",
+      "missable": false,
+      "online": false
+    },
+    "MASKED": {
+      "how": "Junte todos os Fragmentos de Máscara. Alguns são comprados e outros ficam bem escondidos.",
+      "missable": false,
+      "online": false
+    },
+    "SOULFUL": {
+      "how": "Junte 3 Fragmentos de Receptáculo, o que aumenta sua reserva de alma.",
+      "missable": false,
+      "online": false
+    },
+    "WORLDSOUL": {
+      "how": "Junte todos os Fragmentos de Receptáculo.",
+      "missable": false,
+      "online": false
+    },
+    "GRUBFRIEND": {
+      "how": "Solte metade das larvas presas em potes. Quebre o pote para soltar cada uma.",
+      "missable": false,
+      "online": false
+    },
+    "METAMORPHOSIS": {
+      "how": "Solte todas as larvas. Marque no mapa as que você viu e não conseguiu alcançar.",
+      "missable": false,
+      "online": false
+    },
+    "ENCHANTED": {
+      "how": "Tenha metade dos amuletos do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "BLESSED": {
+      "how": "Consiga todos os amuletos e volte na Salubra para receber a bênção dela.",
+      "missable": false,
+      "online": false
+    },
+    "NAILSMITH_SPARE": {
+      "how": "Deixe o Ferrão no máximo, recuse matar o Forjador e saia andando. Mais tarde ele aparece na casa do Paintmaster Sheo: fale com ele lá. Não dá para ter esta e Pureza no mesmo save.",
+      "missable": true,
+      "online": false
+    },
+    "MOURNER": {
+      "how": "Aceite a flor delicada da Pranteadora Cinzenta e leve até o destino que ela pede.",
+      "missable": false,
+      "online": false
+    },
+    "QUIRREL_EPILOGUE": {
+      "how": "Encontre o Quirrel pelas áreas e fale com ele sempre que aparecer. O momento final vem no fim da história dele. O RogueRanker avisa que depende do momento certo, então não deixe os encontros passarem.",
+      "missable": null,
+      "online": false
+    },
+    "HUNTER_1": {
+      "how": "Registre todas as criaturas no Diário do Caçador. Mate todo tipo novo assim que aparecer, inclusive os que só surgem em um lugar.",
+      "missable": false,
+      "online": false
+    },
+    "HUNTER_2": {
+      "how": "Complete o diário e volte ao Caçador para receber a Marca do Caçador.",
+      "missable": false,
+      "online": false
+    },
+    "ATTUNEMENT": {
+      "how": "Junte 600 de Essência.",
+      "missable": false,
+      "online": false
+    },
+    "AWAKENING": {
+      "how": "Junte 1.800 de Essência e fale com a Vidente para despertar o Ferrão dos Sonhos. Ele é necessário para o final verdadeiro.",
+      "missable": false,
+      "online": false
+    },
+    "ASCENSION": {
+      "how": "Chegue a 2.400 de Essência e volte à Vidente para ouvir as últimas palavras.",
+      "missable": false,
+      "online": false
+    },
+    "DREAM_FK": {
+      "how": "Derrote o Campeão Fracassado, a versão dos sonhos do Falso Cavaleiro. Ele bate bem mais forte, então melhore o Ferrão antes.",
+      "missable": false,
+      "online": false
+    },
+    "DREAM_SOUL_MASTER_DEFEAT": {
+      "how": "Derrote o Tirano das Almas, a versão dos sonhos do Mestre das Almas.",
+      "missable": false,
+      "online": false
+    },
+    "DREAM_BROKEN_VESSEL": {
+      "how": "Derrote o Parente Perdido, a versão dos sonhos do Receptáculo Quebrado.",
+      "missable": false,
+      "online": false
+    },
+    "WHITE_DEFENDER": {
+      "how": "Derrote o Defensor Branco, a versão dos sonhos do Defensor do Esterco.",
+      "missable": false,
+      "online": false
+    },
+    "GREY_PRINCE": {
+      "how": "Derrote o Príncipe Cinza Zote. Só existe se você salvou o Zote no Caminho Verde e em Deepnest.",
+      "missable": true,
+      "online": false
+    },
+    "GRIMM": {
+      "how": "Acenda a lanterna em Howling Cliffs para chamar a trupe, siga a missão das chamas e vença o Grimm.",
+      "missable": false,
+      "online": false
+    },
+    "NIGHTMARE_GRIMM": {
+      "how": "Continue a missão da trupe até o fim e vença o Rei do Pesadelo. Se expulsar a trupe antes, a luta não aparece mais neste save.",
+      "missable": true,
+      "online": false
+    },
+    "BEAST": {
+      "how": "Destrua Herrah, um dos três Sonhadores.",
+      "missable": false,
+      "online": false
+    },
+    "TEACHER": {
+      "how": "Destrua Monomon, um dos três Sonhadores.",
+      "missable": false,
+      "online": false
+    },
+    "WATCHER": {
+      "how": "Destrua Lurien, um dos três Sonhadores.",
+      "missable": false,
+      "online": false
+    },
+    "ENDING_A": {
+      "how": "Vença os três Sonhadores e depois o Cavaleiro Vazio, sem ter o Kingsoul nem o Void Heart.",
+      "missable": true,
+      "online": false
+    },
+    "VOID": {
+      "how": "Consiga o amuleto Kingsoul e leve até o Abismo, onde ele vira o Void Heart. Só faça depois do primeiro final.",
+      "missable": false,
+      "online": false
+    },
+    "ENDING_B": {
+      "how": "Com o Void Heart, vença o Cavaleiro Vazio com a Hornet ajudando. Não use o Ferrão dos Sonhos nele.",
+      "missable": false,
+      "online": false
+    },
+    "ENDING_C": {
+      "how": "Com o Void Heart e o Ferrão dos Sonhos desperto, use o Ferrão dos Sonhos no Cavaleiro Vazio no fim da luta. Depois vença a Radiância.",
+      "missable": false,
+      "online": false
+    },
+    "MR_MUSHROOM": {
+      "how": "Visite todos os lugares onde o Mister Mushroom aparece e depois termine o jogo com qualquer final. A cena extra vem junto.",
+      "missable": null,
+      "online": false
+    },
+    "COMPLETION": {
+      "how": "Chegue a 100% e termine o jogo. Dá para pular até 12 itens da lista de 112%.",
+      "missable": false,
+      "online": false
+    },
+    "PANTHEON1": {
+      "how": "Vença o Panteão do Mestre, o primeiro da lista.",
+      "missable": false,
+      "online": false
+    },
+    "PANTHEON2": {
+      "how": "Vença o Panteão do Pintor.",
+      "missable": false,
+      "online": false
+    },
+    "PANTHEON3": {
+      "how": "Vença o Panteão do Sábio.",
+      "missable": false,
+      "online": false
+    },
+    "PANTHEON4": {
+      "how": "Vença o Panteão do Cavaleiro. Treine os chefes do final dele antes.",
+      "missable": false,
+      "online": false
+    },
+    "ENDINGD": {
+      "how": "Vença o Panteão de Hallownest até o topo. É uma maratona com os chefes do jogo inteiro. Escolha um conjunto de amuletos, treine quem mais te derruba e não troque de estratégia no meio.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETIONGG": {
+      "how": "Chegue a 112% e termine o jogo. Precisa de tudo, então confira amuletos, máscaras, receptáculos, chefes e Panteões na lista.",
+      "missable": false,
+      "online": false
+    },
+    "NEGLECT": {
+      "how": "No Caminho Verde, deixe o Zote na boca do Vengefly King e não ajude. Também dá para salvar ali e deixar ele morrer em Deepnest.",
+      "missable": true,
+      "online": false
+    },
+    "NAILSMITH_KILL": {
+      "how": "Deixe o Ferrão no máximo e aceite o pedido do Forjador: mate ele com o Ferrão Puro.",
+      "missable": true,
+      "online": false
+    },
+    "BANISHMENT": {
+      "how": "Expulse a Trupe Grimm em vez de completar o ritual.",
+      "steps": [
+        "Acenda a lanterna em Howling Cliffs e siga a missão",
+        "Vença a primeira luta contra o Grimm",
+        "Vá até a chama marcada em Distant Village e fale com o Brumm",
+        "Volte à lanterna e quebre para banir a trupe"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "SPEEDRUN_1": {
+      "how": "Termine o jogo em menos de 10 horas. A corrida de 5 horas já dá esta junto.",
+      "missable": false,
+      "online": false
+    },
+    "SPEEDRUN_2": {
+      "how": "Termine o jogo em menos de 5 horas. Planeje a rota antes, pule diálogos e só pegue o que ajuda na luta. Os amuletos frágeis do Leg Eater são um bom reforço cedo.",
+      "missable": false,
+      "online": false
+    },
+    "STEELSOUL": {
+      "how": "Termine o jogo no modo Alma de Aço sem morrer nenhuma vez.",
+      "missable": false,
+      "online": false
+    },
+    "SPEED_COMPLETION": {
+      "how": "Chegue a 100% e termine em menos de 20 horas. Pegue primeiro máscaras, receptáculos e amuletos fortes como Quick Slash e Longnail.",
+      "missable": false,
+      "online": false
+    },
+    "STEELSOUL_COMPLETION": {
+      "how": "Chegue a 100% no modo Alma de Aço e termine. Pode ser no mesmo save da corrida, usando as horas que sobraram.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://game-checklists.com/hollow-knight/achievements-checklist/",
+      "title": "Game Checklists: Hollow Knight All Achievements"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Hollow-Knight/walkthrough/1",
+      "title": "TrueAchievements: Hollow Knight Walkthrough"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Hollow-Knight/walkthrough/9",
+      "title": "TrueAchievements: Steel Soul playthrough"
+    },
+    {
+      "url": "https://rogueranker.com/hollow-knight-achievements/",
+      "title": "RogueRanker: Hollow Knight Achievements Guide"
+    }
+  ]
+}

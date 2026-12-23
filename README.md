@@ -35,9 +35,9 @@ No iPhone funciona pelo Safari, com o mesmo código. Use só em uma rede em que 
 
 | Atalho | O que faz |
 |---|---|
-| `Shift+F1` | Abre e fecha a tela por cima do jogo |
-| `Shift+F2` | Fixa e esconde o cartão com o próximo passo |
-| `Shift+F3` | Conclui o passo do cartão |
+| `Shift+F1` | Abrir/fechar overlay |
+| `Shift+F2` | Fixar conquista na tela |
+| `Shift+F3` | Marcar passo do guia como feito |
 
 O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não injeta nada no jogo e não lê a memória dele. Mesmo assim, em jogos com anti-cheat, confira as regras antes de usar.
 
@@ -50,7 +50,7 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 
 ## Sobre os roteiros
 
-Os roteiros de `src/content/roteiros` foram pesquisados por IA e não passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. Os jogos sem roteiro usam só os dados da Steam.
+Os roteiros de `src/content/roteiros` foram pesquisados por IA e não passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
 
 ## Para desenvolver
 

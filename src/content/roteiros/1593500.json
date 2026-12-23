@@ -1,0 +1,327 @@
+{
+  "appId": 1593500,
+  "name": "God of War",
+  "updatedAt": "2026-12-23",
+  "summary": "Uma jogada só, de 30 a 40 horas, sem nada para perder: tudo pode ser feito depois da história, e a dificuldade pode baixar a qualquer hora. A maior parte do tempo vai em coleta pelo mapa. O que mais pega é vencer as nove Valquírias, principalmente a rainha.",
+  "playthroughs": 1,
+  "estHours": 35,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Vá direto pela campanha, que leva de 12 a 14 horas, na dificuldade que for mais divertida. As conquistas de capítulo caem sozinhas. Vá abrindo baús no caminho, mas sem se preocupar em limpar área ainda.",
+      "achievements": [
+        "ACHIEVEMENT_1",
+        "ACHIEVEMENT_16",
+        "ACHIEVEMENT_2",
+        "ACHIEVEMENT_3",
+        "ACHIEVEMENT_4",
+        "ACHIEVEMENT_5",
+        "ACHIEVEMENT_6",
+        "ACHIEVEMENT_7",
+        "ACHIEVEMENT_8",
+        "ACHIEVEMENT_9",
+        "ACHIEVEMENT_10",
+        "ACHIEVEMENT_11"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Oficina dos anões",
+      "body": "Algumas conquistas custam só um pouco de prata e podem sair durante a campanha. Passe no Brok ou no Sindri sempre que tiver recurso. Venda o que não serve.",
+      "achievements": [
+        "ACHIEVEMENT_15",
+        "ACHIEVEMENT_19",
+        "ACHIEVEMENT_20",
+        "ACHIEVEMENT_26",
+        "ACHIEVEMENT_29",
+        "ACHIEVEMENT_30"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coleta em Midgard",
+      "body": "Com a história terminada, use o barco e vá ilha por ilha. O mapa mostra o que falta em cada área. São mais de 300 pontos, então um guia de coletáveis aberto do lado ajuda bastante.",
+      "achievements": [
+        "ACHIEVEMENT_12",
+        "ACHIEVEMENT_13",
+        "ACHIEVEMENT_22",
+        "ACHIEVEMENT_23",
+        "ACHIEVEMENT_31",
+        "ACHIEVEMENT_32",
+        "ACHIEVEMENT_33",
+        "ACHIEVEMENT_24",
+        "ACHIEVEMENT_25",
+        "ACHIEVEMENT_17",
+        "ACHIEVEMENT_18",
+        "ACHIEVEMENT_14"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Muspelheim e Niflheim",
+      "body": "Com as duas línguas aprendidas, abra os reinos extras. Muspelheim é desafio de arena; Niflheim é corrida contra a névoa. Os dois dão os materiais finais das armas.",
+      "achievements": [
+        "ACHIEVEMENT_34",
+        "ACHIEVEMENT_35",
+        "ACHIEVEMENT_27",
+        "ACHIEVEMENT_28",
+        "ACHIEVEMENT_21"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "As nove Valquírias",
+      "body": "Deixe para o final, com armas e armadura no máximo. Baixe para o fácil sem culpa, porque a dificuldade não muda conquista nenhuma. Aprenda os golpes nas oito primeiras antes de chamar a rainha.",
+      "achievements": [
+        "ACHIEVEMENT_36",
+        "ACHIEVEMENT_ALL"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT_1": {
+      "how": "Vença a luta contra o Estranho na porta de casa. É o primeiro capítulo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_16": {
+      "how": "Abra o baú que o Atreus aponta em \"Path to the Mountain\". Dentro vem sua primeira joia de Ataque Rúnico.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_2": {
+      "how": "Passe pelo Bosque da Bruxa, ainda no capítulo \"Path to the Mountain\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_3": {
+      "how": "Termine a parte de Alfheim, no capítulo \"The Light of Alfheim\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_4": {
+      "how": "Vença o dragão Hraezlyr no capítulo \"Inside the Mountain\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_5": {
+      "how": "Vença Magni e Modi juntos, no capítulo \"The Magic Chisel\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_6": {
+      "how": "Volte para casa buscar as Lâminas do Caos no capítulo \"The Sickness\" e passe pela primeira onda de inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_7": {
+      "how": "Leve a cura até o Atreus e feche o capítulo \"The Sickness\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_8": {
+      "how": "Alcance e resgate o Atreus no capítulo \"Return to the Summit\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_9": {
+      "how": "Saia de Helheim no barco, em \"Escape from Helheim\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_10": {
+      "how": "Vença a última luta contra o Baldur, em \"Jötunheim in Reach\".",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_11": {
+      "how": "Espalhe as cinzas no fim da história. Depois, passe em casa: tem uma cena extra guardada lá.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_15": {
+      "how": "Melhore qualquer armadura no Brok ou no Sindri. As primeiras saem por volta de 1.000 de Hacksilver.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_19": {
+      "how": "Fabrique uma roupa para o Atreus. A mais barata custa 10.000 de Hacksilver.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_20": {
+      "how": "Encaixe um encantamento em uma armadura que tenha espaço livre. Eles caem de chefes e também são vendidos nas lojas depois de um trecho da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_26": {
+      "how": "Leve um Ataque Rúnico ao nível 3, o máximo. São duas melhorias pagas com XP. O Hel's Touch é uma boa escolha: 5.000 de XP no total.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_29": {
+      "how": "Fabrique as 3 peças da armadura do Viajante. Precisa de 8 fragmentos e 30 troféus que caem dos Viajantes, aqueles cavaleiros de armadura pesada. Uns 4 ou 5 deles bastam.",
+      "steps": [
+        "Mate um Viajante e pegue o fragmento",
+        "Entregue o fragmento a um dos anões para liberar a receita",
+        "Repita com outros Viajantes até ter o material das 3 peças"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_30": {
+      "how": "Fabrique as 3 peças da armadura do Ancestral, com 3 corações e 16 destroços dos Ancestrais. Uns 3 ou 4 resolvem. Há Ancestrais em River Pass, Veithurgard e Ruins of the Ancient.",
+      "steps": [
+        "Derrote um Ancestral e guarde o coração",
+        "Entregue o coração a um dos anões para liberar a receita",
+        "Mate mais dois ou três para juntar o resto"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_12": {
+      "how": "Visite todas as ilhas e praias do Lago dos Nove até a névoa do mapa sumir. Se não cair na hora, faça uma viagem rápida. Vale repassar pela Lookout Tower depois que a água baixar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_13": {
+      "how": "Explore Veithurgard inteira: artefatos, corvos, baús, marcos e portal. O favor e o dragão de lá não entram na conta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_22": {
+      "how": "Solte os 3 dragões acorrentados: Fafnir, Reginn e Otr. Quebre os 3 santuários em volta de cada um.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_23": {
+      "how": "Complete os 5 favores do Brok e do Sindri. No fim da lista você também libera duas armaduras de nível 6.",
+      "steps": [
+        "Second Hand Soul",
+        "Deus Ex Malachite",
+        "Fafnir's Hoard",
+        "Family Business",
+        "Hail to the King"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_31": {
+      "how": "Ajude os espíritos perdidos em 5 favores. O Time Heals All é o mais escondido: começa em um pergaminho no fim da Northri Stronghold.",
+      "steps": [
+        "Dead Freight",
+        "Hammer Fall",
+        "The Anatomy of Hope",
+        "Unfinished Business",
+        "Time Heals All"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_32": {
+      "how": "Ache os 12 mapas do tesouro e cave no lugar que cada um mostra. Compare o desenho com o cenário antes de sair procurando.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_33": {
+      "how": "Leia os 11 santuários Jötnar com o Atreus.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_24": {
+      "how": "Junte os 45 artefatos. Cada região mostra no mapa quantos faltam.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_25": {
+      "how": "Mate os 51 corvos de Odin. Quando houver um por perto, dá para ouvir um som metálico, então pare e olhe para cima.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_17": {
+      "how": "Colete 9 Maçãs de Iðunn, que vêm dos baús Nornir, os de três runas. Para vida e fúria no máximo bastam 18 dos 21 baús.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_18": {
+      "how": "Colete 9 chifres de hidromel, que saem dos mesmos baús Nornir das maçãs.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_14": {
+      "how": "Abra os baús roxos de cifra e junte 4 de cada língua, 8 no total. Se deixar um para trás na barriga da serpente, tem cifra sobrando em outros lugares.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_34": {
+      "how": "Vença as 6 provas de Muspelheim. A última pede 50 inimigos em 8 minutos.",
+      "steps": [
+        "Faça as provas 1 a 5 no Normal e depois no Difícil",
+        "Faça três delas no Impossível para ganhar as 3 chaves; as provas 2, 3 e 5 são as mais tranquilas",
+        "Evite a prova 1 no Impossível",
+        "Use as chaves para abrir a prova 6"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_35": {
+      "how": "Abra tudo na câmara central da oficina de Ivaldi: 5 baús e 3 fendas, por 68.500 Mist Echoes no total. Também precisa de 3 Anchors of Fog, que saem de baús dourados do labirinto.",
+      "steps": [
+        "Entre no labirinto, abra baús e pegue tudo que cair",
+        "Volte antes da névoa matar, porque morrer apaga o ganho da corrida",
+        "Venda ao Sindri os recursos que achar em Niflheim",
+        "Gaste os ecos na câmara e repita; o autor do guia fazia de 15 a 20 mil por corrida"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_27": {
+      "how": "Leve o Machado Leviatã ao nível 6. As Frozen Flames vêm de chefes. O último nível pede uma Chilling Mist of Niflheim, do baú de 5.000 ecos em Niflheim, e só sai depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_28": {
+      "how": "Leve as Lâminas do Caos ao nível 5. As Chaos Flames vêm de chefes. O último nível pede o Raging Inferno, que a Valquíria de Muspelheim solta, também só depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_21": {
+      "how": "Mate 1.000 inimigos. Se faltar no fim, as provas de Muspelheim rendem rápido.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_36": {
+      "how": "Vença as oito Valquírias e depois a rainha, Sigrun. São 4 em Midgard e uma em cada: Alfheim, Helheim, Muspelheim e Niflheim.",
+      "steps": [
+        "Coloque os elmos nos tronos do Conselho das Valquírias, no norte do lago, para a rainha aparecer",
+        "Use a armadura real dos anões do Sindri e junte bastante Recarga",
+        "Mande o Atreus atirar flechas elétricas sem parar para atordoar",
+        "Desvie de todo golpe com aviso vermelho e só bata depois",
+        "Solte Hel's Touch para travar e emende os outros Ataques Rúnicos",
+        "Leve uma Berserker's Resurrection Stone para levantar se cair"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_ALL": {
+      "how": "Sai sozinha quando você tiver as outras 36.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/god-of-war-2018-trophy-guide-roadmap",
+      "title": "PowerPyx: God of War 2018 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/guide/god-of-war-2018/page/6/",
+      "title": "PowerPyx: God of War 2018 Collectibles Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/god-of-war/",
+      "title": "Nerd Burglars: God of War Trophy Guide"
+    }
+  ]
+}

@@ -14,7 +14,6 @@ import { openCatalogGame } from "@/lib/catalog-game";
 import { plural } from "@/lib/format";
 import { allow } from "@/lib/limits";
 import { gameHref, storeHref } from "@/lib/links";
-import { hasRoteiro } from "@/lib/roteiros";
 import { requireRepo } from "@/lib/session";
 import { getOffer, SteamError } from "@/lib/steam/api";
 
@@ -77,7 +76,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
   }
   const { game, achievements } = opened;
   const asked = (await searchParams).aba;
-  const guide = asked === "roteiro" || (asked !== "conquistas" && hasRoteiro(appId));
+  const guide = asked !== "conquistas";
   return (
     <>
       <Backdrop game={game} />
@@ -98,8 +97,8 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
         <>
           <nav className="segmented mb-7" aria-label="Seções do jogo">
             {[
-              { id: "conquistas", label: "Conquistas", on: !guide },
               { id: "roteiro", label: "Roteiro", on: guide },
+              { id: "conquistas", label: "Conquistas", on: !guide },
             ].map((t) => (
               <Link
                 key={t.id}

@@ -1,0 +1,1204 @@
+{
+  "appId": 1097840,
+  "name": "Gears 5",
+  "updatedAt": "2026-12-23",
+  "summary": "São 181 conquistas e poucas pessoas chegam perto do fim: a mais rara aparece em 0,4% das contas da Steam. A campanha e o DLC dá para fechar com calma, mas o resto pede Horda, Fuga e Versus por muito tempo, com 60 realistamentos e 100 mil abates. Encare como projeto longo e jogue com um grupo fixo.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Campanha, primeira passada",
+      "body": "Faça o Treinamento e jogue a história na dificuldade que você curte. As conquistas de capítulo caem sozinhas. Aproveite para usar cada habilidade do Jack do jeito que a conquista pede, com calma e em grupo grande de inimigos.",
+      "achievements": [
+        "CompleteBootCamp",
+        "Act1Chapter1StoryPoint",
+        "Act1Chapter2StoryPoint",
+        "Act1Chapter3StoryPoint",
+        "Act1Chapter4StoryPoint",
+        "Act2Chapter1StoryPoint",
+        "Act2Chapter2StoryPoint",
+        "Act2Chapter3StoryPoint",
+        "Act2Chapter4StoryPoint",
+        "Act2Chapter5StoryPoint",
+        "Act3Chapter1StoryPoint",
+        "Act3Chapter2StoryPoint",
+        "Act3Chapter3StoryPoint",
+        "Act3Chapter4StoryPoint",
+        "Act4Chapter1StoryPoint",
+        "Act4Chapter2StoryPoint",
+        "CompleteAllActsOfCampaignAnyDifficulty",
+        "JackbotFlash",
+        "JackbotShock",
+        "JackbotStim",
+        "JackbotBarrier",
+        "JackbotCloak",
+        "SireBreak",
+        "ExecuteRejects",
+        "CompleteChapterCustomSkin",
+        "KillEnemiesCustomWeapon"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Limpeza dos Atos 2 e 3",
+      "body": "Os mapas abertos dos Atos 2 e 3 guardam as armas Relíquia e a maioria dos componentes do Jack. Passe por todas as secundárias antes de seguir a história. Use um guia de mapa ao lado, porque são 90 colecionáveis nos quatro atos.",
+      "achievements": [
+        "Skiff",
+        "Relic1",
+        "Relic2",
+        "CampaignAllCollectibles",
+        "JackbotAllUbers",
+        "JackbotProgression",
+        "JackbotGrapple",
+        "JackbotHijack"
+      ],
+      "warnings": [
+        "O Enforcer Relíquia só existe no Ato 2, Capítulo 2, antes de abrir o primeiro portão de Nova Esperança."
+      ]
+    },
+    {
+      "title": "Campanha difícil e DLC Detona-Colmeias",
+      "body": "Com o Jack forte, volte para as dificuldades altas, de preferência em trio. Depois jogue o DLC Detona-Colmeias. Faça Insano com um time que você conhece.",
+      "achievements": [
+        "CompleteAllActsOfCampaignInsane",
+        "InconceivableCompleteAllChapters",
+        "IronmanCompleteAllChapters",
+        "CompleteActOfCampaignAsJackbot",
+        "CompleteActOfCampaign3PCoop",
+        "CompleteActBatistaAsMarcus",
+        "DLC_Campaign_1",
+        "DLC_Campaign_2",
+        "DLC_Campaign_3",
+        "DLC_Campaign_4",
+        "DLC_Campaign_5",
+        "DLC_Campaign_6",
+        "CompleteAllActsDLCAnyDifficulty",
+        "CompleteAllActsDLCInsaneDifficulty",
+        "DLCAct3PlayerCoop",
+        "DLCCollectibles",
+        "HivebusterAbilities1",
+        "HivebusterAbilities2",
+        "LahniAbility",
+        "MacAbility",
+        "KeeganAbility"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Horda e Horda Frenética",
+      "body": "Boa parte da Horda pode sair no Fácil, segundo o Twinfinite, então comece por aí. A Horda Frenética rende as conquistas de mapa e de grupo. Combine classes diferentes e já vá subindo cada uma.",
+      "achievements": [
+        "HordePerksKill",
+        "HordeComplete50Waves",
+        "HordePowertap",
+        "HordeUltimates",
+        "JackbotForge",
+        "HordeCharacterMaxLevel",
+        "HordeCharacterMaxLevelX8",
+        "HordeConsecutiveWavesCharacters",
+        "Hordebusters",
+        "SilverbackKills",
+        "HordeFrenzy3",
+        "HordeFrenzy1",
+        "HordeFrenzy2",
+        "HordePaduk",
+        "HordeMapTiles1",
+        "HordeMapTiles2",
+        "OP8_CompleteFrenzyOnAtrium",
+        "OP8_CompleteFrenzyOnCommand",
+        "OP8_CompleteFrenzyOnTurbine",
+        "OP5_EliminationsHollowstorm",
+        "OP5_ScorcherKills1",
+        "ColePvEKills",
+        "ClaytonCarminePvEKills",
+        "PadukPvEKills",
+        "NewEscapeCharacterMaxLevel",
+        "OP5_LevelSubclasses",
+        "OP5_MaxLevelSubclasses",
+        "PvECharacter10AtMaxLevel",
+        "SkillCardUpgrade"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fuga",
+      "body": "Jogue primeiro as colmeias normais com amigos para aprender o ritmo do veneno. Depois vá para as operações no Experiente e só no fim para o Mestre. Três pessoas entrosadas fazem muita diferença.",
+      "achievements": [
+        "MapBuilderCompleteEscapeFeatured",
+        "CreateAndPublishMap",
+        "EscapeShower",
+        "EscapeVenom",
+        "SlowDownVenom",
+        "EscapeUlts",
+        "EscapeMedbay",
+        "EscapeFabricator",
+        "DefeatMatriarchEscape",
+        "Escape3",
+        "EscapeCharacterMaxLevel",
+        "EscapeCharacterMaxLevelX6",
+        "NewEscapeCharacterSolo",
+        "NewEscapeCharacterTeam",
+        "EscapeHiveDomPaduk",
+        "Escape2",
+        "EscapeNoFiring",
+        "EscapeAllHives1",
+        "EscapeAllHives2",
+        "EscapeAllHives3",
+        "EscapeYear1Hives",
+        "OP5_EscapeBeatFeaturedGoldTime1",
+        "MasterPvEMaps1",
+        "MasterPvEMaps2",
+        "MasterPvEMaps3"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Versus",
+      "body": "Aqui você depende de achar partida, então entre em horário cheio. Vá limpando os modos menores e os mapas pedidos primeiro. As ranqueadas ficam para quando sua mira estiver em dia.",
+      "achievements": [
+        "ArcadePlay",
+        "ArcadeWin5",
+        "ArcadeSwapKill",
+        "CompleteMatchNewModes",
+        "ArcadeBlitz1",
+        "ArcadeBlitz2",
+        "ArcadeBlitz3",
+        "FFA3",
+        "FFA4",
+        "FFA2",
+        "FFA1",
+        "Gridiron1",
+        "Gridiron2",
+        "GridironDenial",
+        "GridironPlantGrenade",
+        "Op4CharacterGridironWin",
+        "2v2Gnasher1",
+        "2v2Gnasher2",
+        "FinishPlacement",
+        "RankSilver",
+        "VersusCollectEveryWeek",
+        "OP5_EliminationsGP",
+        "OP5_RingBreakGP",
+        "Allfathers",
+        "NewMaps",
+        "Operation4VersusMaps",
+        "OP5_CompleteVersusMatchOnOp5Maps",
+        "OP5_WinRankedOnOp5Maps",
+        "OP8_WinOnTomb",
+        "OP8_WinOnEphyra",
+        "OP8_WinOnRitual",
+        "OP8_WinKOTH",
+        "OP8_WinExecution",
+        "OP8_WinEvents",
+        "OP8_WinWithBernie",
+        "OP8_WinWithVrol",
+        "GearsAlliesLevel1",
+        "GearsAlliesLevel5",
+        "GearsAlliesFullSquad"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Progressão longa",
+      "body": "Estas conquistas medem tempo de jogo. Não vale caçar uma por uma: escolha o modo que você mais gosta e deixe os números subirem. As duas 5.0 Total fecham tudo.",
+      "achievements": [
+        "TourObjectives",
+        "Tour1",
+        "Tour2",
+        "Tour3",
+        "Tour4",
+        "Tour5",
+        "OP8_ReachLegend",
+        "ReUp1",
+        "Reup2",
+        "Reup3",
+        "Reup4",
+        "Reup5",
+        "Reup6",
+        "OP8_Reup1",
+        "OP8_Reup2",
+        "PvEDamage1",
+        "PvEDamage2",
+        "OP8_PvEDamage",
+        "PvEEliminations1",
+        "PvEEliminations2",
+        "VersusDamage1",
+        "VersusDamage2",
+        "VersusKills1",
+        "VersusKills2",
+        "VersusAssists1",
+        "VersusAssists2",
+        "Totems",
+        "OP5_CollectHeroicSkins1",
+        "OP_CollectEpicSkins",
+        "OP5_CollectCharacterSkins",
+        "OP5_CollectWeaponSkins",
+        "Seriously5",
+        "OP8_Seriously"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "CompleteBootCamp": {
+      "how": "Escolha o Treinamento no menu e vá até o fim. É curto e ensina o básico.",
+      "missable": false,
+      "online": false
+    },
+    "Act1Chapter1StoryPoint": {
+      "how": "Avance no Ato 1, Capítulo 1, até lançar o foguete.",
+      "missable": false,
+      "online": false
+    },
+    "Act1Chapter2StoryPoint": {
+      "how": "No Ato 1, Capítulo 2, faça a melhoria do Jack, o robô que acompanha o Del.",
+      "missable": false,
+      "online": false
+    },
+    "Act1Chapter3StoryPoint": {
+      "how": "No Ato 1, Capítulo 3, leve ajuda ao Carmine na praça.",
+      "missable": false,
+      "online": false
+    },
+    "Act1Chapter4StoryPoint": {
+      "how": "No Ato 1, Capítulo 4, acerte a cabeça do Swarmak na luta do teatro.",
+      "missable": false,
+      "online": false
+    },
+    "Act2Chapter1StoryPoint": {
+      "how": "No Ato 2, Capítulo 1, defenda a Vila Riftworm.",
+      "missable": false,
+      "online": false
+    },
+    "Act2Chapter2StoryPoint": {
+      "how": "No Ato 2, Capítulo 2, encontre a entrada de Nova Esperança. Antes de abrir o primeiro portão, pegue o Enforcer Relíquia (veja a etapa seguinte).",
+      "missable": false,
+      "online": false
+    },
+    "Act2Chapter3StoryPoint": {
+      "how": "No Ato 2, Capítulo 3, abra os portões antigos da CGO no Vale de Kadar.",
+      "missable": false,
+      "online": false
+    },
+    "Act2Chapter4StoryPoint": {
+      "how": "No Ato 2, Capítulo 4, use as torres de comunicação até localizar o complexo secreto.",
+      "missable": false,
+      "online": false
+    },
+    "Act2Chapter5StoryPoint": {
+      "how": "No Ato 2, Capítulo 5, vença a Matriarca.",
+      "missable": false,
+      "online": false
+    },
+    "Act3Chapter1StoryPoint": {
+      "how": "No Ato 3, Capítulo 1, deixe os satélites da URI protegidos.",
+      "missable": false,
+      "online": false
+    },
+    "Act3Chapter2StoryPoint": {
+      "how": "No Ato 3, Capítulo 2, segure o ataque ao foguete da URI.",
+      "missable": false,
+      "online": false
+    },
+    "Act3Chapter3StoryPoint": {
+      "how": "No Ato 3, Capítulo 3, termine de montar o foguete do Martelo da Aurora.",
+      "missable": false,
+      "online": false
+    },
+    "Act3Chapter4StoryPoint": {
+      "how": "No Ato 3, Capítulo 4, saia vivo da luta contra o Kraken.",
+      "missable": false,
+      "online": false
+    },
+    "Act4Chapter1StoryPoint": {
+      "how": "No Ato 4, Capítulo 1, posicione todos os sinalizadores nas ruínas da Velha Ephyra.",
+      "missable": false,
+      "online": false
+    },
+    "Act4Chapter2StoryPoint": {
+      "how": "No Ato 4, Capítulo 2, retorne à muralha de Nova Ephyra.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllActsOfCampaignAnyDifficulty": {
+      "how": "Termine os quatro atos. A dificuldade não importa aqui.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotFlash": {
+      "how": "Na campanha, solte o Flash do Jack quando houver pelo menos 3 inimigos juntos, para atordoar todos de uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotShock": {
+      "how": "Coloque a Armadilha de Choque do Jack no caminho de um grupo e pegue 6 inimigos na mesma armadilha. Escolha uma onda de inimigos fracos que correm juntos.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotStim": {
+      "how": "O Stim chega no Ato 1, Capítulo 4. Compre a melhoria que permite reanimar com ele e use em um aliado caído na campanha.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotBarrier": {
+      "how": "Ative a Barreira do Jack e deixe os inimigos atirarem nela. A bala que volta precisa dar o abate.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotCloak": {
+      "how": "Fique invisível com a Camuflagem do Jack e execute 3 inimigos antes de ela acabar. Escolha inimigos próximos uns dos outros.",
+      "missable": false,
+      "online": false
+    },
+    "SireBreak": {
+      "how": "Quando um Sire agarrar um aliado, mate o Sire antes que solte. Vale em qualquer modo.",
+      "missable": false,
+      "online": null
+    },
+    "ExecuteRejects": {
+      "how": "Finalize 100 Corrompidos com execução. Conta em qualquer modo, então vá somando enquanto joga.",
+      "missable": false,
+      "online": null
+    },
+    "CompleteChapterCustomSkin": {
+      "how": "Troque a aparência do personagem por uma personalizada e termine um capítulo da campanha.",
+      "missable": false,
+      "online": false
+    },
+    "KillEnemiesCustomWeapon": {
+      "how": "Equipe uma capa personalizada em uma arma e mate 10 inimigos com ela.",
+      "missable": false,
+      "online": null
+    },
+    "Skiff": {
+      "how": "Vasculhe todos os Condors caídos dos Atos 2 e 3 e pegue os suprimentos de cada um. Ande de esquife pelo mapa inteiro antes de avançar de capítulo.",
+      "missable": false,
+      "online": false
+    },
+    "Relic1": {
+      "how": "Ande com 3 armas Relíquia ao mesmo tempo. Elas ficam nos mapas abertos dos Atos 2 e 3.",
+      "missable": false,
+      "online": false
+    },
+    "Relic2": {
+      "how": "Mate um inimigo com cada uma das 17 armas Relíquia. Pegou, usou: garanta o abate logo.",
+      "steps": [
+        "Enforcer: Ato 2, Capítulo 2, à esquerda em Nova Esperança, antes do primeiro portão",
+        "Longshot: no celeiro vermelho, no norte do mapa do Ato 2",
+        "Boomshot: ao lado da subestação da torre norte, no Ato 2",
+        "Talon: ao sul do aeroporto, perto do Hangar 1, no Ato 3",
+        "Overkill: em uma pedra grande ao norte da Bridge Control Station, no Ato 3",
+        "As outras 12 também estão nos mapas dos Atos 2 e 3; siga um guia com imagens"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "CampaignAllCollectibles": {
+      "how": "Junte os 90 colecionáveis: 26 no Ato 1, 36 no Ato 2, 24 no Ato 3 e 4 no Ato 4.",
+      "missable": null,
+      "online": false
+    },
+    "JackbotAllUbers": {
+      "how": "Consiga todas as melhorias Supremas do Jack. Muitas vêm de missões secundárias e de Condors caídos dos Atos 2 e 3, então faça todas.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotProgression": {
+      "how": "Complete todas as habilidades e passivas do Jack. São necessários 273 componentes, e existem 289 na campanha, então dá para deixar poucos para trás.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotGrapple": {
+      "how": "Mande o Jack buscar cada arma pesada da campanha. Sempre que aparecer uma no chão, peça para ele pegar em vez de ir até ela.",
+      "missable": false,
+      "online": false
+    },
+    "JackbotHijack": {
+      "how": "Use a habilidade de sequestro do Jack para controlar um Pouncer, um Warden, um Stump e um Caçador de Elite. Faça um abate com cada um.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllActsOfCampaignInsane": {
+      "how": "Termine todos os atos no Insano. Jogue com amigos e deixe alguém cuidando de reanimar.",
+      "missable": false,
+      "online": null
+    },
+    "InconceivableCompleteAllChapters": {
+      "how": "Conclua todos os capítulos da campanha no Inimaginável. Também entra no 5.0 Total, Capítulo 2.",
+      "missable": false,
+      "online": null
+    },
+    "IronmanCompleteAllChapters": {
+      "how": "Conclua todos os capítulos no Modo Herói, no Experiente ou acima. Poucos jogadores da Steam têm esta, então deixe para quando já souber a campanha de cor.",
+      "missable": false,
+      "online": null
+    },
+    "CompleteActOfCampaignAsJackbot": {
+      "how": "Jogue um ato inteiro controlando o Jack. A dificuldade é livre.",
+      "missable": false,
+      "online": null
+    },
+    "CompleteActOfCampaign3PCoop": {
+      "how": "Termine um ato com três pessoas no cooperativo. Pode ser o mesmo ato em que alguém joga de Jack.",
+      "missable": false,
+      "online": null
+    },
+    "CompleteActBatistaAsMarcus": {
+      "how": "Ative a skin do Batista para o Marcus e termine todos os capítulos de um ato com ela ligada.",
+      "missable": false,
+      "online": false
+    },
+    "DLC_Campaign_1": {
+      "how": "No DLC Detona-Colmeias, avance até entrar no Santuário com o Esquadrão Scorpio.",
+      "missable": false,
+      "online": false
+    },
+    "DLC_Campaign_2": {
+      "how": "Continue o DLC e saia do Santuário tomado pelo Swarm.",
+      "missable": false,
+      "online": false
+    },
+    "DLC_Campaign_3": {
+      "how": "Siga a história do DLC até chegar em Weilehi.",
+      "missable": false,
+      "online": false
+    },
+    "DLC_Campaign_4": {
+      "how": "Resgate a Hana do Snatcher na história do DLC.",
+      "missable": false,
+      "online": false
+    },
+    "DLC_Campaign_5": {
+      "how": "Em Pahanu, no DLC, abra a Caminhada Espiritual.",
+      "missable": false,
+      "online": false
+    },
+    "DLC_Campaign_6": {
+      "how": "Vença o Wakaatu, chefe do DLC.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllActsDLCAnyDifficulty": {
+      "how": "Termine todos os capítulos do DLC Detona-Colmeias em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteAllActsDLCInsaneDifficulty": {
+      "how": "Termine todos os capítulos do DLC no Insano. Se tiver um trio pronto, junte com a conquista de cooperativo.",
+      "missable": false,
+      "online": null
+    },
+    "DLCAct3PlayerCoop": {
+      "how": "Conclua o DLC com três jogadores no esquadrão. Em dupla não vale.",
+      "missable": false,
+      "online": null
+    },
+    "DLCCollectibles": {
+      "how": "Pegue todos os colecionáveis do DLC. Olhe cada canto antes de passar de área.",
+      "missable": null,
+      "online": false
+    },
+    "HivebusterAbilities1": {
+      "how": "No DLC, use a habilidade do Keegan, a da Lahni e a do Mac pelo menos uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "HivebusterAbilities2": {
+      "how": "Ache todas as melhorias de habilidade dos personagens escondidas pelo DLC.",
+      "missable": null,
+      "online": false
+    },
+    "LahniAbility": {
+      "how": "Jogue o DLC com a Lahni e mate 50 inimigos com a Eletrolâmina.",
+      "missable": false,
+      "online": false
+    },
+    "MacAbility": {
+      "how": "Jogue o DLC com o Mac e consiga 50 abates através da Barreira dele. Atire de trás do escudo.",
+      "missable": false,
+      "online": false
+    },
+    "KeeganAbility": {
+      "how": "Jogue o DLC com o Keegan e use a habilidade Abastecer 25 vezes. Ative sempre que carregar, mesmo sem precisar.",
+      "missable": false,
+      "online": false
+    },
+    "HordePerksKill": {
+      "how": "Compre vantagens no Forjador durante a partida e mate alguém com 3 delas ativas.",
+      "missable": false,
+      "online": null
+    },
+    "HordeComplete50Waves": {
+      "how": "Vença as 50 ondas seguidas na mesma partida. Qualquer dificuldade vale, então vá na mais baixa e reserve um bom tempo.",
+      "missable": false,
+      "online": null
+    },
+    "HordePowertap": {
+      "how": "Combine com o time de dividir o mapa: os 4 Acessos a Energia precisam ser coletados dentro da mesma onda.",
+      "missable": false,
+      "online": null
+    },
+    "HordeUltimates": {
+      "how": "Junte 5 jogadores, guardem as habilidades Supremas e ativem todas juntas na hora de matar um chefe. Combine a contagem por voz.",
+      "missable": false,
+      "online": true
+    },
+    "JackbotForge": {
+      "how": "Jogue de Jack e jogue uma arma de cada tipo na Forja para virar Energia. Anote quais você já fez.",
+      "missable": false,
+      "online": null
+    },
+    "HordeCharacterMaxLevel": {
+      "how": "Leve uma destas classes ao nível 15: Infiltrado, Demolições, Mecânico, Veterano, Atirador ou Jack.",
+      "missable": false,
+      "online": null
+    },
+    "HordeCharacterMaxLevelX8": {
+      "how": "Leve as seis classes ao nível 15: Infiltrado, Demolições, Mecânico, Veterano, Atirador e Jack.",
+      "missable": false,
+      "online": null
+    },
+    "HordeConsecutiveWavesCharacters": {
+      "how": "Passe por 50 ondas seguidas com Lizzie Carmine, Clayton Carmine, Baird ou Cole. Dá para juntar com a conquista das 50 ondas.",
+      "missable": false,
+      "online": null
+    },
+    "Hordebusters": {
+      "how": "Some 50 ondas de Horda com Mac, Keegan e Lahni no mesmo esquadrão.",
+      "missable": false,
+      "online": null
+    },
+    "SilverbackKills": {
+      "how": "Entre no Silverback na Horda e mate 200 inimigos com ele.",
+      "missable": false,
+      "online": null
+    },
+    "HordeFrenzy3": {
+      "how": "Vença uma partida de Horda Frenética. A dificuldade é livre.",
+      "missable": false,
+      "online": null
+    },
+    "HordeFrenzy1": {
+      "how": "Some 60 ondas de Horda Frenética no Insano ou acima.",
+      "missable": false,
+      "online": null
+    },
+    "HordeFrenzy2": {
+      "how": "Vença uma partida de Horda Frenética no Mestre. Chame um time com papéis bem definidos.",
+      "missable": false,
+      "online": null
+    },
+    "HordePaduk": {
+      "how": "Faça 12 ondas seguidas de Horda Frenética com Baird e Paduk no esquadrão. Você pode ser um deles e um amigo o outro.",
+      "missable": false,
+      "online": null
+    },
+    "HordeMapTiles1": {
+      "how": "Termine a Horda em um mapa que chegou na Operação 4.",
+      "missable": false,
+      "online": null
+    },
+    "HordeMapTiles2": {
+      "how": "Domine todos os mapas de Horda da Operação 4. É repetição em dificuldade alta, bom para fazer com grupo fixo.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_CompleteFrenzyOnAtrium": {
+      "how": "Jogue a Horda Frenética no mapa Átrio até o fim.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_CompleteFrenzyOnCommand": {
+      "how": "Jogue a Horda Frenética no mapa Comando até o fim.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_CompleteFrenzyOnTurbine": {
+      "how": "Jogue a Horda Frenética no mapa Turbina até o fim.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_EliminationsHollowstorm": {
+      "how": "Consiga 100 eliminações no mapa Nexus.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_ScorcherKills1": {
+      "how": "Pegue o Scorcher, o lança-chamas, e elimine um inimigo com ele.",
+      "missable": false,
+      "online": null
+    },
+    "ColePvEKills": {
+      "how": "Na Horda ou na Fuga, jogue de Porradeiro e mate 100 inimigos com a habilidade incendiária e os cartões de complemento dela.",
+      "missable": false,
+      "online": null
+    },
+    "ClaytonCarminePvEKills": {
+      "how": "Na Horda ou na Fuga, jogue de Artilheiro e mate 100 inimigos com a habilidade Reflexão.",
+      "missable": false,
+      "online": null
+    },
+    "PadukPvEKills": {
+      "how": "Na Horda ou na Fuga, jogue de Nômade, espalhe Medo e mate 100 inimigos afetados.",
+      "missable": false,
+      "online": null
+    },
+    "NewEscapeCharacterMaxLevel": {
+      "how": "Leve uma destas classes ao nível 15: Médico de Combate, Piloto, Artilheiro, Especialista em Robótica ou Porradeiro.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_LevelSubclasses": {
+      "how": "Suba um Batedor, um Tanque e um Suporte até o nível 5. É o começo natural de quem varia de classe.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_MaxLevelSubclasses": {
+      "how": "Leve Âncora, Atirador, Piloto, Veterano e Porradeiro ao nível máximo.",
+      "missable": false,
+      "online": null
+    },
+    "PvECharacter10AtMaxLevel": {
+      "how": "Chegue ao nível 15 com 10 personagens. Troque de classe assim que uma chegar lá.",
+      "missable": false,
+      "online": null
+    },
+    "SkillCardUpgrade": {
+      "how": "Tenha 30 cartas de habilidade no nível 3 ou acima. Variar de classe ajuda a juntar.",
+      "missable": false,
+      "online": null
+    },
+    "MapBuilderCompleteEscapeFeatured": {
+      "how": "Abra as colmeias em destaque feitas pela comunidade e fuja de uma delas.",
+      "missable": false,
+      "online": null
+    },
+    "CreateAndPublishMap": {
+      "how": "Crie uma colmeia simples no construtor de mapas, termine e publique. Não precisa ser elaborada.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeShower": {
+      "how": "Junte os 3 jogadores no mesmo box do chuveiro de um refúgio e passem juntos.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeVenom": {
+      "how": "Consiga 5 abates enquanto estiver dentro do veneno. Fique para trás de propósito com bastante vida e volte rápido.",
+      "missable": false,
+      "online": null
+    },
+    "SlowDownVenom": {
+      "how": "Ache a Sala do Depurador durante a Fuga e ative para atrasar o veneno.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeUlts": {
+      "how": "Os três jogadores ativam a Suprema juntos e o time causa 9.000 de dano enquanto elas durarem. Faça em uma sala cheia ou contra um chefe.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeMedbay": {
+      "how": "Caia durante uma Fuga e volte pela Enfermaria. Depende de haver uma na colmeia.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeFabricator": {
+      "how": "Pegue uma arma no Forjador durante uma Fuga.",
+      "missable": false,
+      "online": null
+    },
+    "DefeatMatriarchEscape": {
+      "how": "Pegue o Dropshot Relíquia em uma colmeia com a Matriarca e use nela até derrotar.",
+      "missable": false,
+      "online": null
+    },
+    "Escape3": {
+      "how": "Conclua fugas com o Mac, com a Lahni e com o Keegan, 5 com cada um.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeCharacterMaxLevel": {
+      "how": "Leve uma destas classes ao nível 15: Estrategista, Âncora ou Mestre das Lâminas.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeCharacterMaxLevelX6": {
+      "how": "Leve as três ao nível 15: Estrategista, Âncora e Mestre das Lâminas.",
+      "missable": false,
+      "online": null
+    },
+    "NewEscapeCharacterSolo": {
+      "how": "Fuja de uma colmeia jogando com Lizzie Carmine, Clayton Carmine, Baird ou Cole.",
+      "missable": false,
+      "online": null
+    },
+    "NewEscapeCharacterTeam": {
+      "how": "Fuja de uma colmeia com alguém do time usando Soldado da CGO, Lizzie, Clayton, Baird ou Cole.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeHiveDomPaduk": {
+      "how": "Escolha o Paduk e escape de uma colmeia.",
+      "missable": false,
+      "online": null
+    },
+    "Escape2": {
+      "how": "Conclua uma das colmeias de lançamento (A Colmeia, A Descida, O Crisol ou As Minas) em cada dificuldade. Suba um degrau por vez.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeNoFiring": {
+      "how": "Termine uma Fuga no Mestre sem disparar nenhuma vez. O GameRevolution sugere juntar com a conclusão no Mestre que você já vai precisar. Combine só corpo a corpo.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeAllHives1": {
+      "how": "Escape de todas as colmeias da Operação 2 no Experiente ou acima.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeAllHives2": {
+      "how": "Escape de todas as colmeias da Operação 3 no Experiente ou acima.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeAllHives3": {
+      "how": "Escape de todas as colmeias da Operação 4 no Experiente ou acima.",
+      "missable": false,
+      "online": null
+    },
+    "EscapeYear1Hives": {
+      "how": "Conclua todas as colmeias do primeiro ano do modo Fuga. As das Operações 2 a 4 já adiantam bastante.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_EscapeBeatFeaturedGoldTime1": {
+      "how": "Bata o tempo de ouro da Fuga em Destaque. Decorem o caminho antes de tentar para valer.",
+      "missable": false,
+      "online": true
+    },
+    "MasterPvEMaps1": {
+      "how": "Domine uma colmeia e um mapa de Horda da Operação 2.",
+      "missable": false,
+      "online": null
+    },
+    "MasterPvEMaps2": {
+      "how": "Domine uma colmeia e um mapa de Horda da Operação 3.",
+      "missable": false,
+      "online": null
+    },
+    "MasterPvEMaps3": {
+      "how": "Domine uma colmeia e um mapa de Horda da Operação 4.",
+      "missable": false,
+      "online": null
+    },
+    "ArcadePlay": {
+      "how": "Jogue uma partida de Arcade até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "ArcadeWin5": {
+      "how": "Some 5 vitórias no Arcade. Jogue com um grupo para facilitar.",
+      "missable": false,
+      "online": true
+    },
+    "ArcadeSwapKill": {
+      "how": "No Arcade, troque de personagem no meio da partida e abata alguém que já tinha matado você.",
+      "missable": false,
+      "online": true
+    },
+    "CompleteMatchNewModes": {
+      "how": "Jogue uma partida de Todos Contra Todos, uma de Blitz de Arcade e uma de Gridiron.",
+      "missable": false,
+      "online": true
+    },
+    "ArcadeBlitz1": {
+      "how": "Vença uma Blitz de Arcade apertada: o outro time precisa estar a 25 pontos ou menos da vitória.",
+      "missable": false,
+      "online": true
+    },
+    "ArcadeBlitz2": {
+      "how": "Vença a Blitz de Arcade e seja quem mais marcou pontos em um círculo. Fique em cima do objetivo a partida toda.",
+      "missable": false,
+      "online": true
+    },
+    "ArcadeBlitz3": {
+      "how": "Termine uma Blitz de Arcade com um personagem que entrou na Operação 2 ou na 3.",
+      "missable": false,
+      "online": true
+    },
+    "FFA3": {
+      "how": "Mate 10 adversários diferentes em uma partida de Todos Contra Todos. Não fique caçando sempre a mesma pessoa.",
+      "missable": false,
+      "online": true
+    },
+    "FFA4": {
+      "how": "Fique em primeiro em uma partida de Todos Contra Todos.",
+      "missable": false,
+      "online": true
+    },
+    "FFA2": {
+      "how": "Em uma única partida de Todos Contra Todos, consiga um abate com cada arma que aparece no mapa.",
+      "missable": false,
+      "online": true
+    },
+    "FFA1": {
+      "how": "Vire uma rodada de Todos Contra Todos em que você estava 10 abates atrás do líder.",
+      "missable": false,
+      "online": true
+    },
+    "Gridiron1": {
+      "how": "Leve a bandeira até a zona final no Gridiron.",
+      "missable": false,
+      "online": true
+    },
+    "Gridiron2": {
+      "how": "Vença no Gridiron sem o outro time pontuar.",
+      "missable": false,
+      "online": true
+    },
+    "GridironDenial": {
+      "how": "No Gridiron, derrube o inimigo que está com a bandeira já dentro da zona final dele.",
+      "missable": false,
+      "online": true
+    },
+    "GridironPlantGrenade": {
+      "how": "No Gridiron, grude uma granada na parede (toque no botão de corpo a corpo com ela na mão) e espere alguém passar.",
+      "missable": false,
+      "online": true
+    },
+    "Op4CharacterGridironWin": {
+      "how": "Vença no Gridiron usando um personagem que entrou na Operação 4.",
+      "missable": false,
+      "online": true
+    },
+    "2v2Gnasher1": {
+      "how": "No Gnashers 2x2, execute os dois adversários na mesma rodada.",
+      "missable": false,
+      "online": true
+    },
+    "2v2Gnasher2": {
+      "how": "Vença 10 partidas de Gnashers 2x2 no Competitivo.",
+      "missable": false,
+      "online": true
+    },
+    "FinishPlacement": {
+      "how": "Jogue 5 partidas em uma lista do Competitivo.",
+      "missable": false,
+      "online": true
+    },
+    "RankSilver": {
+      "how": "Desbloqueie uma recompensa de qualquer lista do Competitivo.",
+      "missable": false,
+      "online": true
+    },
+    "VersusCollectEveryWeek": {
+      "how": "Vença 25 ranqueadas na mesma temporada. Comece cedo, porque a conta é por temporada.",
+      "missable": false,
+      "online": true
+    },
+    "OP5_EliminationsGP": {
+      "how": "Some 2.000 pontos de eliminação em uma única partida do Competitivo.",
+      "missable": false,
+      "online": true
+    },
+    "OP5_RingBreakGP": {
+      "how": "Some 1.000 pontos quebrando círculos em uma única partida do Competitivo. Fique no objetivo.",
+      "missable": false,
+      "online": true
+    },
+    "Allfathers": {
+      "how": "Vença uma rodada de Versus em cada um dos 9 mapas personalizados da Arena dos Líderes Supremos.",
+      "missable": false,
+      "online": null
+    },
+    "NewMaps": {
+      "how": "Termine uma partida de Versus em sete mapas: Arena dos Líderes Supremos, Elevador, Meio, Caixas, Nethercutt, Fosso e Núcleo.",
+      "missable": false,
+      "online": null
+    },
+    "Operation4VersusMaps": {
+      "how": "Termine uma partida de Versus em Reator, em Banco de Sangue e em Finalização.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_CompleteVersusMatchOnOp5Maps": {
+      "how": "Termine uma partida de Versus em Regência, Rio, Nexus, Torre do Relógio e Trânsito.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_WinRankedOnOp5Maps": {
+      "how": "Vença uma ranqueada em cada um destes: Regência, Rio, Nexus, Torre do Relógio e Trânsito.",
+      "missable": false,
+      "online": true
+    },
+    "OP8_WinOnTomb": {
+      "how": "Vença uma partida de Versus no mapa Túmulo.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_WinOnEphyra": {
+      "how": "Vença uma partida de Versus no mapa Ephyra.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_WinOnRitual": {
+      "how": "Vença uma partida de Versus no mapa Ritual.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_WinKOTH": {
+      "how": "Vença em 10 mapas diferentes nos modos Controle ou Rei do Pedaço. Os dois modos somam.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_WinExecution": {
+      "how": "Vença 10 partidas do modo Execução.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_WinEvents": {
+      "how": "Vença 10 partidas nos eventos de Versus. Só dá para jogar quando houver evento ativo.",
+      "missable": false,
+      "online": true
+    },
+    "OP8_WinWithBernie": {
+      "how": "Vença 5 partidas usando a Bernie, do lado da CGO.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_WinWithVrol": {
+      "how": "Vença 5 partidas usando o Vrol.",
+      "missable": false,
+      "online": null
+    },
+    "GearsAlliesLevel1": {
+      "how": "Forme uma aliança nova no sistema Aliados Gears. Convide alguém com quem você joga sempre.",
+      "missable": false,
+      "online": true
+    },
+    "GearsAlliesLevel5": {
+      "how": "Suba uma aliança até o nível 5 jogando com a mesma pessoa.",
+      "missable": false,
+      "online": true
+    },
+    "GearsAlliesFullSquad": {
+      "how": "Termine um Versus em equipe só com aliados de nível 5. Precisa de um grupo fixo de verdade.",
+      "missable": false,
+      "online": true
+    },
+    "TourObjectives": {
+      "how": "Cumpra 3 objetivos de Expedição no mesmo dia. Olhe a lista antes de entrar na partida.",
+      "missable": false,
+      "online": null
+    },
+    "Tour1": {
+      "how": "Suba a Expedição até Cabo.",
+      "missable": false,
+      "online": null
+    },
+    "Tour2": {
+      "how": "Suba a Expedição até Sargento.",
+      "missable": false,
+      "online": null
+    },
+    "Tour3": {
+      "how": "Suba a Expedição até Tenente.",
+      "missable": false,
+      "online": null
+    },
+    "Tour4": {
+      "how": "Suba a Expedição até Capitão.",
+      "missable": false,
+      "online": null
+    },
+    "Tour5": {
+      "how": "Suba a Expedição até General. Também é exigida no 5.0 Total, Capítulo 1.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_ReachLegend": {
+      "how": "Alcance Lenda 25 dentro de uma mesma Operação.",
+      "missable": false,
+      "online": null
+    },
+    "ReUp1": {
+      "how": "Chegue ao nível máximo da conta e faça o primeiro realistamento.",
+      "missable": false,
+      "online": null
+    },
+    "Reup2": {
+      "how": "Faça 5 realistamentos.",
+      "missable": false,
+      "online": null
+    },
+    "Reup3": {
+      "how": "Faça 10 realistamentos.",
+      "missable": false,
+      "online": null
+    },
+    "Reup4": {
+      "how": "Faça 20 realistamentos. Também conta para o 5.0 Total, Capítulo 1.",
+      "missable": false,
+      "online": null
+    },
+    "Reup5": {
+      "how": "Faça 30 realistamentos.",
+      "missable": false,
+      "online": null
+    },
+    "Reup6": {
+      "how": "Faça 40 realistamentos.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_Reup1": {
+      "how": "Chegue ao realistamento 50, exigido também no 5.0 Total, Capítulo 2.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_Reup2": {
+      "how": "Chegue ao realistamento 60, o maior que a lista pede.",
+      "missable": false,
+      "online": null
+    },
+    "PvEDamage1": {
+      "how": "Acumule 60 milhões de dano somando Horda e Fuga.",
+      "missable": false,
+      "online": null
+    },
+    "PvEDamage2": {
+      "how": "Acumule 200 milhões de dano somando Horda e Fuga.",
+      "missable": false,
+      "online": null
+    },
+    "OP8_PvEDamage": {
+      "how": "Acumule 400 milhões de dano somando Horda e Fuga.",
+      "missable": false,
+      "online": null
+    },
+    "PvEEliminations1": {
+      "how": "Elimine 25 mil inimigos somando Horda e Fuga.",
+      "missable": false,
+      "online": null
+    },
+    "PvEEliminations2": {
+      "how": "Elimine 100 mil inimigos somando Horda e Fuga.",
+      "missable": false,
+      "online": null
+    },
+    "VersusDamage1": {
+      "how": "Acumule 30 milhões de dano no Versus.",
+      "missable": false,
+      "online": null
+    },
+    "VersusDamage2": {
+      "how": "Acumule 100 milhões de dano no Versus.",
+      "missable": false,
+      "online": null
+    },
+    "VersusKills1": {
+      "how": "Some 25 mil abates no Versus.",
+      "missable": false,
+      "online": null
+    },
+    "VersusKills2": {
+      "how": "Some 100 mil abates no Versus. É das mais demoradas da lista.",
+      "missable": false,
+      "online": null
+    },
+    "VersusAssists1": {
+      "how": "Some 12.500 assistências no Versus.",
+      "missable": false,
+      "online": null
+    },
+    "VersusAssists2": {
+      "how": "Some 50 mil assistências no Versus.",
+      "missable": false,
+      "online": null
+    },
+    "Totems": {
+      "how": "Tenha skins de 3 personagens que chegaram depois do lançamento.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_CollectHeroicSkins1": {
+      "how": "Consiga sua primeira skin da raridade Heroica.",
+      "missable": false,
+      "online": null
+    },
+    "OP_CollectEpicSkins": {
+      "how": "Junte 20 skins Épicas de personagem.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_CollectCharacterSkins": {
+      "how": "Tenha 50 skins de personagem na coleção.",
+      "missable": false,
+      "online": null
+    },
+    "OP5_CollectWeaponSkins": {
+      "how": "Tenha 360 skins de arma na coleção.",
+      "missable": false,
+      "online": null
+    },
+    "Seriously5": {
+      "how": "É a soma de várias metas. Vá riscando uma por vez.",
+      "steps": [
+        "Terminar a campanha no Insano",
+        "Dominar os mapas de lançamento da Horda e da Fuga",
+        "Dominar os personagens de lançamento",
+        "Fazer 20 realistamentos",
+        "Chegar a General em uma Expedição"
+      ],
+      "missable": false,
+      "online": null
+    },
+    "OP8_Seriously": {
+      "how": "A conquista mais rara do jogo, com 0,4% dos jogadores da Steam.",
+      "steps": [
+        "Fazer 50 realistamentos",
+        "Terminar a campanha no Inimaginável",
+        "Dominar todos os mapas de Horda e todas as colmeias",
+        "Levar todas as classes ao nível 20"
+      ],
+      "missable": false,
+      "online": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://twinfinite.net/guides/gears-5-how-to-get-seriously-5-0-achievement-guide/",
+      "title": "Twinfinite: How to Get Seriously 5.0 Achievement"
+    },
+    {
+      "url": "https://twinfinite.net/guides/6-things-to-do-after-beating-gears-5-post-game-end-game/",
+      "title": "Twinfinite: Things to Do After Beating Gears 5"
+    },
+    {
+      "url": "https://www.gamesradar.com/gears-5-relic-weapons-locations-crimson-omens",
+      "title": "GamesRadar: Gears 5 Relic Weapons locations"
+    },
+    {
+      "url": "https://gameranx.com/features/id/180385/article/gears-5-where-to-find-all-17-relic-weapons-locations-guide/",
+      "title": "Gameranx: Where To Find All 17 Relic Weapons"
+    },
+    {
+      "url": "https://stevivor.com/guides/gears-5-relic-weapons-guide-find-all-locations/",
+      "title": "Stevivor: Gears 5 Relic Weapons guide"
+    },
+    {
+      "url": "https://gearsofwar.fandom.com/wiki/File:Gears_5_Act_4_All_Collectibles_Components_Locations_Guide_-_Collectibles_Components_Walkthrough",
+      "title": "Gears of War Wiki: Components"
+    },
+    {
+      "url": "https://windowscentral.com/gears-5-guide-list-jack-upgrades-and-where-find-them",
+      "title": "Windows Central: List of Jack upgrades"
+    },
+    {
+      "url": "https://www.gamerevolution.com/guides/579257-gears-5-achievement-list",
+      "title": "GameRevolution: Gears 5 achievement list"
+    }
+  ]
+}

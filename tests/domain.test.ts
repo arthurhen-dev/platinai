@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { enrich, guessCategory } from "@/lib/classify";
 import { gameState, milestones, overview, percent, shelves, sortGames } from "@/lib/progress";
+import { autoRoteiro } from "@/lib/auto-roteiro";
+import { CATALOG, CATALOG_NAMES } from "@/lib/catalog";
 import { buildRoadmap, nextSteps } from "@/lib/roadmap";
 import { matches } from "@/lib/text";
 import type { Game } from "@/lib/types";
@@ -113,6 +115,43 @@ describe("roteiro", () => {
     ]);
     expect(map.next.map((a) => a.name)).toEqual(["perdivel", "comum", "rara", "final"]);
     expect(map.unchecked).toHaveLength(3);
+  });
+  it("todo jogo tem roteiro: nenhuma conquista fica de fora nem repete", () => {
+    const list = [
+      ...Array.from({ length: 30 }, (_, i) => ach(`c${i}`, { percent: 90 - i * 3, position: i })),
+      ach("x1", { description: "Collect all the relics", percent: 20 }),
+      ach("x2", { description: "Colete todas as moedas", percent: 15 }),
+      ach("x3", { description: "Encontre todos os diários", percent: 12 }),
+      ach("coop", { description: "Jogue online com um amigo", percent: 70 }),
+      ach("fim", { description: "Unlock all achievements", percent: 2 }),
+    ];
+    const { stages, status } = autoRoteiro(list);
+    expect(status).toBe("auto");
+    expect(stages.flatMap((s) => s.achievements).sort()).toEqual(list.map((a) => a.apiName).sort());
+    expect(stages.map((s) => s.title)).toEqual(["Primeiros passos", "Pegando o ritmo", "Reta avançada", "Colecionáveis", "Online e com amigos", "As mais raras", "Para fechar"]);
+    expect(stages[0].achievements[0]).toBe("c0");
+    expect(stages[0].body).toContain("dos jogadores têm estas");
+  });
+  it("roteiro aguenta jogo minúsculo, sem porcentagem e gigante", () => {
+    expect(autoRoteiro([]).stages).toEqual([]);
+    const one = autoRoteiro([ach("só")]);
+    expect(one.stages).toHaveLength(1);
+    expect(one.stages[0].body).toBe("A Steam ainda não diz quantos jogadores têm estas.");
+    const big = autoRoteiro(Array.from({ length: 5000 }, (_, i) => ach(`a${i}`, { percent: i % 100, position: i })));
+    expect(big.stages).toHaveLength(6);
+    expect(new Set(big.stages.flatMap((s) => s.achievements)).size).toBe(5000);
+  });
+  it("as fases não mudam quando a pessoa avança", () => {
+    const list = (done: number) => Array.from({ length: 24 }, (_, i) => ach(`a${i}`, { percent: 80 - i, unlocked: i < done }));
+    expect(autoRoteiro(list(0)).stages).toEqual(autoRoteiro(list(15)).stages);
+  });
+  it("perdível marcada vira aviso na etapa dela", () => {
+    expect(autoRoteiro([ach("a", { percent: 50, missable: true })]).stages[0].warnings[0]).toContain("Dá para perder: a.");
+  });
+  it("catálogo: sem repetição dentro da categoria e com os jogos pedidos", () => {
+    for (const c of CATALOG) expect(new Set(c.games.map(([id]) => id)).size, c.slug).toBe(c.games.length);
+    expect(new Set(CATALOG.map((c) => c.slug)).size).toBe(CATALOG.length);
+    for (const id of [962130, 1097840, 2523720, 1184050]) expect(CATALOG_NAMES.has(id)).toBe(true);
   });
   it("a conquista escolhida para o jogo vem antes de todas", () => {
     const list = [ach("comum", { percent: 90 }), ach("perdivel", { missable: true }), ach("escolhida", { percent: 1 })];

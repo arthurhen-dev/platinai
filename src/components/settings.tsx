@@ -13,9 +13,9 @@ import { Input, Select } from "./ui/field";
 import { Switch } from "./ui/switch";
 import { useAction } from "./use-action";
 
-const SWITCHES: { key: "autoSync" | "celebrations"; label: string; help: string }[] = [
+const SWITCHES: { key: "autoSync" | "celebrations"; label: string; help?: string }[] = [
   { key: "autoSync", label: "Atualizar ao abrir", help: "Uma vez por dia." },
-  { key: "celebrations", label: "Comemorar cada platina", help: "Animação ao fechar 100%." },
+  { key: "celebrations", label: "Animação de platina" },
 ];
 
 export function PreferencesForm({ prefs }: { prefs: Preferences }) {
@@ -31,7 +31,7 @@ export function PreferencesForm({ prefs }: { prefs: Preferences }) {
         <div key={s.key} className="flex items-center justify-between gap-6 border-b border-line py-3.5">
           <label htmlFor={s.key} className="min-w-0">
             {s.label}
-            <span className="block text-sm text-ink-2">{s.help}</span>
+            {s.help && <span className="block text-sm text-ink-2">{s.help}</span>}
           </label>
           <Switch id={s.key} checked={values[s.key]} onCheckedChange={(v) => save({ [s.key]: v })} />
         </div>
@@ -104,7 +104,7 @@ export function DeleteAccount({ demo, local }: { demo: boolean; local?: boolean 
         {demo
           ? "Apaga o que você marcou nesta demonstração."
           : local
-            ? "Apaga suas listas e seu histórico deste PC e desliga a Steam. Serve também para trocar de conta. Sua Steam continua igual."
+            ? "Apaga suas listas e seu histórico deste PC."
             : "Apaga sua conta, suas listas e seu histórico daqui. Sua Steam continua igual."}
       </p>
       <Dialog>

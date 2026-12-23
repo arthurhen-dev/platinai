@@ -4,7 +4,8 @@ contextBridge.exposeInMainWorld("settings", {
   get: () => ipcRenderer.invoke("settings:get"),
   save: (value) => ipcRenderer.invoke("settings:save", value),
   test: (corner) => ipcRenderer.send("settings:test", corner),
-  checkUpdate: () => ipcRenderer.invoke("settings:update"),
-  install: () => ipcRenderer.invoke("settings:install"),
+  unsaved: (value) => ipcRenderer.send("settings:unsaved", value),
+  /** Fecha sem perguntar: a pergunta já foi respondida. */
   close: () => ipcRenderer.send("settings:close"),
+  onLeave: (listener) => ipcRenderer.on("settings:leave", () => listener()),
 });

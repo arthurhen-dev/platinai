@@ -13,7 +13,7 @@ const OPTIONS = [
   { id: "system", label: "Automático", help: "Segue o aparelho", icon: Monitor },
   { id: "locadora", label: "Locadora", help: "Jogos na prateleira", icon: LibraryBig },
   { id: "fliperama", label: "Fliperama", help: "Lista de máquina", icon: Joystick },
-  { id: "esmeralda", label: "Esmeralda", help: "Grade com luz verde", icon: LayoutGrid },
+  { id: "esmeralda", label: "XCaixa", help: "Grade com luz verde", icon: LayoutGrid },
 ] as const;
 
 function remember(name: string, value: string) {

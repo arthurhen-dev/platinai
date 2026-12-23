@@ -1,0 +1,345 @@
+{
+  "appId": 1245620,
+  "name": "ELDEN RING",
+  "updatedAt": "2026-12-23",
+  "summary": "De 60 a 100 horas, quase tudo derrotando chefes. Dá para fechar em um personagem só se você copiar o save antes dos finais, porque cada final trava os outros. O que mais pega é a arma Bolt of Gransax, que some da capital, e a Malenia, uma das lutas mais duras do jogo.",
+  "playthroughs": 1,
+  "estHours": 80,
+  "stages": [
+    {
+      "title": "Limgrave e a Academia",
+      "body": "Explore Limgrave e a península do sul antes de bater de frente com o Margit. Depois limpe o castelo do Godrick e siga para a Academia de Raya Lucaria. Suba uma arma só, para não gastar pedra à toa.",
+      "achievements": [
+        "ACH39",
+        "ACH25",
+        "ACH34",
+        "ACH04",
+        "ACH40",
+        "ACH26",
+        "ACH18"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Missão da Ranni e subterrâneo",
+      "body": "Comece a missão da Ranni em Caria Manor e siga até o fim. Ela passa por quase todos os chefes do subterrâneo e libera um dos três finais. Faça na ordem e não ataque ninguém que ajuda você.",
+      "achievements": [
+        "ACH35",
+        "ACH05",
+        "ACH31",
+        "ACH24",
+        "ACH23",
+        "ACH37",
+        "ACH22",
+        "ACH33",
+        "ACH19"
+      ],
+      "warnings": [
+        "Se a missão da Ranni quebrar, o final Era das Estrelas fica de fora desta jogada.",
+        "Não mate a Fia. Sem a missão dela, o Fortissax não aparece mais."
+      ]
+    },
+    {
+      "title": "Altus e a capital",
+      "body": "Suba para o Altus Plateau, resolva o vulcão e entre na capital. Pegue a Bolt of Gransax assim que o Morgott cair. Nos esgotos, vença o Mohg, mas não toque na porta vermelha ainda.",
+      "achievements": [
+        "ACH28",
+        "ACH36",
+        "ACH27",
+        "ACH07",
+        "ACH29",
+        "ACH06",
+        "ACH30"
+      ],
+      "warnings": [
+        "A Bolt of Gransax fica na capital, em Leyndell, e some depois que você vence o Maliketh. Pegue logo após o Morgott.",
+        "Não toque na porta vermelha no fundo dos esgotos agora. Ela prende você no final da Chama Frenética."
+      ]
+    },
+    {
+      "title": "Montanhas, Farum Azula e Haligtree",
+      "body": "Pegue o elevador de Rold e siga pela neve. Vença o Niall para conseguir metade do medalhão que leva à Haligtree. As lutas daqui são as mais pesadas, então chegue com a arma quase no máximo.",
+      "achievements": [
+        "ACH38",
+        "ACH21",
+        "ACH41",
+        "ACH20",
+        "ACH12",
+        "ACH10",
+        "ACH11",
+        "ACH09",
+        "ACH32",
+        "ACH08"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Lendários e arma no máximo",
+      "body": "Limpe as listas de lendários antes de encerrar. São 9 armas, 6 cinzas, 7 feitiços e encantos e 8 talismãs. Marque um por um, porque o jogo não mostra o que falta.",
+      "achievements": [
+        "ACH13",
+        "ACH14",
+        "ACH15",
+        "ACH16",
+        "ACH17"
+      ],
+      "warnings": [
+        "Cinzas, feitiços e encantos lendários não podem ser passados por outro jogador. Você mesmo precisa achar."
+      ]
+    },
+    {
+      "title": "Os três finais",
+      "body": "Vença a fera final, descanse na graça e feche o jogo sem tocar em nada. Copie a pasta EldenRing, dentro de AppData, para outro lugar. Faça um final, restaure a cópia e faça o próximo. A Chama Frenética fica por último.",
+      "achievements": [
+        "ACH01",
+        "ACH02",
+        "ACH03",
+        "ACH00"
+      ],
+      "warnings": [
+        "Cada final trava os outros dois. Copie o save antes de tocar na estátua ou na marca azul.",
+        "Não comece o Novo Jogo+ enquanto faltar final ou lendário."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACH39": {
+      "how": "Aceite a oferta da Melina e ela leva você até a Mesa-Redonda. Isso acontece cedo, por volta da primeira luta com o Margit.",
+      "missable": false,
+      "online": false
+    },
+    "ACH25": {
+      "how": "Derrote o Margit em Stormhill, na entrada do castelo. Se estiver apanhando, explore Limgrave primeiro e volte mais forte.",
+      "missable": false,
+      "online": false
+    },
+    "ACH34": {
+      "how": "Derrote o Bastardo Leonino no Castle Morne, na ponta sul da Weeping Peninsula. É opcional e bom treino antes do castelo grande.",
+      "missable": false,
+      "online": false
+    },
+    "ACH04": {
+      "how": "Derrote o Godrick no fim do Stormveil Castle. Luta obrigatória.",
+      "missable": false,
+      "online": false
+    },
+    "ACH40": {
+      "how": "Vença um chefe que dá Grande Runa, como o Godrick, e ative a runa no topo da Torre Divina dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACH26": {
+      "how": "Derrote o Lobo Vermelho no meio da Academia de Raya Lucaria.",
+      "missable": false,
+      "online": false
+    },
+    "ACH18": {
+      "how": "Derrote a Rennala no fim da Academia. Ela é opcional para terminar o jogo, mas necessária para a Era das Estrelas, e depois disso você pode redistribuir seus pontos com ela.",
+      "missable": false,
+      "online": false
+    },
+    "ACH35": {
+      "how": "Derrote a Loretta em Caria Manor. Ela está no caminho até a torre da Ranni.",
+      "missable": false,
+      "online": false
+    },
+    "ACH05": {
+      "how": "Derrote o Radahn no Redmane Castle, em Caelid. Obrigatório. O PowerPyx sugere ir com nível 70 ou mais.",
+      "missable": false,
+      "online": false
+    },
+    "ACH31": {
+      "how": "Derrote a Lágrima Imitadora em Nokron, a cidade que abre depois do Radahn. Ela luta como uma cópia do seu personagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH24": {
+      "how": "Derrote as duas gárgulas em Nokron. Traga uma invocação para dividir a atenção delas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH23": {
+      "how": "Derrote o Espírito Ancestral Nobre em Nokron. É opcional e fácil de passar batido, então procure antes de sair de lá.",
+      "missable": false,
+      "online": false
+    },
+    "ACH37": {
+      "how": "Derrote o Espírito Ancestral no Siofra River. Para abrir a luta, acenda os 8 braseiros da região.",
+      "missable": false,
+      "online": false
+    },
+    "ACH22": {
+      "how": "Derrote o Soldado Draconiano na parte oeste do Ainsel River, no subterrâneo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH33": {
+      "how": "Derrote o Astel, depois do Lake of Rot: deite no caixão para chegar até ele. Fica no caminho da missão da Ranni. O Fextralife lista essa luta como perdível e o PowerPyx não, então não deixe para depois.",
+      "missable": null,
+      "online": false
+    },
+    "ACH19": {
+      "how": "Faça a missão da Fia, na Mesa-Redonda e em Deeproot Depths, até ela deixar você entrar no sonho onde está o Fortissax. Se matar a Fia antes, perde a luta.",
+      "missable": true,
+      "online": false
+    },
+    "ACH28": {
+      "how": "Derrote o Wyrm de Magma na ravina que leva ao Altus Plateau. É opcional.",
+      "missable": false,
+      "online": false
+    },
+    "ACH36": {
+      "how": "Derrote o Elemer no Shaded Castle, no Altus Plateau. Opcional.",
+      "missable": false,
+      "online": false
+    },
+    "ACH27": {
+      "how": "Derrote o Nobre da Pele Divina na área do Volcano Manor. Opcional.",
+      "missable": false,
+      "online": false
+    },
+    "ACH07": {
+      "how": "Derrote o Rykard no Volcano Manor. Opcional.",
+      "missable": false,
+      "online": false
+    },
+    "ACH29": {
+      "how": "Derrote o Godfrey na capital, na primeira vez em que ele aparece. Obrigatório.",
+      "missable": false,
+      "online": false
+    },
+    "ACH06": {
+      "how": "Derrote o Morgott na capital. Obrigatório. Em seguida, vá buscar a Bolt of Gransax.",
+      "missable": false,
+      "online": false
+    },
+    "ACH30": {
+      "how": "Derrote o Mohg nos esgotos embaixo da capital. É opcional e necessário para chegar ao final da Chama Frenética.",
+      "missable": false,
+      "online": false
+    },
+    "ACH38": {
+      "how": "Derrote o Niall nas Mountaintops of the Giants. Ele guarda parte do medalhão que abre o caminho para a Haligtree.",
+      "missable": false,
+      "online": false
+    },
+    "ACH21": {
+      "how": "Derrote o Gigante de Fogo no fim das montanhas. Obrigatório.",
+      "missable": false,
+      "online": false
+    },
+    "ACH41": {
+      "how": "Depois do Gigante de Fogo, fale com a Melina na forja para queimar a Térvore. Automática.",
+      "missable": false,
+      "online": false
+    },
+    "ACH20": {
+      "how": "Derrote a dupla em Farum Azula. Obrigatória. Use uma invocação resistente para segurar um dos dois.",
+      "missable": false,
+      "online": false
+    },
+    "ACH12": {
+      "how": "Derrote o Placidusax em Farum Azula. É opcional. Procure antes de seguir em frente.",
+      "missable": false,
+      "online": false
+    },
+    "ACH10": {
+      "how": "Derrote o Maliketh em Farum Azula. Obrigatório. Depois dele a capital muda, então só entre com a Bolt of Gransax na mão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH11": {
+      "how": "Derrote o Hoarah Loux quando voltar à capital, perto do fim do jogo. Obrigatório.",
+      "missable": false,
+      "online": false
+    },
+    "ACH09": {
+      "how": "Derrote o Mohg portador de fragmento. É luta opcional de fim de jogo, diferente do Mohg dos esgotos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH32": {
+      "how": "Derrote a segunda Loretta na Haligtree. Ela abre o caminho até a Malenia.",
+      "missable": false,
+      "online": false
+    },
+    "ACH08": {
+      "how": "Derrote a Malenia no fundo da Haligtree. Opcional para a história e muito difícil. Volte com nível alto e uma boa invocação.",
+      "missable": false,
+      "online": false
+    },
+    "ACH13": {
+      "how": "Leve uma arma comum até +25 ou uma arma especial até +10. As especiais gastam menos etapas. Uma das pedras finais vem da missão ligada à Malenia.",
+      "missable": false,
+      "online": false
+    },
+    "ACH14": {
+      "how": "Junte as 9 armas lendárias. A Bolt of Gransax é a perdível. A Dark Moon Greatsword vem da missão da Ranni. Outro jogador pode largar uma arma para você no cooperativo.",
+      "steps": [
+        "Bolt of Gransax: em Leyndell, na lança gigante cravada na cidade, depois do Morgott e antes do Maliketh",
+        "Dark Moon Greatsword: recompensa da missão da Ranni",
+        "Confira as outras sete na lista do PowerPyx ou do Fextralife",
+        "Se tiver todas e a conquista não cair, guarde as armas no baú de uma graça e pegue de volta"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "ACH15": {
+      "how": "Junte as 6 cinzas lendárias, que são espíritos de invocação. Não dá para receber de outro jogador.",
+      "missable": false,
+      "online": false
+    },
+    "ACH16": {
+      "how": "Junte os 7 feitiços e encantos lendários. Vale mesmo sem ter os atributos para usar. Não dá para receber de outro jogador.",
+      "missable": false,
+      "online": false
+    },
+    "ACH17": {
+      "how": "Junte os 8 talismãs lendários. O Radagon's Soreseal fica no Fort Faroth e o Radagon Icon fica em Liurnia. Talismã pode ser passado por outro jogador.",
+      "missable": false,
+      "online": false
+    },
+    "ACH01": {
+      "how": "Com o save copiado, toque na estátua e escolha restaurar o Anel Prístino.",
+      "missable": true,
+      "online": false
+    },
+    "ACH02": {
+      "how": "Com a missão da Ranni completa, vá até a marca azul de invocação que aparece no chão e chame por ela.",
+      "missable": true,
+      "online": false
+    },
+    "ACH03": {
+      "how": "Volte aos esgotos da capital, passe pelo altar escondido depois do Mohg, tire o equipamento e abra a porta vermelha. Depois retorne e use a estátua. Faça por último.",
+      "missable": true,
+      "online": false
+    },
+    "ACH00": {
+      "how": "Sai sozinha quando você tiver as outras 41.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/elden-ring-trophy-guide-roadmap/",
+      "title": "PowerPyx: Elden Ring Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/elden-ring-how-to-get-all-endings/",
+      "title": "PowerPyx: How to Get All Endings"
+    },
+    {
+      "url": "https://eldenring.wiki.fextralife.com:443/Trophy+&+Achievement+Guide",
+      "title": "Fextralife: Trophy & Achievement Guide"
+    },
+    {
+      "url": "https://www.cgmagonline.com/guides/elden-ring-guide-trophies-achievements",
+      "title": "CGMagazine: Elden Ring Trophies & Achievements"
+    },
+    {
+      "url": "https://consolepulse.com/multiplatform/elden-ring/guides/elden-ring-100-percent-completion-checklist-roadmap",
+      "title": "ConsolePulse: 100 Percent Completion Checklist"
+    }
+  ]
+}

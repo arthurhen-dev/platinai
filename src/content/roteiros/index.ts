@@ -1,14 +1,30 @@
 // Gerado: um import por jogo pesquisado.
 import type { Roteiro } from "@/lib/roteiros";
 import r264710 from "./264710.json";
+import r271590 from "./271590.json";
+import r292030 from "./292030.json";
+import r367520 from "./367520.json";
+import r413150 from "./413150.json";
+import r418370 from "./418370.json";
+import r962130 from "./962130.json";
 import r990080 from "./990080.json";
+import r1086940 from "./1086940.json";
+import r1091500 from "./1091500.json";
+import r1097840 from "./1097840.json";
 import r1174180 from "./1174180.json";
 import r1222140 from "./1222140.json";
+import r1245620 from "./1245620.json";
 import r1326470 from "./1326470.json";
+import r1426210 from "./1426210.json";
+import r1593500 from "./1593500.json";
 import r1808500 from "./1808500.json";
 import r1817070 from "./1817070.json";
+import r2050650 from "./2050650.json";
+import r2124490 from "./2124490.json";
+import r2215430 from "./2215430.json";
 import r2483190 from "./2483190.json";
 import r2651280 from "./2651280.json";
+import r3240220 from "./3240220.json";
 import r3764200 from "./3764200.json";
 
-export const ROTEIROS = new Map<number, Roteiro>(([r264710, r990080, r1174180, r1222140, r1326470, r1808500, r1817070, r2483190, r2651280, r3764200] as unknown as Roteiro[]).map((r) => [r.appId, r]));
+export const ROTEIROS = new Map<number, Roteiro>(([r264710, r271590, r292030, r367520, r413150, r418370, r962130, r990080, r1086940, r1091500, r1097840, r1174180, r1222140, r1245620, r1326470, r1426210, r1593500, r1808500, r1817070, r2050650, r2124490, r2215430, r2483190, r2651280, r3240220, r3764200] as unknown as Roteiro[]).map((r) => [r.appId, r]));

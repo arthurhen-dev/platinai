@@ -1,0 +1,364 @@
+{
+  "appId": 2124490,
+  "name": "SILENT HILL 2",
+  "updatedAt": "2026-12-23",
+  "summary": "São pelo menos duas campanhas e de 20 a 30 horas. A primeira é para pegar todos os colecionáveis e os três finais normais; a segunda, em Novo Jogo+, junta os finais secretos com os desafios de tempo, rádio e sem tiro. Nenhuma conquista depende da dificuldade, então jogue no fácil. O que mais pega são os colecionáveis perdidos.",
+  "playthroughs": 2,
+  "estHours": 30,
+  "stages": [
+    {
+      "title": "Campanha 1: da chegada até o hospital",
+      "body": "Desligue o rádio assim que receber e siga um guia de colecionáveis desde o primeiro minuto: memorandos, fotos e vislumbres precisam sair todos na mesma campanha. Mate alguém com a tábua, teste portas e quebre janelas. Trate bem a Maria, porque o primeiro final será o dela.",
+      "achievements": [
+        "TryToLeaveObservationDeck",
+        "ReachSilentHill",
+        "ReachWoodsideApartments",
+        "ShootBalloonsWoodsideApart",
+        "ReachBlueCreekApartments",
+        "DefeatPyramidHead",
+        "MeetMaria",
+        "PizzaInBowling",
+        "ReachBrookhavenHospital",
+        "DefeatFleshLip",
+        "SurvivePyramidHeadChase"
+      ],
+      "warnings": [
+        "Não existe seleção de capítulos. O que ficar para trás só volta em outra campanha.",
+        "A tentativa de ir embora só vale no comecinho, antes de descer para a cidade."
+      ]
+    },
+    {
+      "title": "Campanha 1: do quarto 106 ao hotel",
+      "body": "Depois do hospital, passe na Jack's Inn. No Labirinto, visite a Maria e não examine carta, foto nem faca. Fique os 10 minutos parado no lago e não esqueça os pães do hotel.",
+      "achievements": [
+        "SH3Reference",
+        "ReachLongStaircaseEnd",
+        "FindPyramindHeadRoom",
+        "DefeatAbstractDaddy",
+        "DefeatEddy",
+        "LongSwimInTolucaLake",
+        "ReachLakeViewHotel",
+        "InteractWithBread",
+        "ReachRoom312",
+        "DefeatPyramidHeadTwins",
+        "UseAllWeapons",
+        "FindPhotos",
+        "Archivist",
+        "FindAllPastLocations"
+      ],
+      "warnings": [
+        "Atracar no hotel encerra a chance dos 10 minutos no lago.",
+        "Fotos, memorandos e vislumbres só contam se saírem todos na mesma campanha."
+      ]
+    },
+    {
+      "title": "Os três finais normais",
+      "body": "Faça um save manual no último ponto antes dos dois Cabeças de Pirâmide; é o que tem nove quadrados vermelhos. Termine com o final da Maria, recarregue para fazer Partida e recarregue de novo para Na Água.",
+      "achievements": [
+        "DefeatBossMary",
+        "EndingMaria",
+        "EndingLeave",
+        "EndingInWater"
+      ],
+      "warnings": [
+        "Não sobrescreva o save dos nove quadrados até ter os três finais.",
+        "O resultado varia entre jogadores. Exagere nas ações de cada final e confira qual veio."
+      ]
+    },
+    {
+      "title": "Novo Jogo+: motosserra e finais secretos",
+      "body": "Pegue a motosserra logo no começo e jogue com o rádio desligado, sem matar a tiro e de olho no relógio. No caminho, junte os itens de Renascimento, Cachorro e OVNI. Salve antes do quarto 312, veja OVNI e Cachorro, recarregue e termine com Renascimento.",
+      "achievements": [
+        "FindChainsaw",
+        "EndingUFO",
+        "EndingDog",
+        "EndingRebirth",
+        "SeeAllCanonEndings",
+        "CompleteNewGamePlus",
+        "RadioSilence",
+        "FinishGameNoRangeWeapon",
+        "FastAsFog"
+      ],
+      "warnings": [
+        "Uma única morte a tiro tira a conquista Contato Próximo dessa campanha.",
+        "Pegar o último item de Renascimento bloqueia os finais normais. Salve antes, se ainda faltar algum."
+      ]
+    },
+    {
+      "title": "Contadores que sobraram",
+      "body": "Tudo isto soma entre campanhas, então só limpe o que faltar. Os pisões são os que mais demoram: repita uma área com inimigos fracos, recarregando o save.",
+      "achievements": [
+        "KillEnemiesRanged",
+        "KillEnemiesMelee",
+        "TryToOpenClosedDoors",
+        "SelfLoathing",
+        "FinishEnemiesWithStomp"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "TryToLeaveObservationDeck": {
+      "how": "Logo no começo, na Plataforma de Observação, não desça para a cidade ainda. Siga a estrada da esquerda até o fim, como quem vai embora, e a conquista sai.",
+      "missable": true,
+      "online": false
+    },
+    "ReachSilentHill": {
+      "how": "Vem na história, na cena em que James chega às ruas da cidade.",
+      "missable": false,
+      "online": false
+    },
+    "ReachWoodsideApartments": {
+      "how": "Vem na história, ao entrar no Edifício Wood Side.",
+      "missable": false,
+      "online": false
+    },
+    "ShootBalloonsWoodsideApart": {
+      "how": "No apartamento 207 do Wood Side, estoure os 11 balões a tiro. Salve antes, para não gastar munição à toa. O 2º andar e a sala de save da recepção têm balas.",
+      "missable": true,
+      "online": false
+    },
+    "ReachBlueCreekApartments": {
+      "how": "Vem na história, ao mexer na porta vermelha do apartamento 201.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatPyramidHead": {
+      "how": "Aguente a luta contra o Cabeça de Pirâmide e saia do Edifício Blue Creek. É obrigatório.",
+      "missable": false,
+      "online": false
+    },
+    "MeetMaria": {
+      "how": "Vem na história, no encontro com a Maria no parque Rosewater.",
+      "missable": false,
+      "online": false
+    },
+    "PizzaInBowling": {
+      "how": "No Boliche do Pete, em South Vale Oeste, examine a caixa de pizza em cima de uma mesa. Ela também conta como vislumbre do passado. Se esquecer, dá para pegar na segunda passagem pela área.",
+      "missable": true,
+      "online": false
+    },
+    "ReachBrookhavenHospital": {
+      "how": "Vem na história, ao entrar no Hospital Brookhaven.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatFleshLip": {
+      "how": "Vença o Lábio Carnal, chefe obrigatório do Hospital Brookhaven.",
+      "missable": false,
+      "online": false
+    },
+    "SurvivePyramidHeadChase": {
+      "how": "Na versão do Outro Mundo do hospital, corra do Cabeça de Pirâmide até a perseguição acabar.",
+      "missable": false,
+      "online": false
+    },
+    "SH3Reference": {
+      "how": "Depois de sair do Hospital Brookhaven, volte à Jack's Inn, em South Vale Oeste, e entre no quarto 106. Examine a parede quebrada atrás da cama. Na primeira visita não adianta, porque a parede ainda está inteira.",
+      "missable": true,
+      "online": false
+    },
+    "ReachLongStaircaseEnd": {
+      "how": "Desça a longa escadaria da Sociedade Histórica até o fim. É parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "FindPyramindHeadRoom": {
+      "how": "No Labirinto, na área octogonal, entre no quarto do Cabeça de Pirâmide. O guia conta esta como parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatAbstractDaddy": {
+      "how": "Vença o Papai Abstrato, chefe obrigatório do Labirinto.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatEddy": {
+      "how": "Vença o Eddie no fim do Labirinto. É obrigatório.",
+      "missable": false,
+      "online": false
+    },
+    "LongSwimInTolucaLake": {
+      "how": "Depois da luta com o Eddie você pega o barco. Em vez de remar até o hotel, fique parado na água por 10 minutos. Faça antes de atracar.",
+      "missable": true,
+      "online": false
+    },
+    "ReachLakeViewHotel": {
+      "how": "Atravesse o Lago Toluca de barco e entre no jardim do Hotel Lakeview.",
+      "missable": false,
+      "online": false
+    },
+    "InteractWithBread": {
+      "how": "No Hotel Lakeview, desça pelo elevador de funcionários e vá até a cozinha. A bandeja de pães está à esquerda: interaja com ela.",
+      "missable": true,
+      "online": false
+    },
+    "ReachRoom312": {
+      "how": "Vem na história, ao entrar no quarto 312 do Hotel Lakeview.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatPyramidHeadTwins": {
+      "how": "Vença os dois Cabeças de Pirâmide no Hotel Lakeview. É obrigatório.",
+      "missable": false,
+      "online": false
+    },
+    "UseAllWeapons": {
+      "how": "Na mesma campanha, mate pelo menos um inimigo com cada arma. Cuidado com a tábua: use logo, antes de trocar pelo cano.",
+      "steps": [
+        "Tábua de Madeira: no começo",
+        "Pistola: Edifício Wood Side",
+        "Cano de Ferro: South Vale Oeste",
+        "Escopeta: Hospital Brookhaven",
+        "Rifle: Prisão Toluca"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "FindPhotos": {
+      "how": "São 26 Fotos Estranhas na mesma campanha. Siga um guia de colecionáveis área por área; a conquista sai na última.",
+      "missable": true,
+      "online": false
+    },
+    "Archivist": {
+      "how": "São 68 memorandos na mesma campanha. O Novo Jogo+ tem um exclusivo dele, mas a primeira campanha já basta se você pegar todos os dela. Sai no último.",
+      "missable": true,
+      "online": false
+    },
+    "FindAllPastLocations": {
+      "how": "São 26 vislumbres do passado na mesma campanha, e o jogo não mostra contador. Siga a lista de um guia e marque cada um. Sai no último.",
+      "missable": true,
+      "online": false
+    },
+    "DefeatBossMary": {
+      "how": "Vença a chefe final. Sai em qualquer um dos finais normais.",
+      "missable": false,
+      "online": false
+    },
+    "EndingMaria": {
+      "how": "Converse bastante com a Maria e proteja ela dos inimigos. Não examine a carta, a foto nem a faca.",
+      "steps": [
+        "Visite a Maria no quarto dela em Brookhaven e no Labirinto",
+        "Coloque a Maçã Madura no enigma do espelho do hotel",
+        "Entre pela porta do Ovo Escarlate",
+        "Passe pelo corredor final sem esperar a conversa acabar"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "EndingLeave": {
+      "how": "Mantenha a vida alta e examine várias vezes a carta e a foto da Mary. Não examine a faca da Angela. No corredor antes da chefe final, espere a conversa inteira.",
+      "missable": true,
+      "online": false
+    },
+    "EndingInWater": {
+      "how": "Examine várias vezes a faca da Angela e jogue o trecho final com a vida baixa. Não examine carta nem foto.",
+      "steps": [
+        "Coloque a Maçã Podre no enigma do espelho, se possível",
+        "Entre pela porta do Ovo Cor de Ferrugem",
+        "Lute com a vida baixa até o fim",
+        "Ouça a conversa do corredor inteira"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "FindChainsaw": {
+      "how": "Só aparece no Novo Jogo+. Logo depois do cemitério, no Silent Hill Ranch, olhe a pilha de toras em frente à placa do rancho e pegue a motosserra.",
+      "missable": true,
+      "online": false
+    },
+    "EndingUFO": {
+      "how": "Só no Novo Jogo+. Pegue a Gema Azul na joalheria ao lado do Pet Center, quebrando a janela da esquerda, e use em quatro lugares. Na quarta vez o final começa.",
+      "steps": [
+        "Telhado do Saul Street Apartments, em frente ao duto com o olho pichado",
+        "Píer do parque Rosewater, onde você conhece a Maria",
+        "Logo depois de atravessar o Lago Toluca",
+        "Quarto 312 do Hotel Lakeview"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "EndingDog": {
+      "how": "Só no Novo Jogo+. Monte a chave do cachorro com as duas partes e abra a Sala de Observação, perto do quarto 312. O final toca na hora, então salve antes.",
+      "steps": [
+        "Parte 1: sala dos fundos do Pet Center, na Neely St.",
+        "Parte 2: casinha de cachorro na Katz Street, na primeira casa depois da Mansão Baldwin",
+        "Combine as partes no inventário",
+        "Use a chave na Sala de Observação do hotel"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "EndingRebirth": {
+      "how": "Só no Novo Jogo+. Junte os quatro itens abaixo e termine o jogo. Este final passa na frente de Partida, Maria e Na Água.",
+      "steps": [
+        "Livro Crimson Ceremony: cemitério do começo, em um túmulo isolado perto de uma árvore",
+        "White Chrism: mesa dentro da Mansão Baldwin, em South Vale Oeste",
+        "Obsidian Goblet: Sociedade Histórica, na fenda da parede à direita do quadro do Cabeça de Pirâmide",
+        "Livro Lost Memories: achados e perdidos do Hotel Lakeview"
+      ],
+      "missable": true,
+      "online": false
+    },
+    "SeeAllCanonEndings": {
+      "how": "Veja Partida, Maria, Na Água, Renascimento e Cachorro. O jogo guarda os finais no perfil, então pode recarregar saves. Confira o progresso depois de cada final: se travar em 4 de 5, repita o que não contou.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteNewGamePlus": {
+      "how": "Termine uma campanha iniciada em Novo Jogo+, com qualquer final e em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "RadioSilence": {
+      "how": "Desligue o rádio no inventário assim que ele aparecer, na cena do primeiro inimigo, e não ligue mais. O chiado que toca sozinho em cenas da história não atrapalha.",
+      "missable": true,
+      "online": false
+    },
+    "FinishGameNoRangeWeapon": {
+      "how": "Termine uma campanha sem matar ninguém com arma de fogo. Faça no Novo Jogo+ com a motosserra, que conta como arma branca.",
+      "missable": true,
+      "online": false
+    },
+    "FastAsFog": {
+      "how": "Termine uma campanha em menos de 10 horas. Cenas contam no tempo, pausa não. Deixe para o Novo Jogo+, quando você já conhece os enigmas.",
+      "missable": true,
+      "online": false
+    },
+    "KillEnemiesRanged": {
+      "how": "Mate 75 inimigos com armas de fogo. Faça na primeira campanha, porque a segunda é sem matar a tiro. O total soma entre campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "KillEnemiesMelee": {
+      "how": "Mate 75 inimigos com tábua, cano ou motosserra. O total soma entre campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "TryToOpenClosedDoors": {
+      "how": "Tente abrir 50 portas trancadas. Vá testando todas desde South Vale Leste. O total soma entre campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "SelfLoathing": {
+      "how": "Quebre 50 janelas. Dá para começar em South Vale Leste, e o total soma entre campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "FinishEnemiesWithStomp": {
+      "how": "Finalize 50 inimigos caídos com o pisão. Derrube com golpes, espere ele parar no chão e pise. A contagem falha às vezes, então faça mais do que 50. O total soma entre campanhas, e com a motosserra na mão o pisão não sai.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/silent-hill-2-remake-trophy-guide-roadmap/",
+      "title": "PowerPyx: Silent Hill 2 Remake Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/silent-hill-2-remake-all-endings-guide/",
+      "title": "PowerPyx: Silent Hill 2 Remake All Endings Guide"
+    }
+  ]
+}

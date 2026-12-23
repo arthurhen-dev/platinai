@@ -1,14 +1,16 @@
 import { ExternalLink, TriangleAlert } from "lucide-react";
 import Link from "next/link";
-import { dateTime, hours, plural } from "@/lib/format";
+import { describe } from "@/lib/describe";
+import { dateTime, hours, plural, rarity } from "@/lib/format";
 import { searchLinks } from "@/lib/links";
 import type { Achievement, Guide, PlatinumGuide } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AchievementIcon } from "./art";
 import { Tag } from "./tags";
+import { FocusToggle } from "./toggles";
 
 /** Só na demonstração: avisa que o guia é fictício. As fontes dos guias reais ficam nos arquivos, fora da tela (pedido do usuário). */
-function DemoNote({ status }: { status: Guide["status"] }) {
+function DemoNote({ status }: { status: PlatinumGuide["status"] }) {
   if (status !== "demo") return null;
   return (
     <p className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm text-ink-2">
@@ -89,8 +91,11 @@ export function SearchLinks({ game, achievement }: { game: string; achievement?:
   );
 }
 
+/** Há jogos com milhares de conquistas: cada etapa mostra até aqui, e a aba Conquistas tem todas. */
+const LIMIT = 60;
+
 /** Guia de 100% do jogo inteiro. Etapas concluídas encolhem; a atual fica em destaque. */
-export function PlatinumGuideView({ guide, achievements, base }: { guide: PlatinumGuide; achievements: Achievement[]; base: string | null }) {
+export function PlatinumGuideView({ guide, achievements, base, active, children }: { guide: PlatinumGuide; achievements: Achievement[]; base: string | null; active?: string | null; children?: React.ReactNode }) {
   const by = new Map(achievements.map((a) => [a.apiName, a]));
   const stages = guide.stages.map((s) => {
     const items = s.achievements.flatMap((id) => by.get(id) ?? []);
@@ -103,14 +108,17 @@ export function PlatinumGuideView({ guide, achievements, base }: { guide: Platin
     <div className="max-w-[72ch]">
       <DemoNote status={guide.status} />
       <p>{guide.summary}</p>
-      <p className="nums mt-2 text-sm text-ink-2">
-        {[
-          guide.playthroughs && plural(guide.playthroughs, "partida", "partidas"),
-          guide.estHours && `cerca de ${hours(guide.estHours * 60)} (estimativa)`,
-        ]
-          .filter(Boolean)
-          .join(", ")}
-      </p>
+      {(guide.playthroughs || guide.estHours) && (
+        <p className="nums mt-2 text-sm text-ink-2">
+          {[
+            guide.playthroughs && plural(guide.playthroughs, "partida", "partidas"),
+            guide.estHours && `cerca de ${hours(guide.estHours * 60)} (estimativa)`,
+          ]
+            .filter(Boolean)
+            .join(", ")}
+        </p>
+      )}
+      {children}
       <ol className="mt-6">
         {stages.map((s, i) => (
           <li key={i} className="grid grid-cols-[2.25rem_1fr]">
@@ -138,7 +146,7 @@ export function PlatinumGuideView({ guide, achievements, base }: { guide: Platin
                 ))}
                 <p className="text-ink-2">{s.body}</p>
                 <ul className="grid gap-1">
-                  {s.items.map((a) => {
+                  {s.items.slice(0, LIMIT).map((a) => {
                     const row = (
                       <>
                         <AchievementIcon achievement={a} className="size-10" />
@@ -150,24 +158,29 @@ export function PlatinumGuideView({ guide, achievements, base }: { guide: Platin
                           {a.unlocked ? (
                             <span className="nums block text-sm text-done-2">Feita{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
                           ) : (
-                            (a.how ?? a.description) && <span className="block text-sm text-ink-2">{a.how ?? a.description}</span>
+                            <span className="block text-sm text-ink-2">{a.how ?? describe(a)}</span>
                           )}
                         </span>
+                        {guide.status === "auto" && a.percent !== null && <span className="nums shrink-0 self-center pr-1 text-xs text-ink-3">{rarity(a.percent)}</span>}
                       </>
                     );
                     return (
-                      <li key={a.apiName}>
+                      <li key={a.apiName} className="flex items-center gap-1">
                         {base ? (
-                          <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} className="flex items-start gap-3 rounded-md py-2 hover:bg-raise">
-                            {row}
-                          </Link>
+                          <>
+                            <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} className="flex min-w-0 flex-1 items-start gap-3 rounded-md py-2 hover:bg-raise">
+                              {row}
+                            </Link>
+                            {a.unlocked ? <span className="w-10 shrink-0" aria-hidden="true" /> : <FocusToggle appId={a.appId} apiName={a.apiName} name={a.name} active={active === a.apiName} compact />}
+                          </>
                         ) : (
-                          <span className="flex items-start gap-3 py-2">{row}</span>
+                          <span className="flex min-w-0 flex-1 items-start gap-3 py-2">{row}</span>
                         )}
                       </li>
                     );
                   })}
                 </ul>
+                {s.items.length > LIMIT && <p className="nums text-sm text-ink-2">E mais {s.items.length - LIMIT} na aba Conquistas.</p>}
               </div>
             </details>
           </li>

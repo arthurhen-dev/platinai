@@ -5,6 +5,7 @@ import { gameState, percent } from "@/lib/progress";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { GameCover } from "./art";
+import { Medal } from "./medal";
 import { ProgressBar } from "./progress-bar";
 
 export function stateText(g: Game): string {
@@ -17,7 +18,7 @@ export function stateText(g: Game): string {
   return `${g.unlocked} de ${g.total}`;
 }
 
-/** `left` troca "13 de 16" por "Faltam 3". */
+/** `left`, usado no Início, troca "13 de 16" por "Faltam 3" e põe a medalha ao lado da porcentagem. */
 export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; tags?: boolean }) {
   const done = gameState(g) === "completed";
   return (
@@ -31,7 +32,12 @@ export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; 
       </span>
       <span className="nums mt-1 flex justify-between gap-2 px-[3px] text-[0.8125rem] text-ink-2">
         <span>{left && g.total > g.unlocked ? `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}` : stateText(g)}</span>
-        {g.total > 0 && <span className={done ? "font-semibold text-done" : "text-ink"}>{percent(g.unlocked, g.total)}%</span>}
+        {g.total > 0 && (
+          <span className={cn("flex shrink-0 items-center gap-1", done ? "font-semibold text-done" : "text-ink")}>
+            {left && <Medal className="text-blue-ink" />}
+            {percent(g.unlocked, g.total)}%
+          </span>
+        )}
       </span>
       {g.total > 0 && !done && <ProgressBar unlocked={g.unlocked} total={g.total} label={`Progresso em ${g.name}`} className="mx-[3px] mt-2 w-auto" />}
       {tags && g.tags.length > 0 && <span className="mt-2 block truncate px-[3px] text-xs text-ink-3">{g.tags.slice(0, 2).join(", ")}</span>}

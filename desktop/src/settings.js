@@ -13,39 +13,56 @@ function toAccelerator(e) {
   return key ? [...mods, key].join("+") : null;
 }
 
+const values = () => ({
+  serverUrl: $("serverUrl").value,
+  shortcuts: { toggle: $("toggle").value, pin: $("pin").value, step: $("step").value },
+  corner: $("corner").value,
+  cardOpacity: Number($("cardOpacity").value),
+  toastDelay: Number($("toastDelay").value),
+  toasts: $("toasts").checked,
+});
+/** Como estava ao abrir. Voltar tudo ao que era não conta como mudança. */
+let saved = null;
+const changed = () => saved !== null && JSON.stringify(values()) !== saved;
+const refresh = () => {
+  $("delayOut").value = $("toastDelay").value;
+  $("opacityOut").value = Math.round($("cardOpacity").value * 100);
+  window.settings.unsaved(changed());
+};
+$("form").addEventListener("input", refresh);
+$("form").addEventListener("change", refresh);
+
 for (const input of document.querySelectorAll("[data-shortcut]")) {
   input.addEventListener("keydown", (e) => {
     // Tab sozinho continua navegando entre os campos; Esc fecha.
     if ((e.key === "Tab" && !e.ctrlKey && !e.altKey) || e.key === "Escape") return;
     e.preventDefault();
     const value = toAccelerator(e);
-    if (value) input.value = value;
+    if (!value) return;
+    input.value = value;
+    refresh();
   });
 }
-const sync = () => {
-  $("delayOut").value = $("toastDelay").value;
-  $("opacityOut").value = Math.round($("cardOpacity").value * 100);
-};
-$("toastDelay").oninput = sync;
-$("cardOpacity").oninput = sync;
 $("test").onclick = () => window.settings.test($("corner").value);
-let ready = false;
-const showUpdate = (u) => {
-  ready = Boolean(u);
-  $("version").textContent = u ? `A versão ${u.version} está pronta.` : "Você está na versão mais recente.";
-  $("update").textContent = u ? "Reiniciar para atualizar" : "Procurar atualização";
+
+/** Sair com mudança por salvar sempre pergunta, venha do X, do Esc ou do Cancelar. */
+const leave = () => {
+  if (!changed()) return window.settings.close();
+  if (!$("leave").open) $("leave").showModal();
 };
-$("update").onclick = async () => {
-  $("update").disabled = true;
-  if (ready) {
-    const result = await window.settings.install().catch(() => null);
-    if (result && !result.error) return;
-    $("version").textContent = result?.error ?? "Não foi possível atualizar agora.";
-  } else showUpdate(await window.settings.checkUpdate().catch(() => null));
-  $("update").disabled = false;
+window.settings.onLeave(leave);
+$("cancel").onclick = leave;
+document.addEventListener("keydown", (e) => {
+  // Com a pergunta aberta, Esc só volta para as configurações.
+  if (e.key !== "Escape" || $("leave").open) return;
+  e.preventDefault();
+  leave();
+});
+$("leaveDiscard").onclick = () => window.settings.close();
+$("leaveSave").onclick = () => {
+  $("leave").close();
+  $("form").requestSubmit();
 };
-$("cancel").onclick = () => window.settings.close();
-document.addEventListener("keydown", (e) => e.key === "Escape" && window.settings.close());
 
 window.settings.get().then((c) => {
   $("serverUrl").value = c.serverUrl;
@@ -55,24 +72,14 @@ window.settings.get().then((c) => {
   $("cardOpacity").value = c.cardOpacity;
   $("toastDelay").value = c.toastDelay;
   $("toasts").checked = c.toasts;
-  $("openAtLogin").checked = c.openAtLogin;
-  if (c.update) showUpdate(c.update);
-  else $("version").textContent = `Versão ${c.version}.`;
-  sync();
+  saved = JSON.stringify(values());
+  refresh();
 });
 
 $("form").addEventListener("submit", async (e) => {
   e.preventDefault();
   document.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
-  const result = await window.settings.save({
-    serverUrl: $("serverUrl").value,
-    shortcuts: { toggle: $("toggle").value, pin: $("pin").value, step: $("step").value },
-    corner: $("corner").value,
-    cardOpacity: Number($("cardOpacity").value),
-    toastDelay: Number($("toastDelay").value),
-    toasts: $("toasts").checked,
-    openAtLogin: $("openAtLogin").checked,
-  });
+  const result = await window.settings.save(values());
   if (result?.ok) return window.settings.close();
   $("error").textContent = result?.error ?? "Não foi possível salvar.";
   if (result?.field) {

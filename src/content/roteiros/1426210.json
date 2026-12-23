@@ -1,0 +1,196 @@
+{
+  "appId": 1426210,
+  "name": "It Takes Two",
+  "updatedAt": "2026-12-23",
+  "summary": "Platina leve e toda em dupla, de 11 a 15 horas. Nada se perde, porque dá para voltar em qualquer trecho pela seleção de capítulos. O que mais pega é a escalada da torre infernal no Relógio Cuco. Várias conquistas são individuais, então cada um precisa fazer a sua.",
+  "playthroughs": 1,
+  "estHours": 13,
+  "stages": [
+    {
+      "title": "A Árvore",
+      "body": "Chame a mesma pessoa para o jogo todo, no sofá ou online por convite. Olhe sempre os cantos antes de seguir, porque os minijogos têm um pandeiro roxo flutuando em cima. Aqui saem duas conquistas rápidas.",
+      "achievements": [
+        "Achievement_GOSCC_3",
+        "Achievement_GOSCC_4"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Quarto da Rose",
+      "body": "É o capítulo com mais conquistas, oito no total. Vá devagar em cada brinquedo grande e só avance quando os dois tiverem recebido o aviso. Se alguém ficou sem, recarregue o último checkpoint.",
+      "achievements": [
+        "Achievement_GOSCC_5",
+        "Achievement_GOSCC_6",
+        "Achievement_GOSCC_7",
+        "Achievement_GOSCC_9",
+        "Achievement_GOSCC_8",
+        "Achievement_GOSCC_10",
+        "Achievement_GOSCC_11",
+        "Achievement_GOSCC_12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Relógio Cuco e Globo de Neve",
+      "body": "As duas primeiras ficam em \"Gates of Time\", e as outras quatro na neve e debaixo d'água. Reserve paciência para a torre. O resto é passeio.",
+      "achievements": [
+        "Achievement_GOSCC_13",
+        "Achievement_GOSCC_14",
+        "Achievement_GOSCC_15",
+        "Achievement_GOSCC_16",
+        "Achievement_GOSCC_17",
+        "Achievement_GOSCC_18"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Jardim, Sótão e final",
+      "body": "Faltam só duas pequenas e o fim da história. Não pulem a banheira nem o pandeiro grande.",
+      "achievements": [
+        "Achievement_GOSCC_19",
+        "Achievement_GOSCC_20",
+        "Achievement_GOSCC_1"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Limpeza dos minijogos",
+      "body": "Abra a seleção de capítulos e veja quais minijogos ainda faltam. Entre na seção certa, ache o pandeiro roxo e pronto. Quem jogou com outra pessoa antes deve conferir os dois perfis.",
+      "achievements": [
+        "Achievement_GOSCC_2"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "Achievement_GOSCC_3": {
+      "how": "Na seção \"Captured\", não quebre logo as 8 travas vermelhas da plataforma redonda. Entre no caminho lateral e aperte o botão vermelho de ligar, aquele que avisam para não apertar. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_4": {
+      "how": "Em \"Deeply Rooted\", depois da vespa com morteiro, um de vocês posa no cenário e o outro tira a foto. Só ganha quem aparece na foto, então troquem de lugar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_5": {
+      "how": "Em \"Pillow Fort\", pule pelas almofadas à direita da lanterna até a prisão de plástico. Batam no chão e apertem os dois botões juntos. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_6": {
+      "how": "Em \"Spaced Out\", entre no portal amarelo, suba a torre de almofadas pela primeira plataforma de pulo e gire a antena até captar as 4 frequências. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_7": {
+      "how": "No mesmo portal amarelo de \"Spaced Out\", quem muda de tamanho encolhe e fica na ponta de baixo da rampa. O outro pula e bate com força na parte de cima, lançando o parceiro. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_9": {
+      "how": "Em \"Hopscotch\", passe reto do caminho da história até o carrinho na rampa vermelha. Um senta e o outro puxa até a metade e solta, para ele voar por dentro do aro. Os relatos divergem se vale para os dois, então repitam trocando de lugar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_8": {
+      "how": "Em \"Hopscotch\", depois da rampa do carrinho, junte as 4 moedas na frente do porquinho e coloque nas costas dele. Quando ele virar, pule na barriga. Só ganha quem quebra: recarreguem o checkpoint para o outro fazer.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_10": {
+      "how": "Em \"Dino Land\", um monta no dinossauro de brinquedo e levanta o outro em uma plataforma. Alinhe a cabeça com o parceiro e morda. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_11": {
+      "how": "Em \"Once Upon a Time\", vá até o fim do pátio, pegue a direita e pule entre os rolos nas costas da impressora. Cada um precisa pular.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_12": {
+      "how": "Também em \"Once Upon a Time\", espere ao lado dos trilhos do pátio e pule em cima do trem quando passar. Cada um precisa subir.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_13": {
+      "how": "A mais difícil da lista. Em \"Gates of Time\", apertem juntos os dois botões ao lado da placa HELLTOWER do parque para erguer a torre e subam até o topo. Cada um precisa chegar.",
+      "steps": [
+        "Aprenda o ritmo das plataformas antes de pular",
+        "Suba com pulos de parede no tempo certo e sem pressa",
+        "Se cair, recomece do início da escalada",
+        "Se travar, jogadores contam que dá para trocar de personagem e tentar com os poderes do outro"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_14": {
+      "how": "Em \"Gates of Time\", peguem o barco juntos rio abaixo e entrem na casinha do lado direito. Cada um precisa entrar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_15": {
+      "how": "Em \"Winter Village\", ligue as torres e use os ímãs para empurrar as 4 tartaruguinhas, 2 vermelhas e 2 azuis, até a mãe. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_16": {
+      "how": "Em \"Winter Village\", toque o sino da torre da esquerda. Depois use o ímã no balanço vermelho, na beira do penhasco, até girar quem está nele. Vale para os dois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_17": {
+      "how": "Em \"Beneath the Ice\", saia da estação submarina e use os arpões do barquinho perto da Ice Race para pescar e alimentar as focas. Cada um dá o seu peixe.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_18": {
+      "how": "Em \"Beneath the Ice\", nade até o navio pirata ao longe, abra o baú atrás do leme e coloque o chapéu. Cada um coloca o seu.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_19": {
+      "how": "No Jardim, em \"Green Fingers\", vença o Burrower e entre na piscina de spa logo depois. Cada um precisa sentar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_20": {
+      "how": "No Sótão, em \"Symphony\", pegue a mochila a jato, entre no pandeiro grande na frente da cúpula dourada e sentem nos dois bancos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_1": {
+      "how": "Terminem a história juntos. Não tem como perder.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_2": {
+      "how": "Encontre os 25 minijogos da campanha. Basta descobrir, não precisa jogar nem ganhar.",
+      "steps": [
+        "Procure o pandeiro roxo flutuando em cada área",
+        "Olhe na seleção de capítulos quais ainda estão apagados",
+        "Volte só nas seções que faltam"
+      ],
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/it-takes-two-trophy-guide-roadmap/",
+      "title": "PowerPyx: It Takes Two Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/it-takes-two-all-minigame-locations/",
+      "title": "PowerPyx: It Takes Two All Minigame Locations"
+    },
+    {
+      "url": "https://platget.com/guides/it-takes-two-trophy-guide",
+      "title": "PlatGet: It Takes Two Trophy Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/it-takes-two/",
+      "title": "Nerd Burglars: It Takes Two Trophy Guide"
+    }
+  ]
+}

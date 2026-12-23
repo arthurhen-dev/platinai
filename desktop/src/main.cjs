@@ -32,6 +32,8 @@ let settingsWindow = null;
 let loginWindow = null;
 let tray = null;
 let quitting = false;
+/** A janela de configurações tem mudança por salvar */
+let unsaved = false;
 let failed = [];
 let signedIn = false;
 /** Entrada dos celulares pareados pelo Wi-Fi. */
@@ -465,8 +467,15 @@ function openSettings() {
   });
   settingsWindow.webContents.on("will-navigate", (e) => e.preventDefault());
   settingsWindow.webContents.setWindowOpenHandler(() => ({ action: "deny" }));
+  // Fechar com mudança por salvar pergunta antes. Sair do programa ou atualizar não fica preso nisso.
+  settingsWindow.on("close", (e) => {
+    if (quitting || !unsaved || settingsWindow.webContents.isCrashed()) return;
+    e.preventDefault();
+    settingsWindow.webContents.send("settings:leave");
+  });
   settingsWindow.on("closed", () => {
     settingsWindow = null;
+    unsaved = false;
     registerShortcuts();
     // Volta para onde a pessoa estava quando abriu as configurações.
     if (!quitting && before !== "hidden") setMode(before);
@@ -496,7 +505,6 @@ function applyConfig(next) {
   const moved = next.serverUrl !== config.serverUrl;
   config = next;
   store.save(app.getPath("userData"), config);
-  if (app.isPackaged) app.setLoginItemSettings({ openAtLogin: config.openAtLogin });
   if (moved) {
     loadOverlay();
     loadMain();
@@ -532,7 +540,7 @@ ipcMain.on("overlay:unlocks", (e, list) => {
     if (unlock && unlock.appId === state.appId && unlock.at >= (state.since ?? Infinity) - 60_000) toasts.add(unlock);
   }
 });
-ipcMain.handle("settings:get", (e) => (isSettings(e) ? { ...config, embedded: store.EMBEDDED, version: app.getVersion(), update: publicUpdate() } : null));
+ipcMain.handle("settings:get", (e) => (isSettings(e) ? { ...config, embedded: store.EMBEDDED } : null));
 
 // ───────────── Celular ─────────────
 
@@ -603,14 +611,27 @@ async function install() {
 
 ipcMain.handle("app:update", (e) => (isMain(e) ? publicUpdate() : null));
 ipcMain.handle("app:install", (e) => (isMain(e) ? install() : null));
-ipcMain.handle("settings:install", (e) => (isSettings(e) ? install() : null));
-ipcMain.handle("settings:update", async (e) => {
-  if (!isSettings(e)) return null;
+/** `reached` separa "não há versão nova" de "não deu para conferir". */
+ipcMain.handle("app:check", async (e) => {
+  if (!isMain(e) || !updater) return null;
   await updater.check(true);
-  return publicUpdate();
+  return { update: publicUpdate(), reached: updater.reached };
 });
 
-ipcMain.on("settings:close", (e) => isSettings(e) && settingsWindow.close());
+ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin } : null));
+ipcMain.handle("app:open-at-login", (e, on) => {
+  if (!isMain(e)) return null;
+  remember({ openAtLogin: on === true });
+  if (app.isPackaged) app.setLoginItemSettings({ openAtLogin: config.openAtLogin });
+  return config.openAtLogin;
+});
+
+ipcMain.on("settings:unsaved", (e, value) => isSettings(e) && (unsaved = value === true));
+ipcMain.on("settings:close", (e) => {
+  if (!isSettings(e)) return;
+  unsaved = false;
+  settingsWindow.close();
+});
 ipcMain.on("settings:test", (e, corner) => {
   if (!isSettings(e)) return;
   const { corner: safe } = store.normalize({ corner }, config);

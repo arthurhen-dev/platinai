@@ -8,7 +8,7 @@ import { PhoneLink } from "@/components/phone-link";
 import { PushToggle } from "@/components/push-toggle";
 import { InstallApp } from "@/components/pwa";
 import { DeleteAccount, FullSync, GameList, LeaveButton, LeaveEverywhere, PreferencesForm } from "@/components/settings";
-import { ProgramSettings } from "@/components/program-settings";
+import { OverlaySettings, ProgramSection } from "@/components/program-settings";
 import { MotionToggle, ThemePicker } from "@/components/theme-picker";
 import { Button } from "@/components/ui/button";
 import { env, localMode } from "@/lib/env";
@@ -96,17 +96,14 @@ export default async function SettingsPage() {
         )}
       </Section>
 
-      <Section title="PC">
-        <p className="text-ink-2">
-          Atalhos e avisos por cima do jogo.
-        </p>
-        <ProgramSettings />
-        {overlayUrl && (
-          <Button asChild className="mt-4">
+      <OverlaySettings />
+      {overlayUrl && (
+        <Section title="Programa de PC">
+          <Button asChild>
             <a href={overlayUrl}>Baixar para Windows</a>
           </Button>
-        )}
-      </Section>
+        </Section>
+      )}
 
       <Section title="Privacidade">
         {!demo && (
@@ -117,7 +114,6 @@ export default async function SettingsPage() {
               </a>
             </Button>
             <p className="mt-2 text-sm text-ink-2">
-              
               <Link href="/privacidade" className="underline decoration-edge underline-offset-4 hover:decoration-ink">
                 Política de privacidade
               </Link>
@@ -126,6 +122,8 @@ export default async function SettingsPage() {
         )}
         <DeleteAccount demo={demo} local={local} />
       </Section>
+
+      <ProgramSection />
     </div>
   );
 }

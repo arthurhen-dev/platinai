@@ -15,7 +15,6 @@ export interface Roteiro {
 }
 
 const find = (appId: number) => ROTEIROS.get(appId) ?? null;
-export const hasRoteiro = (appId: number) => ROTEIROS.has(appId);
 const stamp = (r: Roteiro) => `${r.updatedAt}T12:00:00Z`;
 
 export function roteiroGuide(appId: number): PlatinumGuide | null {

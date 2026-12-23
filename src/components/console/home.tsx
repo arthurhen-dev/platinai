@@ -12,6 +12,7 @@ import { GameCover, GeneratedCover, useScene } from "../art";
 import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
+import { Medal } from "../medal";
 import { FadingArt } from "./fading-art";
 
 export interface ConsoleItem {
@@ -120,7 +121,10 @@ function Stage({ items, at, select, current: { game } }: View) {
         <div className="mt-[1.8dvh] flex items-center gap-4 text-lg">
           {!unread(game) && (
             <>
-              <span className="nums font-semibold">{p}%</span>
+              <span className="nums flex items-center gap-1.5 font-semibold">
+                <Medal className="size-[1.2em] text-blue-ink" />
+                {p}%
+              </span>
               <span className="h-1.5 w-56 overflow-hidden rounded-full bg-ink/20">
                 <span className={cn("block h-full rounded-full transition-[width] duration-300", p === 100 ? "plate" : "bg-ink")} style={{ width: `${p}%` }} />
               </span>
@@ -176,7 +180,16 @@ function Rental({ items, at, select, current: { game, why } }: View) {
                         <Mark className="mx-auto size-5 opacity-80" complete={gameState(g) === "completed"} />
                       </span>
                       <span className="spine-title absolute inset-x-0 bottom-14 top-12">{g.name}</span>
-                      <span className="nums absolute inset-x-1 bottom-2.5 rounded-[2px] bg-[#f3e6c8] py-0.5 text-center text-xs font-bold text-[#2a1212]">{unread(g) ? "…" : percent(g.unlocked, g.total)}</span>
+                      <span className="nums absolute inset-x-1 bottom-2.5 flex items-center justify-center gap-0.5 rounded-[2px] bg-[#f3e6c8] py-0.5 text-xs font-bold text-[#2a1212]">
+                        {unread(g) ? (
+                          "…"
+                        ) : (
+                          <>
+                            <Medal className="size-3" />
+                            {percent(g.unlocked, g.total)}
+                          </>
+                        )}
+                      </span>
                     </>
                   )}
                 </Link>
@@ -229,7 +242,12 @@ function Emerald({ items, at, select }: View) {
                 <GameCover game={g} small className="w-full rounded-md" />
                 <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
                   <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
-                  {!unread(g) && <span className="nums text-[0.9375rem] font-semibold">{p}%</span>}
+                  {!unread(g) && (
+                    <span className="nums flex shrink-0 items-center gap-1 text-[0.9375rem] font-semibold">
+                      <Medal className="size-[1.15em] text-blue-ink" />
+                      {p}%
+                    </span>
+                  )}
                 </span>
                 <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
                   <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
@@ -270,7 +288,12 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
               className={cn("display flex -skew-x-12 items-center justify-between gap-4 pl-6 pr-5 transition-[padding,font-size] duration-150", i === at ? "bg-cta py-4 text-2xl text-on-cta" : "py-2.5 text-lg text-ink-2 hover:text-ink")}
             >
               <span className="line-clamp-1 skew-x-12">{g.name}</span>
-              <span className="nums skew-x-12 text-base">{unread(g) ? "" : `${percent(g.unlocked, g.total)}%`}</span>
+              {!unread(g) && (
+                <span className="nums flex skew-x-12 items-center gap-1.5 text-base">
+                  <Medal className="size-[1.15em]" />
+                  {percent(g.unlocked, g.total)}%
+                </span>
+              )}
             </Link>
           </li>
         ))}
@@ -279,7 +302,12 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
         <p className="text-lg text-blue-ink">{why}</p>
         <h1 className="display mt-1 line-clamp-2 text-6xl">{game.name}</h1>
         <div className="mt-6 flex items-end gap-6">
-          {!unread(game) && <span className="display nums text-7xl leading-none">{p}%</span>}
+          {!unread(game) && (
+            <span className="display nums flex items-center gap-3 text-7xl leading-none">
+              <Medal className="size-[0.8em] text-blue-ink" />
+              {p}%
+            </span>
+          )}
           <span className="pb-1">
             <span className="block text-lg">{remaining(game)}</span>
             {game.playtimeMinutes > 0 && <span className="nums block text-ink-2">{hours(game.playtimeMinutes)}</span>}

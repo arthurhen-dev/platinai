@@ -22,9 +22,9 @@ export interface MissingItem {
 }
 
 /** Coluna esquerda: tudo que falta, a um clique. Some quando a mesma lista já ocupa o centro. */
-export function MissingList({ appId, items, hasGuide }: { appId: number; items: MissingItem[]; hasGuide: boolean }) {
+export function MissingList({ appId, items }: { appId: number; items: MissingItem[] }) {
   const path = usePathname();
-  const tab = useSearchParams().get("aba") ?? (hasGuide ? "roteiro" : "faltam");
+  const tab = useSearchParams().get("aba") ?? "roteiro";
   const [query, setQuery] = useState("");
   const shown = items.filter((i) => matches(i.name, query));
   if (tab === "faltam" && path === `/overlay/${appId}`) return null;

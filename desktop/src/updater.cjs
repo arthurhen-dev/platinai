@@ -60,6 +60,8 @@ class Updater {
     this.asked = 0;
     this.ready = null;
     this.checking = null;
+    /** A última conferência chegou a falar com o GitHub */
+    this.reached = false;
     /** Arquivo que já foi recusado: só é lido de novo se mudar. */
     this.rejected = null;
   }
@@ -82,6 +84,7 @@ class Updater {
   }
 
   async look(now) {
+    this.reached = false;
     const wanted = this.ready?.version ?? this.current;
     if (await this.fromFolder(wanted)) return;
     if (this.releases && (now || Date.now() - this.asked > EVERY)) {
@@ -116,6 +119,7 @@ class Updater {
     const res = await get(`${this.api}?per_page=5`, 15_000, { accept: "application/vnd.github+json" });
     if (!res.ok) return false;
     const list = await res.json();
+    this.reached = true;
     const files = (Array.isArray(list) ? list : [])
       .flatMap((r) => (Array.isArray(r?.assets) ? r.assets : []))
       .filter((a) => /\.exe$/i.test(a?.name) && Number.isSafeInteger(a.size) && String(a.browser_download_url).startsWith(`${this.releases}/download/`))

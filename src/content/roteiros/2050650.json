@@ -1,0 +1,370 @@
+{
+  "appId": 2050650,
+  "name": "Resident Evil 4",
+  "updatedAt": "2026-12-23",
+  "summary": "São umas seis jogadas do Leon, de 30 a 40 horas, e mais 10 a 15 horas da campanha da Ada, Caminhos Distintos. Não existe seleção de capítulo, então tesouro ou desafio perdido só volta em outra jogada. O que mais pega são as notas S+, que pedem jogo novo e relógio curto.",
+  "playthroughs": 6,
+  "estHours": 50,
+  "stages": [
+    {
+      "title": "Jogada 1: tudo que dá para pegar",
+      "body": "Jogue no Padrão com um guia de coletáveis aberto. Pegue tesouros, pedidos, Castelões e armas antes de sair de cada região. Se quiser facilitar, faça antes nota S nos mapas do modo Mercenários com o Leon para liberar a Handcannon.",
+      "achievements": [
+        "1",
+        "2",
+        "4",
+        "37",
+        "6",
+        "27",
+        "22",
+        "23",
+        "24",
+        "26",
+        "3",
+        "21",
+        "38",
+        "39"
+      ],
+      "warnings": [
+        "Não dá para voltar a uma área depois que a história avança: Vilarejo vai do capítulo 1 ao 6, Castelo do 7 ao 12 e Ilha do 13 ao 16.",
+        "Os tesouros não passam para o Novo Jogo+. Cada mapa precisa ser fechado inteiro na mesma jogada."
+      ]
+    },
+    {
+      "title": "Jogada 1: desafios de capítulo",
+      "body": "São momentos únicos da campanha. Faça um save manual antes de cada um e recarregue se der errado. Nenhum depende de dificuldade, então dá para tentar também nas jogadas seguintes no Assistido.",
+      "achievements": [
+        "7",
+        "13",
+        "5",
+        "8",
+        "14",
+        "17",
+        "9",
+        "18",
+        "19",
+        "16",
+        "10",
+        "15",
+        "11",
+        "12",
+        "20",
+        "28"
+      ],
+      "warnings": [
+        "Cada desafio tem capítulo certo. Se passar, só em outra jogada."
+      ]
+    },
+    {
+      "title": "Jogadas restritas no Assistido",
+      "body": "Use o Novo Jogo+ na dificuldade mais baixa. Uma volta junta pistola e faca com nunca falar com o Mercador. A outra é sem cura. Confira o contador do desafio depois de cada capítulo.",
+      "achievements": [
+        "35",
+        "36",
+        "34"
+      ],
+      "warnings": [
+        "Falar com o Mercador uma vez ou usar um item de cura já anula a jogada. Mantenha um save manual por capítulo."
+      ]
+    },
+    {
+      "title": "Profissional e notas S+",
+      "body": "Faça primeiro o Profissional em Novo Jogo+ com o lança-foguetes infinito. Depois vêm as duas corridas S+, que precisam começar do zero. Pule todas as cenas e siga reto.",
+      "achievements": [
+        "32",
+        "30",
+        "33",
+        "29",
+        "31",
+        "25"
+      ],
+      "warnings": [
+        "As notas S+ no Padrão e no Intenso só valem em jogo novo. No Novo Jogo+ você não consegue.",
+        "Se morrer, volte ao menu principal e carregue o último save, porque a morte soma no tempo."
+      ]
+    },
+    {
+      "title": "Caminhos Distintos, a história da Ada",
+      "body": "É um DLC à parte, de 10 a 15 horas para fazer tudo. Jogue uma vez com calma no Padrão e aprenda o caminho. Depois busque a Chicago Sweeper e feche com o S+ no Profissional.",
+      "achievements": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "1": {
+      "how": "Aperte o botão de aparar com a faca na hora do golpe. O tutorial no começo do capítulo 2 ensina.",
+      "missable": false,
+      "online": false
+    },
+    "2": {
+      "how": "Faça qualquer melhoria de arma no Mercador.",
+      "missable": false,
+      "online": false
+    },
+    "4": {
+      "how": "Aceite um pedido do Mercador, cumpra e volte nele para receber.",
+      "missable": false,
+      "online": false
+    },
+    "37": {
+      "how": "Termine uma rodada em qualquer galeria de tiro. A primeira aparece no capítulo 3.",
+      "missable": null,
+      "online": false
+    },
+    "6": {
+      "how": "Quebre um Castelão Mecânico. Um tiro ou uma facada resolve.",
+      "missable": false,
+      "online": false
+    },
+    "27": {
+      "how": "Quebre os 16 Castelões Mecânicos. A conta soma entre saves, então dá para pegar depois os que faltarem.",
+      "missable": false,
+      "online": false
+    },
+    "22": {
+      "how": "Pegue todos os tesouros do mapa do vilarejo, capítulos 1 a 6, na mesma jogada. Confira o mapa antes de enfrentar o Méndez.",
+      "missable": true,
+      "online": false
+    },
+    "23": {
+      "how": "Pegue todos os tesouros do mapa do castelo, capítulos 7 a 12, na mesma jogada. Confira antes da luta com o Salazar.",
+      "missable": true,
+      "online": false
+    },
+    "24": {
+      "how": "Pegue todos os tesouros do mapa da ilha, capítulos 13 a 16, na mesma jogada. Confira antes de seguir para o Saddler.",
+      "missable": true,
+      "online": false
+    },
+    "26": {
+      "how": "Conclua todos os pedidos do Mercador. O progresso passa para o Novo Jogo+, mas os pedidos de cada área fecham quando você avança, então faça na hora.",
+      "missable": null,
+      "online": false
+    },
+    "3": {
+      "how": "Leve uma arma até a melhoria exclusiva. Ela aparece a partir do capítulo 7: melhore tudo da arma ou use um Exclusive Upgrade Ticket, que custa 30 espinélios.",
+      "missable": false,
+      "online": false
+    },
+    "21": {
+      "how": "Venda um tesouro só por 100 mil ptas ou mais. A Elegant Crown, dos capítulos 11 e 13, resolve com cinco gemas de cores diferentes. Encaixe todas antes de vender.",
+      "missable": true,
+      "online": false
+    },
+    "38": {
+      "how": "Tire S nas 12 provas das galerias de tiro, espalhadas pelos capítulos 3, 9, 11, 14 e 15. Cumpra o objetivo bônus, porque a rodada extra quase garante a nota. Se errar, saia e recomece.",
+      "missable": null,
+      "online": false
+    },
+    "39": {
+      "how": "Alinhe 5 alvos e acerte todos com um único tiro de fuzil de precisão. O mais fácil é na galeria do capítulo 14.",
+      "missable": null,
+      "online": false
+    },
+    "7": {
+      "how": "Vença o Del Lago no fim do capítulo 3, acertando com os arpões do barco. Faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "13": {
+      "how": "No capítulo 3, na entrada da pedreira, jogue uma granada de atordoamento no meio do bando de corvos. Eles contam como inimigos.",
+      "missable": true,
+      "online": false
+    },
+    "5": {
+      "how": "No capítulo 5, deixe um inimigo pegar a Ashley e sair andando. Aí corra e use a faca nele. Atirar enquanto ele ainda está levantando ela não conta.",
+      "missable": true,
+      "online": false
+    },
+    "8": {
+      "how": "Vença o Méndez no fim do capítulo 6. Vem com a história.",
+      "missable": false,
+      "online": false
+    },
+    "14": {
+      "how": "No capítulo 7, mate um Garrador só com facas. Ande agachado por trás dele para bater de graça e não use arma de fogo na luta.",
+      "missable": true,
+      "online": false
+    },
+    "17": {
+      "how": "Nos capítulos 7 e 8, use o canhão do castelo em um inimigo comum. Acertar outros alvos do canhão não vale.",
+      "missable": true,
+      "online": false
+    },
+    "9": {
+      "how": "No capítulo 10, mate o Verdugo em vez de só fugir. Atraia ele até os jatos de nitrogênio líquido, ataque enquanto está congelado e repita.",
+      "missable": true,
+      "online": false
+    },
+    "18": {
+      "how": "No capítulo 11, passe os dois trechos de carrinho sem levar dano. Pode recarregar o save automático quando errar.",
+      "missable": true,
+      "online": false
+    },
+    "19": {
+      "how": "No capítulo 12, suba a torre do relógio sem nenhum inimigo cair no elevador. Atire neles antes de pisarem e não volte para trás, senão o checkpoint muda.",
+      "missable": true,
+      "online": false
+    },
+    "16": {
+      "how": "No capítulo 12, espere o Salazar abrir a boca na luta e jogue uma granada lá dentro.",
+      "missable": true,
+      "online": false
+    },
+    "10": {
+      "how": "Vença o Salazar no fim do capítulo 12. Vem com a história.",
+      "missable": false,
+      "online": false
+    },
+    "15": {
+      "how": "No capítulo 13, use a mira térmica em um fuzil de precisão, alinhe dois parasitas do Regenerador e atire uma vez. O que sai do segundo tanque da esquerda é o mais fácil.",
+      "missable": true,
+      "online": false
+    },
+    "11": {
+      "how": "Vença o Krauser no capítulo 14. Vem com a história.",
+      "missable": false,
+      "online": false
+    },
+    "12": {
+      "how": "Vença o Saddler no capítulo 16. Vem com a história.",
+      "missable": false,
+      "online": false
+    },
+    "20": {
+      "how": "No fim do capítulo 16, fuja na moto aquática sem bater em nada. Reduza nas partes cheias e recarregue se encostar.",
+      "missable": true,
+      "online": false
+    },
+    "28": {
+      "how": "Termine a história no Padrão ou acima. Sai já na primeira jogada, se você não baixar para o Assistido.",
+      "missable": false,
+      "online": false
+    },
+    "35": {
+      "how": "Termine usando só facas e pistolas. Chegue com a Blacktail totalmente melhorada e a Primal Knife, que você libera quebrando os 16 Castelões. A Handcannon não conta como pistola.",
+      "steps": [
+        "Pode usar: barris explosivos e os arpões contra o Del Lago",
+        "Pode usar: canhões do castelo (capítulos 7 e 8) e a bola de demolição (capítulo 14)",
+        "Pode usar: metralhadoras fixas da ilha (capítulo 15)",
+        "Pode usar: o lança-foguetes final contra o Saddler (capítulo 16)"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "36": {
+      "how": "Termine sem conversar com o Mercador. Junte com a de facas e pistolas, já que as armas vêm prontas da jogada anterior.",
+      "missable": false,
+      "online": false
+    },
+    "34": {
+      "how": "Termine sem usar nenhum item de cura. O chapéu de galinha, prêmio do S+ no Intenso, ajuda bastante, então deixe para depois dele. Chegue ao Krauser do capítulo 11 com pelo menos 70% da vida.",
+      "missable": false,
+      "online": false
+    },
+    "32": {
+      "how": "Termine no Profissional. Pode ser em Novo Jogo+: o lança-foguetes infinito custa 2 milhões de ptas. Tente ficar abaixo de 7 horas para tirar A e ganhar a Chicago Sweeper.",
+      "missable": false,
+      "online": false
+    },
+    "30": {
+      "how": "Termine no Intenso ou acima. Sai junto com o S+ no Intenso ou com o Profissional.",
+      "missable": false,
+      "online": false
+    },
+    "33": {
+      "how": "Termine em menos de 8 horas no relógio do jogo. Qualquer uma das corridas S+ já dá esta.",
+      "missable": false,
+      "online": false
+    },
+    "29": {
+      "how": "Comece um jogo novo no Padrão e termine em menos de 5 horas.",
+      "steps": [
+        "Pule cenas e lute só quando a porta exigir",
+        "Pause de verdade para respirar; o inventário não para o relógio",
+        "Compre um lança-foguetes para o Salazar e outro para o Saddler",
+        "Anote o tempo a cada capítulo e compare"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "31": {
+      "how": "Comece um jogo novo no Intenso e termine em menos de 5 horas e 30 minutos. Use a mesma rota do Padrão, guardando recursos para os chefes.",
+      "missable": false,
+      "online": false
+    },
+    "25": {
+      "how": "Tenha em mãos todas as armas pelo menos uma vez. Pode vender depois.",
+      "steps": [
+        "Handcannon: nota S nos três mapas do Mercenários com o Leon e compra na loja de extras",
+        "Chicago Sweeper: termine o Profissional com nota A",
+        "Primal Knife: quebre os 16 Castelões",
+        "Lança-foguetes infinito: à venda só no Novo Jogo+",
+        "O resto: compre no Mercador ou ache pelo mapa"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "40": {
+      "how": "Vença o El Gigante no fim do capítulo 3 de Caminhos Distintos. Vem com a história.",
+      "missable": false,
+      "online": false
+    },
+    "41": {
+      "how": "Vença a Pesanta no capítulo 5. A luta tem duas fases e abre brechas para golpes corpo a corpo.",
+      "missable": false,
+      "online": false
+    },
+    "42": {
+      "how": "Vença o Saddler no fim de Caminhos Distintos. Vem com a história.",
+      "missable": false,
+      "online": false
+    },
+    "43": {
+      "how": "Termine Caminhos Distintos no Padrão ou acima.",
+      "missable": false,
+      "online": false
+    },
+    "44": {
+      "how": "Termine Caminhos Distintos no Intenso ou acima. Terminar no Profissional já cobre esta.",
+      "missable": false,
+      "online": false
+    },
+    "45": {
+      "how": "Termine Caminhos Distintos no Profissional. Faça em Novo Jogo+ com as armas melhoradas e mire na nota A, em até 4 horas, para liberar a Chicago Sweeper.",
+      "missable": false,
+      "online": false
+    },
+    "46": {
+      "how": "Tire S+ no Profissional em Caminhos Distintos, a mais difícil do DLC. Use a Chicago Sweeper com o Exclusive Upgrade Ticket, que deixa a munição infinita.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/resident-evil-4-remake-trophy-guide-roadmap/",
+      "title": "PowerPyx: Resident Evil 4 Remake Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/resident-evil-4-remake-separate-ways-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Separate Ways DLC Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/guide/resident-evil-4-remake/page/3",
+      "title": "PowerPyx: RE4 Remake Collectibles Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/resident-evil-4-remake/",
+      "title": "Nerd Burglars: Resident Evil 4 Trophy Guide"
+    }
+  ]
+}

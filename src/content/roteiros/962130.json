@@ -1,0 +1,354 @@
+{
+  "appId": 962130,
+  "name": "Grounded",
+  "updatedAt": "2026-12-23",
+  "summary": "São dois finais: um normal e outro depois de ligar o REMIX.R, o Novo Jogo+ de Grounded. O guia do PSNProfiles estima umas 60 horas. O que mais pega é o Boletim com 100%, que cobra cartas, marcos, molares, cores, itens de dados, chefes e a defesa de todos os MIX.Rs no mesmo mundo.",
+  "playthroughs": 2,
+  "estHours": 60,
+  "stages": [
+    {
+      "title": "Primeiros dias no quintal",
+      "body": "Analise tudo que pegar, salve o BURG.L e gaste a Ciência na Estação ASL. Monte uma base simples com espeto, cadeira e cesta, porque várias conquistas pequenas saem dela. Adote um bichinho cedo e já vá marcando locais novos no mapa.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_0",
+        "NEW_ACHIEVEMENT_1_3",
+        "NEW_ACHIEVEMENT_1_5",
+        "NEW_ACHIEVEMENT_1_4",
+        "NEW_ACHIEVEMENT_1_6",
+        "NEW_ACHIEVEMENT_1_8",
+        "NEW_ACHIEVEMENT_1_18",
+        "NEW_ACHIEVEMENT_1_26",
+        "NEW_ACHIEVEMENT_1_15",
+        "NEW_ACHIEVEMENT_1_12",
+        "NEW_ACHIEVEMENT_1_7"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Equipamento e treino de combate",
+      "body": "Suba para armas e armaduras melhores antes de encarar laboratório difícil. Treine o bloqueio perfeito com ácaros, que batem fraco, porque os chefes cobram isso. Leve arco sempre que sair.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_10",
+        "NEW_ACHIEVEMENT_1_14",
+        "NEW_ACHIEVEMENT_1_13",
+        "NEW_ACHIEVEMENT_1_9",
+        "NEW_ACHIEVEMENT_1_16",
+        "NEW_ACHIEVEMENT_1_25",
+        "NEW_ACHIEVEMENT_1_17",
+        "NEW_ACHIEVEMENT_1_11",
+        "NEW_ACHIEVEMENT_1_27",
+        "NEW_ACHIEVEMENT_1_24",
+        "NEW_ACHIEVEMENT_1_22",
+        "NEW_ACHIEVEMENT_1_23"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Laboratórios e história",
+      "body": "Feche os laboratórios da Sebe, da Lagoa e do Formigueiro Negro, encontre o Dr. Tully e prepare o coquetel. Antes de crescer, decida se já quer buscar o Boletim de 100% nesse mesmo mundo.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_1",
+        "NEW_ACHIEVEMENT_1_2",
+        "NEW_ACHIEVEMENT_1_21",
+        "NEW_ACHIEVEMENT_1_29",
+        "NEW_ACHIEVEMENT_1_28",
+        "NEW_ACHIEVEMENT_1_31",
+        "NEW_ACHIEVEMENT_2_3"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Chefes e coisas opcionais",
+      "body": "Cada chefe opcional também conta para o Boletim. Faça um de cada vez, com a arma do elemento certo. No caminho, resolva as formigas-rainhas, a lata da Fumaça e o conforto da base.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_19",
+        "NEW_ACHIEVEMENT_1_30",
+        "NEW_ACHIEVEMENT_2_5",
+        "NEW_ACHIEVEMENT_2_8",
+        "NEW_ACHIEVEMENT_2_1",
+        "NEW_ACHIEVEMENT_1_20",
+        "NEW_ACHIEVEMENT_2_10",
+        "NEW_ACHIEVEMENT_2_6",
+        "NEW_ACHIEVEMENT_2_7"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Boletim com 100%",
+      "body": "Agora é limpar o que falta: cartas, marcos, cores, molares, itens de dados, loja do BURG.L e MIX.Rs. Só depois faça o final de novo. Não ligue o REMIX.R antes disso, porque ele acrescenta mais molares ao mapa.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_2_0",
+        "NEW_ACHIEVEMENT_2_2",
+        "NEW_ACHIEVEMENT_2_9",
+        "NEW_ACHIEVEMENT_2_4"
+      ],
+      "warnings": [
+        "Feche o Boletim de 100% antes de ligar o REMIX.R: no Novo Jogo+ aparecem 66 molares a mais, segundo jogadores no Reddit."
+      ]
+    },
+    {
+      "title": "Novo Jogo+",
+      "body": "Ligue o REMIX.R e faça a história mais uma vez. Suas construções ficam, então com base e tirolesas prontas a segunda volta anda bem rápido.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_2_11",
+        "NEW_ACHIEVEMENT_2_12"
+      ],
+      "warnings": [
+        "Ligar o REMIX.R começa o Novo Jogo+. Só faça quando não quiser mais nada do mundo atual."
+      ]
+    }
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_1_0": {
+      "how": "Resolva o mistério do Laboratório do Carvalho e resgate o BURG.L depois da explosão. Faz parte do começo da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_3": {
+      "how": "Junte Ciência Bruta e compre qualquer melhoria em uma Estação ASL.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_5": {
+      "how": "Coloque 15 recursos diferentes no analisador de uma Field Station. Analise todo material novo assim que pegar, porque isso também sobe o Poder Cerebral.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_4": {
+      "how": "Ganhe a primeira mutação. Ela vem cedo, só de jogar normalmente.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_6": {
+      "how": "Construa o Espeto para Assar e asse carne de inseto, de pulgão ou de gorgulho, por exemplo.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_8": {
+      "how": "Construa uma cadeira qualquer e sente nela.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_18": {
+      "how": "Ofereça a comida certa a um pulgão, um gorgulho ou um mosquito gordinho (Meaty Gnat) para virar seu bicho de estimação. Você precisa da papa que ele come (slurry) e de uma casinha de pet na base.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_26": {
+      "how": "Abra o Modo Foto pelo jogo e tire uma foto. Dá para fazer em um minuto.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_15": {
+      "how": "Descubra 20 locais do mapa. Existem mais de 100, então sai sozinho explorando. Continue anotando os que faltam, porque o Boletim final cobra todos.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_12": {
+      "how": "Pegue 10 esquemas de cores do SCA.B espalhados pelo quintal. São 51 no total e o Boletim final pede todos.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_7": {
+      "how": "Construa a Tabela de Basquete, afaste mais de 40 cm (a medida do jogo) e arremesse até acertar.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_10": {
+      "how": "Vista as peças de um conjunto completo de Nível 2, como o de joaninha ou o de abelha.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_14": {
+      "how": "Libere os Tijolos de Cogumelo e construa qualquer peça com eles.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_13": {
+      "how": "Beba 5 batidas do tipo fortificada, feitas com broto de músculo (Muscle Sprout) no liquidificador. Precisa ser receita que você já memorizou.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_9": {
+      "how": "Bloqueie no tempo exato 10 vezes seguidas. Os ácaros são o alvo mais tranquilo para treinar. Errou um, a contagem recomeça.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_16": {
+      "how": "Derrote uma aranha-lobo. Vá com armadura de Nível 2, cura no atalho e o bloqueio perfeito em dia.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_25": {
+      "how": "Acerte e mate um inseto voador com flecha a mais de 30 cm. Os mosquitos (gnats) são os mais fáceis, porque caem com pouco dano.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_17": {
+      "how": "Ache uma tirolesa montada pelos adolescentes, com mais de 100 cm, e desça por ela. Tirolesa construída por você não conta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_11": {
+      "how": "Crie qualquer item de Nível 3, como a Mint Mace ou o machado de cupim.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_27": {
+      "how": "Faça flechas de nível 3, com lascas (Splinters) e pelo de ácaro (Dust Mite Fuzz).",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_24": {
+      "how": "Leve um item de nível 3 até o nível máximo na Estação de Metalurgia. As melhorias finais gastam quartzito (Quartzite).",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_22": {
+      "how": "Use 20 Molares de Leite comuns na Estação ASL. Para quebrar os molares você precisa de martelo de Nível 2 ou melhor.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_23": {
+      "how": "Chegue ao Poder Cerebral 10. O caminho mais rápido é analisar todo material novo que aparecer.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_1": {
+      "how": "Atravesse o Laboratório da Sebe até o fim. É etapa da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_2": {
+      "how": "Complete o Laboratório da Lagoa, que fica debaixo d'água. Também é da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_21": {
+      "how": "Complete o Laboratório do Formigueiro Negro, mais uma parada da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_29": {
+      "how": "Vença o Homiga no Undershed Lab, durante a história. O guia recomenda a Mint Mace para essa luta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_28": {
+      "how": "Encontre o Dr. Wendell Tully no Undershed Lab. Vem com a história, na mesma região do Homiga.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_31": {
+      "how": "Prepare o Coquetel de Gigantar e segure a defesa até ele ficar pronto. É a reta final da história, então chegue com a melhor armadura e bastante cura.",
+      "missable": null,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_3": {
+      "how": "Termine a história e volte ao tamanho normal. Não precisa de 100% no Boletim para esta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_19": {
+      "how": "Mate a Aranha-mãe da Sebe. O guia indica arma do tipo picante (Spicy).",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_30": {
+      "how": "Derrote o Louva-a-deus. Dano de sal é o mais indicado.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_5": {
+      "how": "Mate a Rainha Vespa no Brawny Boy Bin.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_8": {
+      "how": "Derrote a Aranha-mãe Infectada. O guia trata como o chefe mais forte do jogo e sugere arma do tipo Fresh.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_1": {
+      "how": "Derrote o Diretor Schmector no Castelo de Mordoc.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_20": {
+      "how": "Tampe o cilindro da Fumaça com um Gum Nugget. O mundo muda depois disso, então pegue antes o que você quiser daquela área como ela está.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_10": {
+      "how": "Resolva as três formigas-rainhas. Você interage com cada uma usando uma comida própria: suculenta (Juicy), venenosa (Poison) ou infectada (Infected).",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_6": {
+      "how": "Coloque um item no Super Duper e faça a cópia. Qualquer item serve.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_7": {
+      "how": "Encha a base de móveis aconchegantes até o conforto chegar ao nível 5, o máximo, e relaxe ali dentro.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_0": {
+      "how": "Desbloqueie todas as cartas de criatura, espiando cada bicho com o PEEP.R. As dos chefes entram sozinhas na luta. Confira a lista e procure os insetos de cada região que faltam.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_2": {
+      "how": "Defenda todos os MIX.Rs, contando os Super. O guia fala em 5 comuns e 3 Super. Leve reparo e cura, e cerque o aparelho antes de ligar.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_9": {
+      "how": "Conclua as 100 missões da lista do BURG.L. Pegue sempre algumas antes de sair para explorar, para não ficarem todas para o fim.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_4": {
+      "how": "Termine o jogo com 100% no Boletim. Molares extras do Novo Jogo+ não são exigidos.",
+      "steps": [
+        "Compre tudo na loja de ciência do BURG.L e chegue ao Poder Cerebral máximo",
+        "Pegue todos os Molares de Leite e Megamolares: 78 comuns e 45 Mega, segundo o Reddit",
+        "Ache todos os marcos, as 51 cores do SCA.B e todas as cartas (formiga bebê, douradas e anomalias ficam de fora)",
+        "Junte os itens de dados. Um jogador garante que os 3 Duper Disks e as estatuetas também contam",
+        "Defenda todos os MIX.Rs e Super MIX.Rs",
+        "Derrote Schmector, Aranha-mãe, Louva-a-deus, Rainha Vespa e Aranha-mãe Infectada"
+      ],
+      "missable": null,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_11": {
+      "how": "Ative o REMIX.R. Antes disso você precisa ter vencido o JavaMatic, a Aranha-mãe, o Louva-a-deus e a Rainha Vespa.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_12": {
+      "how": "Com o REMIX.R ligado, termine a história e cresça de novo. Não precisa de 100% desta vez.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://metaforge.app/grounded/complete-grounded-achievement-guide",
+      "title": "MetaForge: Complete Grounded Achievement Guide"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/20427-grounded-trophy-guide",
+      "title": "PSNProfiles: Grounded Trophy Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/app/962130/discussions/0/4358997660743986319",
+      "title": "Steam: discussão sobre a conquista Voltar a Crescer"
+    },
+    {
+      "url": "https://axebps-redlib.hf.space/r/GroundedGame/comments/1eipc7z/grounded_super_win_guide_for_14_and_gotta_peep",
+      "title": "Reddit r/GroundedGame: Super Win Guide for 1.4"
+    }
+  ]
+}

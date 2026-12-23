@@ -28,7 +28,7 @@ export function PhoneLink() {
       <div className="group-box flex items-center justify-between gap-6 px-4 py-3.5">
         <label htmlFor="celular" className="min-w-0">
           Usar no celular
-          <span className="block text-sm text-ink-2">No mesmo Wi-Fi, com o PC ligado.</span>
+          <span className="block text-sm text-ink-2">Conecte no mesmo Wi-Fi. Não desligue este computador durante o processo.</span>
         </label>
         <Switch id="celular" checked={Boolean(phone?.on)} disabled={busy || !phone} onCheckedChange={(v) => void change(v ? "on" : "off")} />
       </div>

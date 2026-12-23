@@ -18,7 +18,8 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Explorar jogos" };
 
-const PREVIEW = 6;
+/** Quantas capas cada categoria mostra antes do "Ver os…". A primeira lista, dos mais jogados, mostra o dobro. */
+const preview = (i: number) => (i === 0 ? 12 : 6);
 
 function Grid({ games, owned }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game> }) {
   return (
@@ -108,17 +109,17 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
               );
             })}
           </nav>
-          {(category ? [category] : CATALOG).map((s) => (
+          {(category ? [category] : CATALOG).map((s, i) => (
             <section key={s.slug} className="mt-10">
               <div className="mb-4 flex items-baseline justify-between gap-4">
                 <h2 className="display text-lg">{s.name}</h2>
-                {!category && s.games.length > PREVIEW && (
+                {!category && s.games.length > preview(i) && (
                   <Link href={`/explorar?categoria=${s.slug}`} className="shrink-0 -my-2.5 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
                     Ver os {s.games.length}
                   </Link>
                 )}
               </div>
-              <Grid games={category ? s.games : s.games.slice(0, PREVIEW)} owned={owned} />
+              <Grid games={category ? s.games : s.games.slice(0, preview(i))} owned={owned} />
             </section>
           ))}
         </>

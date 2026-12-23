@@ -120,7 +120,8 @@ export interface PlatinumStage {
 }
 
 export interface PlatinumGuide {
-  status: "verified" | "ai_draft" | "demo";
+  /** auto: sem pesquisa, montado na hora com os dados da Steam */
+  status: "verified" | "ai_draft" | "demo" | "auto";
   summary: string;
   playthroughs: number | null;
   estHours: number | null;

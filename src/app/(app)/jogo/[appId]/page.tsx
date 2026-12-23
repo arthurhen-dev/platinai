@@ -18,8 +18,8 @@ import { requireRepo } from "@/lib/session";
 import { cn } from "@/lib/utils";
 
 const TABS = [
-  { id: "conquistas", label: "Conquistas" },
   { id: "roteiro", label: "Roteiro" },
+  { id: "conquistas", label: "Conquistas" },
 ] as const;
 
 async function load(params: Promise<{ appId: string }>) {
@@ -39,9 +39,9 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
   const { repo, game } = await load(params);
   const asked = (await searchParams).aba;
   const state = gameState(game);
-  const [achievements, journey, guide] = await Promise.all([repo.achievements(game.appId), repo.journey(), repo.platinumGuide(game.appId)]);
-  // Sem roteiro pesquisado, abre no que falta.
-  const tab = TABS.find((t) => t.id === asked)?.id ?? (guide && state !== "completed" ? "roteiro" : "conquistas");
+  const [achievements, journey] = await Promise.all([repo.achievements(game.appId), repo.journey()]);
+  // Todo jogo tem roteiro. Platinado, abre nas conquistas.
+  const tab = TABS.find((t) => t.id === asked)?.id ?? (state === "completed" ? "conquistas" : "roteiro");
   const done = state === "completed";
 
   return (

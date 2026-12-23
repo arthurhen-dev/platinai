@@ -7,6 +7,9 @@ contextBridge.exposeInMainWorld("platifyApp", {
   retry: () => ipcRenderer.send("app:retry"),
   update: () => ipcRenderer.invoke("app:update"),
   install: () => ipcRenderer.invoke("app:install"),
+  check: () => ipcRenderer.invoke("app:check"),
+  program: () => ipcRenderer.invoke("app:program"),
+  openAtLogin: (on) => ipcRenderer.invoke("app:open-at-login", on),
   onUpdate: (callback) => {
     const listener = (_e, update) => callback(update);
     ipcRenderer.on("app:update", listener);

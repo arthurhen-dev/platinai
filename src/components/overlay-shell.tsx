@@ -117,9 +117,9 @@ function Shell({ demo, running, children }: { demo: boolean; running: number | n
       <div className="flex min-h-0 flex-1 flex-col">{children}</div>
       <footer className="hidden h-10 shrink-0 items-center gap-6 border-t border-line px-4 text-xs text-ink-2 md:flex" aria-label="Atalhos">
         {[
-          [keys.toggle, "abre e fecha"],
-          [keys.pin, "mostra o próximo passo"],
-          [keys.step, "conclui o passo"],
+          [keys.toggle, "abre e fecha o overlay"],
+          [keys.pin, "fixa a conquista na tela"],
+          [keys.step, "marca o passo como feito"],
         ].map(([k, label]) => (
           <span key={k} className="flex items-center gap-2">
             <kbd className="rounded-sm border border-edge px-1.5 py-0.5 font-sans font-medium text-ink">{k}</kbd> {label}
@@ -144,8 +144,8 @@ function TopTab({ href, on, label, icon }: { href: string; on: boolean; label: s
 }
 
 const TABS = [
-  { id: "faltam", label: "Faltam" },
   { id: "roteiro", label: "Roteiro" },
+  { id: "faltam", label: "Faltam" },
 ];
 
 export function OverlayTabs({ appId, current, done }: { appId: number; current: string; done: boolean }) {

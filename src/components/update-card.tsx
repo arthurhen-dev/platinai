@@ -25,6 +25,10 @@ declare global {
       update(): Promise<Update | null>;
       onUpdate(callback: (update: Update) => void): () => void;
       install(): Promise<{ error?: string }>;
+      /** Procura versão nova agora. `reached` é falso quando não deu para falar com o GitHub. */
+      check(): Promise<{ update: Update | null; reached: boolean } | null>;
+      program(): Promise<{ version: string; openAtLogin: boolean } | null>;
+      openAtLogin(on: boolean): Promise<boolean | null>;
     };
   }
 }
