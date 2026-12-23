@@ -13,8 +13,8 @@ Mostra o que falta em cada jogo da sua Steam e o caminho até os 100%, em uma ja
 
 Vá em [**Releases**](https://github.com/arthurhen-dev/Platin-ai/releases/latest):
 
-- **Windows:** `Instalar.Platify.X.Y.Z.exe`
-- **Android:** `Platin.ai.X.Y.Z.apk`
+- **Windows:** `Instalar.Platify.exe`
+- **Android:** `Platin.apk`
 
 Depois é só abrir e clicar em **Conectar minha Steam**. Não precisa criar conta nem configurar chave nenhuma.
 
