@@ -31,7 +31,7 @@ O celular mostra o Platin.ai do seu PC pelo Wi-Fi de casa. O programa precisa es
 
 No iPhone funciona pelo Safari, com o mesmo código. Use só em uma rede em que você confia: dentro de casa, a conexão não é cifrada.
 
-## Por cima do jogo
+## Overlay em game
 
 | Atalho | O que faz |
 |---|---|
