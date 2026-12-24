@@ -1,6 +1,6 @@
 # Platin.ai
 
-Mostra o que falta em cada jogo da sua Steam e o caminho até os 100%, em uma janela normal, por cima do jogo e no celular.
+Um app para guiar jogadores a fazerem conquistas e platinar jogos. Com suporte parcial aos jogos da STEAM.
 
 ![Tela inicial com as capas dos jogos e o progresso em cada um](docs/inicio.jpg)
 
