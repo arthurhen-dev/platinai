@@ -24,7 +24,7 @@ Na Steam, deixe **Meu perfil** e **Detalhes dos jogos** como públicos em [Priva
 
 ## No celular
 
-O celular mostra o Platin.aí do seu PC pelo Wi-Fi de casa. O programa precisa estar aberto no computador.
+O celular mostra o Platin.ai do seu PC pelo Wi-Fi de casa. O programa precisa estar aberto no computador.
 
 1. No PC, abra **Ajustes > Celular** e ligue **Usar no celular**. Se o Windows perguntar, permita em redes privadas.
 2. Aponte a câmera para o código. Ou abra o app do Android e digite o endereço e os 8 números que aparecem na tela.
@@ -51,17 +51,13 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 
 ## Sobre os roteiros
 
-Os roteiros de `src/content/roteiros` foram pesquisados por IA e não passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. A Steam não informa quais conquistas dá para perder: o app só marca as que têm fonte, em `src/content/roteiros` e `src/content/perdiveis.ts`. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
+Os roteiros de `src/content/roteiros` foram pesquisados por IA e passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. A Steam não informa quais conquistas dá para perder: o app só marca as que têm fonte, em `src/content/roteiros` e `src/content/perdiveis.ts`. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
 
-## Sobre as traduções
+## Traduções
 
 Muitos jogos só têm conquistas em inglês na Steam. As de `src/content/traducoes` foram traduzidas uma a uma por IA. Nas outras, o app traduz a descrição no seu PC, sem mandar nada para a internet, e deixa o nome como está na Steam. A tradução automática pode errar.
 
 Ela usa o motor [Bergamot](https://github.com/browsermt/bergamot-translator) e o modelo inglês-português do [Firefox](https://github.com/mozilla/translations), os dois com licença MPL-2.0.
-
-## Para desenvolver
-
-Precisa do [Node.js](https://nodejs.org) 24 ou mais novo e, para gerar o instalador, do [NSIS](https://nsis.sourceforge.io).
 
 ```bash
 npm install
