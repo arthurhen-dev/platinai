@@ -1,0 +1,100 @@
+name: Publicar versão
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    name: Tem versão nova?
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      versao: ${{ steps.versao.outputs.versao }}
+      nova: ${{ steps.versao.outputs.nova }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: versao
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          versao=$(node -p "require('./desktop/package.json').version")
+          [[ "$versao" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Versão inválida em desktop/package.json"; exit 1; }
+          if [ "$(gh release view "v$versao" --json isDraft --jq .isDraft 2>/dev/null)" = false ]; then nova=nao; else nova=sim; fi
+          echo "versao=$versao" >> "$GITHUB_OUTPUT"
+          echo "nova=$nova" >> "$GITHUB_OUTPUT"
+          [ "$nova" = sim ] && echo "Vou publicar a $versao." || echo "A $versao já está publicada: nada a fazer."
+
+  montar:
+    name: Montar o instalador
+    needs: conferir
+    if: needs.conferir.outputs.nova == 'sim'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: sudo apt-get update && sudo apt-get install -y nsis
+      - run: npm ci
+      - run: npm ci
+        working-directory: desktop
+      - run: npm test
+      - run: npm test
+        working-directory: desktop
+      - run: npm run instalador
+        working-directory: desktop
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: instalador
+          path: desktop/dist/Instalar Platify *.exe
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+
+  # Assina e publica, em uma máquina limpa e sem pacotes de terceiros.
+  publicar:
+    name: Assinar e publicar
+    needs: [conferir, montar]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      VERSAO: ${{ needs.conferir.outputs.versao }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: instalador
+          path: desktop/dist
+      - name: Assinar
+        env:
+          CHAVE: ${{ secrets.CHAVE_ATUALIZACAO }}
+        run: |
+          [ -n "$CHAVE" ] || { echo "::error::Falta o segredo CHAVE_ATUALIZACAO em Settings > Secrets and variables > Actions."; exit 1; }
+          umask 077
+          printf '%s\n' "$CHAVE" > "$RUNNER_TEMP/chave.pem"
+          trap 'rm -f "$RUNNER_TEMP/chave.pem"' EXIT
+          PLATIFY_CHAVE="$RUNNER_TEMP/chave.pem" node desktop/installer/gerar.mjs --assinar
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node -p "(JSON.parse(require('fs').readFileSync('desktop/novidades.json','utf8'))[process.env.VERSAO] ?? []).map((n) => '- ' + n).join('\n')" > "$RUNNER_TEMP/notas.md"
+          # Rascunho que sobrou de uma publicação interrompida
+          if [ "$(gh release view "v$VERSAO" --json isDraft --jq .isDraft 2>/dev/null)" = true ]; then gh release delete "v$VERSAO" --yes; fi
+          gh release create "v$VERSAO" "desktop/dist/Instalar.Platify.exe" "android/Platin.apk" --target "$GITHUB_SHA" --title "Platin.aí $VERSAO" --notes-file "$RUNNER_TEMP/notas.md" --latest
