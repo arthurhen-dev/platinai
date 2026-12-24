@@ -16,7 +16,7 @@ Vá em [**Releases**](https://github.com/arthurhen-dev/platinai/releases/latest)
 - **Windows:** `Instalar.Platify.exe`
 - **Android:** `Platin.apk`
 
-Depois é só abrir e clicar em **Conectar minha Steam**. Não precisa criar conta nem configurar chave nenhuma.
+Depois é só abrir e clicar em **Conectar minha Steam**.
 
 O instalador não tem certificado pago, então o Windows mostra um aviso na primeira vez: clique em **Mais informações** e em **Executar assim mesmo**. As versões novas chegam pelo próprio programa.
 
