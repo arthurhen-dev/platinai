@@ -1,4 +1,8 @@
 {
+  "1.3.3": [
+    "Início: as capas giram lisas, mesmo com o app carregando imagens",
+    "Botões de anterior e próximo nas pontas da tela"
+  ],
   "1.3.2": [
     "Início: clicar rápido nos jogos não corta mais a animação nem abre um jogo sem querer",
     "Botões de anterior e próximo ao lado da capa",

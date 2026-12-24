@@ -86,7 +86,7 @@ const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
 };
 const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase()}` : `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`);
 
-/** Fica no vão entre a capa do centro e a vizinha, no mesmo lugar sempre: dá para clicar várias vezes sem mirar de novo. */
+/** Nas pontas da tela, na altura das capas e na margem do app: sempre no mesmo lugar, dá para clicar várias vezes sem mirar de novo. */
 function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
   const Icon = to === "left" ? ChevronLeft : ChevronRight;
   return (
@@ -98,13 +98,13 @@ function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
       aria-label={to === "left" ? "Jogo anterior" : "Próximo jogo"}
       onMouseDown={hold}
       onClick={onClick}
+      // Cor lisa, sem desfocar o que está atrás: as capas passam por baixo, e refazer o desfoque a cada quadro pesa.
       className={cn(
-        "absolute top-1/2 z-[60] grid size-12 -translate-y-1/2 place-items-center rounded-control border border-edge bg-bg/70 text-ink backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/95 active:scale-[0.92] min-[1800px]:size-14",
-        // Meia capa (44dvh × 2/3 ÷ 2) mais metade do vão.
-        to === "left" ? "right-[calc(50%+14.7dvh+max(2.1dvh,1.75rem))] translate-x-1/2" : "left-[calc(50%+14.7dvh+max(2.1dvh,1.75rem))] -translate-x-1/2",
+        "absolute top-1/2 z-[60] grid size-14 -translate-y-1/2 place-items-center rounded-control border border-edge bg-bg/85 text-ink transition-[background-color,scale] duration-150 hover:bg-bg active:scale-[0.92] min-[1800px]:size-16",
+        to === "left" ? "left-10" : "right-10",
       )}
     >
-      <Icon className="size-6" aria-hidden="true" />
+      <Icon className="size-7" aria-hidden="true" />
     </button>
   );
 }
@@ -133,10 +133,14 @@ function Stage({ items, at, select, go, current: { game } }: View) {
     <section data-stage className="relative flex h-full flex-col items-center" aria-label="Seus jogos">
       <FadingArt game={game} near={[1, -1].map((d) => items[(at + d + items.length) % items.length].game)} className="stage-art" />
       <div className="relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full">
+        {/* A sombra é uma só, parada no centro: redesenhar uma por capa a cada quadro pesa. */}
+        <span className="absolute left-1/2 top-[6dvh] aspect-2/3 h-[44dvh] -translate-x-1/2 rounded-lg shadow-[0_36px_70px_-24px_#000]" aria-hidden="true" />
         <ul ref={row} className="stage-row relative size-full py-[6dvh] [perspective:1400px]">
-          {items.map(({ game: g }, i) => (
+          {items.map(({ game: g }, i) => {
             // Este estilo é só o da primeira pintura. Depois dela quem posiciona é o useCarousel.
-            <li key={g.appId} className="absolute left-1/2 h-[44dvh] will-change-transform" style={{ aspectRatio: "2 / 3", ...slot(offset(i, 0, items.length), items.length) }}>
+            const { shade, ...place } = slot(offset(i, 0, items.length), items.length);
+            return (
+            <li key={g.appId} className="absolute left-1/2 h-[44dvh] will-change-[transform,opacity]" style={{ aspectRatio: "2 / 3", ...place, visibility: place.opacity ? "visible" : "hidden" }}>
               <Link
                 data-i={i}
                 href={gameHref(g.appId)}
@@ -145,12 +149,14 @@ function Stage({ items, at, select, go, current: { game } }: View) {
                 onFocus={() => select(i)}
                 onClick={click(i)}
                 aria-label={spoken(g)}
-                className={cn("block h-full rounded-lg transition-shadow duration-300", i === at && "shadow-[0_36px_70px_-24px_#000]")}
+                className="relative block h-full rounded-lg"
               >
-                <GameCover game={g} large className="h-full rounded-lg" />
+                <GameCover game={g} large eager className="h-full rounded-lg" />
+                <span data-shade className="absolute inset-0 rounded-lg bg-black will-change-[opacity]" style={{ opacity: shade }} aria-hidden="true" />
               </Link>
             </li>
-          ))}
+            );
+          })}
         </ul>
         {items.length > 1 && (
           <>
@@ -172,7 +178,7 @@ function Stage({ items, at, select, go, current: { game } }: View) {
                 {p}%
               </span>
               <span className="h-1.5 w-56 overflow-hidden rounded-full bg-ink/20">
-                <span className={cn("block h-full rounded-full transition-[width] duration-300", p === 100 ? "plate" : "bg-ink")} style={{ width: `${p}%` }} />
+                <span className={cn("block h-full rounded-full transition-transform duration-300", p === 100 ? "plate" : "bg-ink")} style={{ transform: `translateX(${p - 100}%)` }} />
               </span>
             </>
           )}

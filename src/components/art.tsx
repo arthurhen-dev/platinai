@@ -144,14 +144,16 @@ interface SceneGame {
 }
 
 /**
- * A mesma imagem em dois tamanhos: o navegador baixa a de 3840 px quando a tela tem mais de 1920.
+ * A mesma imagem em mais de um tamanho: o navegador baixa a que a tela mostra ponto a ponto, até 3840 px.
+ * Maior que a tela não aparece melhor, e abrir uma de 4K em tela de 2560 leva o dobro do tempo.
+ * A PlayStation só entrega 1920 e 3840: pedindo 2560, ela manda a de 4K.
  * A faixa da Steam é três vezes mais larga que alta e sobra dos lados, então pede sempre a grande.
  */
 export function scene(url: string): { src: string; srcSet?: string; sizes?: string; soft: string } {
-  const at = (small: string, large: string, soft: string, sizes = "100vw") => ({ src: small, srcSet: `${small} 1920w, ${large} 3840w`, sizes, soft });
+  const at = (small: string, large: string, soft: string, { middle = "", sizes = "100vw" } = {}) => ({ src: small, srcSet: `${small} 1920w, ${middle && `${middle} 2560w, `}${large} 3840w`, sizes, soft });
   if (/\/\/store-images\.s-microsoft\.com\//.test(url)) {
     const size = (w: number, h: number) => `${url}?w=${w}&h=${h}&q=90&mode=scale&format=jpg`;
-    return at(size(1920, 1080), size(3840, 2160), size(1280, 720));
+    return at(size(1920, 1080), size(3840, 2160), size(1280, 720), { middle: size(2560, 1440) });
   }
   if (/\/\/image\.api\.playstation\.com\//.test(url)) {
     const size = (w: number) => `${url}?w=${w}&thumb=false`;
@@ -159,20 +161,9 @@ export function scene(url: string): { src: string; srcSet?: string; sizes?: stri
   }
   if (url.includes("library_hero_2x.")) {
     const small = url.replace("library_hero_2x.", "library_hero.");
-    return at(small, url, small, "175vw");
+    return at(small, url, small, { sizes: "175vw" });
   }
   return { src: url, soft: url };
-}
-
-/** Adianta o carregamento da imagem que a tela atual vai usar. */
-export function preloadScene(game: SceneGame) {
-  const url = isDemo(game.appId) ? null : game.wideUrl || game.heroUrl;
-  if (!url) return;
-  const { src, srcSet, sizes } = scene(url);
-  const image = new Image();
-  if (sizes) image.sizes = sizes;
-  if (srcSet) image.srcset = srcSet;
-  image.src = src;
 }
 
 /** Imagem de tela cheia do jogo: a arte de divulgação em 4K e, na falta dela, a da biblioteca da Steam. */
@@ -213,8 +204,8 @@ interface CoverGame {
 /** A mesma capa com o dobro do tamanho: 600 px no lugar de 300. */
 const twice = (url: string) => (/steamstatic\.com\/.+\/library_[^/]+\.jpg/.test(url) && !url.includes("_2x.") ? url.replace(/\.jpg/, "_2x.jpg") : url);
 
-/** `large`: capa que aparece grande na tela e pede a imagem de 600 px. */
-export function GameCover({ game, className, small, large }: { game: CoverGame; className?: string; small?: boolean; large?: boolean }) {
+/** `large`: capa que aparece grande na tela e pede a imagem de 600 px. `eager`: carrega já, mesmo fora da vista. */
+export function GameCover({ game, className, small, large, eager }: { game: CoverGame; className?: string; small?: boolean; large?: boolean; eager?: boolean }) {
   const demo = isDemo(game.appId);
   const [broken, setBroken] = useState(false);
   const failed = useCallback(() => setBroken(true), []);
@@ -228,7 +219,7 @@ export function GameCover({ game, className, small, large }: { game: CoverGame; 
   return (
     <span className={cn("relative block aspect-2/3 overflow-hidden rounded-sm bg-raise", className)}>
       {tall ? (
-        <img key={tall} ref={tallRef} src={tall} onError={tallError} onLoad={tallLoad} alt="" loading="lazy" decoding="async" className={cn(image, "object-cover")} />
+        <img key={tall} ref={tallRef} src={tall} onError={tallError} onLoad={tallLoad} alt="" loading={eager ? "eager" : "lazy"} decoding="async" className={cn(image, "object-cover")} />
       ) : demo ? (
         <GeneratedCover appId={game.appId} name={game.name} title={!small} />
       ) : wide ? (
