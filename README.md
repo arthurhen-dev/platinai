@@ -18,7 +18,7 @@ Vá em [**Releases**](https://github.com/arthurhen-dev/platinai/releases/latest)
 
 Depois é só abrir e clicar em **Conectar minha Steam**.
 
-O instalador não tem certificado pago, então o Windows mostra um aviso na primeira vez: clique em **Mais informações** e em **Executar assim mesmo**. As versões novas chegam pelo próprio programa.
+O Windows mostra um aviso na primeira vez: clique em **Mais informações** e em **Executar assim mesmo**. Novas atualizações são notificadas pelo próprio app.
 
 Na Steam, deixe **Meu perfil** e **Detalhes dos jogos** como públicos em [Privacidade](https://steamcommunity.com/my/edit/settings).
 
