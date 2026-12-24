@@ -4,7 +4,7 @@ import java.net.URI;
 import java.util.Locale;
 import java.util.regex.Pattern;
 
-/** Endereço do PC com o Platin.aí. HTTPS em qualquer lugar; HTTP só no Wi-Fi de casa. */
+/** Endereço do PC com o Platin.ai. HTTPS em qualquer lugar; HTTP só no Wi-Fi de casa. */
 final class Address {
   private static final Pattern HOME =
       Pattern.compile("localhost|127\\.0\\.0\\.1|10\\.\\d{1,3}\\.\\d{1,3}\\.\\d{1,3}|192\\.168\\.\\d{1,3}\\.\\d{1,3}|172\\.(1[6-9]|2\\d|3[01])\\.\\d{1,3}\\.\\d{1,3}");

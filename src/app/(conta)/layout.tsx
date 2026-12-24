@@ -6,7 +6,7 @@ export default function AccountLayout({ children }: { children: React.ReactNode 
   return (
     <div className="grid min-h-svh lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
       <div className="flex flex-col bg-panel px-5 pb-10 pt-[calc(1.25rem+env(safe-area-inset-top))] sm:px-10">
-        <Link href="/" className="self-start" aria-label="Platin.aí, início">
+        <Link href="/" className="self-start" aria-label="Platin.ai, início">
           <Logo />
         </Link>
         <main className="mx-auto my-auto w-full max-w-sm py-10">{children}</main>

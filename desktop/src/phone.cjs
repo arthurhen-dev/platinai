@@ -38,7 +38,7 @@ function lanAddress() {
   });
 }
 
-const page = (title, body) => `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Platin.aí</title>
+const page = (title, body) => `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Platin.ai</title>
 <style>:root{color-scheme:dark}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:linear-gradient(160deg,#1f1633,#150f24 42%,#0a0712);color:#fff;font:17px/1.5 system-ui,sans-serif;-webkit-user-select:none;user-select:none}main{width:100%;max-width:22rem}h1{font-size:1.75rem;line-height:1.15;margin:0 0 .5rem}p{margin:0;color:#cfc6e2}input,button{width:100%;box-sizing:border-box;height:56px;border-radius:28px;font:inherit;margin-top:16px}input{border:1px solid rgb(255 255 255/.38);background:#0c0915;color:#fff;text-align:center;font-size:1.5rem;letter-spacing:.15em}button{border:0;background:#ebe3ff;color:#2a1a4a;font-weight:600}.e{color:#ffb3bf;margin-top:16px}</style>
 <main><h1>${title}</h1>${body}</main></html>`;
 const ask = (error) =>
@@ -135,7 +135,7 @@ class PhoneDoor {
       return req.method === "GET" && String(req.headers.accept ?? "").includes("text/html") ? send(303, "", { location: "/parear" }) : send(401, "");
     }
     // O login da Steam acontece na janela do programa, com o endereço à vista.
-    if (url.pathname.startsWith("/api/auth/")) return send(200, page("Conecte a Steam no PC", "<p>Abra o Platin.aí no computador e toque em Conectar minha Steam. Depois volte aqui.</p><form action=\"/painel\"><button>Já conectei</button></form>"));
+    if (url.pathname.startsWith("/api/auth/")) return send(200, page("Conecte a Steam no PC", "<p>Abra o Platin.ai no computador e toque em Conectar minha Steam. Depois volte aqui.</p><form action=\"/painel\"><button>Já conectei</button></form>"));
 
     const inside = `http://localhost:${this.target}`;
     const headers = { ...req.headers, host: `localhost:${this.target}` };
@@ -151,7 +151,7 @@ class PhoneDoor {
       from.pipe(res);
       from.on("error", () => res.destroy());
     });
-    up.on("error", () => (res.headersSent ? res.destroy() : send(502, page("O Platin.aí está abrindo", "<p>Espere um instante e toque em tentar de novo.</p><form action=\"/painel\"><button>Tentar de novo</button></form>"))));
+    up.on("error", () => (res.headersSent ? res.destroy() : send(502, page("O Platin.ai está abrindo", "<p>Espere um instante e toque em tentar de novo.</p><form action=\"/painel\"><button>Tentar de novo</button></form>"))));
     res.on("close", () => up.destroy());
     req.pipe(up);
   }

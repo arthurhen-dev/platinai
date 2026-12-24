@@ -117,7 +117,7 @@ function Marquee({ me }: { me: Me }) {
   const active = useActive();
   return (
     <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-16 items-stretch border-b-2 border-blue bar pl-8 pr-6 lg:flex">
-      <Link href="/painel" aria-label="Platin.aí, início" className="mr-6 flex items-center">
+      <Link href="/painel" aria-label="Platin.ai, início" className="mr-6 flex items-center">
         <Mark className="size-8" />
       </Link>
       <nav aria-label="Principal" className="flex min-w-0 flex-1">

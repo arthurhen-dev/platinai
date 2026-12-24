@@ -43,7 +43,7 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 
 ## Seus dados
 
-- Ficam só no seu PC, em `%APPDATA%\Platify`. Não existe conta nem servidor do Platin.aí.
+- Ficam só no seu PC, em `%APPDATA%\Platify`. Não existe conta nem servidor do Platin.ai.
 - O login acontece na página da Steam. O programa não vê sua senha e apaga a sessão da Steam logo depois.
 - Ele só lê. Não desbloqueia conquistas.
 - Em **Ajustes** dá para baixar uma cópia ou excluir tudo.

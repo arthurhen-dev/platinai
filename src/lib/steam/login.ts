@@ -11,7 +11,7 @@ async function details(steamId: string) {
   return player ? { persona_name: player.name, avatar_url: player.avatarUrl, profile_public: player.isPublic } : {};
 }
 
-/** Liga um steamId já verificado à conta aberta. Uma conta Steam só pode estar em uma conta do Platin.aí. */
+/** Liga um steamId já verificado à conta aberta. Uma conta Steam só pode estar em uma conta do Platin.ai. */
 export async function linkSteam(userId: string, steamId: string): Promise<"ok" | "taken" | "other"> {
   const { data, error } = await adminClient()
     .from("profiles")

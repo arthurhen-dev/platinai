@@ -1,6 +1,6 @@
 # Rodar como servidor
 
-O programa de PC não precisa de nada disto. Este modo serve para quem quer publicar o Platin.aí em um endereço próprio, com contas para várias pessoas e notificações no celular. Ele usa Supabase e uma chave da Steam.
+O programa de PC não precisa de nada disto. Este modo serve para quem quer publicar o Platin.ai em um endereço próprio, com contas para várias pessoas e notificações no celular. Ele usa Supabase e uma chave da Steam.
 
 ## Ligar o servidor
 
@@ -92,7 +92,7 @@ Gerar um guia completo pode levar alguns minutos: a hospedagem precisa permitir 
 
 ## Segurança neste modo
 
-- A senha da Steam é digitada só no site da Steam. A senha do Platin.aí fica no Supabase, embaralhada.
+- A senha da Steam é digitada só no site da Steam. A senha do Platin.ai fica no Supabase, embaralhada.
 - Cada pessoa só lê e altera os próprios dados, por políticas de RLS no banco. Progresso e sessões só podem ser gravados pelo servidor.
 - Login, cadastro, consultas à Steam e IA têm limite de uso, e excluir a conta não zera a contagem.
 - Leia a página `/privacidade` e ajuste ao seu caso antes de abrir o app para outras pessoas.

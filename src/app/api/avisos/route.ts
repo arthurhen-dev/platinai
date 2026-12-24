@@ -26,7 +26,7 @@ export async function POST(request: Request) {
   const id = await owner(request);
   if (id instanceof Response) return id;
   const parsed = subscription.safeParse(await request.json().catch(() => null));
-  if (!parsed.success) return fail(400, "Este navegador usa um serviço de notificação que o Platin.aí não conhece.");
+  if (!parsed.success) return fail(400, "Este navegador usa um serviço de notificação que o Platin.ai não conhece.");
   const { endpoint, keys } = parsed.data;
   // O mesmo aparelho pode trocar de conta: o endereço passa para a conta atual.
   const { error } = await adminClient().from("push_subscriptions").upsert({ user_id: id, endpoint, ...keys }, { onConflict: "endpoint" });

@@ -14,7 +14,7 @@ import { getRepo } from "@/lib/session";
 export const dynamic = "force-dynamic";
 
 const PARTS = [
-  { title: "No PC, por cima do jogo", body: "Um atalho do teclado abre o guia do que você está jogando. Quando sai uma conquista, o aviso do Platin.aí aparece logo depois do aviso da Steam." },
+  { title: "No PC, por cima do jogo", body: "Um atalho do teclado abre o guia do que você está jogando. Quando sai uma conquista, o aviso do Platin.ai aparece logo depois do aviso da Steam." },
   { title: "No celular, no seu bolso", body: "Cada conquista vira uma notificação, mesmo com o app fechado. Os passos que você marca em um aparelho aparecem marcados no outro." },
   { title: "Funciona com qualquer jogo", body: "Se o jogo tem conquistas na Steam, ele funciona aqui. Todo guia mostra as fontes, e o que é estimativa aparece como estimativa." },
 ];
@@ -41,7 +41,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
         <div>
           <Logo />
           <h1 className="display mt-8 text-2xl">Abra pelo programa</h1>
-          <p className="mt-2 max-w-[40ch] text-ink-2">Os seus dados só aparecem no Platin.aí deste PC e nos celulares que você ligou a ele.</p>
+          <p className="mt-2 max-w-[40ch] text-ink-2">Os seus dados só aparecem no Platin.ai deste PC e nos celulares que você ligou a ele.</p>
         </div>
       </main>
     );
@@ -146,7 +146,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       </dl>
 
       <footer className="mt-20 max-w-[80ch] border-t border-line pt-6 text-sm text-ink-2">
-        O login da Steam acontece no site dela: o Platin.aí nunca vê sua senha e não desbloqueia conquistas por você. Projeto independente, sem vínculo com a Valve.
+        O login da Steam acontece no site dela: o Platin.ai nunca vê sua senha e não desbloqueia conquistas por você. Projeto independente, sem vínculo com a Valve.
         {env().steamKey && " Dados fornecidos pela Steam."}{" "}
         <Link href="/privacidade" className="underline decoration-edge underline-offset-4 hover:text-ink">
           Política de privacidade

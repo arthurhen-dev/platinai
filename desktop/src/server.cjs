@@ -3,7 +3,7 @@ const path = require("node:path");
 const { app, net, utilityProcess } = require("electron");
 const { DEFAULTS, PORT, TEST } = require("./config.cjs");
 
-/** O servidor do Platin.aí como processo do próprio programa. Só atende este PC. */
+/** O servidor do Platin.ai como processo do próprio programa. Só atende este PC. */
 class LocalServer {
   /** @param {{ secret: string, steamDir: string | null, old: { url: string, key: string } | null }} o */
   constructor({ secret, steamDir, old, onReady, onFail }) {
@@ -20,7 +20,7 @@ class LocalServer {
     const dir = app.isPackaged ? path.join(process.resourcesPath, "server") : path.join(__dirname, "../server");
     const child = utilityProcess.fork(path.join(dir, "server.js"), [], {
       cwd: dir,
-      serviceName: "Servidor do Platin.aí",
+      serviceName: "Servidor do Platin.ai",
       stdio: "pipe",
       env: {
         ...process.env,
@@ -61,7 +61,7 @@ class LocalServer {
   async wait(child) {
     for (let i = 0; i < 480 && this.child === child; i++) {
       const ok = await net.fetch(`http://127.0.0.1:${PORT}/manifest.webmanifest`, { credentials: "omit", signal: AbortSignal.timeout(5000) }).then(
-        async (r) => r.ok && (await r.text()).includes("Platin.aí"),
+        async (r) => r.ok && (await r.json()).id === "/painel", // não usar o nome do app aqui: se ele mudar, o programa não abre
         () => false,
       );
       if (this.child !== child) return;

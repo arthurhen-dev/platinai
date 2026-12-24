@@ -37,7 +37,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-/** Mostra no celular o Platin.aí que está aberto no PC, pelo Wi-Fi de casa. Os dados ficam no PC. */
+/** Mostra no celular o Platin.ai que está aberto no PC, pelo Wi-Fi de casa. Os dados ficam no PC. */
 public class MainActivity extends Activity {
   private static final int INK = Color.rgb(245, 247, 250);
   private static final int INK2 = Color.rgb(169, 176, 191);
@@ -51,7 +51,7 @@ public class MainActivity extends Activity {
   private View connect;
   private EditText field;
   private TextView message;
-  /** Entre tocar em ligar a Steam e voltar ao Platin.aí, as páginas de login da Steam abrem aqui dentro. */
+  /** Entre tocar em ligar a Steam e voltar ao Platin.ai, as páginas de login da Steam abrem aqui dentro. */
   private boolean steamLogin;
   private boolean failed;
   private boolean loaded;
@@ -133,7 +133,7 @@ public class MainActivity extends Activity {
       failed = false;
       boolean mine = server.equals(Address.origin(url));
       if (mine && !"/api/auth/steam".equals(Uri.parse(url).getPath())) steamLogin = false;
-      // Fora do Platin.aí, o endereço fica à vista: é nele que a pessoa digita a senha da Steam.
+      // Fora do Platin.ai, o endereço fica à vista: é nele que a pessoa digita a senha da Steam.
       hostBar.setText(mine ? "" : "Você está em " + Uri.parse(url).getHost());
       hostBar.setVisibility(mine ? View.GONE : View.VISIBLE);
     }
@@ -152,13 +152,13 @@ public class MainActivity extends Activity {
     public void onReceivedError(WebView view, int code, String description, String url) {
       web.removeCallbacks(giveUp);
       failed = true;
-      if (steamLogin && !server.equals(Address.origin(url))) showConnect("A Steam não respondeu. Toque em Abrir para voltar ao Platin.aí.");
+      if (steamLogin && !server.equals(Address.origin(url))) showConnect("A Steam não respondeu. Toque em Abrir para voltar ao Platin.ai.");
       else showConnect(notFound());
     }
   }
 
   private String notFound() {
-    return "Não encontrei o Platin.aí em " + server + ". Confira se o Platin.aí está aberto no PC, com “Usar no celular” ligado, e se os dois estão no mesmo Wi-Fi.";
+    return "Não encontrei o Platin.ai em " + server + ". Confira se o Platin.ai está aberto no PC, com “Usar no celular” ligado, e se os dois estão no mesmo Wi-Fi.";
   }
 
   private void openOutside(String url) {
@@ -204,7 +204,7 @@ public class MainActivity extends Activity {
     logo.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
     box.addView(logo, new LinearLayout.LayoutParams(dp(64), dp(64)));
     box.addView(text("Ligar ao seu PC", 26, INK, true), spaced(20));
-    box.addView(text("No PC, abra o Platin.aí, vá em Ajustes, Celular, e ligue “Usar no celular”. Digite aqui o endereço que aparece lá.", 16, INK2, false), spaced(8));
+    box.addView(text("No PC, abra o Platin.ai, vá em Ajustes, Celular, e ligue “Usar no celular”. Digite aqui o endereço que aparece lá.", 16, INK2, false), spaced(8));
 
     field = new EditText(this);
     field.setHint("192.168.0.10");
@@ -270,7 +270,7 @@ public class MainActivity extends Activity {
     steamLogin = false;
     failed = false;
     loaded = false;
-    showMessage("Procurando o Platin.aí em " + server);
+    showMessage("Procurando o Platin.ai em " + server);
     message.setTextColor(INK2);
     web.removeCallbacks(giveUp);
     web.postDelayed(giveUp, 20000);
@@ -301,7 +301,7 @@ public class MainActivity extends Activity {
       web.goBack();
     } else {
       new AlertDialog.Builder(this)
-          .setMessage("Sair do Platin.aí?")
+          .setMessage("Sair do Platin.ai?")
           .setPositiveButton("Sair", new DialogInterface.OnClickListener() {
             @Override
             public void onClick(DialogInterface d, int which) {
