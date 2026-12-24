@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BackButton } from "@/components/back-button";
+import { BackFace } from "@/components/back-button";
 import { Logo } from "@/components/logo";
 import { env } from "@/lib/env";
 
@@ -78,7 +78,7 @@ export default function PrivacyPage() {
         <Logo />
       </Link>
       <div className="mt-8">
-        <BackButton />
+        <BackFace />
       </div>
       <h1 className="display mt-4 text-3xl sm:text-4xl">Política de privacidade</h1>
       <p className="mt-3 text-ink-2">Atualizada em 23 de dezembro de 2026. O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>

@@ -2,7 +2,7 @@
 
 import { ArrowLeft } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
-import { useCallback } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import { cn } from "@/lib/utils";
 import { TABS } from "./nav";
 
@@ -39,21 +39,57 @@ export function useBack() {
   }, [router, path]);
 }
 
-/** Fica no topo, ao lado da marca, na mesma linha do relógio e da foto: em qualquer tela e tema, o mesmo lugar. */
-export function BackButton({ className }: { className?: string }) {
+const isTab = (path: string) => TABS.some((t) => t.href === path);
+/** Páginas com a arte do jogo no topo: o botão desce para o meio da imagem, onde o olho e o mouse já estão. */
+const hasArt = (path: string) => /^\/(jogo|explorar)\/\d+$/.test(path);
+
+/** O botão em si, sem regra de quando aparece. */
+export function BackFace({ className, ...props }: React.ComponentProps<"button">) {
   const back = useBack();
-  const path = usePathname();
-  if (TABS.some((t) => t.href === path)) return null;
   return (
     <button
       type="button"
       onClick={back}
       className={cn(
-        "fade-in pointer-events-auto inline-flex h-10 shrink-0 items-center gap-2 rounded-control border border-line bg-bg/70 pl-3 pr-4 text-sm font-medium backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/85 active:scale-[0.97] max-sm:w-10 max-sm:justify-center max-sm:px-0",
+        "inline-flex h-10 shrink-0 items-center gap-2 rounded-control border border-line bg-bg/70 pl-3 pr-4 text-sm font-medium backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/90 active:scale-[0.97] max-sm:w-10 max-sm:justify-center max-sm:px-0 pointer-coarse:h-11",
         className,
       )}
+      {...props}
     >
       <ArrowLeft className="size-[1.125rem]" aria-hidden="true" /> <span className="max-sm:sr-only">Voltar</span>
     </button>
   );
+}
+
+/** O Voltar da tela grande: na coluna do conteúdo, alinhado com o título, e não no canto da janela. */
+export function BackRow() {
+  const path = usePathname();
+  const row = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const { dataset } = document.documentElement;
+    if (!row.current) return;
+    // Rolou e ele saiu da tela? O do topo aparece no lugar, para voltar nunca pedir para subir a página.
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) delete dataset.voltar;
+      else dataset.voltar = "topo";
+    }, { rootMargin: "-88px 0px 0px" });
+    observer.observe(row.current);
+    return () => {
+      observer.disconnect();
+      delete dataset.voltar;
+    };
+  }, [path]);
+  if (isTab(path)) return null;
+  return (
+    <div ref={row} data-volta className={cn("w-fit max-lg:hidden", hasArt(path) ? "mt-(--art-back)" : "-mt-3 mb-5")}>
+      <BackFace />
+    </div>
+  );
+}
+
+/** O do topo: no celular é o único; na tela grande, só aparece depois que o da página saiu da tela. */
+export function BackButton({ className }: { className?: string }) {
+  const path = usePathname();
+  if (isTab(path)) return null;
+  return <BackFace className={cn("back-top pointer-events-auto", className)} />;
 }

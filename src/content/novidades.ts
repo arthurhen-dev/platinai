@@ -18,6 +18,13 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.3.2": {
+    changes: [
+      { title: "Passe os jogos sem travar", text: "Clique o quanto quiser: a fila gira de uma vez só. Os botões ao lado da capa levam ao jogo anterior e ao próximo.", image: "inicio.webp" },
+      { title: "Voltar mais perto", text: "O botão desceu do canto para o meio da imagem, junto do nome do jogo.", image: "voltar.webp" },
+    ],
+    more: ["Clicar rápido não abre mais um jogo sem querer", "Ao rolar a página, o Voltar continua no topo"],
+  },
   "1.3.1": {
     changes: [
       { title: "Página do jogo", text: "Os botões e as abas aparecem inteiros assim que você abre, sem a barra de baixo na frente.", image: "jogo.webp" },

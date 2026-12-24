@@ -7,7 +7,7 @@ import type { Pad } from "@/lib/controle";
 import type { Skin } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { Mark } from "../logo";
-import { BackButton, useBack } from "../back-button";
+import { BackButton, BackRow, useBack } from "../back-button";
 import { ITEMS, type Me, TABS, useActive } from "../nav";
 import { useAction } from "../use-action";
 import { Clock, Dock, ProfileMenu, TopBar } from "./chrome";
@@ -71,11 +71,12 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
         id="conteudo"
         className={cn(
           "mx-auto w-full px-4 pb-32 pt-[calc(6rem+var(--top))] sm:px-8",
-          home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(5.25rem+var(--head)+var(--top))]",
+          home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-(--pad)",
           // As placas penduradas descem mais que as outras barras.
-          !home && skin === "locadora" && "lg:pt-[calc(7rem+var(--head)+var(--top))]",
+          !home && skin === "locadora" && "lg:[--pad:calc(7rem+var(--head)+var(--top))]",
         )}
       >
+        {!home && <BackRow />}
         {children}
       </main>
       <Dock className={glass ? undefined : "lg:hidden"} hint={glass && pad && <Hints pad={pad} className="rounded-full bg-bg/90 px-5 py-1.5" />} />
@@ -96,7 +97,6 @@ function Signs({ me }: { me: Me }) {
     <header data-fixed className="pointer-events-none fixed inset-x-0 top-0 z-30 hidden items-start justify-between px-10 pt-(--top) lg:flex">
       <span className="veil-top" aria-hidden="true" />
       <nav aria-label="Principal" className="pointer-events-auto flex gap-3">
-        <BackButton className="mt-5" />
         {ITEMS.map((item) => {
           const on = active(item);
           return (
@@ -115,6 +115,7 @@ function Signs({ me }: { me: Me }) {
         })}
       </nav>
       <div className="pointer-events-auto flex items-center gap-4 pt-5">
+        <BackButton />
         <Clock />
         <ProfileMenu me={me} />
       </div>
@@ -130,7 +131,6 @@ function Marquee({ me }: { me: Me }) {
       <Link href="/painel" aria-label="Platin.ai, início" className="mr-6 flex items-center">
         <Mark className="size-8" />
       </Link>
-      <BackButton className="mr-4 self-center" />
       <nav aria-label="Principal" className="flex min-w-0 flex-1">
         {ITEMS.map((item) => {
           const on = active(item);
@@ -147,6 +147,7 @@ function Marquee({ me }: { me: Me }) {
         })}
       </nav>
       <div className="flex items-center gap-4">
+        <BackButton />
         <Clock />
         <ProfileMenu me={me} />
       </div>
@@ -160,7 +161,6 @@ function Icons({ me }: { me: Me }) {
   return (
     <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-[calc(5rem+var(--top))] items-center gap-6 px-10 pt-(--top) lg:flex">
       <span className="veil-top" aria-hidden="true" />
-      <BackButton />
       <nav aria-label="Principal" className="flex flex-1 items-center gap-1">
         {TABS.map((item) => {
           const on = active(item);
@@ -180,6 +180,7 @@ function Icons({ me }: { me: Me }) {
         })}
       </nav>
       <div className="flex items-center gap-4">
+        <BackButton />
         <Clock />
         <ProfileMenu me={me} />
       </div>

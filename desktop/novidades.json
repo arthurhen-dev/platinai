@@ -1,4 +1,9 @@
 {
+  "1.3.2": [
+    "Início: clicar rápido nos jogos não corta mais a animação nem abre um jogo sem querer",
+    "Botões de anterior e próximo ao lado da capa",
+    "Botão Voltar no meio da imagem, junto do nome do jogo"
+  ],
   "1.3.1": [
     "Página do jogo: botões e abas aparecem inteiros assim que ela abre",
     "Botões, filtros e campos com o mesmo tamanho e formato no app todo",

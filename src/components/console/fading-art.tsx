@@ -11,8 +11,11 @@ interface Layer {
   shown: boolean;
 }
 
-/** Espera a pessoa parar em um jogo: passar rápido por vários não pisca uma imagem de cada. */
+/** Uma troca sozinha começa quase na hora. */
 const SETTLE = 40;
+/** Trocas seguidas, em menos de `RUSH`, esperam a pessoa parar: abrir uma imagem 4K por clique trava o giro das capas. */
+const RUSH = 420;
+const WAIT = 240;
 
 function Picture({ game, shown, onReady, onShown }: { game: Game; shown: boolean; onReady: () => void; onShown: () => void }) {
   const { image, ready } = useScene(game);
@@ -37,13 +40,17 @@ function Picture({ game, shown, onReady, onShown }: { game: Game; shown: boolean
 export function FadingArt({ game, near, className }: { game: Game; near: Game[]; className?: string }) {
   const [layers, setLayers] = useState<Layer[]>([{ id: 0, game, shown: false }]);
   const next = useRef(1);
+  const changed = useRef(0);
 
   useEffect(() => {
+    const now = performance.now();
+    const rushing = now - changed.current < RUSH;
+    changed.current = now;
     const timer = setTimeout(() => {
       const id = next.current++;
       // Quem ainda não tinha aparecido foi ultrapassado: sai sem nunca aparecer.
       setLayers((all) => (all.at(-1)!.game.appId === game.appId ? all : [...all.filter((l) => l.shown), { id, game, shown: false }]));
-    }, SETTLE);
+    }, rushing ? WAIT : SETTLE);
     return () => clearTimeout(timer);
   }, [game]);
 

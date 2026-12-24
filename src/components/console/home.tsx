@@ -1,5 +1,6 @@
 "use client";
 
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { hours, plural } from "@/lib/format";
@@ -13,6 +14,7 @@ import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { Medal } from "../medal";
+import { offset, placeAt, slot, useCarousel } from "./carousel";
 import { FadingArt } from "./fading-art";
 
 export interface ConsoleItem {
@@ -50,7 +52,7 @@ export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] 
     turned.current = e.timeStamp;
     go(at + Math.sign(force));
   };
-  const view = { items, at, select: (i: number) => setChosen(items[i].game.appId), current: items[at] };
+  const view = { items, at, go, select: (i: number) => setChosen(items[i].game.appId), current: items[at] };
   if (skin === "esmeralda") {
     return (
       <div ref={box} data-first className="hidden lg:block">
@@ -69,9 +71,13 @@ interface View {
   items: ConsoleItem[];
   at: number;
   select: (i: number) => void;
+  /** Leva o foco a esta posição, dando a volta nas pontas */
+  go: (i: number) => void;
   current: ConsoleItem;
 }
 
+/** Apertar o mouse já daria o foco, e o foco escolhe: sem isto, soltar o botão abriria o jogo no meio da animação. */
+const hold = (e: React.MouseEvent) => e.preventDefault();
 /** Primeiro clique escolhe, o segundo abre. */
 const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
   if (chosen) return;
@@ -80,39 +86,79 @@ const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
 };
 const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase()}` : `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`);
 
+/** Fica no vão entre a capa do centro e a vizinha, no mesmo lugar sempre: dá para clicar várias vezes sem mirar de novo. */
+function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
+  const Icon = to === "left" ? ChevronLeft : ChevronRight;
+  return (
+    <button
+      type="button"
+      // O teclado e o controle já andam pelas setas: aqui o foco continua na capa.
+      tabIndex={-1}
+      data-lado={to}
+      aria-label={to === "left" ? "Jogo anterior" : "Próximo jogo"}
+      onMouseDown={hold}
+      onClick={onClick}
+      className={cn(
+        "absolute top-1/2 z-[60] grid size-12 -translate-y-1/2 place-items-center rounded-control border border-edge bg-bg/70 text-ink backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/95 active:scale-[0.92] min-[1800px]:size-14",
+        // Meia capa (44dvh × 2/3 ÷ 2) mais metade do vão.
+        to === "left" ? "right-[calc(50%+14.7dvh+max(2.1dvh,1.75rem))] translate-x-1/2" : "left-[calc(50%+14.7dvh+max(2.1dvh,1.75rem))] -translate-x-1/2",
+      )}
+    >
+      <Icon className="size-6" aria-hidden="true" />
+    </button>
+  );
+}
+
 /** Principal: a capa escolhida de frente, as vizinhas viradas para ela, e só o essencial escrito. */
-function Stage({ items, at, select, current: { game } }: View) {
+function Stage({ items, at, select, go, current: { game } }: View) {
   const p = percent(game.unlocked, game.total);
+  const { row, arrived } = useCarousel(items.map((i) => i.game.appId), at);
+  const click = (i: number) => (e: React.MouseEvent<HTMLElement>) => {
+    // Enter e o botão do controle não têm posição na tela: abrem o jogo escolhido.
+    if (e.detail === 0 && i === at) return;
+    const box = row.current!.getBoundingClientRect();
+    const from = e.clientX - (box.left + box.width / 2);
+    const spot = placeAt(from / e.currentTarget.offsetWidth);
+    if (arrived()) {
+      if (i === at && spot === 0) return;
+      e.preventDefault();
+      return i === at ? go(at + spot) : e.currentTarget.focus({ preventScroll: true });
+    }
+    // Com a fila andando, a capa debaixo do cursor é só uma que está passando: abrir ou escolher essa cortaria o giro.
+    // Vale o lugar clicado. Clicar cinco vezes à direita anda cinco jogos.
+    e.preventDefault();
+    if (spot) go(at + spot);
+  };
   return (
     <section data-stage className="relative flex h-full flex-col items-center" aria-label="Seus jogos">
       <FadingArt game={game} near={[1, -1].map((d) => items[(at + d + items.length) % items.length].game)} className="stage-art" />
-      <ul className="stage-row relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full py-[6dvh] [perspective:1400px]">
-        {items.map(({ game: g }, i) => {
-          // Fila em círculo: sempre há capas dos dois lados.
-          let d = i - at;
-          if (d > items.length / 2) d -= items.length;
-          else if (d < -items.length / 2) d += items.length;
-          const far = Math.abs(d);
-          return (
-            <li
-              key={g.appId}
-              className="absolute left-1/2 h-[44dvh] [transition:transform_480ms_var(--ease-out),opacity_480ms,filter_480ms]"
-              style={{
-                aspectRatio: "2 / 3",
-                transform: `translateX(calc(-50% + ${d === 0 ? 0 : Math.sign(d) * (62 + far * 58)}%)) translateZ(${d === 0 ? 0 : -140 - far * 60}px) rotateY(${d === 0 ? 0 : Math.sign(d) * -34}deg)`,
-                zIndex: 50 - far,
-                filter: `brightness(${1 - Math.min(far, 5) * 0.15})`,
-                opacity: far > 5 ? 0 : 1,
-                visibility: far > 5 ? "hidden" : undefined,
-              }}
-            >
-              <Link data-i={i} href={gameHref(g.appId)} onFocus={() => select(i)} onClick={pick(d === 0)} aria-label={spoken(g)} className={cn("block h-full rounded-lg", d === 0 && "shadow-[0_36px_70px_-24px_#000]")}>
+      <div className="relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full">
+        <ul ref={row} className="stage-row relative size-full py-[6dvh] [perspective:1400px]">
+          {items.map(({ game: g }, i) => (
+            // Este estilo é só o da primeira pintura. Depois dela quem posiciona é o useCarousel.
+            <li key={g.appId} className="absolute left-1/2 h-[44dvh] will-change-transform" style={{ aspectRatio: "2 / 3", ...slot(offset(i, 0, items.length), items.length) }}>
+              <Link
+                data-i={i}
+                href={gameHref(g.appId)}
+                draggable={false}
+                onMouseDown={hold}
+                onFocus={() => select(i)}
+                onClick={click(i)}
+                aria-label={spoken(g)}
+                className={cn("block h-full rounded-lg transition-shadow duration-300", i === at && "shadow-[0_36px_70px_-24px_#000]")}
+              >
                 <GameCover game={g} large className="h-full rounded-lg" />
               </Link>
             </li>
-          );
-        })}
-      </ul>
+          ))}
+        </ul>
+        {items.length > 1 && (
+          <>
+            <Side to="left" onClick={() => go(at - 1)} />
+            <Side to="right" onClick={() => go(at + 1)} />
+          </>
+        )}
+      </div>
       <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center" aria-live="polite">
         {/* Nome comprido diminui para caber em uma linha. */}
         <h1 className="brutal w-full truncate" style={{ fontSize: `clamp(1.75rem, min(8.4dvh, ${Math.round(1420 / Math.max(12, game.name.length)) / 10}vw), 6.75rem)` }}>
@@ -167,6 +213,7 @@ function Rental({ items, at, select, current: { game, why } }: View) {
                   data-i={i}
                   href={gameHref(g.appId)}
                   onFocus={() => select(i)}
+                  onMouseDown={hold}
                   onClick={pick(on)}
                   aria-label={spoken(g)}
                   className={cn("relative block h-full overflow-hidden", on ? "rounded-sm shadow-[0_30px_60px_-10px_#000]" : "spine mx-px rounded-[2px] hover:brightness-125")}
@@ -280,6 +327,7 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
             <Link
               data-i={i}
               href={gameHref(g.appId)}
+              onMouseDown={hold}
               onFocus={() => select(i)}
               onClick={pick(i === at)}
               className={cn("display flex -skew-x-12 items-center justify-between gap-4 pl-6 pr-5 transition-[padding,font-size] duration-150", i === at ? "bg-cta py-4 text-2xl text-on-cta" : "py-2.5 text-lg text-ink-2 hover:text-ink")}

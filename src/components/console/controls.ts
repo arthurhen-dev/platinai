@@ -36,7 +36,7 @@ export function move(direction: Direction): boolean {
   const list = [...root.querySelectorAll<HTMLElement>(TARGETS)].filter(visible);
   const from = document.activeElement as HTMLElement | null;
   if (!from || from === document.body || !list.includes(from)) {
-    const first = list.find((el) => el.closest("[data-first]")) ?? list.find((el) => el.closest("main")) ?? list[0];
+    const first = list.find((el) => el.closest("[data-first]")) ?? list.find((el) => el.closest("main") && !el.closest("[data-volta]")) ?? list[0];
     first?.focus({ preventScroll: true });
     return Boolean(first);
   }
