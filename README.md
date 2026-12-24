@@ -49,7 +49,7 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 - Em **Ajustes** dá para baixar uma cópia ou excluir tudo.
 - As imagens de fundo vêm da Steam e das lojas da Microsoft e da PlayStation. A da Microsoft recebe o nome do jogo para achar a arte dele.
 
-## Sobre os roteiros
+## Roteiros
 
 Os roteiros de `src/content/roteiros` foram pesquisados por IA e passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. A Steam não informa quais conquistas dá para perder: o app só marca as que têm fonte, em `src/content/roteiros` e `src/content/perdiveis.ts`. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
 
