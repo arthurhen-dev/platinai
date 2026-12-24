@@ -71,7 +71,9 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
         id="conteudo"
         className={cn(
           "mx-auto w-full px-4 pb-32 pt-[calc(6rem+var(--top))] sm:px-8",
-          home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(6.5rem+var(--head)+var(--top))]",
+          home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(5.25rem+var(--head)+var(--top))]",
+          // As placas penduradas descem mais que as outras barras.
+          !home && skin === "locadora" && "lg:pt-[calc(7rem+var(--head)+var(--top))]",
         )}
       >
         {children}

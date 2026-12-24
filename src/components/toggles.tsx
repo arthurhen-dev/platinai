@@ -13,7 +13,7 @@ export function FocusToggle({ appId, apiName, name, active, compact }: { appId: 
   const label = active ? "Parar de mostrar no jogo" : "Mostrar no jogo";
   return (
     <Button
-      variant={compact ? "quiet" : active ? "outline" : "primary"}
+      variant={compact || active ? "outline" : "primary"}
       size={compact ? "icon" : "md"}
       aria-label={`${label}: ${name}`}
       title={label}

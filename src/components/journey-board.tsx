@@ -63,7 +63,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
   return (
     <>
       {order.length > 0 && (
-        <div className="mb-4 flex flex-wrap gap-2">
+        <div className="mb-5 flex flex-wrap gap-2">
           <Button size="sm" disabled={pending} onClick={() => compact(order.map((i) => i.game.appId), !allCompact)}>
             {allCompact ? <ChevronsUpDown /> : <ChevronsDownUp />} {allCompact ? "Abrir todos" : "Minimizar todos"}
           </Button>
@@ -81,24 +81,25 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           const missing = game.total - game.unlocked;
           const arrows = (
             <>
-              <Button variant="quiet" size="icon" aria-label={`Subir ${game.name}`} disabled={index === 0 || pending} onClick={() => move(index, index - 1)}>
+              <Button variant="quiet" size="icon-sm" aria-label={`Subir ${game.name}`} disabled={index === 0 || pending} onClick={() => move(index, index - 1)}>
                 <ArrowUp />
               </Button>
-              <Button variant="quiet" size="icon" aria-label={`Descer ${game.name}`} disabled={index === order.length - 1 || pending} onClick={() => move(index, index + 1)}>
+              <Button variant="quiet" size="icon-sm" aria-label={`Descer ${game.name}`} disabled={index === order.length - 1 || pending} onClick={() => move(index, index + 1)}>
                 <ArrowDown />
               </Button>
             </>
           );
           if (entry.compact) {
             return (
-              <li key={game.appId} className="flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel py-2 pl-2.5 pr-1.5 sm:pr-2">
-                <Link href={gameHref(game.appId)} className={cn("w-9 shrink-0 rounded-md p-0.5", done && "plate")} tabIndex={-1} aria-hidden="true">
+              <li key={game.appId} className="relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2.5 pr-2 transition-colors hover:border-edge">
+                <Link href={gameHref(game.appId)} className={cn("w-9 shrink-0 rounded-md p-0.5", done && "metal")} tabIndex={-1} aria-hidden="true">
                   <GameCover game={game} small />
                 </Link>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline justify-between gap-3">
                     <h2 className="display min-w-0 truncate text-base">
-                      <Link href={gameHref(game.appId)} className="hover:underline hover:underline-offset-4">
+                      {/* A linha inteira abre o jogo; os botões ficam por cima. */}
+                      <Link href={gameHref(game.appId)} className="after:absolute after:inset-0 after:rounded-lg">
                         {game.name}
                       </Link>
                     </h2>
@@ -109,9 +110,9 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                   </div>
                   <ProgressBar unlocked={game.unlocked} total={game.total} label={`Progresso em ${game.name}`} className="mt-1.5" />
                 </div>
-                <div className="flex shrink-0">
+                <div className="relative z-10 flex shrink-0 gap-0.5">
                   <span className="contents max-sm:hidden">{arrows}</span>
-                  <Button variant="quiet" size="icon" aria-label={`Abrir ${game.name} na lista`} title="Abrir" aria-expanded={false} disabled={pending} onClick={() => compact([game.appId], false)}>
+                  <Button variant="quiet" size="icon-sm" aria-label={`Abrir ${game.name} na lista`} title="Abrir" aria-expanded={false} disabled={pending} onClick={() => compact([game.appId], false)}>
                     <ChevronsUpDown />
                   </Button>
                 </div>
@@ -120,7 +121,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           }
           return (
             <li key={game.appId} className="grid grid-cols-[4rem_minmax(0,1fr)] gap-x-4 rounded-lg border border-line bg-panel p-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-5 lg:col-span-2">
-              <Link href={gameHref(game.appId)} className={cn("self-start rounded-md p-0.5 sm:row-span-2", done && "plate")} tabIndex={-1} aria-hidden="true">
+              <Link href={gameHref(game.appId)} className={cn("self-start rounded-md p-0.5 sm:row-span-2", done && "metal")} tabIndex={-1} aria-hidden="true">
                 <GameCover game={game} small />
               </Link>
               <div className="min-w-0">
@@ -130,9 +131,9 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                       {game.name}
                     </Link>
                   </h2>
-                  <div className="-mr-2 -mt-1.5 flex shrink-0">
+                  <div className="-mr-2 -mt-1 flex shrink-0 gap-0.5">
                     {arrows}
-                    <Button variant="quiet" size="icon" aria-label={`Minimizar ${game.name}`} title="Minimizar" aria-expanded disabled={pending} onClick={() => compact([game.appId], true)}>
+                    <Button variant="quiet" size="icon-sm" aria-label={`Minimizar ${game.name}`} title="Minimizar" aria-expanded disabled={pending} onClick={() => compact([game.appId], true)}>
                       <ChevronsDownUp />
                     </Button>
                   </div>
@@ -226,7 +227,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                     <Button variant={done ? "primary" : "quiet"} disabled={pending} onClick={() => save(() => updateJourney({ appId: game.appId, archived: true }))}>
                       <Archive /> {done ? "Concluir" : "Arquivar"}
                     </Button>
-                    <Button variant="quiet" size="icon" aria-label={`Remover ${game.name} da lista`} title="Tirar da lista" disabled={pending} onClick={() => save(() => removeFromJourney(game.appId))}>
+                    <Button variant="quiet" size="icon-sm" aria-label={`Remover ${game.name} da lista`} title="Tirar da lista" disabled={pending} onClick={() => save(() => removeFromJourney(game.appId))}>
                       <X />
                     </Button>
                   </span>
@@ -247,7 +248,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                   {game.name}
                 </Link>
                 <span className="nums text-sm text-ink-2">{percent(game.unlocked, game.total)}%</span>
-                <Button variant="quiet" size="icon" aria-label={`Reativar ${game.name}`} title="Reativar" disabled={pending} onClick={() => save(() => updateJourney({ appId: game.appId, archived: false }))}>
+                <Button variant="quiet" size="icon-sm" aria-label={`Reativar ${game.name}`} title="Reativar" disabled={pending} onClick={() => save(() => updateJourney({ appId: game.appId, archived: false }))}>
                   <ArchiveRestore />
                 </Button>
               </li>

@@ -24,7 +24,7 @@ export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; 
   return (
     <Link href={gameHref(g.appId)} className="game-card group block min-w-0">
       {/* Jogo em 100% ganha uma moldura no lugar da barra azul. */}
-      <span className={cn("cover block rounded-md p-[3px]", done ? "plate" : "bg-transparent")}>
+      <span className={cn("cover block rounded-md p-[3px]", done ? "metal" : "bg-transparent")}>
         <GameCover game={g} className="transition-[filter] duration-200 group-hover:brightness-110" />
       </span>
       <span className="mt-2 block px-[3px]">

@@ -3,7 +3,7 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { PadPicker } from "@/components/pad-picker";
-import { PageHeader, Section } from "@/components/page";
+import { PageHeader, SettingsRow } from "@/components/page";
 import { PrivacyNotice } from "@/components/privacy-notice";
 import { PhoneLink } from "@/components/phone-link";
 import { PushToggle } from "@/components/push-toggle";
@@ -27,25 +27,24 @@ export default async function SettingsPage() {
   const { overlayUrl, vapid } = env();
   const local = localMode() !== null;
   return (
-    <div className="max-w-2xl">
+    <div>
       <PageHeader title="Ajustes" />
-      <section>
-        <h2 className="display mb-4 text-[1.375rem]">Aparência</h2>
+      <SettingsRow title="Aparência">
         <ThemePicker initial={parseTheme(store.get(THEME_COOKIE)?.value)} />
         <MotionToggle initial={store.get(MOTION_COOKIE)?.value !== "nao"} />
-      </section>
+      </SettingsRow>
 
-      <Section title="Controle" className="max-lg:hidden">
+      <SettingsRow title="Controle" className="max-lg:hidden">
         <PadPicker initial={parsePad(store.get(PAD_COOKIE)?.value)} />
-      </Section>
+      </SettingsRow>
 
       {!local && (
         <>
-      <Section title="Notificações">
+      <SettingsRow title="Notificações">
         {demo ? <p className="text-ink-2">A demonstração não envia notificações.</p> : <PushToggle publicKey={vapid?.publicKey ?? null} />}
-      </Section>
+      </SettingsRow>
 
-      <Section title="Conta">
+      <SettingsRow title="Conta">
         {demo ? (
           <div className="flex flex-wrap items-center justify-between gap-4">
             <p className="max-w-[48ch] text-ink-2">Você está na demonstração. Para criar contas, configure o Supabase e a chave da Steam no servidor, como explica o README.</p>
@@ -63,12 +62,12 @@ export default async function SettingsPage() {
             </div>
           </>
         )}
-      </Section>
+      </SettingsRow>
         </>
       )}
 
       {!demo && (
-        <Section title="Steam">
+        <SettingsRow title="Steam">
           <div className="flex items-center gap-4">
             <Avatar name={profile.name} url={profile.avatarUrl} className="size-12 text-lg" />
             <div className="min-w-0 flex-1">
@@ -84,14 +83,14 @@ export default async function SettingsPage() {
             {local && <GameList />}
           </div>
           <p className="mt-2 text-sm text-ink-2">Busca tudo de novo na Steam.</p>
-        </Section>
+        </SettingsRow>
       )}
 
-      <Section title="Preferências">
+      <SettingsRow title="Preferências">
         <PreferencesForm prefs={prefs} />
-      </Section>
+      </SettingsRow>
 
-      <Section title="Celular">
+      <SettingsRow title="Celular">
         {local ? (
           <PhoneLink />
         ) : (
@@ -100,18 +99,18 @@ export default async function SettingsPage() {
             <InstallApp />
           </>
         )}
-      </Section>
+      </SettingsRow>
 
       <OverlaySettings />
       {overlayUrl && (
-        <Section title="Programa de PC">
+        <SettingsRow title="Programa de PC">
           <Button asChild>
             <a href={overlayUrl}>Baixar para Windows</a>
           </Button>
-        </Section>
+        </SettingsRow>
       )}
 
-      <Section title="Privacidade">
+      <SettingsRow title="Privacidade">
         {!demo && (
           <div className="mb-6">
             <Button asChild>
@@ -127,7 +126,7 @@ export default async function SettingsPage() {
           </div>
         )}
         <DeleteAccount demo={demo} local={local} />
-      </Section>
+      </SettingsRow>
 
       <ProgramSection />
     </div>

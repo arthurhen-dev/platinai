@@ -36,7 +36,7 @@ export function MissingList({ appId, items }: { appId: number; items: MissingIte
           <label className="relative block">
             <span className="sr-only">Buscar conquista</span>
             <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-ink-3" aria-hidden="true" />
-            <Input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar" className="h-9 pl-9" />
+            <Input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar" className="h-9 pl-10" />
           </label>
         )}
       </div>

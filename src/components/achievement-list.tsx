@@ -101,17 +101,14 @@ export function AchievementList({
   return (
     <div>
       <div className={cn("flex flex-col gap-3", !dense && "xl:flex-row xl:items-center xl:justify-between")}>
-        <div className={cn("scroll-hide -mx-4 flex gap-1 overflow-x-auto px-4 sm:mx-0 sm:px-0", !dense && "sm:flex-wrap")} role="group" aria-label="Filtrar conquistas">
-          {FILTERS.map((f) => (
+        <div className={cn("scroll-hide -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0", !dense && "sm:flex-wrap")} role="group" aria-label="Filtrar conquistas">
+          {FILTERS.filter((f) => f.id === filter || f.id === "all" || f.id === "missable" || counts[f.id] > 0).map((f) => (
             <button
               key={f.id}
               type="button"
               aria-pressed={filter === f.id}
               onClick={() => setFilter(f.id)}
-              className={cn(
-                "nums h-9 shrink-0 rounded-control px-3.5 text-sm transition-colors",
-                filter === f.id ? "bg-cta font-medium text-on-cta" : "text-ink-2 hover:bg-raise hover:text-ink",
-              )}
+              className="chip nums"
             >
               {f.label} <span className={filter === f.id ? "" : "text-ink-3"}>{f.id === "missable" && !known ? "?" : counts[f.id]}</span>
             </button>
@@ -119,8 +116,8 @@ export function AchievementList({
         </div>
         <label className="relative block xl:w-64">
           <span className="sr-only">Buscar conquista</span>
-          <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
-          <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar conquista" className="pl-9" type="search" />
+          <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
+          <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar conquista" className="pl-10" type="search" />
         </label>
       </div>
       {filter === "locked" && shown.length > 1 && <p className="mt-4 text-sm text-ink-2">Da mais comum para a mais rara.</p>}

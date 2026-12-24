@@ -54,7 +54,7 @@ export default async function OverlayGame({ params, searchParams }: PageProps<"/
 function Done({ game }: { game: Game }) {
   return (
     <div className="grid min-h-full place-content-center justify-items-center py-6 text-center">
-      <span className="plate w-32 rounded-md p-1">
+      <span className="metal w-32 rounded-md p-1">
         <GameCover game={game} />
       </span>
       <h2 className="display mt-6 text-3xl">Platinado!</h2>

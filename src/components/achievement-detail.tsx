@@ -54,7 +54,7 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
         {dense && <ArrowLeft className="size-4" />} {game.name}
       </Link>
       <header className={cn("mt-3 flex items-start gap-4", !dense && "sm:gap-6")}>
-        <span className={cn("shrink-0 rounded-md p-[3px]", a.unlocked && "plate")}>
+        <span className={cn("shrink-0 rounded-md p-[3px]", a.unlocked && "metal")}>
           <AchievementIcon achievement={a} className={dense ? "size-14" : "size-16 sm:size-24"} />
         </span>
         <div className="min-w-0">

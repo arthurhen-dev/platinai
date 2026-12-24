@@ -38,7 +38,7 @@ export function PreferencesForm({ prefs }: { prefs: Preferences }) {
       ))}
       <label className="flex flex-wrap items-center justify-between gap-3 border-b border-line py-3.5">
         Ordem da biblioteca
-        <Select wrap="w-56" value={values.librarySort} onChange={(e) => save({ librarySort: e.target.value as Preferences["librarySort"] })}>
+        <Select wrap="w-60" value={values.librarySort} onChange={(e) => save({ librarySort: e.target.value as Preferences["librarySort"] })}>
           {SORTS.map((s) => (
             <option key={s.id} value={s.id}>
               {s.label}

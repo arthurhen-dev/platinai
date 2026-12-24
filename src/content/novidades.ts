@@ -18,6 +18,18 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.3.1": {
+    changes: [
+      { title: "Página do jogo", text: "Os botões e as abas aparecem inteiros assim que você abre, sem a barra de baixo na frente.", image: "jogo.webp" },
+      { title: "Botões e filtros iguais", text: "Mesmo tamanho e formato no app todo. Filtro com zero jogos não aparece mais.", image: "biblioteca.webp" },
+      { title: "Ajustes mais fáceis de achar", text: "O nome de cada parte fica à esquerda, com as opções ao lado.", image: "ajustes.webp" },
+    ],
+    more: [
+      "O texto some antes de passar atrás da barra de baixo e do botão Voltar",
+      "Na Lista minimizada, clicar em qualquer parte da linha abre o jogo",
+      "No celular, botões maiores para o dedo",
+    ],
+  },
   "1.3.0": {
     changes: [
       { title: "Janela nova", text: "A imagem do jogo vai até o topo, sem borda, e os botões da janela ficaram menores.", image: "janela.webp" },
@@ -47,7 +59,7 @@ export function newer(a: string, b: string) {
   return false;
 }
 
-/** Tudo o que mudou depois de `from`, até `to`. Sem `from` (quem vem de antes desta tela existir), só a versão atual. */
+/** Tudo o que mudou depois de `from`, até `to`. Sem `from`, só a versão `to`. */
 export function newsSince(from: string | null, to: string): News[] {
   const all = notes as Record<string, string[]>;
   return Object.keys(all)

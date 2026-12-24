@@ -19,7 +19,7 @@ type Period = (typeof PERIODS)[number]["id"];
 /** Os três totais ficam sempre à vista; tocar em um deles muda o gráfico logo abaixo. */
 function Totals({ title, value, onChange, format }: { title: string; value: Period; onChange: (p: Period) => void; format: (p: Period) => string }) {
   return (
-    <div className="mb-3 grid grid-cols-3 divide-x divide-line overflow-hidden rounded-lg border border-line bg-panel" role="group" aria-label={`${title}: escolha o período do gráfico`}>
+    <div className="mb-4 grid grid-cols-3 gap-1 rounded-lg bg-panel p-1" role="group" aria-label={`${title}: escolha o período do gráfico`}>
       {PERIODS.map((p) => {
         const on = value === p.id;
         return (
@@ -28,7 +28,7 @@ function Totals({ title, value, onChange, format }: { title: string; value: Peri
             type="button"
             aria-pressed={on}
             onClick={() => onChange(p.id)}
-            className={cn("flex min-w-0 flex-col items-start px-3 py-3 text-left transition-colors sm:px-4", on ? "bg-cta text-on-cta" : "hover:bg-raise")}
+            className={cn("flex min-w-0 flex-col items-start rounded-[calc(var(--radius-lg)-4px)] px-3 py-2.5 text-left transition-colors sm:px-4", on ? "bg-cta text-on-cta" : "hover:bg-raise")}
           >
             <span className="display nums max-w-full truncate text-2xl sm:text-3xl">{format(p.id)}</span>
             <span className={cn("mt-0.5 text-[0.8125rem]", on ? "" : "text-ink-2")}>{p.label}</span>

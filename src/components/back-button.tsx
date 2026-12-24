@@ -49,7 +49,7 @@ export function BackButton({ className }: { className?: string }) {
       type="button"
       onClick={back}
       className={cn(
-        "fade-in pointer-events-auto inline-flex h-10 shrink-0 items-center gap-2 rounded-control border border-line bg-bg/55 pl-3 pr-4 text-sm font-medium backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/85 active:scale-[0.97] max-sm:w-10 max-sm:justify-center max-sm:px-0",
+        "fade-in pointer-events-auto inline-flex h-10 shrink-0 items-center gap-2 rounded-control border border-line bg-bg/70 pl-3 pr-4 text-sm font-medium backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/85 active:scale-[0.97] max-sm:w-10 max-sm:justify-center max-sm:px-0",
         className,
       )}
     >

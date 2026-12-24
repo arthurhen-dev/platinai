@@ -134,7 +134,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
               {i < stages.length - 1 && <span className={cn("w-px flex-1", s.done ? "bg-done-2" : "bg-line")} />}
             </span>
             <details open={i === current} className="min-w-0 pb-6 pl-3">
-              <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <summary className="cursor-pointer list-none pointer-coarse:pb-4 [&::-webkit-details-marker]:hidden">
                 <span className={cn("display text-base leading-7", s.done && "text-ink-2")}>{s.title}</span>
                 <span className="nums ml-3 text-sm text-ink-3">
                   {s.items.length > 0 && `${s.items.filter((a) => a.unlocked).length}/${s.items.length}`}

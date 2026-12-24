@@ -50,7 +50,7 @@ function Platinums({ games }: { games: Game[] }) {
         {done.slice(0, 30).map((g) => (
           <li key={g.appId} className="w-32 shrink-0 snap-start scroll-ml-6 sm:w-40">
             <Link href={gameHref(g.appId)} className="group block">
-              <span className="plate shine block rounded-md p-[3px]">
+              <span className="metal shine block rounded-md p-[3px]">
                 <GameCover game={g} large />
               </span>
               <span className="mt-2 block truncate text-sm font-semibold">{g.name}</span>
@@ -92,8 +92,8 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
       <div className="grid grid-cols-[1fr_auto] gap-2 sm:flex sm:items-center">
         <label className="relative col-span-2 sm:w-72 lg:w-80">
           <span className="sr-only">Buscar jogo</span>
-          <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
-          <Input type="search" value={query} placeholder="Buscar jogo" className="pl-9" onChange={(e) => (setQuery(e.target.value), reset())} />
+          <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
+          <Input type="search" value={query} placeholder="Buscar jogo" className="pl-10" onChange={(e) => (setQuery(e.target.value), reset())} />
         </label>
         {tags.length > 0 && (
           <Select aria-label="Filtrar por tag" wrap="col-span-2 sm:w-52" value={tag} onChange={(e) => (setTag(e.target.value), reset())}>
@@ -121,7 +121,7 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
             </option>
           ))}
         </Select>
-        <div className="flex rounded-md border border-edge" role="group" aria-label="Visualização">
+        <div className="flex h-10 rounded-control border border-edge p-[3px] pointer-coarse:h-11" role="group" aria-label="Visualização">
           {(["grid", "list"] as const).map((v) => (
             <button
               key={v}
@@ -133,7 +133,7 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
                 setView(v);
                 void savePreferences({ libraryView: v });
               }}
-              className={cn("grid size-[2.375rem] place-items-center rounded-[6px]", view === v ? "bg-raise text-ink" : "text-ink-3 hover:text-ink")}
+              className={cn("grid aspect-square h-full place-items-center rounded-[calc(var(--radius-control)-3px)] transition-colors", view === v ? "bg-raise text-ink" : "text-ink-3 hover:text-ink")}
             >
               {v === "grid" ? <LayoutGrid className="size-4" /> : <List className="size-4" />}
             </button>
@@ -141,17 +141,14 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
         </div>
       </div>
 
-      <div className="scroll-hide -mx-4 mt-4 flex gap-1 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filtrar jogos">
-        {filters.map((f) => (
+      <div className="scroll-hide -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filtrar jogos">
+        {filters.filter((f) => f.id === "all" || f.id === filter || count(f.id) > 0).map((f) => (
           <button
             key={f.id}
             type="button"
             aria-pressed={filter === f.id}
             onClick={() => (setFilter(f.id), reset())}
-            className={cn(
-              "nums h-9 shrink-0 rounded-control px-3.5 text-sm transition-colors",
-              filter === f.id ? "bg-cta font-medium text-on-cta" : "text-ink-2 hover:bg-raise hover:text-ink",
-            )}
+            className="chip nums"
           >
             {f.label} <span className={filter === f.id ? "opacity-70" : "text-ink-3"}>{count(f.id)}</span>
           </button>

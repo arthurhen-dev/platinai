@@ -100,6 +100,7 @@ export function Dock({ className, hint }: { className?: string; hint?: React.Rea
   const at = TABS.findIndex(active);
   return (
     <nav data-fixed aria-label="Principal" className={cn("pointer-events-none fixed inset-x-0 bottom-0 z-30 flex flex-col items-center gap-3 px-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:pb-7", className)}>
+      <span className="veil-bottom" aria-hidden="true" />
       <Glass className="pointer-events-auto relative w-full max-w-[25rem] p-1.5 sm:w-auto sm:max-w-none">
         <ul className="relative grid grid-cols-5">
           {at >= 0 && <li aria-hidden="true" className="glass-pill absolute inset-y-0 left-0 w-1/5" style={{ transform: `translateX(${at * 100}%)` }} />}

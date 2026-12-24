@@ -15,7 +15,6 @@ import { requireRepo } from "@/lib/session";
 import { searchStore } from "@/lib/steam/api";
 import { matches } from "@/lib/text";
 import type { Game } from "@/lib/types";
-import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Explorar jogos" };
 
@@ -73,10 +72,10 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
       <form action="/explorar" role="search" className="flex max-w-xl gap-2">
         <label className="relative min-w-0 flex-1">
           <span className="sr-only">Buscar na Steam inteira</span>
-          <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" aria-hidden="true" />
-          <Input key={term} type="search" name="q" defaultValue={term} maxLength={80} placeholder="Buscar jogo na Steam" className="h-11 pl-10" enterKeyHint="search" />
+          <Search className="absolute left-4 top-1/2 size-4 -translate-y-1/2 text-ink-3" aria-hidden="true" />
+          <Input key={term} type="search" name="q" defaultValue={term} maxLength={80} placeholder="Buscar jogo na Steam" className="h-11 pl-11" enterKeyHint="search" />
         </label>
-        <Button type="submit" variant="primary" className="h-11">
+        <Button type="submit" variant="primary" className="h-11 px-6">
           Buscar
         </Button>
       </form>
@@ -98,7 +97,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
         </section>
       ) : (
         <>
-          <nav aria-label="Categorias" className="scroll-hide -mx-4 mt-6 flex gap-1 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+          <nav aria-label="Categorias" className="scroll-hide -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
             {[{ slug: "", name: "Todos" }, ...CATALOG].map((s) => {
               const on = (category?.slug ?? "") === s.slug;
               return (
@@ -106,7 +105,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
                   key={s.slug}
                   href={s.slug ? `/explorar?categoria=${s.slug}` : "/explorar"}
                   aria-current={on ? "page" : undefined}
-                  className={cn("flex h-10 shrink-0 items-center rounded-control px-3.5 text-sm", on ? "bg-cta font-medium text-on-cta" : "text-ink-2 hover:bg-raise hover:text-ink")}
+                  className="chip"
                 >
                   {s.name}
                 </Link>

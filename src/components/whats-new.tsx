@@ -23,7 +23,7 @@ export function WhatsNew() {
     };
     // O app termina de montar por baixo antes de a tela cobrir tudo.
     let timer = 0;
-    void window.platifyApp?.news?.().then((n) => n && (timer = window.setTimeout(() => show(newsSince(n.from, n.to)), 500)));
+    void window.platifyApp?.news?.().then((n) => n && (timer = window.setTimeout(() => show(newsSince(n.from ?? "1.2.2", n.to)), 500)));
     const again = (e: Event) => show(newsSince(null, (e as CustomEvent<string>).detail));
     addEventListener(OPEN_EVENT, again);
     return () => {

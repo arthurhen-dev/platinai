@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore } from "react";
-import { Section } from "./page";
+import { SettingsRow } from "./page";
 import { showNews } from "./whats-new";
 import { Button } from "./ui/button";
 import { Switch } from "./ui/switch";
@@ -13,11 +13,11 @@ const useInside = () => useSyncExternalStore(never, () => Boolean(window.platify
 export function OverlaySettings() {
   if (!useInside()) return null;
   return (
-    <Section title="Configurações de overlay">
+    <SettingsRow title="Configurações de overlay">
       <Button onClick={() => window.platifyApp?.settings()}>
         Atalhos e avisos
       </Button>
-    </Section>
+    </SettingsRow>
   );
 }
 
@@ -53,7 +53,7 @@ export function ProgramSection() {
     setBusy(false);
   };
   return (
-    <Section title="Programa">
+    <SettingsRow title="Programa">
       <div className="group-box px-4">
         <div className="flex items-center justify-between gap-6 border-b border-line py-3.5">
           <label htmlFor="iniciar" className="min-w-0">
@@ -81,6 +81,6 @@ export function ProgramSection() {
           </Button>
         </div>
       </div>
-    </Section>
+    </SettingsRow>
   );
 }
