@@ -1,7 +1,7 @@
 {
   "appId": 3240220,
   "name": "Grand Theft Auto V Enhanced",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "Uma campanha basta, mas é uma das listas mais longas da Steam: o guia fala em mais de 150 horas (50 a 60 no modo história e mais de 100 no Online), sem contar os Golpes e o Modo Diretor, que só entram nesta lista. Seis conquistas se perdem durante a história. O que mais pega é o nível 100 no GTA Online e os Golpes com equipe fixa.",
   "playthroughs": 1,
   "estHours": 150,
@@ -188,21 +188,25 @@
     "ACH18": {
       "how": "Com o Trevor, faça as 5 Matanças. Elas começam a aparecer depois da missão Trevor Philips Industries. Sem o Trevor vivo não tem como terminar.",
       "missable": true,
+      "when": "Só o Trevor faz: se ele morrer no final antes das 5 Matanças, perde. A opção C é a segura.",
       "online": false
     },
     "ACH13": {
       "how": "Com o Trevor, compre o hangar da Pista de Pouso McKenzie por $150 mil e faça as 10 entregas de armas para o Oscar. Se o Trevor morrer no final do jogo, a conquista vai junto.",
       "missable": true,
+      "when": "Se o Trevor morrer no final escolhido e você ainda não tiver feito, perde. A opção C é a segura.",
       "online": false
     },
     "ACH27": {
       "how": "Com o Trevor, depois de Mr. Philips, pegue as caçadas de recompensa da Maude e entregue um alvo vivo. São só quatro alvos: se matar todos, perdeu.",
       "missable": true,
+      "when": "São poucos alvos: se entregar todos mortos, perde. Também precisa do Trevor vivo.",
       "online": false
     },
     "ACH23": {
       "how": "Com o Trevor, dê carona a alguém na estrada e, em vez de ir ao destino, leve a pessoa ao acampamento do Culto Altruísta, a oeste do Monte Chiliad. São só quatro caronas que servem, então não gaste todas entregando no lugar certo.",
       "missable": true,
+      "when": "As caronas para o culto são limitadas: levar as pessoas aos destinos, ou o Trevor morrer, encerra a chance.",
       "online": false
     },
     "ACH21": {
@@ -214,11 +218,13 @@
         "Sobreviva 3 minutos sem perder ninguém"
       ],
       "missable": true,
+      "when": "Precisa dos três vivos: faça antes das últimas missões. Nos finais A ou B, um deles morre.",
       "online": false
     },
     "ACH20": {
       "how": "Com o Michael, faça toda a linha do Programa Epsilon. Guarde dinheiro: são $90.500 só em doações, mais o custo das túnicas. Salve em um espaço separado antes de cada etapa, porque o guia relata um bug no meio do caminho (etapa 7).",
       "missable": true,
+      "when": "Só o Michael faz: se ele morrer no final antes de fechar o programa, perde. A opção C é a segura.",
       "online": false
     },
     "ACH09": {
@@ -313,47 +319,47 @@
     },
     "ACHR4": {
       "how": "Abra o Modo Diretor pelo menu de interação (tecla M no PC), escolha um ator liberado e entre. Precisa estar fora de missão e sem estrelas de procurado.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR5": {
       "how": "Coma uma planta de peiote no modo história para liberar o animal dela. Depois escolha esse animal na lista de atores e entre no Modo Diretor.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR7": {
       "how": "Na lista de atores do Modo Diretor, escolha Cris Formage e entre no mapa com ele. Se ainda estiver bloqueado, avance no modo história.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR6": {
       "how": "Os personagens da história vão abrindo conforme você faz as missões. Com todos liberados, entre no Modo Diretor como um deles.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR3": {
       "how": "Libere todos os Personagens Especiais no modo história e depois entre no Modo Diretor como um deles. A lista de atores mostra quem ainda está bloqueado.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHH11": {
       "how": "Crie e exporte um vídeo no Editor Rockstar ou, mais fácil, entre no Modo Diretor 5 vezes.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR2": {
       "how": "Entre no Modo Diretor 10 vezes. Quem preferir pode exportar 10 vídeos pelo Editor Rockstar.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR8": {
       "how": "Dentro do Modo Diretor, passe por cada local da lista de locações até visitar todos.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHR10": {
       "how": "Coma as 21 plantas de peiote que ficam em terra. As de debaixo d'água não contam, porque esses animais não existem no Modo Diretor. Se não sair na última planta, entre no Modo Diretor como um dos animais: vários jogadores só receberam a conquista assim.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACH30": {
@@ -363,7 +369,7 @@
     },
     "ACHR9": {
       "how": "Entre no Modo Diretor com um personagem seu do GTA Online, na categoria de Personagens Online. Você precisa já ter criado um.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH49": {
@@ -436,87 +442,87 @@
     },
     "ACHH1": {
       "how": "Termine uma missão de Planejamento de Golpe no GTA Online.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH5": {
       "how": "Seja o líder e pague do seu bolso a preparação de um Golpe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH3": {
       "how": "Complete o Golpe da Fleeca e o do Pacific Standard. Vale como líder ou como membro da equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH4": {
       "how": "Complete o Golpe da Fuga da Prisão. Vale como líder ou como membro da equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH2": {
       "how": "Complete os golpes Invasão ao Laboratório Humane e Financiamento - Série A. Vale como líder ou como membro da equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH6": {
       "how": "Como líder, antes do Final do Golpe, coloque a divisão em 25% para cada um dos quatro jogadores. Combine isso com a equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH8": {
       "how": "Termine o Final de um Golpe sem levar dano nenhum. Escolha o golpe e a função em que você fica menos exposto aos tiros.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH10": {
       "how": "Junte 25 medalhas de platina, somando Planejamentos e Finais de Golpes.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHH7": {
       "how": "Gaste $8.000.000 no total em veículos que vieram com a atualização Os Golpes. Confira se o veículo é dessa atualização antes de pagar.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO1": {
       "how": "Prepare o Golpe do Juízo Final para começar a linha de missões dele.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO2": {
       "how": "Complete o Ato I do Golpe do Juízo Final, como líder ou na equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO3": {
       "how": "Complete o Ato II do Golpe do Juízo Final, como líder ou na equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO4": {
       "how": "Complete o Ato III do Golpe do Juízo Final, como líder ou na equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO5": {
       "how": "Feche o Golpe do Juízo Final inteiro, como líder ou na equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO6": {
       "how": "Mate outro jogador com um disparo do Canhão Espacial. Combine com um amigo para ele ser o alvo.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO7": {
       "how": "Cumpra os 3 Desafios de Elite do Golpe do Juízo Final. Leia as exigências de cada um antes de começar e jogue com um time que já conheça as missões.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACHGO8": {
       "how": "Cumpra os 3 Desafios Mestre do Crime do Golpe do Juízo Final. É coisa para equipe fixa e com comunicação por voz.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH31": {
@@ -560,6 +566,18 @@
     {
       "url": "https://www.gtaboom.com/gta-5-director-mode-complete-guide-8666",
       "title": "GTA BOOM: GTA 5 Director Mode Complete Guide"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/grand-theft-auto-5-ps4/guide/",
+      "title": "PlayStationTrophies: Grand Theft Auto V Trophy Guide"
+    },
+    {
+      "url": "https://support.rockstargames.com/articles/60g3yuOEK3BldUUgji1sEW/repeat-awards-for-gta-online-the-doomsday-heist-missions",
+      "title": "Rockstar Support: Repeat Awards for The Doomsday Heist"
+    },
+    {
+      "url": "https://gametree.me/blog/gta-5-trophy-guide-achievements-all-trophies-gametree/",
+      "title": "GameTree: GTA 5 Trophy Guide"
     }
   ]
 }

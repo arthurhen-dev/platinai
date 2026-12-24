@@ -1,0 +1,287 @@
+{
+  "appId": 3768760,
+  "name": "007 First Light",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina leva umas 20 horas em uma única história, em qualquer dificuldade. Nada se perde, porque há seleção de capítulo. O que pede atenção são os 92 colecionáveis e o modo TacSim, que é online.",
+  "playthroughs": 1,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Treino e primeiras missões",
+      "body": "Jogue a história na dificuldade que quiser e vá pegando colecionáveis. Aproveite o treino para o tiro na arma.",
+      "achievements": [
+        "KNT_Achievement_01",
+        "KNT_Achievement_02",
+        "KNT_Achievement_03",
+        "KNT_Achievement_25",
+        "KNT_Achievement_32",
+        "KNT_Achievement_24"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Eslováquia e o leilão",
+      "body": "Nos capítulos 8 a 10 há bons pontos para as façanhas de combate, como a lavanderia e a emboscada.",
+      "achievements": [
+        "KNT_Achievement_04",
+        "KNT_Achievement_05",
+        "KNT_Achievement_06",
+        "KNT_Achievement_07",
+        "KNT_Achievement_08",
+        "KNT_Achievement_26",
+        "KNT_Achievement_29",
+        "KNT_Achievement_27",
+        "KNT_Achievement_30"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Até o fim da história",
+      "body": "Siga até o capítulo 17. O laser passa a valer a partir do capítulo 9.",
+      "achievements": [
+        "KNT_Achievement_09",
+        "KNT_Achievement_10",
+        "KNT_Achievement_11",
+        "KNT_Achievement_12",
+        "KNT_Achievement_13",
+        "KNT_Achievement_14",
+        "KNT_Achievement_15",
+        "KNT_Achievement_16",
+        "KNT_Achievement_17",
+        "KNT_Achievement_18",
+        "KNT_Achievement_28",
+        "KNT_Achievement_31"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Colecionáveis que faltam",
+      "body": "Volte pela seleção de capítulo e feche cada tipo. O jogo só mostra a contagem por tipo, não por capítulo.",
+      "achievements": [
+        "KNT_Achievement_19",
+        "KNT_Achievement_20",
+        "KNT_Achievement_21",
+        "KNT_Achievement_22",
+        "KNT_Achievement_37",
+        "KNT_Achievement_23"
+      ],
+      "warnings": [
+        "Há relatos de conquista de colecionável que não caiu; um guia sugere guardar backup do save antes do último item."
+      ]
+    },
+    {
+      "title": "TacSim",
+      "body": "Modo online. Faça operação e combates, depois feche o nível de autorização 3.",
+      "achievements": [
+        "KNT_Achievement_33",
+        "KNT_Achievement_34",
+        "KNT_Achievement_36",
+        "KNT_Achievement_35"
+      ],
+      "warnings": [
+        "Depende dos servidores do jogo."
+      ]
+    }
+  ],
+  "achievements": {
+    "KNT_Achievement_01": {
+      "how": "Vem pela história no fim do capítulo 1 (Against the Odds).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_02": {
+      "how": "Vem pela história no fim do capítulo 5 (A New Home).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_03": {
+      "how": "Vem pela história no fim do capítulo 6 (A Night Out).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_04": {
+      "how": "Vem pela história no capítulo 8, depois de vencer o homem loiro na adega e desarmar a bomba.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_05": {
+      "how": "Vem pela história no fim do capítulo 8.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_06": {
+      "how": "Vem pela história no capítulo 10, depois do leilão do drone.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_07": {
+      "how": "Vem pela história no capítulo 10, depois de atravessar o navio desarmando as armadilhas de fio.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_08": {
+      "how": "Vem pela história no fim do capítulo 10.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_09": {
+      "how": "Vem pela história no capítulo 11, depois da parte de atirador no telhado.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_10": {
+      "how": "Vem pela história no capítulo 11, depois do chefe Murto.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_11": {
+      "how": "Vem pela história no fim do capítulo 11.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_12": {
+      "how": "Vem pela história no capítulo 12, ao entrar na cobertura.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_13": {
+      "how": "Vem pela história no fim do capítulo 12.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_14": {
+      "how": "Vem pela história no capítulo 14, depois do segundo confronto com Murto.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_15": {
+      "how": "Vem pela história no fim do capítulo 14.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_16": {
+      "how": "Vem pela história no fim do capítulo 15 (Man of the Hour).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_17": {
+      "how": "Vem pela história no fim do capítulo 16.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_18": {
+      "how": "Vem pela história no fim do capítulo 17 (For England).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_19": {
+      "how": "Junte os 10 cartões postais. O que faltar dá para buscar pela seleção de capítulo.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_20": {
+      "how": "Junte os 23 arquivos do MI6.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_21": {
+      "how": "Junte as 14 lembranças.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_22": {
+      "how": "Junte as 36 cartas de baralho.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_23": {
+      "how": "Junte os 92 colecionáveis: postais, arquivos, lembranças, cartas e itens de legado.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_24": {
+      "how": "Segure R2 (no controle) para empurrar um inimigo por cima de uma borda e não solte. Há um bom ponto no capítulo 5, checkpoint 10.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_25": {
+      "how": "Atire na arma na mão do inimigo. Já dá no treino do capítulo 3.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_26": {
+      "how": "Faça o taser de um inimigo acertar outro. Na lavanderia do capítulo 8 (checkpoint 05), avance no inimigo do taser quando ele estiver mirando.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_27": {
+      "how": "Atire no inimigo enquanto ele arremessa uma granada. Capítulo 10 (checkpoint 11, emboscada) ou capítulo 11 (checkpoint 11, exposição Webb).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_28": {
+      "how": "Atire várias vezes nas pernas de um inimigo. O tiro que derruba precisa ser na perna.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_29": {
+      "how": "Empurre um inimigo contra um extintor na parede. Na lavanderia do capítulo 8, no canto de trás à esquerda.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_30": {
+      "how": "Hackeie uma granada lançada com o Q-Watch antes que exploda. Capítulos 10 (emboscada) ou 11 (exposição).",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_31": {
+      "how": "A partir do capítulo 9, equipe o laser de pulso no Q-Lab, carregue com baterias azuis e desarme um inimigo armado.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_32": {
+      "how": "Num confronto em área restrita, use um dispositivo de distração. Eles liberam no capítulo 4.",
+      "missable": false,
+      "online": false
+    },
+    "KNT_Achievement_33": {
+      "how": "Complete uma Operação no TacSim (liberada depois da história). Leva uns 3 minutos. Precisa estar online.",
+      "missable": false,
+      "online": true
+    },
+    "KNT_Achievement_34": {
+      "how": "Complete um combate (Escalation) no TacSim, liberado após o capítulo 6. Precisa estar online.",
+      "missable": false,
+      "online": true
+    },
+    "KNT_Achievement_35": {
+      "how": "Chegue ao nível 3 de autorização no TacSim. Fazer antes as outras três do modo é o caminho mais rápido; há relatos de atraso para liberar.",
+      "missable": false,
+      "online": true
+    },
+    "KNT_Achievement_36": {
+      "how": "Vença os três níveis do primeiro combate (Escalation) do TacSim. Cada um dura cerca de um minuto.",
+      "missable": false,
+      "online": true
+    },
+    "KNT_Achievement_37": {
+      "how": "Ache os 9 itens de legado.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/007-first-light-trophy-guide-roadmap/",
+      "title": "PowerPyx: 007 First Light Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://allthings.how/007-first-light-platinum-trophy-roadmap-ps5/",
+      "title": "AllThings.How: 007 First Light Platinum Trophy Roadmap"
+    },
+    {
+      "url": "https://www.lootbar.com/blog/en/007-first-light-complete-trophy-achievement-guide.html",
+      "title": "LootBar: 007 First Light"
+    }
+  ]
+}

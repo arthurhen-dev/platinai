@@ -1,7 +1,7 @@
 {
   "appId": 418370,
   "name": "Resident Evil 7 Biohazard",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "O jogo principal pede três campanhas e de 20 a 30 horas: uma coletando tudo, uma corrida e uma no Hospício. Na Steam os 100% também contam as expansões, com mais 21 conquistas. O que mais pega são os momentos que só acontecem uma vez na campanha: 31 das conquistas do jogo principal dá para perder.",
   "playthroughs": 3,
   "estHours": 30,
@@ -117,8 +117,9 @@
     },
     "ACHIEVEMENT_14": {
       "how": "Examine de perto um item que esconda outro. Dá para fazer nos primeiros minutos, com a bolsa da Mia, antes de entrar na casa.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Sem seleção de capítulo: faça antes do fim da campanha."
     },
     "ACHIEVEMENT_02": {
       "how": "Vem na história, ao sair da casa de hóspedes.",
@@ -127,33 +128,39 @@
     },
     "ACHIEVEMENT_12": {
       "how": "Feche uma porta que você mesmo abriu. Costuma sair sem querer.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Sem seleção de capítulo: faça antes do fim da campanha."
     },
     "ACHIEVEMENT_13": {
       "how": "Segure o botão de defesa quando um inimigo for bater em você.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Sem seleção de capítulo: faça antes do fim da campanha."
     },
     "ACHIEVEMENT_33": {
       "how": "Quebre uma estatueta do Sr. Onipresente. Quebre a primeira que encontrar.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Sem seleção de capítulo: quebre uma antes do fim da campanha."
     },
     "ACHIEVEMENT_16": {
       "how": "No enigma da sombra, coloque um objeto errado no pedestal. O pêndulo do relógio do salão serve.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Não há seleção de capítulo: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_17": {
       "how": "Use um frasco de psicoestimulantes. Há um na sala logo depois do enigma da sombra.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Sem seleção de capítulo: use um psicoestimulante antes do fim da campanha."
     },
     "ACHIEVEMENT_15": {
       "how": "Use uma gazua em uma gaveta trancada. A primeira fica em uma caixa na lavanderia e abre a gaveta do corredor. No Hospício não existem gazuas, então faça no Fácil ou Normal.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Não há seleção de capítulo: faça antes do fim. No Hospício não existem gazuas."
     },
     "ACHIEVEMENT_03": {
       "how": "Vem na história, ao alcançar o quintal da casa principal.",
@@ -163,37 +170,44 @@
     "ACHIEVEMENT_22": {
       "how": "Na luta com o Jack no necrotério, ele usa uma tesoura de motosserras. Quando ele for fechar as lâminas na altura da cabeça, agache.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só na luta com o Jack no necrotério."
     },
     "ACHIEVEMENT_23": {
       "how": "Mate dois inimigos com um só tiro de escopeta. Os insetos que a Marguerite solta no porão ficam bem juntos e resolvem.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_18": {
       "how": "Pegue uma mochila, que dá 4 espaços a mais. Uma fica na mesa ao lado do gravador, na casa antiga.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Sem seleção de capítulo: pegue uma mochila antes do fim da campanha."
     },
     "ACHIEVEMENT_19": {
       "how": "Mate um inimigo com a faca. O mais simples é um inseto voador grande da casa antiga. Os enxames pequenos não contam.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Não há seleção de capítulo: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_20": {
       "how": "Na casa antiga, algumas portas ficam cobertas de insetos. Use a faca em vez de fogo para limpar uma delas, na parte do primeiro encontro com a Marguerite.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só nas portas com insetos da casa antiga: depois dessa parte não dá para voltar."
     },
     "ACHIEVEMENT_21": {
       "how": "Depois da parte do porão, a Marguerite fica andando pela casa antiga. Atire nela até ela recuar. É a única chance em toda a campanha, então não fuja dela.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Chance única, com a Marguerite rondando a casa antiga. Avançar demais perde."
     },
     "ACHIEVEMENT_24": {
       "how": "Na luta com a Marguerite na estufa, espere ela saltar e atire no ar. Se errar, ela repete o salto. Salve antes.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só na luta com a Marguerite na estufa."
     },
     "ACHIEVEMENT_04": {
       "how": "Vem na história, ao descobrir o segredo da antiga casa.",
@@ -203,7 +217,8 @@
     "ACHIEVEMENT_27": {
       "how": "Na fita Mia, passe pela Marguerite sem ela enxergar você. Se ela agarrar você, o checkpoint reinicia e ainda dá para conseguir.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_28": {
       "how": "Na fita Feliz Aniversário, termine em até 5 minutos. Faça uma vez para aprender e depois repita na ordem.",
@@ -216,7 +231,8 @@
         "Acenda a vela e coloque no bolo"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_05": {
       "how": "Vem na história, ao escapar da casa dos Baker.",
@@ -226,7 +242,8 @@
     "ACHIEVEMENT_25": {
       "how": "As bombas de controle remoto aparecem no navio, depois do elevador. Grude uma em um inimigo e detone. Os de dois braços finos são os melhores alvos.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Faça na parte do navio, onde as bombas de controle remoto aparecem."
     },
     "ACHIEVEMENT_26": {
       "how": "Crie os oito itens que usam Fluido Químico, normal ou forte. Pode jogar fora depois, o que conta é criar.",
@@ -239,7 +256,8 @@
         "Munição neurotóxica"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se chegar ao fim sem ter criado os oito itens."
     },
     "ACHIEVEMENT_06": {
       "how": "Vem na história, ao escapar do navio.",
@@ -249,171 +267,185 @@
     "ACHIEVEMENT_29": {
       "how": "Assista às quatro fitas de vídeo na mesma campanha. Pegue cada uma e veja no videocassete mais próximo antes de seguir.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se deixar uma fita para trás: tem que ver as quatro na mesma campanha."
     },
     "ACHIEVEMENT_30": {
       "how": "Junte as 18 Moedas Antigas no Fácil ou no Normal, na mesma campanha.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se deixar uma moeda para trás numa área que não dá para revisitar."
     },
     "ACHIEVEMENT_32": {
       "how": "Leia os 32 arquivos na mesma campanha. Siga uma lista por área, porque o jogo não deixa voltar a vários lugares.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se deixar um arquivo para trás: várias áreas não dão para revisitar."
     },
     "ACHIEVEMENT_34": {
       "how": "Quebre as 20 estatuetas do Sr. Onipresente. Siga um guia por área e faça na mesma campanha das moedas e dos arquivos.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se deixar uma estatueta para trás numa área que não dá para revisitar."
     },
     "ACHIEVEMENT_07": {
       "how": "Depois da segunda grande luta com o Jack, com uns 66% do jogo feitos, o Ethan só tem soro para uma pessoa. Dê para a Mia e vá até o fim.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um dos finais: na escolha do soro, dar para a Zoe leva ao outro. Salve antes."
     },
     "ACHIEVEMENT_09": {
       "how": "Termine o jogo no Fácil. Terminar em uma dificuldade maior também vale.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Só vale na partida inteira: precisa começar outra para tentar de novo."
     },
     "ACHIEVEMENT_35": {
       "how": "Termine em menos de 4 horas. Pausar para o relógio, mas morrer e recarregar checkpoint soma tempo. Faça no Fácil, pulando cenas, e use saves manuais. Libera a Serra Circular.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Depende da partida inteira: perde se passar de 4 horas."
     },
     "ACHIEVEMENT_36": {
       "how": "Abra a caixa de itens no máximo 3 vezes. As três já são gastas em momentos obrigatórios: antes e depois da sala de aniversário do Lucas e depois do navio. Fora disso, não encoste nela.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se abrir a Caixa de itens mais de 3 vezes."
     },
     "ACHIEVEMENT_37": {
       "how": "Use no máximo 3 Primeiros Socorros na campanha. Ervas também contam, então evite as duas coisas. Esteroides não contam.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se usar o quarto item de cura."
     },
     "ACHIEVEMENT_31": {
       "how": "Junte as 33 Moedas Antigas no Hospício, na mesma campanha. São bem mais do que nas outras dificuldades, então use um guia próprio do Hospício. Pode gastar nas gaiolas sem perder a conquista.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só no Hospício: perde se deixar uma moeda para trás numa área fechada."
     },
     "ACHIEVEMENT_08": {
       "how": "Na mesma escolha do soro, dê para a Zoe e termine o jogo. Deixe para a campanha no Hospício, ou faça um save antes da escolha.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um dos finais: na escolha do soro, dar para a Mia leva ao outro. Salve antes."
     },
     "ACHIEVEMENT_11": {
       "how": "Termine o jogo no Hospício, dificuldade que abre depois da primeira campanha. Leve a Serra Circular que você ganha por terminar em menos de 4 horas. Contra a Marguerite mire na cabeça, e no chefe final mire nos olhos.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Só numa partida começada no Hospício, que abre depois de zerar uma vez."
     },
     "ACHIEVEMENT_10": {
       "how": "Termine o jogo no Normal. Quem fecha no Hospício leva esta junto.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Só vale na partida inteira: precisa começar outra para tentar de novo."
     },
     "ACHIEVEMENT_38": {
       "how": "Abra o modo extra Pesadelo e vá até o fim dele.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_40": {
       "how": "Conclua o modo extra Quarto.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_41": {
       "how": "Em Quarto, ache todos os ratos mortos na mesma sessão. Procure em cada canto antes de terminar o modo, porque sair zera a busca.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_46": {
       "how": "Em Filhas, chegue ao final ruim. São dois finais com conquista, então você vai jogar o capítulo mais de uma vez.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_47": {
       "how": "Em Filhas, chegue ao final verdadeiro. Se você só viu o ruim, jogue de novo e mude o que fez.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_43": {
       "how": "Conclua o modo principal de 21, o jogo de cartas.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_44": {
       "how": "Vença o modo Sobrevivência em 21.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_49": {
       "how": "Em Aniversário de 55 Anos de Jack, dê ao Jack pelo menos uma vez cada tipo de comida e bebida.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_48": {
       "how": "Em Aniversário de 55 Anos de Jack, termine um estágio com 10 minutos ou mais de bônus de tempo. Escolha o estágio que você melhor conhece e jogue pelo relógio.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_50": {
       "how": "Em Aniversário de 55 Anos de Jack, tire S ou mais em todos os estágios. Repita cada estágio até a nota sair.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_45": {
       "how": "Vença o modo Sobrevivência+ em 21. Faça depois da Sobrevivência comum.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_39": {
       "how": "Conclua o modo extra Terror Noturno. Vale fazer depois do Pesadelo.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_42": {
       "how": "Conclua o modo extra Ethan Deve Morrer.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_57": {
       "how": "Termine Não-herói no Fácil ou no Normal.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_58": {
       "how": "Termine Não-herói no Profissional.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_51": {
       "how": "Termine Desfecho de Zoe no Fácil ou no Normal.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_55": {
       "how": "Em Desfecho de Zoe, acerte uma sequência de 4 golpes com as mãos sem interromper.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_56": {
       "how": "Em Desfecho de Zoe, elimine 5 inimigos furtivamente, sem que eles percebam você.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_53": {
       "how": "Termine Desfecho de Zoe no Normal ou em Joe Deve Morrer sem usar nenhuma arma. No Normal é mais tranquilo e conta igual.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_54": {
       "how": "Conclua um dos Desafios Extremos de Desfecho de Zoe.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_52": {
       "how": "Termine Desfecho de Zoe na dificuldade Joe Deve Morrer.",
-      "missable": null,
+      "missable": false,
       "online": false
     }
   },
@@ -421,6 +453,14 @@
     {
       "url": "https://www.powerpyx.com/resident-evil-7-trophy-guide-roadmap/",
       "title": "PowerPyx: Resident Evil 7 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/resident-evil-7-biohazard/guide/",
+      "title": "PlayStationTrophies: Resident Evil 7 Trophy Guide"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/forum/topic/296461-resident-evil-7-end-of-zoe-trophy-guide-roadmap/",
+      "title": "PlayStationTrophies forum: Resident Evil 7 End of Zoe"
     }
   ]
 }

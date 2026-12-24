@@ -1,7 +1,7 @@
 {
   "appId": 648800,
   "name": "Raft",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São 104 conquistas, mas a maioria sai jogando a história com calma e olhando cada canto dos lugares. O que segura a platina são os contadores: 1.000 fundações, 5.000 itens no gancho, 50 de cada criatura e 365 dias vivo. No Xbox, onde a lista tem só 42 conquistas, a estimativa é de 40 a 50 horas; na Steam conte com mais.",
   "playthroughs": null,
   "estHours": null,
@@ -167,147 +167,147 @@
   "achievements": {
     "ach_build_foundation_10": {
       "how": "Construa 10 fundações para aumentar a jangada. Sai nos primeiros minutos.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_gatherer_100": {
       "how": "Puxe 100 itens com o gancho. Sai sozinha no começo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_purifierOne": {
       "how": "Fabrique o purificador simples e coloque na jangada. É ele que dá água boa para beber no começo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_cookingstandOne": {
       "how": "Fabrique a grelha simples e coloque na jangada. Você vai precisar dela para comer de qualquer jeito.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_survivor_day": {
       "how": "Sobreviva ao primeiro dia.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_sharkKiller_1": {
       "how": "Mate o tubarão que ronda a jangada.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_birdKiller_1": {
       "how": "Mate um pássaro.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_sailor": {
       "how": "Tenha uma vela e uma âncora fixa na mesma jangada. As duas precisam estar colocadas.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_gatherer_500": {
       "how": "Puxe 500 itens com o gancho.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_survivor_week": {
       "how": "Sobreviva 7 dias.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_reorganizer": {
       "how": "Quebre ou recolha 100 blocos. O jeito mais rápido é remover um objeto, colocar de novo pelo inventário e repetir.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_cemetary": {
       "how": "Morra 25 vezes. Qualquer morte serve: afogamento, tubarão ou fogo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_diveDeep": {
       "how": "Mergulhe até 100 metros com nadadeiras e cilindro de oxigênio. A volta é difícil, então prefira fazer em um mundo novo, sem arriscar o principal.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_playwithfriend": {
       "how": "Entre em uma partida multijogador com um amigo. Vale ele entrar no seu mundo ou você no dele.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ach_build_painter_50": {
       "how": "Pinte 50 blocos da jangada.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_cookedRecipe": {
       "how": "Prepare uma refeição seguindo uma receita, com os ingredientes que ela pede.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_foundation_100": {
       "how": "Chegue a 100 fundações construídas. Vem com o crescimento normal da jangada.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_reach_bigIsland": {
       "how": "Navegue até encontrar uma ilha grande.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_reach_pilotIsland": {
       "how": "Ache a ilha pequena que tem um avião caído. Depende de sorte: vá de ilha em ilha e repare na vegetação, que é diferente nessa.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_reach_captainIsland": {
       "how": "Ache a ilha pequena que tem um barco. Ela fica perto da ilha do avião caído, então, se você já achou uma, procure a outra ali em volta.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_pufferKiller_1": {
       "how": "Mate um Poison-Puffer, o baiacu venenoso.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_stoneBirdKiller_1": {
       "how": "Mate um Screecher.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_boarKiller_1": {
       "how": "Mate um javali.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_captureAnimal_1": {
       "how": "Capture um animal com o Net Launcher.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_captureRareAnimal": {
       "how": "Capture um animal raro. Fique de olho nos que têm aparência diferente dos comuns.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_excevator_1": {
       "how": "Use o detector de metais em uma ilha e desenterre um tesouro.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_firstPurchaseAtTrader": {
       "how": "Pare em um posto comercial e compre qualquer coisa.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_tier2Trader": {
       "how": "Chegue ao nível 2 no posto comercial.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_tier3Trader": {
       "how": "Chegue ao nível 3 no posto comercial. Pare em todos os que encontrar pelo caminho.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_radiotower": {
@@ -319,47 +319,47 @@
         "Siga o ponto verde do radar até a torre.",
         "Entre e procure o quadro branco."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_RadioTower": {
       "how": "Recolha todas as anotações da Radio Tower. Olhe cada andar antes de ir embora.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_vasagatan_Bomb": {
       "how": "Abra à força a cabine de comando do Vasagatan. O nome é a dica: a porta sai na base da explosão.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_Vasagatan": {
       "how": "Recolha todas as anotações do Vasagatan. São 11.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_ratKiller_1": {
       "how": "Mate um Lurker.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_bearKiller_1": {
       "how": "Mate um urso. Eles aparecem em Balboa, perto da caverna da Mama Bear.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_tinyLittleMurderer": {
       "how": "Em Balboa, suba o morro grande em frente à caverna da Mama Bear até o acampamento das bonecas. Uma delas tem uma lâmpada dentro: interaja e pegue. Guarde a lâmpada para consertar o Errol.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_balboaBicycle": {
       "how": "Em Balboa, no caminho da Relay Station 2, suba o morro em frente à barraca com a placa Henry's Stuff. Siga o barulho até a bicicleta e toque a campainha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_fixErrol": {
       "how": "Pegue a lâmpada da boneca no acampamento das bonecas e encaixe no Errol, ao lado da entrada da Ranger Station. Faça isso antes de entrar no prédio.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_brunosToolboard": {
@@ -370,7 +370,7 @@
         "Chave: à esquerda, dentro da Relay Station 6.",
         "Coloque as três no painel da Ranger Station."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_Balboa": {
@@ -382,7 +382,7 @@
         "Relay Station 2: 1 no armário aberto, depois de puxar a alavanca.",
         "Ranger Station: 1 atrás do painel de ferramentas e 1 no colchão da sala dos fundos."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_mamaBearKill": {
@@ -393,117 +393,117 @@
         "Pegue o facão na caixa dentro da caverna.",
         "Lute de longe, sem deixar ela encostar."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_beeCaptures_1": {
       "how": "Capture uma abelha com a Sweep Net. Há enxames em Balboa.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_Caravan": {
       "how": "Recolha todas as anotações de Caravan Town. Vasculhe a ilha inteira antes de seguir viagem.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_zip_OneGo": {
       "how": "Percorra 50 metros de tirolesa de uma vez só, sem se soltar no caminho.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_zip_100m": {
       "how": "Percorra 100 metros de tirolesa no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_zip_500m": {
       "how": "Percorra 500 metros de tirolesa no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_botKiller_1": {
       "how": "Desative um Butler-Bot.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_botKiller_10": {
       "how": "Desative 10 Butler-Bots no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_botKiller_20": {
       "how": "Desative 20 Butler-Bots no total. Não passe direto por eles enquanto explora.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_token_tangaroa_10": {
       "how": "Gaste 10 fichas de Tangaroa. O piano, que custa 8, já adianta quase tudo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_token_tangaroa_20": {
       "how": "Gaste 20 fichas de Tangaroa no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_token_tangaroa_30": {
       "how": "Gaste 30 fichas de Tangaroa no total. Junte todas as que achar pela cidade antes de sair.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_instrument_notes_1": {
       "how": "Toque uma nota em um instrumento. O piano está à venda com o vendedor de Tangaroa por 8 fichas.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_secret_tangaroa_claw": {
       "how": "Em Tangaroa, na área de carga, passe por entre as caixas até o caminho embaixo do guindaste. Se a sala estiver alagada, tire as caixas da frente para conseguir entrar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_hidden_tangaroa_room": {
       "how": "No elevador da plantação de Tangaroa, aperte o botãozinho redondo no canto de cima, à esquerda, da moldura da porta. Ele leva ao andar escondido.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_tangaroa_cockpitLaunch": {
       "how": "Avance na história em Tangaroa até acionar o sistema de emergência reserva.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_Tangaroa": {
       "how": "Recolha todas as anotações de Tangaroa. A cidade é grande, então olhe prédio por prédio.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_anglerFishKiller_1": {
       "how": "Mate um Anglerfish, o peixe das profundezas.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_varunaBossKill": {
       "how": "Vença o chefe de Varuna Point.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_grabbersNest": {
       "how": "Ache todos os esconderijos dos Grabbers em Varuna Point. Procure com calma antes de seguir viagem.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_Varuna": {
       "how": "Recolha todas as anotações de Varuna Point.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_snowmobileIsNotABoat": {
       "how": "Pegue uma moto de neve e dirija para dentro do mar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allNotes_Temperance": {
       "how": "Recolha todas as anotações de Temperance.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allCharactersUnlocked": {
@@ -514,162 +514,162 @@
         "Elaine: em Tangaroa.",
         "Shogo: congelado em uma cápsula no fim de Temperance; acorde e fale com ele."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_finalCutscene": {
       "how": "Termine a história. Ela segue as coordenadas de um lugar para o outro, da Radio Tower até o final.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_researcher": {
       "how": "Pesquise tudo o que a mesa de pesquisa aceita. Leve para ela uma unidade de cada item novo que encontrar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_hoarder": {
       "how": "Coloque 20 baús na mesma jangada. Dá para juntar aos poucos, conforme falta espaço.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_farmer": {
       "how": "Coloque 20 canteiros na mesma jangada.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_pipes_30": {
       "how": "Tenha 30 canos colocados ao mesmo tempo. Se não precisar de tantos, coloque e depois recolha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_beekeeper_10": {
       "how": "Tenha 10 colmeias colocadas ao mesmo tempo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_beeCaptures_10": {
       "how": "Capture 10 abelhas no total com a Sweep Net.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_beeCaptures_25": {
       "how": "Capture 25 abelhas no total com a Sweep Net.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allFoodBuffs": {
       "how": "Prepare antes todas as refeições e bebidas que dão bônus e consuma uma atrás da outra, para que todos fiquem ativos juntos.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_fireworks_50": {
       "how": "Solte fogos de artifício e fique olhando até somar 50 explosões.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_sharkKiller_10": {
       "how": "Mate 10 tubarões no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_sharkKiller_50": {
       "how": "Mate 50 tubarões no total. Em vez de só espantar o bicho, acostume-se a terminar a luta.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_birdKiller_10": {
       "how": "Mate 10 pássaros no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_birdKiller_50": {
       "how": "Mate 50 pássaros no total. Aproveite cada um que pousar por perto.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_pufferKiller_10": {
       "how": "Mate 10 Poison-Puffers no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_pufferKiller_50": {
       "how": "Mate 50 Poison-Puffers no total. Resolva os que aparecerem sempre que mergulhar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_stoneBirdKiller_10": {
       "how": "Mate 10 Screechers no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_stoneBirdKiller_50": {
       "how": "Mate 50 Screechers no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_boarKiller_10": {
       "how": "Mate 10 javalis no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_boarKiller_50": {
       "how": "Mate 50 javalis no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_ratKiller_10": {
       "how": "Mate 10 Lurkers no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_ratKiller_50": {
       "how": "Mate 50 Lurkers no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_bearKiller_10": {
       "how": "Mate 10 ursos no total. Se a coisa apertar de noite, recue para a jangada.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_bearKiller_50": {
       "how": "Mate 50 ursos no total. Balboa é o lugar certo para isso.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_anglerFishKiller_10": {
       "how": "Mate 10 Anglerfish no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_anglerFishKiller_50": {
       "how": "Mate 50 Anglerfish no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_captureAnimal_10": {
       "how": "Capture 10 animais no total com o Net Launcher. Em Balboa há lhamas e cabras.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_captureAnimal_50": {
       "how": "Capture 50 animais no total. Leve munição para o Net Launcher em toda ilha com bichos.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_zip_1500m": {
       "how": "Percorra 1.500 metros de tirolesa no total. Se faltar no fim, vá e volte no mesmo cabo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_excevator_20": {
       "how": "Desenterre 20 tesouros no total. Ilha pequena tem 1, ilha grande tem 2 e as de Balboa têm de 3 a 6.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_excevator_50": {
       "how": "Desenterre 50 tesouros no total. Passe o detector em toda ilha onde parar; é daí que vêm também os quadros e as peças do tiki.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allRBPaintings": {
@@ -679,47 +679,47 @@
         "Salve antes de abrir: o conteúdo é sorteado na hora.",
         "Se não vier quadro novo, recarregue e abra de novo."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_tiki_completed": {
       "how": "Ache as quatro peças de tiki caçando tesouros, monte o totem e pegue a máscara que fica atrás dele. Aqui recarregar o save não ajuda.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_allMysteryLootUnlocked": {
       "how": "Aprenda as 66 receitas dos pacotes de decoração. Fisgue os barris que passam boiando: cada um rende um pacote. É lento, então não deixe barril passar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_painter_200": {
       "how": "Pinte 200 blocos no total.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_painter_1000": {
       "how": "Pinte 1.000 blocos no total. Combina bem com a jangada grande das 1.000 fundações.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_gatherer_5000": {
       "how": "Puxe 5.000 itens com o gancho. Continue usando o gancho durante as viagens longas para não deixar tudo para o fim.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_build_foundation_1000": {
       "how": "Chegue a 1.000 fundações construídas. É material para muito tempo, então vá construindo um pouco a cada sessão.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_survivor_month": {
       "how": "Sobreviva 30 dias. Vem enquanto você faz a história.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ach_survivor_year": {
       "how": "Sobreviva 365 dias. É a mais longa da lista: deixe os outros contadores grandes para fazer enquanto os dias passam.",
-      "missable": null,
+      "missable": false,
       "online": null
     }
   },
@@ -747,6 +747,14 @@
     {
       "url": "https://www.trueachievements.com/game/Raft/achievements",
       "title": "TrueAchievements: Raft Achievements"
+    },
+    {
+      "url": "https://axebps-redlib.hf.space/r/RaftTheGame/comments/1j27yst/trophy_achievement_tips",
+      "title": "Reddit r/RaftTheGame: Trophy/Achievement tips (sem perdíveis)"
+    },
+    {
+      "url": "https://steamcommunity.com/app/648800/discussions/0/3034850411013181046",
+      "title": "Steam Community: story islands respawn"
     }
   ]
 }

@@ -2,6 +2,7 @@ import "server-only";
 import { CATALOG_NAMES } from "./catalog";
 import { enrich, type RawAchievement } from "./classify";
 import { findArt } from "./arte";
+import { knownCover } from "./capa";
 import { getRarity, getSchema, getStore } from "./steam/api";
 import { roteiroFacts, withHow } from "./roteiros";
 import { adminClient } from "./supabase/server";
@@ -67,7 +68,7 @@ export async function openCatalogGame(appId: number, mayFetch: () => Promise<boo
     game: {
       appId,
       name: row.name,
-      coverUrl: row.cover_url,
+      coverUrl: row.cover_url ?? knownCover(appId),
       headerUrl: row.header_url,
       heroUrl: row.hero_url,
       wideUrl: row.wide_url,

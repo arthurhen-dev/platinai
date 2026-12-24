@@ -1,7 +1,7 @@
 {
   "appId": 1222140,
   "name": "Detroit: Become Human",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "Platina tranquila, de umas 20 horas, sem nada difícil no controle. São duas campanhas, uma com todo mundo vivo e outra com o Connor morrendo sempre, mais algumas repetições de capítulo. O que mais pega são as revistas, que mudam conforme suas escolhas.",
   "playthroughs": 2,
   "estHours": 20,
@@ -355,6 +355,7 @@
         "\"Crossroads\": continue máquina e perca a luta para o policial"
       ],
       "missable": true,
+      "when": "Vale só em uma História Nova: se o Connor sobreviver a uma chance de morte, só começando outra.",
       "online": false
     },
     "46": {

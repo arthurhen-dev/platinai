@@ -1,13 +1,18 @@
 "use client";
 
 import { LayoutGrid, List, Search } from "lucide-react";
+import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
 import { savePreferences } from "@/app/actions";
+import { plural } from "@/lib/format";
+import { gameHref } from "@/lib/links";
 import { gameState, sortGames } from "@/lib/progress";
 import { matches } from "@/lib/text";
 import type { Game, GameState, LibrarySort, LibraryView } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { GameCover } from "./art";
 import { GameCard, GameRow } from "./game-card";
+import { Medal } from "./medal";
 import { Button } from "./ui/button";
 import { Input, Select } from "./ui/field";
 
@@ -26,6 +31,37 @@ export const SORTS: { id: LibrarySort; label: string }[] = [
   { id: "name", label: "Ordem alfabética" },
 ];
 const PAGE = 60;
+
+/** Os jogos em 100%, na frente de todos, em uma vitrine que rola para o lado. */
+function Platinums({ games }: { games: Game[] }) {
+  const done = games.filter((g) => gameState(g) === "completed").sort((a, b) => (b.completedAt ?? "").localeCompare(a.completedAt ?? ""));
+  if (!done.length) return null;
+  return (
+    <section className="showcase mt-7 rounded-lg px-4 pb-5 pt-4 sm:px-6 sm:pb-6 sm:pt-5" aria-labelledby="platinados">
+      <div className="mb-4 flex items-center justify-between gap-4">
+        <h2 id="platinados" className="display flex items-center gap-2.5 text-xl">
+          <Medal className="size-6 text-blue-ink" /> Platinados
+        </h2>
+        <Link href="/concluidos" className="-my-2.5 shrink-0 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
+          Ver {done.length === 1 ? "a platina" : `as ${done.length}`}
+        </Link>
+      </div>
+      <ul className="scroll-hide -mx-4 flex snap-x gap-4 overflow-x-auto px-4 py-1 sm:-mx-6 sm:gap-5 sm:px-6">
+        {done.slice(0, 30).map((g) => (
+          <li key={g.appId} className="w-32 shrink-0 snap-start scroll-ml-6 sm:w-40">
+            <Link href={gameHref(g.appId)} className="group block">
+              <span className="plate shine block rounded-md p-[3px]">
+                <GameCover game={g} large />
+              </span>
+              <span className="mt-2 block truncate text-sm font-semibold">{g.name}</span>
+              <span className="nums block text-[0.8125rem] text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
 
 export function Library({ games, view: initialView, sort: initialSort, filter: initialFilter = "all", tag: initialTag = "" }: { games: Game[]; view: LibraryView; sort: LibrarySort; filter?: "all" | GameState; tag?: string }) {
   const [tag, setTag] = useState(initialTag);
@@ -121,6 +157,8 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
           </button>
         ))}
       </div>
+
+      {filter === "all" && !tag && !q && view === "grid" && <Platinums games={games} />}
 
       <div className="mt-6">
         {shown.length === 0 ? (

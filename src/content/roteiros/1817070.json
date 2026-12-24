@@ -1,7 +1,7 @@
 {
   "appId": 1817070,
   "name": "Marvel's Spider-Man Remastered",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "É um 100% tranquilo: cerca de 25 horas no jogo base, umas 3 horas em cada um dos três DLCs e mais uma campanha rápida em Novo Jogo+ na dificuldade Suprema. O jogo base e os DLCs não têm nada perdível. O que mais cansa são os desafios da Screwball e a segunda campanha.",
   "playthroughs": 2,
   "estHours": 42,
@@ -389,27 +389,27 @@
     },
     "grindingalltheway": {
       "how": "Leve um tipo de Marco até o último nível. Basta completar um deles, então concentre esforço no que já estiver mais adiantado.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "fullarsenal": {
       "how": "Compre todas as melhorias de todos os dispositivos. As melhorias já feitas passam para o Novo Jogo+.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "master_seducation": {
       "how": "Tire a classificação Suprema em um desafio qualquer do Taskmaster. Só um já serve, então insista no tipo em que você vai melhor.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "somanyhits": {
       "how": "Chegue a 100 acertos em um único combo, sem deixar a contagem zerar.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "theuntouchablespiderman": {
       "how": "Termine qualquer Base Inimiga sem levar nenhum dano. Como as bases podem ser repetidas, escolha uma que você já conhece.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "thecatcameback": {
@@ -519,12 +519,12 @@
     },
     "onemoretime": {
       "how": "Com a história concluída, crie um Novo Jogo+ a partir desse save e termine a campanha outra vez. Trajes, habilidades, dispositivos e fichas continuam com você.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "powerandresponsibility": {
       "how": "Termine a história na dificuldade Suprema, que abre depois da primeira conclusão. Escolha Suprema ao criar o Novo Jogo+ para tentar juntar com a outra conquista.",
-      "missable": null,
+      "missable": false,
       "online": false
     }
   },
@@ -556,6 +556,10 @@
     {
       "url": "https://game8.co/games/Marvels-Spider-Man/archives/382915",
       "title": "Game8: New Game Plus"
+    },
+    {
+      "url": "https://game8.co/games/Marvels-Spider-Man/archives/382977",
+      "title": "Game8: All Trophies for Spider-Man Remastered"
     }
   ]
 }

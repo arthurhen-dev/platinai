@@ -1,7 +1,7 @@
 {
   "appId": 1245620,
   "name": "ELDEN RING",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "De 60 a 100 horas, quase tudo derrotando chefes. Dá para fechar em um personagem só se você copiar o save antes dos finais, porque cada final trava os outros. O que mais pega é a arma Bolt of Gransax, que some da capital, e a Malenia, uma das lutas mais duras do jogo.",
   "playthroughs": 1,
   "estHours": 80,
@@ -175,13 +175,14 @@
     },
     "ACH33": {
       "how": "Derrote o Astel, depois do Lake of Rot: deite no caixão para chegar até ele. Fica no caminho da missão da Ranni. O Fextralife lista essa luta como perdível e o PowerPyx não, então não deixe para depois.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACH19": {
       "how": "Faça a missão da Fia, na Mesa-Redonda e em Deeproot Depths, até ela deixar você entrar no sonho onde está o Fortissax. Se matar a Fia antes, perde a luta.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se matar a Fia antes de entrar no sonho onde está o Fortissax."
     },
     "ACH28": {
       "how": "Derrote o Wyrm de Magma na ravina que leva ao Altus Plateau. É opcional.",
@@ -282,7 +283,8 @@
         "Se tiver todas e a conquista não cair, guarde as armas no baú de uma graça e pegue de volta"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "A Bolt of Gransax some quando a capital muda, depois de Maliketh. Pegue antes."
     },
     "ACH15": {
       "how": "Junte as 6 cinzas lendárias, que são espíritos de invocação. Não dá para receber de outro jogador.",
@@ -302,17 +304,20 @@
     "ACH01": {
       "how": "Com o save copiado, toque na estátua e escolha restaurar o Anel Prístino.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um dos finais: perde neste ciclo se escolher outro. Copie o save antes ou faça no NG+."
     },
     "ACH02": {
       "how": "Com a missão da Ranni completa, vá até a marca azul de invocação que aparece no chão e chame por ela.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se não completar a missão da Ranni antes de escolher o final, ou se escolher outro."
     },
     "ACH03": {
       "how": "Volte aos esgotos da capital, passe pelo altar escondido depois do Mohg, tire o equipamento e abra a porta vermelha. Depois retorne e use a estátua. Faça por último.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde neste ciclo se terminar o jogo com outro final antes."
     },
     "ACH00": {
       "how": "Sai sozinha quando você tiver as outras 41.",

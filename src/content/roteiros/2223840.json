@@ -1,0 +1,246 @@
+{
+  "appId": 2223840,
+  "name": "The Casting of Frank Stone",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede todos os coletáveis, vários desfechos e as 224 ramificações da Sala de Montagem. Nada fica perdido de vez: a Sala de Montagem deixa repetir escolhas. São em geral duas jogadas mais a limpeza.",
+  "playthroughs": 2,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Jogada 1: todos vivos",
+      "body": "Mantenha todos vivos e a relação entre Jaime e Chris alta. Pegue bugigangas, relíquias e artefatos, toque o piano e jogue o fliperama.",
+      "achievements": [
+        "0001",
+        "0003",
+        "0004",
+        "0005",
+        "0007",
+        "0008",
+        "0009",
+        "0013",
+        "0014",
+        "0016",
+        "0022",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0020",
+        "0021",
+        "0029",
+        "0030",
+        "0031"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Jogada 2: todos mortos",
+      "body": "Agora escolha o contrário e deixe o grupo morrer. Aproveite os caminhos de dinheiro e de tempo.",
+      "achievements": [
+        "0006",
+        "0015",
+        "0023",
+        "0011",
+        "0010"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desfechos alternativos na Sala de Montagem",
+      "body": "Volte aos capítulos certos para o suborno, a volta errada ao passado e as três variações do capítulo 14.",
+      "achievements": [
+        "0002",
+        "0012",
+        "0017",
+        "0018",
+        "0019"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Todas as ramificações",
+      "body": "Use o fluxograma para fechar os galhos que faltam e coletáveis perdidos. Se o contador não atualizar, carregue um capítulo.",
+      "achievements": [
+        "0032"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "0001": {
+      "how": "No fim do capítulo 1, vença os testes e o confronto para o Sam atirar em Frank Stone.",
+      "missable": false,
+      "online": false
+    },
+    "0002": {
+      "how": "No capítulo 1, apanhe do Stone. No capítulo 3, na siderúrgica, aja com relutância e obediência e aceite o suborno do Sam. Não sai na mesma linha do dinheiro da Bonnie.",
+      "missable": false,
+      "online": false
+    },
+    "0003": {
+      "how": "No capítulo 2, pare o carro para a mochileira.",
+      "missable": false,
+      "online": false
+    },
+    "0004": {
+      "how": "No capítulo 2, leia o papel rasgado no primeiro patamar e toque a melodia no piano do segundo andar.",
+      "missable": false,
+      "online": false
+    },
+    "0005": {
+      "how": "No capítulo 3, faça mais de 5020 pontos no fliperama da farmácia.",
+      "missable": false,
+      "online": false
+    },
+    "0006": {
+      "how": "No capítulo 3, com a Bonnie, escolha Jovial, Chocado, Sério e então roubar.",
+      "missable": false,
+      "online": false
+    },
+    "0007": {
+      "how": "Ajude o Tom no capítulo 1 como Sam. No capítulo 5, ache a fita cassete entre os jornais e toque no rádio. Há quem relate que não disparou.",
+      "missable": false,
+      "online": false
+    },
+    "0008": {
+      "how": "Leve a relação entre Jaime e Chris ao máximo até o capítulo 5, em geral com respostas obedientes e desafiadoras.",
+      "missable": false,
+      "online": false
+    },
+    "0009": {
+      "how": "No capítulo 6, ache a peça redonda que falta e resolva o portão na ordem casa, árvore, trevo.",
+      "missable": false,
+      "online": false
+    },
+    "0010": {
+      "how": "No capítulo 10, deixe o Chris em 2024 e falhe o teste do Stan.",
+      "missable": false,
+      "online": false
+    },
+    "0011": {
+      "how": "No capítulo 8, como Madi, ventile a máquina; depois mande o Chris de volta sem errar os testes.",
+      "missable": false,
+      "online": false
+    },
+    "0012": {
+      "how": "No capítulo 10, mande o Chris para 1980, erre os testes e não ajude o Stan.",
+      "missable": false,
+      "online": false
+    },
+    "0013": {
+      "how": "No capítulo 9, depois de consertar a caldeira, procure nas salas laterais pela coleira do Merlin.",
+      "missable": false,
+      "online": false
+    },
+    "0014": {
+      "how": "No capítulo 13, use a câmera para salvar o Jaime.",
+      "missable": false,
+      "online": false
+    },
+    "0015": {
+      "how": "Deixe o Frank Stone arrancar a mandíbula do Jaime: fuja no capítulo 5 e falhe o teste com a câmera quando o Sam o encontrar, ou deixe-o morrer no capítulo 13.",
+      "missable": false,
+      "online": false
+    },
+    "0016": {
+      "how": "Conserte os 3 geradores da história.",
+      "missable": false,
+      "online": false
+    },
+    "0017": {
+      "how": "Faça a Madi beber no capítulo 2, deixe a Linda ficar com a arma do Sam no capítulo 8 e atire em Augustine no elevador do capítulo 14.",
+      "missable": false,
+      "online": false
+    },
+    "0018": {
+      "how": "Madi precisa beber no capítulo 2 e ficar com o pingente no capítulo 12. No capítulo 14, o Sam atira nela.",
+      "missable": false,
+      "online": false
+    },
+    "0019": {
+      "how": "Madi bebe no capítulo 2, fica com o pingente no capítulo 12 e, hipnotizada no capítulo 14, não é salva do Stone.",
+      "missable": false,
+      "online": false
+    },
+    "0020": {
+      "how": "Pegue as 12 bugigangas, que ficam em caixas de madeira. Depois de zerar, a vantagem Instinto do Saqueador ajuda a achar.",
+      "missable": false,
+      "online": false
+    },
+    "0021": {
+      "how": "Pegue todos os artefatos, somando as três coleções.",
+      "missable": false,
+      "online": false
+    },
+    "0022": {
+      "how": "Leve todos vivos até a fogueira. Um guia indica deixar o Stan morrer em vez do Sam, mas há quem diga que isso mudou em atualização.",
+      "missable": false,
+      "online": false
+    },
+    "0023": {
+      "how": "Faça Madison, Jaime, Chris, Sam e Linda morrerem. Dá para montar pelas linhas do tempo na Sala de Montagem.",
+      "missable": false,
+      "online": false
+    },
+    "0024": {
+      "how": "Termine a história uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "0025": {
+      "how": "Pegue as 12 Relíquias: 11 na história e uma depois dos créditos.",
+      "missable": false,
+      "online": false
+    },
+    "0026": {
+      "how": "Complete a coleção de artefatos do Campeão.",
+      "missable": false,
+      "online": false
+    },
+    "0027": {
+      "how": "Complete a coleção de artefatos da Narradora.",
+      "missable": false,
+      "online": false
+    },
+    "0028": {
+      "how": "Complete a coleção de artefatos da Siderúrgica Mortal.",
+      "missable": false,
+      "online": false
+    },
+    "0029": {
+      "how": "Acerte 5 testes de perícia em sequência.",
+      "missable": false,
+      "online": false
+    },
+    "0030": {
+      "how": "Consiga 10 testes de perícia com resultado Ótimo.",
+      "missable": false,
+      "online": false
+    },
+    "0031": {
+      "how": "No passado, use a câmera 8 mm contra o Frank Stone.",
+      "missable": false,
+      "online": false
+    },
+    "0032": {
+      "how": "Abra as 224 ramificações da Sala de Montagem, repetindo cenas com escolhas diferentes.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3323909480",
+      "title": "Steam Community: The Casting of Frank Stone - 100% Achievement Guide"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/20477-the-casting-of-frank-stone-trophy-guide",
+      "title": "PSNProfiles: The Casting of Frank Stone Trophy Guide (trechos da busca)"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/The-Casting-of-Frank-Stone/walkthrough",
+      "title": "TrueAchievements: The Casting of Frank Stone Walkthrough (trechos da busca)"
+    }
+  ]
+}

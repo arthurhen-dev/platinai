@@ -41,6 +41,10 @@ No iPhone funciona pelo Safari, com o mesmo código. Use só em uma rede em que 
 
 O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não injeta nada no jogo e não lê a memória dele. Mesmo assim, em jogos com anti-cheat, confira as regras antes de usar.
 
+## Com controle
+
+Funciona com controles de Xbox 360, One, Series, PS3, PS4 e PS5. O app mostra os botões do seu, e dá para trocar em **Ajustes > Controle**. Só vale com a janela do Platin.ai aberta na frente, nunca durante o jogo.
+
 ## Seus dados
 
 - Ficam só no seu PC, em `%APPDATA%\Platify`. Não existe conta nem servidor do Platin.ai.
@@ -51,7 +55,7 @@ O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não inje
 
 ## Roteiros
 
-Os roteiros de `src/content/roteiros` foram pesquisados por IA e passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. A Steam não informa quais conquistas dá para perder: o app só marca as que têm fonte, em `src/content/roteiros` e `src/content/perdiveis.ts`. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
+Os roteiros de `src/content/roteiros` foram pesquisados por IA e passaram por revisão humana. Cada arquivo traz as fontes usadas. Confira nelas antes de uma escolha sem volta no jogo. A Steam não informa quais conquistas dá para perder: o app só marca as que têm fonte, em `src/content/roteiros`, e diz até quando fazer cada uma. Nos outros jogos, o app monta o roteiro na hora com os dados da Steam, da conquista mais comum à mais rara.
 
 ## Traduções
 

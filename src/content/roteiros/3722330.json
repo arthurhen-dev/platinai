@@ -1,7 +1,7 @@
 {
   "appId": 3722330,
   "name": "Shift At Midnight",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São só 10 conquistas em uma história de 13 turnos. As de combate saem jogando; o que alonga são os três finais, que se excluem. Dá para encurtar com uma cópia do save feita depois do turno 12.",
   "playthroughs": 3,
   "estHours": null,
@@ -45,17 +45,17 @@
   "achievements": {
     "ACH_FIRST_BLOOD": {
       "how": "Mate um cliente qualquer, humano ou não. Vai sair sozinha, então confira nome, data de nascimento e profissão antes de atirar: matar gente de verdade custa a venda e parte do ganho do turno.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STILL_BREATHING": {
       "how": "Sobreviva a uma Caçada (Hunt) inteira. Ela começa depois que você atende um Doppelganger ou em noite de Blood Moon. Arme armadilhas, escolha um canto fácil de defender e espere acabar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SILENCED": {
       "how": "Durante uma Caçada, atire na Shrieking Doll assim que ela aparecer. Ela sempre vem junto com a entidade.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_FREED": {
@@ -66,12 +66,12 @@
         "Ande até a armadilha ficar entre você e ele.",
         "Desvie o olhar: ele avança e cai nela."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LAST_PERFORMANCE": {
       "how": "Do turno 9 em diante, mate uma Marionette durante uma Caçada. Ela sai da caixa-surpresa em que você precisa dar corda a tempo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LOCKED_AND_LOADED": {
@@ -81,23 +81,26 @@
         "Armas de fogo: SMG, escopeta e lança-chamas. A pistola já vem liberada.",
         "Coloque todas no arsenal e confira se não sobrou espaço."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_TRUE_ENDING": {
       "how": "Não ligue para o Clyde e termine o turno 13 com pelo menos $250 seus, que é o preço da cirurgia. Só recusar a ligação não basta.",
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Perde neste save se ligar para o Clyde ou terminar o turno 13 com menos de $250."
     },
     "ACH_GRAVE_DECISION": {
       "how": "Depois do turno 12, ligue para o Clyde. Ele se sacrifica e o pet sobrevive, tenha você o dinheiro ou não.",
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Só sai num dos três finais: se você não ligar para o Clyde depois do turno 12, perde neste save."
     },
     "ACH_EMPTY_HOME": {
       "how": "Não ligue para o Clyde e termine o turno 13 com menos de $250. Se o dinheiro estiver sobrando, gaste antes.",
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Perde neste save se ligar para o Clyde ou terminar o turno 13 com $250 ou mais."
     },
     "ACH_RELENTLESS": {
       "how": "Use um save novo, em que a primeira Caçada é fraca. Deixe um Doppelganger passar de propósito para escolher a hora e descarregue tudo assim que ele cair na armadilha.",
@@ -107,7 +110,7 @@
         "Deixe um Doppelganger passar.",
         "Quando ele cair na armadilha, atire sem parar."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     }
   },
@@ -127,6 +130,10 @@
     {
       "url": "https://games.gg/shift-at-midnight/guides/shift-at-midnight-trophy-list/",
       "title": "GAMES.GG: Shift At Midnight Trophy List"
+    },
+    {
+      "url": "https://hardcoregamer.com/complete-achievement-guide-for-shift-at-midnight/",
+      "title": "Hardcore Gamer: Complete Achievement Guide for Shift at Midnight"
     }
   ]
 }

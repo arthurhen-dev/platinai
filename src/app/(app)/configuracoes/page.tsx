@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
+import { PadPicker } from "@/components/pad-picker";
 import { PageHeader, Section } from "@/components/page";
 import { PrivacyNotice } from "@/components/privacy-notice";
 import { PhoneLink } from "@/components/phone-link";
@@ -11,6 +12,7 @@ import { DeleteAccount, FullSync, GameList, LeaveButton, LeaveEverywhere, Prefer
 import { OverlaySettings, ProgramSection } from "@/components/program-settings";
 import { MotionToggle, ThemePicker } from "@/components/theme-picker";
 import { Button } from "@/components/ui/button";
+import { PAD_COOKIE, parsePad } from "@/lib/controle";
 import { env, localMode } from "@/lib/env";
 import { ago } from "@/lib/format";
 import { requireRepo } from "@/lib/session";
@@ -32,6 +34,10 @@ export default async function SettingsPage() {
         <ThemePicker initial={parseTheme(store.get(THEME_COOKIE)?.value)} />
         <MotionToggle initial={store.get(MOTION_COOKIE)?.value !== "nao"} />
       </section>
+
+      <Section title="Controle" className="max-lg:hidden">
+        <PadPicker initial={parsePad(store.get(PAD_COOKIE)?.value)} />
+      </Section>
 
       {!local && (
         <>

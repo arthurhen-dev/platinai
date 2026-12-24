@@ -1,7 +1,7 @@
 {
   "appId": 21690,
   "name": "Resident Evil 5",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São a campanha nas quatro dificuldades, todos os colecionáveis e nota S em todos os capítulos, mais as duas histórias extras. O que mais pega é o modo Versus: são 10 conquistas, e quatro delas pedem 30 vitórias cada em partidas contra outras pessoas.",
   "playthroughs": null,
   "estHours": null,
@@ -204,87 +204,87 @@
     },
     "ACH_TRUE_TRUST": {
       "how": "Agradeça o parceiro toda vez que ele curar você. Repita durante a campanha até a confiança subir o bastante.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_HELPER": {
       "how": "Salve o parceiro 10 vezes quando aparecer HELP, ou seja, quando um inimigo estiver agarrando ele.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LIFESAVER": {
       "how": "Socorra o parceiro 10 vezes quando aparecer DYING.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CRITICAL_SNIPE": {
       "how": "Acerte 20 tiros na cabeça. Uma campanha sobra para isso.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CRASH_MAKER": {
       "how": "No Capítulo 2-3, com a arma do jipe, mire no motorista do caminhão blindado, e não na lataria.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_HEART_ATTACK": {
       "how": "Atire em um Licker β até ele virar de barriga para cima, chegue perto e aperte o botão de ação quando aparecer.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_FATE": {
       "how": "Na primeira luta com o Wesker, no Capítulo 5-3, pegue ele pelas costas com uma magnum. Dê três tiros, se esconda e repita.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STAND_PLAY": {
       "how": "Na luta com a Jill, em cooperação, uma pessoa segura a Jill enquanto a outra arranca o dispositivo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KNIFE_MANIA": {
       "how": "Mate 5 inimigos com a faca. O Capítulo 1-1 é o mais tranquilo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_THUNDERBOLT": {
       "how": "Mate 30 inimigos com o Stun Rod, o bastão de choque. Repita o Capítulo 1-1.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_GATLING_SOLDIER": {
       "how": "Mate 30 inimigos com a Gatling gun. Só o Chris usa essa arma. Faça no Capítulo 1-1.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_BOW_SOLDIER": {
       "how": "Mate 30 inimigos com o Longbow. Só a Sheva usa o arco. Faça no Capítulo 1-1.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_MATERIAL_COMBAT": {
       "how": "Atire na perna de um Majini e use o golpe corpo a corpo que aparece. Repita até 20 mortes.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_ELECTRO_SHOCK": {
       "how": "No Capítulo 1-1, atire no transformador do poste para ele cair e dar choque em um Majini.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SEA_OF_FIRE": {
       "how": "No Capítulo 1-1, espere três Majini se juntarem perto dos galões de óleo e ponha fogo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_EXPLOSION": {
       "how": "No Capítulo 2-1, depois que o caminhão capota, exploda um barril com três Majini em volta.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_MEAT_SHOWER": {
       "how": "No Capítulo 2-1, depois que o caminhão capota, espere três Majini se juntarem e jogue uma granada só.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_COMBO_ATTACK": {
@@ -294,27 +294,27 @@
         "Jogue uma granada de luz no grandão",
         "Dê os três golpes corpo a corpo em sequência"
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_ASCENSION": {
       "how": "No Capítulo 3-2, depois que a ponte é destruída, os Majini chegam pulando. Acerte a cabeça de um no ar com a escopeta Ithaca.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_WEAK_POINT": {
       "how": "No Capítulo 4-1, jogue uma granada de luz no meio do bando de aranhas.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_HOTSHOT": {
       "how": "Quando um inimigo for jogar molotov, dinamite ou granada, atire no que ele tem na mão.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_INSIGHT": {
       "how": "Quando um inimigo atirar com a besta, dê um golpe de faca na hora em que a flecha chegar.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_EGG_COMPLETE": {
@@ -324,37 +324,37 @@
         "Dourado: raramente, das mesmas galinhas",
         "Podre: raramente, dos Majini do Capítulo 5-1 em diante"
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KILLER_SMELL": {
       "how": "Guarde um ovo podre, que cai de Majini do Capítulo 5-1 em diante. Enfraqueça um Majini, por exemplo congelando com munição de nitrogênio, e acabe com ele jogando o ovo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_COIN_COMPLETE": {
       "how": "São 30 emblemas da BSAA. Siga um guia por capítulo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_TREASURE_COMPLETE": {
       "how": "Pegue todos os tesouros. Muitos têm lugar fixo, alguns caem de inimigos, e as pedras preciosas (pera, quadrada, oval, trilliant, brilhante e marquise) estão espalhadas por vários capítulos. O Heart of Africa você ganha no Capítulo 5-3, ao causar dano suficiente para o Wesker ir embora.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_WEAPON_COMPLETE": {
       "how": "Algumas armas você acha nos capítulos, outras aparecem na loja depois de certos capítulos, e as últimas só abrem quando você melhora por completo uma arma base.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_UPGRADE_COMPLETE": {
       "how": "Compre todas as melhorias de todas as armas. Faça junto com a conquista de ter todas, porque melhorar também libera armas novas.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_FIGURE_COMPLETE": {
       "how": "Para abrir todas, termine o jogo uma vez, junte os 30 emblemas da BSAA e tire S em todos os capítulos. No Amador a nota sai mais fácil.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_COSTUME_COMPLETE": {
@@ -365,127 +365,127 @@
         "O terceiro do Chris abre com 26 emblemas da BSAA",
         "O terceiro da Sheva abre com os 30 emblemas"
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_AMATEUR_PLAYER": {
       "how": "Termine todos os capítulos no Amador. Aproveite a busca pela nota S.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_NORMAL_PLAYER": {
       "how": "Termine todos os capítulos no Normal.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_PROFESSIONAL_PLAYER": {
       "how": "Termine todos os capítulos no Veterano.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_AGENT_PLAYER": {
       "how": "Termine todos os capítulos no Profissional, a dificuldade mais alta.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LN_CLEAR": {
       "how": "Termine Lost in Nightmares em qualquer dificuldade.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SCORE_HANTER": {
       "how": "Ache e destrua as 18 estrelas de pontuação de Lost in Nightmares.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_WESKERS_FURY": {
       "how": "Na luta com o Wesker em Lost in Nightmares, não fique só fugindo: bata nele o quanto der até a conquista sair.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LN_CLEAR_S": {
       "how": "Termine Lost in Nightmares com nota S. A descrição não exige dificuldade.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LN_CLEAR_PRO": {
       "how": "Termine Lost in Nightmares no Profissional.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_DE_CLEAR": {
       "how": "Termine Desperate Escape em qualquer dificuldade.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_HEAD_HUNTING": {
       "how": "Mate 3 Agitator Majini na mesma partida de Desperate Escape.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_BATTLE_MASTER": {
       "how": "Mate você mesmo 150 inimigos em uma só partida de Desperate Escape. As mortes do parceiro não contam, então chegue antes dele.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_DE_CLEAR_S": {
       "how": "Termine Desperate Escape com nota S.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_DE_CLEAR_PRO": {
       "how": "Termine Desperate Escape no Profissional.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CHARACTER_COMPLETE": {
       "how": "Libere todos os personagens que dá para escolher no Versus.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SLAYERS": {
       "how": "Vença 30 partidas no modo Slayers.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_SURVIVORS": {
       "how": "Vença 30 partidas no modo Survivors.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_TEAM_SLAYERS": {
       "how": "Vença 30 partidas no modo Team Slayers, em equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_TEAM_SURVIVORS": {
       "how": "Vença 30 partidas no modo Team Survivors, em equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_COMBO_MASTER": {
       "how": "Em Slayers, faça um combo de 20 mortes seguidas, sem deixar a sequência cair.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_COMBO_MASTER_DUO": {
       "how": "Em Team Slayers, some um combo de 40 mortes com a sua equipe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_SCORE_ATTACK": {
       "how": "Faça 40.000 pontos ou mais em uma partida de Survivors.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_SCORE_ATTACK_DUO": {
       "how": "Faça 80.000 pontos ou mais com a equipe em Team Survivors.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_VAIR_KNUCKLE": {
       "how": "Derrube 100 jogadores com golpes corpo a corpo no Versus.",
-      "missable": null,
+      "missable": false,
       "online": true
     }
   },
@@ -497,6 +497,14 @@
     {
       "url": "https://www.playstationlifestyle.net/?p=17136",
       "title": "PlayStation LifeStyle: Resident Evil 5 (página do guia)"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/resident-evil-5-ps4/print-guide",
+      "title": "PlayStationTrophies: Resident Evil 5 Trophy Guide"
+    },
+    {
+      "url": "https://damnmodz.com/wiki/playstation-trophies/resident-evil-5/",
+      "title": "DamnModz: Resident Evil 5 Trophy Guide"
     }
   ]
 }

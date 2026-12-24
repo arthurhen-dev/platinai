@@ -3,6 +3,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
+import { Mark } from "./logo";
 import { useFreshArt } from "./repair-art";
 
 type Palette = [bg: string, far: string, mid: string, near: string];
@@ -84,7 +85,7 @@ const FIXED: Record<number, [number, number]> = {
   900008: [6, 7], 900009: [7, 8], 900010: [8, 9], 900011: [9, 7], 900012: [1, 6], 900013: [2, 3], 900014: [7, 9],
 };
 
-export function GeneratedCover({ appId, name, title = true }: { appId: number; name: string; title?: boolean }) {
+function GeneratedCover({ appId, name, title = true }: { appId: number; name: string; title?: boolean }) {
   // Os appIds da Steam são múltiplos de 10: sem espalhar, todos cairiam no mesmo desenho.
   const h = Math.imul(appId, 2654435761) >>> 0;
   const [m, p] = FIXED[appId] ?? [(h >>> 8) % MOTIFS.length, (h >>> 20) % PALETTES.length];
@@ -209,21 +210,53 @@ interface CoverGame {
   headerUrl: string | null;
 }
 
-export function GameCover({ game, className, small }: { game: CoverGame; className?: string; small?: boolean }) {
+/** A mesma capa com o dobro do tamanho: 600 px no lugar de 300. */
+const twice = (url: string) => (/steamstatic\.com\/.+\/library_[^/]+\.jpg/.test(url) && !url.includes("_2x.") ? url.replace(/\.jpg/, "_2x.jpg") : url);
+
+/** `large`: capa que aparece grande na tela e pede a imagem de 600 px. */
+export function GameCover({ game, className, small, large }: { game: CoverGame; className?: string; small?: boolean; large?: boolean }) {
   const demo = isDemo(game.appId);
   const [broken, setBroken] = useState(false);
   const failed = useCallback(() => setBroken(true), []);
   const fresh = useFreshArt(game.appId, broken);
-  // A capa deitada só entra depois de saber que não existe uma em pé.
-  const { src, ref, onError, onLoad } = useFallback(demo ? [] : [game.coverUrl, cdn(game.appId, "library_600x900.jpg"), fresh?.cover, ...(fresh === undefined ? [] : [game.headerUrl, fresh?.header, cdn(game.appId, "header.jpg")])], failed);
-  const asking = !src && !demo && fresh === undefined;
+  const known = demo ? [] : [game.coverUrl, cdn(game.appId, "library_600x900.jpg"), ...(fresh?.covers ?? [])].filter((u): u is string => Boolean(u));
+  const { src: tall, ref: tallRef, onError: tallError, onLoad: tallLoad } = useFallback([...new Set(large ? known.flatMap((u) => [twice(u), u]) : known)], failed);
+  // Só depois de saber que não existe capa em pé: a deitada, inteira, sobre ela mesma embaçada.
+  const lost = !tall && !demo && fresh !== undefined;
+  const { src: wide, ref: wideRef, onError: wideError, onLoad: wideLoad } = useFallback(lost ? [game.headerUrl, fresh?.header, cdn(game.appId, "header.jpg")] : []);
+  const image = "absolute inset-0 size-full";
   return (
     <span className={cn("relative block aspect-2/3 overflow-hidden rounded-sm bg-raise", className)}>
-      {src ? (
-        <img key={src} ref={ref} src={src} onError={onError} onLoad={onLoad} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
-      ) : asking ? null : (
+      {tall ? (
+        <img key={tall} ref={tallRef} src={tall} onError={tallError} onLoad={tallLoad} alt="" loading="lazy" decoding="async" className={cn(image, "object-cover")} />
+      ) : demo ? (
         <GeneratedCover appId={game.appId} name={game.name} title={!small} />
+      ) : wide ? (
+        <>
+          <img src={wide} alt="" loading="lazy" className={cn(image, "scale-150 object-cover opacity-60 blur-xl")} />
+          <img key={wide} ref={wideRef} src={wide} onError={wideError} onLoad={wideLoad} alt="" loading="lazy" className={cn(image, "object-contain")} />
+        </>
+      ) : (
+        lost && <PlainCover name={game.name} small={small} />
       )}
+    </span>
+  );
+}
+
+/** Fundo de tela cheia de um jogo sem arte: só as cores do app. Os desenhos são da demonstração. */
+export function EmptyScene({ appId, name }: { appId: number; name: string }) {
+  if (isDemo(appId)) return <GeneratedCover appId={appId} name={name} title={false} />;
+  return <span className="absolute inset-0 block bg-[radial-gradient(80rem_50rem_at_70%_0%,color-mix(in_srgb,var(--color-blue)_38%,transparent),transparent_70%)]" />;
+}
+
+/** O jogo não tem imagem nenhuma na Steam: o nome, nas cores do app. */
+function PlainCover({ name, small }: { name: string; small?: boolean }) {
+  return (
+    <span className="@container absolute inset-0 block bg-linear-to-br from-[#4a3580] to-[#140d26] text-white [--color-ink:#fff]">
+      <span className="flex size-full flex-col items-center justify-center gap-[7cqw] p-[9cqw] text-center">
+        <Mark className={small ? "size-[46cqw]" : "size-[26cqw]"} />
+        {!small && <span className="display line-clamp-4 text-[11cqw] leading-[1.1]">{name}</span>}
+      </span>
     </span>
   );
 }

@@ -1,7 +1,7 @@
 {
   "appId": 2050650,
   "name": "Resident Evil 4",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São umas seis jogadas do Leon, de 30 a 40 horas, e mais 10 a 15 horas da campanha da Ada, Caminhos Distintos. Não existe seleção de capítulo, então tesouro ou desafio perdido só volta em outra jogada. O que mais pega são as notas S+, que pedem jogo novo e relógio curto.",
   "playthroughs": 6,
   "estHours": 50,
@@ -116,7 +116,7 @@
     },
     "37": {
       "how": "Termine uma rodada em qualquer galeria de tiro. A primeira aparece no capítulo 3.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "6": {
@@ -132,21 +132,24 @@
     "22": {
       "how": "Pegue todos os tesouros do mapa do vilarejo, capítulos 1 a 6, na mesma jogada. Confira o mapa antes de enfrentar o Méndez.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Pegue tudo na mesma rodada: áreas concluídas não dão para revisitar e o progresso não passa adiante."
     },
     "23": {
       "how": "Pegue todos os tesouros do mapa do castelo, capítulos 7 a 12, na mesma jogada. Confira antes da luta com o Salazar.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Pegue tudo na mesma rodada: áreas concluídas não dão para revisitar e o progresso não passa adiante."
     },
     "24": {
       "how": "Pegue todos os tesouros do mapa da ilha, capítulos 13 a 16, na mesma jogada. Confira antes de seguir para o Saddler.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Pegue tudo na mesma rodada: áreas concluídas não dão para revisitar e o progresso não passa adiante."
     },
     "26": {
       "how": "Conclua todos os pedidos do Mercador. O progresso passa para o Novo Jogo+, mas os pedidos de cada área fecham quando você avança, então faça na hora.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "3": {
@@ -157,16 +160,17 @@
     "21": {
       "how": "Venda um tesouro só por 100 mil ptas ou mais. A Elegant Crown, dos capítulos 11 e 13, resolve com cinco gemas de cores diferentes. Encaixe todas antes de vender.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se vender os tesouros sem montar um que valha 100 mil ptas. Não há como voltar às áreas."
     },
     "38": {
       "how": "Tire S nas 12 provas das galerias de tiro, espalhadas pelos capítulos 3, 9, 11, 14 e 15. Cumpra o objetivo bônus, porque a rodada extra quase garante a nota. Se errar, saia e recomece.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "39": {
       "how": "Alinhe 5 alvos e acerte todos com um único tiro de fuzil de precisão. O mais fácil é na galeria do capítulo 14.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "7": {
@@ -177,12 +181,14 @@
     "13": {
       "how": "No capítulo 3, na entrada da pedreira, jogue uma granada de atordoamento no meio do bando de corvos. Eles contam como inimigos.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Sem seleção de capítulo: o jeito fácil é na pedreira do capítulo 3, com os corvos."
     },
     "5": {
       "how": "No capítulo 5, deixe um inimigo pegar a Ashley e sair andando. Aí corra e use a faca nele. Atirar enquanto ele ainda está levantando ela não conta.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Sem seleção de capítulo: só nos trechos em que a Ashley está com você. Depois, só em outra rodada."
     },
     "8": {
       "how": "Vença o Méndez no fim do capítulo 6. Vem com a história.",
@@ -192,32 +198,38 @@
     "14": {
       "how": "No capítulo 7, mate um Garrador só com facas. Ande agachado por trás dele para bater de graça e não use arma de fogo na luta.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só nos encontros com Garrador, a partir do capítulo 7: perde se passar por todos sem matar um só na faca."
     },
     "17": {
       "how": "Nos capítulos 7 e 8, use o canhão do castelo em um inimigo comum. Acertar outros alvos do canhão não vale.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só com os canhões do castelo, nos capítulos 7 e 8."
     },
     "9": {
       "how": "No capítulo 10, mate o Verdugo em vez de só fugir. Atraia ele até os jatos de nitrogênio líquido, ataque enquanto está congelado e repita.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só no capítulo 10: perde se fugir sem matar o Verdugo."
     },
     "18": {
       "how": "No capítulo 11, passe os dois trechos de carrinho sem levar dano. Pode recarregar o save automático quando errar.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só nos carrinhos do capítulo 11: perde se terminar um trecho tendo levado dano."
     },
     "19": {
       "how": "No capítulo 12, suba a torre do relógio sem nenhum inimigo cair no elevador. Atire neles antes de pisarem e não volte para trás, senão o checkpoint muda.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só na subida da torre do relógio, no capítulo 12: perde se o elevador parar e você seguir."
     },
     "16": {
       "how": "No capítulo 12, espere o Salazar abrir a boca na luta e jogue uma granada lá dentro.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só na luta com o Salazar, no capítulo 12."
     },
     "10": {
       "how": "Vença o Salazar no fim do capítulo 12. Vem com a história.",
@@ -227,7 +239,8 @@
     "15": {
       "how": "No capítulo 13, use a mira térmica em um fuzil de precisão, alinhe dois parasitas do Regenerador e atire uma vez. O que sai do segundo tanque da esquerda é o mais fácil.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "A partir do capítulo 13: perde se matar ou passar pelos Regeneradores sem fazer o tiro duplo."
     },
     "11": {
       "how": "Vença o Krauser no capítulo 14. Vem com a história.",
@@ -242,7 +255,8 @@
     "20": {
       "how": "No fim do capítulo 16, fuja na moto aquática sem bater em nada. Reduza nas partes cheias e recarregue se encostar.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só na fuga de moto aquática, no fim do capítulo 16."
     },
     "28": {
       "how": "Termine a história no Padrão ou acima. Sai já na primeira jogada, se você não baixar para o Assistido.",

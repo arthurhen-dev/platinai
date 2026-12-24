@@ -33,6 +33,8 @@ const DEFAULTS = {
   phone: false,
   /** O que prova que um celular já foi pareado */
   phoneSecret: "",
+  /** Última versão cujas novidades a pessoa viu. Vazio em quem vem de antes da 1.3 */
+  lastVersion: "",
 };
 
 /** HTTPS em qualquer lugar; HTTP só no próprio PC ou na rede de casa. */
@@ -76,6 +78,7 @@ function normalize(input, base = DEFAULTS) {
     trayHint: typeof i.trayHint === "boolean" ? i.trayHint : base.trayHint,
     phone: typeof i.phone === "boolean" ? i.phone : base.phone,
     phoneSecret: typeof i.phoneSecret === "string" && /^[\w-]{32}$/.test(i.phoneSecret) ? i.phoneSecret : base.phoneSecret,
+    lastVersion: typeof i.lastVersion === "string" && /^\d+\.\d+\.\d+$/.test(i.lastVersion) ? i.lastVersion : base.lastVersion,
     openAtLogin: typeof i.openAtLogin === "boolean" ? i.openAtLogin : base.openAtLogin,
   };
 }
@@ -88,6 +91,8 @@ function load(dir) {
   }
 }
 
+const isNew = (dir) => !fs.existsSync(path.join(dir, "config.json"));
+
 function save(dir, config) {
   fs.mkdirSync(dir, { recursive: true });
   const file = path.join(dir, "config.json");
@@ -95,4 +100,4 @@ function save(dir, config) {
   fs.renameSync(`${file}.tmp`, file);
 }
 
-module.exports = { DEFAULTS, EMBEDDED, PHONE_PORT, PORT, TEST, cleanUrl, validShortcut, normalize, load, save };
+module.exports = { DEFAULTS, EMBEDDED, PHONE_PORT, PORT, TEST, cleanUrl, validShortcut, normalize, isNew, load, save };

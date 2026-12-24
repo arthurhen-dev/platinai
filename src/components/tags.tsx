@@ -1,3 +1,4 @@
+import { Hourglass } from "lucide-react";
 import { CATEGORY_SHORT } from "@/lib/classify";
 import type { Achievement, Origin } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -19,6 +20,16 @@ export function Tag({ children, tone = "plain", title }: { children: React.React
       )}
     >
       {children}
+    </span>
+  );
+}
+
+/** Até quando dá para fazer uma conquista que se perde. */
+export function Deadline({ children }: { children: React.ReactNode }) {
+  return (
+    <span className="mt-1.5 flex max-w-[72ch] gap-1.5 text-sm text-rose">
+      <Hourglass className="mt-[0.2rem] size-3.5 shrink-0" aria-hidden="true" />
+      <span>{children}</span>
     </span>
   );
 }

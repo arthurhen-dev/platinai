@@ -1,0 +1,275 @@
+{
+  "appId": 952060,
+  "name": "Resident Evil 3",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede coletáveis, o Inferno com nota S e jogadas com restrições. São no mínimo 3 jogadas, e o guia sugere 4 ou mais, em umas 25 horas. Não há seleção de capítulos, então o que passou só volta por save manual.",
+  "playthroughs": 4,
+  "estHours": 25,
+  "stages": [
+    {
+      "title": "Jogada 1: coleta no Assistido",
+      "body": "Pegue documentos, bonecos Charlie, armas, trancas e joias com um guia aberto. As conquistas de história saem no caminho. Guarde saves manuais, como na sala de enfermaria do hospital e no depósito do NEST 2.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_1",
+        "NEW_ACHIEVEMENT_1_2",
+        "NEW_ACHIEVEMENT_1_3",
+        "NEW_ACHIEVEMENT_1_4",
+        "NEW_ACHIEVEMENT_1_12",
+        "NEW_ACHIEVEMENT_1_13",
+        "NEW_ACHIEVEMENT_1_15",
+        "NEW_ACHIEVEMENT_1_16",
+        "NEW_ACHIEVEMENT_1_10",
+        "NEW_ACHIEVEMENT_1_18",
+        "NEW_ACHIEVEMENT_1_19",
+        "NEW_ACHIEVEMENT_1_6",
+        "NEW_ACHIEVEMENT_1_7",
+        "NEW_ACHIEVEMENT_1_8",
+        "NEW_ACHIEVEMENT_1_9",
+        "NEW_ACHIEVEMENT_1_11",
+        "NEW_ACHIEVEMENT_1_17",
+        "NEW_ACHIEVEMENT_1_20",
+        "NEW_ACHIEVEMENT_1_21",
+        "NEW_ACHIEVEMENT_1_22",
+        "NEW_ACHIEVEMENT_1_23",
+        "NEW_ACHIEVEMENT_1_24",
+        "NEW_ACHIEVEMENT_1_25"
+      ],
+      "warnings": [
+        "Não há seleção de capítulos: mantenha vários saves manuais."
+      ]
+    },
+    {
+      "title": "Pontos e loja",
+      "body": "Zere registros para juntar cerca de 90 mil pontos e comprar o lança-foguetes infinito e as moedas. Os itens da loja não desativam conquistas.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_26"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Intenso com pouca cura",
+      "body": "Jogue no Intenso usando no máximo um item de cura.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_27",
+        "NEW_ACHIEVEMENT_1_31"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Pesadelo",
+      "body": "Faça a jogada no Pesadelo para aprender posições novas antes do Inferno.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_28"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Inferno com nota S",
+      "body": "Menos de 2 horas e menos de 5 saves manuais.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_14",
+        "NEW_ACHIEVEMENT_1_5",
+        "NEW_ACHIEVEMENT_1_29",
+        "NEW_ACHIEVEMENT_1_32"
+      ],
+      "warnings": [
+        "Recarregue pelo menu principal ao morrer."
+      ]
+    },
+    {
+      "title": "Sem abrir o baú",
+      "body": "Se não encaixou antes, faça uma última volta sem tocar no baú.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_30"
+      ],
+      "warnings": [
+        "Abrir o baú uma vez anula a jogada."
+      ]
+    }
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_1_1": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_2": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_3": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_4": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_10": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_12": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_15": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_16": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_18": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_19": {
+      "how": "Vem sozinha no avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_5": {
+      "how": "Zere no Inferno. Faça junto com a corrida de nota S, já com os itens da loja.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_6": {
+      "how": "Combine dois componentes para criar um item. Acontece naturalmente.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_7": {
+      "how": "Instale uma peça em qualquer arma.",
+      "missable": null,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_8": {
+      "how": "Pegue uma pochete para ampliar o inventário.",
+      "missable": null,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_9": {
+      "how": "No Centro, depois da caverna das aranhas, bata no Nemesis até ele se ajoelhar e soltar um item.",
+      "missable": true,
+      "online": false,
+      "when": "Só enquanto o Nemesis persegue você no Centro, depois da caverna das aranhas."
+    },
+    "NEW_ACHIEVEMENT_1_11": {
+      "how": "Pegue as três joias (verde, azul e vermelha) nas caixas enfeitadas da loja de brinquedos, do mercado e da loja de rosquinhas, e coloque no monumento da Torre do Relógio. Você precisa antes da gazua e do alicate corta-vergalhão.",
+      "missable": true,
+      "online": false,
+      "when": "Some a chance quando você passa do monumento da Torre do Relógio sem as três joias."
+    },
+    "NEW_ACHIEVEMENT_1_13": {
+      "how": "Derrote o Brad zumbi, o primeiro inimigo que o Carlos enfrenta. Se escapar, ele reaparece depois na sala dos cofres da delegacia.",
+      "missable": true,
+      "online": false,
+      "when": "O Carlos tem duas chances na delegacia (no começo e na sala dos cofres). Saindo de lá sem derrotar o Brad, perdeu."
+    },
+    "NEW_ACHIEVEMENT_1_14": {
+      "how": "Zere no Inferno em menos de 2 horas e com menos de 5 saves manuais. Morreu, carregue pelo menu principal, porque o Continuar mantém o relógio correndo.",
+      "missable": false,
+      "online": false,
+      "steps": [
+        "Faça antes as jogadas no Intenso e no Pesadelo.",
+        "Compre na loja o lança-foguetes infinito e as moedas de defesa e recuperação.",
+        "Pule cenas e siga direto; o relógio para na pausa."
+      ]
+    },
+    "NEW_ACHIEVEMENT_1_17": {
+      "how": "No armazém, com a Jill, junte os três fusíveis em até 5 minutos.",
+      "missable": true,
+      "online": false,
+      "when": "Só na busca pelos fusíveis no armazém; faça um save manual antes."
+    },
+    "NEW_ACHIEVEMENT_1_20": {
+      "how": "Destrua um dos bonecos Charlie escondidos pela campanha.",
+      "missable": null,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_21": {
+      "how": "Mate dois inimigos com um tiro só. As aranhas da caverna facilitam.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_22": {
+      "how": "Leia todos os documentos da história.",
+      "missable": true,
+      "online": false,
+      "when": "Documento deixado numa área fechada só volta carregando um save anterior."
+    },
+    "NEW_ACHIEVEMENT_1_23": {
+      "how": "Destrua todos os bonecos Charlie, seguindo um guia de localização.",
+      "missable": true,
+      "online": false,
+      "when": "Boneco deixado numa área fechada só volta carregando um save anterior."
+    },
+    "NEW_ACHIEVEMENT_1_24": {
+      "how": "Pegue todas as armas da campanha.",
+      "missable": true,
+      "online": false,
+      "when": "Arma deixada numa área fechada só volta carregando um save anterior."
+    },
+    "NEW_ACHIEVEMENT_1_25": {
+      "how": "Abra todos os cofres, armários, caixas-fortes e trancas de gazua.",
+      "missable": true,
+      "online": false,
+      "when": "Tranca deixada numa área fechada só volta carregando um save anterior."
+    },
+    "NEW_ACHIEVEMENT_1_26": {
+      "how": "Zere no Padrão ou acima. A corrida no Intenso já cobre.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_27": {
+      "how": "Zere no Intenso ou acima.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_28": {
+      "how": "Zere no Pesadelo ou acima.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_29": {
+      "how": "Termine com nota S. O Inferno com S já libera.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_30": {
+      "how": "Faça uma jogada inteira sem abrir o baú de itens nenhuma vez.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_31": {
+      "how": "Termine usando no máximo um item de cura (erva ou spray). As moedas de recuperação da loja podem ser usadas.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_32": {
+      "how": "Termine com menos de 2 horas de jogo. A corrida do Inferno com nota S entrega junto.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/resident-evil-3-remake-trophy-guide-roadmap/",
+      "title": "PowerPyx: Resident Evil 3 Remake Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://acheev.net/game/581697941/s/resident-evil-3",
+      "title": "Acheev: Resident Evil 3, guia de conquistas"
+    }
+  ]
+}

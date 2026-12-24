@@ -1,0 +1,565 @@
+{
+  "appId": 3159330,
+  "name": "Assassin's Creed Shadows",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina do jogo base leva de 50 a 75 horas, sem conquistas perdíveis segundo os guias. O 100% da Steam ainda pede Garras de Awaji, o conteúdo das atualizações e um Novo Jogo+ para as katanas douradas. O que mais pega são as maestrias, os colecionáveis por estação e os Domínios.",
+  "playthroughs": 2,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "História e aliados",
+      "body": "Siga a história com a exploração guiada desligada, conheça os aliados e monte a Liga.",
+      "achievements": [
+        "ACShadows_Ach_1",
+        "ACShadows_Ach_2",
+        "ACShadows_Ach_3",
+        "ACShadows_Ach_7",
+        "ACShadows_Ach_8",
+        "ACShadows_Ach_9",
+        "ACShadows_Ach_10",
+        "ACShadows_Ach_11",
+        "ACShadows_Ach_12",
+        "ACShadows_Ach_13",
+        "ACShadows_Ach_14",
+        "ACShadows_Ach_28",
+        "ACShadows_Ach_32",
+        "ACShadows_Ach_27",
+        "ACShadows_Ach_39",
+        "ACShadows_Ach_4",
+        "ACShadows_Ach_6",
+        "ACShadows_Ach_5"
+      ],
+      "warnings": [
+        "Como o guia cita troféus de história que falham sem conexão com a Ubisoft, faça saves manuais ao longo do jogo."
+      ]
+    },
+    {
+      "title": "Combate, furtividade e movimento",
+      "body": "Faça os truques assim que liberar cada habilidade, com Naoe e Yasuke.",
+      "achievements": [
+        "ACShadows_Ach_22",
+        "ACShadows_Ach_23",
+        "ACShadows_Ach_24",
+        "ACShadows_Ach_25",
+        "ACShadows_Ach_26",
+        "ACShadows_Ach_29",
+        "ACShadows_Ach_30",
+        "ACShadows_Ach_31",
+        "ACShadows_Ach_33",
+        "ACShadows_Ach_34",
+        "ACShadows_Ach_35",
+        "ACShadows_Ach_36",
+        "ACShadows_Ach_37",
+        "ACShadows_Ach_38"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Esconderijo e mundo aberto",
+      "body": "Construa o Esconderijo e feche atividades. Comece cedo os sumi-ê lendários por causa das estações.",
+      "achievements": [
+        "ACShadows_Ach_46",
+        "ACShadows_Ach_17",
+        "ACShadows_Ach_47",
+        "ACShadows_Ach_48",
+        "ACShadows_Ach_49",
+        "ACShadows_Ach_54",
+        "ACShadows_Ach_21",
+        "ACShadows_Ach_20",
+        "ACShadows_Ach_50",
+        "ACShadows_Ach_51",
+        "ACShadows_Ach_52",
+        "ACShadows_Ach_53",
+        "ACShadows_Ach_40",
+        "ACShadows_Ach_41",
+        "ACShadows_Ach_42",
+        "ACShadows_Ach_43",
+        "ACShadows_Ach_44",
+        "ACShadows_Ach_45"
+      ],
+      "warnings": [
+        "A exploração guiada ligada trava Missão de Reconhecimento. Dá para desligar a qualquer momento."
+      ]
+    },
+    {
+      "title": "Fortalecimento e equipamento",
+      "body": "Complete os caminhos de maestria e junte lendários.",
+      "achievements": [
+        "ACShadows_Ach_15",
+        "ACShadows_Ach_16",
+        "ACShadows_Ach_18",
+        "ACShadows_Ach_19",
+        "ACShadows_Ach_57",
+        "ACShadows_Ach_56",
+        "ACShadows_Ach_55"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Garras de Awaji",
+      "body": "Faça a expansão: história, alvos, truques do bo e sumi-ê da ilha.",
+      "achievements": [
+        "ACShadows_Ach_59",
+        "ACShadows_Ach_60",
+        "ACShadows_Ach_61",
+        "ACShadows_Ach_62",
+        "ACShadows_Ach_63",
+        "ACShadows_Ach_64",
+        "ACShadows_Ach_65",
+        "ACShadows_Ach_66",
+        "ACShadows_Ach_67",
+        "ACShadows_Ach_68",
+        "ACShadows_Ach_69"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Conteúdo das atualizações",
+      "body": "Kinu e Kane, Templários, Castelos Corrompidos, Domínios e o nível final do Esconderijo.",
+      "achievements": [
+        "ACShadows_Ach_71",
+        "ACShadows_Ach_73",
+        "ACShadows_Ach_72",
+        "ACShadows_Ach_70",
+        "ACShadows_Ach_74",
+        "ACShadows_Ach_75"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+",
+      "body": "Termine tudo e refaça \"Out of the Shadows\" no Novo Jogo+ para as katanas douradas.",
+      "achievements": [
+        "ACShadows_Ach_58"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACShadows_Ach_1": {
+      "how": "Vem com a história: termine o prólogo.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_2": {
+      "how": "Vem com a história: termine o Ato 1.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_3": {
+      "how": "Vem com a história: termine o Ato 2.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_4": {
+      "how": "Vem com a história: termine o Ato 3.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_5": {
+      "how": "Vem com a história: termine o epílogo.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_6": {
+      "how": "Derrote todos os Shinbakufu.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_7": {
+      "how": "Conheça Gennojo na missão \"Missing Missive\", no Ato 2.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_8": {
+      "how": "Conheça Oni-yuri em Wakasa, na missão \"Sweet Lies\".",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_9": {
+      "how": "Conheça Yagoro em Harima, na missão \"A Blade in the Dark\".",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_10": {
+      "how": "Conheça Ibuki em Iga, na missão \"Ambush Interrupted\".",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_11": {
+      "how": "Conheça Yaya, ao sul de Sakai, depois de \"The Fatherless Monk\".",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_12": {
+      "how": "Conheça Katsuhime no Ato 2, em \"Against the Koga-ryu\".",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_13": {
+      "how": "Recrute um aliado pelos objetivos da Liga.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_14": {
+      "how": "Melhore o dojo até o nível 3 e compre as duas melhorias de um aliado.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_15": {
+      "how": "Com Naoe, chegue ao nível 6 de maestria do caminho Shinobi e invista em todas as habilidades, passivas e melhorias dele. Algumas pedem avanço na história. Dá para redistribuir os pontos de graça.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_16": {
+      "how": "Com Yasuke, chegue ao nível 6 de maestria do caminho Samurai e complete todo o caminho. Algumas partes pedem avanço na história.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_17": {
+      "how": "Leve o ferreiro do Esconderijo ao nível 2 e entalhe uma arma.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_18": {
+      "how": "Num mesmo personagem, equipe lendários em todos os espaços: 2 armas, capacete, armadura e amuleto.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_19": {
+      "how": "Consiga pelo menos um item lendário de cada tipo. Castelos e vendedores ajudam.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_20": {
+      "how": "Compre todas as habilidades de Ferramentas, Teppo e Arco.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_21": {
+      "how": "Construa o Zashiki e a sala de chá e conclua \"Feast for Thought\" para fechar as melhorias de alimentos.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_22": {
+      "how": "Com Naoe, compre o rolamento Igan, salte de um prédio e aperte o botão de rolar ao cair.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_23": {
+      "how": "Compre a respiração em água rasa, alerte os inimigos e fique parado na água até desistirem. Evite o inverno, quando a água congela.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_24": {
+      "how": "Com os sinos shinobi, jogue um de cada vez bem no pé do mesmo inimigo até ele ir atrás dos três.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_25": {
+      "how": "Passe de um ponto de arpéu para outro sem tocar o chão. O kofun antigo da costa de Izumi serve.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_26": {
+      "how": "Balance no arpéu e emende um Salto de Fé.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_27": {
+      "how": "Faça um Salto de Fé com Yasuke. Sai no primeiro tombo dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_28": {
+      "how": "Faça qualquer assassinato com Naoe.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_29": {
+      "how": "Assassine um inimigo através de uma porta de papel (shoji).",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_30": {
+      "how": "Mate 5 seguidos sem ser vista. A dificuldade de furtividade tolerante ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_31": {
+      "how": "Assassine um guardião com um golpe só. No Castelo de Katano, toque o alarme, suba o muro e ataque de cima. Vale ligar o assassinato garantido.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_32": {
+      "how": "Faça um finalizador com Yasuke. Sai cedo.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_33": {
+      "how": "Com Yasuke, apare a flecha de um arqueiro. Há arqueiros no Castelo de Amagasaki.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_34": {
+      "how": "Com o Conhecimento 4, faça \"Nobutsuna's Students\" em Omi para ganhar a Firmeza do Samurai. Ative e finalize o último inimigo no corpo a corpo.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_35": {
+      "how": "Equipe o chute de guerra e, com adrenalina, chute um inimigo do penhasco abaixo do mirante do Monte Koya, em Kii.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_36": {
+      "how": "Com uma arma que desorienta e outra que envenena, aplique os dois efeitos e finalize o inimigo enquanto ambos estão ativos.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_37": {
+      "how": "Com uma arma de sangramento, dê o golpe final e embainhe na hora, sem deixar entrar animação de finalizador.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_38": {
+      "how": "Com o arco de Yasuke, acerte um inimigo no joelho.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_39": {
+      "how": "Complete um Quadro de Objetivos. Um do Ato 2, como o de \"The Twisted Tree\", resolve.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_40": {
+      "how": "Faça \"The Tournament\" em Lost Hills (Izumi Settsu) e vença os 5 adversários, de preferência com Yasuke.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_41": {
+      "how": "Termine o kofun antigo da costa de Izumi e abra o baú.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_42": {
+      "how": "Conclua qualquer kata com Yasuke.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_43": {
+      "how": "Conclua os 22 kuji-kiri com Naoe.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_44": {
+      "how": "Faça os 5 sumi-ê lendários. Quatro só aparecem em estações específicas, então comece cedo.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_45": {
+      "how": "Complete \"Tea Bowls of Rikyu\": compre 6 tigelas de comerciantes e pegue a sétima derrotando The Wise.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_46": {
+      "how": "Desbloqueie o Esconderijo na missão \"From Spark to Flame\".",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_47": {
+      "how": "Construa o escritório, monte o suporte de parede pelo menu de personalização e pendure um sumi-ê.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_48": {
+      "how": "Leve um prédio principal do Esconderijo ao nível 3.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_49": {
+      "how": "Pinte um sumi-ê de animal ou faça carinho num bicho, depois coloque-o no Esconderijo pela aba de animais.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_50": {
+      "how": "Suba ao mirante da montanha no sudeste de Yamato e sincronize.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_51": {
+      "how": "Visite as 9 províncias principais.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_52": {
+      "how": "Com a exploração guiada desligada, rastreie um objetivo no Esconderijo e mande um batedor à área certa pelas pistas.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_53": {
+      "how": "Compre uma kakurega em cada província e conclua um contrato em cada. Os contratos mudam a cada estação.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_54": {
+      "how": "Entre na pequena caverna atrás da cachoeira no Esconderijo, no canto nordeste.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_55": {
+      "how": "Na missão em parceria \"A Critical Encounter\", elimine todos os Matadores do Rio Seta.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_56": {
+      "how": "Chegue ao nível 80 com missões, contratos e castelos.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_57": {
+      "how": "Chegue ao nível 10 de Conhecimento fazendo as atividades que dão pontos de conhecimento.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_58": {
+      "how": "No Novo Jogo+, conclua \"Out of the Shadows\": você ganha as duas katanas douradas, uma para cada personagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_59": {
+      "how": "Garras de Awaji: fuja do Castelo de Sumoto, na história.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_60": {
+      "how": "Garras de Awaji: derrote os três taisho de Yukari, na história.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_61": {
+      "how": "Garras de Awaji: devolva as relíquias ao imperador, na história.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_62": {
+      "how": "Garras de Awaji: elimine todos os alvos da ilha, os grupos de Nowaki, Yasuhira e Tomeji.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_63": {
+      "how": "Garras de Awaji: equipe um bo lendário.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_64": {
+      "how": "Garras de Awaji: no mesmo combate, use as três posturas do bo e depois elimine um inimigo.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_65": {
+      "how": "Garras de Awaji: num castelo apertado, desgaste os atiradores e pegue 5 de uma vez com o Golpe de Vento.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_66": {
+      "how": "Garras de Awaji: aprenda a rajada de Tezutsu, deixe um inimigo acertar você pelas costas e a explosão do que cair deve matar esse inimigo.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_67": {
+      "how": "Garras de Awaji: melhore a duração do Passo do Vento, tire armadura e metade da vida dos inimigos e mate 7 num só uso. O estaleiro de Yura é indicado.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_68": {
+      "how": "Garras de Awaji: duele e derrote o velho ashigaru no estaleiro de Yura, no leste da ilha.",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_69": {
+      "how": "Garras de Awaji: ache os três sumi-ê de paisagem, pinte e mostre a Junjiro para concluir \"Painting Memories\".",
+      "missable": null,
+      "online": false
+    },
+    "ACShadows_Ach_70": {
+      "how": "Suba o Esconderijo até o nível 13 construindo e melhorando os prédios.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_71": {
+      "how": "Treine Kinu e Kane nas missões que começam em \"Teach a Dog New Kicks\" e seguem em \"Headucation\". É preciso esperar um dia entre partes.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_72": {
+      "how": "Conclua 5 Castelos Corrompidos.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_73": {
+      "how": "Faça a linha dos Templários até o fim. Só dá para fazer com Yasuke.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_74": {
+      "how": "Nos Domínios, gaste MODcoins na árvore de Exploits e ative um.",
+      "missable": false,
+      "online": false
+    },
+    "ACShadows_Ach_75": {
+      "how": "Vença um Domínio no nível de desafio 10. Os Domínios pedem nível 30 para começar e o 10 escala inimigos até o 100.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/assassins-creed-shadows-trophy-guide-roadmap",
+      "title": "PowerPyx: Assassin's Creed Shadows Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://vulkk.com/2025/03/31/assassins-creed-shadows-achievements-guide/",
+      "title": "Vulkk: Assassin's Creed Shadows Achievements Guide"
+    },
+    {
+      "url": "https://vulkk.com/2025/09/17/assassins-creed-shadows-claws-of-awaji-achievements-guide",
+      "title": "Vulkk: Claws of Awaji Achievements Guide"
+    },
+    {
+      "url": "https://vulkk.com/2025/07/31/assassins-creed-shadows-rewards-for-completing-new-game/",
+      "title": "Vulkk: New Game+ Rewards"
+    },
+    {
+      "url": "https://www.videogamer.com/?p=1148413",
+      "title": "VideoGamer: Assassin's Creed Shadows trophy guide"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Assassins-Creed-Shadows/walkthrough/2",
+      "title": "TrueAchievements: General Hints & Tips"
+    },
+    {
+      "url": "https://widgets.sportskeeda.com/esports/assassin-s-creed-shadows-walkthrough-how-complete-headucation-quest",
+      "title": "Sportskeeda: Headucation"
+    },
+    {
+      "url": "https://game8.co/games/Assassins-Creed-Shadows/archives/513741",
+      "title": "Game8: The Templars"
+    },
+    {
+      "url": "https://allthings.how/assassins-creed-shadows-domains-how-to-unlock-challenge-levels-and-reward-gear/",
+      "title": "AllThings.How: Domains"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-shadows-walkthrough-all-main-quests/",
+      "title": "PowerPyx: AC Shadows, todas as missões principais"
+    },
+    {
+      "url": "https://www.escapistmagazine.com/what-happens-when-you-beat-assassins-creed-shadows/",
+      "title": "The Escapist: o que fazer depois de zerar AC Shadows"
+    },
+    {
+      "url": "https://www.ubisoft.com/en-us/game/assassins-creed/news/5QDjfmi9mkhVicEQyUHpXV/ac-shadows-title-update-107-release-notes",
+      "title": "Ubisoft: notas da atualização 1.0.7 (Novo Jogo+)"
+    }
+  ]
+}

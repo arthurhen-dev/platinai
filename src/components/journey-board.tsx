@@ -75,7 +75,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
         </div>
       )}
       {order.length === 0 && <p className="text-ink-2">Nenhum jogo ativo. Os arquivados estão abaixo.</p>}
-      <ol className="grid gap-3">
+      <ol className="grid gap-3 lg:grid-cols-2">
         {order.map(({ entry, game, missable, unchecked, next, groups }, index) => {
           const done = gameState(game) === "completed";
           const missing = game.total - game.unlocked;
@@ -91,7 +91,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           );
           if (entry.compact) {
             return (
-              <li key={game.appId} className="flex items-center gap-3 rounded-lg border border-line bg-panel py-2 pl-2.5 pr-1.5 sm:gap-4 sm:pr-3">
+              <li key={game.appId} className="flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel py-2 pl-2.5 pr-1.5 sm:pr-2">
                 <Link href={gameHref(game.appId)} className={cn("w-9 shrink-0 rounded-md p-0.5", done && "plate")} tabIndex={-1} aria-hidden="true">
                   <GameCover game={game} small />
                 </Link>
@@ -119,7 +119,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
             );
           }
           return (
-            <li key={game.appId} className="grid grid-cols-[4rem_minmax(0,1fr)] gap-x-4 rounded-lg border border-line bg-panel p-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-5">
+            <li key={game.appId} className="grid grid-cols-[4rem_minmax(0,1fr)] gap-x-4 rounded-lg border border-line bg-panel p-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-5 lg:col-span-2">
               <Link href={gameHref(game.appId)} className={cn("self-start rounded-md p-0.5 sm:row-span-2", done && "plate")} tabIndex={-1} aria-hidden="true">
                 <GameCover game={game} small />
               </Link>

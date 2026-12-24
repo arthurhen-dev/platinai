@@ -1,7 +1,7 @@
 {
   "appId": 2124490,
   "name": "SILENT HILL 2",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São pelo menos duas campanhas e de 20 a 30 horas. A primeira é para pegar todos os colecionáveis e os três finais normais; a segunda, em Novo Jogo+, junta os finais secretos com os desafios de tempo, rádio e sem tiro. Nenhuma conquista depende da dificuldade, então jogue no fácil. O que mais pega são os colecionáveis perdidos.",
   "playthroughs": 2,
   "estHours": 30,
@@ -101,6 +101,7 @@
     "TryToLeaveObservationDeck": {
       "how": "Logo no começo, na Plataforma de Observação, não desça para a cidade ainda. Siga a estrada da esquerda até o fim, como quem vai embora, e a conquista sai.",
       "missable": true,
+      "when": "Só logo no começo, na Plataforma de Observação, antes de seguir para a cidade.",
       "online": false
     },
     "ReachSilentHill": {
@@ -116,6 +117,7 @@
     "ShootBalloonsWoodsideApart": {
       "how": "No apartamento 207 do Wood Side, estoure os 11 balões a tiro. Salve antes, para não gastar munição à toa. O 2º andar e a sala de save da recepção têm balas.",
       "missable": true,
+      "when": "Só no apartamento 207 do Wood Side: saiu da área ou ficou sem munição, perde.",
       "online": false
     },
     "ReachBlueCreekApartments": {
@@ -136,6 +138,7 @@
     "PizzaInBowling": {
       "how": "No Boliche do Pete, em South Vale Oeste, examine a caixa de pizza em cima de uma mesa. Ela também conta como vislumbre do passado. Se esquecer, dá para pegar na segunda passagem pela área.",
       "missable": true,
+      "when": "Pegue na primeira passagem por South Vale Oeste, antes de sair da área.",
       "online": false
     },
     "ReachBrookhavenHospital": {
@@ -156,6 +159,7 @@
     "SH3Reference": {
       "how": "Depois de sair do Hospital Brookhaven, volte à Jack's Inn, em South Vale Oeste, e entre no quarto 106. Examine a parede quebrada atrás da cama. Na primeira visita não adianta, porque a parede ainda está inteira.",
       "missable": true,
+      "when": "Volte ao quarto 106 da Jack's Inn enquanto a área está aberta: saindo de lá, não dá para voltar.",
       "online": false
     },
     "ReachLongStaircaseEnd": {
@@ -181,6 +185,7 @@
     "LongSwimInTolucaLake": {
       "how": "Depois da luta com o Eddie você pega o barco. Em vez de remar até o hotel, fique parado na água por 10 minutos. Faça antes de atracar.",
       "missable": true,
+      "when": "Só no passeio de barco depois do Eddie: chegou ao hotel, perde.",
       "online": false
     },
     "ReachLakeViewHotel": {
@@ -191,6 +196,7 @@
     "InteractWithBread": {
       "how": "No Hotel Lakeview, desça pelo elevador de funcionários e vá até a cozinha. A bandeja de pães está à esquerda: interaja com ela.",
       "missable": true,
+      "when": "Só na cozinha do Hotel Lakeview: saindo da área, não dá para voltar.",
       "online": false
     },
     "ReachRoom312": {
@@ -213,21 +219,25 @@
         "Rifle: Prisão Toluca"
       ],
       "missable": true,
+      "when": "A tábua só existe no começo e o cano a substitui: mate com ela antes de trocar.",
       "online": false
     },
     "FindPhotos": {
       "how": "São 26 Fotos Estranhas na mesma campanha. Siga um guia de colecionáveis área por área; a conquista sai na última.",
       "missable": true,
+      "when": "Não há seleção de capítulo: uma foto deixada para trás só volta em outra campanha.",
       "online": false
     },
     "Archivist": {
       "how": "São 68 memorandos na mesma campanha. O Novo Jogo+ tem um exclusivo dele, mas a primeira campanha já basta se você pegar todos os dela. Sai no último.",
       "missable": true,
+      "when": "Não há seleção de capítulo: um memorando deixado para trás só volta em outra campanha.",
       "online": false
     },
     "FindAllPastLocations": {
       "how": "São 26 vislumbres do passado na mesma campanha, e o jogo não mostra contador. Siga a lista de um guia e marque cada um. Sai no último.",
       "missable": true,
+      "when": "Cada área que fecha leva os vislumbres junto: perdeu um, só em outra campanha.",
       "online": false
     },
     "DefeatBossMary": {
@@ -244,11 +254,13 @@
         "Passe pelo corredor final sem esperar a conversa acabar"
       ],
       "missable": true,
+      "when": "Suas atitudes na campanha decidem um final só: para outro, carregue save ou jogue de novo.",
       "online": false
     },
     "EndingLeave": {
       "how": "Mantenha a vida alta e examine várias vezes a carta e a foto da Mary. Não examine a faca da Angela. No corredor antes da chefe final, espere a conversa inteira.",
       "missable": true,
+      "when": "Suas atitudes na campanha decidem um final só: para outro, carregue save ou jogue de novo.",
       "online": false
     },
     "EndingInWater": {
@@ -260,11 +272,13 @@
         "Ouça a conversa do corredor inteira"
       ],
       "missable": true,
+      "when": "Suas atitudes na campanha decidem um final só: para outro, carregue save ou jogue de novo.",
       "online": false
     },
     "FindChainsaw": {
       "how": "Só aparece no Novo Jogo+. Logo depois do cemitério, no Silent Hill Ranch, olhe a pilha de toras em frente à placa do rancho e pegue a motosserra.",
       "missable": true,
+      "when": "Só no Novo Jogo+, no Silent Hill Ranch: passou sem pegar, fica para outra campanha.",
       "online": false
     },
     "EndingUFO": {
@@ -276,6 +290,7 @@
         "Quarto 312 do Hotel Lakeview"
       ],
       "missable": true,
+      "when": "Só no Novo Jogo+: sem usar a gema nos pontos certos nessa campanha, fica para a próxima.",
       "online": false
     },
     "EndingDog": {
@@ -287,6 +302,7 @@
         "Use a chave na Sala de Observação do hotel"
       ],
       "missable": true,
+      "when": "Só no Novo Jogo+: sem montar a chave nessa campanha, fica para a próxima.",
       "online": false
     },
     "EndingRebirth": {
@@ -298,6 +314,7 @@
         "Livro Lost Memories: achados e perdidos do Hotel Lakeview"
       ],
       "missable": true,
+      "when": "Só no Novo Jogo+: sem juntar os itens nessa campanha, fica para a próxima.",
       "online": false
     },
     "SeeAllCanonEndings": {
@@ -313,16 +330,19 @@
     "RadioSilence": {
       "how": "Desligue o rádio no inventário assim que ele aparecer, na cena do primeiro inimigo, e não ligue mais. O chiado que toca sozinho em cenas da história não atrapalha.",
       "missable": true,
+      "when": "Desligue o rádio assim que ele aparecer: se ficar ligado, só em outra campanha.",
       "online": false
     },
     "FinishGameNoRangeWeapon": {
       "how": "Termine uma campanha sem matar ninguém com arma de fogo. Faça no Novo Jogo+ com a motosserra, que conta como arma branca.",
       "missable": true,
+      "when": "Uma única morte com arma de fogo na campanha já perde.",
       "online": false
     },
     "FastAsFog": {
       "how": "Termine uma campanha em menos de 10 horas. Cenas contam no tempo, pausa não. Deixe para o Novo Jogo+, quando você já conhece os enigmas.",
       "missable": true,
+      "when": "Se a campanha passar de 10 horas, só terminando outra.",
       "online": false
     },
     "KillEnemiesRanged": {

@@ -1,0 +1,305 @@
+{
+  "appId": 1172380,
+  "name": "STAR WARS Jedi: Fallen Order",
+  "updatedAt": "2026-12-24",
+  "summary": "Basta uma campanha, em qualquer dificuldade, mais a limpeza dos planetas, e a platina leva de 30 a 40 horas. Nenhuma conquista é perdível, porque dá para voltar a tudo depois do fim. O que mais pega é achar todos os coletáveis.",
+  "playthroughs": 1,
+  "estHours": 35,
+  "stages": [
+    {
+      "title": "História: começo e Bogano",
+      "body": "Siga a campanha até entrar na tripulação e achar a Câmara. Escaneie tudo que for novo e vá plantando as sementes que encontrar.",
+      "achievements": [
+        "Achievement_GOSCC_7",
+        "Achievement_GOSCC_8",
+        "Achievement_GOSCC_19",
+        "Achievement_GOSCC_18"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "História: Zeffo, Kashyyyk e Dathomir",
+      "body": "Avance pelos capítulos ganhando os poderes da Força. Os troféus desta etapa são quase todos da própria campanha.",
+      "achievements": [
+        "Achievement_GOSCC_9",
+        "Achievement_GOSCC_12",
+        "Achievement_GOSCC_10",
+        "Achievement_GOSCC_11",
+        "Achievement_GOSCC_13",
+        "Achievement_GOSCC_17",
+        "Achievement_GOSCC_15",
+        "Achievement_GOSCC_16",
+        "Achievement_GOSCC_6"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Habilidades de combate",
+      "body": "Com Empurrão, Puxão e os sabres novos, faça os objetivos de luta. Descansar num ponto de meditação traz os inimigos de volta.",
+      "achievements": [
+        "Achievement_GOSCC_1",
+        "Achievement_GOSCC_20",
+        "Achievement_GOSCC_21",
+        "Achievement_GOSCC_22",
+        "Achievement_GOSCC_23",
+        "Achievement_GOSCC_24",
+        "Achievement_GOSCC_25",
+        "Achievement_GOSCC_26",
+        "Achievement_GOSCC_27",
+        "Achievement_GOSCC_28",
+        "Achievement_GOSCC_29",
+        "Achievement_GOSCC_30"
+      ],
+      "warnings": [
+        "Há relatos de Não tão rápido travar para alguns jogadores. Vá conferindo se o progresso aparece."
+      ]
+    },
+    {
+      "title": "Limpeza dos planetas",
+      "body": "Depois do fim, volte aos planetas com todos os poderes para baús, segredos, ecos, sementes e holomapas. Aproveite para pegar as criaturas lendárias.",
+      "achievements": [
+        "Achievement_GOSCC_2",
+        "Achievement_GOSCC_3",
+        "Achievement_GOSCC_5",
+        "Achievement_GOSCC_14",
+        "Achievement_GOSCC_31",
+        "Achievement_GOSCC_34",
+        "Achievement_GOSCC_39",
+        "Achievement_GOSCC_33"
+      ],
+      "warnings": [
+        "Alguns jogadores relatam coletáveis que não contam para Colecionador. Vá conferindo o mapa planeta por planeta."
+      ]
+    },
+    {
+      "title": "Personalização, varreduras e XP",
+      "body": "Feche o que sobrar: visuais, terrário, caçadores de recompensa, varredura dos inimigos e a árvore de habilidades.",
+      "achievements": [
+        "Achievement_GOSCC_35",
+        "Achievement_GOSCC_36",
+        "Achievement_GOSCC_32",
+        "Achievement_GOSCC_38",
+        "Achievement_GOSCC_37",
+        "Achievement_GOSCC_4"
+      ],
+      "warnings": [
+        "Há relatos de bug no terrário e nos caçadores de recompensa. Confira o contador antes de dar o jogo por encerrado."
+      ]
+    }
+  ],
+  "achievements": {
+    "Achievement_GOSCC_1": {
+      "how": "Aprenda a Esquiva com Chute, espere o Phillak chutar você e devolva o chute. O bicho fica tonto quando bate numa parede, o que ajuda a acertar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_2": {
+      "how": "Abra todos os baús e pegue todos os segredos dos planetas. Deixe a limpeza para depois do fim, com todos os poderes e o mapa livre.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_3": {
+      "how": "Derrote as quatro criaturas raras: Oggdo Bogdo, Wyyyschokk albino, Jotaz raivoso e Nydak Alfa. Há uma em Bogano, Zeffo, Kashyyyk e Dathomir. Fica mais fácil depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_4": {
+      "how": "Compre todas as habilidades nos pontos de meditação. São 33 habilidades e pedem uns 50 pontos, então sobra um pouco de XP para farmar no fim.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_5": {
+      "how": "Chegue a 100% no holomapa de Bogano, Zeffo, Kashyyyk, Dathomir e Ilum, incluindo as áreas opcionais.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_6": {
+      "how": "Termine a campanha, seis capítulos. Pode ser em qualquer dificuldade, inclusive Modo História.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_7": {
+      "how": "Vem com a história, no começo, depois do primeiro encontro com a Segunda Irmã.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_8": {
+      "how": "Vem com a história: chegue à Câmara de Bogano e escaneie o círculo de pedras.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_9": {
+      "how": "Vem com a história: resolva a Tumba de Eilram, em Zeffo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_10": {
+      "how": "Vem com a história: resolva o quebra-cabeça das esferas na Tumba de Miktrull.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_11": {
+      "how": "Vem com a história: leve o Astrium ao círculo de pedras da Câmara em Bogano.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_12": {
+      "how": "Vem com a história em Kashyyyk, depois da luta contra stormtroopers e o AT-ST.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_13": {
+      "how": "Vem com a história: vença a Nona Irmã na Árvore da Origem, em Kashyyyk.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_14": {
+      "how": "Explore a Venator caída em Zeffo até completar a área. O melhor é voltar depois da campanha.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_15": {
+      "how": "Vem com a história: vença o Gorgara em Dathomir.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_16": {
+      "how": "Vem com a história: resolva o enigma dos cristais em Ilum e monte seu sabre.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_17": {
+      "how": "Vem com a história: vença o antigo Mestre Jedi na Tumba de Kujet.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_18": {
+      "how": "Rebata tiros de blaster até matar 50 inimigos com eles. A Refinaria Imperial de Kashyyyk é um bom lugar para juntar as mortes.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_19": {
+      "how": "Apare 100 golpes ou tiros. Sai naturalmente jogando.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_20": {
+      "how": "Mate um inimigo com a vida cheia usando só chutes. Um stormtrooper sozinho é o alvo mais fácil.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_21": {
+      "how": "Acerte três inimigos com um único arremesso de sabre e mate os três. No platô Binog, em Bogano, há Splox juntos que servem bem.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_22": {
+      "how": "Com a Lentidão e o Puxão da Força (capítulo 3), faça o disparo do próprio inimigo acertar e matar ele. Só rebater com o sabre não conta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_23": {
+      "how": "Faça 20 mortes com explosões usando o Empurrão nos foguetes e granadas. Os inimigos com lança-foguetes das Cavernas de Gelo de Zeffo rendem rápido.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_24": {
+      "how": "Invada um droide sonda e deixe ele matar um inimigo. A melhoria para invadir sondas aparece no capítulo 3, no Quartel Imperial.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_25": {
+      "how": "Faça 100 esquivas precisas. Precisa do pulo duplo e da habilidade de Esquiva Precisa, liberada por volta do capítulo 4.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_26": {
+      "how": "Empurre 25 inimigos de beiradas com o Empurrão da Força, de modo que morram na queda.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_27": {
+      "how": "Mate 25 inimigos enquanto estão sob a Lentidão Aprimorada: segure o botão da Lentidão até o controle pulsar e então ataque.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_28": {
+      "how": "Empurre um inimigo contra outro até um deles morrer.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_29": {
+      "how": "Na mesma luta, acerte um inimigo resistente com o sabre simples, o duplo e o dividido. O dividido só chega em Ilum, perto do fim.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_30": {
+      "how": "Com o Puxão da Força e a habilidade de agarrar, puxe a língua de um Oggdo e corte. Não precisa esperar o ataque de língua.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_31": {
+      "how": "Ache os 8 recipientes de estimulante do BD-1 espalhados pelos planetas.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_32": {
+      "how": "Ache as 10 sementes para o terrário da Mantis e espere as plantas crescerem. O crescimento leva tempo, então plante cedo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_33": {
+      "how": "Recrute toda a tripulação, incluindo o Bogling opcional em Bogano, que pede o Empurrão da Força.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_34": {
+      "how": "Ache os 19 registros criptografados de Cordova.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_35": {
+      "how": "Numa bancada, troque o padrão das cinco categorias de peças do sabre.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_36": {
+      "how": "Troque o visual do traje e do poncho do Cal, do BD-1 e da Mantis. As aparências saem dos baús.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_37": {
+      "how": "Escaneie com o BD-1 cada tipo de inimigo, são 45. Escaneie assim que derrotar um tipo novo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_38": {
+      "how": "Vença pelo menos um de cada um dos três tipos de caçador de recompensa da Guilda Haxion. Eles passam a aparecer a partir do capítulo 4.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GOSCC_39": {
+      "how": "Descubra 75 Ecos da Força. Há mais do que isso no jogo.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/star-wars-jedi-fallen-order-trophy-guide-roadmap/",
+      "title": "PowerPyx: Star Wars Jedi: Fallen Order Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.gamepressure.com/star-wars-jedi-fallen-order/list-of-trophies-achievements/z2cd6e",
+      "title": "Gamepressure: Star Wars Jedi Fallen Order, lista de troféus"
+    },
+    {
+      "url": "https://www.gamerguides.com/star-wars-jedi-fallen-order/achievements-guide",
+      "title": "Gamer Guides: Star Wars Jedi: Fallen Order Achievement Guide"
+    },
+    {
+      "url": "https://www.giga.de/tipp/star-wars-jedi-fallen-order-alle-trophaeen-und-erfolge-leitfaden-fuer-100/",
+      "title": "GIGA: Jedi Fallen Order, todas as conquistas"
+    }
+  ]
+}

@@ -44,7 +44,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
   return (
     <>
       {items.length > 0 && <ConsoleHome skin={skin} items={items} />}
-      <div className={items.length > 0 ? "lg:hidden" : "mx-auto max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-32"}>
+      <div className={items.length > 0 ? "lg:hidden" : "mx-auto max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(6.5rem+var(--head)+var(--top))]"}>
       <Notice query={query} />
       <header className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex min-w-0 items-center gap-4">

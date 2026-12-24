@@ -1,0 +1,481 @@
+{
+  "appId": 870780,
+  "name": "Control Ultimate Edition",
+  "updatedAt": "2026-12-24",
+  "summary": "O jogo base leva umas 25 horas e os dois DLCs somam mais 11 a 14. Os guias não apontam conquistas perdíveis, porque dá para voltar a tudo depois da história. O que mais pega é o grind de abates, contramedidas e colecionáveis.",
+  "playthroughs": 1,
+  "estHours": 37,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Siga as missões, pegando colecionáveis e purificando Pontos de Controle. Aceite Contramedidas e faça os Alertas quando surgirem.",
+      "achievements": [
+        "HILT_OF_CALIBURN_ACHIEVEMENT",
+        "ITS_A_SHIFTING_PLACE_ACHIEVEMENT",
+        "HOTLINE_RING_ACHIEVEMENT",
+        "LOCK_DOWN_WITH_YOUR_SOCKS_ON_ACHIEVEMENT",
+        "MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT",
+        "ROCK_OUT_ACHIEVEMENT",
+        "BROTHERS_KEEPER_ACHIEVEMENT",
+        "ORDINARY_WORLD_ACHIEVEMENT",
+        "THE_FISHER_KING_ACHIEVEMENT",
+        "LARGE_HEDRON_COLLIDER_ACHIEVEMENT",
+        "WAKE_ACHIEVEMENT",
+        "PARANATURAL_POWERHOUSE_ACHIEVEMENT",
+        "RISING_THOUGHT_ACHIEVEMENT",
+        "WERE_GOING_SHOPPING_ACHIEVEMENT",
+        "FIRST_RESPONDER_ACHIEVEMENT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Secundárias, habilidades e chefes",
+      "body": "Faça as secundárias que liberam Escudo, Evasão e Tomada e os chefes opcionais. Tudo continua aberto depois do fim.",
+      "achievements": [
+        "INSULAR_TELEKINESIS_ACHIEVEMENT",
+        "SHIFTING_POSITIONS_ACHIEVEMENT",
+        "PSYCHIC_OCCUPATION_ACHIEVEMENT",
+        "FRAMED_ACHIEVEMENT",
+        "THE_MOLD_ONE_ACHIEVEMENT",
+        "SILENCE_IS_GOLDEN_ACHIEVEMENT",
+        "TIME_TO_DIE_ACHIEVEMENT",
+        "HERES_MUD_IN_YOUR_EYE_ACHIEVEMENT",
+        "HELPING_HAND_ACHIEVEMENT",
+        "STAFF_SUPPORT_ACHIEVEMENT",
+        "PILLAR_OF_THE_COMMUNITY_ACHIEVEMENT"
+      ],
+      "warnings": [
+        "Alertas do Departamento têm relógio de 20 minutos (dá para pegar outro depois)."
+      ]
+    },
+    {
+      "title": "Limpeza do jogo base",
+      "body": "Feche contramedidas, abates, colecionáveis, melhorias e Fonte.",
+      "achievements": [
+        "THREEFOLD_ACHIEVEMENT",
+        "TRINARY_ACHIEVEMENT",
+        "PERSONAL_WEALTH_ACHIEVEMENT",
+        "HISSTERICAL_ACHIEVEMENT",
+        "EMPOWERED_ACHIEVEMENT",
+        "UNRIVALED_ACHIEVEMENT",
+        "UNLIMITED_ACHIEVEMENT",
+        "BUREAU_ACQUAINTANCE_ACHIEVEMENT",
+        "BUREAU_BUDDY_ACHIEVEMENT",
+        "BUREAU_HERO_ACHIEVEMENT",
+        "THE_JOURNEY_OF_1000_MILES_ACHIEVEMENT",
+        "BEGINS_WITH_ACHIEVEMENT",
+        "ONE_STEP_ACHIEVEMENT",
+        "PUPPET_MASTER_ACHIEVEMENT",
+        "INTERCEPT_TRAJECTORY_ACHIEVEMENT",
+        "SHIELD_BASH_ACHIEVEMENT",
+        "RETURN_TO_SENDER_ACHIEVEMENT",
+        "TRIAL_LEWOUS_ACHIEVEMENT",
+        "FIRST_CLASS_DIRECTOR_ACHIEVEMENT",
+        "PROBLEM_SOLVER_ACHIEVEMENT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC: The Foundation",
+      "body": "Faça a história e as três secundárias da Fundação, cuidando de rádios, maneki-nekos e colecionáveis.",
+      "achievements": [
+        "URBAN_SPELUNKER_ACHIEVEMENT",
+        "FEELING_LUCKY_ACHIEVEMENT",
+        "TICKET_TO_RIDE_ACHIEVEMENT",
+        "PHANTOM_POOP_ACHIEVEMENT",
+        "CREATE_DESTROY_ACHIEVEMENT",
+        "X_RAYS_ACHIEVEMENT",
+        "BATTERING_RAM_ACHIEVEMENT",
+        "DIGGING_FOR_CLUES_ACHIEVEMENT",
+        "RECRUITMENT_OFFICER_ACHIEVEMENT",
+        "MASTER_OF_TARTARUS_ACHIEVEMENT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC: AWE",
+      "body": "Faça o Setor de Investigações e monte a forma Explosão cedo para os abates dela.",
+      "achievements": [
+        "TAKING_THE_HISS_ACHIEVEMENT",
+        "URBAN_SPELUNKER_AGAIN_ACHIEVEMENT",
+        "VIVA_PINATA_ACHIEVEMENT",
+        "HARTFELT_ACHIEVEMENT",
+        "RETRO_GAMER_ACHIEVEMENT",
+        "EXPLOSIONS_WITH_FRIENDS_ACHIEVEMENT",
+        "AIR_SUPERIORITY_ACHIEVEMENT",
+        "MULTI_LAUNCH_ACHIEVEMENT",
+        "DLC2_LORE_ACHIEVEMENT",
+        "SPECIAL_DELIVERY_ACHIEVEMENT",
+        "CUSTOM_BUILT_ACHIEVEMENT"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "HILT_OF_CALIBURN_ACHIEVEMENT": {
+      "how": "Pegue a Arma de Serviço na sala do Diretor, bem no começo.",
+      "missable": false,
+      "online": false
+    },
+    "FRAMED_ACHIEVEMENT": {
+      "how": "Secundária Self-Reflection: entre no Espelho e vença essej perto das janelas do laboratório de Sincronicidade. Usar os pilares como cobertura e alternar Perfurar com Arremessar ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "THE_MOLD_ONE_ACHIEVEMENT": {
+      "how": "Secundária Old Growth, do Dr. Underhill. Chegue pelo Limiar Ativo e use Levitar, Evasão e Arremessar contra o Mofo-1.",
+      "missable": false,
+      "online": false
+    },
+    "SILENCE_IS_GOLDEN_ACHIEVEMENT": {
+      "how": "Depois da missão 7, pegue a secundária com Emily Pope e vença Tommasi na área Sterling: enfraqueça com a arma e acerte com Arremessar.",
+      "missable": false,
+      "online": false
+    },
+    "TIME_TO_DIE_ACHIEVEMENT": {
+      "how": "Secundária The Enemy Within (após A Matter of Time). Levite e acerte a boca aberta da Âncora com Arremessar, desviando dos relógios.",
+      "missable": false,
+      "online": false
+    },
+    "HERES_MUD_IN_YOUR_EYE_ACHIEVEMENT": {
+      "how": "Secundária Fridge Duty. Fique levitando e devolva as esferas dele com Arremessar.",
+      "missable": false,
+      "online": false
+    },
+    "ITS_A_SHIFTING_PLACE_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 1.",
+      "missable": false,
+      "online": false
+    },
+    "HOTLINE_RING_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 2.",
+      "missable": false,
+      "online": false
+    },
+    "LOCK_DOWN_WITH_YOUR_SOCKS_ON_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 3.",
+      "missable": false,
+      "online": false
+    },
+    "MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 4.",
+      "missable": false,
+      "online": false
+    },
+    "ROCK_OUT_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 5.",
+      "missable": false,
+      "online": false
+    },
+    "BROTHERS_KEEPER_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 6.",
+      "missable": false,
+      "online": false
+    },
+    "ORDINARY_WORLD_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 7.",
+      "missable": false,
+      "online": false
+    },
+    "THE_FISHER_KING_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 8.",
+      "missable": false,
+      "online": false
+    },
+    "LARGE_HEDRON_COLLIDER_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 9.",
+      "missable": false,
+      "online": false
+    },
+    "WAKE_ACHIEVEMENT": {
+      "how": "Vem pela história ao concluir a missão 10.",
+      "missable": false,
+      "online": false
+    },
+    "PARANATURAL_POWERHOUSE_ACHIEVEMENT": {
+      "how": "Na missão 2 (Unknown Caller), vincule o disquete na área de Pneumática.",
+      "missable": false,
+      "online": false
+    },
+    "INSULAR_TELEKINESIS_ACHIEVEMENT": {
+      "how": "Secundária A Good Defense (pede o coletável Home Safe Tests): vença o desafio com tempo na garagem.",
+      "missable": false,
+      "online": false
+    },
+    "SHIFTING_POSITIONS_ACHIEVEMENT": {
+      "how": "Secundária A Merry Chase: purifique o cavalo de carrossel na sala de descanso.",
+      "missable": false,
+      "online": false
+    },
+    "PSYCHIC_OCCUPATION_ACHIEVEMENT": {
+      "how": "Secundária A Captive Audience (pede Astralnauts Information): purifique a caixa de luz no Laboratório de Hipnose.",
+      "missable": false,
+      "online": false
+    },
+    "RISING_THOUGHT_ACHIEVEMENT": {
+      "how": "Na missão 6, purifique a TV Benicoff no 4º andar do Panóptico.",
+      "missable": false,
+      "online": false
+    },
+    "URBAN_SPELUNKER_ACHIEVEMENT": {
+      "how": "Ache os 10 locais escondidos da Fundação. Fica mais fácil depois da missão do Prego.",
+      "missable": false,
+      "online": false
+    },
+    "FEELING_LUCKY_ACHIEVEMENT": {
+      "how": "Colete os 8 maneki-nekos e vá à sala secreta dos gatos, no Departamento Desmoronado.",
+      "missable": false,
+      "online": false
+    },
+    "TICKET_TO_RIDE_ACHIEVEMENT": {
+      "how": "Secundária da Plataforma Veloz: leve a câmera ao Acesso de Trânsito e atravesse com Escudo, a forma Perfurar e saltos com evasão.",
+      "missable": false,
+      "online": false
+    },
+    "PHANTOM_POOP_ACHIEVEMENT": {
+      "how": "No Departamento Desmoronado, ache o banheiro masculino no corredor antes do Firebreak.",
+      "missable": false,
+      "online": false
+    },
+    "TAKING_THE_HISS_ACHIEVEMENT": {
+      "how": "Conclua a primeira missão do AWE, A Dark Place. Só espantar Hartman não conta.",
+      "missable": false,
+      "online": false
+    },
+    "URBAN_SPELUNKER_AGAIN_ACHIEVEMENT": {
+      "how": "Ache 80% dos locais escondidos no Setor de Investigações.",
+      "missable": false,
+      "online": false
+    },
+    "VIVA_PINATA_ACHIEVEMENT": {
+      "how": "No Setor de Investigações, levante as máquinas com telecinese; as alteradas brilham em vermelho e fogem. Há três no centro de operações e três nos escritórios abandonados. Destrua 80% delas.",
+      "missable": false,
+      "online": false
+    },
+    "HARTFELT_ACHIEVEMENT": {
+      "how": "Derrote Hartman na missão final do AWE, It's Happening Again.",
+      "missable": false,
+      "online": false
+    },
+    "RETRO_GAMER_ACHIEVEMENT": {
+      "how": "Jogue uma partida do Modo Arcade na máquina em Investigações Ativas.",
+      "missable": false,
+      "online": false
+    },
+    "WERE_GOING_SHOPPING_ACHIEVEMENT": {
+      "how": "Construa uma forma de arma ou um mod num Ponto de Controle, gastando Fonte e materiais.",
+      "missable": false,
+      "online": false
+    },
+    "THREEFOLD_ACHIEVEMENT": {
+      "how": "Leve uma forma de arma ao nível 3. Há relatos de bug com a Perfurar; prefira outra, como a Agarrar.",
+      "missable": false,
+      "online": false
+    },
+    "TRINARY_ACHIEVEMENT": {
+      "how": "Libere os 3 espaços de mod pessoal, conforme acumula melhorias.",
+      "missable": false,
+      "online": false
+    },
+    "HELPING_HAND_ACHIEVEMENT": {
+      "how": "Complete 5 secundárias.",
+      "missable": false,
+      "online": false
+    },
+    "STAFF_SUPPORT_ACHIEVEMENT": {
+      "how": "Complete 10 secundárias.",
+      "missable": false,
+      "online": false
+    },
+    "PILLAR_OF_THE_COMMUNITY_ACHIEVEMENT": {
+      "how": "Complete 15 secundárias. Dá para voltar e fazer depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "PERSONAL_WEALTH_ACHIEVEMENT": {
+      "how": "Some 100.000 de Fonte no total; desmontar mods também rende.",
+      "missable": false,
+      "online": false
+    },
+    "HISSTERICAL_ACHIEVEMENT": {
+      "how": "Mate 1.000 inimigos do Ruído.",
+      "missable": false,
+      "online": false
+    },
+    "EMPOWERED_ACHIEVEMENT": {
+      "how": "Desbloqueie 1 melhoria de habilidade.",
+      "missable": false,
+      "online": false
+    },
+    "UNRIVALED_ACHIEVEMENT": {
+      "how": "Gaste 50 pontos de habilidade. Eles vêm de missões e locais escondidos.",
+      "missable": false,
+      "online": false
+    },
+    "UNLIMITED_ACHIEVEMENT": {
+      "how": "Gaste 100 pontos de habilidade, visitando os locais escondidos para juntar pontos.",
+      "missable": false,
+      "online": false
+    },
+    "BUREAU_ACQUAINTANCE_ACHIEVEMENT": {
+      "how": "Purifique 5 Pontos de Controle.",
+      "missable": false,
+      "online": false
+    },
+    "BUREAU_BUDDY_ACHIEVEMENT": {
+      "how": "Purifique 10 Pontos de Controle.",
+      "missable": false,
+      "online": false
+    },
+    "BUREAU_HERO_ACHIEVEMENT": {
+      "how": "Purifique 25 dos Pontos de Controle.",
+      "missable": false,
+      "online": false
+    },
+    "THE_JOURNEY_OF_1000_MILES_ACHIEVEMENT": {
+      "how": "Colete 40 colecionáveis.",
+      "missable": false,
+      "online": false
+    },
+    "BEGINS_WITH_ACHIEVEMENT": {
+      "how": "Colete 80 colecionáveis.",
+      "missable": false,
+      "online": false
+    },
+    "ONE_STEP_ACHIEVEMENT": {
+      "how": "Colete 120 colecionáveis (há mais de 250 no jogo).",
+      "missable": false,
+      "online": false
+    },
+    "PUPPET_MASTER_ACHIEVEMENT": {
+      "how": "Use Tomada para compelir 10 inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "INTERCEPT_TRAJECTORY_ACHIEVEMENT": {
+      "how": "Mate 50 inimigos com Arremessar.",
+      "missable": false,
+      "online": false
+    },
+    "SHIELD_BASH_ACHIEVEMENT": {
+      "how": "Segure o Escudo e solte perto de um inimigo enfraquecido para matar com a ruptura; faça 10 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "RETURN_TO_SENDER_ACHIEVEMENT": {
+      "how": "Com Arremessar, devolva uma granada ou foguete. O guia cita a melhoria de explosivos do Arremessar.",
+      "missable": false,
+      "online": false
+    },
+    "TRIAL_LEWOUS_ACHIEVEMENT": {
+      "how": "Complete 5 Contramedidas do Conselho. Descarte as que pedem inimigos raros.",
+      "missable": false,
+      "online": false
+    },
+    "FIRST_CLASS_DIRECTOR_ACHIEVEMENT": {
+      "how": "Complete 25 Contramedidas. Comece cedo, porque as concluídas contam.",
+      "missable": false,
+      "online": false
+    },
+    "FIRST_RESPONDER_ACHIEVEMENT": {
+      "how": "Complete um Alerta do Departamento: tem 20 minutos e morrer falha.",
+      "missable": false,
+      "online": false
+    },
+    "PROBLEM_SOLVER_ACHIEVEMENT": {
+      "how": "Complete 5 Alertas quando surgirem. Há relatos de bug em que param de aparecer.",
+      "missable": false,
+      "online": false
+    },
+    "CREATE_DESTROY_ACHIEVEMENT": {
+      "how": "Na Fundação, use Forma e Fratura 100 vezes somadas. Repetir os espinhos na área do tutorial funciona.",
+      "missable": false,
+      "online": false
+    },
+    "X_RAYS_ACHIEVEMENT": {
+      "how": "Mate 50 Aprimorados pelo Ruído, que só aparecem na Fundação.",
+      "missable": false,
+      "online": false
+    },
+    "BATTERING_RAM_ACHIEVEMENT": {
+      "how": "Compre a Carga de Escudo na árvore do Escudo e mate 100 inimigos com ela.",
+      "missable": false,
+      "online": false
+    },
+    "DIGGING_FOR_CLUES_ACHIEVEMENT": {
+      "how": "Colete todos os colecionáveis da Fundação (um guia fala em 57). Melhor depois da missão do Prego.",
+      "missable": false,
+      "online": false
+    },
+    "RECRUITMENT_OFFICER_ACHIEVEMENT": {
+      "how": "Chame um guarda pelos rádios da Fundação e deixe o mesmo matar 5 inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "MASTER_OF_TARTARUS_ACHIEVEMENT": {
+      "how": "Conclua as missões da Fundação, incluindo as três secundárias.",
+      "missable": false,
+      "online": false
+    },
+    "EXPLOSIONS_WITH_FRIENDS_ACHIEVEMENT": {
+      "how": "Mate 50 inimigos com a forma Explosão (Surge).",
+      "missable": false,
+      "online": false
+    },
+    "AIR_SUPERIORITY_ACHIEVEMENT": {
+      "how": "Mate 25 guardas no ar. Se faltar, o arcade em Investigações Ativas ou o centro de operações ajudam.",
+      "missable": false,
+      "online": false
+    },
+    "MULTI_LAUNCH_ACHIEVEMENT": {
+      "how": "Com o Arremesso Múltiplo (8 pontos e as habilidades anteriores), atinja 3 alvos de uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "DLC2_LORE_ACHIEVEMENT": {
+      "how": "Ache 80% dos colecionáveis do Setor de Investigações.",
+      "missable": false,
+      "online": false
+    },
+    "SPECIAL_DELIVERY_ACHIEVEMENT": {
+      "how": "Grude uma granada da Explosão num objeto e arremesse-o em um inimigo.",
+      "missable": false,
+      "online": false
+    },
+    "CUSTOM_BUILT_ACHIEVEMENT": {
+      "how": "Construa a forma Explosão num Ponto de Controle e melhore até o nível 3.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/control-trophy-guide-roadmap",
+      "title": "PowerPyx: Control Trophy Roadmap"
+    },
+    {
+      "url": "https://platget.com/guides/control-foundation-trophy-guide/",
+      "title": "PlatGet: Control Foundation Trophy Guide"
+    },
+    {
+      "url": "https://platget.com/guides/control-awe-trophy-guide/",
+      "title": "PlatGet: Control AWE Trophy Guide"
+    },
+    {
+      "url": "https://www.gamepressure.com/control/trophies/zee1ec",
+      "title": "Gamepressure: Control The Foundation Trophies"
+    },
+    {
+      "url": "https://www.gamepressure.com/control/awe-trophies/z1d8a4",
+      "title": "Gamepressure: Control AWE Trophies"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Control-Xbox-One/dlc",
+      "title": "TrueAchievements: Control DLC"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Control-Xbox-One/walkthrough/1",
+      "title": "TrueAchievements: guia de Control"
+    }
+  ]
+}

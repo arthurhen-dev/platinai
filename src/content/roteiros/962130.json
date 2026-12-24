@@ -1,7 +1,7 @@
 {
   "appId": 962130,
   "name": "Grounded",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São dois finais: um normal e outro depois de ligar o REMIX.R, o Novo Jogo+ de Grounded. O guia do PSNProfiles estima umas 60 horas. O que mais pega é o Boletim com 100%, que cobra cartas, marcos, molares, cores, itens de dados, chefes e a defesa de todos os MIX.Rs no mesmo mundo.",
   "playthroughs": 2,
   "estHours": 60,
@@ -241,7 +241,7 @@
     },
     "NEW_ACHIEVEMENT_1_31": {
       "how": "Prepare o Coquetel de Gigantar e segure a defesa até ele ficar pronto. É a reta final da história, então chegue com a melhor armadura e bastante cura.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_2_3": {
@@ -319,7 +319,8 @@
         "Defenda todos os MIX.Rs e Super MIX.Rs",
         "Derrote Schmector, Aranha-mãe, Louva-a-deus, Rainha Vespa e Aranha-mãe Infectada"
       ],
-      "missable": null,
+      "missable": true,
+      "when": "O Boletim é fechado quando o jogo acaba: sem 100% e sem um save de antes do final, perde.",
       "online": false
     },
     "NEW_ACHIEVEMENT_2_11": {
@@ -349,6 +350,10 @@
     {
       "url": "https://axebps-redlib.hf.space/r/GroundedGame/comments/1eipc7z/grounded_super_win_guide_for_14_and_gotta_peep",
       "title": "Reddit r/GroundedGame: Super Win Guide for 1.4"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/21037-grounded-trophy-guide",
+      "title": "PSNProfiles: Grounded Trophy Guide (1.4)"
     }
   ]
 }

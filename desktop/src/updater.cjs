@@ -7,7 +7,6 @@ const { pipeline } = require("node:stream/promises");
 
 /** Só vale o que foi assinado com a chave particular correspondente, que nunca vai no programa. */
 const PUBLIC_KEY = "MCowBQYDK2VwAyEAuyz/ZZZ5gyJbvwkZdUTN4STFYNotoiK9wauX4M9C5xM=";
-const MANIFEST = "platify-atualizacao.json";
 /** De quanto em quanto tempo pergunta ao GitHub. */
 const EVERY = 30 * 60_000;
 /** O instalador publicado leva o próprio aviso assinado no fim do arquivo: aviso, marca e tamanho do aviso. */
@@ -52,11 +51,11 @@ function readSeal(tail, publicKey) {
   return length <= mark ? readManifest(tail.subarray(mark - length, mark).toString("utf8"), publicKey) : null;
 }
 
-/** Vigia uma pasta deste PC e a página de versões do GitHub. A versão nova é copiada para uma pasta do programa e só essa cópia, já conferida, é executada. */
+/** Vigia a página de versões do GitHub: todo mundo, o dono do app incluído, só recebe o que foi publicado lá. A versão nova é copiada para uma pasta do programa e só essa cópia, já conferida, é executada. */
 class Updater {
   /** `releases`: página de versões do GitHub, de onde vem a atualização de quem baixou por lá. `api`: a mesma lista, para programas. */
-  constructor({ folder, releases, api, store, current, publicKey, onReady }) {
-    Object.assign(this, { folder, releases, api, store, current, publicKey, onReady });
+  constructor({ releases, api, store, current, publicKey, onReady }) {
+    Object.assign(this, { releases, api, store, current, publicKey, onReady });
     this.asked = 0;
     /** Instaladores do GitHub cujo aviso já foi lido: só os novos são consultados de novo. */
     this.seen = new Map();
@@ -64,8 +63,6 @@ class Updater {
     this.checking = null;
     /** A última conferência chegou a falar com o GitHub */
     this.reached = false;
-    /** Arquivo que já foi recusado: só é lido de novo se mudar. */
-    this.rejected = null;
   }
 
   start(every = 60_000) {
@@ -87,29 +84,12 @@ class Updater {
 
   async look(now) {
     this.reached = false;
-    const wanted = this.ready?.version ?? this.current;
-    if (await this.fromFolder(wanted)) return;
     if (this.releases && (now || Date.now() - this.asked > EVERY)) {
       this.asked = Date.now();
       if (await this.fromReleases(this.ready?.version ?? this.current)) return;
     }
     // Depois de atualizar, o instalador guardado não serve mais. Se ainda estiver em uso, fica para a próxima.
     if (!this.ready) await fs.promises.rm(this.store, { recursive: true, force: true }).catch(() => {});
-  }
-
-  async fromFolder(wanted) {
-    const text = await fs.promises.readFile(path.join(this.folder, MANIFEST), "utf8").catch(() => null);
-    const found = text && readManifest(text, this.publicKey);
-    if (!found || !newer(found.version, wanted)) return false;
-    const from = path.join(this.folder, found.file);
-    const stat = await fs.promises.stat(from).catch(() => null);
-    if (!stat?.isFile()) return false;
-    const mark = `${found.sha256} ${stat.size} ${stat.mtimeMs}`;
-    if (mark === this.rejected) return false;
-    if (await this.keep(found, fs.createReadStream(from))) return true;
-    // Ainda sendo copiado para a pasta, ou não é o arquivo assinado.
-    this.rejected = mark;
-    return false;
   }
 
   /**
@@ -186,7 +166,12 @@ class Updater {
   /** Abre o instalador sem janelas. Ele espera o programa fechar, troca os arquivos e abre a versão nova. Devolve a mensagem de erro, ou null. */
   async launch() {
     const file = await this.verified();
-    if (!file) return "O arquivo da atualização mudou. Peça a versão nova outra vez.";
+    if (!file) {
+      // O aviso não fecha, então a pessoa não pode ficar presa a um arquivo estragado: baixa outra vez.
+      this.ready = null;
+      void this.check(true);
+      return "O arquivo da atualização estragou. Estou baixando de novo, tente daqui a pouco.";
+    }
     const child = spawn(file, ["/S"], { detached: true, stdio: "ignore", cwd: path.dirname(file) });
     const failed = await new Promise((done) => {
       child.once("spawn", () => done(null));
@@ -201,4 +186,4 @@ class Updater {
   }
 }
 
-module.exports = { MANIFEST, Updater, newer, readManifest, readSeal, seal };
+module.exports = { Updater, newer, readManifest, readSeal, seal };

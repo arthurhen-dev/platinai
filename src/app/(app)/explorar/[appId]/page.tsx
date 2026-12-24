@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
 import { AchievementList } from "@/components/achievement-list";
+import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTags } from "@/components/game-tags";
@@ -78,13 +79,18 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
     <>
       <Backdrop game={game} />
       <div>
-        <div className="pb-8">
-          <h1 className="brutal mt-[25dvh] text-[2.125rem] sm:text-6xl lg:mt-[33dvh]">{game.name}</h1>
+        <div className="flex flex-col gap-6 pb-8 pt-[34dvh] sm:flex-row sm:items-end lg:pt-[42dvh]">
+          <span className="hidden w-40 shrink-0 p-1 sm:block">
+            <GameCover game={game} large />
+          </span>
+          <div className="min-w-0 flex-1">
+          <h1 className="brutal text-[2.125rem] sm:text-6xl">{game.name}</h1>
           <p className="nums mt-2 text-ink-2">
             {achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}
           </p>
           <GameTags tags={game.tags.slice(0, 4)} link={false} className="mt-4" />
           <div className="mt-5">{store}</div>
+          </div>
         </div>
       </div>
       {achievements.length === 0 ? (

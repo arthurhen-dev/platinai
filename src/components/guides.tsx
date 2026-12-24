@@ -6,7 +6,7 @@ import { searchLinks } from "@/lib/links";
 import type { Achievement, Guide, PlatinumGuide } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AchievementIcon } from "./art";
-import { Tag } from "./tags";
+import { Deadline, Tag } from "./tags";
 import { FocusToggle } from "./toggles";
 
 /** Só na demonstração: avisa que o guia é fictício. As fontes dos guias reais ficam nos arquivos, fora da tela (pedido do usuário). */
@@ -158,7 +158,10 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                           {a.unlocked ? (
                             <span className="nums block text-sm text-done-2">Feita{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
                           ) : (
-                            <span className="block text-sm text-ink-2">{a.how ?? describe(a)}</span>
+                            <>
+                              <span className="block text-sm text-ink-2">{a.how ?? describe(a)}</span>
+                              {a.missable && a.missableWhen && <Deadline>{a.missableWhen}</Deadline>}
+                            </>
                           )}
                         </span>
                         {guide.status === "auto" && a.percent !== null && <span className="nums shrink-0 self-center pr-1 text-xs text-ink-3">{rarity(a.percent)}</span>}

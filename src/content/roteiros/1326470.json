@@ -1,7 +1,7 @@
 {
   "appId": 1326470,
   "name": "Sons Of The Forest",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "Dá para fechar em um único mundo, desde que você guarde um save antes do último bunker para ver os dois finais. O que mais pega são as 50 páginas de anotações, os 1.000 buracos e provar todas as comidas. Uma conquista precisa de outra pessoa: receber permissão de administrador no multijogador.",
   "playthroughs": 1,
   "estHours": null,
@@ -88,82 +88,82 @@
   "achievements": {
     "ACH_SURVIVE_DAY_1": {
       "how": "Sobreviva ao primeiro dia na ilha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVE_DAY_10": {
       "how": "Chegue vivo ao dia 10. Dormir na barraca faz o tempo passar, mas fique de olho na fome.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVE_DAY_25": {
       "how": "Chegue vivo ao dia 25. Vem junto com o resto do 100%.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVE_DAY_50": {
       "how": "Chegue vivo ao dia 50. Se só faltar tempo, estoque comida e bebida e vá dormindo na barraca.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STRUCTURE_50_LOGS": {
       "how": "Coloque 50 troncos em construções. A conta é cumulativa.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STRUCTURE_100_LOGS": {
       "how": "Coloque 100 troncos no total, em qualquer construção.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STRUCTURE_500_LOGS": {
       "how": "Coloque 500 troncos no total. Não precisa ser um projeto só.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STRUCTURE_1000_LOGS": {
       "how": "Coloque 1.000 troncos no total. Até pilhas de troncos contam como estrutura, então não precisa de uma base bonita.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_DIG_HOLES_100": {
       "how": "Cave 100 buracos com a pá. O lugar não importa.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_DIG_HOLES_1000": {
       "how": "Cave 1.000 buracos com a pá, em qualquer lugar. Divida em sessões, porque é pura repetição.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_EAT_RAW_FISH": {
       "how": "Coma 20 peixes sem cozinhar. Mande o Kelvin pescar e vá comendo o que ele trouxer.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_EAT_ALL_EDIBLES": {
       "how": "Coma um de cada tipo de alimento do jogo; o contador da Steam vai até 37. Entram frutas, cogumelos, peixe, carnes, ovo de tartaruga, membros humanos, remédios, barras, enlatados, refeições prontas, macarrão e energético. Anote o que já comeu.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CRAFT_ALL_WEAPONS": {
       "how": "Fabrique as armas artesanais: tocha, arco, molotov, porrete e lança. O guia inclui também a ferramenta de reparo, então faça as seis coisas por garantia.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KILL_SLUGGIE": {
       "how": "Ache um Sluggy nas cavernas, normalmente encaixado entre as rochas, e exploda com uma bomba. Costuma haver bombas por perto.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KILLED_BY_SHARK": {
       "how": "Deixe um tubarão matar você no mar. Salve antes para não perder nada importante.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KICKED_BY_HEAVY": {
       "how": "Deixe um canibal pesado acertar chutes em você cinco vezes no total. Leve cura para aguentar entre um e outro.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_COLLECT_WATCHES": {
@@ -174,12 +174,12 @@
         "Salve, saia para o menu e carregue o save para as malas voltarem.",
         "Repita até 50."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_COLLECT_MONEY": {
       "how": "Junte 1.000 dólares. O bunker aberto pelo Guest Keycard tem dinheiro em maletas e sobre as mesas.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_THIS_CANT_BE_HEALTHY": {
@@ -190,73 +190,78 @@
         "Salve do lado de fora e recarregue para elas voltarem.",
         "Repita até 50."
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_PRINT_ALL_ITEMS": {
       "how": "Em uma impressora 3D, imprima um de cada: trenó, malha tecnológica, gancho, máscara vermelha, cantil e flecha. Tudo junto gasta cerca de 1.725 ml de resina.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_WEAR_TECH_ARMOR": {
       "how": "Fabrique 10 peças de armadura tecnológica e vista todas ao mesmo tempo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_OWN_ALL_CLOTHING": {
       "how": "Junte todas as roupas; o contador da Steam vai até 11. O guia lista roupas que servem no Kelvin, do moletom ao pijama, e quatro da Virginia: camuflado, agasalho esportivo, vestido e traje de couro.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_PLATED_WEAPONS": {
       "how": "Banhe com Solafite todas as armas que aceitam o revestimento; a Steam conta 14. Use a máquina de melhorar armas, não a que reveste armadura.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_DISCOVERED_BLUEPRINTS": {
       "how": "Encontre os 16 projetos espalhados pela ilha. Eles são separados das construções que já vêm no livro, então siga uma lista e marque cada um.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_FOUND_FOOTAGE": {
       "how": "Ache as quatro câmeras de ação e assista à gravação de cada uma.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_NOTE_PAGES": {
       "how": "Recolha as 50 páginas de anotações. É a conquista mais rara do jogo: use uma lista com mapa e risque página por página.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_VIRGINIA_GPS": {
       "how": "Entregue um localizador GPS à Virginia.",
-      "missable": null,
-      "online": null
+      "missable": true,
+      "online": null,
+      "when": "Perde se a Virginia morrer antes: ela some do save de vez."
     },
     "ACH_VIRGINIA_MAX_SENTIMENT": {
       "how": "Leve a confiança da Virginia ao máximo. Ela sobe aos poucos conforme vocês convivem e interagem.",
-      "missable": null,
-      "online": null
+      "missable": true,
+      "online": null,
+      "when": "Perde se a Virginia morrer antes: ela some do save de vez."
     },
     "ACH_TRUSTED": {
       "how": "Em uma partida multijogador, o dono do servidor precisa dar a você a permissão de administrador. Só entrar no servidor não basta; combine com um amigo.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "ACH_FINISH_STORY_WITH_ALL_NPCS": {
       "how": "Termine a história com Kelvin e Virginia vivos. A Virginia precisa estar com a confiança no máximo antes da cena final.",
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Perde se Kelvin ou Virginia morrer de vez no save antes do fim da história."
     },
     "ACH_LEAVE_THE_ISLAND": {
       "how": "No fim da história, escolha ir embora no helicóptero. Se já fez o outro final, recarregue o save de antes do último bunker.",
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "É um dos finais: se você escolher ficar na ilha, o helicóptero vai embora e não volta naquele save."
     },
     "ACH_STAY_BEHIND": {
       "how": "No fim da história, escolha o artefato e fique na ilha. É o oposto de fugir de helicóptero, então salve antes do último bunker para ver os dois finais.",
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "É um dos finais: ao embarcar no helicóptero o jogo acaba. Só com um save de antes da escolha."
     }
   },
   "sources": [
@@ -271,6 +276,18 @@
     {
       "url": "https://sonsoftheforest.wiki.gg/wiki/Achievements",
       "title": "Sons of the Forest Wiki: Achievements"
+    },
+    {
+      "url": "https://sonsoftheforest.wiki.gg/wiki/Virginia",
+      "title": "Sons of the Forest Wiki: Virginia"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3014543902",
+      "title": "Steam Community: 100% Achievement Guide"
+    },
+    {
+      "url": "https://ggrecon.com/guides/sons-of-the-forest-endings-explained",
+      "title": "GGRecon: Sons of the Forest endings explained"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "appId": 1091500,
   "name": "Cyberpunk 2077",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "Dá para fazer tudo com um personagem só, em qualquer dificuldade, repetindo a missão final para ver os outros desfechos. Conte de 70 a 100 horas no jogo base e mais 15 a 20 no Phantom Liberty. O que mais pega são as escolhas nas histórias da Judy, Panam, River, Kerry e Rogue, que somem se você responder errado.",
   "playthroughs": 1,
   "estHours": 100,
@@ -157,32 +157,38 @@
     "UnderPressure": {
       "how": "Faça as 5 missões da Judy. Em \"Pisces\", na cobertura, recuse o plano e o dinheiro da Maiko e mate os chefes da gangue, senão a linha termina ali.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se aceitar o plano e o pagamento da Maiko na cobertura, em \"Pisces\"."
     },
     "QueenOfTheHighway": {
       "how": "Faça as 3 missões secundárias da Panam. Depois de pegar o SuperJet com o Mitch, vá junto com ela direto até o marcador, sem desviar. Essa linha também libera o final A Estrela.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se falhar na linha da Panam, por exemplo indo para outro lado quando ela chama você."
     },
     "FollowingTheRiver": {
       "how": "Faça as 3 missões do River Ward. Aceite ajudar a Joss na cozinha e salve o Randy na fazenda Edgewood.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se recusar ajudar a Joss na cozinha ou não salvar o Randy em \"The Hunt\"."
     },
     "BornToBeWild": {
       "how": "Faça as 7 missões do Kerry Eurodyne, que vêm depois das duas da Rogue. Na lanchonete, entre atrás dele. Se você for embora de carro, perde.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se falhar na linha do Kerry, como ir embora antes de entrar na lanchonete em \"Rebel! Rebel!\"."
     },
     "BushidoAndChill": {
       "how": "Faça as duas missões da Rogue. Depois de \"Chippin' In\", seja amigo do Johnny na conversa no túmulo dele, porque sem isso não rola o encontro no cinema.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se falhar nas missões da Rogue ou não ficar amigo do Johnny no fim de \"Chippin' In\"."
     },
     "NeverFadeAway": {
       "how": "Junte tudo que foi do Johnny Silverhand: roupas, arma e o que mais aparecer. Quase tudo vem de recompensa de missão. A calça só existe no serviço \"Psychofan\", em Heywood. Não desmonte nem venda a pistola dele.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se não pegar a calça do Johnny no serviço \"Psychofan\", em Heywood, que não dá para revisitar."
     },
     "Cyberjunkie": {
       "how": "Instale pelo menos um implante em cada parte do corpo, em um medicânico. Pode ser o mais barato de cada tipo.",
@@ -232,17 +238,20 @@
     "VForVendetta": {
       "how": "Pegue a vantagem Segundo fôlego, deixe um inimigo fraco te derrubar e, ao reviver, mate esse inimigo em até 5 segundos. Lute contra um só, para saber em quem atirar.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os pontos de atributo só podem ser redistribuídos uma vez por jogo: planeje antes de gastar."
     },
     "HandyMan": {
       "how": "Crie 3 itens lendários. Você precisa das vantagens de criação altas e dos materiais, então faça com o save dos 17 pontos.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os pontos de atributo só podem ser redistribuídos uma vez por jogo: planeje antes de gastar."
     },
     "Specialist": {
       "how": "Leve uma habilidade ao nível máximo, 20. Escolha a que você mais usa e repita a ação dela.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os pontos de atributo só podem ser redistribuídos uma vez por jogo: planeje antes de gastar."
     },
     "TrueSoldier": {
       "how": "Derrube 300 inimigos com armas de longo alcance. Sai sozinha jogando.",
@@ -311,7 +320,7 @@
     },
     "Gearhead": {
       "how": "Compre todos os veículos à venda. O PowerPyx lista 26, somando perto de 1,8 milhão de eurodólares, mas a conta pode ter mudado com atualizações. Carros ganhos de graça ou secretos não contam.",
-      "missable": true,
+      "missable": false,
       "online": false
     },
     "AllThePresidentsMen": {
@@ -332,27 +341,32 @@
     "KingOfTheWands": {
       "how": "Em \"Firestarter\", ajude a Songbird a fugir. No trem, salve, coloque ela no chão, diga que não vai deixar levarem e atire no Reed.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Sai de uma escolha em \"Firestarter\". Sem um save dessa decisão, o outro caminho se perde."
     },
     "KingOfTheSwords": {
       "how": "Recarregue o save do trem do Rei de paus. Desta vez ligue para o Reed, aceite o acordo e entregue a Songbird viva.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Sai de uma escolha em \"Firestarter\". Sem um save dessa decisão, o outro caminho se perde."
     },
     "TheTower": {
       "how": "Depois do Rei de espadas, espere a ligação do Reed e faça as três missões seguintes até \"Epitáfio\". Se ele não ligar, pule 24 horas algumas vezes.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um final ligado a entregar a Songbird: perde se fizer outra escolha em Phantom Liberty."
     },
     "KingOfTheCups": {
       "how": "Volte ao save de \"Firestarter\" e ajude o Reed a capturar a Songbird. Salve de novo ao chegar no núcleo, atenda o pedido dela e mate. A conquista vem depois de \"Leave in Silence\".",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Depende das escolhas sobre a Songbird. Sem um save da decisão, o outro caminho se perde."
     },
     "KingOfThePentacles": {
       "how": "Recarregue o save do núcleo e, desta vez, poupe a Songbird. Também sai depois de \"Leave in Silence\".",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Depende das escolhas sobre a Songbird. Sem um save da decisão, o outro caminho se perde."
     },
     "DirtyWork": {
       "how": "Complete os serviços do Mr. Hands em Dogtown. São 9 e nenhum se perde. A conquista vem quando ele liga agradecendo.",
@@ -387,22 +401,26 @@
     "TheDevil": {
       "how": "Na sacada, escolha confiar na Arasaka. Precisa ter salvado o Takemura em \"Search and Destroy\".",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um dos finais: precisa ter salvado o Takemura em \"Search and Destroy\". Depois não há como."
     },
     "TheStar": {
       "how": "Na sacada, escolha pedir ajuda à Panam e depois vá embora com os Aldecaldos. Precisa ter terminado a história dela.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um dos finais: perde se falhar nas missões da Panam."
     },
     "TheSun": {
       "how": "Na sacada, deixe o Johnny e a Rogue atacarem e fique com o corpo no fim. Precisa ter ficado amigo do Johnny em \"Chippin' In\".",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se falhar nas missões da Rogue ou não ficar amigo do Johnny no fim de \"Chippin' In\"."
     },
     "Temperance": {
       "how": "Entregue seu corpo ao Johnny no final. Não tem requisito extra, é só a escolha no diálogo.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "É um dos finais: perde se falhar nas linhas da Panam ou da Rogue."
     }
   },
   "sources": [
@@ -413,6 +431,10 @@
     {
       "url": "https://www.powerpyx.com/cyberpunk-2077-phantom-liberty-dlc-trophy-guide-roadmap/",
       "title": "PowerPyx: Phantom Liberty DLC Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.denofgeek.com/games/cyberpunk-2077-2-0-how-to-respec-your-character/",
+      "title": "Den of Geek: Cyberpunk 2077 2.0, How to Respec Your Character"
     }
   ]
 }

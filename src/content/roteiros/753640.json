@@ -1,0 +1,275 @@
+{
+  "appId": 753640,
+  "name": "Outer Wilds",
+  "updatedAt": "2026-12-24",
+  "summary": "São 31 conquistas, 14 delas da DLC Echoes of the Eye, quase todas desafios escondidos. O jogo base leva por volta de 20 a 25 horas, e como o loop reinicia tudo pode ser tentado de novo. A exceção é Sorte de Principiante, que pede um jogo novo.",
+  "playthroughs": 2,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeiros loops: conquistas fáceis",
+      "body": "Antes e depois de pegar os códigos de lançamento, faça as brincadeiras da vila e da nave enquanto começa a explorar.",
+      "achievements": [
+        "HEARTH_TO_MOON",
+        "MICAS_WRATH",
+        "GONE_IN_60_SECONDS",
+        "CARCINOGENS",
+        "WHATS_THIS_BUTTON",
+        "CUTTING_IT_CLOSE",
+        "PCHOOOOOOO"
+      ],
+      "warnings": [
+        "Se quiser viver o mistério sem spoiler, termine o jogo antes de ler o resto."
+      ]
+    },
+    {
+      "title": "Explorando o sistema solar",
+      "body": "Explore os planetas, preencha o diário da nave e vá fechando os desafios ligados a cada lugar.",
+      "achievements": [
+        "STUDIOUS",
+        "MUSEUM",
+        "RIGIDBODY",
+        "DEEP_IMPACT",
+        "DIEHARD",
+        "HARMONIC_CONVERGENCE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios difíceis e fins alternativos",
+      "body": "Com o sistema decorado, tente a Estação Solar, a fuga e o fim sem loop.",
+      "achievements": [
+        "ALPHA_PILOT",
+        "YOU_TRIED",
+        "TERRIBLE_FATE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC Echoes of the Eye: exploração",
+      "body": "Explore o Estranho e faça os desafios que dependem da represa e do reservatório.",
+      "achievements": [
+        "ACHIEVEMENT_2",
+        "ACHIEVEMENT_3",
+        "ACHIEVEMENT_1",
+        "ACHIEVEMENT_5",
+        "ACHIEVEMENT_6",
+        "ACHIEVEMENT_11",
+        "ACHIEVEMENT_7"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC Echoes of the Eye: mundo dos sonhos",
+      "body": "Com o artefato, faça os desafios do mundo dos sonhos e os arquivos proibidos.",
+      "achievements": [
+        "ACHIEVEMENT_10",
+        "ACHIEVEMENT_4",
+        "ACHIEVEMENT_14",
+        "ACHIEVEMENT_13",
+        "ACHIEVEMENT_12",
+        "ACHIEVEMENT_9",
+        "ACHIEVEMENT_8"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Um loop só, do zero",
+      "body": "Por último, comece uma expedição nova e vá direto ao final no primeiro loop.",
+      "achievements": [
+        "BEGINNERS_LUCK"
+      ],
+      "warnings": [
+        "Começar uma expedição nova mexe no seu save. Guarde uma cópia antes se quiser manter o progresso."
+      ]
+    }
+  ],
+  "achievements": {
+    "HEARTH_TO_MOON": {
+      "how": "Use o foguete de brinquedo do Recanto Lenhoso e pouse na Pedra de Lia. Um jeito citado é segurar o impulso vertical perto de 1:18 do loop. Pode levar várias tentativas.",
+      "missable": false,
+      "online": false
+    },
+    "WHATS_THIS_BUTTON": {
+      "how": "Na cabine da nave, aperte o botão de ejetar, do lado direito.",
+      "missable": false,
+      "online": false
+    },
+    "TERRIBLE_FATE": {
+      "how": "Tire o núcleo de dobra avançado do Projeto Gêmeo Cinzento, o que desliga o loop, e morra. O jogo acaba e você volta ao menu.",
+      "missable": false,
+      "online": false
+    },
+    "MUSEUM": {
+      "how": "Pegue um núcleo de dobra (do Laboratório de Alta Energia, na Gêmea Brasa, ou do Projeto Gêmeo Cinzento) e leve até o museu no Recanto Lenhoso. Sai ao entrar com ele na mão.",
+      "missable": false,
+      "online": false
+    },
+    "PCHOOOOOOO": {
+      "how": "Coloque a nave num canhão gravitacional, na Gêmea Brasa ou no Vale Incerto, e lance pelo painel de controle.",
+      "missable": false,
+      "online": false
+    },
+    "GONE_IN_60_SECONDS": {
+      "how": "Morra antes de 60 segundos depois de acordar. Andar para dentro da fogueira resolve.",
+      "missable": false,
+      "online": false
+    },
+    "CARCINOGENS": {
+      "how": "Queime e coma 10 marshmallows numa fogueira.",
+      "missable": false,
+      "online": false
+    },
+    "CUTTING_IT_CLOSE": {
+      "how": "Gaste todo o combustível do propulsor e tente usar o jato mesmo assim, o que passa a consumir o oxigênio.",
+      "missable": false,
+      "online": false
+    },
+    "DIEHARD": {
+      "how": "Tome mais de 1.000 de dano, se curando, e termine o loop vivo. Vale se ferir e se curar repetidas vezes numa fogueira, ou bater várias vezes na corrente de Profundezas do Gigante.",
+      "missable": false,
+      "online": false
+    },
+    "MICAS_WRATH": {
+      "how": "Pilote o foguete de brinquedo para o sol ou para o Luzeiro do Vale até destruir. Faça primeiro o pouso na lua, se ainda não fez nesse loop.",
+      "missable": false,
+      "online": false
+    },
+    "ALPHA_PILOT": {
+      "how": "Voe na mão até a Estação Solar, sem usar o teletransporte. Entre na mesma órbita em volta do sol, saia da nave e alcance a estação. Só dá no começo do loop, antes de ela cair no sol.",
+      "missable": false,
+      "online": false
+    },
+    "YOU_TRIED": {
+      "how": "Acelere para longe do sistema e esteja bem distante quando o sol explodir. O guia citado fala em pelo menos 10.000 km do sol. Deixar o jogo correndo com margem ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "RIGIDBODY": {
+      "how": "Ache a órbita do satélite do Recanto Lenhoso e coloque a nave no caminho para derrubar ele.",
+      "missable": false,
+      "online": false
+    },
+    "DEEP_IMPACT": {
+      "how": "Entre no oceano de Profundezas do Gigante muito rápido, a ponto de furar a corrente. Comece bem longe, a mais de 1.000 km, e acelere direto no planeta.",
+      "missable": false,
+      "online": false
+    },
+    "HARMONIC_CONVERGENCE": {
+      "how": "Capte todos os viajantes ao mesmo tempo no onduloscópio, olhando de muito longe quando eles se alinham, por volta dos 13 minutos. Também dá no Olho, pouco antes do final.",
+      "missable": false,
+      "online": false
+    },
+    "STUDIOUS": {
+      "how": "Preencha todas as entradas do diário da nave. As ligações entre elas não precisam estar completas.",
+      "missable": false,
+      "online": false
+    },
+    "BEGINNERS_LUCK": {
+      "how": "Comece uma expedição nova e chegue ao Olho do universo sem morrer nem deixar o loop acabar. Saiba o caminho e os códigos antes. Se falhar, saia e comece outra expedição.",
+      "missable": true,
+      "online": false,
+      "when": "Só no primeiro loop de um jogo novo. Morreu ou o loop acabou, precisa começar outra expedição."
+    },
+    "ACHIEVEMENT_1": {
+      "how": "DLC: depois que a represa do Estranho romper, dê a volta de jangada pelo caminho com menos curvas. Fique atrás e ilumine mais de uma haste de controle para ir mais rápido.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_2": {
+      "how": "DLC: ache o satélite de espaço profundo mirando a torre de transmissão do Recanto Lenhoso e bata nele a toda velocidade.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_3": {
+      "how": "DLC: quando a represa romper, lá pelos 13 minutos, espere de jangada perto do arco de pedra antes das Ilhas Cinder e surfe a onda por 15 segundos, pelo cânion da esquerda.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_4": {
+      "how": "DLC: na entrada do hangar, passe pelo buraco no casco no alto à esquerda, pegue o artefato inacabado na sala escondida e durma numa sala de ritual de fogo verde.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_5": {
+      "how": "DLC: suba pela porta lateral esquerda da represa grande, mergulhe no reservatório e passe nadando entre as barras da grade.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_6": {
+      "how": "DLC: fique parado embaixo de um elevador de corrente em movimento. O da Garganta Oculta, acima do cais das jangadas, funciona. O do hangar não.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_7": {
+      "how": "DLC: queime um rolo de slides num fogo verde da sala de ritual, que se abre tirando as lanternas do mural do planeta com anéis.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_8": {
+      "how": "DLC: visite os 3 Arquivos Proibidos num loop sem ser pego. A ordem sugerida é Cânion Sem Fim, Enseada Estrelada e Bosques Sombrios, este depois da represa romper. O modo com menos sustos ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_9": {
+      "how": "DLC: num mesmo loop, seja acordado do mundo dos sonhos de cinco jeitos, como água, queda alta, fogo, sentinela, perseguidor ou elevador de corrente.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_10": {
+      "how": "DLC: pegue o artefato na casa com matéria fantasma das terras baixas do rio e tente cochilar segurando ele numa fogueira comum, como as do Recanto Lenhoso.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_11": {
+      "how": "DLC: dispare o Batedorzinho no sol artificial do Estranho. Mire de um ponto alto e corrija o giro da estação.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_12": {
+      "how": "DLC: no Cânion Sem Fim, apague o fogo do aparelho de vigia, siga pelas passagens de cima do casarão até o telhado e pegue o segredo dourado no ponto mais alto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_13": {
+      "how": "DLC: no Cânion Sem Fim, apague o fogo do aparelho, ative a ponte, vá à sacada da esquerda e pule na água em vez de passar escondido pelos perseguidores.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_14": {
+      "how": "DLC: numa área de perseguidores, como os Bosques Sombrios, largue o artefato, saia do alcance dele e deixe um perseguidor agarrar você.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.trueachievements.com/a275245/beginners-luck-achievement",
+      "title": "TrueAchievements: Beginner's Luck"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Outer-Wilds/walkthrough/1",
+      "title": "TrueAchievements: Outer Wilds Walkthrough overview"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Outer-Wilds/walkthrough/13",
+      "title": "TrueAchievements: Outer Wilds Ash Twin"
+    },
+    {
+      "url": "https://gameranx.com/features/id/267160/article/outer-wilds-echoes-of-the-eye-how-to-unlock-every-achievement-trophy-100-completion-guide/",
+      "title": "Gameranx: Echoes of the Eye, todas as conquistas"
+    },
+    {
+      "url": "https://redlib.hyperreal.coffee/r/outerwilds/comments/1km1ygu/outer_wilds_achievement_execution_guide",
+      "title": "Reddit r/outerwilds: Achievement Execution Guide"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/outer-wilds-guia-da-platina",
+      "title": "Critical Hits: Outer Wilds, Guia da Platina"
+    },
+    {
+      "url": "https://outerwilds.fandom.com/wiki/Endings?oldid=5039",
+      "title": "Outer Wilds Wiki: Endings"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "appId": 1808500,
   "name": "ARC Raiders",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "O jogo é todo online e pede entre 60 e 120 horas ou mais, conforme sua habilidade e seu grupo. O que mais pega é chegar ao nível 75, dar o golpe final na Rainha e os truques envolvendo outros jogadores. Só uma conquista tem armadilha: não parta na Expedição antes do nível 75.",
   "playthroughs": null,
   "estHours": 90,
@@ -197,6 +197,7 @@
     "Meta06": {
       "how": "Chegue ao nível 75. O XP se acumula entre partidas: saqueie tudo, inclusive contentores vazios, e derrube Baluartes e Bombardiers. Partir na Expedição zera o seu nível, então só aceite depois da conquista.",
       "missable": true,
+      "when": "Partir na Expedição antes do 75 zera o nível: não se perde de vez, mas tem que subir tudo de novo.",
       "online": true
     },
     "Expl03": {

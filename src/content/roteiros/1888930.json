@@ -1,0 +1,292 @@
+{
+  "appId": 1888930,
+  "name": "The Last of Us Part I",
+  "updatedAt": "2026-12-24",
+  "summary": "Uma campanha e a história extra Left Behind, entre 15 e 25 horas, em qualquer dificuldade. Nada se perde, porque a seleção de capítulo deixa voltar a qualquer trecho. O que mais pega é a coleta: 97 artefatos, 54 conversas e as piadas da Ellie.",
+  "playthroughs": 1,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Campanha com os olhos abertos",
+      "body": "Jogue a história na dificuldade que quiser, até no Muito Leve. Vasculhe cada sala antes de seguir, porque quase tudo aqui é coleta. Tenha sempre uma faca improvisada no bolso para as portas trancadas. O que passar batido dá para buscar depois.",
+      "achievements": [
+        "71d5d57326f5b8f1",
+        "2143304396bed9b2",
+        "d6637d641c0a684f",
+        "60dbb44ccacb0121",
+        "33d7ce435071bec5",
+        "50acf882e84c2895",
+        "5843b084be7082dc",
+        "429d91ec6e991fa7",
+        "09a57ae84324b621",
+        "0cb661f85a2415f9",
+        "284b17b75ee9e837"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Cinco momentos da história",
+      "body": "São ações rápidas em pontos exatos da campanha, uma em Bill's Town, uma em Pittsburgh, uma em The Suburbs e duas em Tommy's Dam. Faça um save manual um pouco antes de cada uma. Se errar, reinicie o ponto de controle.",
+      "achievements": [
+        "44d4de56b74c610b",
+        "c87c609f99e09e9e",
+        "fb3aefb32ef01d3f",
+        "628588a6ffd82ada",
+        "f6bbd883545b7634"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Armas e fabricação",
+      "body": "Vá fazendo junto com a campanha. Concentre as peças em uma arma só e fabrique cada item pelo menos uma vez assim que a receita abrir. As armas brancas são o que mais costuma sobrar para o fim.",
+      "achievements": [
+        "5d6eea83aff89166",
+        "2c22acdebba9a201",
+        "981b469d0676aa7b"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Left Behind",
+      "body": "Com a campanha fechada, jogue a história extra da Ellie. Quase tudo acontece no shopping e em sequência, então siga a ordem abaixo. Colete também os 14 artefatos e as 14 conversas daqui.",
+      "achievements": [
+        "2a0b62cab5f059d9",
+        "b1c7582cb4bdbe80",
+        "0461a39547e3a2a3",
+        "80b0d9d2f5a006fa",
+        "af668020bf9cc65b",
+        "d8be398c779c55da"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Limpeza final",
+      "body": "Estas três somam a campanha e Left Behind, por isso ficam por último. Abra a seleção de capítulo, veja o contador de cada trecho e volte só onde falta. Carregar um capítulo antigo esconde os seguintes, então guarde um save manual do fim da história para recuperar tudo.",
+      "achievements": [
+        "8b77f28f25db173c",
+        "8e2d13fc783f696f",
+        "48d13f3e8665916e",
+        "0cc86a431a4a8154"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "71d5d57326f5b8f1": {
+      "how": "Qualquer pingente serve. O primeiro bom para pegar fica na Zona de Quarentena, em \"Beyond the Wall\": depois do túnel com a Tess, leve a escada até o prédio e suba ao quarto dos dois colchões.",
+      "missable": false,
+      "online": false
+    },
+    "2143304396bed9b2": {
+      "how": "Pegue um manual qualquer. O primeiro do jogo está no balcão do bar do Bill, no trecho \"Safehouse\" de Bill's Town.",
+      "missable": false,
+      "online": false
+    },
+    "d6637d641c0a684f": {
+      "how": "Pegue um gibi qualquer. O primeiro está no ônibus abandonado de Pittsburgh, em \"Alone and Forsaken\", logo depois de sair da garagem dos caçadores.",
+      "missable": false,
+      "online": false
+    },
+    "60dbb44ccacb0121": {
+      "how": "São só 4 cofres. Depois de abrir, pegue o que tem dentro para o jogo registrar. O papel com a senha é um artefato à parte, então recolha também.",
+      "steps": [
+        "Outskirts (Downtown): 03-43-78",
+        "Bill's Town (The Woods): 05-17-21",
+        "Pittsburgh (Hotel Lobby): 22-10-56",
+        "The Suburbs: 08-21-36"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "33d7ce435071bec5": {
+      "how": "Ache as 5 caixas de ferramentas vermelhas, na ordem da história. A seleção de capítulo não conta essa categoria, então anote você mesmo as que já pegou.",
+      "steps": [
+        "Bill's Town: arsenal do Bill, no porão da igreja, primeira sala à esquerda",
+        "Pittsburgh: bancada da garagem dos caçadores, em \"Alone and Forsaken\"",
+        "The Suburbs: depósito dos esgotos, pouco depois da plataforma ligada",
+        "The University: Science Building, sala atrás da porta que pede faca",
+        "Bus Depot: tenda médica grande, depois de sair da rodoviária"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "50acf882e84c2895": {
+      "how": "Abra as 13 portas que pedem faca improvisada. Cada uma consome uma faca, então entre em todo capítulo com pelo menos uma guardada e não gaste em abate furtivo.",
+      "steps": [
+        "Outskirts 2, Bill's Town 2, Pittsburgh 4",
+        "Tommy's Dam 1, The University 1, Lakeside Resort 1",
+        "Bus Depot 1, Firefly Lab 1"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "5843b084be7082dc": {
+      "how": "São 11 bancadas. Basta interagir e abrir a tela de melhorias, sem precisar comprar nada.",
+      "steps": [
+        "Outskirts 1, Bill's Town 1, Pittsburgh 3",
+        "The Suburbs 1, Tommy's Dam 1",
+        "The University 2, Bus Depot 2"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "429d91ec6e991fa7": {
+      "how": "São 12 manuais, que ainda melhoram suas armas brancas e a cura. Pittsburgh concentra 4 deles.",
+      "steps": [
+        "Bill's Town 1, Pittsburgh 4, The Suburbs 2",
+        "Tommy's Dam 1, The University 2",
+        "Lakeside Resort 1, Bus Depot 1"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "09a57ae84324b621": {
+      "how": "São 30 pingentes, todos na campanha principal. Alguns ficam presos em árvores e objetos: derrube com tiro, tijolo ou garrafa e depois recolha do chão.",
+      "steps": [
+        "Quarantine Zone 3, Outskirts 4, Bill's Town 3",
+        "Pittsburgh 3, The Suburbs 4, Tommy's Dam 2",
+        "The University 5, Lakeside Resort 2",
+        "Bus Depot 3, Firefly Lab 1",
+        "Confira o contador de cada trecho na seleção de capítulo"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "0cb661f85a2415f9": {
+      "how": "São 13 gibis e o primeiro só aparece em Pittsburgh. O último fica em Jackson, no finalzinho, então olhe em volta antes de encerrar.",
+      "steps": [
+        "Pittsburgh 3, The Suburbs 2, Tommy's Dam 2",
+        "The University 1, Lakeside Resort 2",
+        "Bus Depot 2, Jackson 1"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "284b17b75ee9e837": {
+      "how": "Leve a campanha principal até o fim, epílogo incluso. Muito Leve vale igual, a dificuldade não muda conquista nenhuma.",
+      "missable": false,
+      "online": false
+    },
+    "44d4de56b74c610b": {
+      "how": "Em Bill's Town, trecho \"High School Escape\", pegue o bilhete do Frank na casa onde está o carro. Entregue ao Bill, espere ele jogar fora e recolha do chão antes de empurrar o veículo.",
+      "missable": false,
+      "online": false
+    },
+    "c87c609f99e09e9e": {
+      "how": "Em Pittsburgh, \"Escape the City\", chegue ao gerador do holofote sem ninguém notar e desligue. Mate um guarda, deixe o outro para o Henry e espere o caçador que ronda se afastar. Se virem você, reinicie o ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "fb3aefb32ef01d3f": {
+      "how": "Nos esgotos de The Suburbs, leve a Ellie no estrado de madeira até o gerador. Assim que ela ligar, nade até o Henry e o Sam e suba na plataforma antes de ela partir. Perdeu, é só voltar ao ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "628588a6ffd82ada": {
+      "how": "Na hidrelétrica de Tommy's Dam, depois que a Ellie levanta a comporta, ela pede um \"toca aqui\". Ignore o comando e siga andando.",
+      "missable": false,
+      "online": false
+    },
+    "f6bbd883545b7634": {
+      "how": "Ainda na hidrelétrica de Tommy's Dam, o Buckley está roendo uma bola pouco antes da entrada do prédio, no alto da represa. Chegue perto e interaja.",
+      "missable": false,
+      "online": false
+    },
+    "5d6eea83aff89166": {
+      "how": "Fabrique os seis: kit médico, molotov, faca improvisada, melhoria de arma branca, bomba de pregos e bomba de fumaça. Dá para fechar de Pittsburgh em diante, conforme as receitas vão abrindo.",
+      "missable": false,
+      "online": false
+    },
+    "2c22acdebba9a201": {
+      "how": "Melhore uma arma até o fim em vez de espalhar as peças. O revólver é o mais barato: 155 peças. Os níveis altos pedem as ferramentas de bancada.",
+      "missable": false,
+      "online": false
+    },
+    "981b469d0676aa7b": {
+      "how": "Aplique a melhoria e gaste até quebrar uma de cada: tábua, taco, cano, facão e machadinha. O facão e a machadinha aparecem a partir de The Suburbs. Guarde lâminas e fita para isso.",
+      "steps": [
+        "Pegue a arma branca e melhore pelo menu de fabricação",
+        "Bata em inimigos até ela quebrar",
+        "Risque da lista e troque de tipo",
+        "Se faltar alguma, repita uma luta pela seleção de confrontos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "2a0b62cab5f059d9": {
+      "how": "Em \"Mallrats\", aceite o desafio da Riley e quebre as sete janelas do carro vermelho antes que ela acabe com o azul. Vá em volta no sentido anti-horário. Se ela estiver na última, recarregue.",
+      "missable": false,
+      "online": false
+    },
+    "b1c7582cb4bdbe80": {
+      "how": "Em \"Fun and Games\", entre no fliperama Raja's Arcade e use a máquina do Jak X, no fundo à esquerda. Faça antes da máquina The Turning, porque ela empurra a história para a frente.",
+      "missable": false,
+      "online": false
+    },
+    "0461a39547e3a2a3": {
+      "how": "Em \"Fun and Games\", na máquina The Turning, vença a Blackfang acertando todos os comandos na tela. O tempo é folgado, então reaja a cada aviso em vez de decorar. Levou golpe, recarregue o ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "80b0d9d2f5a006fa": {
+      "how": "Em \"Fun and Games\", ganhe da Riley na guerra de pistolas de água, melhor de três. Encha a pistola, dê a volta por trás das prateleiras e pegue ela de lado. Se for perder a rodada, recarregue.",
+      "missable": false,
+      "online": false
+    },
+    "af668020bf9cc65b": {
+      "how": "Em \"The Enemy of My Enemy\", jogue tijolo ou garrafa perto dos caçadores para os infectados irem em cima deles. Um caçador precisa morrer para contar. Se eles limparem a sala sem briga, volte ao ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "d8be398c779c55da": {
+      "how": "Termine Left Behind, a história da Ellie com a Riley, em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "8b77f28f25db173c": {
+      "how": "São 97 no total: 83 na campanha e 14 em Left Behind. Alguns entram sozinhos pela história. O bilhete da farmácia e o livro de piadas do carrossel, em Left Behind, também contam.",
+      "steps": [
+        "Quarantine Zone 7, Outskirts 9, Bill's Town 11",
+        "Pittsburgh 17, The Suburbs 10, Tommy's Dam 2",
+        "The University 9, Lakeside Resort 10",
+        "Bus Depot 4, Firefly Lab 4",
+        "Left Behind 14"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "8e2d13fc783f696f": {
+      "how": "São 54 conversas, 40 na campanha e 14 em Left Behind, e o jogo lista as 6 piadas junto com elas. Aperte o comando quando aparecer sobre alguém ou algum objeto e espere o papo acabar antes de sair andando.",
+      "missable": false,
+      "online": false
+    },
+    "48d13f3e8665916e": {
+      "how": "São seis sequências de piadas: quatro em Pittsburgh, uma em The Suburbs e a do livro com a Riley, em Left Behind. Algumas só começam se você ficar parado no lugar certo por um tempo. Na de The Suburbs, espere perto da pichação dos Vaga-lumes.",
+      "missable": false,
+      "online": false
+    },
+    "0cc86a431a4a8154": {
+      "how": "Sai sozinha quando as outras 28 estiverem feitas. Se faltar algo, os contadores da seleção de capítulo mostram em que trecho voltar.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/the-last-of-us-ps5-remake-trophy-guide-roadmap/",
+      "title": "PowerPyx: The Last of Us PS5 Remake Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/the-last-of-us-part-i/",
+      "title": "Nerd Burglars: The Last of Us Part I Trophy Guide"
+    },
+    {
+      "url": "https://pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum",
+      "title": "Push Square: The Last of Us 1 Trophy Guide (PS5, PC)"
+    },
+    {
+      "url": "https://consolepulse.com/playstation/the-last-of-us/guides/the-last-of-us-part-1-complete-collectibles-checklist",
+      "title": "Console Pulse: The Last of Us Part 1 Complete Collectibles Checklist"
+    }
+  ]
+}

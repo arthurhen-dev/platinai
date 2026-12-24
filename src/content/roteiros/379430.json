@@ -1,0 +1,652 @@
+{
+  "appId": 379430,
+  "name": "Kingdom Come: Deliverance",
+  "updatedAt": "2026-12-24",
+  "summary": "A lista completa pede o jogo base, os DLCs e uma partida no modo Extremo. Só o jogo base leva umas 150 horas. O que mais pega são as escolhas excludentes, o Misericordioso e o Virgem.",
+  "playthroughs": 2,
+  "estHours": 150,
+  "stages": [
+    {
+      "title": "Skalitz: antes da invasão",
+      "body": "Faça a primeira missão e, antes de avançar, a prisão em Skalitz num save separado. Na fuga, ajude Theresa. Salve em vários arquivos daqui até o fim.",
+      "achievements": [
+        "BlacksmithsSon",
+        "Firestarter",
+        "Cavalier"
+      ],
+      "warnings": [
+        "A prisão em Skalitz só existe antes do ataque.",
+        "Theresa só pode ser salva durante a fuga."
+      ]
+    },
+    {
+      "title": "História e secundárias de missão única",
+      "body": "Siga a história fazendo as secundárias assim que aparecem, porque elas contam para o Complecionista. Se quiser Misericordioso e Virgem, decida agora, já que vários romances e bebedeiras entram em conflito.",
+      "achievements": [
+        "Awakening",
+        "Buddy",
+        "Ginger",
+        "Runt",
+        "Monk",
+        "Sinner",
+        "Casanova",
+        "McLovin",
+        "Judas",
+        "Freud",
+        "MasterHuntsman",
+        "RobberBaron",
+        "EnoughRope",
+        "BadTrip",
+        "PlagueDoctor",
+        "Knightrider",
+        "Completionist",
+        "Merciful",
+        "Virgin",
+        "KarelGott"
+      ],
+      "warnings": [
+        "Muitas secundárias fecham em The Die is Cast.",
+        "Virgem e os romances não cabem na mesma linha de save."
+      ]
+    },
+    {
+      "title": "Cerco e final",
+      "body": "Antes do cerco, garanta os opcionais e limpe o que faltar de secundária. Depois termine a história.",
+      "achievements": [
+        "Bastard",
+        "Conqueror",
+        "TalmbergPreparation",
+        "TheEnd"
+      ],
+      "warnings": [
+        "Não falhe In God's Hands se quiser Talmberko."
+      ]
+    },
+    {
+      "title": "DLC: From the Ashes e Hans Capon",
+      "body": "Reconstrua Přibyslavice sem saber ler e depois faça as missões de Hans Capon, salvando antes de cada escolha para pegar os pares excludentes.",
+      "achievements": [
+        "Bailiff",
+        "TrialAndError",
+        "Perfectionist",
+        "FriendsWithoutBenefits",
+        "TrueFriend",
+        "Wingman",
+        "ICanStop",
+        "GhostOfCapon",
+        "RevenantOfLedechko",
+        "ChristianBurial",
+        "NotSoChristianBurial"
+      ],
+      "warnings": [
+        "Não aprenda a ler antes do último prédio.",
+        "Há dois pares excludentes em Hans Capon: use saves separados."
+      ]
+    },
+    {
+      "title": "DLC: Band of Bastards e A Woman's Lot",
+      "body": "No Band of Bastards, cuide do anel de Baco em paralelo. Na história de Theresa, guarde um save antes de cada escolha.",
+      "achievements": [
+        "Tracker",
+        "Chivalrous",
+        "PinkyPromis",
+        "Torture",
+        "MercenarysHonor",
+        "GameIsOver",
+        "LostTrinket",
+        "Saviour",
+        "DieByTheSplinter",
+        "AWomansLot",
+        "BadGirl",
+        "LikeGhost",
+        "OneJob",
+        "Voyeur",
+        "FullhouseSinner",
+        "InfernalJustice",
+        "ASoulSaved",
+        "ClergyBoy"
+      ],
+      "warnings": [
+        "Jakey só rende uma das duas conquistas por save."
+      ]
+    },
+    {
+      "title": "Limpeza e grind",
+      "body": "Com a história fechada, faça os contadores de combate, economia, sobrevivência e exploração, mais o torneio de Rataje.",
+      "achievements": [
+        "Alcoholic",
+        "Insomniac",
+        "Fatso",
+        "Anorectic",
+        "Bookworm",
+        "EdwardKelly",
+        "StealthKiller",
+        "Hunter",
+        "Bard",
+        "SerialKiller",
+        "Traveller",
+        "Ranger",
+        "Pilgrim",
+        "Thief",
+        "LevelCap",
+        "Fighter",
+        "Sniper",
+        "Haggler",
+        "Scrooge",
+        "Convict",
+        "DavidHorak",
+        "Gambler",
+        "MasterOfArena"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Partida no modo Extremo",
+      "body": "Jogo novo no Extremo com todas as vantagens negativas, para pegar tudo do modo de uma vez.",
+      "achievements": [
+        "HardcoreHenry",
+        "TisButAScratch",
+        "KingdomDidNotCome"
+      ],
+      "warnings": [
+        "Escolha todas as vantagens negativas já na criação da partida."
+      ]
+    }
+  ],
+  "achievements": {
+    "BlacksmithsSon": {
+      "how": "Cumpra as tarefas do começo em Skalitz e feche a primeira missão da história.",
+      "missable": false,
+      "online": false
+    },
+    "Firestarter": {
+      "how": "No começo em Skalitz, furte numa barraca na frente de alguém, renda-se ao guarda, diga que não tem dinheiro e aceite a cadeia. Dá para salvar antes, cumprir a pena e voltar ao save.",
+      "missable": true,
+      "online": false,
+      "when": "Só antes do ataque a Skalitz: depois da invasão não há mais como ser preso lá."
+    },
+    "Cavalier": {
+      "how": "Na missão Run!, a caminho do cavalo, tire os cumanos de cima de Theresa antes de fugir.",
+      "missable": true,
+      "online": false,
+      "when": "Só na fuga de Skalitz (Run!): se for direto para o cavalo, perde."
+    },
+    "Awakening": {
+      "how": "Vem pela história, ao concluir a missão Awakening.",
+      "missable": false,
+      "online": false
+    },
+    "Buddy": {
+      "how": "Vem pela história na missão da caçada com Hans Capon (The Prey).",
+      "missable": false,
+      "online": false
+    },
+    "Ginger": {
+      "how": "Em Ginger in a Pickle, aceite matar os bandidos do terceiro acampamento de carvoeiros, mate todos, volte e fale com Ruivo. Depois passe 24 horas para ele aparecer em Neuhof. Essas mortes podem estragar o Misericordioso.",
+      "missable": true,
+      "online": false,
+      "when": "Só em Ginger in a Pickle: se não matar os bandidos antes de falar com o Ruivo, perde."
+    },
+    "Runt": {
+      "how": "Mate Nanico na missão Baptism of Fire. Flechas perfurantes de trás da viga de madeira ajudam muito.",
+      "missable": false,
+      "online": false
+    },
+    "Monk": {
+      "how": "Na parte da história no mosteiro de Sasau (If You Can't Beat 'em), entre como noviço.",
+      "missable": false,
+      "online": false
+    },
+    "Bastard": {
+      "how": "Vem pela história, ao concluir The Die is Cast.",
+      "missable": false,
+      "online": false
+    },
+    "Conqueror": {
+      "how": "Vem pela história na missão de tomada do acampamento em Vraník (Payback).",
+      "missable": false,
+      "online": false
+    },
+    "TalmbergPreparation": {
+      "how": "Faça todos os objetivos opcionais da missão do cerco. Antes disso, não deixe falhar a secundária In God's Hands, senão o médico não ajuda.",
+      "missable": true,
+      "online": false,
+      "when": "Perde se falhar In God's Hands ou pular algum opcional antes de fechar a missão do cerco."
+    },
+    "TheEnd": {
+      "how": "Termine a história principal.",
+      "missable": false,
+      "online": false
+    },
+    "Sinner": {
+      "how": "Em Mysterious Ways, aceite beber com o padre Godwin na taverna de Uzhitz e vá sempre na primeira opção. Faz perder o Virgem.",
+      "missable": true,
+      "online": false,
+      "when": "Só nesse encontro da missão: se recusar, não aparecer ou escolher as segundas opções, perde."
+    },
+    "Casanova": {
+      "how": "Depois de Awakening, faça a missão At Your Service, My Lady de Dama Stephanie e siga cortejando até ganhar a camisa dela. Faz perder o Virgem.",
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: a linha de Stephanie só abre depois da primeira visita a Talmberk. Siga até o fim."
+    },
+    "McLovin": {
+      "how": "Em Keeping the Peace, fale com o guarda Nightingale em Rattay para abrir Courtship e complete o namoro com Theresa. Faz perder o Virgem.",
+      "missable": false,
+      "online": false
+    },
+    "Judas": {
+      "how": "Faça a linha de Fritz e Matthias (Gallows Brothers), perto da taverna do mosteiro de Sasau, e traia os dois no fim. É o contrário do Amigos sem benefícios: salve antes.",
+      "missable": true,
+      "online": false,
+      "when": "Se não entregar Fritz e Matthias a Sir Robard em Gallows Brothers, perde."
+    },
+    "Freud": {
+      "how": "No interrogatório de Erik em Family Values, passe nas quatro checagens de persuasão. Sua Oratória precisa estar acima da dele (12).",
+      "missable": true,
+      "online": false,
+      "when": "Só nesse interrogatório: se falhar uma checagem, perde."
+    },
+    "MasterHuntsman": {
+      "how": "Faça as missões do caçador de Talmberk (Hare Hunt, Sheep in Wolf's Clothing e Cherchez la Femme), fique do lado de Hanekin Hare e peça o cargo a Sir Divish.",
+      "missable": true,
+      "online": false,
+      "when": "Perde se Hanekin Hare morrer antes de você fechar a linha."
+    },
+    "RobberBaron": {
+      "how": "Depois de The Prey, fale com Hans Capon, faça Next to Godliness e siga até fechar a missão Robber Baron. Salve em outro arquivo antes.",
+      "missable": false,
+      "online": false
+    },
+    "EnoughRope": {
+      "how": "Pegue Money for Old Rope com o carrasco no monte da forca, a oeste de Rattay, e faça as três execuções falharem (por exemplo trocando a corda, estragando a espada e não avisando Heinz).",
+      "missable": true,
+      "online": false,
+      "when": "Só na linha do carrasco de Rattay: se alguma das três execuções acontecer, perde."
+    },
+    "BadTrip": {
+      "how": "Aceite Playing with the Devil com o padre Godwin em Uzhitz e, quando as mulheres falarem com você, responda que dá o que elas pedirem. Faz perder o Virgem.",
+      "missable": false,
+      "online": false
+    },
+    "PlagueDoctor": {
+      "how": "Faça a secundária Pestilence e cure todos os doentes de Mrchojedy. Leve o remédio de volta dentro de 24 horas.",
+      "missable": true,
+      "online": false,
+      "when": "Só na secundária Pestilence: se não concluir com sucesso, perde."
+    },
+    "Knightrider": {
+      "how": "Vença a corrida de cavalos de Talmberk passando pelos pontos na ordem.",
+      "missable": false,
+      "online": false
+    },
+    "Completionist": {
+      "how": "Basta concluir 80 das cerca de 105 missões, contando secundárias e DLC. Vá fazendo conforme aparecem.",
+      "missable": true,
+      "online": false,
+      "when": "Faça a maior parte antes de The Die is Cast, que fecha muitas secundárias."
+    },
+    "Merciful": {
+      "how": "Na missão principal não mate ninguém além de Nanico. Use punhos ou armas de impacto e evite espada e flecha em humanos.",
+      "missable": true,
+      "online": false,
+      "when": "Uma única morte sua na história principal (fora Nanico) acaba com a chance."
+    },
+    "Virgin": {
+      "how": "Termine o jogo sem romances: nada de McLovin, Casanova, Dança com o Diabo, pacote completo da casa de banho ou bebedeira com o padre.",
+      "missable": true,
+      "online": false,
+      "when": "Qualquer cena de sexo até o fim da partida perde."
+    },
+    "KarelGott": {
+      "how": "Passe de 80 de reputação nas cidades e vilarejos (com DLC, relatos dizem que dez localidades bastam). Não seja pego roubando. O mosteiro é o mais fácil de esquecer.",
+      "missable": true,
+      "online": false,
+      "when": "Pode travar se a reputação de um lugar for estragada, como a de Skalitz no prólogo."
+    },
+    "Alcoholic": {
+      "how": "Beba álcool sem parar até surgir o estado de vício.",
+      "missable": false,
+      "online": false
+    },
+    "Insomniac": {
+      "how": "Fique dois dias e duas noites sem dormir.",
+      "missable": false,
+      "online": false
+    },
+    "Fatso": {
+      "how": "Mantenha a nutrição acima de 100 por dois dias.",
+      "missable": false,
+      "online": false
+    },
+    "Anorectic": {
+      "how": "Não coma até aparecer a fome (nutrição em 50) e aguente mais três dias.",
+      "missable": false,
+      "online": false
+    },
+    "Bookworm": {
+      "how": "Depois de aprender a ler, leia 20 livros. Se for fazer Tentativa e erro, só aprenda a ler depois de reconstruir o vilarejo.",
+      "missable": false,
+      "online": false
+    },
+    "EdwardKelly": {
+      "how": "Prepare 15 poções diferentes na alquimia.",
+      "missable": false,
+      "online": false
+    },
+    "StealthKiller": {
+      "how": "Mate 20 inimigos furtivamente com a adaga. Deixe para depois da história se quiser o Misericordioso.",
+      "missable": false,
+      "online": false
+    },
+    "Hunter": {
+      "how": "Abata 50 animais de caça.",
+      "missable": false,
+      "online": false
+    },
+    "Bard": {
+      "how": "Chegue ao nível 20 de Oratória.",
+      "missable": false,
+      "online": false
+    },
+    "SerialKiller": {
+      "how": "Mate 200 pessoas, contando bandidos, guardas e civis. Deixe para depois da história se quiser o Misericordioso.",
+      "missable": false,
+      "online": false
+    },
+    "Traveller": {
+      "how": "Visite todos os povoados e localidades do mapa. Há relatos de que é preciso também viajar rápido até cada um.",
+      "missable": false,
+      "online": false
+    },
+    "Ranger": {
+      "how": "Caminhe 50 km. Vem naturalmente explorando.",
+      "missable": false,
+      "online": false
+    },
+    "Pilgrim": {
+      "how": "Interaja com 90 santuários, cruzes e pinturas. Use um mapa para marcar os que já fez.",
+      "missable": false,
+      "online": false
+    },
+    "Thief": {
+      "how": "Roube um total de 30.000 moedas em valor.",
+      "missable": false,
+      "online": false
+    },
+    "LevelCap": {
+      "how": "Chegue ao nível máximo (20).",
+      "missable": false,
+      "online": false
+    },
+    "Fighter": {
+      "how": "Acerte 100 combos. Treinar com o capitão Bernard é o jeito mais tranquilo.",
+      "missable": false,
+      "online": false
+    },
+    "Sniper": {
+      "how": "Mate 50 inimigos com flecha na cabeça. Deixe para depois da história se quiser o Misericordioso.",
+      "missable": false,
+      "online": false
+    },
+    "Haggler": {
+      "how": "Economize 2.000 moedas no total pechinchando com os comerciantes.",
+      "missable": false,
+      "online": false
+    },
+    "Scrooge": {
+      "how": "Tenha 5.000 moedas guardadas.",
+      "missable": false,
+      "online": false
+    },
+    "Convict": {
+      "how": "Some 72 horas preso.",
+      "missable": false,
+      "online": false
+    },
+    "DavidHorak": {
+      "how": "Colha 10.000 ervas ao longo do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "Gambler": {
+      "how": "Ganhe 1.000 moedas nos dados. Dados viciados ajudam.",
+      "missable": false,
+      "online": false
+    },
+    "MasterOfArena": {
+      "how": "No DLC do torneio, vença em Rataje (inscrição de 60 moedas) até juntar as cinco peças da armadura dos senhores de Leipa. Os torneios voltam mais ou menos toda semana.",
+      "missable": false,
+      "online": false
+    },
+    "HardcoreHenry": {
+      "how": "Comece uma partida nova no modo Extremo e termine a história. Salve manualmente, porque quase não há save automático.",
+      "missable": false,
+      "online": false
+    },
+    "TisButAScratch": {
+      "how": "Na partida no Extremo, escolha todas as vantagens negativas no começo e vá até o fim. Com o DLC de Capon ativo, feche as missões dele antes do epílogo.",
+      "missable": false,
+      "online": false
+    },
+    "KingdomDidNotCome": {
+      "how": "Morra uma vez no modo Extremo.",
+      "missable": false,
+      "online": false
+    },
+    "Bailiff": {
+      "how": "No From the Ashes, construa em todos os terrenos de Přibyslavice.",
+      "missable": false,
+      "online": false
+    },
+    "TrialAndError": {
+      "how": "Reconstrua Přibyslavice inteira sem saber ler. Não aprenda a ler até o último prédio estar pronto.",
+      "missable": true,
+      "online": false,
+      "when": "Perde assim que Henry aprender a ler antes de o vilarejo estar todo reconstruído."
+    },
+    "Perfectionist": {
+      "how": "Monte o vilarejo para render 2.000 moedas por dia. Um guia recomenda não erguer a prefeitura nem a igreja. Cuide das sentenças e de quem você contrata.",
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: planeje construções e decisões de Přibyslavice desde o começo."
+    },
+    "FriendsWithoutBenefits": {
+      "how": "Termine a linha de Fritz e Matthew com os três vivos, sem traição, construa a taverna e convide os dois para morar no vilarejo.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui o Judas: se trair a dupla em Gallows Brothers, perde."
+    },
+    "TrueFriend": {
+      "how": "No DLC de Hans Capon, acerte as escolhas com tempo para que ele se saia bem mesmo com a brotoeja. Salve antes.",
+      "missable": true,
+      "online": false,
+      "when": "As falas com tempo dessa missão não voltam: se errar e seguir, perde."
+    },
+    "Wingman": {
+      "how": "Siga o plano de Sir Hans à risca: acerte as escolhas com tempo, passe nas checagens e cante.",
+      "missable": true,
+      "online": false,
+      "when": "Perde se errar uma escolha ou checagem da missão e seguir em frente."
+    },
+    "ICanStop": {
+      "how": "Para recuperar o colar, vença o torneio de dados no acampamento dos ladrões.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui O fantasma de Lorde Capon: se roubar o colar do baú, perde."
+    },
+    "GhostOfCapon": {
+      "how": "Tire o colar do baú do acampamento sem ser visto.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui Paro quando eu quiser: se recuperar o colar nos dados, perde."
+    },
+    "RevenantOfLedechko": {
+      "how": "Na missão da assombração em Ledečko, faça as tarefas do charlatão e invente outras formas de assustar os aldeões.",
+      "missable": true,
+      "online": false,
+      "when": "Se comprar a poção do charlatão, você pula a linha da assombração e perde."
+    },
+    "ChristianBurial": {
+      "how": "Enterre os restos de Lev junto à cruz do cemitério da igreja de Rataje.",
+      "missable": true,
+      "online": false,
+      "when": "Só um dos dois enterros: se fizer o outro, perde."
+    },
+    "NotSoChristianBurial": {
+      "how": "Enterre Lev junto da esposa e do filho dele.",
+      "missable": true,
+      "online": false,
+      "when": "Só um dos dois enterros: se levar Lev ao cemitério, perde."
+    },
+    "Tracker": {
+      "how": "Na missão Bad Blood, na fazenda queimada, siga os rastros para leste pela floresta até a clareira dos invasores.",
+      "missable": true,
+      "online": false,
+      "when": "Só em Bad Blood: se voltar para Radzig sem seguir o rastro dos invasores, perde."
+    },
+    "Chivalrous": {
+      "how": "Em Uninvited Guests, convença Sir Kuno a atacar o moinho na hora (Oratória 7 ou Carisma 10).",
+      "missable": true,
+      "online": false,
+      "when": "Só nessa conversa: se esperarem os invasores se embebedarem, perde."
+    },
+    "PinkyPromis": {
+      "how": "No interrogatório de Jakey (Thirty Pieces), responda que vai desamarrá-lo e cumpra.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui Torturador: a escolha no interrogatório é única. Salve antes."
+    },
+    "Torture": {
+      "how": "No interrogatório de Jakey, escolha a opção de deixá-lo pensar, passe um dia e volte.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui Promessa inquebrável: a escolha no interrogatório é única. Salve antes."
+    },
+    "MercenarysHonor": {
+      "how": "Na conversa antes da batalha perto de Mrchojedy (What Price Honour?), convença Kuno a ficar e lutar (Oratória 7).",
+      "missable": true,
+      "online": false,
+      "when": "Só nessa conversa: se falhar na persuasão e seguir, perde."
+    },
+    "GameIsOver": {
+      "how": "Siga a linha do anel de Baco até o fim, entregando o anel a Sir Kuno. As etapas têm esperas.",
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: siga a linha do anel até devolvê-lo, assim que ela aparecer."
+    },
+    "LostTrinket": {
+      "how": "Na linha do anel de Baco, fique com o anel em vez de devolver e durma no acampamento de Kuno: ele some de manhã.",
+      "missable": true,
+      "online": false,
+      "when": "Se devolver o anel em vez de ficar com ele e dormir no acampamento de Kuno, perde."
+    },
+    "Saviour": {
+      "how": "Na história de Theresa, resgate todos os sobreviventes escondidos antes de seguir para Skalitz.",
+      "missable": true,
+      "online": false,
+      "when": "Só na história da Theresa: se deixar algum dos quatro refugiados sem resgate, perde."
+    },
+    "DieByTheSplinter": {
+      "how": "Na parte de Theresa, ajude Bianca, leve cerveja a Henry e vença o treino até cortar a mão dele.",
+      "missable": true,
+      "online": false,
+      "when": "Só no treino com o Henry, na manhã da Theresa em Skalitz."
+    },
+    "AWomansLot": {
+      "how": "Termine a história de Theresa.",
+      "missable": false,
+      "online": false
+    },
+    "BadGirl": {
+      "how": "Na primeira manhã de Theresa, largue as tarefas e vá para Skalitz; depois falhe também as novas tarefas. Recarregue o save para viver a história completa.",
+      "missable": true,
+      "online": false,
+      "when": "Só na primeira manhã da história de Theresa."
+    },
+    "LikeGhost": {
+      "how": "Recupere o tesouro de Pavel dos cumanos à noite, sem ser visto. Salve antes.",
+      "missable": true,
+      "online": false,
+      "when": "Só na missão Bonum Commune: se for visto ao pegar o tesouro de Pavel, perde."
+    },
+    "OneJob": {
+      "how": "Em Casting Lots, beba com Ambrose até apagar. Há relatos de que Beber acima de 10 impede.",
+      "missable": true,
+      "online": false,
+      "when": "Só nessa missão e em choque com salvar Johanka: se cumprir a tarefa, perde."
+    },
+    "Voyeur": {
+      "how": "Em Go, and Sin No More, furte o pó de chifre de unicórnio de Henslin sem ser notado.",
+      "missable": true,
+      "online": false,
+      "when": "Só durante a missão Go, and Sin No More."
+    },
+    "FullhouseSinner": {
+      "how": "Na linha de Johanka, cometa todos os pecados que ela pode levantar (roubo, sexo, morte, prisão e outros). Sai depois de uma conversa com ela. Não combina com Virgem e Misericordioso.",
+      "missable": true,
+      "online": false,
+      "when": "Os pecados precisam estar feitos antes da confissão de Johanka, incluindo a linha de Stephanie."
+    },
+    "InfernalJustice": {
+      "how": "Em Infernal Dream, mate o falso guarda e jogue o corpo no mesmo poço onde ele escondia as vítimas.",
+      "missable": true,
+      "online": false,
+      "when": "Só nessa missão: se resolver de outro jeito, perde."
+    },
+    "ASoulSaved": {
+      "how": "Ajude Johanka no julgamento e livre-a da acusação de heresia.",
+      "missable": true,
+      "online": false,
+      "when": "No julgamento; em choque com Você tinha um trabalho!, então pede outro save."
+    },
+    "ClergyBoy": {
+      "how": "Conte ao inquisidor todos os delitos da região, incluindo o nome de Lucas. Exige várias missões anteriores e não combina com Virgem.",
+      "missable": true,
+      "online": false,
+      "when": "Perde se não tiver feito antes as missões que rendem as denúncias."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/kingdom-come-deliverance-trophy-guide-roadmap/",
+      "title": "PowerPyx: Kingdom Come Deliverance Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1952662218",
+      "title": "Steam: Kingdom Come Deliverance 100% Achievement Reference Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3781610491",
+      "title": "Steam: Kingdom Come Deliverance 100% Achievement Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1322099232",
+      "title": "Steam: Full Achievement guide (Vanilla & DLC)"
+    },
+    {
+      "url": "https://www.yekbot.com/kingdom-come-deliverance-band-of-bastards-dlc-walkthrough/",
+      "title": "Yekbot: Band of Bastards DLC Walkthrough"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Kingdom-Come-Deliverance/dlc/Band-of-Bastards",
+      "title": "TrueAchievements: Band of Bastards"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Kingdom-Come-Deliverance/dlc/The-Amorous-Adventures-of-Bold-Sir-Hans-Capon",
+      "title": "TrueAchievements: DLC de Hans Capon"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/forum/topic/311726-kingdom-come-deliverance-a-womans-lot-~-trophy-guide-roadmap/",
+      "title": "PlayStationTrophies: A Woman's Lot"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1960945532",
+      "title": "Guia da Steam 1960945532"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2877217915",
+      "title": "Guia da Steam 2877217915"
+    }
+  ]
+}

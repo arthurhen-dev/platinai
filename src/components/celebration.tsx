@@ -30,7 +30,7 @@ function CelebrationDialog({ game, open, onClose, overlay }: { game: Game; open:
             ))}
           </span>
           <span className="plate relative block rounded-md p-1">
-            <GameCover game={game} />
+            <GameCover game={game} large />
           </span>
         </div>
         <DialogTitle className="display mt-6 text-2xl">100% em {game.name}</DialogTitle>

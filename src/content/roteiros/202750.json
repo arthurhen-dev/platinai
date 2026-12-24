@@ -1,0 +1,149 @@
+{
+  "appId": 202750,
+  "name": "Alan Wake's American Nightmare",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede a campanha com as 53 páginas do manuscrito, o Arcade com as fases Nightmare e 2.000 Possuídos derrotados, em cerca de 8 a 13 horas. Nada se perde de vez, porque dá para repetir os trechos da história. O que mais pega são os recordes do Arcade.",
+  "playthroughs": 1,
+  "estHours": 10,
+  "stages": [
+    {
+      "title": "Campanha com as páginas do manuscrito",
+      "body": "Jogue os três atos na dificuldade que quiser e vá atrás das páginas, que aparecem como interrogação no minimapa. Com 10 páginas abre a maleta da Magnum e com 20 a do fuzil de assalto. Os Splitters aparecem cedo, então já resolva o tiro duplo.",
+      "achievements": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Repetir trechos e fechar as 53 páginas",
+      "body": "Depois de zerar, use a opção de repetir cenas no menu do modo História para buscar as páginas que faltarem. Repetir depois do fim evita sobrescrever seus checkpoints. O menu de coletáveis mostra onde ainda falta.",
+      "achievements": [
+        "11"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Arcade: estrelas e fases Nightmare",
+      "body": "São cinco mapas, cada um com uma versão Nightmare. Junte 24 estrelas para abrir todas as Nightmare antes de se preocupar com recorde. Fique perto da munição e não pare de se mexer.",
+      "achievements": [
+        "5",
+        "8",
+        "7"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Arcade: recordes",
+      "body": "Com as fases abertas, escolha o mapa em que você se sai melhor e jogue para pontuar. Pegue sinalizadores, armas e granadas de luz cedo.",
+      "achievements": [
+        "9",
+        "6"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Completar os 2.000 Possuídos",
+      "body": "Os abates da História e do Arcade somam, e muita gente chega perto só jogando o resto. Confira o total na tela de estatísticas e farme o que faltar.",
+      "achievements": [
+        "12"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "1": {
+      "how": "Conquista de história do Ato 1: fuja dos Possuídos e chegue ao motel.",
+      "missable": false,
+      "online": false
+    },
+    "10": {
+      "how": "Alinhe as duas cópias de um Splitter e derrube as duas com um tiro. Na primeira vez que ele aparecer, perto dos trilhos, recarregue o checkpoint se errar.",
+      "missable": false,
+      "online": false
+    },
+    "2": {
+      "how": "Fim do Ato 1: depois de falar com a Emma, junte os três objetos e use o CD, a válvula e a bateria no ponto marcado.",
+      "missable": false,
+      "online": false
+    },
+    "3": {
+      "how": "No Ato 2, fale com o Dr. Meadows pela segunda vez e puxe a alavanca para proteger os tanques de refrigeração.",
+      "missable": false,
+      "online": false
+    },
+    "4": {
+      "how": "Chegue ao fim do Ato 3. Veja os créditos inteiros, há mais uma cena.",
+      "missable": false,
+      "online": false
+    },
+    "11": {
+      "how": "Junte as 53 páginas. Três vêm sozinhas pela história, e o resto sai explorando cada área, de preferência antes de avançar o objetivo.",
+      "missable": false,
+      "online": false
+    },
+    "5": {
+      "how": "Sobreviva até o amanhecer em qualquer fase do Arcade, que dura 10 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "8": {
+      "how": "Termine uma fase usando só lanterna e sinalizadores, sem atirar com arma. Fique longe dos primeiros Possuídos e não pare de circular.",
+      "missable": false,
+      "online": false
+    },
+    "7": {
+      "how": "Some 24 estrelas para liberar todas as fases Nightmare. Na prática, três estrelas em cada fase normal e o resto nas Nightmare.",
+      "missable": false,
+      "online": false
+    },
+    "9": {
+      "how": "Faça 70.000 pontos em uma fase Nightmare. Os inimigos aguentam bem mais, então fique perto de uma caixa de munição.",
+      "missable": false,
+      "online": false
+    },
+    "6": {
+      "how": "Fique 6 minutos sem levar dano e passe de 100.000 pontos dentro dessa mesma sequência.",
+      "missable": false,
+      "online": false
+    },
+    "12": {
+      "how": "Derrote 2.000 Possuídos somando História e Arcade. Para farmar, um guia usa a parte final com as fontes de sombra, que ficam gerando inimigos enquanto você não as destrói.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.xboxachievements.com/game/alan-wake-american-nightmare/guide/",
+      "title": "XboxAchievements: Achievement Guide & Road Map"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1276736955",
+      "title": "Steam Community: Success guide American Nightmare"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=663566122",
+      "title": "Steam Community: Manuscripts Pages Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1673680624",
+      "title": "Steam Community: Defeat 2,000 Taken Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/app/202750/discussions/0/670600125430816429/",
+      "title": "Steam Community: Missed one manuscript page"
+    },
+    {
+      "url": "https://truesteamachievements.com/game/Alan-Wakes-American-Nightmare/achievements",
+      "title": "TrueSteamAchievements: lista de conquistas"
+    },
+    {
+      "url": "https://gamefaqs.gamespot.com/boards/652999-alan-wakes-american-nightmare/62624665",
+      "title": "GameFAQs: páginas pelo Replay Scene"
+    }
+  ]
+}

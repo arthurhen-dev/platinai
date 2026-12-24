@@ -109,5 +109,6 @@ export function enrich(
     onlineOrigin: facts?.online != null ? "verified" : categoryOrigin,
     facts,
     how: null,
+    missableWhen: null,
   };
 }

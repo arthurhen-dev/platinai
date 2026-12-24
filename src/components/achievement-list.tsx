@@ -10,7 +10,7 @@ import type { Achievement } from "@/lib/types";
 import { describe } from "@/lib/describe";
 import { cn } from "@/lib/utils";
 import { AchievementIcon } from "./art";
-import { AchievementTags } from "./tags";
+import { AchievementTags, Deadline } from "./tags";
 import { FocusToggle } from "./toggles";
 import { Input } from "./ui/field";
 
@@ -45,6 +45,7 @@ export function AchievementRow({ a, base, dense, active }: { a: Achievement; bas
             {a.how}
           </p>
         )}
+        {a.missable && a.missableWhen && !a.unlocked && <Deadline>{a.missableWhen}</Deadline>}
         <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5">
           <AchievementTags a={a} />
           <span className="nums text-xs text-ink-3">
@@ -126,12 +127,12 @@ export function AchievementList({
       {filter === "missable" && (
         <p className="mt-4 max-w-[70ch] border-l-2 border-rose pl-3 text-sm text-ink-2">
           {!known
-            ? "A Steam não informa quais conquistas dá para perder, e este jogo ainda não foi pesquisado."
-            : whole
-              ? shown.length
-                ? "Pesquisadas uma a uma. Faça estas antes de avançar na história."
-                : "Pesquisamos este jogo: nenhuma dá para perder."
-              : "Pode faltar alguma: a Steam não diz quais são."}{" "}
+            ? "A Steam não informa quais conquistas dá para perder, e este jogo ainda não foi pesquisado. Por isso o “?”."
+            : shown.length
+              ? `Dá para perder ${shown.length === 1 ? "esta" : "estas"}. Veja até quando em cada uma${whole ? "." : ". Pode faltar alguma."}`
+              : whole
+                ? "Pesquisamos este jogo: nenhuma dá para perder."
+                : "Nenhuma confirmada até agora, mas pode faltar alguma."}{" "}
           {!whole && (
             <a className="text-ink underline underline-offset-3" href={missableSearch(gameName)} target="_blank" rel="noreferrer">
               Pesquisar na internet

@@ -1,0 +1,103 @@
+{
+  "appId": 3107070,
+  "name": "THE JOY OF CREATION Demo",
+  "updatedAt": "2026-12-24",
+  "summary": "São 8 conquistas em uma única noite, a do escritório. Várias saem errando de propósito; o que mais pega é vencer a noite e trocar 100 fusíveis.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Aprenda errando",
+      "body": "Nas primeiras tentativas, faça de propósito as conquistas de erro: use a lanterna vazia, ilumine o lado errado do Freddy, deixe a energia acabar, provoque o Bonnie e aperte Esc num susto.",
+      "achievements": [
+        "D_OF_EmptyFlashlight",
+        "D_OF_FlashWrongSide",
+        "D_OF_NoPower",
+        "D_OF_BonniePunch",
+        "D_GEN_TryPause"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Vença a noite",
+      "body": "Agora jogue a sério. Cuide primeiro do Foxy e da Chica, que matam, e depois ilumine o Freddy, que precisa levar luz 12 vezes. Ande sempre com um fusível reserva.",
+      "achievements": [
+        "D_OF_FinishOffice"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Limpeza das contagens",
+      "body": "Complete o que faltar das contagens: 10 mortes e 100 fusíveis. Os dois vão subindo naturalmente enquanto você tenta vencer.",
+      "achievements": [
+        "D_OF_10Deaths",
+        "D_OF_100Fuses"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "D_OF_EmptyFlashlight": {
+      "how": "Gaste a lanterna até zerar a carga (ela aguenta uns 6 usos) e tente acendê-la mais uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "D_OF_FlashWrongSide": {
+      "how": "Quando achar o Freddy na câmera, jogue a luz para o lado oposto ao que ele está.",
+      "missable": false,
+      "online": false
+    },
+    "D_OF_NoPower": {
+      "how": "Deixe a energia principal da sala acabar, sem trocar o fusível dela. Isso encerra a noite.",
+      "missable": false,
+      "online": false
+    },
+    "D_OF_BonniePunch": {
+      "how": "Ache o Bonnie nas câmeras, vá até o ponto correspondente na sala e jogue a luz nele. O soco atordoa você e drena a lanterna.",
+      "missable": false,
+      "online": false,
+      "steps": [
+        "Espere o Bonnie aparecer (ele começa depois da primeira troca do fusível principal).",
+        "Sem deixar que ele quebre a câmera, veja em qual lado ele está.",
+        "Ilumine o Bonnie pela porta ou janela certa."
+      ]
+    },
+    "D_GEN_TryPause": {
+      "how": "Aperte Esc logo depois que um jumpscare começar, como se fosse fugir do susto.",
+      "missable": false,
+      "online": false
+    },
+    "D_OF_10Deaths": {
+      "how": "Morra 10 vezes. As mortes das tentativas de vencer a noite já ajudam; se faltar, deixe a energia acabar de propósito.",
+      "missable": false,
+      "online": false
+    },
+    "D_OF_FinishOffice": {
+      "how": "Vença a noite do escritório iluminando o Freddy Incendiado 12 vezes. O relógio só anda quando você acerta nele.",
+      "missable": false,
+      "online": false,
+      "steps": [
+        "Tenha sempre um fusível reserva na mão e troque o da energia principal quando a luz piscar.",
+        "Foxy: nas câmeras, mantenha o cursor nos olhos dele até sumir.",
+        "Chica: ache os cupcakes nas gavetas e armários e ilumine um por um.",
+        "Bonnie: não encare o rosto dele nem jogue luz nele.",
+        "Freddy: procure nos cantos das câmeras e ilumine o lado certo; na câmera de fora o lado é invertido."
+      ]
+    },
+    "D_OF_100Fuses": {
+      "how": "Troque 100 fusíveis (energia da sala, câmeras ou lanterna). As fontes não deixam claro se a conta soma entre tentativas, então depois de vencer a noite vale continuar trocando e conferir se ela libera.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://steamcommunity.com/app/2948730/discussions/0/4509877893257215531",
+      "title": "Steam Community: Guide: How to win (and not die) + achievements"
+    },
+    {
+      "url": "https://steamcommunity.com/app/2948730/discussions/0/4509877334874433479/",
+      "title": "Steam Community: Advanced Office Guide For Those Struggling"
+    }
+  ]
+}

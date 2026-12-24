@@ -10,6 +10,17 @@ contextBridge.exposeInMainWorld("platifyApp", {
   check: () => ipcRenderer.invoke("app:check"),
   program: () => ipcRenderer.invoke("app:program"),
   openAtLogin: (on) => ipcRenderer.invoke("app:open-at-login", on),
+  windowState: () => ipcRenderer.invoke("app:window"),
+  minimize: () => ipcRenderer.send("app:minimize"),
+  maximize: () => ipcRenderer.send("app:maximize"),
+  close: () => ipcRenderer.send("app:close"),
+  news: () => ipcRenderer.invoke("app:news"),
+  newsSeen: () => ipcRenderer.send("app:news-seen"),
+  onWindow: (callback) => {
+    const listener = (_e, state) => callback(state);
+    ipcRenderer.on("app:window", listener);
+    return () => ipcRenderer.removeListener("app:window", listener);
+  },
   onUpdate: (callback) => {
     const listener = (_e, update) => callback(update);
     ipcRenderer.on("app:update", listener);

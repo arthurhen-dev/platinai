@@ -9,14 +9,14 @@ import { Switch } from "./ui/switch";
 
 const OPTIONS = [
   { id: "dark", label: "Escuro", help: "O principal", icon: Moon },
-  { id: "light", label: "Claro", help: "Branco e azul", icon: Sun },
+  { id: "light", label: "Claro", help: "Lilás suave", icon: Sun },
   { id: "system", label: "Automático", help: "Segue o aparelho", icon: Monitor },
   { id: "locadora", label: "Locadora", help: "Jogos na prateleira", icon: LibraryBig },
   { id: "fliperama", label: "Fliperama", help: "Lista de máquina", icon: Joystick },
   { id: "esmeralda", label: "XCaixa", help: "Grade com luz verde", icon: LayoutGrid },
 ] as const;
 
-function remember(name: string, value: string) {
+export function remember(name: string, value: string) {
   document.cookie = `${name}=${value}; path=/; max-age=31536000; samesite=lax${location.protocol === "https:" ? "; secure" : ""}`;
 }
 

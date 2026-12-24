@@ -1,0 +1,403 @@
+{
+  "appId": 399810,
+  "name": "Call of Cthulhu",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede itens escondidos, escolhas específicas e os quatro finais. São de 10 a 15 horas, em geral em duas jogadas. Não há seleção de capítulo nem save manual, então quase tudo que é opcional se perde.",
+  "playthroughs": 2,
+  "estHours": 15,
+  "stages": [
+    {
+      "title": "Capítulos 1 a 3: porto e mansão",
+      "body": "Comece sem beber nada e concentre pontos em Investigação e Encontrar o Oculto. Vasculhe tudo e pegue garrafas, murais e itens ocultistas.",
+      "achievements": [
+        "ACH_VALID_M01_TITLE",
+        "ACH_EXPERT_TITLE",
+        "ACH_TOOBAD_TITLE",
+        "ACH_WHISKY_TITLE",
+        "ACH_BLUEPILL_TITLE",
+        "ACH_TOC_TITLE",
+        "ACH_TOUCHEVERYTHING_TITLE",
+        "ACH_DRUNKED_TITLE",
+        "ACH_HALLUCINATION_TITLE",
+        "ACH_VALID_M02_TITLE",
+        "ACH_SILAS_TITLE",
+        "ACH_MEMORY_TITLE",
+        "ACH_PASSAGEWAY_TITLE",
+        "ACH_EARTHGLOBE_TITLE"
+      ],
+      "warnings": [
+        "Não há seleção de capítulo nem save manual.",
+        "Beber uma vez anula a conquista de sobriedade e atrapalha finais."
+      ]
+    },
+    {
+      "title": "Capítulos 4 a 7: cavernas e instituto",
+      "body": "Siga coletando. Faça o acordo com o interno, pegue o punhal no museu e leia os livros quando puder.",
+      "achievements": [
+        "ACH_SAN_TITLE",
+        "ACH_RITUAL_TITLE",
+        "ACH_SANDERS_TITLE",
+        "ACH_SLEEPINGPILLS_TITLE",
+        "ACH_DIMENSIONALSHAMBLER_TITLE",
+        "ACH_DSFIRSTTRY_TITLE",
+        "ACH_BOOK_TITLE",
+        "ACH_NECRONOMICON_TITLE",
+        "ACH_TEAMDRAKE_TITLE",
+        "ACH_OCCULTISM_TITLE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Capítulos 8 a 10: instituto e criatura",
+      "body": "Cure todos os pacientes, resolva a maquete, pressione Irene e salve o Drake.",
+      "achievements": [
+        "ACH_TRAP_TITLE",
+        "ACH_DOCTOR_TITLE",
+        "ACH_BOATPUZZLE_TITLE",
+        "ACH_SARAH_TITLE",
+        "ACH_AMULET_TITLE",
+        "ACH_ALLBOOKS_TITLE",
+        "ACH_IRENE_TITLE",
+        "ACH_BANISHMENT_TITLE",
+        "ACH_DRAKESURVIVED_TITLE",
+        "ACH_TRUTHSEEKER_TITLE"
+      ],
+      "warnings": [
+        "Se quiser poupar tempo nos finais, guarde uma cópia do save depois do capítulo 9."
+      ]
+    },
+    {
+      "title": "Capítulos 11 a 13: Cat, docas e estação",
+      "body": "Force os suspeitos a falar, salve Mitchell, abra o baú da estação baleeira e complete os diários.",
+      "achievements": [
+        "ACH_MATRIARCHY_TITLE",
+        "ACH_SURVIVOR_TITLE",
+        "ACH_DECISIONBRADLEY_TITLE",
+        "ACH_PUPPETKILLER_TITLE",
+        "ACH_MITCHELL_TITLE",
+        "ACH_LEVIATHAN_TITLE",
+        "ACH_CAPTAIN_TITLE",
+        "ACH_DIARIES_TITLE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Capítulo 14 e os finais",
+      "body": "Termine os murais, converse com a visão e escolha o final. Para os outros finais, recarregue a cópia do save ou jogue de novo.",
+      "achievements": [
+        "ACH_MURAL_TITLE",
+        "ACH_MURDERER_TITLE",
+        "ACH_TRUTH_TITLE",
+        "ACH_CTHULHU_TITLE",
+        "ACH_COUNTERRITUAL_TITLE",
+        "ACH_SUICIDE_TITLE",
+        "ACH_REFUSAL_TITLE"
+      ],
+      "warnings": [
+        "Há um guia que libera os quatro finais como opção numa só jogada, mas você ainda escolhe um por vez."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACH_VALID_M01_TITLE": {
+      "how": "Aceite o caso no começo, no capítulo 1. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_VALID_M02_TITLE": {
+      "how": "No capítulo 2 ou 3 você é levado até a mansão. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MEMORY_TITLE": {
+      "how": "Explore as memórias da família Hawkins, no capítulo 3. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PASSAGEWAY_TITLE": {
+      "how": "Descubra a passagem secreta da mansão, no capítulo 3. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SILAS_TITLE": {
+      "how": "No capítulo 3, convença o guardião a ajudar. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SAN_TITLE": {
+      "how": "Cair no poço, no capítulo 4, faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_RITUAL_TITLE": {
+      "how": "Participe do ritual nas cavernas, no capítulo 4. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SANDERS_TITLE": {
+      "how": "Conheça Francis Sanders, no capítulo 5. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DIMENSIONALSHAMBLER_TITLE": {
+      "how": "Bana o Rastejante no capítulo 6. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_NECRONOMICON_TITLE": {
+      "how": "Leia o Necronomicon, por volta do capítulo 7. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_TRAP_TITLE": {
+      "how": "Caia na armadilha do Fuller, no capítulo 8. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SARAH_TITLE": {
+      "how": "Encontre Sarah Hawkins, no capítulo 9. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_AMULET_TITLE": {
+      "how": "Pegue o tesouro de Drake, no capítulo 9. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_BANISHMENT_TITLE": {
+      "how": "Bana a criatura no capítulo 10. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SURVIVOR_TITLE": {
+      "how": "Escape do território tomado, no capítulo 11. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DECISIONBRADLEY_TITLE": {
+      "how": "No capítulo 12, decida matar ou poupar Bradley. Qualquer opção libera, mas a escolha mexe nos finais.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PUPPETKILLER_TITLE": {
+      "how": "No capítulo 12, depois de sair da prisão, mate 5 habitantes controlados.",
+      "missable": true,
+      "online": false,
+      "when": "Só na parte do capítulo 12, depois da prisão: passando dali sem matar os 5, perdeu."
+    },
+    "ACH_LEVIATHAN_TITLE": {
+      "how": "Entre no covil da fera, no capítulo 13. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MURDERER_TITLE": {
+      "how": "Converse com a visão na reta final. Vem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_EXPERT_TITLE": {
+      "how": "Coloque pontos numa mesma habilidade até ela chegar a Especialista.",
+      "missable": true,
+      "online": false,
+      "when": "Se você espalhar os pontos, pode chegar ao fim sem nenhuma habilidade no nível Especialista."
+    },
+    "ACH_TOOBAD_TITLE": {
+      "how": "Falhe em um teste de habilidade. No capítulo 2 dá para errar ao examinar a baleia morta, sem investir antes em Investigação.",
+      "missable": true,
+      "online": false,
+      "when": "Precisa falhar ao menos uma vez durante a campanha; não há como voltar a um teste."
+    },
+    "ACH_DRUNKED_TITLE": {
+      "how": "No capítulo 2, consiga bebida (com o dono da taverna ou arrombando o barracão do porto com Investigação) e entregue aos marinheiros.",
+      "missable": true,
+      "online": false,
+      "when": "Só enquanto você está no porto, no capítulo 2."
+    },
+    "ACH_HALLUCINATION_TITLE": {
+      "how": "Seja dominado por uma alucinação, por exemplo no galpão do capítulo 2.",
+      "missable": true,
+      "online": false,
+      "when": "Saindo dos momentos de alucinação sem ser dominado, você pode perder."
+    },
+    "ACH_EARTHGLOBE_TITLE": {
+      "how": "No capítulo 3, abra a passagem usando o globo (com a alavanca atrás do suporte, no escritório de Charles), em vez de forçar com Força.",
+      "missable": true,
+      "online": false,
+      "when": "Se abrir a passagem pelo teste de Força, perdeu."
+    },
+    "ACH_SLEEPINGPILLS_TITLE": {
+      "how": "No capítulo 5, ache o interno e leve os comprimidos que ele pede.",
+      "missable": true,
+      "online": false,
+      "when": "Só enquanto você está no instituto no capítulo 5."
+    },
+    "ACH_BOOK_TITLE": {
+      "how": "Aceite ler um livro profano quando o jogo oferecer (há uma chance no capítulo 6).",
+      "missable": true,
+      "online": false,
+      "when": "Se recusar ou passar sem ler os livros, não há volta."
+    },
+    "ACH_DSFIRSTTRY_TITLE": {
+      "how": "No capítulo 6, bana o Rastejante usando um único punhal. O punhal fica numa vitrine do museu.",
+      "missable": true,
+      "online": false,
+      "when": "Só no confronto do capítulo 6; errar o golpe perde a chance."
+    },
+    "ACH_IRENE_TITLE": {
+      "how": "Pressione Irene Sanders até o limite. Exige ações nos capítulos 6 e 8, e a conquista aparece no capítulo 10.",
+      "missable": true,
+      "online": false,
+      "when": "Errar a abordagem com Irene nos capítulos 6 ou 8 perde."
+    },
+    "ACH_TEAMDRAKE_TITLE": {
+      "how": "Conheça Algernon Drake e aceite a ajuda dele.",
+      "missable": true,
+      "online": false,
+      "when": "Se recusar a ajuda, só em outra jogada."
+    },
+    "ACH_DOCTOR_TITLE": {
+      "how": "No capítulo 8, jogando como médica, fale com todos os pacientes e familiares até as falas se repetirem, incluindo os dois irmãos.",
+      "missable": true,
+      "online": false,
+      "when": "Só durante o trecho da médica no capítulo 8."
+    },
+    "ACH_BOATPUZZLE_TITLE": {
+      "how": "No capítulo 8, resolva o enigma da maquete do navio no escritório do Fuller.",
+      "missable": true,
+      "online": false,
+      "when": "Só enquanto você está no escritório do Fuller."
+    },
+    "ACH_BLUEPILL_TITLE": {
+      "how": "Junte as 6 garrafinhas azuis, a primeira já no capítulo 1. A última fica por volta do capítulo 9.",
+      "missable": true,
+      "online": false,
+      "when": "Garrafa deixada numa área que ficou para trás não volta."
+    },
+    "ACH_ALLBOOKS_TITLE": {
+      "how": "Leia os três livros profanos, entre os capítulos 6 e 9.",
+      "missable": true,
+      "online": false,
+      "when": "Livro deixado para trás não volta."
+    },
+    "ACH_WHISKY_TITLE": {
+      "how": "Não beba nada de álcool do começo ao fim. Isso também conta para os finais.",
+      "missable": true,
+      "online": false,
+      "when": "Um único gole anula."
+    },
+    "ACH_TRUTHSEEKER_TITLE": {
+      "how": "No capítulo 10, na cela, aceite o que o Leviatã revela.",
+      "missable": true,
+      "online": false,
+      "when": "Recusando as revelações no capítulo 10, só em outra jogada."
+    },
+    "ACH_DRAKESURVIVED_TITLE": {
+      "how": "No confronto do capítulo 10, use a lanterna na criatura na terceira rodada para salvar o Drake.",
+      "missable": true,
+      "online": false,
+      "when": "Se Drake morrer no confronto, perdeu."
+    },
+    "ACH_MATRIARCHY_TITLE": {
+      "how": "No capítulo 11, com a Cat, bata em um dos homens para fazer os suspeitos falarem.",
+      "missable": true,
+      "online": false,
+      "when": "Resolvendo sem violência no capítulo 11, perde."
+    },
+    "ACH_MITCHELL_TITLE": {
+      "how": "No capítulo 12, na fuga pelo cais, leve um kit médico do depósito para Mitchell.",
+      "missable": true,
+      "online": false,
+      "when": "Só durante a fuga do capítulo 12."
+    },
+    "ACH_CAPTAIN_TITLE": {
+      "how": "No capítulo 13, na estação baleeira, abra o baú do marinheiro antes de atravessar a ponte.",
+      "missable": true,
+      "online": false,
+      "when": "Passada a ponte na estação baleeira, não há volta."
+    },
+    "ACH_DIARIES_TITLE": {
+      "how": "Junte os 5 diários de Margaret Wyckwood, até o capítulo 13.",
+      "missable": true,
+      "online": false,
+      "when": "Diário deixado numa área que ficou para trás não volta."
+    },
+    "ACH_MURAL_TITLE": {
+      "how": "Examine todos os murais da tribo desaparecida; há nos capítulos 2, 4 e 14.",
+      "missable": true,
+      "online": false,
+      "when": "Mural ignorado fica para trás quando o capítulo termina."
+    },
+    "ACH_OCCULTISM_TITLE": {
+      "how": "Pegue os itens ocultistas (os Segredos Estranhos, 15 segundo um guia) espalhados dos capítulos 3 a 9.",
+      "missable": true,
+      "online": false,
+      "when": "Item deixado numa área que ficou para trás não volta."
+    },
+    "ACH_TOC_TITLE": {
+      "how": "Encontre 20 itens escondidos. Ajuda investir em Encontrar o Oculto e vasculhar toda sala com o ícone de interrogação.",
+      "missable": true,
+      "online": false,
+      "when": "A contagem vale na jogada e áreas passadas não reabrem."
+    },
+    "ACH_TOUCHEVERYTHING_TITLE": {
+      "how": "Inspecione 50 itens. Examine tudo o que der em cada sala.",
+      "missable": true,
+      "online": false,
+      "when": "A contagem vale na jogada e áreas passadas não reabrem."
+    },
+    "ACH_TRUTH_TITLE": {
+      "how": "Escolha a resposta em R'lyehiano toda vez que ela aparecer (guias contam 9). Para as opções surgirem, leia os livros e encare o que abala a sanidade do Pierce.",
+      "missable": true,
+      "online": false,
+      "when": "Deixar passar uma única resposta em R'lyehiano perde."
+    },
+    "ACH_CTHULHU_TITLE": {
+      "how": "No final, escolha invocar Cthulhu. É o final padrão, sem requisitos.",
+      "missable": true,
+      "online": false,
+      "when": "Só um final por vez: escolhendo outro, este fica para nova jogada ou save copiado."
+    },
+    "ACH_COUNTERRITUAL_TITLE": {
+      "how": "Final do contrarritual. Sem beber, aceite Drake e o salve, leia os livros, responda em R'lyehiano, aceite o conhecimento do Leviatã e mate Bradley.",
+      "missable": true,
+      "online": false,
+      "steps": [
+        "Nunca beba.",
+        "Aceite a ajuda de Drake e salve-o no capítulo 10.",
+        "Leia os três livros profanos.",
+        "Mate Bradley."
+      ],
+      "when": "Depende de escolhas desde o começo e é um final excludente."
+    },
+    "ACH_SUICIDE_TITLE": {
+      "how": "Um dos finais de recusa. Guias pedem: sem beber, todos os livros, verdade para Bradley, sempre R'lyehiano, ajuda de Drake e salvá-lo.",
+      "missable": true,
+      "online": false,
+      "when": "Depende de escolhas desde o começo e é um final excludente."
+    },
+    "ACH_REFUSAL_TITLE": {
+      "how": "O outro final de recusa (Adeus). Os guias divergem nos requisitos: confira as opções disponíveis na escolha final e salve uma cópia do progresso no capítulo 9 ou 10.",
+      "missable": true,
+      "online": false,
+      "when": "Depende de escolhas anteriores e é um final excludente."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1553552784",
+      "title": "Steam Community: Achievement guide, 49/49"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2550043297",
+      "title": "Steam Community: Logros 100% (Call of Cthulhu)"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1815979118",
+      "title": "Steam Community: All 4 Endings In Single Playthrough"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/call-of-cthulhu/guide/",
+      "title": "PlayStationTrophies: Call of Cthulhu Trophy Guide (trechos da busca)"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "appId": 1850570,
+  "name": "DEATH STRANDING DIRECTOR'S CUT",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina leva de 70 a 130 horas em uma jogada e nenhuma conquista é perdível. A maior parte do tempo vai em levar todas as instalações ao nível máximo e fazer entregas com nota alta. Algumas pedem jogar online.",
+  "playthroughs": 1,
+  "estHours": 100,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Siga os pedidos até o Episódio 14. No caminho, saia experimentando as ações de cada sistema.",
+      "achievements": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014",
+        "015",
+        "024",
+        "033",
+        "045",
+        "050",
+        "059"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Ações de uma vez só",
+      "body": "Faça no meio da campanha as interações rápidas do quarto, do BB e do mundo.",
+      "achievements": [
+        "016",
+        "021",
+        "022",
+        "026",
+        "028",
+        "037",
+        "042",
+        "046",
+        "047",
+        "051",
+        "052",
+        "053",
+        "054",
+        "056",
+        "058",
+        "060",
+        "040"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Recursos online",
+      "body": "Deixe o jogo conectado para curtidas, doações, pedidos de suprimento e cargas de outros jogadores.",
+      "achievements": [
+        "020",
+        "031",
+        "032",
+        "055",
+        "061",
+        "029"
+      ],
+      "warnings": [
+        "Essas conquistas dependem do servidor do jogo. Jogue conectado."
+      ]
+    },
+    {
+      "title": "Entregas e conexões",
+      "body": "Depois do final, suba todas as instalações fazendo entregas premium no Difícil, usando tirolesas. Várias conquistas de contagem saem juntas.",
+      "achievements": [
+        "017",
+        "018",
+        "019",
+        "025",
+        "027",
+        "030",
+        "048",
+        "049",
+        "038",
+        "039",
+        "036",
+        "034",
+        "041",
+        "043",
+        "044"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coletáveis e construção",
+      "body": "Feche chips de memória, fabricação e estruturas, depois a platina.",
+      "achievements": [
+        "023",
+        "035",
+        "057",
+        "062",
+        "000"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "000": {
+      "how": "Sai sozinha depois de todas as outras.",
+      "missable": false,
+      "online": false
+    },
+    "001": {
+      "how": "Vem com a história: termine o Prólogo: Portador.",
+      "missable": false,
+      "online": false
+    },
+    "002": {
+      "how": "Vem com a história: termine o Episódio 1: Bridget.",
+      "missable": false,
+      "online": false
+    },
+    "003": {
+      "how": "Vem com a história: termine o Episódio 2: Amelie.",
+      "missable": false,
+      "online": false
+    },
+    "004": {
+      "how": "Vem com a história: termine o Episódio 3: Fragile.",
+      "missable": false,
+      "online": false
+    },
+    "005": {
+      "how": "Vem com a história: termine o Episódio 4: Unger.",
+      "missable": false,
+      "online": false
+    },
+    "006": {
+      "how": "Vem com a história: termine o Episódio 5: Mama.",
+      "missable": false,
+      "online": false
+    },
+    "007": {
+      "how": "Vem com a história: termine o Episódio 6: Deadman.",
+      "missable": false,
+      "online": false
+    },
+    "008": {
+      "how": "Vem com a história: termine o Episódio 7: Clifford.",
+      "missable": false,
+      "online": false
+    },
+    "009": {
+      "how": "Vem com a história: termine o Episódio 8: Heartman.",
+      "missable": false,
+      "online": false
+    },
+    "010": {
+      "how": "Vem com a história: termine o Episódio 9: Higgs.",
+      "missable": false,
+      "online": false
+    },
+    "011": {
+      "how": "Vem com a história: termine o Episódio 10: Die-Hardman.",
+      "missable": false,
+      "online": false
+    },
+    "012": {
+      "how": "Vem com a história: termine o Episódio 11: Clifford Unger.",
+      "missable": false,
+      "online": false
+    },
+    "013": {
+      "how": "Vem com a história: termine o Episódio 12: Bridges.",
+      "missable": false,
+      "online": false
+    },
+    "014": {
+      "how": "Vem com a história: termine o Episódio 13: Sam Strand.",
+      "missable": false,
+      "online": false
+    },
+    "015": {
+      "how": "Vem com a história: termine o Episódio 14: Lou.",
+      "missable": false,
+      "online": false
+    },
+    "016": {
+      "how": "Conclua um pedido padrão qualquer.",
+      "missable": false,
+      "online": false
+    },
+    "017": {
+      "how": "Conclua 36 pedidos padrão diferentes.",
+      "missable": false,
+      "online": false
+    },
+    "018": {
+      "how": "Faça 10 entregas especiais (premium) com nota Legend ou maior em cada categoria, na dificuldade Difícil. Sai junto no caminho para a próxima. Entregas da história não contam.",
+      "missable": false,
+      "online": false
+    },
+    "019": {
+      "how": "Faça 20 entregas premium com Legend of Legends ou maior em cada categoria, mirando nota S no Difícil. Pode trocar a dificuldade no meio do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "020": {
+      "how": "Faça um pedido de suprimentos no menu, jogando online. Libera no Episódio 2.",
+      "missable": false,
+      "online": true
+    },
+    "021": {
+      "how": "A partir do Pedido 24, escolha num terminal um pedido padrão para robô. Leva cerca de uma hora e conclui quando você volta a usar um terminal ou entrega algo.",
+      "missable": false,
+      "online": false
+    },
+    "022": {
+      "how": "Construa qualquer estrutura. Uma placa não gasta nada.",
+      "missable": false,
+      "online": false
+    },
+    "023": {
+      "how": "Construa um de cada: placa, escada, âncora, gerador, torre de vigia, abrigo, tirolesa, caixa de correio, ponte, casa segura e estrada. A ponte e a casa do tutorial não contam.",
+      "missable": false,
+      "online": false
+    },
+    "024": {
+      "how": "Vem com a história, no Pedido 4 do Episódio 2.",
+      "missable": false,
+      "online": false
+    },
+    "025": {
+      "how": "Conecte todas as instalações à rede, incluindo as opcionais das regiões Central e Leste.",
+      "missable": false,
+      "online": false
+    },
+    "026": {
+      "how": "Suba uma instalação ao nível 3 de conexão fazendo entregas para ela. Sai cedo.",
+      "missable": false,
+      "online": false
+    },
+    "027": {
+      "how": "Leve todas as instalações ao nível máximo (5 estrelas). É a tarefa mais longa: entregas premium pesadas e uma rede de tirolesas ajudam muito.",
+      "missable": false,
+      "online": false
+    },
+    "028": {
+      "how": "Dê uma curtida num personagem ou numa estrutura ou placa de outro jogador.",
+      "missable": false,
+      "online": false
+    },
+    "029": {
+      "how": "Some 2.400 curtidas na tela de resultado. Sai jogando.",
+      "missable": false,
+      "online": false
+    },
+    "030": {
+      "how": "Some 50.000 curtidas na tela de resultado. Costuma sair enquanto você maximiza as instalações.",
+      "missable": false,
+      "online": false
+    },
+    "031": {
+      "how": "Ache uma carga perdida com o escâner e entregue no destino indicado no item.",
+      "missable": false,
+      "online": true
+    },
+    "032": {
+      "how": "Num terminal, abra o armário compartilhado e doe uma arma ou equipamento. Precisa estar online e libera depois do Pedido 4.",
+      "missable": false,
+      "online": true
+    },
+    "033": {
+      "how": "Vem com a história, no Pedido 8, quando você recicla cristais quirais.",
+      "missable": false,
+      "online": false
+    },
+    "034": {
+      "how": "Restaure um chip de memória. Eles aparecem pelos e-mails das instalações conforme o nível de conexão sobe.",
+      "missable": false,
+      "online": false
+    },
+    "035": {
+      "how": "Restaure todos os chips de memória. Suba o nível das instalações e use um guia de localização para os que faltarem.",
+      "missable": false,
+      "online": false
+    },
+    "036": {
+      "how": "Vem ao subir a conexão das instalações, que entregam fichas de personalização. O Centro de Distribuição a oeste de Capital Knot no nível 3 é um exemplo.",
+      "missable": false,
+      "online": false
+    },
+    "037": {
+      "how": "Entre numa fonte termal e sente para tomar banho. Há 7 no jogo original, uma delas a sudoeste do Diretor de Cinema, na Região Central.",
+      "missable": false,
+      "online": false
+    },
+    "038": {
+      "how": "Leia 100 mensagens no mapa, em Correio. Chegam mais depois de dormir no quarto particular.",
+      "missable": false,
+      "online": false
+    },
+    "039": {
+      "how": "Leia 100 entrevistas no menu de dados. Elas vêm da história, das instalações e de chips de memória.",
+      "missable": false,
+      "online": false
+    },
+    "040": {
+      "how": "Atordoe todos os inimigos de um acampamento de MULAs. O do sul de Lake Knot City é uma boa opção, com o rifle não letal ou atropelando com veículo.",
+      "missable": false,
+      "online": false
+    },
+    "041": {
+      "how": "Chegue a 5 estrelas de conexão com o BB: interaja no quarto, acalme quando chorar e cuide da saúde dele. Sobe com o tempo.",
+      "missable": false,
+      "online": false
+    },
+    "042": {
+      "how": "Faça o BB curtir você. No quarto, use o espelho da pia e faça uma careta para a foto, ou dê saltos bem longos.",
+      "missable": false,
+      "online": false
+    },
+    "043": {
+      "how": "Chegue ao nível 10 em qualquer categoria de avaliação. Sai jogando.",
+      "missable": false,
+      "online": false
+    },
+    "044": {
+      "how": "Chegue ao nível 60 em todas as categorias. A categoria de conexão depende de curtidas de outros jogadores, então jogue online.",
+      "missable": false,
+      "online": true
+    },
+    "045": {
+      "how": "Derrote um apanhador. Há um inevitável no fim do Pedido 16: jogue as granadas que receber.",
+      "missable": false,
+      "online": false
+    },
+    "046": {
+      "how": "Tire a carga, sente e segure o botão de dormir até cochilar, num lugar seguro.",
+      "missable": false,
+      "online": false
+    },
+    "047": {
+      "how": "Fabrique botas num terminal e calce pelo menu de carga.",
+      "missable": false,
+      "online": false
+    },
+    "048": {
+      "how": "Entregue 700 itens. Vem naturalmente enquanto maximiza as instalações.",
+      "missable": false,
+      "online": false
+    },
+    "049": {
+      "how": "Entregue 3.000 kg no total. Vem naturalmente.",
+      "missable": false,
+      "online": false
+    },
+    "050": {
+      "how": "Percorra 80 km e depois conclua um pedido. Sai durante a história.",
+      "missable": false,
+      "online": false
+    },
+    "051": {
+      "how": "Depois do Episódio 9, vá à instalação de Peter Englert, a oeste de Lake Knot City, e ache a casa do Higgs.",
+      "missable": false,
+      "online": false
+    },
+    "052": {
+      "how": "Com o cortador de cordão, liberado na altura do Pedido 46, chegue perto de uma EP sem ser notado, usando o escâner parado, e corte o cordão.",
+      "missable": false,
+      "online": false
+    },
+    "053": {
+      "how": "Ache um portador na metade leste da Região Central, dê curtidas, coloque carga na frente dele e aceite o item que ele oferecer.",
+      "missable": false,
+      "online": false
+    },
+    "054": {
+      "how": "Quando o BB chorar, por exemplo depois de um tombo, segure para pegar ele e embale até parar.",
+      "missable": false,
+      "online": false
+    },
+    "055": {
+      "how": "Jogando online, grite em vários lugares até outro portador responder.",
+      "missable": false,
+      "online": true
+    },
+    "056": {
+      "how": "Pegue carga contaminada perto do Negociante de Sucata, leve ao grande lago de piche ao sul e jogue dentro.",
+      "missable": false,
+      "online": false
+    },
+    "057": {
+      "how": "Aprimore até o máximo geradores, torres, casas seguras, abrigos, tirolesas, caixas de correio e pontes. Estradas não contam. Vale salvar antes de retirar materiais.",
+      "missable": false,
+      "online": false
+    },
+    "058": {
+      "how": "Fora de casa, abra o menu do item de urinar e use. O banheiro do quarto não conta.",
+      "missable": false,
+      "online": false
+    },
+    "059": {
+      "how": "Conclua sua primeira estrada no Pedido 25, aceito em Lake Knot City.",
+      "missable": false,
+      "online": false
+    },
+    "060": {
+      "how": "No quarto particular, abra o reprodutor de música e toque qualquer faixa.",
+      "missable": false,
+      "online": false
+    },
+    "061": {
+      "how": "Chegue ao nível 1 de elo social (Bridge Link). É online e libera depois do Pedido 9.",
+      "missable": false,
+      "online": true
+    },
+    "062": {
+      "how": "Fabrique todas as armas e equipamentos, leve cada um na mochila e dirija cada veículo uma vez. Um projeto de triciclo vem do chip de memória nº 31.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/?p=63304",
+      "title": "PowerPyx: Death Stranding Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.gamepressure.com/death-stranding/list-of-trophies/z0cc8b",
+      "title": "Gamepressure: Death Stranding, lista de troféus"
+    },
+    {
+      "url": "https://www.trueachievements.com/forum/viewthread.aspx?tid=1608767",
+      "title": "TrueAchievements (fórum): Death Stranding DC sem conquistas perdíveis"
+    }
+  ]
+}

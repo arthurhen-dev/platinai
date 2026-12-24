@@ -1,0 +1,410 @@
+{
+  "appId": 2531310,
+  "name": "The Last of Us Part II Remastered",
+  "updatedAt": "2026-12-24",
+  "summary": "A lista toda pede umas três campanhas: a normal, o Novo Jogo+ e uma em ordem cronológica. A história normal leva de 25 a 35 horas, e o modo Sem Volta soma pelo menos mais 10. Só a Morte Permanente exige cuidado antes de começar a partida. O que mais pega é vencer uma Sessão Diária no Punitivo, com uma tentativa por dia.",
+  "playthroughs": 3,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeira campanha",
+      "body": "Jogue no Muito Leve se quiser, porque nada aqui depende da dificuldade. Reviste tudo atrás de suplementos e peças, e foque uma linha de habilidades e uma arma por vez. Fabrique cada item novo assim que abrir. Perto do final, faça um save manual e não grave mais por cima dele.",
+      "achievements": [
+        "e14d12d8927fbd2c",
+        "204e4c1ee51b6a07",
+        "2d6569ede7d17770",
+        "45bba2c391f00d12",
+        "fbd1da865d471d2d",
+        "fc5a4394a4d0be88",
+        "fc83fac37f883617",
+        "e3c4431765a23351",
+        "2da134a5e6bc978d",
+        "1138aa8adde81250"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Momentos e lugares certos",
+      "body": "Cada uma acontece em um ponto específico da história, e a lista abaixo segue a ordem do jogo. Dá para pegar todas na primeira campanha. O que escapar, repita pela seleção de capítulo.",
+      "achievements": [
+        "b2a79af5f233bb5b",
+        "f8918ec19b87ee8b",
+        "5dc6d6f47a272277",
+        "8891ee926ae1b565",
+        "a766d6827fc49df6",
+        "18d9354036db6ce9"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coleção completa",
+      "body": "Terminada a história, abra a seleção de capítulo e veja os contadores de cada um. Volte só onde falta algo: o que você pega fica guardado no perfil. Carregar um capítulo antigo esconde os seguintes, e é aí que aquele save manual do final salva o dia.",
+      "achievements": [
+        "a099b15586491172",
+        "8ffc8f4d799425ea",
+        "33de1de1d726fc49",
+        "5843b084be7082dc",
+        "c0d24f9fb9077a92",
+        "f790fb4c2a2a9b49",
+        "184195e5ee9a6256"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+",
+      "body": "As melhorias completas não cabem em uma campanha só, então comece o Novo Jogo+ com tudo que já tem. Para as duas conquistas de desafio, dá para ligar Punitivo e Morte Permanente por capítulo nessa mesma volta. Se preferir ir com calma, faça a Morte Permanente à parte, no Muito Leve.",
+      "achievements": [
+        "2f682b37a2b25139",
+        "5277dc4b24372152",
+        "a737812719505877",
+        "93fdd2aa441b3810",
+        "e8bc687bba578315"
+      ],
+      "warnings": [
+        "A Morte Permanente só pode ser ligada na hora de começar a partida. Confira a opção antes de confirmar."
+      ]
+    },
+    {
+      "title": "Sem Volta",
+      "body": "É o modo de sobrevivência em sessões de seis confrontos, com chefe no último. Tudo desta etapa sai no Muito Leve, e a sessão personalizada deixa escolher modo, inimigos e chefe. Vá trocando de personagem para somar vitórias, chefes e trilhas ao mesmo tempo. Anote quem já venceu e quais modificadores já fez.",
+      "achievements": [
+        "2d739b55e48b842b",
+        "4b5ae3618151cff6",
+        "da06055935f48b2d",
+        "3c3aa67c51e27182",
+        "12cfb1c7fbbbb9f6",
+        "0b6ff02570a96ef4",
+        "7c639d8b14cdda67",
+        "7da7a21ceef09e7c",
+        "5d0f395078b72f79",
+        "a88b004b212d9783",
+        "daab7f22a6c14e26"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Marlene, Bill e as Sessões Diárias",
+      "body": "Com o modo já dominado, libere os dois personagens da Parte I e faça as três conquistas deles. Depois encare a Sessão Diária, primeiro na dificuldade mais baixa e por fim no Punitivo. Morrer no Sem Volta encerra a sessão, mas nada fica perdido: é só começar outra.",
+      "achievements": [
+        "ba6f10c110fb474c",
+        "bf716ef3df16eb2b",
+        "a354908d55bee4da",
+        "17dd99fd1f7cef57",
+        "d24303ab9bc23650"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "A história em ordem cronológica",
+      "body": "Fica para o final porque é uma campanha inteira de novo, agora com os fatos na ordem em que aconteceram. Jogue no Muito Leve e aproveite para rever a história com calma.",
+      "achievements": [
+        "d4401d9ef9c06ed7"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "e14d12d8927fbd2c": {
+      "how": "Compre uma melhoria de arma em qualquer bancada. Dá para fazer logo no começo.",
+      "missable": false,
+      "online": false
+    },
+    "204e4c1ee51b6a07": {
+      "how": "Gaste seus primeiros suplementos em qualquer habilidade do menu de melhorias.",
+      "missable": false,
+      "online": false
+    },
+    "2d6569ede7d17770": {
+      "how": "Junte 5 cartas nos capítulos da Ellie. As da Abby são moedas, então não procure com ela.",
+      "missable": false,
+      "online": false
+    },
+    "45bba2c391f00d12": {
+      "how": "Interaja com 12 bancadas. Sai no meio do caminho para a conquista de todas elas.",
+      "missable": false,
+      "online": false
+    },
+    "fbd1da865d471d2d": {
+      "how": "Complete uma linha inteira de habilidades. Escolha uma e jogue todos os suplementos nela antes de abrir outra.",
+      "missable": false,
+      "online": false
+    },
+    "fc5a4394a4d0be88": {
+      "how": "Leve uma arma ao máximo. Concentre as peças nela, em vez de distribuir um pouco para cada.",
+      "missable": false,
+      "online": false
+    },
+    "fc83fac37f883617": {
+      "how": "Compre 25 habilidades no mesmo save. Vem naturalmente na primeira campanha se você vasculhar atrás de suplementos.",
+      "missable": false,
+      "online": false
+    },
+    "e3c4431765a23351": {
+      "how": "Junte 5 moedas na parte da Abby. A primeira está em uma caçamba no zoológico, em \"The Park\".",
+      "missable": false,
+      "online": false
+    },
+    "2da134a5e6bc978d": {
+      "how": "Fabrique os 12 itens, contando os da Ellie e os da Abby, na mesma campanha. Bomba atordoante e de fumaça contam como um só. Alguns jogadores precisaram repetir algum item no Novo Jogo+ para ela cair.",
+      "missable": false,
+      "online": false
+    },
+    "1138aa8adde81250": {
+      "how": "Chegue aos créditos na ordem normal da história. Qualquer dificuldade vale, inclusive a Muito Leve.",
+      "missable": false,
+      "online": false
+    },
+    "b2a79af5f233bb5b": {
+      "how": "No capítulo \"Downtown\", visite os 10 pontos do mapa em uma passada só. Antes, pegue o mapa de Seattle no trailer de obras de \"The Gate\". Tem fama de não registrar: se acontecer, repita o capítulo e passe por todos de novo.",
+      "steps": [
+        "Westlake Bank (entre no cofre-forte), Ruins e Valiant Music Shop",
+        "Dome (a sinagoga, por dentro), Military Tent e Gate West 2",
+        "Ruston Coffee: pegue a chave no banheiro",
+        "Barko's Pet Store: abra com essa chave",
+        "Waterfalls",
+        "Courthouse: precisa entrar pela janela"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "f8918ec19b87ee8b": {
+      "how": "No capítulo \"Downtown\", entre no Westlake Bank e abra o cofre-forte com 60-23-06. O anel está em uma gaveta aberta do lado direito, perto do fundo.",
+      "missable": false,
+      "online": false
+    },
+    "5dc6d6f47a272277": {
+      "how": "No capítulo \"The Birthday Gift\", pegue o chapéu marrom na entrada do museu, perto da lojinha. Coloque nos dinossauros, pegando de volta a cada vez, e depois use o comando para pôr no Joel. Faça antes de passar para a área do espaço.",
+      "missable": false,
+      "online": false
+    },
+    "8891ee926ae1b565": {
+      "how": "No começo da parte da Abby, no estádio, aceite o desafio do Manny no estande de tiro e passe de 85 pontos. A mira assistida ajuda. Se perder, reinicie o ponto de controle antes de sair pela porta.",
+      "missable": false,
+      "online": false
+    },
+    "a766d6827fc49df6": {
+      "how": "Está em \"Hostile Territory\", no restaurante Ruby Dragon, em Chinatown. É uma peça em forma de ovo.",
+      "steps": [
+        "Entre no Ruby Dragon e suba a escada",
+        "Elimine os Estaladores",
+        "Pule para a varanda do outro lado",
+        "Entre na sala com o buraco no chão e pegue a peça na mesinha"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "18d9354036db6ce9": {
+      "how": "No capítulo \"Winter Visit\", use o arco de brinquedo no aquário e acerte pelo menos 11 alvos antes do tempo acabar. Não deu, reinicie ali mesmo.",
+      "missable": false,
+      "online": false
+    },
+    "a099b15586491172": {
+      "how": "São 8 para achar, 4 com a Ellie e 4 com a Abby. Cada um abre uma linha nova de habilidades, então valem a parada.",
+      "missable": false,
+      "online": false
+    },
+    "8ffc8f4d799425ea": {
+      "how": "São 12 armas. Três são fáceis de deixar para trás porque ficam fora do caminho.",
+      "steps": [
+        "Ellie: a escopeta no cofre-forte do Westlake Bank, em \"Downtown\"",
+        "Abby: a pistola de caça no depósito escondido de \"On Foot\"",
+        "Abby: a escopeta de cano duplo embaixo da loja em Chinatown"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "33de1de1d726fc49": {
+      "how": "São 14 cofres na história, contando o cofre-forte do Westlake Bank. Abra cada um na primeira passagem, com uma lista de senhas do lado se não quiser caçar as pistas. O portão East 2 e o teclado dos túneis não entram na conta.",
+      "missable": false,
+      "online": false
+    },
+    "5843b084be7082dc": {
+      "how": "São 25 bancadas. Só chegar e interagir já conta, mesmo sem peça para gastar.",
+      "missable": false,
+      "online": false
+    },
+    "c0d24f9fb9077a92": {
+      "how": "São 48 cartas, todas nos capítulos da Ellie. Confira o contador de cada capítulo antes de ir embora.",
+      "missable": false,
+      "online": false
+    },
+    "f790fb4c2a2a9b49": {
+      "how": "São 32 moedas dos estados americanos, todas na parte da Abby. O contador de cada capítulo mostra onde ficou faltando.",
+      "missable": false,
+      "online": false
+    },
+    "184195e5ee9a6256": {
+      "how": "São 127 artefatos e 20 registros do diário da Ellie. Cuidado com os registros: são ações da Ellie em certos lugares, não itens para pegar, e por isso passam batido.",
+      "missable": false,
+      "online": false
+    },
+    "2f682b37a2b25139": {
+      "how": "Compre todas as habilidades das 10 linhas, com a Ellie e com a Abby, no mesmo save. São 1.900 suplementos e uma campanha rende uns 80%. O resto vem no Novo Jogo+, e a seleção de capítulo não ajuda nisso.",
+      "missable": false,
+      "online": false
+    },
+    "5277dc4b24372152": {
+      "how": "Leve as 12 armas ao máximo, no mesmo save. São 1.920 peças, mais do que uma campanha dá. No Novo Jogo+, melhore primeiro as armas que chegam tarde, para não precisar ir até o fim de novo.",
+      "missable": false,
+      "online": false
+    },
+    "a737812719505877": {
+      "how": "Sai com as outras 25 conquistas da história normal. Punitivo, Morte Permanente, Sem Volta e a ordem cronológica ficam fora da conta.",
+      "missable": false,
+      "online": false
+    },
+    "93fdd2aa441b3810": {
+      "how": "Comece uma história ou um Novo Jogo+ com a Morte Permanente ligada e vá até o fim. A opção \"por capítulo\" já vale e é a mais leve: morreu, volta só ao começo daquele capítulo. Pode ser no Muito Leve, ou junto com o Punitivo. Não dá para fazer save manual nesse modo.",
+      "missable": true,
+      "when": "Só dá para ligar a Morte Permanente ao começar a partida. Se já começou sem ela, fica para outra campanha.",
+      "online": false
+    },
+    "e8bc687bba578315": {
+      "how": "Termine a história no Punitivo, que já aparece liberado ao começar. Vá de Novo Jogo+ para levar suas melhorias, e use a acessibilidade à vontade: ficar invisível enquanto está deitada é a maior ajuda. Escolha a dificuldade no início e, por garantia, não mexa nela até os créditos.",
+      "missable": null,
+      "online": false
+    },
+    "2d739b55e48b842b": {
+      "how": "Em um só confronto de Assalto, mate com 5 armas diferentes. Cada tipo de arma branca conta separado. Deixe para o fim da sessão, quando o arsenal está maior.",
+      "missable": false,
+      "online": false
+    },
+    "4b5ae3618151cff6": {
+      "how": "Mate 12 em um único confronto de Caçada, sem somar com outros. Infectados e mapa pequeno facilitam, e a Abby no soco resolve rápido.",
+      "missable": false,
+      "online": false
+    },
+    "da06055935f48b2d": {
+      "how": "Tire nota S em um confronto qualquer. Não levar dano e matar todo mundo é o que mais pesa. Assalto contra humanos, no Muito Leve, é um bom lugar.",
+      "missable": false,
+      "online": false
+    },
+    "3c3aa67c51e27182": {
+      "how": "Na Resistência, seu companheiro precisa terminar com mais de 70% da vida. Fique colado nele e derrube primeiro quem estiver indo na direção dele. Faça no Muito Leve.",
+      "missable": false,
+      "online": false
+    },
+    "12cfb1c7fbbbb9f6": {
+      "how": "Na Captura, chegue ao cofre e abra sem matar ninguém, antes do tempo acabar. Passe escondido, distraia quem estiver no caminho e só lute depois que a conquista cair.",
+      "missable": false,
+      "online": false
+    },
+    "0b6ff02570a96ef4": {
+      "how": "Cumpra cinco apostas, os objetivos extras dos confrontos, na mesma sessão de seis confrontos. Escolha no quadro os caminhos com aposta simples.",
+      "missable": false,
+      "online": false
+    },
+    "7c639d8b14cdda67": {
+      "how": "São seis chefes, um por sessão completa, e eles aparecem em ordem fixa até você liberar todos.",
+      "steps": [
+        "Baiacu do fliperama",
+        "Infestação no teatro",
+        "Capitão dos Cascavéis",
+        "Baiacu da garagem",
+        "Elite Serafita",
+        "Rei dos Ratos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "7da7a21ceef09e7c": {
+      "how": "Vença uma sessão inteira, chefe incluso, com cada um dos 10 personagens originais. O jogo não mostra quem já venceu, então anote. Bill e Marlene chegaram depois e não estão nessa lista.",
+      "steps": [
+        "Dina: 2 confrontos com a Ellie. Jesse: 3 com a Dina",
+        "Tommy: 3 com o Jesse. Joel: 4 com o Tommy",
+        "Lev: 2 com a Abby. Yara: 3 com o Lev",
+        "Mel: 3 com a Yara. Manny: 4 com a Mel"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "5d0f395078b72f79": {
+      "how": "Vença um confronto com cada um dos 26 modificadores. Só vitória conta. Vá marcando em uma lista sua os que já fez. Há relatos de travar em 25 de 26: vencer um confronto misterioso com vários modificadores costuma resolver.",
+      "missable": false,
+      "online": false
+    },
+    "a88b004b212d9783": {
+      "how": "Feche as trilhas de desafio de Ellie, Dina, Jesse, Tommy e Joel. Tem coisa como matar com molotov e comprar as seis armas de fogo em uma sessão. Em geral, dá para cumprir com qualquer personagem.",
+      "missable": false,
+      "online": false
+    },
+    "daab7f22a6c14e26": {
+      "how": "Feche as trilhas de Abby, Lev, Yara, Mel e Manny. Pedem, por exemplo, confrontos só no corpo a corpo, abates com flecha explosiva e cura com kit médico. Olhe o menu de desafios antes de montar cada sessão.",
+      "missable": false,
+      "online": false
+    },
+    "ba6f10c110fb474c": {
+      "how": "A trilha da Parte I gira em torno da Marlene e do Bill, e também é ela que libera os dois. As entregas são caixas de correio azuis que pedem itens fabricados e aparecem em Assalto, Caçada e Resistência. Os guias divergem na ordem, então siga o que o menu de desafios mostrar.",
+      "steps": [
+        "Com qualquer personagem, some 5 apostas e 3 entregas",
+        "Com a Marlene, cumpra 5 apostas em uma sessão só",
+        "Com o Bill, faça 3 entregas, guardando material para fabricar o que pedirem"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "bf716ef3df16eb2b": {
+      "how": "Libere a Marlene e use o rifle de assalto que já vem com ela. Junte munição antes e procure uma Caçada ou um Assalto com bastante gente. São 15 abates no mesmo confronto, todos com o rifle, sem finalizar no soco.",
+      "missable": false,
+      "online": false
+    },
+    "a354908d55bee4da": {
+      "how": "Libere o Bill e faça entregas nas caixas azuis até a escopeta dele aparecer no esconderijo, o que depende de sorte. Monte uma sessão personalizada que termine no Baiacu do fliperama. O último tiro precisa ser dessa escopeta: fogo ou outra arma no golpe final não conta.",
+      "missable": false,
+      "online": false
+    },
+    "17dd99fd1f7cef57": {
+      "how": "Vença a Sessão Diária do começo ao fim, chefe incluso, em qualquer dificuldade. Você joga sozinho, mas ela pede internet. Abre depois de 9 sessões e dá uma tentativa por dia: perdeu, espere a de amanhã.",
+      "missable": false,
+      "online": false
+    },
+    "d24303ab9bc23650": {
+      "how": "A mesma Sessão Diária, agora no Punitivo, também com internet e uma chance por dia. É a mais difícil da lista. Treine antes no Punitivo em sessão personalizada com o mesmo personagem e guarde um explosivo para o chefe.",
+      "missable": false,
+      "online": false
+    },
+    "d4401d9ef9c06ed7": {
+      "how": "No menu principal, escolha o modo cronológico, comece do zero e vá até o fim, em qualquer dificuldade. É uma campanha à parte: seleção de capítulo não serve. De brinde, libera visuais de Uncharted para Joel e Tommy no Sem Volta.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/the-last-of-us-2-trophy-guide-roadmap/",
+      "title": "PowerPyx: The Last of Us 2 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/the-last-of-us-2-remastered-no-return-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: The Last of Us 2 Remastered, No Return DLC Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/the-last-of-us-part-ii-remastered/",
+      "title": "Nerd Burglars: The Last of Us Part II Remastered Trophy Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/the-last-of-us-part-ii-grounded-and-permadeath-guide/",
+      "title": "Nerd Burglars: The Last of Us Part II Grounded and Permadeath Guide"
+    },
+    {
+      "url": "https://thelastofus.fandom.com/wiki/Difficulty",
+      "title": "The Last of Us Wiki: Difficulty"
+    },
+    {
+      "url": "https://www.naughtydog.com/blog/the_last_of_us_part_ii_grounded_update",
+      "title": "Naughty Dog: The Last of Us Part II Grounded Update"
+    },
+    {
+      "url": "https://consolepulse.com/playstation/the-last-of-us/guides/the-last-of-us-part-2-trophy-roadmap",
+      "title": "Console Pulse: The Last of Us Part 2 Trophy Roadmap"
+    },
+    {
+      "url": "https://www.sportskeeda.com/esports/the-last-us-part-2-remastered-how-get-this-make-you-all-nostalgic-trophy-no-return",
+      "title": "Sportskeeda: How to get the This Make You All Nostalgic trophy in No Return"
+    },
+    {
+      "url": "https://www.playstation.com/en-id/games/the-last-of-us-part-ii-remastered/no-return/",
+      "title": "PlayStation: The Last of Us Part II Remastered, No Return"
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "appId": 2208920,
+  "name": "Assassin's Creed Valhalla",
+  "updatedAt": "2026-12-24",
+  "summary": "É uma das platinas mais longas da série: só o jogo base passa de 120 horas, e o 100% da Steam ainda pede as DLCs e um Novo Jogo+. Os guias não apontam nenhuma conquista perdível no jogo atualizado. O que mais pega é o 100% dos territórios.",
+  "playthroughs": 2,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Começo: Noruega e assentamento",
+      "body": "Faça o prólogo, vá para a Inglaterra e comece a erguer Ravensthorpe. Pegue cedo a investida correndo.",
+      "achievements": [
+        "ACValhalla_Ach_1",
+        "ACValhalla_Ach_2",
+        "ACValhalla_Ach_13",
+        "ACValhalla_Ach_14",
+        "ACValhalla_Ach_18",
+        "ACValhalla_Ach_28",
+        "ACValhalla_Ach_27",
+        "ACValhalla_Ach_33",
+        "ACValhalla_Ach_44",
+        "ACValhalla_Ach_15",
+        "ACValhalla_Ach_16",
+        "ACValhalla_Ach_22",
+        "ACValhalla_Ach_19"
+      ],
+      "warnings": [
+        "Salve à mão em vários momentos: relatos de coletável bugado podem travar o 100% de um território."
+      ]
+    },
+    {
+      "title": "Arcos da Inglaterra e exploração",
+      "body": "Feche cada região antes de ir para a próxima, matando os membros da Ordem pelo caminho.",
+      "achievements": [
+        "ACValhalla_Ach_3",
+        "ACValhalla_Ach_4",
+        "ACValhalla_Ach_5",
+        "ACValhalla_Ach_6",
+        "ACValhalla_Ach_7",
+        "ACValhalla_Ach_8",
+        "ACValhalla_Ach_11",
+        "ACValhalla_Ach_9",
+        "ACValhalla_Ach_10",
+        "ACValhalla_Ach_12",
+        "ACValhalla_Ach_30",
+        "ACValhalla_Ach_20",
+        "ACValhalla_Ach_21",
+        "ACValhalla_Ach_23",
+        "ACValhalla_Ach_25",
+        "ACValhalla_Ach_32",
+        "ACValhalla_Ach_35",
+        "ACValhalla_Ach_36"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fim da limpeza do jogo base",
+      "body": "Complete os territórios, o assentamento e as coleções.",
+      "achievements": [
+        "ACValhalla_Ach_17",
+        "ACValhalla_Ach_24",
+        "ACValhalla_Ach_26",
+        "ACValhalla_Ach_29",
+        "ACValhalla_Ach_31",
+        "ACValhalla_Ach_34",
+        "ACValhalla_Ach_37",
+        "ACValhalla_Ach_38",
+        "ACValhalla_Ach_39",
+        "ACValhalla_Ach_40",
+        "ACValhalla_Ach_41",
+        "ACValhalla_Ach_42",
+        "ACValhalla_Ach_43",
+        "ACValhalla_Ach_45",
+        "ACValhalla_Ach_46",
+        "ACValhalla_Ach_47",
+        "ACValhalla_Ach_48",
+        "ACValhalla_Ach_49",
+        "ACValhalla_Ach_50"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios de Maestria e Tumbas",
+      "body": "Conteúdo das atualizações gratuitas. Pode ser feito a qualquer momento depois de chegar à Inglaterra.",
+      "achievements": [
+        "ACValhalla_Ach_60",
+        "ACValhalla_Ach_61",
+        "ACValhalla_Ach_82",
+        "ACValhalla_Ach_71",
+        "ACValhalla_Ach_72",
+        "ACValhalla_Ach_92"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLCs Ira dos Druidas e Cerco de Paris",
+      "body": "Cada campanha pede também o 100% da região para as conquistas maiores.",
+      "achievements": [
+        "ACValhalla_Ach_51",
+        "ACValhalla_Ach_52",
+        "ACValhalla_Ach_53",
+        "ACValhalla_Ach_54",
+        "ACValhalla_Ach_55",
+        "ACValhalla_Ach_56",
+        "ACValhalla_Ach_57",
+        "ACValhalla_Ach_58",
+        "ACValhalla_Ach_59",
+        "ACValhalla_Ach_62",
+        "ACValhalla_Ach_63",
+        "ACValhalla_Ach_64",
+        "ACValhalla_Ach_65",
+        "ACValhalla_Ach_66",
+        "ACValhalla_Ach_67",
+        "ACValhalla_Ach_68",
+        "ACValhalla_Ach_69",
+        "ACValhalla_Ach_70"
+      ],
+      "warnings": [
+        "Há relatos de bug em alguns itens do Cerco de Paris, como os gatos e o Auroque. Mantenha o jogo atualizado."
+      ]
+    },
+    {
+      "title": "DLCs Dawn of Ragnarök e A Saga Esquecida",
+      "body": "Ragnarök é uma campanha com região própria. A Saga Esquecida é um modo de tentativas repetidas, então o que faltar fica para a próxima rodada.",
+      "achievements": [
+        "ACValhalla_Ach_73",
+        "ACValhalla_Ach_74",
+        "ACValhalla_Ach_75",
+        "ACValhalla_Ach_76",
+        "ACValhalla_Ach_77",
+        "ACValhalla_Ach_78",
+        "ACValhalla_Ach_79",
+        "ACValhalla_Ach_80",
+        "ACValhalla_Ach_81",
+        "ACValhalla_Ach_83",
+        "ACValhalla_Ach_84",
+        "ACValhalla_Ach_85",
+        "ACValhalla_Ach_86",
+        "ACValhalla_Ach_87",
+        "ACValhalla_Ach_88",
+        "ACValhalla_Ach_89",
+        "ACValhalla_Ach_90",
+        "ACValhalla_Ach_91"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+",
+      "body": "Por último, comece o Novo Jogo+, melhore o Equipamento Divino e termine a história de novo.",
+      "achievements": [
+        "ACValhalla_Ach_94",
+        "ACValhalla_Ach_93"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACValhalla_Ach_1": {
+      "how": "Vem com a história: termine o Prólogo.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_2": {
+      "how": "Vem com a história: saia da Noruega para a Inglaterra.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_3": {
+      "how": "Vem com a história: termine o arco de Cambridge.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_4": {
+      "how": "Vem com a história: termine o arco de Lunden.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_5": {
+      "how": "Vem com a história: termine o arco da Ânglia Oriental.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_6": {
+      "how": "Vem com a história: termine o arco de Kent.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_7": {
+      "how": "Vem com a história: termine o arco de Sussex.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_8": {
+      "how": "Vem com a história: termine o arco de Winchester.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_9": {
+      "how": "Faça as missões de Asgard e Jotunheim.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_10": {
+      "how": "Faça a linha de A Profecia até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_11": {
+      "how": "Vem com a história: termine o arco de Hampshire.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_12": {
+      "how": "Mate os 45 membros da Ordem dos Anciões.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_13": {
+      "how": "Sai na primeira incursão na Inglaterra: pegue todos os baús marcados em amarelo na área.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_14": {
+      "how": "Fale com o personagem no quartel junto ao rio, em Ravensthorpe, e crie seu Jomsviking.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_15": {
+      "how": "Resolva um quebra-cabeça de pedras (menir), marcado como Mistério.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_16": {
+      "how": "Complete 3 desafios de montes de pedra (moledros), que são Mistérios.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_17": {
+      "how": "Pegue 5 recompensas de mapas de tesouro escondido do jogo base.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_18": {
+      "how": "Deslize 150 m numa descida de neve em Rygjafylke, na Noruega.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_19": {
+      "how": "Derrote uma das Filhas de Lerion.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_20": {
+      "how": "Fique em pé no cavalo (agache em cima dele) e assassine um inimigo sem descer. Treine nos bonecos de palha do escritório dos Ocultos.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_21": {
+      "how": "Faça 10 abates silenciosos seguidos sem entrar em combate. Ledecestre é um bom lugar e o assassinato em cadeia ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_22": {
+      "how": "Conclua 10 eventos do mundo, que são Mistérios.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_23": {
+      "how": "Enquanto você está pegando fogo, mate 3 soldados de nível alto (caveira vermelha) sem quebrar o escudo. Werham, em Hamtunscire, na dificuldade fácil, serve.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_24": {
+      "how": "Feche 100% dos territórios: todas as Riquezas, Mistérios e Artefatos. Termine cada região antes de seguir e salve à mão com frequência.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_25": {
+      "how": "Com o dracar, abalroe e destrua 5 barcos em menos de 2 minutos. O rio ao sul de Botolphston, em Lincolnshire, serve.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_26": {
+      "how": "Chegue a 280 de Poder gastando pontos de habilidade. A história dá cerca de 180, o resto vem de Mistérios e XP.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_27": {
+      "how": "Compre a habilidade de investida correndo (topo da árvore vermelha) e atravesse 30 objetos quebráveis.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_28": {
+      "how": "Suba o assentamento ao nível 3. Sai na história, depois da Ânglia Oriental.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_29": {
+      "how": "Construa todos os prédios e termine a história para chegar ao nível 6.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_30": {
+      "how": "Mate os seis da Ordem do ramo da direita (Kjotve, Leofgifu, Hunta, Irmã Frideswid, Avgos e Vicelin), prometa aliança a Vinlândia no mapa e mate Gorm lá.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_31": {
+      "how": "Coloque um enfeite em cada um dos 16 totens de Ravensthorpe. Pode repetir o mesmo item.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_32": {
+      "how": "Em área de desconfiança, misture-se aos monges e passe perto de um guarda. Em Colcestre os monges que rodam o lago funcionam.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_33": {
+      "how": "Equipe 8 aptidões, que você acha como Riquezas.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_34": {
+      "how": "Junte lingotes e materiais e, no ferreiro, leve uma peça até o nível máximo com todos os encaixes.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_35": {
+      "how": "Em Venonis (Ledecestrescire), suba no pilar do artefato romano com um destruidor no topo, atire no cadeado da segunda escada e deixe ele arremessar você. Salve antes.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_36": {
+      "how": "Pegue um vaga-lume à noite e solte no lago da cachoeira, à direita da cabana da vidente, em Ravensthorpe.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_37": {
+      "how": "Construa o museu, fale com Octaviano e leve todos os artefatos romanos para ele.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_38": {
+      "how": "Vença todos os jogadores de Orlog espalhados pelo mundo. Use um guia de localização.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_39": {
+      "how": "Pesque com a linha um peixe de cada tipo.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_40": {
+      "how": "Chegue ao nível 400 e gaste o primeiro ponto de Maestria.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_41": {
+      "how": "Jogue uma tocha para acender os 10 braseiros apagados da Muralha de Adriano.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_42": {
+      "how": "Vença todos os repentes. A maioria é Mistério, mas o de Alvis, no assentamento, é à parte.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_43": {
+      "how": "Siga os passos para tirar Excalibur da pedra.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_44": {
+      "how": "Complete uma anomalia do Animus, que aparece como Mistério.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_45": {
+      "how": "Construa os estábulos, compre a aula de natação e nade 3 km montado no cavalo.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_46": {
+      "how": "Complete as 10 anomalias do Animus e assista ao vídeo. Uma delas, em Hordafylke, só aparece depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_47": {
+      "how": "Derrote todos os animais alfa do jogo base, marcados como Mistérios.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_48": {
+      "how": "Destrua 10 símbolos amaldiçoados, que contam como Artefatos.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_49": {
+      "how": "Derrote as três Filhas de Lerion, leve as adagas até a estátua na Ânglia Oriental, na última sala subterrânea, e abra o baú do elmo.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_50": {
+      "how": "Junte as 5 peças do conjunto de Thor, incluindo a capa que exige a Ordem inteira morta, vista tudo e tire o martelo da pedra em Hordafylke, na Noruega.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_51": {
+      "how": "Ira dos Druidas: feche 100% da Irlanda (Riquezas, Mistérios e Artefatos).",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_52": {
+      "how": "Ira dos Druidas: termine a campanha. Sai depois da missão \"The Cost of Betrayal\".",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_53": {
+      "how": "Ira dos Druidas: derrote os 10 Filhos de Danu. Os fragmentos de âmbar vêm junto.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_54": {
+      "how": "Ira dos Druidas: use um altar e vença os druidas de uma Provação da Morrigan.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_55": {
+      "how": "Ira dos Druidas: entregue mercadorias irlandesas a Azar, em Dublin, até a reputação 5.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_56": {
+      "how": "Ira dos Druidas: mate a única cobra da Irlanda, dentro de um vaso vermelho numa igreja abandonada nos pântanos de Meath.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_57": {
+      "how": "Ira dos Druidas: complete 10 Ordens Reais. Seis vêm na história e as outras quatro você pega nos postos comerciais.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_58": {
+      "how": "Ira dos Druidas: equipe uma foice em cada mão. Uma vem de um baú no sul de Connacht e outra de um Mistério no nordeste de Connacht.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_59": {
+      "how": "Ira dos Druidas: junte o conjunto completo do Campeão de Dublin.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_60": {
+      "how": "Ganhe sua primeira medalha de ouro no Desafio de Maestria (Parte 1). O modo pode ser repetido quantas vezes quiser.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_61": {
+      "how": "Pegue ouro em todos os Desafios de Maestria da Parte 1.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_62": {
+      "how": "O Cerco de Paris: termine a campanha, de 5 capítulos.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_63": {
+      "how": "O Cerco de Paris: feche 100% da Frância (40 Riquezas, 20 Mistérios e 9 Artefatos).",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_64": {
+      "how": "O Cerco de Paris: derrote os três nobres francos, nos ícones azuis de Melunois, Amienois e Evresin.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_65": {
+      "how": "O Cerco de Paris: faça 20 Missões Rebeldes com Pierre, em Melun, até a Infâmia 4.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_66": {
+      "how": "O Cerco de Paris: ache as três chaves nos Mistérios de escavação e entre na sede dos Assassinos.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_67": {
+      "how": "O Cerco de Paris: faça o Mistério do animal lendário perto de Amiens e derrote o Auroque Fantasma. Veneno e fogo ajudam.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_68": {
+      "how": "O Cerco de Paris: vista o conjunto completo do Ceifador, das Missões Rebeldes, e mate alguém com a foice.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_69": {
+      "how": "O Cerco de Paris: faça carinho nos quatro gatos de Évreux, sem capuz. Se estiver dormindo, espere acordar.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_70": {
+      "how": "O Cerco de Paris: conclua 10 Missões Rebeldes. Sai no caminho da Infâmia máxima.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_71": {
+      "how": "Conclua uma Tumba dos Caídos na Inglaterra. A primeira começa a oeste do cais de Ravensthorpe.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_72": {
+      "how": "Conclua três Tumbas dos Caídos.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_73": {
+      "how": "Dawn of Ragnarök: feche Riquezas, Mistérios e Artefatos das quatro regiões de Svartalfheim.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_74": {
+      "how": "Dawn of Ragnarök: termine a campanha.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_75": {
+      "how": "Dawn of Ragnarök: melhore o Extrai-hugr até o máximo.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_76": {
+      "how": "Dawn of Ragnarök: conte a Kara um conto com pelo menos quatro Vanglórias.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_77": {
+      "how": "Dawn of Ragnarök: mate 30 inimigos usando um atgeir.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_78": {
+      "how": "Dawn of Ragnarök: descubra todos os Abrigos.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_79": {
+      "how": "Dawn of Ragnarök: purifique a Armadura Amaldiçoada de Hreidmar.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_80": {
+      "how": "Dawn of Ragnarök: teleporte-assassine dois inimigos e fuja voando sem ser visto.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_81": {
+      "how": "Dawn of Ragnarök: voe até um Monólito de Muspelheim.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_82": {
+      "how": "Pegue ouro em todos os Desafios de Maestria, incluindo os da primeira atualização.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_83": {
+      "how": "A Saga Esquecida: derrote Hel usando o traje Penalidade de Draugr.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_84": {
+      "how": "A Saga Esquecida: faça as três linhas (Skjaldmaer, Dani o Morto e Brodir) ao longo de várias tentativas.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_85": {
+      "how": "A Saga Esquecida: vença Nidhogg sem usar nenhum Santuário de Alce. Pode tentar em qualquer rodada.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_86": {
+      "how": "A Saga Esquecida: depois da missão de Dani, complete os confrontos de Dókkerland. Pode somar em várias rodadas.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_87": {
+      "how": "A Saga Esquecida: derrube 10 inimigos de beiradas com o Chute de Týr, que aparece de forma aleatória.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_88": {
+      "how": "A Saga Esquecida: depois de Nidhogg, vá a Nidheim e encontre o Senescal de Hel.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_89": {
+      "how": "A Saga Esquecida: compre cada uma das 8 Graças de Nar pelo menos uma vez, somando as rodadas.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_90": {
+      "how": "A Saga Esquecida: derrote Hel.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_91": {
+      "how": "A Saga Esquecida: sai na primeira morte, quando você volta ao Acampamento de Odin.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_92": {
+      "how": "Conclua as seis Tumbas dos Caídos (quatro da atualização 1.4 e duas da 1.6.1).",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_93": {
+      "how": "Depois de liberar o Novo Jogo+, termine a história principal dentro dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACValhalla_Ach_94": {
+      "how": "Melhore ao máximo uma peça de Equipamento Divino, gastando Mithril.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-valhalla-trophy-guide-roadmap/",
+      "title": "PowerPyx: Assassin's Creed Valhalla Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://platget.com/guides/assassins-creed-valhalla-trophy-guide/",
+      "title": "PlatGet: Assassin's Creed Valhalla Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-valhalla-wrath-of-the-druids-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Wrath of the Druids"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-valhalla-siege-of-paris-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Siege of Paris"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-valhalla-dawn-of-ragnarok-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Dawn of Ragnarok"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-valhalla-the-forgotten-saga-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: The Forgotten Saga"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-valhalla-how-to-get-mjolnir-thors-hammer/",
+      "title": "PowerPyx: How to Get Mjolnir"
+    },
+    {
+      "url": "https://www.pushsquare.com/guides/assassins-creed-valhalla-tombs-of-the-fallen-locations-and-rewards",
+      "title": "Push Square: Tombs of the Fallen"
+    },
+    {
+      "url": "https://trophieshunter.com/games/assassin-s-creed-valhalla-xbox/achievements/full-master",
+      "title": "TrophiesHunter: Full Master"
+    },
+    {
+      "url": "https://games.gg/news/assassins-creed-valhalla-new-game-plus/",
+      "title": "GAMES.GG: Valhalla adds New Game+"
+    },
+    {
+      "url": "https://gamerguides.com/assassins-creed-valhalla/psn-trophies/roadmap",
+      "title": "Gamer Guides: AC Valhalla, roteiro de troféus"
+    }
+  ]
+}

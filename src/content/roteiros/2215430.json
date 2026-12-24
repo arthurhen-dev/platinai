@@ -1,7 +1,7 @@
 {
   "appId": 2215430,
   "name": "Ghost of Tsushima DIRECTOR'S CUT",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "Nada se perde e a dificuldade não importa. O jogo base leva de 40 a 60 horas e a Ilha Iki mais 8 a 10, mas na Steam os 100% também pedem terminar a história de novo no Novo Jogo+ e jogar o modo Lendas, que é multiplayer. O que mais pega é o Lendas: Incursão e ranque 20 em todas as funções.",
   "playthroughs": 2,
   "estHours": 70,
@@ -495,52 +495,52 @@
     },
     "_autoGenTrophy_0055": {
       "how": "No modo Lendas, conclua qualquer missão de história.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0056": {
       "how": "No modo Lendas, conclua todas as histórias na mesma dificuldade. Escolha a mais baixa e vá até o fim nela.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0057": {
       "how": "No modo Lendas, leve uma função ao ranque 20. Fique na mesma classe até chegar lá.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0073": {
       "how": "No modo Lendas, vincule uma peça de equipamento a uma classe.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0075": {
       "how": "No modo Lendas, consiga uma peça de equipamento amaldiçoada e purifique.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0074": {
       "how": "No modo Lendas, jogue Rivais e vença uma partida.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0076": {
       "how": "No modo Lendas, em uma única partida de Rivais, invoque cinco Vultos contra o time adversário.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0054": {
       "how": "No modo Lendas, passe da onda final de uma Sobrevivência na dificuldade Ouro.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0052": {
       "how": "No modo Lendas, conclua os 3 capítulos da Incursão. Vá com um grupo que se comunica.",
-      "missable": null,
+      "missable": false,
       "online": true
     },
     "_autoGenTrophy_0053": {
       "how": "No modo Lendas, leve todas as funções ao ranque 20. É a parte mais longa do multiplayer.",
-      "missable": null,
+      "missable": false,
       "online": true
     }
   },
@@ -560,6 +560,14 @@
     {
       "url": "https://sportskeeda.com/esports/all-ghost-tsushima-trophies-explained",
       "title": "Sportskeeda: All Ghost of Tsushima trophies explained"
+    },
+    {
+      "url": "https://daynglsgameguides.com/2020/10/18/ghost-of-tsushima-legends-trophy-guide/",
+      "title": "Dayngls' Guides: Ghost of Tsushima Legends Trophy Guide"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/ghost-of-tsushima/guide/",
+      "title": "PlayStationTrophies: Ghost of Tsushima Trophy Guide"
     }
   ]
 }

@@ -1,0 +1,484 @@
+{
+  "appId": 582160,
+  "name": "Assassin's Creed Origins",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina do jogo base leva de 50 a 70 horas em uma jogada, e o 100% da Steam ainda pede as duas DLCs de história e o Discovery Tour. Nenhuma conquista é perdível segundo os guias. O mais demorado é concluir todos os locais.",
+  "playthroughs": 1,
+  "estHours": 75,
+  "stages": [
+    {
+      "title": "História principal e habilidades",
+      "body": "Siga a campanha e compre cedo Alvorecer e Anoitecer, os dardos, Domar Animais, o Arco de Predador aprimorado e uma habilidade de mestre. Vá guardando bugigangas sem vender.",
+      "achievements": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "013",
+        "044",
+        "045",
+        "029",
+        "035",
+        "036",
+        "027",
+        "038",
+        "039",
+        "048"
+      ],
+      "warnings": [
+        "Só venda as bugigangas quando tiver mais de 100 de uma vez, para não precisar juntar tudo de novo."
+      ]
+    },
+    {
+      "title": "Combate, arena e corridas",
+      "body": "Depois de subir de nível, limpe os desafios de luta, a arena, o Hipódromo, os elefantes e os navios.",
+      "achievements": [
+        "015",
+        "016",
+        "017",
+        "018",
+        "019",
+        "020",
+        "021",
+        "026",
+        "032",
+        "034",
+        "037",
+        "024",
+        "025"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Mundo aberto e limpeza",
+      "body": "Revele o mapa e feche os objetivos soltos. Deixe o Velhos Hábitos para depois da história.",
+      "achievements": [
+        "012",
+        "014",
+        "022",
+        "023",
+        "028",
+        "030",
+        "031",
+        "033",
+        "041",
+        "042",
+        "043",
+        "046",
+        "047",
+        "049",
+        "050",
+        "040"
+      ],
+      "warnings": [
+        "Jogadores relatam que antes do patch 1.0.5 concluir locais como Aya travava Velhos Hábitos. Com o jogo atualizado isso foi corrigido."
+      ]
+    },
+    {
+      "title": "DLC Os Ocultos",
+      "body": "Cerca de 6 horas. Faça a história da expansão e aproveite os guardas das fortalezas para os objetivos soltos.",
+      "achievements": [
+        "051",
+        "052",
+        "053",
+        "054",
+        "055",
+        "056",
+        "057",
+        "058"
+      ],
+      "warnings": [
+        "Há relatos de Golpes Cirúrgicos e Novos Recrutas não destravarem. Mantenha o jogo atualizado e confira ao concluir."
+      ]
+    },
+    {
+      "title": "DLC A Maldição dos Faraós",
+      "body": "Cerca de 8 horas. Termine a história da DLC, suba até o 55 e feche os locais de Serket.",
+      "achievements": [
+        "062",
+        "063",
+        "064",
+        "065",
+        "066",
+        "067"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Discovery Tour",
+      "body": "É um modo separado, sem combate, aberto pelo menu principal. Faça os 20 passeios de Daily Life trocando de personagem.",
+      "achievements": [
+        "059",
+        "060",
+        "061"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "001": {
+      "how": "Vem com a história: termine o Prólogo.",
+      "missable": false,
+      "online": false
+    },
+    "002": {
+      "how": "Vem com a história: termine a missão \"Aya\".",
+      "missable": false,
+      "online": false
+    },
+    "003": {
+      "how": "Vem com a história: termine a missão \"Pompeu Magno\".",
+      "missable": false,
+      "online": false
+    },
+    "004": {
+      "how": "Vem com a história: termine a missão \"As Mentiras do Escaravelho\".",
+      "missable": false,
+      "online": false
+    },
+    "005": {
+      "how": "Vem com a história: termine a missão \"A Hiena\".",
+      "missable": false,
+      "online": false
+    },
+    "006": {
+      "how": "Vem com a história: termine a missão \"As Mandíbulas do Crocodilo\".",
+      "missable": false,
+      "online": false
+    },
+    "007": {
+      "how": "Vem com a história: termine a missão \"A Face do Lagarto\".",
+      "missable": false,
+      "online": false
+    },
+    "008": {
+      "how": "Vem com a história: termine a missão \"Consequências\".",
+      "missable": false,
+      "online": false
+    },
+    "009": {
+      "how": "Vem com a história: termine a missão \"Sequência de Sonhos\".",
+      "missable": false,
+      "online": false
+    },
+    "010": {
+      "how": "Vem com a história: termine a missão \"A Pesagem Final\".",
+      "missable": false,
+      "online": false
+    },
+    "011": {
+      "how": "Vem com a última missão principal.",
+      "missable": false,
+      "online": false
+    },
+    "012": {
+      "how": "Equipe só itens lendários: 2 arcos, 2 armas corpo a corpo, escudo, traje e montaria. O traje Sekhmet, da missão \"Dama do Massacre\", é o mais fácil, e cavalos lendários são vendidos nos estábulos depois da habilidade de loja.",
+      "missable": false,
+      "online": false
+    },
+    "013": {
+      "how": "Gaste pontos em um ramo da árvore (Caçador, Guerreiro ou Vidente) até liberar a habilidade de mestre, na ponta.",
+      "missable": false,
+      "online": false
+    },
+    "014": {
+      "how": "Ande pelo deserto entre o meio-dia e a tarde, por exemplo no Grande Mar de Areia, até ter a alucinação da chuva de insetos. É aleatório e pode demorar.",
+      "missable": false,
+      "online": false
+    },
+    "015": {
+      "how": "Vença os 8 eventos da Arena de Crocodilópolis na dificuldade padrão deles: as três rodadas e o chefe dos Irmãos e dos Escravagistas. Faça depois da história.",
+      "missable": false,
+      "online": false
+    },
+    "016": {
+      "how": "Numa luta contra chefe da arena, deixe pouca vida nele, encha a adrenalina e finalize com o Avassalamento.",
+      "missable": false,
+      "online": false
+    },
+    "017": {
+      "how": "Fique em primeiro no total de um torneio do Hipódromo, como o \"Vitória Alada de Nice\", de três corridas. A corrida do tutorial não vale.",
+      "missable": false,
+      "online": false
+    },
+    "018": {
+      "how": "Num torneio do Hipódromo, escolha um rival e jogue o carro contra ele várias vezes, principalmente nas curvas, até destruir.",
+      "missable": false,
+      "online": false
+    },
+    "019": {
+      "how": "Derrote os elefantes Qetesh e Resheph, de nível 40, em Uab Nome. Chegue pelo menos ao 38 e ataque as pernas. Pode baixar a dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "020": {
+      "how": "Mate 3 inimigos com um golpe só, a partir do nível 35: atropele com a montaria um grupo de animais juntinhos, ou empilhe inimigos desacordados e golpeie.",
+      "missable": false,
+      "online": false
+    },
+    "021": {
+      "how": "Com a habilidade do Arco de Predador aprimorado, guie a flecha e mate um inimigo a mais de 60 m. Um marcador no mapa ajuda a medir.",
+      "missable": false,
+      "online": false
+    },
+    "022": {
+      "how": "Visite os 5 locais de eremitas. Eles também contam como locais do mapa e dão ponto de habilidade.",
+      "missable": false,
+      "online": false
+    },
+    "023": {
+      "how": "Deixe um cadáver perto de um predador para ele comer. Os crocodilos perto de Yw servem bem.",
+      "missable": false,
+      "online": false
+    },
+    "024": {
+      "how": "Faça a secundária \"Sete Fazendeiros\", de nível 30, em Uab Nome, ao norte do único ponto de viagem rápida da região.",
+      "missable": false,
+      "online": false
+    },
+    "025": {
+      "how": "Faça a secundária \"Dama do Massacre\", no Lago Mareótis, depois de \"Emboscada no Templo\" e da missão seguinte da linha. Termina numa luta de arena.",
+      "missable": false,
+      "online": false
+    },
+    "026": {
+      "how": "Mate 10 inimigos seguidos sem ser visto. Ache um acampamento com a Senu e, à noite, elimine os que estão dormindo.",
+      "missable": false,
+      "online": false
+    },
+    "027": {
+      "how": "Quebre 100 objetos, como vasos em tumbas e cidades e jarros em acampamentos. Sai sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "028": {
+      "how": "Tire a névoa do mapa inteiro, passando por todas as regiões.",
+      "missable": false,
+      "online": false
+    },
+    "029": {
+      "how": "Conclua uma tumba. A secundária \"Refúgio\" (Hideaway), em Siwa, leva você à primeira.",
+      "missable": false,
+      "online": false
+    },
+    "030": {
+      "how": "No Deserto Negro, ao sul de Siwa, suba até o ponto de interrogação na montanha mais alta.",
+      "missable": false,
+      "online": false
+    },
+    "031": {
+      "how": "Acerte um dardo do sono num leão, dome e leve até um crocodilo.",
+      "missable": false,
+      "online": false
+    },
+    "032": {
+      "how": "Ataque navios, que aparecem em vermelho na água, principalmente no Lago Mareótis, e mate os capitães. São 8.",
+      "missable": false,
+      "online": false
+    },
+    "033": {
+      "how": "Tire uma foto no modo foto em 5 territórios diferentes. Dá para fotografar controlando a Senu.",
+      "missable": false,
+      "online": false
+    },
+    "034": {
+      "how": "Envenene um inimigo de nível 35+ com os dardos e mate com a tocha em até 30 segundos. Há inimigos desse nível em Cirenaica.",
+      "missable": false,
+      "online": false
+    },
+    "035": {
+      "how": "Some 30 minutos usando a Senu. Costuma sair naturalmente.",
+      "missable": false,
+      "online": false
+    },
+    "036": {
+      "how": "Nade 1,5 km, cavalgue 40 km e corra 10 km. Nadar e correr saem jogando; para o resto, use a montaria.",
+      "missable": false,
+      "online": false
+    },
+    "037": {
+      "how": "Com a habilidade que deixa o tempo lento ao mirar no ar, salte e acerte a cabeça de um inimigo. O arco leve é o melhor.",
+      "missable": false,
+      "online": false
+    },
+    "038": {
+      "how": "Acenda a flecha numa fogueira e atire em jarros de óleo perto de inimigos. São 30 mortes, somadas ao longo do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "039": {
+      "how": "Use uma vez cada veículo: barco civil, barco militar, barco a remo, navio de guerra (missão \"Pompeu Magno\"), biga e carro de boi (há em Alexandria).",
+      "missable": false,
+      "online": false
+    },
+    "040": {
+      "how": "Conclua todos os locais do jogo base (394 no guia do PowerPyx). Termine a história antes. A Esfinge pede 50 sílicas das tumbas. O filtro do mapa mostra o que falta.",
+      "missable": false,
+      "online": false
+    },
+    "041": {
+      "how": "Fuja de 3 lutas contra hipopótamos. Há muitos nos rios de Sapi-Res e um covil no sudoeste de Heracleion.",
+      "missable": false,
+      "online": false
+    },
+    "042": {
+      "how": "Resolva um mistério de papiro, do começo ao tesouro.",
+      "missable": false,
+      "online": false
+    },
+    "043": {
+      "how": "Junte mais de 100 bugigangas (repetidas contam) e venda todas de uma vez. Não venda antes disso e faça um backup do save.",
+      "missable": false,
+      "online": false
+    },
+    "044": {
+      "how": "Com a habilidade Alvorecer e Anoitecer, troque entre dia e noite 30 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "045": {
+      "how": "Chegue ao nível 20. Sai com a história e as secundárias.",
+      "missable": false,
+      "online": false
+    },
+    "046": {
+      "how": "Conclua os 12 círculos de pedras da linha da missão \"Promessa de Bayek\".",
+      "missable": false,
+      "online": false
+    },
+    "047": {
+      "how": "Conclua 15 locais submersos. Sincronize mirantes perto do mar e dos rios, como o Lago Mareótis, para achar.",
+      "missable": false,
+      "online": false
+    },
+    "048": {
+      "how": "Mate um phylakes, marcado com um capacete vermelho, e confirme a morte no corpo.",
+      "missable": false,
+      "online": false
+    },
+    "049": {
+      "how": "Faça 20 melhorias de equipamento.",
+      "missable": false,
+      "online": false
+    },
+    "050": {
+      "how": "Com Dardos do Sono e Domar Animais, durma um leão de nível menor que o seu e dome. Há leões fracos em Sap-Meh.",
+      "missable": false,
+      "online": false
+    },
+    "051": {
+      "how": "DLC Os Ocultos: salte do obelisco relógio de sol de Arsínoe para o monte de feno entre 10h e 12h. A sombra no chão marca a hora.",
+      "missable": false,
+      "online": false
+    },
+    "052": {
+      "how": "DLC Os Ocultos: faça 3 assassinatos saindo de tirolesas. Use a Senu para achar guardas embaixo dos cabos.",
+      "missable": false,
+      "online": false
+    },
+    "053": {
+      "how": "DLC Os Ocultos: solte 20 rebeldes das jaulas. O posto da guarnição de Akra, em Alexandria, ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "054": {
+      "how": "DLC Os Ocultos: compre a habilidade da Senu de atormentar e dê um tiro na cabeça de um guarda enquanto ela ataca.",
+      "missable": false,
+      "online": false
+    },
+    "055": {
+      "how": "DLC Os Ocultos: complete a cidadela Muralhas-do-Rei, matando os 2 capitães e o comandante e pegando os 6 tesouros.",
+      "missable": false,
+      "online": false
+    },
+    "056": {
+      "how": "DLC Os Ocultos: assassine Tácito, Ptahmose e Ampélio nas missões principais deles.",
+      "missable": false,
+      "online": false
+    },
+    "057": {
+      "how": "DLC Os Ocultos: faça as secundárias \"Ascenção de Shaqilat\" e \"Sombras do Escaravelho\".",
+      "missable": false,
+      "online": false
+    },
+    "058": {
+      "how": "DLC Os Ocultos: termine a missão principal \"O Bem Maior\".",
+      "missable": false,
+      "online": false
+    },
+    "059": {
+      "how": "No menu principal, abra o Discovery Tour e termine um passeio. Só a última parada precisa ser ouvida inteira.",
+      "missable": false,
+      "online": false
+    },
+    "060": {
+      "how": "No Discovery Tour, conclua os 20 passeios de Daily Life. Dá para escolher pelo passaporte no menu de pausa ou pelo mapa.",
+      "missable": false,
+      "online": false
+    },
+    "061": {
+      "how": "No Discovery Tour, termine passeios com 5 personagens diferentes. Troque de personagem no menu enquanto faz os de Daily Life.",
+      "missable": false,
+      "online": false
+    },
+    "062": {
+      "how": "DLC Maldição dos Faraós: faça as missões principais da DLC e derrote Tutancâmon no Pós-vida.",
+      "missable": false,
+      "online": false
+    },
+    "063": {
+      "how": "DLC Maldição dos Faraós: chegue ao nível 55 fazendo missões principais, secundárias e locais de Tebas.",
+      "missable": false,
+      "online": false
+    },
+    "064": {
+      "how": "DLC Maldição dos Faraós: depois da história da DLC, compre a montaria Mandíbula Eterna por 5.000 no mercador de Set-Ma'at, a leste do Vale dos Reis.",
+      "missable": false,
+      "online": false
+    },
+    "065": {
+      "how": "DLC Maldição dos Faraós: complete os 5 locais de Serket. Suba de nível antes com as secundárias.",
+      "missable": false,
+      "online": false
+    },
+    "066": {
+      "how": "DLC Maldição dos Faraós: faça qualquer melhoria com Fragmentos de Estrela, que caem dos escorpiões grandes em Aaru, dois por vez. A aljava é a mais barata (20 fragmentos).",
+      "missable": false,
+      "online": false
+    },
+    "067": {
+      "how": "DLC Maldição dos Faraós: mate uma múmia com fogo. Os guardas com cara de cachorro nos trechos do Pós-vida perto do Vale dos Reis servem.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-origins-trophy-guide-roadmap/",
+      "title": "PowerPyx: Assassin's Creed Origins Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-origins-the-hidden-ones-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: The Hidden Ones DLC Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/?p=20891",
+      "title": "PowerPyx: The Curse of the Pharaohs DLC Trophy Guide"
+    },
+    {
+      "url": "https://www.truesteamachievements.com/game/Assassins-Creed-Origins/walkthrough/58",
+      "title": "TrueSteamAchievements: Misc Achievements (Discovery Tour)"
+    },
+    {
+      "url": "https://www.gamerguides.com/assassins-creed-origins/guide/miscellaneous/trophies-and-achievements/general-information",
+      "title": "Gamer Guides: AC Origins, troféus (informações gerais)"
+    }
+  ]
+}

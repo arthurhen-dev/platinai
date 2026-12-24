@@ -1,0 +1,692 @@
+{
+  "appId": 2369390,
+  "name": "Far Cry 6",
+  "updatedAt": "2026-12-24",
+  "summary": "A lista tem o jogo base, as três DLCs dos vilões e Lost Between Worlds, em umas 60 a 80 horas. Só o final secreto de Miami é perdível. O que mais pega são as Operações Especiais em Mestria 3 e a espera semanal dos líderes insurgentes.",
+  "playthroughs": 1,
+  "estHours": 70,
+  "stages": [
+    {
+      "title": "Começo: final de Miami e Isla Santuario",
+      "body": "Antes de avançar muito, resolva o final secreto: é o único perdível do jogo. Aproveite a primeira ilha para capturar uma base sem ser visto.",
+      "achievements": [
+        "FC6_Ach_1",
+        "FC6_Ach_2",
+        "FC6_Ach_7"
+      ],
+      "warnings": [
+        "Depois que você zera a história, a saída do mapa vira zona proibida e o final de Miami não sai mais."
+      ]
+    },
+    {
+      "title": "História e bases da FND",
+      "body": "Siga as três frentes da história na ordem que quiser e vá tomando bases, pontos de controle e antiaéreas. O urânio das antiaéreas compra os Supremos.",
+      "achievements": [
+        "FC6_Ach_3",
+        "FC6_Ach_4",
+        "FC6_Ach_5",
+        "FC6_Ach_6",
+        "FC6_Ach_8",
+        "FC6_Ach_9",
+        "FC6_Ach_11",
+        "FC6_Ach_12",
+        "FC6_Ach_43",
+        "FC6_Ach_10",
+        "FC6_Ach_13",
+        "FC6_Ach_50"
+      ],
+      "warnings": [
+        "Depois da história as bases voltam só uma por semana. Deixe para o pós-jogo apenas se tiver paciência."
+      ]
+    },
+    {
+      "title": "Ilha aberta: amigos, coleções e passatempos",
+      "body": "Feita a base da história, limpe o mapa. Melhore os acampamentos, junte os coletáveis e passe pelos minijogos. Nada aqui tem prazo.",
+      "achievements": [
+        "FC6_Ach_48",
+        "FC6_Ach_22",
+        "FC6_Ach_29",
+        "FC6_Ach_30",
+        "FC6_Ach_31",
+        "FC6_Ach_14",
+        "FC6_Ach_15",
+        "FC6_Ach_16",
+        "FC6_Ach_17",
+        "FC6_Ach_19",
+        "FC6_Ach_21",
+        "FC6_Ach_23",
+        "FC6_Ach_24",
+        "FC6_Ach_25",
+        "FC6_Ach_26",
+        "FC6_Ach_27",
+        "FC6_Ach_28",
+        "FC6_Ach_35",
+        "FC6_Ach_40",
+        "FC6_Ach_46",
+        "FC6_Ach_47",
+        "FC6_Ach_49"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios de combate",
+      "body": "Truques para fazer de propósito em postos e estradas. Vários pedem um Supremo ou item específico.",
+      "achievements": [
+        "FC6_Ach_20",
+        "FC6_Ach_32",
+        "FC6_Ach_33",
+        "FC6_Ach_34",
+        "FC6_Ach_36",
+        "FC6_Ach_38",
+        "FC6_Ach_39",
+        "FC6_Ach_41",
+        "FC6_Ach_42",
+        "FC6_Ach_44",
+        "FC6_Ach_45"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Operações Especiais e Insurgência (online)",
+      "body": "Pedem conexão. As Operações podem ser feitas sozinho, mas o Mestria 3 é bem mais fácil em co-op. A Insurgência libera um líder por semana, então comece assim que zerar.",
+      "achievements": [
+        "FC6_Ach_18",
+        "FC6_Ach_37",
+        "FC6_Ach_51",
+        "FC6_Ach_52",
+        "FC6_Ach_53",
+        "FC6_Ach_54",
+        "FC6_Ach_55",
+        "FC6_Ach_56",
+        "FC6_Ach_57",
+        "FC6_Ach_58"
+      ],
+      "warnings": [
+        "Sem atalhos, os 3 líderes insurgentes levam três semanas reais."
+      ]
+    },
+    {
+      "title": "DLCs dos vilões: Vaas, Pagan e Joseph",
+      "body": "São pagas e abrem pela TV dos acampamentos. Todas são roguelite: melhorias ficam, dinheiro some ao morrer. Baixe a dificuldade nas opções, pegue os coletáveis no Nível Mental 1 e feche no 5 sem gastar dinheiro antes de guardar os 8.000.",
+      "achievements": [
+        "FC6_Ach_59",
+        "FC6_Ach_60",
+        "FC6_Ach_61",
+        "FC6_Ach_62",
+        "FC6_Ach_63",
+        "FC6_Ach_64",
+        "FC6_Ach_65",
+        "FC6_Ach_66",
+        "FC6_Ach_67",
+        "FC6_Ach_68",
+        "FC6_Ach_69",
+        "FC6_Ach_70",
+        "FC6_Ach_71",
+        "FC6_Ach_72",
+        "FC6_Ach_73",
+        "FC6_Ach_74",
+        "FC6_Ach_75",
+        "FC6_Ach_76",
+        "FC6_Ach_77",
+        "FC6_Ach_78",
+        "FC6_Ach_79",
+        "FC6_Ach_80",
+        "FC6_Ach_81",
+        "FC6_Ach_82",
+        "FC6_Ach_83",
+        "FC6_Ach_84",
+        "FC6_Ach_85",
+        "FC6_Ach_86",
+        "FC6_Ach_87",
+        "FC6_Ach_88"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC Lost Between Worlds",
+      "body": "Expansão paga, sem nada perdível porque as Fendas se repetem. Junte os 5 fragmentos para pegar o equipamento e depois faça os desafios. A dificuldade Explorador ajuda.",
+      "achievements": [
+        "FC6_Ach_89",
+        "FC6_Ach_90",
+        "FC6_Ach_91",
+        "FC6_Ach_92",
+        "FC6_Ach_93",
+        "FC6_Ach_94",
+        "FC6_Ach_95",
+        "FC6_Ach_96",
+        "FC6_Ach_97",
+        "FC6_Ach_98",
+        "FC6_Ach_99"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "FC6_Ach_1": {
+      "how": "Na campanha solo, personalize Dani.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_2": {
+      "how": "Depois que Clara te der o barco, ainda em Isla Santuario, navegue para mar aberto até sair do mapa e ver o final secreto em Miami. Barco ou avião servem.",
+      "missable": true,
+      "online": false,
+      "when": "Só antes de zerar a história: depois do final, a saída para Miami vira zona proibida."
+    },
+    "FC6_Ach_7": {
+      "how": "Capture uma base da FND sozinho sem ser detectado. Desligue os alarmes no centro de controle quando houver e faça cedo.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_3": {
+      "how": "História: recrute as Lendas de 67 e La Moral.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_4": {
+      "how": "História: recrute os Montero.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_5": {
+      "how": "História: recrute o Máximas Matanzas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_6": {
+      "how": "Termine a história principal e reconquiste Yara.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_8": {
+      "how": "Capture uma base da FND em co-op.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_9": {
+      "how": "Capture todas as bases da FND jogando sozinho. O ideal é fazer antes de terminar a história.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_11": {
+      "how": "Capture 10 pontos de controle.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_12": {
+      "how": "Destrua 16 canhões antiaéreos, com explosivos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_43": {
+      "how": "Numa base da FND, vá ao centro de controle de segurança e desative câmeras e alarmes pelo botão de usar, sem atirar nele. Faça na primeira chance.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_10": {
+      "how": "Entregue 3 caminhões de recursos da FND sem um arranhão. Costa Del Mar, em Madrugada, é uma sugestão.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_13": {
+      "how": "Intercepte 10 caixas de suprimentos militares.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_50": {
+      "how": "Chegue ao ranque de Comandante (nível 14). Vem com a história e as atividades.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_48": {
+      "how": "Construa uma instalação de cada um dos 6 tipos nos acampamentos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_22": {
+      "how": "Melhore por completo uma instalação. O Quartel dos Bandidos é útil porque libera outros itens.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_29": {
+      "how": "Recrute 5 Parças.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_30": {
+      "how": "Guapo vem na missão Juan of a Kind. Chegue perto e faça carinho.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_31": {
+      "how": "Recrute Chicharrón pelas Histórias de Yara que começam em El Este e equipe o traje Fodônico no menu de Parças.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_14": {
+      "how": "Conclua a História de Yara Bênção da Triada.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_15": {
+      "how": "Vença uma rinha de galos em Montero Farm, em Madrugada: são 2 rounds, desviando e contra-atacando.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_16": {
+      "how": "Conclua 3 Grandes Prêmios. Vale repetir a mesma corrida três vezes.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_17": {
+      "how": "Vença uma partida de dominó em Patriotas Peak, em El Este, no fácil mesmo.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_19": {
+      "how": "Mande líderes pelo quadro Los Bandidos no acampamento e conclua 5 operações com sucesso. Escolha as de maior chance.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_21": {
+      "how": "Colete 49 armas únicas. Variantes genéricas compradas não contam.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_23": {
+      "how": "Compre os 7 Supremos com Juan no QG do Libertad, pagando com urânio empobrecido.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_24": {
+      "how": "Compre 15 refeições em La Cantina. Cace com machete ou arco para a carne sair aproveitável.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_25": {
+      "how": "Encontre 15 pendrives.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_26": {
+      "how": "Abra 15 caixas de Criptograma.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_27": {
+      "how": "Consiga os 4 veículos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_28": {
+      "how": "Encontre 13 galos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_35": {
+      "how": "Pesque 10 peixes.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_40": {
+      "how": "Cace os 5 animais míticos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_46": {
+      "how": "Equipe um conjunto completo de equipamento.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_47": {
+      "how": "Instale todas as modificações em uma única arma de gambiarra.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_49": {
+      "how": "Instale 10 peças no veículo principal.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_20": {
+      "how": "A cavalo, faça uma eliminação de veículo com o machete.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_32": {
+      "how": "Recrute Chorizo pelas histórias de Montero Farm e deixe ele distrair 10 inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_33": {
+      "how": "Com a Pressão ativa, elimine 10 soldados. A conta acumula.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_34": {
+      "how": "Mate um tubarão com explosão, como um lança-foguetes. A missão Napoleon de Pequeno, em Madrugada, é uma boa hora.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_36": {
+      "how": "Melhore o Quartel dos Bandidos, compre o equipamento de pulso Techmaster, sabote um alarme e espere um guarda acioná-lo.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_38": {
+      "how": "Elimine 10 soldados das Forças Especiais.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_39": {
+      "how": "Acerte um tanque com PEM (granada ou Supremo), suba nele e tome o controle. A pista de lama no norte de Madrugada é um bom lugar.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_41": {
+      "how": "Deslize 200 m de uma vez numa trilha de lama morro abaixo, segurando o botão de agachar.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_42": {
+      "how": "Atropele 10 soldados.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_44": {
+      "how": "Mate um soldado estando 50 m acima, de paraquedas ou helicóptero. O tenente no rancho das missões de Espada é um alvo citado.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_45": {
+      "how": "Faça soldados envenenados matarem 5 inimigos. Minas de veneno ou o Supremo Fantasma com El Besito resolvem.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_18": {
+      "how": "Conclua uma Operação Especial.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_37": {
+      "how": "Depois da história, conecte-se e derrote 3 líderes insurgentes, um a cada semana.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_51": {
+      "how": "Termine uma Operação sem a PG-240X passar de 50% de temperatura. O mapa Maceo é o indicado.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_52": {
+      "how": "Ache o baú de Moneda escondido, e a chave dele, em qualquer Operação.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_53": {
+      "how": "Nos eventos dos Informantes da Lola, liberte 30 reféns. Dá para somar em Mestria 1.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_54": {
+      "how": "Conclua a Operação Crocodilo em Mestria 3.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_55": {
+      "how": "Conclua a Operação Mesozoico em Mestria 3.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_56": {
+      "how": "Conclua a Operação Los Tres Santos em Mestria 3.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_57": {
+      "how": "Conclua a Operação Puerta del Edén em Mestria 3.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_58": {
+      "how": "Conclua a Operação Maceo em Mestria 3.",
+      "missable": false,
+      "online": true
+    },
+    "FC6_Ach_59": {
+      "how": "Vaas: fuja da mente no Nível Mental 1 juntando as peças da espada e segurando 5 ondas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_60": {
+      "how": "Vaas: faça 25.000 pontos numa volta no nível 5. Os três objetivos principais já bastam.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_61": {
+      "how": "Vaas: tenha 8.000 de Dinheiro sem gastar, na mesma vida.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_62": {
+      "how": "Vaas: descubra os 20 locais. Basta aparecerem no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_63": {
+      "how": "Vaas: desbloqueie as 9 armas do Arsenal, jogando sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_64": {
+      "how": "Vaas: colete as 7 páginas do diário. Ficam salvas entre voltas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_65": {
+      "how": "Vaas: atire nos 10 Chibis. Ficam salvos entre voltas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_66": {
+      "how": "Vaas: assista às 18 visões até o fim. Algumas somem se você passar correndo, e voltam numa nova partida.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_67": {
+      "how": "Vaas: melhore todas as 9 maletas. Venda poderes temporários e faça Desafios no nível 5 para juntar dinheiro.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_68": {
+      "how": "Vaas: fuja no Nível Mental 5.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_69": {
+      "how": "Pagan: fuja no nível 1, juntando os 3 pedaços da máscara e segurando 5 ondas no Palácio Real.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_70": {
+      "how": "Pagan: faça 25.000 pontos numa volta no nível 5.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_71": {
+      "how": "Pagan: tenha 8.000 de Respeito na mesma vida.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_72": {
+      "how": "Pagan: descubra os 21 locais.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_73": {
+      "how": "Pagan: desbloqueie as 9 armas do Arsenal, jogando sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_74": {
+      "how": "Pagan: colete as 7 páginas do diário.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_75": {
+      "how": "Pagan: colete os 10 Chibis.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_76": {
+      "how": "Pagan: colete as 16 visões.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_77": {
+      "how": "Pagan: compre todos os espaços de Poder (10.700 no total) e equipe 8.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_78": {
+      "how": "Pagan: fuja no Nível Mental 5. Dá para pular os níveis 2 a 4.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_79": {
+      "how": "Joseph: fuja da mente pela primeira vez.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_80": {
+      "how": "Joseph: faça 25.000 pontos numa volta, de preferência no nível 5.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_81": {
+      "how": "Joseph: tenha 8.000 de Penitência de uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_82": {
+      "how": "Joseph: descubra todos os locais.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_83": {
+      "how": "Joseph: desbloqueie todas as armas do Arsenal, jogando sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_84": {
+      "how": "Joseph: colete todas as páginas do diário, de preferência no nível 1.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_85": {
+      "how": "Joseph: colete todos os Chibis.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_86": {
+      "how": "Joseph: colete todas as visões.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_87": {
+      "how": "Joseph: compre todos os atributos no Espelho. As árvores 1 e 4 ajudam mais a sobreviver, comece por elas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_88": {
+      "how": "Joseph: fuja no Nível Mental 5.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_89": {
+      "how": "Junte os 5 fragmentos da nave e derrote o Receptáculo de Dunia.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_90": {
+      "how": "Chegue ao fim de cada caminho e pegue as 5 gemas. O mapa mostra para onde vai cada portal.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_91": {
+      "how": "Entre no portal e conclua Fortaleza Fraturada. Sai na primeira vez.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_92": {
+      "how": "Conclua 5 fendas seguidas sem usar centelhas para voltar.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_93": {
+      "how": "Termine uma tentativa em 15 minutos, já com o gancho e os sapatos dos fragmentos.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_94": {
+      "how": "Elimine 25 unidades de defesa com dispositivos, pegando um no baú antes das primeiras fendas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_95": {
+      "how": "Elimine 10 unidades no corpo a corpo numa tentativa do Labirinto.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_96": {
+      "how": "Em Esperanza Submersa, ache o segundo ponto de mergulho, numa sala com inimigos, passe pela igreja submersa e desça até 185 m.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_97": {
+      "how": "Elimine 20 unidades numa tentativa de Morte por Escuridão, sem parar de matar para o sol continuar no alto.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_98": {
+      "how": "Com Fai, exploda 30 unidades, pegando pelo menos duas por bomba. A conta passa entre tentativas.",
+      "missable": false,
+      "online": false
+    },
+    "FC6_Ach_99": {
+      "how": "Termine Combate Colorido sem Dani ficar em estado crítico. Combine a cor do escudo com a munição do inimigo.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/far-cry-6-trophy-guide-roadmap/",
+      "title": "PowerPyx: Far Cry 6 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.xboxachievements.com/game/far-cry-6/guide/",
+      "title": "XboxAchievements: Far Cry 6 Achievement Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3557981846",
+      "title": "Steam Community: Far Cry 6 100% Achievements Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/far-cry-6-vaas-insanity-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Vaas Insanity Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/far-cry-6-pagan-control-trophy-guide-roadmap/",
+      "title": "PowerPyx: Pagan Control Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/far-cry-6-lost-between-worlds-trophy-guide-roadmap/",
+      "title": "PowerPyx: Lost Between Worlds Trophy Guide"
+    },
+    {
+      "url": "https://platget.com/guides/far-cry-6-trophy-guide",
+      "title": "Platget: Far Cry 6"
+    }
+  ]
+}

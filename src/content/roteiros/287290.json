@@ -1,7 +1,7 @@
 {
   "appId": 287290,
   "name": "Resident Evil Revelations 2",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São quatro episódios, cada um com a parte da Claire e a do Barry, que você vai jogar várias vezes: normal, na contagem regressiva, no modo invisível e atrás das medalhas. O que mais pega é pegar todas as medalhas dos quatro episódios e terminar o primeiro só na faca.",
   "playthroughs": null,
   "estHours": null,
@@ -116,12 +116,12 @@
     },
     "ACH_FLAME_NOT_USED": {
       "how": "No episódio 1 da Claire, fuja do centro de detenção sem encostar na válvula do lança-chamas. Os inimigos não param de surgir até você sair, então corra: garrafa explosiva nos grupos e escopeta em quem estiver sozinho.",
-      "missable": true,
+      "missable": false,
       "online": null
     },
     "ACH_GRAP_COMBINATION": {
       "how": "Com a Moira, atordoe um inimigo com a lanterna ou o pé de cabra. Em seguida, bata nele com a Claire. Ele não precisa morrer.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_BOTTLE_FIVE_KILL": {
@@ -131,22 +131,22 @@
         "Destranque a porta do porão",
         "Jogue a garrafa na sala dos insetos"
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SHOT_TWO_KILL": {
       "how": "No episódio 1 do Barry, use a magnum Python, porque a bala atravessa. Espere dois inimigos ficarem em linha, como na garagem perto do começo, e atire.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_HOMU_WEAPON_DEST": {
       "how": "Atire nos braços de lâmina grande das aparições. Os de espinho ou espada pequenos não contam. Repita o fim do episódio 1 do Barry, perto do portão amarelo trancado, com o fuzil de assalto. Leva uns 15 minutos.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_STONE_KILL": {
       "how": "No episódio 1 há um trecho em que a Natalia fica sozinha e mata um inimigo. Mate, reinicie dali e repita até 20.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_ALL_EP2_CLEAR": {
@@ -156,12 +156,12 @@
     },
     "ACH_PEDRO_PAST_KILL": {
       "how": "No episódio 2 da Claire, mate o Pedro transformado. Ele aguenta muito, então use a escopeta de cano duplo e a MP-AB50 que aparecem antes no episódio. Fique longe da broca e jogue granadas quando cercarem você, porque elas não machucam o seu personagem.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_GHOST_KILL": {
       "how": "Mate 20 garretéreas, os insetos invisíveis. A conta soma durante a campanha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_ALL_EP3_CLEAR": {
@@ -171,7 +171,7 @@
     },
     "ACH_MOIRA_NEIL_KILLED": {
       "how": "No fim do episódio 3 da Claire, depois da luta com o Neil, há uma cena interativa. Faça a Moira pegar a arma caída no chão. É só essa escolha que conta.",
-      "missable": true,
+      "missable": false,
       "online": null
     },
     "ACH_FLOOD_GATE_ITEM_GET": {
@@ -182,7 +182,7 @@
         "Com o Barry, pegue o caixote e use para subir a parede do outro lado",
         "Pegue a peça de melhoria que está no alto"
       ],
-      "missable": true,
+      "missable": false,
       "online": null
     },
     "ACH_ALL_EP4_CLEAR": {
@@ -192,147 +192,147 @@
     },
     "ACH_PAST_GHOST_KILL": {
       "how": "No episódio 4 da Claire, no Normal ou acima, mate pelo menos seis garretéreas dentro do monumento antes de seguir.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_FLOOD_GATE_USED": {
       "how": "No episódio 4 do Barry, faça um caminho do aterro de lixo e depois repita o trecho pelo outro.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CAMPAINF_PT_MEDIUM": {
       "how": "Junte 50.000 PB no total. Pegue as pedras preciosas pelo caminho e tire boas notas no fim de cada capítulo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_PROGRESSOR_KILL": {
       "how": "Mate 100 aflitos na campanha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_HOMUNCULUS_KILL": {
       "how": "Mate 100 aparições na campanha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KNIFE_WEAPON_KILL": {
       "how": "Mate 100 inimigos com a faca. O episódio 1 só na faca já adianta bastante.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_BLOW_ATK_KILL": {
       "how": "Acabe com 50 inimigos usando golpes físicos. Atordoe primeiro e bata em seguida.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_GRAP_BLOW_KILL": {
       "how": "Quando um inimigo cair, emende o golpe de finalização. Repita 50 vezes.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_BACK_ATK_KILL": {
       "how": "Chegue por trás sem ser visto e mate 20 inimigos assim.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_LIGHT_ATK": {
       "how": "Com a Moira, foque a lanterna no inimigo até ele ficar atordoado. São 50.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_BAR_WEAPON_KILL": {
       "how": "Com a Moira, dê o golpe final com o pé de cabra em 50 inimigos.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_PROG_JUMPATK_STOP": {
       "how": "Espere o aflito saltar em você e atire com ele ainda no ar. São 30.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_ASSIST_HOLD_HELP": {
       "how": "Quando um inimigo agarrar o parceiro, solte ele. Faça isso dez vezes.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_KNIFE_CLEAR": {
       "how": "Termine o episódio 1 inteiro usando só a faca. No Casual deve ficar mais fácil.",
-      "missable": true,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP1_CLEAR": {
       "how": "Termine o episódio 1 na contagem regressiva. Vá direto ao objetivo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP2_CLEAR": {
       "how": "Termine o episódio 2 na contagem regressiva.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP3_CLEAR": {
       "how": "Termine o episódio 3 na contagem regressiva.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP4_CLEAR": {
       "how": "Termine o episódio 4 na contagem regressiva.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP1_CLEAR": {
       "how": "Termine o episódio 1 no modo invisível.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP2_CLEAR": {
       "how": "Termine o episódio 2 no modo invisível.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP3_CLEAR": {
       "how": "Termine o episódio 3 no modo invisível.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP4_CLEAR": {
       "how": "Termine o episódio 4 no modo invisível.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CHALLENGE_MEDAL_EP1_COMP": {
       "how": "Ganhe todas as medalhas do episódio 1.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CHALLENGE_MEDAL_EP2_COMP": {
       "how": "Ganhe todas as medalhas do episódio 2.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CHALLENGE_MEDAL_EP3_COMP": {
       "how": "Ganhe todas as medalhas do episódio 3.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_CHALLENGE_MEDAL_EP4_COMP": {
       "how": "Ganhe todas as medalhas do episódio 4.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SYS_RAID_MISSION_CLEAR": {
       "how": "Entre no modo de raide e termine uma missão.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SYS_RAID_USE_JUDGMENT": {
       "how": "No modo de raide, mande avaliar um item que você pegou.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "ACH_SYS_RAID_DUNGEON_CLEAR": {
       "how": "No modo de raide, conclua um desafio (Gauntlet) inteiro.",
-      "missable": null,
+      "missable": false,
       "online": null
     }
   },
@@ -356,6 +356,18 @@
     {
       "url": "https://www.gamerevolution.com/guides/67333-resident-evil-revelations-2-ps3-cheats",
       "title": "GameRevolution: Resident Evil Revelations 2, dicas gerais"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/resident-evil-revelations-2-ps4/guide/",
+      "title": "PlayStationTrophies: Resident Evil Revelations 2 Trophy Guide (sem perdíveis)"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/forum/topic/243187-resident-evil-revelations-2-~-trophy-guide-and-road-map/",
+      "title": "PlayStationTrophies forum: guia de Revelations 2"
+    },
+    {
+      "url": "https://dexdotexe.com/resident-evil-revelations-2-trophy-guide/",
+      "title": "DexExe: Resident Evil Revelations 2 Trophy Guide"
     }
   ]
 }
