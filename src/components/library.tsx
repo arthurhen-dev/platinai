@@ -38,7 +38,7 @@ function Platinums({ games }: { games: Game[] }) {
   if (!done.length) return null;
   return (
     <section className="showcase mt-7 rounded-lg px-4 pb-5 pt-4 sm:px-6 sm:pb-6 sm:pt-5" aria-labelledby="platinados">
-      <div className="mb-4 flex items-center justify-between gap-4">
+      <div className="relative z-10 mb-4 flex items-center justify-between gap-4">
         <h2 id="platinados" className="display flex items-center gap-2.5 text-xl">
           <Medal className="size-6 text-blue-ink" /> Platinados
         </h2>
@@ -46,15 +46,20 @@ function Platinums({ games }: { games: Game[] }) {
           Ver {done.length === 1 ? "a platina" : `as ${done.length}`}
         </Link>
       </div>
-      <ul className="scroll-hide -mx-4 flex snap-x gap-4 overflow-x-auto px-4 py-1 sm:-mx-6 sm:gap-5 sm:px-6">
+      {/* Folga em cima e embaixo para a capa crescer e a luz dela se espalhar: lista que rola corta o que passa da borda. */}
+      <ul className="scroll-hide -mx-4 -mb-5 -mt-15 flex snap-x gap-4 overflow-x-auto px-4 pb-6 pt-16 sm:-mx-6 sm:gap-5 sm:px-6">
         {done.slice(0, 30).map((g) => (
           <li key={g.appId} className="w-32 shrink-0 snap-start scroll-ml-6 sm:w-40">
-            <Link href={gameHref(g.appId)} className="group block">
-              <span className="metal shine block rounded-md p-[3px]">
-                <GameCover game={g} large />
+            <Link href={gameHref(g.appId)} data-jogo className="group block">
+              <span className="salta">
+                <span className="metal shine block rounded-md p-[3px]">
+                  <GameCover game={g} large />
+                </span>
               </span>
-              <span className="mt-2 block truncate text-sm font-semibold">{g.name}</span>
-              <span className="nums block text-[0.8125rem] text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
+              <span className="legenda">
+                <span className="mt-2 block truncate text-sm font-semibold">{g.name}</span>
+                <span className="nums block text-[0.8125rem] text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
+              </span>
             </Link>
           </li>
         ))}

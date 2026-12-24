@@ -1,4 +1,9 @@
 {
+  "1.5.0": [
+    "Controle: o jogo escolhido vem para a frente e se ilumina com as cores da capa",
+    "Controle: a capa inclina para o lado em que você anda, e a página desliza até a escolha",
+    "O brilho passa em todo jogo platinado, com o mouse ou com o controle"
+  ],
   "1.4.0": [
     "Botão Jogar na página do jogo: abre o jogo pela Steam",
     "Controle: o foco desce a página inteira, sem travar em etapa fechada nem pular opções",

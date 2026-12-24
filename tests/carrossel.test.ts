@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { frames, glide, offset, path, placeAt, slot } from "@/components/console/carousel";
+import { frames, glide, offset, path, placeAt, push, slot } from "@/components/console/carousel";
 
 const left = (transform: string) => Number(/translateX\((-?[\d.]+)%/.exec(transform)![1]);
 const x = (d: number, n = 20) => left(slot(d, n).transform);
@@ -37,6 +37,17 @@ describe("carrossel do Início", () => {
   });
   it("sabe qual lugar da fila foi clicado", () => {
     expect([-1.8, -1, -0.4, 0.4, 1, 1.8, 3].map(placeAt)).toEqual([-2, -1, -0, 0, 1, 2, 5]);
+  });
+  it("a rolagem da página, mais macia, também não passa do ponto quando os toques somam", () => {
+    let s = { pos: 0, speed: push(400, 9), target: 400 };
+    for (let frame = 0; frame < 180; frame++) {
+      if (frame === 8 || frame === 16) s = { ...s, speed: s.speed + push(400, 9), target: s.target + 400 };
+      const next = glide(s, 1 / 60, 9);
+      expect(next.pos).toBeGreaterThanOrEqual(s.pos - 1e-9);
+      expect(next.pos).toBeLessThanOrEqual(s.target + 1e-6);
+      s = next;
+    }
+    expect(s.pos).toBeCloseTo(1200, 2);
   });
   it("chega ao mesmo lugar com 30 ou 240 quadros por segundo", () => {
     const run = (fps: number) => {

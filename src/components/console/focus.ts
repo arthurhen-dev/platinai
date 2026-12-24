@@ -1,4 +1,5 @@
 import type { Direction } from "@/lib/controle";
+import { center, heading, slideTo } from "./scroll";
 
 const TARGETS = 'a[href], button:not([disabled]), select:not([disabled]), input:not([disabled]):not([type="hidden"]), textarea, summary, [tabindex="0"]';
 /** Barra de abas, topo e rodapé: ficam parados na tela enquanto a página rola. */
@@ -70,16 +71,34 @@ export const shown = (selector: string) => [...document.querySelectorAll<HTMLEle
 const dialog = () => document.querySelector<HTMLElement>('[role="dialog"][data-state="open"]');
 const targets = () => [...(dialog() ?? document).querySelectorAll<HTMLElement>(TARGETS)].filter(reachable);
 
-const smooth = (): ScrollBehavior => {
-  const { motion } = document.documentElement.dataset;
-  return motion === "off" || (motion !== "on" && matchMedia("(prefers-reduced-motion: reduce)").matches) ? "instant" : "smooth";
-};
+/**
+ * O jogo escolhido se ilumina com a própria capa (globals.css, "Jogo escolhido com o controle").
+ * Aqui só vão a imagem dela e o lado de onde a pessoa veio, que é para onde o cartão inclina ao chegar.
+ */
+function light(el: HTMLElement, direction?: Direction) {
+  const card = el.closest<HTMLElement>("[data-jogo]");
+  if (!card) return;
+  const picture = card.querySelector("img");
+  // Ao crescer, a capa é redesenhada em outro tamanho. Sem isto ela some por um quadro enquanto a imagem é reaberta.
+  if (picture) picture.decoding = "sync";
+  const image = picture?.currentSrc;
+  if (image) card.style.setProperty("--capa", `url("${encodeURI(decodeURI(image))}")`);
+  card.style.setProperty("--lean-x", direction === "up" ? "1" : direction === "down" ? "-1" : "0");
+  card.style.setProperty("--lean-y", direction === "left" ? "-1" : direction === "right" ? "1" : "0");
+  card.dataset.luz = "";
+}
+/** Depois que a luz apagou, o cartão volta a não custar nada. */
+export function unlight(el: Element) {
+  const card = el.closest<HTMLElement>("[data-luz]");
+  if (card) setTimeout(() => !card.contains(document.activeElement) && delete card.dataset.luz, 400);
+}
 
-export function land(el: HTMLElement) {
+export function land(el: HTMLElement, direction?: Direction) {
+  light(el, direction);
   el.focus({ preventScroll: true });
   // Nem tudo que parece focável aceita o foco: quem chama tenta o próximo, em vez de travar aqui.
   if (document.activeElement !== el) return false;
-  if (!el.closest("[data-fixed]")) (el.closest("label:has(> input.sr-only)") ?? el).scrollIntoView({ block: "center", inline: "nearest", behavior: smooth() });
+  if (!el.closest("[data-fixed]")) center(el.closest<HTMLElement>("label:has(> input.sr-only)") ?? el);
   return true;
 }
 
@@ -95,8 +114,10 @@ export function start(): boolean {
     seen.find((el) => !el.matches('input[type="search"]')) ??
     content[0] ??
     list[0];
-  first?.focus({ preventScroll: true });
-  return Boolean(first);
+  if (!first) return false;
+  light(first);
+  first.focus({ preventScroll: true });
+  return true;
 }
 
 /** O foco está em algo que a pessoa vê agora? */
@@ -105,16 +126,13 @@ export function focused(): HTMLElement | null {
   return el && el !== document.body && el !== document.documentElement && reachable(el) && onScreen(el) ? el : null;
 }
 
-let goal = { top: 0, until: 0 };
-/** Rola a página. Toques seguidos somam: a rolagem suave não recomeça do meio a cada um. */
+/** Rola a página. Toques seguidos somam: cada um conta a partir de onde o anterior vai parar. */
 export function roll(sign: 1 | -1, screens = STEP): boolean {
   const page = document.documentElement;
   const max = page.scrollHeight - innerHeight;
-  const now = performance.now();
-  const from = now < goal.until ? goal.top : scrollY;
+  const from = heading(page);
   if (sign > 0 ? from >= max - 2 : from <= 2) return false;
-  goal = { top: Math.min(max, Math.max(0, from + sign * innerHeight * screens)), until: now + 450 };
-  scrollTo({ top: goal.top, behavior: smooth() });
+  slideTo(page, "scrollTop", from + sign * innerHeight * screens);
   return true;
 }
 
@@ -145,7 +163,7 @@ export function move(direction: Direction): boolean {
   const content = others.filter((o) => !barred(o.el));
   const bars = others.filter((o) => barred(o.el));
   let a: Box = area(from);
-  const go = (items: typeof others, reach = Infinity) => rank(a, items, direction).some(({ el, ahead }) => ahead <= reach && land(el));
+  const go = (items: typeof others, reach = Infinity) => rank(a, items, direction).some(({ el, ahead }) => ahead <= reach && land(el, direction));
 
   if (barred(from)) {
     // Nas barras, para os lados só há as outras abas. Para cima ou para baixo, volta ao que está à vista.

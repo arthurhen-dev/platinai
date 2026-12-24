@@ -22,11 +22,14 @@ export function stateText(g: Game): string {
 export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; tags?: boolean }) {
   const done = gameState(g) === "completed";
   return (
-    <Link href={gameHref(g.appId)} className="game-card group block min-w-0">
+    <Link href={gameHref(g.appId)} data-jogo className="game-card group block min-w-0">
       {/* Jogo em 100% ganha uma moldura no lugar da barra azul. */}
-      <span className={cn("cover block rounded-md p-[3px]", done ? "metal" : "bg-transparent")}>
-        <GameCover game={g} className="transition-[filter] duration-200 group-hover:brightness-110" />
+      <span className="salta">
+        <span className={cn("cover block rounded-md p-[3px]", done && "metal shine")}>
+          <GameCover game={g} className="transition-[filter] duration-200 group-hover:brightness-110" />
+        </span>
       </span>
+      <span className="legenda">
       <span className="mt-2 block px-[3px]">
         <span className="line-clamp-2 text-sm font-medium leading-snug">{g.name}</span>
       </span>
@@ -41,6 +44,7 @@ export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; 
       </span>
       {g.total > 0 && !done && <ProgressBar unlocked={g.unlocked} total={g.total} label={`Progresso em ${g.name}`} className="mx-[3px] mt-2 w-auto" />}
       {tags && g.tags.length > 0 && <span className="mt-2 block truncate px-[3px] text-xs text-ink-3">{g.tags.slice(0, 2).join(", ")}</span>}
+      </span>
     </Link>
   );
 }
@@ -48,8 +52,12 @@ export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; 
 export function GameRow({ game: g }: { game: Game }) {
   const done = gameState(g) === "completed";
   return (
-    <Link href={gameHref(g.appId)} className="grid grid-cols-[2.5rem_1fr_auto] items-center gap-x-4 border-b border-line py-2.5 hover:bg-panel md:grid-cols-[2.5rem_minmax(0,1fr)_7rem_6rem_12rem_3.5rem] md:px-2">
-      <GameCover game={g} small className={cn("w-10", done && "ring-2 ring-done-2")} />
+    <Link href={gameHref(g.appId)} data-jogo="linha" className="grid grid-cols-[2.5rem_1fr_auto] items-center gap-x-4 border-b border-line py-2.5 hover:bg-panel md:grid-cols-[2.5rem_minmax(0,1fr)_7rem_6rem_12rem_3.5rem] md:px-2">
+      <span className="salta">
+        <span className={cn("block rounded-sm", done && "shine ring-2 ring-done-2")}>
+          <GameCover game={g} small className="w-10" />
+        </span>
+      </span>
       <span className="min-w-0">
         <span className="block truncate font-medium">{g.name}</span>
         <span className="nums text-[0.8125rem] text-ink-2 md:hidden">{stateText(g)}</span>

@@ -91,9 +91,11 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           );
           if (entry.compact) {
             return (
-              <li data-linha key={game.appId} className="relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2.5 pr-2 transition-colors hover:border-edge">
-                <Link href={gameHref(game.appId)} className={cn("w-9 shrink-0 rounded-md p-0.5", done && "metal")} tabIndex={-1} aria-hidden="true">
-                  <GameCover game={game} small />
+              <li data-linha="jogo" key={game.appId} className="relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2.5 pr-2 transition-colors hover:border-edge">
+                <Link href={gameHref(game.appId)} className="salta w-9 shrink-0" tabIndex={-1} aria-hidden="true">
+                  <span className={cn("block rounded-md p-0.5", done && "metal shine")}>
+                    <GameCover game={game} small />
+                  </span>
                 </Link>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline justify-between gap-3">

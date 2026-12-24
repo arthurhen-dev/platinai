@@ -14,6 +14,7 @@ import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { Medal } from "../medal";
 import { offset, placeAt, slot, useCarousel } from "./carousel";
+import { center } from "./scroll";
 import { FadingArt } from "./fading-art";
 
 export interface ConsoleItem {
@@ -162,10 +163,15 @@ function Stage({ items, at, select, go, current: { game } }: View) {
                 onMouseDown={hold}
                 onFocus={() => select(i)}
                 onClick={click(i)}
+                data-jogo="palco"
                 aria-label={spoken(g)}
                 className="relative block h-full rounded-lg"
               >
-                <GameCover game={g} large eager className="h-full rounded-lg" />
+                <span className="salta h-full">
+                  <span className={cn("block h-full rounded-lg", !unread(g) && g.total > 0 && g.unlocked === g.total && "shine")}>
+                    <GameCover game={g} large eager className="h-full rounded-lg" />
+                  </span>
+                </span>
                 <span data-shade className="absolute inset-0 rounded-lg bg-black will-change-[opacity]" style={{ opacity: shade }} aria-hidden="true" />
               </Link>
             </li>
@@ -237,7 +243,7 @@ function Rental({ items, at, select, current: { game, why } }: View) {
                   onMouseDown={hold}
                   onClick={pick(on)}
                   aria-label={spoken(g)}
-                  className={cn("relative block h-full overflow-hidden", on ? "rounded-sm shadow-[0_30px_60px_-10px_#000]" : "spine mx-px rounded-[2px] hover:brightness-125")}
+                  className={cn("relative block h-full overflow-hidden", on ? cn("box rounded-sm", done && "shine") : "spine mx-px rounded-[2px] hover:brightness-125")}
                   style={on ? undefined : ({ "--hue": hue(g.appId) } as React.CSSProperties)}
                 >
                   {on ? (
@@ -303,7 +309,7 @@ function Emerald({ items, at, select }: View) {
           const p = percent(g.unlocked, g.total);
           return (
             <li key={g.appId}>
-              <Link data-i={i} data-on={i === at || undefined} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} className={cn("neon-card relative block overflow-hidden rounded-md", i === at && "is-last")}>
+              <Link data-i={i} data-on={i === at || undefined} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} data-jogo="neon" className={cn("neon-card relative block overflow-hidden rounded-md", p === 100 && "shine", i === at && "is-last")}>
                 <GameCover game={g} className="w-full rounded-md" />
                 <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
                   <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
@@ -332,7 +338,8 @@ const LIGHTS = 24;
 function Cabinet({ items, at, select, current: { game, why } }: View) {
   const list = useRef<HTMLUListElement>(null);
   useEffect(() => {
-    list.current?.children[at]?.scrollIntoView({ block: "center" });
+    const row = list.current?.children[at];
+    if (row) center(row as HTMLElement);
   }, [at]);
   const p = percent(game.unlocked, game.total);
   const lit = Math.floor((p / 100) * LIGHTS);

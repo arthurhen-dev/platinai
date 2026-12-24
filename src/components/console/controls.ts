@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useSyncExternalStore } from "react";
 import { type PadAction, padOf, readPad } from "@/lib/controle";
-import { focused, land, move, roll, shown, start } from "./focus";
+import { focused, land, move, roll, shown, start, unlight } from "./focus";
+import { still } from "./scroll";
 
 /** Pede o teclado na tela para o campo em `detail`. */
 export const TYPE_EVENT = "platin:teclado";
@@ -30,6 +31,9 @@ function confirm() {
 }
 
 function press(el: HTMLElement) {
+  // O botão do controle afunda na mão: o que foi escolhido afunda junto.
+  const face = el.querySelector<HTMLElement>(".salta") ?? el;
+  if (!still()) face.animate({ transform: ["none", "scale(0.95)", "none"] }, { duration: 170, easing: "ease-out" });
   if (el.ariaHasPopup === "menu") el.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }));
   else el.click();
 }
@@ -159,11 +163,14 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
     const doubled = ["keydown", "keyup", "pointerdown", "mousedown", "pointerup", "mouseup", "click"];
     // Antes de todo mundo: o eco não pode chegar nem aos botões nem às janelas abertas.
     for (const type of doubled) addEventListener(type, mute, { capture: true });
+    const onOut = (e: FocusEvent) => e.target instanceof Element && unlight(e.target);
+    addEventListener("focusout", onOut);
     addEventListener("keydown", onKey);
     addEventListener("mousedown", onMouse);
     addEventListener("mousemove", onMove);
     return () => {
       for (const type of doubled) removeEventListener(type, mute, { capture: true });
+      removeEventListener("focusout", onOut);
       removeEventListener("keydown", onKey);
       removeEventListener("mousedown", onMouse);
       removeEventListener("mousemove", onMove);
@@ -185,6 +192,8 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
 
   useEffect(() => {
     let timer = 0;
+    /** Pontos por passo do relógio. Acelera e freia, em vez de a página arrancar e parar seca. */
+    let pace = 0;
     const held = new Map<PadAction, number>();
     const run = (action: PadAction) => {
       pressed.set(action, performance.now());
@@ -238,10 +247,10 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
         for (const action of down) held.set(action, Infinity);
         return;
       }
-      if (scroll) {
-        if (leaning === now) document.documentElement.dataset.controle = "";
-        scrollBy({ top: scroll * 18, behavior: "instant" });
-      }
+      if (scroll && leaning === now) document.documentElement.dataset.controle = "";
+      pace += (scroll * 20 - pace) * (still() ? 1 : 0.22);
+      if (Math.abs(pace) > 0.5) scrollBy({ top: pace, behavior: "instant" });
+      else pace = 0;
       for (const action of down) {
         const next = held.get(action);
         if (next === undefined) {

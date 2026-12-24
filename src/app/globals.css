@@ -35,6 +35,8 @@
   --radius-lg: 18px;
   --radius-control: 999px;
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  /* Chegada do que a pessoa escolheu: arranca na hora e assenta devagar. */
+  --ease-arrive: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* O tema vem do cookie, escrito pelo servidor em <html data-theme>. */
@@ -431,7 +433,21 @@
   background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.38) 50%, transparent 62%);
   translate: -110% 0;
 }
-.group:is(:hover, :focus-visible) .shine::after {
+/* Com o controle, sozinho: quando a capa assenta. */
+@keyframes sheen {
+  from {
+    translate: -110% 0;
+  }
+  to {
+    translate: 110% 0;
+  }
+}
+[data-pad] [data-jogo]:focus .shine::after,
+[data-pad] .shine:focus::after {
+  translate: 110% 0;
+  animation: sheen 950ms 240ms var(--ease-out) backwards;
+}
+html:not([data-pad]) .group:is(:hover, :focus-visible) .shine::after {
   translate: 110% 0;
   transition: translate 700ms var(--ease-out);
 }
@@ -618,6 +634,183 @@ html:has([data-overlay]) body::before {
   outline-offset: -1px;
   border-radius: var(--radius-md);
 }
+/* Contorno de botão, filtro e opção: chega de fora e se ajusta ao que foi escolhido. */
+@keyframes ring-in {
+  from {
+    outline-color: transparent;
+    outline-offset: 0.875rem;
+  }
+}
+[data-controle] :focus,
+[data-controle] label:has(> input.sr-only:focus),
+[data-controle] [data-linha]:has([data-estica]:focus) {
+  animation: ring-in 240ms var(--ease-arrive);
+}
+
+/* ───── Jogo escolhido com o controle ─────
+ * Sem contorno: a capa vem para a frente, inclina para o lado em que a pessoa andou e se ilumina com as próprias cores.
+ * As vizinhas perdem luz. `.salta` é a capa, `.legenda` é o texto embaixo, `--capa` e `--lean-*` vêm de focus.ts.
+ */
+.salta {
+  display: block;
+  position: relative;
+}
+.legenda {
+  display: block;
+}
+[data-jogo] {
+  position: relative;
+  perspective: 56rem;
+}
+.salta,
+.legenda {
+  transition:
+    scale 260ms var(--ease-out),
+    translate 260ms var(--ease-out);
+}
+/* A luz: a capa embaçada atrás dela mesma. Só existe no cartão escolhido e no que acabou de deixar de ser. */
+[data-luz] .salta::before {
+  content: "";
+  position: absolute;
+  inset: 2% -5% -5%;
+  z-index: -1;
+  border-radius: 1.25rem;
+  background: var(--capa, var(--color-blue)) center / cover;
+  filter: blur(1.75rem) saturate(1.8);
+  opacity: 0;
+  transition: opacity 260ms ease-out;
+}
+[data-pad] [data-jogo]:focus {
+  z-index: 5;
+  outline: none;
+  animation: none;
+  & .salta {
+    scale: 1.1;
+    translate: 0 -0.375rem;
+    transition-duration: 460ms;
+    transition-timing-function: var(--ease-arrive);
+    animation: lean 560ms var(--ease-arrive);
+  }
+  & .salta::before {
+    opacity: 0.85;
+    transition: none;
+    animation: fade-in 520ms ease-out;
+  }
+  & .legenda {
+    translate: 0 0.625rem;
+    transition-duration: 460ms;
+    transition-timing-function: var(--ease-arrive);
+  }
+}
+[data-pad] li:has(> [data-jogo]:focus:not([data-jogo="palco"])) {
+  position: relative;
+  z-index: 5;
+}
+[data-pad] [data-jogo]:focus + .legenda {
+  translate: 0 0.75rem;
+  transition-duration: 460ms;
+  transition-timing-function: var(--ease-arrive);
+}
+@keyframes lean {
+  from {
+    rotate: var(--lean-x, 0) var(--lean-y, 0) 0 20deg;
+  }
+}
+:is(ul, ol) > li > [data-jogo]:not([data-jogo="palco"]) {
+  transition: opacity 320ms ease-out;
+}
+[data-pad] :is(ul, ol):has(> li > [data-jogo]:focus) > li > [data-jogo]:not(:focus, [data-jogo="palco"]) {
+  opacity: 0.5;
+}
+[data-pad] ol:has(> [data-linha="jogo"] [data-estica]:focus) > li:not(:has([data-estica]:focus)) {
+  opacity: 0.55;
+}
+/* Ímã da rolagem: puxaria a lista no meio do movimento. */
+[data-pad] .snap-x {
+  scroll-snap-type: none;
+}
+
+/* Linha acesa: clareia da capa para fora, como se a luz viesse dela. */
+:root {
+  --lit: linear-gradient(to right, color-mix(in srgb, var(--color-blue) 46%, var(--color-raise)), var(--color-raise) 70%);
+}
+/* Em lista: a linha inteira acende e anda um passo, e a capa pequena salta mais. */
+[data-jogo="linha"] {
+  transition:
+    translate 260ms var(--ease-out),
+    background-color 200ms;
+}
+[data-pad] [data-jogo="linha"]:focus {
+  translate: 0.625rem 0;
+  border-color: transparent;
+  border-radius: var(--radius-md);
+  background: var(--lit);
+  transition-duration: 420ms;
+  transition-timing-function: var(--ease-arrive);
+  & .salta {
+    scale: 1.45;
+    translate: none;
+  }
+  & .salta::before {
+    filter: blur(0.75rem) saturate(1.8);
+  }
+}
+
+/* No Início do tema principal a capa já chega girando: ela só cresce e acende depois de parar no centro. */
+[data-jogo="palco"] {
+  perspective: none;
+}
+[data-pad] [data-jogo="palco"]:focus {
+  & .salta {
+    scale: 1.05;
+    translate: 0 -0.25rem;
+    transition-delay: 160ms;
+    animation: none;
+  }
+  & .salta::before {
+    filter: blur(3.5rem) saturate(1.8);
+    animation-duration: 700ms;
+    animation-delay: 260ms;
+    animation-fill-mode: backwards;
+  }
+  & .shine::after {
+    animation-delay: 480ms;
+  }
+}
+
+/* No Início dos outros temas o escolhido já muda de forma: contorno por cima sobra. */
+[data-pad] [data-on]:focus {
+  outline: none;
+  animation: none;
+}
+
+/* Linha da Lista minimizada: acende inteira, e a capa pequena salta. */
+[data-linha="jogo"] {
+  transition:
+    opacity 320ms ease-out,
+    translate 260ms var(--ease-out),
+    background-color 200ms;
+}
+[data-pad] [data-linha="jogo"]:has([data-estica]:focus) {
+  translate: 0.375rem 0;
+  outline: none;
+  border-radius: var(--radius-lg);
+  border-color: transparent;
+  background: var(--lit);
+  animation: none;
+  transition-duration: 420ms;
+  transition-timing-function: var(--ease-arrive);
+  & .salta {
+    scale: 1.3;
+    transition-duration: 460ms;
+    transition-timing-function: var(--ease-arrive);
+  }
+  & .shine::after {
+    translate: 110% 0;
+    animation: sheen 950ms 240ms var(--ease-out) backwards;
+  }
+}
+
 /* As setas das pontas são do mouse: com o controle em uso, somem. Voltam assim que o mouse anda. */
 [data-lado] {
   transition: opacity 220ms ease-out;
@@ -843,6 +1036,16 @@ html:has([data-stage]) .veil-top {
 }
 
 /* ───── Locadora ───── */
+/* A lâmpada da prateleira acende em cima da caixa escolhida. */
+.box {
+  box-shadow: 0 30px 60px -10px #000;
+  transition: box-shadow 420ms var(--ease-out);
+}
+[data-pad] .box:focus {
+  box-shadow:
+    0 30px 60px -10px #000,
+    0 0 5rem 0.75rem rgb(255 176 92 / 0.42);
+}
 [data-theme="locadora"] .display {
   font-weight: 800;
   font-stretch: 108%;
@@ -961,6 +1164,38 @@ html:has([data-stage]) .veil-top {
     0 0 0 3px #1df0a0,
     0 0 22px 3px rgb(29 240 160 / 0.6),
     0 0 64px 8px rgb(29 240 160 / 0.26);
+}
+/* Com o controle, o neon faz o papel da luz da capa. */
+[data-theme="esmeralda"][data-pad] [data-jogo]:focus {
+  & .salta {
+    scale: 1.08;
+  }
+  & .salta::before {
+    content: none;
+  }
+  & .salta > *,
+  & .cover {
+    border-radius: var(--radius-md);
+    transform: none;
+    box-shadow:
+      0 0 0 3px #1df0a0,
+      0 0 22px 3px rgb(29 240 160 / 0.6),
+      0 0 64px 8px rgb(29 240 160 / 0.26);
+  }
+}
+li:has(> .neon-card) {
+  perspective: 56rem;
+}
+li > .neon-card[data-jogo] {
+  transition:
+    transform 260ms var(--ease-out),
+    box-shadow 260ms var(--ease-out),
+    opacity 320ms ease-out;
+}
+[data-pad] li > .neon-card[data-jogo]:focus {
+  transition-duration: 460ms;
+  transition-timing-function: var(--ease-arrive);
+  animation: lean 560ms var(--ease-arrive);
 }
 .neon-card:hover .caption,
 .neon-card:focus .caption {

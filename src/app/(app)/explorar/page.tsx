@@ -28,10 +28,14 @@ function Grid({ games, owned, covers }: { games: readonly (readonly [number, str
         const mine = owned.get(appId);
         return (
           <li key={appId}>
-            <HoverLink href={mine ? gameHref(appId) : `/explorar/${appId}`} className="group block">
+            <HoverLink href={mine ? gameHref(appId) : `/explorar/${appId}`} data-jogo className="group block">
+              <span className="salta">
               <GameCover game={{ appId, name, coverUrl: mine?.coverUrl ?? covers.get(appId) ?? null, headerUrl: mine?.headerUrl ?? null }} className="transition-[filter] duration-200 group-hover:brightness-110" />
+              </span>
+              <span className="legenda">
               <span className="mt-1.5 line-clamp-2 text-sm font-medium leading-snug">{name}</span>
               {mine && <span className="nums block text-[0.8125rem] text-blue-ink">{mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca"}</span>}
+              </span>
             </HoverLink>
           </li>
         );

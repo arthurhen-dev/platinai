@@ -43,14 +43,18 @@ export default async function CompletedPage() {
         <ul className="grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-8 lg:grid-cols-4">
           {done.map((g) => (
             <li key={g.appId}>
-              <Link href={gameHref(g.appId)} className="metal block rounded-lg p-1.5">
-                <GameCover game={g} large className="aspect-4/5" />
-                <span className="nums flex items-center justify-between gap-2 px-1 pb-0.5 pt-2 text-bg">
-                  <span className="display min-w-0 truncate text-sm">{g.name}</span>
-                  <span className="display text-sm">100%</span>
+              <Link href={gameHref(g.appId)} data-jogo className="group block">
+                <span className="salta">
+                  <span className="metal shine block rounded-lg p-1.5">
+                    <GameCover game={g} large className="aspect-4/5" />
+                    <span className="nums flex items-center justify-between gap-2 px-1 pb-0.5 pt-2 text-bg">
+                      <span className="display min-w-0 truncate text-sm">{g.name}</span>
+                      <span className="display text-sm">100%</span>
+                    </span>
+                  </span>
                 </span>
               </Link>
-              <p className="nums mt-3 text-sm text-ink-2">
+              <p className="legenda nums mt-3 text-sm text-ink-2">
                 {plural(g.total, "conquista", "conquistas")}
                 {g.playtimeMinutes > 0 && ` em ${hours(g.playtimeMinutes)}`}
                 {g.completedAt && <span className="block text-ink-3">{date(g.completedAt)}</span>}

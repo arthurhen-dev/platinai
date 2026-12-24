@@ -18,6 +18,17 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.5.0": {
+    changes: [
+      { title: "O jogo escolhido se acende", text: "Com o controle, a capa vem para a frente e se ilumina com as próprias cores. As vizinhas escurecem.", image: "destaque.webp" },
+      { title: "Brilho nos platinados", text: "Pare em um platinado com o controle e o brilho passa por ele, como já era com o mouse.", image: "brilho.webp" },
+    ],
+    more: [
+      "A capa inclina para o lado em que você anda com o controle",
+      "A página desliza até o que você escolheu, sem pular",
+      "O botão escolhido afunda quando você aperta",
+    ],
+  },
   "1.4.0": {
     changes: [
       { title: "Botão Jogar", text: "Na página do jogo, abre o jogo pela Steam.", image: "jogar.webp" },

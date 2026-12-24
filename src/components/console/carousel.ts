@@ -1,10 +1,13 @@
 import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
+import { still } from "./scroll";
 
 /** Quantas capas aparecem de cada lado. A partir daí elas somem aos poucos. */
 const SIDE = 5;
 /** Rigidez da mola. Com o empurrão inicial, chega em cerca de meio segundo e nunca passa do ponto. */
 const STIFF = 12;
 const PUSH = 0.55;
+/** Velocidade que um pedido novo soma, para a resposta ser imediata. A mola sozinha sairia devagar. */
+export const push = (distance: number, stiff = STIFF) => PUSH * stiff * distance;
 /** Erro aceito no desenho do caminho, em posições da fila: menos de um pixel. */
 const ERROR = 0.002;
 
@@ -51,11 +54,11 @@ interface Motion {
 }
 
 /** Onde a mola está depois de `seconds`, com a conta exata. */
-export function glide({ pos, speed, target }: Motion, seconds: number): Motion {
+export function glide({ pos, speed, target }: Motion, seconds: number, stiff = STIFF): Motion {
   const x = pos - target;
-  const c = speed + STIFF * x;
-  const fade = Math.exp(-STIFF * seconds);
-  return { pos: target + (x + c * seconds) * fade, speed: (speed - STIFF * c * seconds) * fade, target };
+  const c = speed + stiff * x;
+  const fade = Math.exp(-stiff * seconds);
+  return { pos: target + (x + c * seconds) * fade, speed: (speed - stiff * c * seconds) * fade, target };
 }
 
 /**
@@ -108,10 +111,6 @@ export function frames(i: number, points: { time: number; pos: number }[], count
   return list;
 }
 
-const still = () => {
-  const { motion } = document.documentElement.dataset;
-  return motion === "off" || (motion !== "on" && matchMedia("(prefers-reduced-motion: reduce)").matches);
-};
 const clock = () => Number(document.timeline.currentTime ?? 0);
 
 /**
@@ -186,7 +185,7 @@ export function useCarousel(order: number[], at: number) {
     s.id = id;
     const target = now.target + step;
     if (still()) return run({ pos: target, speed: 0, target }, false);
-    run({ pos: now.pos, speed: now.speed + PUSH * STIFF * step, target }, true);
+    run({ pos: now.pos, speed: now.speed + push(step), target }, true);
     // `key`: se a fila mudou de ordem, o React repôs o estilo inicial das capas que trocaram de lugar.
   }, [at, id, count, key, run, where]);
 
