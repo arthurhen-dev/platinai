@@ -1,0 +1,448 @@
+{
+  "appId": 2322010,
+  "name": "God of War Ragnarök",
+  "updatedAt": "2026-12-24",
+  "summary": "Uma jogada só e sem nada para perder: tudo continua disponível depois da história. O jogo principal leva de 40 a 50 horas no modo mais fácil, e o Valhalla soma de 6 a 8. O que mais pega é a coleta nos Nove Reinos e os dois chefes finais, o Rei Hrólf e a Gná.",
+  "playthroughs": 1,
+  "estHours": 52,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Siga as missões na dificuldade que quiser, porque ela pode mudar a qualquer hora e não afeta conquista. Todas desta etapa caem no caminho. Pegue o que estiver à vista, mas não pare para limpar mapa: várias áreas pedem ferramentas que só chegam mais tarde.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_9",
+        "NEW_ACHIEVEMENT_1_10",
+        "NEW_ACHIEVEMENT_1_8",
+        "NEW_ACHIEVEMENT_1_5",
+        "NEW_ACHIEVEMENT_1_13",
+        "NEW_ACHIEVEMENT_1_11",
+        "NEW_ACHIEVEMENT_1_12",
+        "NEW_ACHIEVEMENT_1_4",
+        "NEW_ACHIEVEMENT_1_6",
+        "NEW_ACHIEVEMENT_1_14",
+        "NEW_ACHIEVEMENT_1_15",
+        "NEW_ACHIEVEMENT_1_16",
+        "NEW_ACHIEVEMENT_2_1"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Favores pelos reinos",
+      "body": "Comece por Svartalfheim, passe por Midgard e depois Vanaheim e Alfheim. Boa parte dá para adiantar durante a campanha, mas o funeral só abre com ela terminada. Passe na casa do Sindri para pegar o pedido do Ratatoskr.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_25",
+        "NEW_ACHIEVEMENT_1_22",
+        "NEW_ACHIEVEMENT_1_28",
+        "NEW_ACHIEVEMENT_1_23",
+        "NEW_ACHIEVEMENT_1_26",
+        "NEW_ACHIEVEMENT_1_24",
+        "NEW_ACHIEVEMENT_1_21",
+        "NEW_ACHIEVEMENT_1_29"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "A Cratera de Vanaheim",
+      "body": "Faça \"Scent of Survival\" para abrir essa região enorme e opcional. Limpe as três áreas, selva, sumidouros e planícies, juntando as caçadas com os cervos. Aproveite para fazer os favores \"Casualties of War\", que contam para os artefatos.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_27",
+        "NEW_ACHIEVEMENT_1_19",
+        "NEW_ACHIEVEMENT_1_30"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coleta dos Nove Reinos",
+      "body": "O mapa mostra quanto falta em cada região, menos relíquias, escudos e joias do amuleto. Limpe um reino por vez para não ficar indo e voltando. Nada some depois da história, então não há pressa.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_1",
+        "NEW_ACHIEVEMENT_1_2",
+        "NEW_ACHIEVEMENT_1_3",
+        "NEW_ACHIEVEMENT_1_7",
+        "NEW_ACHIEVEMENT_1_20",
+        "NEW_ACHIEVEMENT_1_17"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Muspelheim e os chefes finais",
+      "body": "Suba um conjunto de armadura ao máximo antes das lutas grandes. Faça as provas do Crucible, que também dão material, e depois encare o Rei Hrólf e a Gná. A última relíquia vem do Hrólf, por isso a Coletor fecha aqui.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1_31",
+        "NEW_ACHIEVEMENT_2_0",
+        "NEW_ACHIEVEMENT_2_2",
+        "NEW_ACHIEVEMENT_2_3",
+        "NEW_ACHIEVEMENT_1_18",
+        "NEW_ACHIEVEMENT_1_0"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Valhalla: a história",
+      "body": "É um modo à parte, aberto pelo menu inicial, em que cada morte volta ao começo. Seu progresso da campanha não vem junto. A primeira tentativa pode acabar em morte sem culpa, porque a história pede isso. Dá para sair nas lojas e continuar depois.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_2_5",
+        "NEW_ACHIEVEMENT_2_14",
+        "NEW_ACHIEVEMENT_2_6",
+        "NEW_ACHIEVEMENT_2_7",
+        "NEW_ACHIEVEMENT_2_8",
+        "NEW_ACHIEVEMENT_2_10",
+        "NEW_ACHIEVEMENT_2_4"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Valhalla: o que sobra",
+      "body": "Com a história do modo fechada, faltam mais umas três tentativas. Varie arma, escudo e Fúria para somar reinos e Maestrias. Entre em todas as arenas do labirinto e pegue a chave do Capitão logo no começo de cada uma.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_2_9",
+        "NEW_ACHIEVEMENT_2_15",
+        "NEW_ACHIEVEMENT_2_13",
+        "NEW_ACHIEVEMENT_2_11",
+        "NEW_ACHIEVEMENT_2_12"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_1_9": {
+      "how": "Vença a luta contra o urso em \"Surviving Fimbulwinter\", a primeira missão. Vem sozinha.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_10": {
+      "how": "Aguente a luta contra o Thor, ainda em \"Surviving Fimbulwinter\". Também é da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_8": {
+      "how": "Compre qualquer habilidade no menu com o XP que cair. Sai nos primeiros minutos.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_5": {
+      "how": "Suba o nível de uma peça qualquer em uma oficina do Brok ou do Sindri. Uma vez basta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_13": {
+      "how": "Vença a Grýla e quebre o caldeirão dela em \"The Lost Sanctuary\". É luta de chefe da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_11": {
+      "how": "Enfrente a Valquíria misteriosa na virada de \"The Lost Sanctuary\" para \"The Reckoning\". Faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_12": {
+      "how": "Derrote a Níðhögg em \"The Reckoning\". Depois dela, o Amuleto da Yggdrasil é liberado.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_4": {
+      "how": "Logo depois da Níðhögg, o próprio jogo ensina a fabricar o primeiro encantamento. Encaixe no amuleto, pelo menu de armadura, e ela cai.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_6": {
+      "how": "Cai no começo da missão \"Reunion\", quando o Kratos completa as três Fúrias Espartanas (Fury, Valor e Wrath). Não precisa fazer nada extra.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_14": {
+      "how": "Vença o Garm em \"Reunion\".",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_15": {
+      "how": "Vença o Heimdall em \"Creatures of Prophecy\". O Hilt of Hofud, que conta para a conquista Coletor, vem dele.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_16": {
+      "how": "Vença as duas Valquírias, Hrist e Mist, em \"The Summoning\".",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_1": {
+      "how": "Vença o Odin na última missão da história, \"The Realms at War\".",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_25": {
+      "how": "Complete o favor \"The Weight of Chains\" em Svartalfheim e solte o Lyngbakr das correntes.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_22": {
+      "how": "Complete o favor \"Spirit of Rebellion\", em Svartalfheim, até devolver o martelo.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_28": {
+      "how": "Faça o favor \"Animal Instincts\" no Lago dos Nove, em Midgard. No fim, faça carinho nos dois lobos.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_23": {
+      "how": "Faça o favor \"The Mysterious Orb\", em Vanaheim, e leve o orbe para a Lúnda.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_26": {
+      "how": "Faça o favor \"Freya's Missing Peace\", que passa pelo santuário Vanir em Vanaheim, e recupere a espada Mardöll.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_24": {
+      "how": "São dois favores em Alfheim, \"Secret of the Sands\" e \"Song of the Sands\". Se algum não aparecer, termine a história e volte lá.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_21": {
+      "how": "Vá a Svartalfheim depois dos créditos e complete o favor \"A Viking Funeral\". Ele só existe com a história terminada.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_29": {
+      "how": "Fale com o Ratatoskr na casa do Sindri, pegue a armadilha e recolha os 6 Lindwyrms nas fendas da Yggdrasil. Espere ter a Lança Draupnir, porque quase todos pedem ela, e os das planícies exigem ter passado de \"Creatures of Prophecy\".",
+      "steps": [
+        "The Forge, em Svartalfheim",
+        "Alberich Hollow, depois da minichefe Ormstunga",
+        "Alberich Island, perto da lápide de Berserker",
+        "The Applecore, na sala com saída de vento",
+        "Dois nas planícies da Cratera, em Vanaheim",
+        "Devolva a armadilha na bancada da casa do Sindri e fale com o Ratatoskr"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_27": {
+      "how": "São 9 caçadas na Cratera, no norte de Vanaheim. Para abrir a área, complete antes o favor \"Scent of Survival\". Se algo não aparecer nas planícies, troque entre dia e noite no altar.",
+      "steps": [
+        "Selva: What Lies Below, Trail of the Dead e Path of Destruction",
+        "Sumidouros: Quaking Hollow e The Burning Skies",
+        "Planícies: In the Dead of Night e For Vanaheim!",
+        "Planícies: In Plain Sight e Nocturnal Predator"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_19": {
+      "how": "A receita abre na oficina depois da primeira caçada a dragão na Cratera. O conjunto usa 1 garra e 22 dentes de dragão: 2 dentes no peitoral e 10 em cada uma das outras peças. Não precisa melhorar nada.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_30": {
+      "how": "Chegue perto de qualquer um dos quatro cervos na Cratera para começar \"A Stag for All Seasons\". Pegue a ração com o Ratatoskr na casa do Sindri, acalme os quatro e volte a falar com ele.",
+      "steps": [
+        "Primavera: na selva, perto do Wishing Well",
+        "Verão: na selva, de dia, seguindo o rio de barco",
+        "Outono: ao lado do portal dos sumidouros",
+        "Inverno: bem perto do portal Overgrown Tower, nas planícies"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_1": {
+      "how": "Pegue uma flor em cada reino para o favor \"Nine Realms in Bloom\". A ordem não importa, e todas continuam no lugar depois da história.",
+      "steps": [
+        "Midgard: Mirkweed. Alfheim: Dawnbloom",
+        "Svartalfheim: Sparkthorn. Vanaheim: Starblush",
+        "Muspelheim: Ashpetal. Jötunheim: Ironbell",
+        "Helheim: Soulblossom",
+        "Niflheim: Frostfinger e também a Dreamshade"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_2": {
+      "how": "São os 14 livros da coleção Poemas de Kvasir. Eles contam como artefatos, então saem no caminho da próxima. O códice mostra os que faltam.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_3": {
+      "how": "São 38 artefatos pelos reinos. Os favores \"Casualties of War\", na Cratera, também entram nessa conta, então não pule. Acompanhe pelo códice.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_7": {
+      "how": "Tudo vem dos 35 baús Nornir, os de três runas: 15 maçãs para a vida e 15 frascos para a fúria. O que sai depende de quantos você já abriu, não do baú, então a ordem é livre.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_20": {
+      "how": "O amuleto tem 9 encaixes e 2 já vêm abertos. Para o resto, ache 7 Joias da Yggdrasil em baús lendários e entregue na oficina.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_17": {
+      "how": "São cinco escudos: Guardian, Dauntless, Stone Wall, Shatter Star e Onslaught. Um vem da história, um de baú lendário e três são fabricados na oficina. Os acessórios de escudo não entram na conta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_31": {
+      "how": "Vença as 15 provas do Crucible, em Muspelheim. São 6 no começo, nas três espadas, e outras 9 que abrem depois. Completar o favor \"The Final Challenges\" fecha a conta.",
+      "steps": [
+        "Junte as duas metades da semente: uma no baú lendário de Modvitnir's Rig, outra em Alberich Hollow, que pede a Lança Draupnir",
+        "Faça as duas provas de cada espada e abra o baú Nornir do centro",
+        "Vença a prova nova que surge em cada uma das três espadas",
+        "Complete uma prova em duas espadas diferentes para abrir uma prova final na espada central",
+        "Repita com as seis ordens possíveis",
+        "Para ganhar tempo, use Weapon Mastery, Feed the Rift e Population Control"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_0": {
+      "how": "Leve peitoral, braçadeira e cinto do mesmo conjunto ao nível 9, em qualquer oficina. As três peças precisam ter o mesmo nome de conjunto.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_2": {
+      "how": "Derrote todos os Berserkers das lápides espalhadas pelos reinos e depois o Rei Hrólf, em King's Grave, Midgard. Fecha o favor \"Fit for a King\".",
+      "steps": [
+        "Chegue ao nível 9 de equipamento",
+        "Compre a Pedra da Ressurreição na oficina",
+        "Baixe a dificuldade para a mais fácil só nessa luta, se quiser",
+        "Ligue o ponto de controle de minichefes na acessibilidade de combate"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_3": {
+      "how": "Gná aparece no Crucible de Muspelheim só depois da história, no favor \"Defend Your Valor\". É chefe de nível 9: vá com equipamento no máximo e Pedra da Ressurreição. Há relato de que o ponto de controle no meio da luta não funciona com ela.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_18": {
+      "how": "São 14 relíquias, e o jogo chama parte delas de punhos de espada. Várias vêm da história e de favores. Há relatos de o Hilt of Dainsleif não aparecer para fabricar: confira se tem o Svefnthorn e as páginas perdidas.",
+      "steps": [
+        "Ache as 4 páginas perdidas e fabrique Dainsleif, Angrvadall, Ridill e Tyrfing",
+        "Reviste o corpo em The Applecore para o Talisman of Meign e, depois da história, fabrique o Huldra Project #9 por 10.000 de Hacksilver",
+        "Pegue o Hilt of Gram no baú lendário do Templo da Luz e o Mystical Heirloom atrás de uma parede no Lago dos Nove",
+        "Mate os 48 corvos de Odin e feche \"The Eyes of Odin\" para o Hilt of Forsbrandr",
+        "Vença os dois Viajantes das planícies da Cratera para o Hilt of Hrotti e olhe os destroços da prisão Aesir, em Niflheim, para o Motsognir's Call",
+        "Derrote todos os Berserkers e o Rei Hrólf para o Hilt of Skofnung"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1_0": {
+      "how": "Sai sozinha com as outras 35 do jogo principal. As 12 do Valhalla não são necessárias para ela.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_5": {
+      "how": "Morra uma vez. É a primeira conquista do Valhalla: a cena depois da sua primeira morte já libera, e um novo ciclo começa.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_14": {
+      "how": "Depois da primeira morte, jogue uma tentativa até voltar à área inicial (The Shore). Antes de sair de novo, interaja com o pilar de luz amarela e troque o visual. Não muda nenhum atributo.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_6": {
+      "how": "Continue avançando nas tentativas até encontrar o Helios. O sacrifício é um momento obrigatório da história e pode vir já na terceira tentativa.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_7": {
+      "how": "Chegue ao fim de uma tentativa, vença o Týr e saia pelo portal. O mais cedo possível é na quarta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_8": {
+      "how": "No caminho para a segunda luta contra o Týr, pegue o orbe brilhante. É obrigatório, então não tem como passar por ele sem ver.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_10": {
+      "how": "Depois de vencer o Týr três vezes, a estátua aparece no caminho da quarta luta. Também é parte obrigatória da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_4": {
+      "how": "Vença o Týr pela quarta vez e termine a história do Valhalla. A dificuldade não importa, então baixe se travar. O que mais pesa na luta é o conjunto de bônus que você montou na tentativa.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_9": {
+      "how": "Seis reinos são sorteados e aparecem com o tempo. Os outros três dependem da arma escolhida no primeiro baú, então vá até o fim uma vez com cada uma.",
+      "steps": [
+        "Uma tentativa escolhendo o Machado",
+        "Uma escolhendo as Lâminas",
+        "Uma escolhendo a Lança"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_15": {
+      "how": "As chaves só começam a surgir depois da Estátua de Pandora. Cada uma aparece brilhando em roxo na primeira câmara, em frente à pintura de madeira ao lado do primeiro baú. Vença o Týr em cada tentativa para a próxima chave aparecer na seguinte.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_13": {
+      "how": "São 9 de 24 missões de Maestria, listadas no menu de objetivos. Depois de cumprir, fale com as Valquírias em The Shore, senão não conta.",
+      "steps": [
+        "Fúria I a III e Escudo I a III: troque de Fúria e de escudo a cada tentativa",
+        "Viagem: escolha portas até passar pelos 7 tipos de recompensa",
+        "Labirinto grego: abra 9 baús gregos na área final, em umas duas tentativas",
+        "Melhorias permanentes: compre 15 em The Shore",
+        "Glifos rúnicos: ache um leve e um pesado nos baús"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_11": {
+      "how": "O Fórum é a terceira arena do labirinto de neblina antes do Týr, subindo as escadas em frente. Só abre depois da quarta vitória contra ele e pede matar 7 Chosen, os inimigos fortes do labirinto. Uma luta lá dentro já basta.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2_12": {
+      "how": "Precisa ser tudo em uma tentativa, porque o total não acumula. Mate todos os Chosen do labirinto e jogue duas arenas: uma só costuma parar perto de 14 mil. Combina bem com a tentativa do Fórum.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/god-of-war-ragnarok-trophy-guide-roadmap/",
+      "title": "PowerPyx: God of War Ragnarok Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/god-of-war-ragnarok-valhalla-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: God of War Ragnarok, Valhalla DLC Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/god-of-war-ragnarok-collectibles-guide-100-completion/",
+      "title": "PowerPyx: God of War Ragnarok Collectibles Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/god-of-war-ragnarok-all-muspelheim-trials-guide/",
+      "title": "PowerPyx: God of War Ragnarok All Muspelheim Trials Guide"
+    },
+    {
+      "url": "https://pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum",
+      "title": "Push Square: God of War Ragnarok Trophy Guide"
+    },
+    {
+      "url": "https://www.gamerguides.com/god-of-war-ragnarok/guide/gear/relics-and-sword-hilts/all-relics-and-sword-hilts-in-gowr",
+      "title": "Gamer Guides: All Relics and Sword Hilts in God of War Ragnarok"
+    },
+    {
+      "url": "https://www.gamerguides.com/god-of-war-ragnarok/guide/favors/world-favors/the-lost-lindwyrms",
+      "title": "Gamer Guides: The Lost Lindwyrms"
+    },
+    {
+      "url": "https://screenrant.com/all-seasonal-stags-locations-god-war-ragnarok/",
+      "title": "Screen Rant: All Seasonal Stags Locations"
+    },
+    {
+      "url": "https://tecnoblog.net/responde/guia-de-trofeus-de-god-of-war-ragnarok/",
+      "title": "Tecnoblog: Guia de troféus de God of War Ragnarök"
+    }
+  ]
+}

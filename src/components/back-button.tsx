@@ -3,6 +3,7 @@
 import { ArrowLeft } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useCallback } from "react";
+import { cn } from "@/lib/utils";
 import { TABS } from "./nav";
 
 /** Para onde ir quando não há tela anterior, como ao abrir o app direto em um jogo. */
@@ -38,14 +39,21 @@ export function useBack() {
   }, [router, path]);
 }
 
-/** O mesmo botão, no mesmo lugar, em toda tela que não está na barra principal. */
-export function BackButton() {
+/** Fica no topo, ao lado da marca, na mesma linha do relógio e da foto: em qualquer tela e tema, o mesmo lugar. */
+export function BackButton({ className }: { className?: string }) {
   const back = useBack();
   const path = usePathname();
   if (TABS.some((t) => t.href === path)) return null;
   return (
-    <button type="button" onClick={back} className="mb-3 -ml-3 inline-flex h-10 items-center gap-2 rounded-md bg-bg/70 px-3 text-sm hover:bg-bg">
-      <ArrowLeft className="size-4" aria-hidden="true" /> Voltar
+    <button
+      type="button"
+      onClick={back}
+      className={cn(
+        "fade-in pointer-events-auto inline-flex h-10 shrink-0 items-center gap-2 rounded-control border border-line bg-bg/55 pl-3 pr-4 text-sm font-medium backdrop-blur-md transition-[background-color,scale] duration-150 hover:bg-bg/85 active:scale-[0.97] max-sm:w-10 max-sm:justify-center max-sm:px-0",
+        className,
+      )}
+    >
+      <ArrowLeft className="size-[1.125rem]" aria-hidden="true" /> <span className="max-sm:sr-only">Voltar</span>
     </button>
   );
 }

@@ -1,0 +1,335 @@
+{
+  "appId": 220240,
+  "name": "Far Cry 3",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede a história, todos os 34 postos avançados, coletáveis, as 54 habilidades e alguns truques de combate, em umas 20 a 25 horas numa jogada só. Nada se perde, porque dá para reiniciar os postos pelo menu. O que mais pega são os coletáveis e o pôquer.",
+  "playthroughs": 1,
+  "estHours": 23,
+  "stages": [
+    {
+      "title": "História",
+      "body": "Faça a campanha e resolva paralelamente torres, relíquias e caça quando passar perto. As 12 conquistas de história saem sozinhas. Os guias dizem que a dificuldade não interfere, então pode jogar no fácil.",
+      "achievements": [
+        "FarCry3_Ach_1",
+        "FarCry3_Ach_2",
+        "FarCry3_Ach_3",
+        "FarCry3_Ach_4",
+        "FarCry3_Ach_5",
+        "FarCry3_Ach_6",
+        "FarCry3_Ach_7",
+        "FarCry3_Ach_8",
+        "FarCry3_Ach_9",
+        "FarCry3_Ach_10",
+        "FarCry3_Ach_11",
+        "FarCry3_Ach_12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Torres, postos, caça e criação",
+      "body": "Torres de rádio abrem o mapa e postos liberados viram base. Caçando e colhendo plantas você melhora o equipamento e vai somando seringas. Atividades paralelas pedem só uma de cada tipo.",
+      "achievements": [
+        "FarCry3_Ach_21",
+        "FarCry3_Ach_18",
+        "FarCry3_Ach_20",
+        "FarCry3_Ach_19",
+        "FarCry3_Ach_26",
+        "FarCry3_Ach_27",
+        "FarCry3_Ach_28",
+        "FarCry3_Ach_29",
+        "FarCry3_Ach_31",
+        "FarCry3_Ach_32",
+        "FarCry3_Ach_33",
+        "FarCry3_Ach_34",
+        "FarCry3_Ach_25"
+      ],
+      "warnings": [
+        "Com todos os postos liberados, os piratas quase somem. Use Opções > Jogabilidade > Reiniciar postos avançados para voltar a ter alvos."
+      ]
+    },
+    {
+      "title": "Truques de combate",
+      "body": "São metas rápidas se feitas de propósito. Um bom lugar para várias é a casa do Welshore Wrecker (X 437,9 Y 795,0). Reinicie os postos se faltar inimigo.",
+      "achievements": [
+        "FarCry3_Ach_43",
+        "FarCry3_Ach_39",
+        "FarCry3_Ach_40",
+        "FarCry3_Ach_41",
+        "FarCry3_Ach_42",
+        "FarCry3_Ach_37",
+        "FarCry3_Ach_38"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coletáveis e passeios",
+      "body": "Com as torres ativas, percorra o mapa atrás de relíquias, cartas e cartões de memória. Um guia de mapa ajuda bastante.",
+      "achievements": [
+        "FarCry3_Ach_22",
+        "FarCry3_Ach_23",
+        "FarCry3_Ach_24",
+        "FarCry3_Ach_35",
+        "FarCry3_Ach_36",
+        "FarCry3_Ach_44",
+        "FarCry3_Ach_13"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Habilidades, dinheiro e pôquer",
+      "body": "Feche o que sobrou. A experiência da história e das missões paralelas basta para todas as habilidades, sem precisar farmar.",
+      "achievements": [
+        "FarCry3_Ach_14",
+        "FarCry3_Ach_15",
+        "FarCry3_Ach_16",
+        "FarCry3_Ach_17",
+        "FarCry3_Ach_30"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "FarCry3_Ach_1": {
+      "how": "Missão 1: fuja do acampamento dos piratas.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_2": {
+      "how": "Missão 5: leve os cogumelos da caverna ao doutor.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_3": {
+      "how": "Missão 9: escape do hotel em chamas.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_4": {
+      "how": "Missão 11: conclua a iniciação dos Rakyat.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_5": {
+      "how": "Missão 15: resgate o primeiro amigo antes da venda.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_6": {
+      "how": "Missão 20: resgate o amigo que está sendo torturado.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_7": {
+      "how": "Missão 23: avance na história até descobrir a definição de insanidade.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_8": {
+      "how": "Missão 25: sobreviva ao ataque e derrote o Vaas.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_9": {
+      "how": "Missão 26: chegue vivo à Ilha do Sul.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_10": {
+      "how": "Missão 32: passe pelo interrogatório sem entregar o disfarce.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_11": {
+      "how": "Missão 35: vença o jogo de pôquer contra Hoyt.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_12": {
+      "how": "Missão 38: compareça à cerimônia final.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_21": {
+      "how": "Ative 9 torres de rádio. Ativar as 18 revela o mapa inteiro.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_18": {
+      "how": "Liberte 3 postos avançados.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_20": {
+      "how": "Liberte um posto sem tocar o alarme: desligue o painel do alarme e elimine todos. Se tocar, morra e tente de novo.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_19": {
+      "how": "Liberte todos os 34 postos. Dá para reiniciar os postos pelo menu depois.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_26": {
+      "how": "Conclua uma missão de Caminho do Caçador.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_27": {
+      "how": "Conclua uma Entrega de Suprimentos.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_28": {
+      "how": "Conclua uma missão de PROCURADO: Morto.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_29": {
+      "how": "Bata qualquer pontuação em uma das Provações dos Rakyat.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_31": {
+      "how": "Atraia um predador, como tubarão, tigre, leopardo ou crocodilo, e mate.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_32": {
+      "how": "Durante um Caminho do Caçador, mate e esfole o animal raro. Há um que começa em X 428,9 Y 694,3.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_33": {
+      "how": "Faça 5 melhorias de equipamento com o couro dos animais.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_34": {
+      "how": "Crie 25 seringas com as folhas. A habilidade Horticulture 101 dobra as folhas colhidas.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_25": {
+      "how": "Libere 50 verbetes no Guia de Sobrevivência. Vem com o jogo normal.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_43": {
+      "how": "Marque 25 inimigos com a câmera.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_39": {
+      "how": "Distraia 25 inimigos jogando pedras. Espere cada um terminar a reação antes de agir.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_40": {
+      "how": "Use uma tirolesa sobre os guardas e solte para cair com o nocaute. A sexta missão, Medusa's Call, dá uma boa chance.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_41": {
+      "how": "Compre a Ferramenta de Reparo na loja, na aba de especiais, e queime um inimigo de perto por 2 a 3 segundos até ele morrer.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_42": {
+      "how": "Mate com o arco um alvo a 70 m ou mais, usando a mira de atirador. A casa do Welshore Wrecker serve bem.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_37": {
+      "how": "Some 50 abates com o lança-chamas. Deixe a arma no inventário entre as missões.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_38": {
+      "how": "Mate 4 com uma explosão: na casa do Welshore Wrecker, espere o jipe de reforço com 4 soldados e acerte com o lança-foguetes antes de descerem.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_22": {
+      "how": "Junte 60 das 120 relíquias.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_23": {
+      "how": "Junte as 20 Cartas dos Perdidos.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_24": {
+      "how": "Junte os 20 cartões de memória.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_35": {
+      "how": "Crie uma seringa especial. A primeira receita, Untouchable, abre com 30 relíquias e pede 2 folhas brancas, 5 verdes e 5 azuis.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_36": {
+      "how": "Numa praia do norte, em X 619,7 Y 559,4, ache a estrela enterrada e aperte o botão junto da cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_44": {
+      "how": "Mergulhe a mais de 60 m no mar fundo perto de X 709,1 Y 835,6.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_13": {
+      "how": "Pegue a asa-delta em X 442,4 Y 651,1, voe sobre o mar e salte a mais de 100 m, sobrevivendo. Se ela não aparecer, morra e volte.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_14": {
+      "how": "Compre 5 habilidades.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_15": {
+      "how": "Aprenda as 54 habilidades.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_16": {
+      "how": "Gaste $5.000 nas lojas.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_17": {
+      "how": "Compre todos os itens de uma arma. A pistola 1911 é a saída barata, com 6 pinturas somando $1.200.",
+      "missable": false,
+      "online": false
+    },
+    "FarCry3_Ach_30": {
+      "how": "Ganhe $1.500 no pôquer. Na missão paralela Father's Burden, em Thurston Town, salve antes e aposte alto na mesa difícil.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/far-cry-3-classic-trophy-guide-roadmap/",
+      "title": "PowerPyx: Far Cry 3 Classic Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/far-cry-3-ps3/guide/",
+      "title": "PlayStationTrophies: Far Cry 3 Trophy Guide"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/9-far-cry-3-trophy-guide",
+      "title": "PSNProfiles: Far Cry 3 Trophy Guide"
+    },
+    {
+      "url": "https://damnmodz.com/wiki/playstation-trophies/far-cry-3/",
+      "title": "DamnModz: Far Cry 3 Trophy Guide"
+    },
+    {
+      "url": "https://news.softpedia.com/news/Download-Now-Far-Cry-3-Patch-1-05-for-PC-Soon-on-PS3-and-Xbox-360-334426.shtml",
+      "title": "Softpedia: patch 1.05 permite reiniciar postos"
+    }
+  ]
+}

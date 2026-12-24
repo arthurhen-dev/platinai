@@ -88,6 +88,8 @@ export interface Achievement {
   facts: Facts | null;
   /** Como fazer, quando já há roteiro pesquisado */
   how: string | null;
+  /** Até quando dá para fazer, ou como se perde, quando a conquista é perdível */
+  missableWhen: string | null;
   /** Como está na Steam, quando o nome ou a descrição foram traduzidos */
   original?: { name: string; description: string | null };
   /** Está em inglês e o tradutor do programa ainda não passou por aqui */

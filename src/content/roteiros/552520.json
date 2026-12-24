@@ -1,0 +1,534 @@
+{
+  "appId": 552520,
+  "name": "Far Cry 5",
+  "updatedAt": "2026-12-24",
+  "summary": "O jogo base leva umas 20 horas e não tem nada perdível, mas a lista completa inclui o Novo Jogo+ na dificuldade Infame, o Arcade online e três DLCs. Com as DLCs são cerca de 40 horas. O que mais pega é o final sem volta da DLC de Marte e os prisioneiros da DLC do Vietnã.",
+  "playthroughs": 2,
+  "estHours": 40,
+  "stages": [
+    {
+      "title": "História e regiões de Hope County",
+      "body": "Faça o prólogo e libere as três regiões subindo a resistência, resolvendo no caminho as missões que têm conquista própria. No fim, escolha Resistir. Depois dos créditos o mundo continua aberto, então o resto pode ser limpo com calma.",
+      "achievements": [
+        "FC5_Ach_1",
+        "FC5_Ach_2",
+        "FC5_Ach_3",
+        "FC5_Ach_19",
+        "FC5_Ach_7",
+        "FC5_Ach_4",
+        "FC5_Ach_10",
+        "FC5_Ach_5",
+        "FC5_Ach_8",
+        "FC5_Ach_9",
+        "FC5_Ach_21",
+        "FC5_Ach_22",
+        "FC5_Ach_23",
+        "FC5_Ach_11",
+        "FC5_Ach_6"
+      ],
+      "warnings": [
+        "Em co-op, conquistas de história só contam para quem hospeda."
+      ]
+    },
+    {
+      "title": "Limpeza do mapa: atividades e coleções",
+      "body": "Com o mundo liberado, faça caça, pesca, esconderijos e coletáveis. O cachorro Boomer ajuda a achar animais. Vá comprando vantagens conforme ganha pontos.",
+      "achievements": [
+        "FC5_Ach_12",
+        "FC5_Ach_13",
+        "FC5_Ach_30",
+        "FC5_Ach_43",
+        "FC5_Ach_14",
+        "FC5_Ach_15",
+        "FC5_Ach_16",
+        "FC5_Ach_18",
+        "FC5_Ach_20",
+        "FC5_Ach_17",
+        "FC5_Ach_29",
+        "FC5_Ach_33",
+        "FC5_Ach_47",
+        "FC5_Ach_50",
+        "FC5_Ach_46"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Combate, veículos e compras",
+      "body": "São metas soltas que dá para fazer em postos e hangares. Guarde o dinheiro para veículos, porque o gasto de $50.000 é o mais caro.",
+      "achievements": [
+        "FC5_Ach_31",
+        "FC5_Ach_32",
+        "FC5_Ach_34",
+        "FC5_Ach_35",
+        "FC5_Ach_36",
+        "FC5_Ach_37",
+        "FC5_Ach_38",
+        "FC5_Ach_39",
+        "FC5_Ach_40",
+        "FC5_Ach_41",
+        "FC5_Ach_42",
+        "FC5_Ach_44",
+        "FC5_Ach_45",
+        "FC5_Ach_48",
+        "FC5_Ach_49"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Arcade e Novo Jogo+",
+      "body": "O Arcade depende de servidores online. O Novo Jogo+ libera a dificuldade Infame depois que você zera escolhendo Resistir.",
+      "achievements": [
+        "FC5_Ach_24",
+        "FC5_Ach_25",
+        "FC5_Ach_26",
+        "FC5_Ach_27",
+        "FC5_Ach_28",
+        "FC5_Ach_72"
+      ],
+      "warnings": [
+        "A dificuldade Infame só existe no Novo Jogo+ e não dá para baixar depois de escolhida naquele save."
+      ]
+    },
+    {
+      "title": "DLC Hours of Darkness (Vietnã)",
+      "body": "Termine primeiro no Normal, salvando os três companheiros. Isso libera o modo Sobrevivente e o Filme de Ação para as outras voltas.",
+      "achievements": [
+        "FC5_Ach_57",
+        "FC5_Ach_55",
+        "FC5_Ach_56",
+        "FC5_Ach_51",
+        "FC5_Ach_53",
+        "FC5_Ach_54",
+        "FC5_Ach_52"
+      ],
+      "warnings": [
+        "Se Joker, Moses ou Yokel morrer antes de ser libertado, só em outra partida."
+      ]
+    },
+    {
+      "title": "DLC Perdidos em Marte",
+      "body": "Ative as antenas e mate as rainhas, faça os nocautes, os piolhormônios, as armas e os bilhetes, e só então termine a história.",
+      "achievements": [
+        "FC5_Ach_64",
+        "FC5_Ach_58",
+        "FC5_Ach_59",
+        "FC5_Ach_62",
+        "FC5_Ach_63",
+        "FC5_Ach_60",
+        "FC5_Ach_61"
+      ],
+      "warnings": [
+        "O final da DLC não tem mundo aberto e apaga o save. Faça tudo antes de ativar a IA no Centro de Controle.",
+        "Não pegue a última parte do corpo do Hurk antes de terminar o resto."
+      ]
+    },
+    {
+      "title": "DLC Terror Zumbi",
+      "body": "São sete apresentações de filme. Jogue cada uma no normal para liberar o Score Attack e depois busque o ouro. Há coisas específicas em quatro fases.",
+      "achievements": [
+        "FC5_Ach_65",
+        "FC5_Ach_66",
+        "FC5_Ach_67",
+        "FC5_Ach_68",
+        "FC5_Ach_69",
+        "FC5_Ach_70",
+        "FC5_Ach_71"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "FC5_Ach_1": {
+      "how": "Termine o prólogo libertando a ilha do Dutch, jogando a campanha.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_2": {
+      "how": "Suba a resistência na região do John até o nível 3, durante a missão da Confissão. Sai pela história.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_3": {
+      "how": "Depois de libertar a região do John, faça a missão opcional em Rye & Sons Aviation para o bebê nascer.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_19": {
+      "how": "Faça a missão Wingman, na região do John, em que você pilota o avião do Nick.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_7": {
+      "how": "Liberte a região do John para salvar a agente Hudson.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_4": {
+      "how": "Termine a missão The World is Weak, na região do Jacob.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_10": {
+      "how": "Liberte a região do Jacob para salvar o agente Pratt.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_5": {
+      "how": "Termine a missão The Bliss, na região da Faith.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_8": {
+      "how": "Termine a missão Ignorance is Bliss, na região da Faith.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_9": {
+      "how": "Liberte a região da Faith para salvar o xerife Whitehorse.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_21": {
+      "how": "Faça a missão Clean Water Act, na região da Faith, destruindo a bomba d'água.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_22": {
+      "how": "Faça a missão Here Kitty, Kitty, na região da Faith, atraindo Chuchu para casa com iscas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_23": {
+      "how": "Chegue ao nível de resistência 4 em qualquer região.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_11": {
+      "how": "Complete a sequência de quatro missões do Larry, sobre alienígenas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_6": {
+      "how": "No final, escolha Resistir. Ir embora não conta, mas dá para refazer a última missão.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_12": {
+      "how": "Converse com moradores até ouvir 50 falas diferentes. Viajar rápido entre as três bases renova as falas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_13": {
+      "how": "Complete todos os desafios de caça e pesca, que somam 16 animais e 12 peixes.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_30": {
+      "how": "Consiga as 4 varas de pesca. A quarta pede recordes nos pontos difíceis, e a vantagem Fisher King ajuda com as iscas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_43": {
+      "how": "Pesque e venda 20 peixes.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_14": {
+      "how": "Liberte 5 postos do culto.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_15": {
+      "how": "Complete 3 esconderijos de preppers, jogando a campanha.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_16": {
+      "how": "Complete 3 missões paralelas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_18": {
+      "how": "Pegue pelo menos um item de cada um dos 6 tipos de coletável.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_20": {
+      "how": "Destrua uma propriedade do culto em cada uma das 4 regiões.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_17": {
+      "how": "Complete uma manobra Clutch Nixon em cada região.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_29": {
+      "how": "Destrua 15 veículos com Hurk como parceiro.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_33": {
+      "how": "Crie 25 receitas. As de Ultimate Hunter são o caminho mais rápido.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_47": {
+      "how": "Some 5.000 m voando de wingsuit, depois de comprar a vantagem.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_50": {
+      "how": "Compre metade das vantagens, o que dá 25.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_46": {
+      "how": "Jogue 3 tarefas em co-op com um amigo. Os esconderijos são uma boa opção, e os dois recebem.",
+      "missable": false,
+      "online": true
+    },
+    "FC5_Ach_31": {
+      "how": "Personalize uma arma por completo. Um jeito barato é comprar as duas miras do arco, cerca de $1.695.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_32": {
+      "how": "Acerte um fanático na cabeça com arco ou fuzil a mais de 150 m. Um posto na região da Faith serve bem.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_34": {
+      "how": "Gaste $1.000 em roupas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_35": {
+      "how": "Gaste $50.000 em lojas de veículos.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_36": {
+      "how": "Compre 3 veículos.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_37": {
+      "how": "Destrua 10 aviões pilotando um veículo aéreo. Aviões parados em hangar são alvos fáceis.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_38": {
+      "how": "Atropele e mate 20 inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_39": {
+      "how": "Atropele 5 inimigos com um trator, como o que fica na Nolan's Fly Shop.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_40": {
+      "how": "Solte uma única bomba de avião que inutilize 4 veículos. Junte um avião parado no meio deles.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_41": {
+      "how": "Distraia 15 inimigos jogando pedras ou latas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_42": {
+      "how": "Mate 25 inimigos dirigindo ou atirando pendurado em um veículo.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_44": {
+      "how": "Mate um boi no soco. Chutes com soqueira equipada também ajudam.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_45": {
+      "how": "Mate um bisão só com armas brancas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_48": {
+      "how": "Faça 25 abates corpo a corpo (nocautes de perto).",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_49": {
+      "how": "Mate 5 inimigos com veículos sabotados. Precisa da vantagem de sabotagem.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_24": {
+      "how": "Chegue ao nível 20 do Arcade. Um guia estima cerca de 90 minutos.",
+      "missable": false,
+      "online": true
+    },
+    "FC5_Ach_25": {
+      "how": "Jogue 5 partidas no modo Herói do Arcade, trocando de modo no menu do Arcade.",
+      "missable": false,
+      "online": true
+    },
+    "FC5_Ach_26": {
+      "how": "Some 100 abates no multijogador do Arcade.",
+      "missable": false,
+      "online": true
+    },
+    "FC5_Ach_27": {
+      "how": "Complete 10 mapas em destaque sozinho ou em co-op. Entre um e outro, volte ao menu em vez de repetir.",
+      "missable": false,
+      "online": true
+    },
+    "FC5_Ach_28": {
+      "how": "Vença 10 mapas em destaque no multijogador. Mata-mata em equipe costuma ser o mais tranquilo.",
+      "missable": false,
+      "online": true
+    },
+    "FC5_Ach_72": {
+      "how": "Comece um Novo Jogo+ na dificuldade Infame e termine a história escolhendo Resistir.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_57": {
+      "how": "Fuja do campo de prisioneiros e recupere o equipamento nos destroços do seu helicóptero.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_55": {
+      "how": "Ache os três companheiros presos em acampamentos ao longo do caminho e liberte todos vivos. Vá em furtividade.",
+      "missable": true,
+      "online": false,
+      "when": "Perde se Joker, Moses ou Yokel morrer antes de ser libertado; só em outra partida da DLC."
+    },
+    "FC5_Ach_56": {
+      "how": "Some 25 abates com ataques aéreos, marcando com o binóculo. Destruir antiaéreas devolve cargas, e a defesa final dá ataques sem limite.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_51": {
+      "how": "Consiga os 4 emblemas de instinto de sobrevivência matando sem ser visto e faça 25 abates furtivos com eles ativos. Os 25 acumulam.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_53": {
+      "how": "Termine a DLC. Há relatos de não desbloquear no Sobrevivente, então faça no Normal.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_54": {
+      "how": "Depois de zerar uma vez, termine no modo Sobrevivente, com uma arma só.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_52": {
+      "how": "Depois de zerar uma vez, termine no modo Filme de Ação, com quatro armas e ataques aéreos sem precisar destruir antiaéreas.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_64": {
+      "how": "Reinicie o terminal da antena do centro de controle. A primeira antena ativada já dá a conquista.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_58": {
+      "how": "Pegue a Power Glove na antena do Observatório Solar, no nordeste, e faça 10 nocautes em aracnídeos. Correr na areia atrai os bichos.",
+      "missable": true,
+      "online": false,
+      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+    },
+    "FC5_Ach_59": {
+      "how": "Compre as 12 armas na impressora 3D das antenas. Matar rainhas e ativar antenas rende o dinheiro.",
+      "missable": true,
+      "online": false,
+      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+    },
+    "FC5_Ach_62": {
+      "how": "Jogue piolhormônios em 10 aracnídeos diferentes. Os ovos ficam em ninhos, geralmente perto das rainhas.",
+      "missable": true,
+      "online": false,
+      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+    },
+    "FC5_Ach_63": {
+      "how": "Mate as 15 rainhas, marcadas como localizações de Núcleo de Energia. Só o anfitrião recebe.",
+      "missable": true,
+      "online": false,
+      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+    },
+    "FC5_Ach_60": {
+      "how": "Colete os 28 bilhetes do Larry. Eles não aparecem no mapa, então ligue os ícones no mundo e use um guia. Só o anfitrião recebe.",
+      "missable": true,
+      "online": false,
+      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+    },
+    "FC5_Ach_61": {
+      "how": "Termine a história da DLC em qualquer dificuldade, como anfitrião.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_65": {
+      "how": "Em Terror no Campo, siga pela esquerda, pegue o trator no fim do caminho e atropele até somar 10 Arrancadores ou Cucas-quentes.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_66": {
+      "how": "Em Ponte para o Extermínio, vá para as pistas da direita, suba no ônibus escolar amarelo e pule pela brecha da cerca.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_67": {
+      "how": "Em Clima de Matar, mate o Blood Dragon da área final. O lança-granadas das caixas no meio resolve em poucos tiros.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_68": {
+      "how": "Em Laboratório dos Mortos, desça o rio de jet ski até o encanamento e atire nos sete ninhos. Cuide do urso zumbi antes.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_69": {
+      "how": "Complete as 7 apresentações de filme.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_70": {
+      "how": "Some 5.000 Arrancadores, Cucas-quentes ou Beemotes. Não há contador, e as fases 1, 2 e 7 são boas para farmar.",
+      "missable": false,
+      "online": false
+    },
+    "FC5_Ach_71": {
+      "how": "Faça três estrelas nas 7 apresentações no Score Attack. Tiros na cabeça e bônus de tempo valem mais, e co-op ajuda.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/far-cry-5-trophy-guide-roadmap/",
+      "title": "PowerPyx: Far Cry 5 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/far-cry-5-hours-of-darkness-vietnam-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Hours of Darkness Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/far-cry-5-lost-on-mars-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Lost on Mars Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/far-cry-5-dead-living-zombies-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Dead Living Zombies Trophy Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/app/552520/discussions/0/1738841319804704558",
+      "title": "Steam Community: Infamous difficulty"
+    },
+    {
+      "url": "https://primagames.com/news/far-cry-5-new-game-infamous-difficulty",
+      "title": "Prima Games: New Game+ e Infamous"
+    }
+  ]
+}

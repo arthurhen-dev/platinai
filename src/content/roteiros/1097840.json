@@ -1,7 +1,7 @@
 {
   "appId": 1097840,
   "name": "Gears 5",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São 181 conquistas e poucas pessoas chegam perto do fim: a mais rara aparece em 0,4% das contas da Steam. A campanha e o DLC dá para fechar com calma, mas o resto pede Horda, Fuga e Versus por muito tempo, com 60 realistamentos e 100 mil abates. Encare como projeto longo e jogue com um grupo fixo.",
   "playthroughs": null,
   "estHours": null,
@@ -390,12 +390,12 @@
         "Overkill: em uma pedra grande ao norte da Bridge Control Station, no Ato 3",
         "As outras 12 também estão nos mapas dos Atos 2 e 3; siga um guia com imagens"
       ],
-      "missable": true,
+      "missable": false,
       "online": false
     },
     "CampaignAllCollectibles": {
       "how": "Junte os 90 colecionáveis: 26 no Ato 1, 36 no Ato 2, 24 no Ato 3 e 4 no Ato 4.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "JackbotAllUbers": {
@@ -495,7 +495,7 @@
     },
     "DLCCollectibles": {
       "how": "Pegue todos os colecionáveis do DLC. Olhe cada canto antes de passar de área.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "HivebusterAbilities1": {
@@ -505,7 +505,7 @@
     },
     "HivebusterAbilities2": {
       "how": "Ache todas as melhorias de habilidade dos personagens escondidas pelo DLC.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "LahniAbility": {
@@ -1199,6 +1199,14 @@
     {
       "url": "https://www.gamerevolution.com/guides/579257-gears-5-achievement-list",
       "title": "GameRevolution: Gears 5 achievement list"
+    },
+    {
+      "url": "https://www.trueachievements.com/forum/viewthread.aspx?tid=1133852",
+      "title": "TrueAchievements forum: Gears 5, seleção de capítulo"
+    },
+    {
+      "url": "https://www.xboxachievements.com/forum/topic/476146-wip-gears-5-achievement-guide-road-map/",
+      "title": "XboxAchievements: Gears 5 guide (WIP)"
     }
   ]
 }

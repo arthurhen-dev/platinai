@@ -1,7 +1,7 @@
 {
   "appId": 990080,
   "name": "Hogwarts Legacy",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "Platina de paciência: 60 a 80 horas entre uma campanha completa e três começos curtos, um para cada outra casa. Quase nada se perde, só não dá para trocar de casa no mesmo personagem. O que mais pega são os 603 itens de coleção, as 95 Provas de Merlim e a Magia Ancestral nos 34 tipos de inimigo.",
   "playthroughs": 4,
   "estHours": 70,
@@ -114,21 +114,25 @@
     "PFA_2": {
       "how": "Escolha a Sonserina na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Pulando diálogos e secundárias, dá umas 2 horas.",
       "missable": true,
+      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
       "online": false
     },
     "PFA_3": {
       "how": "Escolha a Lufa-Lufa na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. É a casa menos escolhida entre os jogadores da Steam, então quase sempre sobra para um personagem extra.",
       "missable": true,
+      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
       "online": false
     },
     "PFA_4": {
       "how": "Escolha a Grifinória na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Se for um personagem extra, vá só de missão principal e leva umas 2 horas.",
       "missable": true,
+      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
       "online": false
     },
     "PFA_5": {
       "how": "Escolha a Corvinal na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Num personagem extra, ignore tudo que não for missão principal e fecha em umas 2 horas.",
       "missable": true,
+      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
       "online": false
     },
     "PFA_6": {
@@ -231,7 +235,7 @@
         "Use Revelio em cada sala e área nova",
         "Conclua a missão das borboletas em Hogsmeade assim que aceitar"
       ],
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "PFA_23": {
@@ -384,6 +388,10 @@
     {
       "url": "https://www.gamerguides.com/hogwarts-legacy/guide/trophy-guide/road-map/hogwarts-legacy-roadmap",
       "title": "Gamer Guides: Hogwarts Legacy Roadmap"
+    },
+    {
+      "url": "https://powerpyx.com/hogwarts-legacy-all-conjurations-locations",
+      "title": "PowerPyx: Hogwarts Legacy All Conjurations Locations"
     }
   ]
 }

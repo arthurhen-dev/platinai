@@ -5,7 +5,7 @@
 
 /*
   No tema escuro o fundo é um roxo suave que cai para o preto, e o que se toca fica lilás bem claro.
-  No claro o fundo é branco suave e o que se toca fica azul. "blue" é o nome da cor de destaque, seja qual for o tema.
+  No claro é a mesma ideia do avesso: um lilás suave que escurece para o roxo, sem branco puro, e o que se toca fica roxo escuro. "blue" é o nome da cor de destaque, seja qual for o tema.
   "bg" e "pop" são opacos; "panel" e "raise" deixam o fundo aparecer.
 */
 @theme {
@@ -40,26 +40,27 @@
 /* O tema vem do cookie, escrito pelo servidor em <html data-theme>. */
 @utility light-tokens {
   color-scheme: light;
-  --color-bg: #fafbff;
-  --color-pop: #ffffff;
-  --color-bar: rgb(255 255 255 / 0.94);
-  --color-panel: #f1f3fc;
-  --color-raise: #e8ebf9;
-  --color-line: #e5e8f4;
-  --color-edge: #b9c0dc;
-  --color-ink: #0b0e24;
-  --color-ink-2: #434966;
-  --color-ink-3: #5b617f;
-  --color-blue: #000de8;
-  --color-blue-ink: #000de8;
-  --color-blue-deep: #eceeff;
-  --color-cta: #000de8;
+  --color-bg: #e4dcf2;
+  --color-pop: #f3eefb;
+  --color-bar: rgb(236 230 247 / 0.94);
+  --color-panel: rgb(255 255 255 / 0.42);
+  --color-raise: rgb(98 66 178 / 0.12);
+  --color-line: rgb(72 44 134 / 0.15);
+  --color-edge: rgb(72 44 134 / 0.36);
+  --color-ink: #1c1132;
+  --color-ink-2: #44365f;
+  --color-ink-3: #5a4b77;
+  --color-blue: #6d47c4;
+  --color-blue-ink: #56329f;
+  --color-blue-deep: rgb(98 66 178 / 0.13);
+  --color-cta: #55329c;
   --color-on-cta: #ffffff;
-  --color-done: #0b0e24;
-  --color-done-2: #4b5170;
-  --color-rose: #b8183a;
-  --color-rose-deep: #ffeef1;
-  --glow: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%);
+  --color-done: #2a1750;
+  --color-done-2: #493274;
+  --color-rose: #a3123c;
+  --color-rose-deep: rgb(214 40 92 / 0.12);
+  --plate: linear-gradient(135deg, #2a1750 0%, #6d47c4 48%, #3a2170 74%, #2a1750 100%);
+  --glow: radial-gradient(70rem 44rem at 88% -12%, #bfa7ee 0%, rgb(191 167 238 / 0) 64%), linear-gradient(160deg, #ece6f7 0%, #ddd3ef 46%, #c7b9e4 100%);
 }
 /* Ilustrações do overlay continuam escuras no tema claro. */
 @utility dark-tokens {
@@ -105,6 +106,7 @@
   --color-cta: #f3e6c8;
   --color-on-cta: #2a1212;
   --color-done-2: #f3e6c8;
+  --plate: linear-gradient(135deg, #fff6dc, #f0c34a 52%, #fff0c4);
   --radius-sm: 3px;
   --radius-md: 4px;
   --radius-lg: 6px;
@@ -129,6 +131,7 @@
   --color-cta: #24e39a;
   --color-on-cta: #04281a;
   --color-done-2: #dfe6e4;
+  --plate: linear-gradient(135deg, #f4fffa, #12d68b 52%, #d9fff0);
   --radius-sm: 4px;
   --radius-md: 7px;
   --radius-lg: 10px;
@@ -155,6 +158,7 @@
   --color-cta: #ffb12e;
   --color-on-cta: #2a1700;
   --color-done-2: #f2e4cb;
+  --plate: linear-gradient(135deg, #fff6e8, #ffb12e 52%, #ffe6b8);
   --radius-sm: 1px;
   --radius-md: 2px;
   --radius-lg: 2px;
@@ -176,12 +180,31 @@
   :root {
     color-scheme: dark;
     --glow: radial-gradient(70rem 44rem at 88% -12%, #3a2a5e 0%, rgb(58 42 94 / 0) 64%), linear-gradient(160deg, #1f1633 0%, #150f24 42%, #0a0712 100%);
+    /* Moldura de quem está em 100%: metal claro com um toque de lilás. */
+    --plate: linear-gradient(135deg, #ffffff 0%, #e6dcff 34%, #b79cf5 52%, #f4efff 70%, #ffffff 100%);
+    /* Altura do topo da janela do programa de PC (e do aviso de versão nova). Zero no navegador e no celular. */
+    --top: 0px;
+    /* Respiro entre o topo e a linha da marca, do relógio e da foto. */
+    --head: 1.5rem;
+  }
+  :root[data-janela] {
+    --top: 2.25rem;
+    --head: 0.5rem;
+    scrollbar-width: none;
+  }
+  :root[data-janela][data-cheia] {
+    --top: 0px;
+    --head: 1.5rem;
+  }
+  :root[data-janela][data-aviso] {
+    --top: 3rem;
+    --head: 0.75rem;
   }
   html {
     background-color: var(--color-bg);
     -webkit-text-size-adjust: 100%;
     -webkit-tap-highlight-color: transparent;
-    scroll-padding-top: 4.5rem;
+    scroll-padding-top: calc(4.5rem + var(--top));
   }
   body {
     color: var(--color-ink);
@@ -328,7 +351,34 @@
   font-variant-numeric: tabular-nums;
 }
 @utility plate {
-  background: var(--color-done);
+  background: var(--plate, var(--color-done));
+}
+/* Vitrine dos platinados: um tom acima do fundo, com a luz vindo do canto. */
+.showcase {
+  background:
+    radial-gradient(36rem 16rem at 0% 0%, color-mix(in srgb, var(--color-blue) 26%, transparent), transparent 70%),
+    var(--color-panel);
+  box-shadow: inset 0 0 0 1px var(--color-line);
+}
+/* Tela de novidades: cobre o app inteiro com o fundo dele. */
+.news {
+  background: var(--glow), var(--color-bg);
+}
+/* Um brilho atravessa a capa quando o cursor ou o controle para nela. */
+.shine {
+  position: relative;
+  overflow: hidden;
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.38) 50%, transparent 62%);
+  translate: -110% 0;
+}
+.group:is(:hover, :focus-visible) .shine::after {
+  translate: 110% 0;
+  transition: translate 700ms var(--ease-out);
 }
 @utility scroll-hide {
   scrollbar-width: none;
@@ -469,19 +519,19 @@ html:has([data-overlay]) body::before {
     linear-gradient(to right, transparent, color-mix(in srgb, var(--color-bg) calc(var(--s) * 50%), transparent) 27% 73%, transparent),
     color-mix(in srgb, var(--color-bg) min(var(--veil-max, 66%), calc(var(--veil, 18%) + var(--s) * 130%)), transparent);
 }
-/* No tema claro o texto é escuro: a imagem precisa clarear bem mais atrás dele. */
+/* No tema claro o texto é escuro: a imagem aparece inteira em cima e clareia só atrás dele. */
 [data-theme="light"] .backdrop {
-  --veil-max: 93%;
-  --veil: 34%;
-  --fade: 97%;
-  --end: 56%;
+  --veil-max: 90%;
+  --veil: 10%;
+  --fade: 96%;
+  --end: 60%;
 }
 @media (prefers-color-scheme: light) {
   [data-theme="system"] .backdrop {
-    --veil-max: 93%;
-    --veil: 34%;
-    --fade: 97%;
-    --end: 56%;
+    --veil-max: 90%;
+    --veil: 10%;
+    --fade: 96%;
+    --end: 60%;
   }
 }
 
@@ -493,6 +543,11 @@ html:has([data-overlay]) body::before {
 [data-pad] :focus {
   outline: 3px solid var(--color-cta);
   outline-offset: 4px;
+}
+/* O cursor parado no meio da capa atrapalha. Ele volta assim que o mouse anda. */
+[data-pad],
+[data-pad] * {
+  cursor: none;
 }
 @keyframes fade-in {
   from {
@@ -513,10 +568,30 @@ html:has([data-overlay]) body::before {
     transform: scale(0.94);
   }
 }
-/* O conteúdo some por trás do topo em vez de bater em uma faixa. */
+.window-bar {
+  height: var(--top);
+  color: var(--color-ink);
+}
+/* O conteúdo some por trás do topo sem faixa nem linha: a curva é suave e desce até bem depois da marca. */
 .veil-top {
-  background: linear-gradient(to bottom, var(--color-bg) 30%, transparent);
-  opacity: 0.86;
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -10;
+  height: calc(8.5rem + var(--top));
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--color-bg) 88%, transparent) 0%,
+    color-mix(in srgb, var(--color-bg) 80%, transparent) 22%,
+    color-mix(in srgb, var(--color-bg) 58%, transparent) 46%,
+    color-mix(in srgb, var(--color-bg) 28%, transparent) 70%,
+    color-mix(in srgb, var(--color-bg) 8%, transparent) 88%,
+    transparent 100%
+  );
+}
+/* No Início a imagem é a tela: basta escurecer o bastante para ler o relógio. */
+html:has([data-stage]) .veil-top {
+  opacity: 0.5;
 }
 
 /* ───── Vidro líquido ───── */
@@ -555,15 +630,15 @@ html:has([data-overlay]) body::before {
 }
 @utility light-glass {
   & .glass {
-    background: rgb(255 255 255 / 0.64);
+    background: rgb(240 234 250 / 0.6);
     box-shadow:
-      0 18px 44px -16px rgb(20 24 70 / 0.35),
-      0 1px 4px rgb(20 24 70 / 0.12),
-      inset 0 0 14px rgb(255 255 255 / 0.5);
+      0 18px 44px -16px rgb(40 20 84 / 0.42),
+      0 1px 4px rgb(40 20 84 / 0.14),
+      inset 0 0 14px rgb(255 255 255 / 0.35);
   }
   & .glass-pill {
-    background: rgb(11 14 36 / 0.09);
-    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9);
+    background: rgb(85 50 156 / 0.17);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.55);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
@@ -577,13 +652,26 @@ html:has([data-overlay]) body::before {
   animation: fade-in 550ms cubic-bezier(0.45, 0, 0.3, 1) both;
 }
 .stage-art {
-  opacity: 0.62;
+  opacity: 0.66;
   mask-image: linear-gradient(to bottom, #000 30%, rgb(0 0 0 / 0.34) 66%, rgb(0 0 0 / 0.6));
+}
+/* As laterais e a base se dissolvem na cor do app: a imagem não termina em um corte reto. */
+.stage-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, color-mix(in srgb, var(--color-bg) 72%, transparent), transparent 16% 84%, color-mix(in srgb, var(--color-bg) 72%, transparent)),
+    linear-gradient(to top, color-mix(in srgb, var(--color-bg) 70%, transparent), transparent 26%);
+}
+/* As capas das pontas somem aos poucos em vez de serem cortadas pela borda da janela. */
+.stage-row {
+  mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 0.5) 4%, #000 11% 89%, rgb(0 0 0 / 0.5) 96%, transparent);
 }
 @utility light-stage {
   & .stage-art {
-    opacity: 0.4;
-    mask-image: linear-gradient(to bottom, #000 26%, rgb(0 0 0 / 0.3) 62%, rgb(0 0 0 / 0.75));
+    opacity: 1;
+    mask-image: linear-gradient(to bottom, #000 34%, rgb(0 0 0 / 0.3) 58%, rgb(0 0 0 / 0.2));
   }
 }
 [data-theme="light"] {

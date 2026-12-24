@@ -1,7 +1,7 @@
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
-const { app, BrowserWindow, dialog, globalShortcut, ipcMain, Menu, nativeImage, Notification, screen, session, shell, Tray } = require("electron");
+const { app, BrowserWindow, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, Notification, screen, session, shell, Tray } = require("electron");
 const store = require("./config.cjs");
 const { oldKeys } = require("./keys.cjs");
 const { parseLibrary } = require("./library.cjs");
@@ -102,12 +102,19 @@ function showMain(to) {
     title: "Platin.ai",
     icon,
     autoHideMenuBar: true,
-    backgroundColor: "#150f24",
+    // Sem a faixa do Windows: a página vai até o topo e desenha os próprios botões (src/components/window-bar.tsx).
+    titleBarStyle: "hidden",
+    backgroundColor: nativeTheme.shouldUseDarkColors ? "#150f24" : "#e4dcf2",
     webPreferences: { preload: path.join(__dirname, "preload-app.cjs"), partition: PARTITION, sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
   });
   main.once("ready-to-show", () => main?.show());
   main.on("page-title-updated", (e) => e.preventDefault());
   const wc = main.webContents;
+  // É assim que o servidor sabe que a página está nesta janela e precisa da barra de cima.
+  wc.setUserAgent(`${wc.getUserAgent()} PlatinJanela/1`);
+  for (const change of ["maximize", "unmaximize", "enter-full-screen", "leave-full-screen", "enter-html-full-screen", "leave-html-full-screen", "restore"]) {
+    main.on(change, () => setImmediate(() => main && !main.isDestroyed() && main.webContents.send("app:window", windowState())));
+  }
   wc.setWindowOpenHandler(({ url }) => {
     if (fromServer(url)) showMain(pathOf(url));
     else openOutside(url);
@@ -145,6 +152,16 @@ function showMain(to) {
     }
   });
   loadMain(to);
+}
+
+const windowState = () => ({ maximized: Boolean(main?.isMaximized()), fullscreen: Boolean(main?.isFullScreen()) });
+
+/** As telas que não vêm do servidor seguem o tema escolhido no app, e não o do Windows. */
+async function followTheme() {
+  const jar = session.fromPartition(PARTITION).cookies;
+  const apply = (value) => (nativeTheme.themeSource = value === "light" || value === "system" ? value : "dark");
+  apply((await jar.get({ url: config.serverUrl, name: "platify_tema" }).catch(() => []))[0]?.value);
+  jar.on("changed", (_e, cookie, _cause, removed) => cookie.name === "platify_tema" && !removed && apply(cookie.value));
 }
 
 /** Com sessão aberta, /entrar leva direto ao painel. */
@@ -531,6 +548,10 @@ function retry(load) {
 ipcMain.on("overlay:retry", (e) => isOverlay(e) && retry(loadOverlay));
 ipcMain.on("overlay:login", (e) => isOverlay(e) && openLogin("overlay"));
 ipcMain.on("app:settings", (e) => isMain(e) && openSettings());
+ipcMain.handle("app:window", (e) => (isMain(e) ? windowState() : null));
+ipcMain.on("app:minimize", (e) => isMain(e) && main.minimize());
+ipcMain.on("app:maximize", (e) => isMain(e) && (main.isMaximized() ? main.unmaximize() : main.maximize()));
+ipcMain.on("app:close", (e) => isMain(e) && main.close());
 ipcMain.on("app:retry", (e) => isMain(e) && retry(loadMain));
 // Reserva: o servidor também vê a conquista pela Steam. A que já foi avisada pelo arquivo local não repete.
 ipcMain.on("overlay:unlocks", (e, list) => {
@@ -580,26 +601,10 @@ ipcMain.handle("app:phone-set", async (e, action) => {
 
 const publicUpdate = () => (updater?.ready ? { version: updater.ready.version, notes: updater.ready.notes } : null);
 
-/** O app mostra o cartão. Sem ele na tela (erro ao ligar), a pergunta vem do próprio programa, para ninguém ficar preso numa versão com defeito. */
-async function announceUpdate() {
+/** O aviso aparece no topo da janela, no app e também nas telas de abertura e de erro, para ninguém ficar preso numa versão com defeito. */
+function announceUpdate() {
   updateTray();
-  const update = publicUpdate();
-  if (main && fromServer(main.webContents.getURL())) return main.webContents.send("app:update", update);
-  const parent = main?.isVisible() ? main : null;
-  if (!parent) return;
-  const { response } = await dialog.showMessageBox(parent, {
-    type: "info",
-    title: "Platin.ai",
-    message: `Platin.ai ${update.version} está pronto`,
-    detail: update.notes.join("\n"),
-    buttons: ["Reiniciar para atualizar", "Depois"],
-    defaultId: 0,
-    cancelId: 1,
-    noLink: true,
-  });
-  if (response !== 0) return;
-  const { error } = await install();
-  if (error) dialog.showErrorBox("Platin.ai", error);
+  if (main && !main.isDestroyed()) main.webContents.send("app:update", publicUpdate());
 }
 
 async function install() {
@@ -611,6 +616,9 @@ async function install() {
 
 ipcMain.handle("app:update", (e) => (isMain(e) ? publicUpdate() : null));
 ipcMain.handle("app:install", (e) => (isMain(e) ? install() : null));
+/** Depois de atualizar, a página mostra o que mudou desde a última versão que a pessoa usou. */
+ipcMain.handle("app:news", (e) => (isMain(e) && config.lastVersion !== app.getVersion() ? { from: config.lastVersion || null, to: app.getVersion() } : null));
+ipcMain.on("app:news-seen", (e) => isMain(e) && remember({ lastVersion: app.getVersion() }));
 /** `reached` separa "não há versão nova" de "não deu para conferir". */
 ipcMain.handle("app:check", async (e) => {
   if (!isMain(e) || !updater) return null;
@@ -727,19 +735,21 @@ else {
     app.setAppUserModelId("app.platify.overlay");
     Menu.setApplicationMenu(null);
     config = store.load(app.getPath("userData"));
+    // Primeira vez neste PC: não há versão antiga com que comparar, então não há novidade para mostrar.
+    if (store.isNew(app.getPath("userData"))) config = { ...config, lastVersion: app.getVersion() };
     for (const s of [session.fromPartition(PARTITION), session.defaultSession]) {
       // Só a tela cheia, pedida por um botão do app.
       s.setPermissionRequestHandler((wc, permission, done) => done(permission === "fullscreen" && wc === main?.webContents));
       s.setPermissionCheckHandler((_wc, permission) => permission === "fullscreen");
     }
+    await followTheme();
     updater = new Updater({
-      folder: path.join(app.getPath("home"), "Claude Downloads"),
       store: path.join(app.getPath("userData"), "atualizacao"),
       current: app.getVersion(),
       publicKey: store.TEST.updateKey,
       releases: store.TEST.releases ?? RELEASES,
       api: store.TEST.releasesApi ?? RELEASES_API,
-      onReady: () => void announceUpdate(),
+      onReady: announceUpdate,
     });
     if (app.isPackaged) setTimeout(() => updater.start(), 4000);
     if (store.EMBEDDED) {

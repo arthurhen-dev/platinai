@@ -44,7 +44,7 @@ export default async function CompletedPage() {
           {done.map((g) => (
             <li key={g.appId}>
               <Link href={gameHref(g.appId)} className="plate block rounded-lg p-1.5">
-                <GameCover game={g} small className="aspect-4/5" />
+                <GameCover game={g} large className="aspect-4/5" />
                 <span className="nums flex items-center justify-between gap-2 px-1 pb-0.5 pt-2 text-bg">
                   <span className="display min-w-0 truncate text-sm">{g.name}</span>
                   <span className="display text-sm">100%</span>

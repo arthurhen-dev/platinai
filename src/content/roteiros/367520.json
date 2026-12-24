@@ -1,7 +1,7 @@
 {
   "appId": 367520,
   "name": "Hollow Knight",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São três jogadas: uma completa com as boas escolhas, uma curta com as ruins e uma correndo no modo Alma de Aço, em que morrer apaga o save. O que mais pega é o Panteão de Hallownest, uma sequência de chefes que passa de uma hora, e os 112% que dependem dele.",
   "playthroughs": 3,
   "estHours": null,
@@ -198,7 +198,8 @@
     "ZOTE": {
       "how": "Derrote o Zote no Coliseu dos Tolos. Ele só aparece lá se você tiver salvado no Caminho Verde e em Deepnest.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se não salvar o Zote no Caminho Verde e em Deepnest: deixar ele morrer fecha essa linha."
     },
     "MAP": {
       "how": "Compre ou pegue o mapa de cada área. Procure o cartógrafo sempre que entrar em um lugar novo.",
@@ -258,7 +259,8 @@
     "NAILSMITH_SPARE": {
       "how": "Deixe o Ferrão no máximo, recuse matar o Forjador e saia andando. Mais tarde ele aparece na casa do Paintmaster Sheo: fale com ele lá. Não dá para ter esta e Pureza no mesmo save.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde neste save se você matar o Forjador."
     },
     "MOURNER": {
       "how": "Aceite a flor delicada da Pranteadora Cinzenta e leve até o destino que ela pede.",
@@ -267,8 +269,9 @@
     },
     "QUIRREL_EPILOGUE": {
       "how": "Encontre o Quirrel pelas áreas e fale com ele sempre que aparecer. O momento final vem no fim da história dele. O RogueRanker avisa que depende do momento certo, então não deixe os encontros passarem.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Depois de vencer o Uumuu, vá ao Lago Azul falar com ele. Se sair e voltar depois, ele pode ter sumido."
     },
     "HUNTER_1": {
       "how": "Registre todas as criaturas no Diário do Caçador. Mate todo tipo novo assim que aparecer, inclusive os que só surgem em um lugar.",
@@ -318,7 +321,8 @@
     "GREY_PRINCE": {
       "how": "Derrote o Príncipe Cinza Zote. Só existe se você salvou o Zote no Caminho Verde e em Deepnest.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se não salvar o Zote no Caminho Verde e em Deepnest: deixar ele morrer fecha essa linha."
     },
     "GRIMM": {
       "how": "Acenda a lanterna em Howling Cliffs para chamar a trupe, siga a missão das chamas e vença o Grimm.",
@@ -328,7 +332,8 @@
     "NIGHTMARE_GRIMM": {
       "how": "Continue a missão da trupe até o fim e vença o Rei do Pesadelo. Se expulsar a trupe antes, a luta não aparece mais neste save.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde neste save se você banir a Trupe Grimm."
     },
     "BEAST": {
       "how": "Destrua Herrah, um dos três Sonhadores.",
@@ -348,7 +353,8 @@
     "ENDING_A": {
       "how": "Vença os três Sonhadores e depois o Cavaleiro Vazio, sem ter o Kingsoul nem o Void Heart.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se pegar o Void Heart antes de vencer o Cavaleiro Vazio."
     },
     "VOID": {
       "how": "Consiga o amuleto Kingsoul e leve até o Abismo, onde ele vira o Void Heart. Só faça depois do primeiro final.",
@@ -367,7 +373,7 @@
     },
     "MR_MUSHROOM": {
       "how": "Visite todos os lugares onde o Mister Mushroom aparece e depois termine o jogo com qualquer final. A cena extra vem junto.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "COMPLETION": {
@@ -408,12 +414,14 @@
     "NEGLECT": {
       "how": "No Caminho Verde, deixe o Zote na boca do Vengefly King e não ajude. Também dá para salvar ali e deixar ele morrer em Deepnest.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde se você ajudar o Zote nas duas chances, no Caminho Verde e em Deepnest."
     },
     "NAILSMITH_KILL": {
       "how": "Deixe o Ferrão no máximo e aceite o pedido do Forjador: mate ele com o Ferrão Puro.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde neste save se você recusar matar o Forjador e ele seguir para a nova vida."
     },
     "BANISHMENT": {
       "how": "Expulse a Trupe Grimm em vez de completar o ritual.",
@@ -424,7 +432,8 @@
         "Volte à lanterna e quebre para banir a trupe"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde neste save se você completar o ritual e vencer o Rei do Pesadelo."
     },
     "SPEEDRUN_1": {
       "how": "Termine o jogo em menos de 10 horas. A corrida de 5 horas já dá esta junto.",
@@ -468,6 +477,14 @@
     {
       "url": "https://rogueranker.com/hollow-knight-achievements/",
       "title": "RogueRanker: Hollow Knight Achievements Guide"
+    },
+    {
+      "url": "https://acheev.net/game/427379571/s/Hollow-Knight",
+      "title": "Acheev: Hollow Knight achievement guide"
+    },
+    {
+      "url": "https://gamerant.com/complete-hollow-knight-achievement-list-all-achievements-guide/",
+      "title": "Game Rant: Hollow Knight achievement list"
     }
   ]
 }

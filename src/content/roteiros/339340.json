@@ -1,7 +1,7 @@
 {
   "appId": 339340,
   "name": "Resident Evil 0 HD Remaster",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São no mínimo quatro campanhas, mais o modo extra Leech Hunter, que abre depois de terminar a história. O que mais pega são as campanhas com restrição: sem salvar, sem itens de cura, só a Rebecca contra os chefes e nota S em menos de 3 horas e meia. Não tem nada online.",
   "playthroughs": 4,
   "estHours": null,
@@ -164,67 +164,69 @@
     },
     "ACHIEVEMENT_Not_Play": {
       "how": "Deixe um Cerberus agarrar você e aperte o botão de ação sem parar para se soltar. Dá para fazer cedo, quando os cães pulam pelas janelas do trem.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_Joker": {
       "how": "Mate um inimigo com a faca. O Billy já começa com uma.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Wandering": {
       "how": "Mire na cabeça com a pistola ou a escopeta até sair um acerto crítico.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Do_Not_Walk": {
       "how": "Mire para baixo com a escopeta e atire nas pernas de um zumbi.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Do_Not_Touch": {
       "how": "Chegue perto de um zumbi caído ou rastejando, deixe ele morder a sua perna e aperte o botão de ação para pisar.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Sacred_Fire": {
       "how": "Mate um inimigo com um coquetel molotov ou com a granada incendiária do lança-granadas.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Fellow": {
       "how": "Deixe um zumbi comum agarrar o seu parceiro e ataque o zumbi antes de ele se soltar.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_King_Shot_Down": {
       "how": "Espere um Hunter ou um Eliminator pular e atire enquanto ele está no ar. Use lança-granadas, magnum ou escopeta.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Impovisation": {
       "how": "Combine uma garrafa vazia (Empty Bottle) com o tanque de gasolina (Gas Tank).",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_The_Mood": {
       "how": "No inventário, troque o item pessoal pela maleta e escolha uma roupa nela.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Maiden": {
       "how": "Com a Rebecca, tente empurrar a estante da biblioteca do centro de treinamento ou o baú prateado do enigma da estação de tratamento. São os únicos dois objetos que servem.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Wich_Practice": {
       "how": "Com a Rebecca, toque o piano do bar do centro de treinamento.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_Afficacy": {
       "how": "Com a Rebecca, pegue o químico em um tanque verde e use o kit de mistura (Mixing Set) dela. Depois é só usar o Green Chemical.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Body_Capital": {
@@ -237,38 +239,44 @@
         "Verde + verde + azul",
         "Verde + vermelha + azul"
       ],
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_Hellfire": {
       "how": "Use molotov ou granada de napalm no Mimicry Marcus, o inimigo feito de sanguessugas. A maioria deles fica no centro de treinamento.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_Heaven": {
       "how": "Na luta com o Infected Bat, fique parado e deixe ele completar o ataque até levantar o personagem.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Só na luta com o Infected Bat, na igreja."
     },
     "ACHIEVEMENT_Henchmen": {
       "how": "Na luta com o Infected Bat, ignore o chefe e mate só os morcegos pequenos com a pistola até chegar a 16.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Só na luta com o Infected Bat, na igreja: mate os 16 morcegos antes de derrubar o chefe."
     },
     "ACHIEVEMENT_Force": {
       "how": "Pegue as peças de pistola (Handgun Parts) e combine com a pistola do Billy ou da Rebecca. As peças estão na maleta do armário da sala de controle superior, na área de testes.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Fileophile": {
       "how": "Leia todos os arquivos do jogo. Siga uma lista por área e não pule nenhum.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Áreas fecham conforme a história avança: perde se deixar um arquivo para trás."
     },
     "ACHIEVEMENT_Apprentice": {
       "how": "Pegue e use todas as chaves. A que mais escapa é a Locker Key, no porão do centro de treinamento, porque é opcional e só dá peças de pistola.",
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Áreas antigas ficam inacessíveis: use cada chave antes de seguir adiante."
     },
     "ACHIEVEMENT_New_Hell": {
       "how": "Entre no modo Leech Hunter, liberado ao terminar a história. Vale mesmo se você morrer.",
@@ -282,23 +290,24 @@
     },
     "ACHIEVEMENT_Baggage": {
       "how": "Pegue todos os Leech Charms de uma cor e nenhum da outra.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Sweeper": {
       "how": "Mate todos os inimigos do modo. Os monstros extras só aparecem depois de 90 amuletos, então junte pelo menos isso.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Bell_Fight_Back": {
       "how": "Junte os 50 amuletos verdes e os 50 azuis e saia do centro de treinamento.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Rank_S": {
       "how": "Termine em até 3 horas e meia, no Normal ou no Difícil. No Fácil o jogo não dá nota. Só tente quando já souber o caminho.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "A nota depende da partida inteira: perde se passar de 3 horas e meia ou jogar no Fácil."
     },
     "ACHIEVEMENT_With": {
       "how": "Pegue as armas do mapa e as de bônus. No lança-granadas, use os três tipos de granada (comum, napalm e ácida). Crie também um molotov e as pistolas personalizadas dos dois personagens.",
@@ -310,53 +319,60 @@
         "Termine com nota A ou maior para a submetralhadora do Billy",
         "Termine com nota S para o lança-foguetes da Rebecca"
       ],
-      "missable": null,
-      "online": false
+      "missable": true,
+      "online": false,
+      "when": "Perde se uma área fechar com arma para trás. As de bônus dependem de Leech Hunter e da nota S."
     },
     "ACHIEVEMENT_STARS": {
       "how": "Termine o jogo no Difícil. Fuja do que der, guarde munição para os chefes e economize nos saves.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Weak": {
       "how": "Termine sem usar nenhum First-Aid Spray. No Fácil aparecem mais ervas verdes.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se usar um First-Aid Spray."
     },
     "ACHIEVEMENT_Material": {
       "how": "Não misture ervas nem use o kit de mistura da Rebecca. Usar uma erva sozinha pode.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se misturar qualquer erva."
     },
     "ACHIEVEMENT_To_Walk": {
       "how": "Termine sem usar nenhum item de cura, nem Green Chemical. Jogue no Fácil, salve bastante, mantenha distância e use as melhores armas nos chefes.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se usar qualquer item de cura, até Green Chemical."
     },
     "ACHIEVEMENT_Miss": {
       "how": "Só a Rebecca pode lutar contra os chefes. Antes de cada luta, separe o Billy em outra sala. O Centurion não conta. Jogue no Fácil.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se o Billy lutar contra qualquer chefe, fora o Centurion."
     },
     "ACHIEVEMENT_Whiz": {
       "how": "No primeiro encontro com o Mimicry Marcus, mate ele só na faca. Jogue no Fácil, com o Billy, e leve itens de cura. Por isso, não junte com a campanha sem cura.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só na primeira luta com o Mimicry Marcus: perde se usar outra arma."
     },
     "ACHIEVEMENT_Dress": {
       "how": "No Wesker Mode, abra a maleta da Rebecca e vista a roupa Team Wesker.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_God": {
       "how": "Com o Wesker, mire e segure o botão extra até carregar tudo, depois solte. Repita até matar 50 inimigos assim.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Hand_To_Mouth": {
       "how": "Termine sem salvar nenhuma vez. O Wesker Mode é uma boa escolha. Na estação de tratamento, cuidado com os sapos, que engolem o personagem inteiro.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Perde na partida se salvar uma única vez."
     }
   },
   "sources": [
@@ -375,6 +391,18 @@
     {
       "url": "https://www.trueachievements.com/game/Resident-Evil-0/walkthrough/1",
       "title": "TrueAchievements: Resident Evil 0 Walkthrough overview"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/forum/topic/264739-resident-evil-0-hd-remaster-trophy-guide-and-roadmap/",
+      "title": "PlayStationTrophies: RE0 HD Trophy Guide and Roadmap"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/3836-resident-evil-0-trophy-guide",
+      "title": "PSNProfiles: Resident Evil 0 Trophy Guide"
+    },
+    {
+      "url": "https://gamecraves.com/resident-evil-0-trophy-guide/",
+      "title": "GameCraves: Resident Evil 0 Trophy Guide"
     }
   ]
 }

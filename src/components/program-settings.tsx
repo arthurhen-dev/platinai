@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { Section } from "./page";
+import { showNews } from "./whats-new";
 import { Button } from "./ui/button";
 import { Switch } from "./ui/switch";
 
@@ -70,6 +71,9 @@ export function ProgramSection() {
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-3.5">
           <p className="min-w-0" role="status">
             <span className="nums">Versão {program.version}</span>
+            <button type="button" onClick={() => showNews(program.version)} className="ml-3 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink hover:decoration-ink">
+              Ver novidades
+            </button>
             {(message || ready) && <span className="nums block text-sm text-ink-2">{message || `A versão ${ready} está pronta.`}</span>}
           </p>
           <Button variant={ready ? "primary" : undefined} disabled={busy} onClick={act}>

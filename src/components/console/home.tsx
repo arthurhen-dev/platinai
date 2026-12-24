@@ -8,7 +8,7 @@ import { gameState, percent } from "@/lib/progress";
 import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { GameCover, GeneratedCover, useScene } from "../art";
+import { EmptyScene, GameCover, useScene } from "../art";
 import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
@@ -25,7 +25,7 @@ function Art({ game, className }: { game: Game; className?: string }) {
   const { image } = useScene(game);
   return (
     <span className={cn("absolute inset-0 block overflow-hidden", className)} aria-hidden="true">
-      {image ? <span className="fade-in block size-full">{image}</span> : <GeneratedCover appId={game.appId} name={game.name} title={false} />}
+      {image ? <span className="fade-in block size-full">{image}</span> : <EmptyScene appId={game.appId} name={game.name} />}
     </span>
   );
 }
@@ -84,9 +84,9 @@ const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase(
 function Stage({ items, at, select, current: { game } }: View) {
   const p = percent(game.unlocked, game.total);
   return (
-    <section className="relative flex h-full flex-col items-center" aria-label="Seus jogos">
+    <section data-stage className="relative flex h-full flex-col items-center" aria-label="Seus jogos">
       <FadingArt game={game} near={[1, -1].map((d) => items[(at + d + items.length) % items.length].game)} className="stage-art" />
-      <ul className="relative mt-[12dvh] h-[44dvh] w-full [perspective:1400px]">
+      <ul className="stage-row relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full py-[6dvh] [perspective:1400px]">
         {items.map(({ game: g }, i) => {
           // Fila em círculo: sempre há capas dos dois lados.
           let d = i - at;
@@ -96,7 +96,7 @@ function Stage({ items, at, select, current: { game } }: View) {
           return (
             <li
               key={g.appId}
-              className="absolute left-1/2 top-0 h-full [transition:transform_480ms_var(--ease-out),opacity_480ms,filter_480ms]"
+              className="absolute left-1/2 h-[44dvh] [transition:transform_480ms_var(--ease-out),opacity_480ms,filter_480ms]"
               style={{
                 aspectRatio: "2 / 3",
                 transform: `translateX(calc(-50% + ${d === 0 ? 0 : Math.sign(d) * (62 + far * 58)}%)) translateZ(${d === 0 ? 0 : -140 - far * 60}px) rotateY(${d === 0 ? 0 : Math.sign(d) * -34}deg)`,
@@ -107,7 +107,7 @@ function Stage({ items, at, select, current: { game } }: View) {
               }}
             >
               <Link data-i={i} href={gameHref(g.appId)} onFocus={() => select(i)} onClick={pick(d === 0)} aria-label={spoken(g)} className={cn("block h-full rounded-lg", d === 0 && "shadow-[0_36px_70px_-24px_#000]")}>
-                <GameCover game={g} className="h-full rounded-lg" />
+                <GameCover game={g} large className="h-full rounded-lg" />
               </Link>
             </li>
           );
@@ -173,7 +173,7 @@ function Rental({ items, at, select, current: { game, why } }: View) {
                   style={on ? undefined : ({ "--hue": hue(g.appId) } as React.CSSProperties)}
                 >
                   {on ? (
-                    <GameCover game={g} className="fade-in h-full w-full rounded-sm" />
+                    <GameCover game={g} large className="fade-in h-full w-full rounded-sm" />
                   ) : (
                     <>
                       <span className="absolute inset-x-0 top-3 text-center">
@@ -229,14 +229,14 @@ function Rental({ items, at, select, current: { game, why } }: View) {
 /** Esmeralda: tudo em grade. O foco acende a borda e aproxima o cartão. */
 function Emerald({ items, at, select }: View) {
   return (
-    <section aria-label="Seus jogos" className="px-10 pb-20 pt-28">
+    <section aria-label="Seus jogos" className="px-10 pb-20 pt-[calc(6.5rem+var(--top))]">
       <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-5 2xl:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">
         {items.map(({ game: g }, i) => {
           const p = percent(g.unlocked, g.total);
           return (
             <li key={g.appId}>
               <Link data-i={i} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} className={cn("neon-card relative block overflow-hidden rounded-md", i === at && "is-last")}>
-                <GameCover game={g} small className="w-full rounded-md" />
+                <GameCover game={g} className="w-full rounded-md" />
                 <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
                   <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
                   {!unread(g) && (
@@ -269,8 +269,8 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
   const p = percent(game.unlocked, game.total);
   const lit = Math.floor((p / 100) * LIGHTS);
   return (
-    <section className="relative grid h-full grid-cols-[minmax(20rem,30rem)_1fr] pt-16" aria-label="Seus jogos">
-      <div className="absolute inset-y-0 right-0 top-16 left-[24rem] [clip-path:polygon(9rem_0,100%_0,100%_100%,0_100%)]">
+    <section className="relative grid h-full grid-cols-[minmax(20rem,30rem)_1fr] pt-[calc(4rem+var(--top))]" aria-label="Seus jogos">
+      <div className="absolute inset-y-0 right-0 top-[calc(4rem+var(--top))] left-[24rem] [clip-path:polygon(9rem_0,100%_0,100%_100%,0_100%)]">
         <Art key={game.appId} game={game} />
         <span className="absolute inset-0 bg-linear-to-t from-bg via-bg/55 via-45% to-bg/5" />
       </div>

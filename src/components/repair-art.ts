@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 
 export interface FreshArt {
-  cover: string | null;
+  /** Capas em pé, na ordem em que vale tentar */
+  covers: string[];
   header: string | null;
   hero: string | null;
 }
@@ -47,10 +48,19 @@ export function useFreshArt(appId: number, broken: boolean): FreshArt | null | u
   const [found, setFound] = useState<{ appId: number; art: FreshArt | null }>();
   useEffect(() => {
     if (!broken) return;
+    let timer = 0;
     let here = true;
-    void ask(appId).then((art) => here && setFound({ appId, art }));
+    const go = (left: number) =>
+      void ask(appId).then((art) => {
+        if (!here) return;
+        setFound({ appId, art });
+        // Sem internet na hora de abrir, por exemplo: tenta de novo sem a pessoa precisar recarregar.
+        if (!art && left > 0) timer = window.setTimeout(() => go(left - 1), left > 1 ? 4000 : 20_000);
+      });
+    go(2);
     return () => {
       here = false;
+      clearTimeout(timer);
     };
   }, [appId, broken]);
   return found?.appId === appId ? found.art : undefined;

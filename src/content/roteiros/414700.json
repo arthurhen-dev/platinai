@@ -1,0 +1,201 @@
+{
+  "appId": 414700,
+  "name": "Outlast 2",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede todos os documentos e gravações e zerar no Insano sem trocar bateria. Umas 10 horas ou mais, conforme a habilidade. Nada é perdível de vez, e o que mais pega é o Insano com morte permanente.",
+  "playthroughs": 2,
+  "estHours": 10,
+  "stages": [
+    {
+      "title": "Primeira jogada: coletáveis",
+      "body": "Jogue no Normal ou no Pesadelo com um guia aberto, pegando documentos e gravando tudo. A história libera sozinha as conquistas dela.",
+      "achievements": [
+        "Achievement_8",
+        "Achievement_9",
+        "Achievement_10",
+        "Achievement_11",
+        "Achievement_12",
+        "Achievement_13",
+        "Achievement_14",
+        "Achievement_15",
+        "Achievement_16",
+        "Achievement_17",
+        "Achievement_18",
+        "Achievement_19"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Contadores e truques na mesma jogada",
+      "body": "Aproveite para usar curativos, mergulhar, ligar o microfone, rastejar e deslizar no corredor da escola.",
+      "achievements": [
+        "Achievement_20",
+        "Achievement_21",
+        "Achievement_22",
+        "Achievement_23",
+        "Achievement_24"
+      ],
+      "warnings": [
+        "Os contadores de curativos e microfone não se farmam recarregando checkpoint."
+      ]
+    },
+    {
+      "title": "Limpeza pela seleção de capítulos",
+      "body": "Volte pelo menu aos capítulos com documento, gravação ou desafio faltando.",
+      "achievements": [
+        "Achievement_1"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Corrida final no Insano",
+      "body": "Depois de um treino no Pesadelo, encare o Insano sem recarregar a câmera e sem se esconder em barril ou armário. Ela entrega quase todo o resto.",
+      "achievements": [
+        "Achievement_6",
+        "Achievement_4",
+        "Achievement_5",
+        "Achievement_7",
+        "Achievement_3",
+        "Achievement_2"
+      ],
+      "warnings": [
+        "No Insano não há checkpoint: morreu, começa de novo.",
+        "Entrar num barril ou armário uma vez anula a tentativa de Profeta."
+      ]
+    }
+  ],
+  "achievements": {
+    "Achievement_1": {
+      "how": "Zere o jogo em qualquer dificuldade. A corrida no Insano também conta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_2": {
+      "how": "Zere no Difícil ou acima. Vem junto com o fim no Insano.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_3": {
+      "how": "Zere no Pesadelo ou acima. Também vem junto com o Insano, mas vale usar o Pesadelo como treino.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_4": {
+      "how": "Zere no Insano, que tem morte permanente e nenhum checkpoint. Treine a rota no Pesadelo antes.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_5": {
+      "how": "Faça uma jogada inteira sem entrar em barril nem armário. Dá para somar na corrida do Insano.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_6": {
+      "how": "Zere no Insano sem colocar nenhuma bateria nova na câmera. Use a visão noturna só em toques curtos.",
+      "missable": false,
+      "online": false,
+      "steps": [
+        "Decore o caminho numa jogada de treino no Pesadelo.",
+        "Aumente o gama no jogo e o brilho da tela.",
+        "Ande pelos trechos conhecidos sem a câmera e guarde carga para as partes difíceis.",
+        "Prefira se esgueirar a fugir correndo."
+      ]
+    },
+    "Achievement_7": {
+      "how": "Termine em menos de 4 horas. Sabendo o caminho e pulando coletáveis, sobra bastante folga; a corrida do Insano costuma liberar junto.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_8": {
+      "how": "Conquista de história: avance até encontrar a Lynn.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_9": {
+      "how": "Conquista de história: avance até ver as minas onde a Lynn está presa.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_10": {
+      "how": "Conquista de história: escape da crucificação.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_11": {
+      "how": "Conquista de história: fuja dos Tinhosos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_12": {
+      "how": "Conquista de história: chegue até a mina.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_13": {
+      "how": "Conquista de história: desça para dentro da mina.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_14": {
+      "how": "Conquista de história: reencontre a Lynn.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_15": {
+      "how": "Conquista de história: chegue ao final.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_16": {
+      "how": "Pegue 40 documentos, de um total de 55. Use um guia de localização.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_17": {
+      "how": "Pegue os 55 documentos. O que ficar para trás pode ser buscado pela seleção de capítulos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_18": {
+      "how": "Filme 30 gravações, de um total de 50. Segure a câmera no evento até a gravação completar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_19": {
+      "how": "Complete as 50 gravações. As que faltarem voltam pela seleção de capítulos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_20": {
+      "how": "Use 10 curativos. O Normal é a dificuldade com mais curativos. A contagem não se farma recarregando checkpoint, então some numa mesma jogada.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_21": {
+      "how": "Acumule 10 minutos submerso. Em Lamentações, no trecho do lago, agache perto da margem e suba a cada 30 segundos para não se afogar. Faça numa mesma jogada.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_22": {
+      "how": "Deixe o microfone da câmera ligado por 20 minutos somados. Ele gasta bateria, então junte bastantes antes, e faça numa mesma jogada.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_23": {
+      "how": "Na escola, no trecho da chuva de sangue (Raining Blood), corra pelo corredor ensanguentado com a câmera guardada e deslize. Se errar, volte pela seleção de capítulos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_24": {
+      "how": "Rasteje 500 metros somados. Faça num lugar tranquilo, por uns 10 minutos, até aparecer.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/outlast-2-trophy-guide-roadmap/",
+      "title": "PowerPyx: Outlast 2 Trophy Guide & Roadmap"
+    }
+  ]
+}

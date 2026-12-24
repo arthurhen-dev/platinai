@@ -1,5 +1,6 @@
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { knownCover } from "../capa";
 import { enrich, type Mark, type RawAchievement } from "../classify";
 import { roteiroFacts, roteiroGuide, roteiroMissable, roteiroStep, withHow } from "../roteiros";
 import { inPortuguese, nameOf } from "../traducao";
@@ -41,7 +42,7 @@ const GAME_COLUMNS =
 const toGame = (r: Row): Game => ({
   appId: r.app_id,
   name: r.games.name,
-  coverUrl: r.games.cover_url,
+  coverUrl: r.games.cover_url ?? knownCover(r.app_id),
   headerUrl: r.games.header_url,
   heroUrl: r.games.hero_url,
   wideUrl: r.games.wide_url,
@@ -415,6 +416,7 @@ export class SupabaseRepo implements Repo {
       const rows = check(await this.db.from("games").select("app_id, cover_url").not("cover_url", "is", null).in("app_id", appIds.slice(i, i + 300))) as Row[];
       for (const r of rows) found.set(r.app_id, r.cover_url);
     }
+    for (const id of appIds) if (!found.has(id) && knownCover(id)) found.set(id, knownCover(id)!);
     return found;
   }
 

@@ -1,7 +1,7 @@
 {
   "appId": 503560,
   "name": "911 Operator",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São 18 medalhas, e quase todas saem jogando plantões normais. O que mais pega é o que vem com o tempo: 30 plantões, 15 cidades e as contagens de 50. No fim ficam a campanha e a dificuldade Expert.",
   "playthroughs": null,
   "estHours": null,
@@ -56,27 +56,27 @@
   "achievements": {
     "achiv_field": {
       "how": "Termine o treinamento do jogo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_lifesaving": {
       "how": "Quando alguém ligar pedindo socorro, passe as instruções corretas de primeiros socorros até a pessoa ser salva.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_valor": {
       "how": "Termine 3 plantões em sequência sem ninguém morrer e sem erro grave. A wiki do jogo diz que precisam ser na mesma cidade, então não troque de cidade no meio.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_community": {
       "how": "Cada caso bem resolvido dá reputação. Atenda o máximo de casos em um plantão só, sem erros, até somar 100.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_smile": {
       "how": "Espere a ligação de alguém que começa a cantar para você e cante de volta, escolhendo as respostas da música.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_tactical": {
@@ -86,67 +86,67 @@
         "Mande as três juntas para o caso",
         "Elas precisam estar lá antes do tiroteio e do pedido de reforço"
       ],
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_heart": {
       "how": "Tenha alguém da equipe ferido ou morto durante um plantão. Costuma sair sem querer. Se não sair, vem junto com a Medalha do Sacrifício.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_sacrefice": {
       "how": "Em um caso perigoso em que alguém da sua equipe morreu, continue e resolva mesmo assim. A conquista pode aparecer só no fim do plantão.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_driving": {
       "how": "Resolva 50 ocorrências de trânsito. Soma com o tempo.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_meds": {
       "how": "Mande ambulâncias e leve 50 feridos ao hospital, somando os plantões.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_fires": {
       "how": "Resolva 50 casos de incêndio ou técnicos com os bombeiros.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_advanced": {
       "how": "Basta um membro da equipe chegar a um nível alto de experiência. Use sempre a mesma pessoa e não deixe ela morrer.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_meritorius": {
       "how": "Complete 30 plantões.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_intern": {
       "how": "Faça plantões em 15 cidades diferentes.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_honor": {
       "how": "Vá até o fim da campanha.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_honorary": {
       "how": "Complete o modo Single City Run, que se passa em uma cidade só.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_overtime": {
       "how": "No Difícil (Hard) ou no Expert, termine um plantão com todos os casos fechados dentro do horário, sem hora extra.",
-      "missable": null,
+      "missable": false,
       "online": null
     },
     "achiv_above": {
       "how": "Termine o jogo no Expert, a dificuldade mais alta.",
-      "missable": null,
+      "missable": false,
       "online": null
     }
   },
@@ -166,6 +166,14 @@
     {
       "url": "https://truesteamachievements.com/a230368/sacrifice-medal-achievement",
       "title": "TrueSteamAchievements: Sacrifice Medal"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=921214830",
+      "title": "Comunidade Steam: 911 Operator Achievement Guide"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/911-operator/id1199822686",
+      "title": "App Store: 911 Operator (modos Carreira e Livre)"
     }
   ]
 }

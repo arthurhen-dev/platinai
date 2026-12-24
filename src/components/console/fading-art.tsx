@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { GeneratedCover, preloadScene, useScene } from "../art";
+import { EmptyScene, preloadScene, useScene } from "../art";
 
 interface Layer {
   id: number;
@@ -25,7 +25,7 @@ function Picture({ game, shown, onReady, onShown }: { game: Game; shown: boolean
   }, [ready]);
   return (
     <span className={cn("absolute inset-0 block", shown ? "melt-in" : "opacity-0")} onAnimationEnd={onShown}>
-      {image || <GeneratedCover appId={game.appId} name={game.name} title={false} />}
+      {image || <EmptyScene appId={game.appId} name={game.name} />}
     </span>
   );
 }

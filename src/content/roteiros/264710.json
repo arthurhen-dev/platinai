@@ -1,7 +1,7 @@
 {
   "appId": 264710,
   "name": "Subnautica",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "Uma campanha só, em Sobrevivência ou Liberdade, dá conta das 17 conquistas, e quase todas seguem a história. As duas que pegam são chocar o peixe-fofo e enviar a cápsula do tempo antes de decolar. O Acheev registra mediana de 109 horas de jogo entre quem completou, mas isso é tempo total jogado, não a duração do roteiro.",
   "playthroughs": 1,
   "estHours": null,
@@ -132,6 +132,7 @@
         "Leve o peixe-fofo no inventário, saia da base, solte na água e interaja com ele."
       ],
       "missable": true,
+      "when": "Só há cinco ovos no mapa, e a decolagem encerra o save: solte o peixe-fofo antes disso.",
       "online": false
     },
     "FindPrecursorLostRiverFacility": {
@@ -163,6 +164,7 @@
     "DeployTimeCapsule": {
       "how": "Construa o foguete Neptune, crie sua própria cápsula do tempo dentro dele e envie pela cabine antes da decolagem. Achar a cápsula de outro jogador não conta.",
       "missable": true,
+      "when": "Só na cabine do Neptune, antes de decolar. Depois do lançamento o save acaba.",
       "online": false
     },
     "LaunchRocket": {

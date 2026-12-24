@@ -49,9 +49,9 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
     <>
       <Backdrop game={game} />
       <div>
-        <div className="flex flex-col gap-6 pb-8 pt-[calc(34dvh-3.25rem)] sm:flex-row sm:items-end lg:pt-[calc(44dvh-3.25rem)]">
+        <div className="flex flex-col gap-6 pb-8 pt-[34dvh] sm:flex-row sm:items-end lg:pt-[42dvh]">
           <span className={cn("hidden w-40 shrink-0 rounded-md p-1 sm:block", done && "plate")}>
-            <GameCover game={game} />
+            <GameCover game={game} large />
           </span>
           <div className="min-w-0 flex-1">
             <h1 className="brutal text-[2.125rem] sm:text-6xl">{game.name}</h1>

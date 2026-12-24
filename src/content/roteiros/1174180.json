@@ -1,7 +1,7 @@
 {
   "appId": 1174180,
   "name": "Red Dead Redemption 2",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "summary": "É uma das platinas mais longas: cerca de 200 horas no Modo História e mais umas 100 no Red Dead Online. Uma campanha basta, mas cinco conquistas se perdem se você avançar sem cuidado, quase todas até o Capítulo 4. O que mais pega são os 70 ouros, o 100% e o nível 50 online.",
   "playthroughs": 1,
   "estHours": 300,
@@ -167,7 +167,8 @@
         "Cap. 6: Honor, Amongst Thieves; Money Lending and Other Sins VI e VII; Mrs. Sadie Adler, Widow"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Somem conforme a história anda, até o Capítulo 6. Uma delas só aparece com honra boa."
     },
     "Achievement12": {
       "how": "Chegue a 100% no total de conclusão, que só fecha depois da história. Abra o menu de progresso e vá riscando o que falta: missões, estranhos, colecionáveis, desafios e afins. As outras conquistas já cobrem boa parte.",
@@ -187,7 +188,8 @@
         "Cap. 4: assalto a diligência com Micah ou Lenny, ou caçada com o Pearson"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Só conta nos acampamentos dos Capítulos 2, 3 e 4: faça antes de a história mudar de acampamento."
     },
     "Achievement15": {
       "how": "Jogue os quatro minijogos. Só sentar e começar a partida já conta.",
@@ -203,7 +205,8 @@
     "Achievement16": {
       "how": "Pegue o esconderijo de dinheiro de 4 propriedades. São 7 possíveis, entre elas Chez Porter, a Aberdeen Pig Farm, a cabana Watson's Cabin e a Catfish Jacksons. Resolva nos Capítulos 2 e 3 e não mate os donos antes de descobrir onde está a reserva. Leve tudo, porque às vezes o item não conta.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Faça nos Capítulos 2 e 3. Perde se matar o dono antes de achar a reserva ou deixar a chance passar."
     },
     "Achievement17": {
       "how": "Faça a missão de desconhecido \"A Bright Bouncing Boy\", do professor Marko Dragic, em Saint Denis, a partir do Capítulo 4. A primeira parte é de dia e a segunda de noite. Espere uns 2 dias no jogo e volte ao laboratório para ver o que aconteceu.",
@@ -218,7 +221,8 @@
     "Achievement19": {
       "how": "Coloque $250 na caixa de doações do acampamento, de uma vez ou aos poucos. A caixa só existe do Capítulo 2 ao 4. Uma barra de ouro da missão \"All That Glitters\" vale $500 na caixa e resolve de uma vez.",
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "A caixa de doações só existe no acampamento do Capítulo 2 ao 4."
     },
     "Achievement20": {
       "how": "Gaste $5.000 em lojas; o valor vai somando. Dica: junte dinheiro, faça um save manual, gaste tudo no armeiro e no estábulo e, depois que a conquista cair, carregue o save para ter o dinheiro de volta.",
@@ -267,7 +271,8 @@
         "Jack: um livro barato (Penny Dreadful)"
       ],
       "missable": true,
-      "online": false
+      "online": false,
+      "when": "Os pedidos do acampamento acabam no fim do Capítulo 4."
     },
     "Achievement27": {
       "how": "Só dá para fechar no Epílogo. Conclua os 5 pedidos de caça da Sra. Hobbs, que ficam em cartazes perto dos correios, mandando os animais em estado perfeito. Ela convida você e entrega a estátua do esquilo. Coloque na lareira de Beecher's Hope; a estátua some e reaparece em outros lugares, e a conquista sai na sexta vez que você a encontrar.",

@@ -1,0 +1,34 @@
+{
+  "D_OF_FinishOffice": [
+    "O CAMINHO",
+    "Complete o escritório"
+  ],
+  "D_GEN_TryPause": [
+    "INÚTIL",
+    "Tente a saída dos covardes"
+  ],
+  "D_OF_NoPower": [
+    "APAGÃO",
+    "Fique sem energia"
+  ],
+  "D_OF_100Fuses": [
+    "ESPECIALISTA EM MANUTENÇÃO",
+    "Troque 100 fusíveis"
+  ],
+  "D_OF_EmptyFlashlight": [
+    "OBSOLESCÊNCIA PROGRAMADA",
+    "Tente usar a lanterna descarregada"
+  ],
+  "D_OF_10Deaths": [
+    "MAIS UMA?",
+    "Morra 10 vezes"
+  ],
+  "D_OF_BonniePunch": [
+    "NOCAUTE",
+    "Leve um soco na cara"
+  ],
+  "D_OF_FlashWrongSide": [
+    "DESORIENTAÇÃO ESPACIAL",
+    "Ilumine o lado errado"
+  ]
+}

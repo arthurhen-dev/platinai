@@ -3,6 +3,8 @@ import { Celebration } from "@/components/celebration";
 import { Shell } from "@/components/console/shell";
 import { DemoBanner } from "@/components/demo-banner";
 import { SyncProvider } from "@/components/sync";
+import { WhatsNew } from "@/components/whats-new";
+import { PAD_COOKIE, parsePad } from "@/lib/controle";
 import { localMode } from "@/lib/env";
 import { plural } from "@/lib/format";
 import { gameState } from "@/lib/progress";
@@ -27,7 +29,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const old = !never && Date.now() - Date.parse(profile.librarySyncedAt!) > DAY;
   const interrupted = games.some((g) => g.achStatus === "pending");
   const auto = repo.mode === "steam" && profile.libraryPublic !== false && (never || interrupted || (localMode() !== null && unfinished(profile)) || games.some((g) => g.wideUrl === null) || (prefs.autoSync && old));
-  const skin = skinOf(parseTheme((await cookies()).get(THEME_COOKIE)?.value));
+  const store = await cookies();
+  const skin = skinOf(parseTheme(store.get(THEME_COOKIE)?.value));
   const party = prefs.celebrations ? completed.find((g) => !g.celebratedAt) : undefined;
 
   return (
@@ -36,9 +39,10 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         Pular para o conteúdo
       </a>
       {repo.mode === "demo" && <DemoBanner />}
-      <Shell skin={skin} me={me}>
+      <Shell skin={skin} me={me} pad={parsePad(store.get(PAD_COOKIE)?.value)}>
         {children}
       </Shell>
+      <WhatsNew />
       {party && <Celebration key={party.appId} game={party} />}
     </SyncProvider>
   );

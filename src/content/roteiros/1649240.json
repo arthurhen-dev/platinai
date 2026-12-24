@@ -1,0 +1,337 @@
+{
+  "appId": 1649240,
+  "name": "Returnal",
+  "updatedAt": "2026-12-24",
+  "summary": "Uma partida só, de 50 a mais de 100 horas, e nada se perde: os biomas podem ser repetidos quantas vezes quiser. O jogo é difícil e não tem opção de dificuldade. O que mais pega é a sorte nas seis Sondagens e, para o 100%, a Torre de Sísifo até a fase 3.",
+  "playthroughs": 1,
+  "estHours": 75,
+  "stages": [
+    {
+      "title": "1.º Ato: aprender a morrer",
+      "body": "Vá até Nemesis, o terceiro chefe, sem pressa: o jogo não tem escolha de dificuldade e morrer faz parte. Abra as portas laterais, pegue diários e analise tudo que for vermelho na parede, porque isso não se perde. Entre na casa sempre que ela estiver acesa.",
+      "achievements": [
+        "OnboardingComplete",
+        "FirstDeath",
+        "FoundXenoglyph",
+        "ReloadCombo",
+        "MaxAdrenaline",
+        "FinishHouse",
+        "FirstResurrect",
+        "FindLogs",
+        "FinishedXenoglyph",
+        "FirstBoss",
+        "SecondBoss",
+        "ThirdBoss",
+        "Act1Complete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "2.º Ato e exploração",
+      "body": "Passe pelos biomas 4 a 6 até vencer Ofíon e ver os créditos. No caminho, aceite itens malignos e Parasitas quando o ciclo estiver tranquilo, e faça um desafio diário na nave.",
+      "achievements": [
+        "DailyChallenge",
+        "CurseActivity",
+        "MaxParasites",
+        "FinishMural",
+        "FourthBoss",
+        "FifthBoss",
+        "Act2Complete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "3.º Ato: o final verdadeiro",
+      "body": "Com as cinco primeiras sequências da Casa vistas e Ofíon vencido, aparece um Sunface Fragment em cada bioma. O lugar muda de jogador para jogador, então explore sala por sala. Junte os seis, volte à casa e enfrente Ofíon de novo.",
+      "achievements": [
+        "FinishAllHouses",
+        "Act3Complete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Sondagem dos seis biomas",
+      "body": "É a parte mais longa, porque as salas são sorteadas e algumas demoram a aparecer. Repita um bioma de cada vez, conferindo o que falta, e pule os que já terminou. Aproveite as corridas longas para a Integridade de 200% e a Proficiência 30.",
+      "achievements": [
+        "MaxHP",
+        "MaxProficiency",
+        "AF_Mastery",
+        "CD_Mastery",
+        "CI_Mastery",
+        "SW_Mastery",
+        "IC_Mastery",
+        "UR_Mastery",
+        "AllTrophies"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Torre de Sísifo",
+      "body": "Modo separado, só para um jogador, com fases de 20 salas e Algos no fim de cada uma. Deixe por último: a cena final exige todas as sequências da Casa. Pegue uma papoula por subida, abra a porta do hospital e só então busque a vitória na fase 3.",
+      "achievements": [
+        "FirstDeathInTower",
+        "FinishHospital",
+        "SinglePhaseBoss",
+        "KillWithSuperWeapons",
+        "DLCEnding",
+        "ThreePhaseBoss",
+        "SecretEnding"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "OnboardingComplete": {
+      "how": "Jogue o começo nas Ruínas Abandonadas até achar a Lâmina Atropiana (Atropian Blade). Cai sozinha, faz parte do tutorial.",
+      "missable": false,
+      "online": false
+    },
+    "FirstDeath": {
+      "how": "Morra uma vez e acorde de novo no local da queda. Vai acontecer sem você tentar.",
+      "missable": false,
+      "online": false
+    },
+    "FoundXenoglyph": {
+      "how": "Analise qualquer Xenoglifo, a placa com escrita alienígena vermelha marcada com runa no mapa. Tem já no primeiro bioma.",
+      "missable": false,
+      "online": false
+    },
+    "ReloadCombo": {
+      "how": "Acerte 5 Sobrecargas seguidas: durante a recarga, aperte o tiro de novo no ponto certo da barra. Vale com qualquer arma e nem precisa ter inimigo por perto.",
+      "missable": false,
+      "online": false
+    },
+    "MaxAdrenaline": {
+      "how": "Chegue ao nível 5 de Adrenalina: são 3 inimigos por nível, 15 no total, sem levar dano. Um golpe zera tudo, então faça em salas fáceis do começo.",
+      "missable": false,
+      "online": false
+    },
+    "FinishHouse": {
+      "how": "Ache a casa nas Ruínas Abandonadas e entre nela. A chave fica em uma sala lateral do mesmo bioma e continua com você depois de morrer.",
+      "steps": [
+        "Procure no mapa uma sala lateral de porta triangular e pegue a chave da casa",
+        "Volte à porta da frente e abra",
+        "Jogue a sequência em primeira pessoa até o fim"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FirstResurrect": {
+      "how": "Morra carregando um artefato que revive. O mais fácil é o boneco de astronauta (Astronaut Figurine), que aparece em frente à casa depois da primeira sequência e também pode ser feito em um fabricador.",
+      "missable": false,
+      "online": false
+    },
+    "FindLogs": {
+      "how": "Pegue 10 Diários de Patrulha, os pontos brancos brilhantes que costumam ficar perto de corpos. A conta soma entre os ciclos.",
+      "missable": false,
+      "online": false
+    },
+    "FinishedXenoglyph": {
+      "how": "Vá analisando as cifras vermelhas nas paredes até um Xenoglifo ficar todo traduzido, depois analise a placa de novo. As cifras não se perdem quando você morre.",
+      "missable": false,
+      "online": false
+    },
+    "FirstBoss": {
+      "how": "Vença Phrike, o chefe das Ruínas Abandonadas, o primeiro bioma. Basta uma vitória: a conquista não pede repetir.",
+      "missable": false,
+      "online": false
+    },
+    "SecondBoss": {
+      "how": "Vença Ixion, o chefe dos Ermos Carmesins, o segundo bioma. Uma arma de longo alcance ajuda bastante aqui.",
+      "missable": false,
+      "online": false
+    },
+    "ThirdBoss": {
+      "how": "Vença Nemesis, no fim da Cidadela Abandonada, o terceiro bioma. Mire no peito, não no rosto.",
+      "missable": false,
+      "online": false
+    },
+    "Act1Complete": {
+      "how": "Derrube Nemesis e siga até entrar no quarto bioma, as Ruínas Ecoantes. O 1.º Ato são os três primeiros biomas.",
+      "missable": false,
+      "online": false
+    },
+    "DailyChallenge": {
+      "how": "Abra o Modo de Simulação no terminal da nave, que libera depois de Phrike, e termine o desafio do dia. Precisa de internet, mas você joga sozinho. Se o de hoje estiver cruel, tente o de amanhã.",
+      "missable": false,
+      "online": false
+    },
+    "CurseActivity": {
+      "how": "Cumpra a lista do Risco Calculado, que fica na aba de progresso do menu de pausa. Ela pede abrir e pegar itens malignos e resinas estragadas, em geral 3 de cada, e soma entre os ciclos. É só não fugir de todo item roxo.",
+      "missable": false,
+      "online": false
+    },
+    "MaxParasites": {
+      "how": "Fique com 5 Parasitas grudados ao mesmo tempo no mesmo ciclo. Eles aparecem em recipientes, salas laterais e áreas no subsolo. Morrer tira todos, então junte sem demora.",
+      "missable": false,
+      "online": false
+    },
+    "FinishMural": {
+      "how": "Ative todos os hologramas de uma mesma sala de xenoarquivo em um bioma normal. A Cidadela Abandonada tem uma sala garantida no trecho em que você sobe a torre de transmissão.",
+      "missable": false,
+      "online": false
+    },
+    "FourthBoss": {
+      "how": "Vença Hiperião, no alto das Ruínas Ecoantes, o quarto bioma.",
+      "missable": false,
+      "online": false
+    },
+    "FifthBoss": {
+      "how": "Vença Ofíon na Cicatriz Abissal, o sexto bioma. Atire nos pontos fracos quando abrirem e desvie da varrida de braço, que é o golpe mais perigoso.",
+      "missable": false,
+      "online": false
+    },
+    "Act2Complete": {
+      "how": "Depois de vencer Ofíon, pule no buraco que ele tapava, siga o caminho até o fim e deixe rolar os créditos. Você acorda no local da queda e a exploração livre abre.",
+      "missable": false,
+      "online": false
+    },
+    "FinishAllHouses": {
+      "how": "São 6 sequências da Casa: três nas Ruínas Abandonadas e três nas Ruínas Ecoantes. As cinco primeiras abrem conforme a história anda. A sexta só abre com os seis Sunface Fragments.",
+      "steps": [
+        "Sempre que a casa estiver com a luz acesa, entre",
+        "Veja as cinco primeiras sequências e vença Ofíon",
+        "Junte um Sunface Fragment em cada bioma",
+        "Volte à casa das Ruínas Ecoantes e fique até receber a chave do carro"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Act3Complete": {
+      "how": "Pegue a chave do carro na sexta sequência da Casa e vença Ofíon de novo. Desta vez, pule no buraco e pare no carro afundado de farol aceso para abrir a porta.",
+      "steps": [
+        "Confira se já viu as cinco primeiras sequências da Casa",
+        "Vença Ofíon uma vez para os Sunface Fragments aparecerem",
+        "Ache um em cada bioma: são triângulos turquesa no mapa e ficam com você mesmo se morrer",
+        "Use o aparelho dentro da Helios para trocar entre os biomas 1 a 3 e 4 a 6",
+        "Complete a sexta sequência da Casa e pegue a chave",
+        "Vença Ofíon outra vez e use a chave no carro"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "MaxHP": {
+      "how": "Chegue a 200% de Integridade máxima no mesmo ciclo. Com a vida cheia, os itens verdes de cura viram resina, e cada 3 resinas aumentam o máximo. Limpe sala por sala sem apanhar e compre o aumento no fabricador.",
+      "missable": false,
+      "online": false
+    },
+    "MaxProficiency": {
+      "how": "Suba a Proficiência de Arma até 30 em um único ciclo. Deixe para depois do 2.º Ato, quando você já começa com um nível mínimo mais alto. Matar inimigos e pegar itens que dão proficiência aceleram.",
+      "missable": false,
+      "online": false
+    },
+    "AF_Mastery": {
+      "how": "Ache todos os colecionáveis das Ruínas Abandonadas: cifras (10), xenoarquivos (4), todos os Diários de Patrulha, a área de contenção e o segredo das esferas amarelas. Volte já com o gancho, porque há itens no alto.",
+      "missable": false,
+      "online": false
+    },
+    "CD_Mastery": {
+      "how": "Complete os Ermos Carmesins: 20 cifras, 9 diários e 5 xenoarquivos, mais a contenção e o segredo. Suba a montanha a pé em algumas visitas, senão você pula salas com cifra.",
+      "missable": false,
+      "online": false
+    },
+    "CI_Mastery": {
+      "how": "Complete a Cidadela Abandonada: 15 cifras, 10 diários e 5 xenoarquivos, mais a contenção e o segredo. Olhe as plataformas altas com o gancho.",
+      "missable": false,
+      "online": false
+    },
+    "SW_Mastery": {
+      "how": "Complete as Ruínas Ecoantes: 15 cifras, 11 diários e 5 xenoarquivos, mais a contenção e o segredo. Vasculhe com calma o caminho de abertura do bioma, onde tem um diário fácil de deixar passar.",
+      "missable": false,
+      "online": false
+    },
+    "IC_Mastery": {
+      "how": "Complete os Ermos Dessecados: 10 cifras, 10 diários e 4 xenoarquivos, mais a contenção e o segredo. Explore os três caminhos da área central e guarde chaves para as portas laterais.",
+      "missable": false,
+      "online": false
+    },
+    "UR_Mastery": {
+      "how": "Complete a Cicatriz Abissal: 20 cifras, 9 diários e 5 xenoarquivos, mais a contenção e o segredo. Antes de cada queda sem volta, veja as passagens laterais e embaixo das passarelas.",
+      "missable": false,
+      "online": false
+    },
+    "AllTrophies": {
+      "how": "Sai sozinha quando você tiver as outras 30 conquistas do jogo principal. As 7 da Torre de Sísifo não contam para ela.",
+      "missable": false,
+      "online": false
+    },
+    "FirstDeathInTower": {
+      "how": "Entre na Torre de Sísifo e morra lá dentro. A conquista cai quando você volta. Para chegar na Torre, use o gancho (Icarian Grapnel) na plataforma alta perto da nave.",
+      "missable": false,
+      "online": false
+    },
+    "FinishHospital": {
+      "how": "Depois da primeira morte na Torre, você acorda em uma sala com uma cama de hospital. Interaja com ela e jogue a sequência até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "SinglePhaseBoss": {
+      "how": "Suba até a sala 20 da fase 1 e vença Algos. Nesta primeira vez ele tem só uma barra de vida.",
+      "missable": false,
+      "online": false
+    },
+    "KillWithSuperWeapons": {
+      "how": "Mate 100 inimigos com Regurgitadores, itens de um uso que mudam seu tiro por alguns segundos. Eles não aparecem na primeira subida. Procure atrás de portas trancadas e em baús. A conta soma entre as tentativas.",
+      "missable": false,
+      "online": false
+    },
+    "DLCEnding": {
+      "how": "Junte seis papoulas brancas na Torre e leve à cama do hospital até a porta trancada abrir. Vem no máximo uma por subida, sempre em sala segura, sem combate.",
+      "steps": [
+        "Morra uma vez na Torre, porque antes disso elas não aparecem",
+        "Suba até achar uma papoula em sala segura",
+        "Termine a subida e use a cama do hospital ao voltar",
+        "Repita até ter as seis",
+        "Passe pela porta trancada e veja a cena"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ThreePhaseBoss": {
+      "how": "Vença Algos na sala 20 da fase 3, a 60.ª sala da subida. Ele tem três barras de vida nessa forma. Guarde Regurgitadores para a luta, que derretem a vida dele.",
+      "missable": false,
+      "online": false
+    },
+    "SecretEnding": {
+      "how": "É a última cena do hospital. Precisa de todas as sequências da Casa no jogo principal, da porta trancada já aberta e de vencer a forma final de Algos. Depois volte e use a cama.",
+      "steps": [
+        "Termine as seis sequências da Casa",
+        "Junte as seis papoulas e abra a porta trancada",
+        "Vença Algos na sala 20 da fase 3 depois disso: vitória anterior pode não contar",
+        "De volta ao hospital, passe pela porta e interaja com a cama"
+      ],
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/returnal-trophy-guide-roadmap/",
+      "title": "PowerPyx: Returnal Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/returnal/",
+      "title": "Nerd Burglars: Returnal Trophy Guide"
+    },
+    {
+      "url": "https://daynglsgameguides.com/2022/03/25/returnal-ascension-trophy-guide/",
+      "title": "Dayngls' Guides: Returnal Ascension Trophy Guide"
+    },
+    {
+      "url": "https://naguide.com/?p=58122",
+      "title": "Naguide: Returnal Achievements Guide 100%"
+    },
+    {
+      "url": "https://gamepretty.com/returnal-steam-achievements-guide/",
+      "title": "GamePretty: Returnal Steam Achievements Guide"
+    },
+    {
+      "url": "https://www.tomsguide.com/how-to/returnal-secret-ending-how-to-unlock-act-3",
+      "title": "Tom's Guide: Returnal secret ending, how to unlock act 3"
+    },
+    {
+      "url": "https://www.pushsquare.com/guides/returnal-trophy-guide-all-ps5-trophies-and-how-to-get-the-platinum",
+      "title": "Push Square: Returnal Trophy Guide"
+    }
+  ]
+}

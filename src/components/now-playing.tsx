@@ -51,7 +51,7 @@ export function NowPlaying({ last }: { last: Playing | null }) {
   return (
     <section aria-label={live ? "Jogando agora" : "Último jogo"} className="mt-6 grid gap-x-8 gap-y-5 rounded-lg border border-blue bg-blue-deep p-4 sm:p-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <div className="flex min-w-0 gap-4">
-        <GameCover game={game} small className="w-20 shrink-0 self-start sm:w-24" />
+        <GameCover game={game} className="w-20 shrink-0 self-start sm:w-24" />
         <div className="flex min-w-0 flex-1 flex-col">
           <p className="text-sm text-blue-ink">{live ? "Você está jogando" : "Continue de onde parou"}</p>
           <h2 className="display line-clamp-2 text-xl">{game.name}</h2>

@@ -1,4 +1,5 @@
 import { findPoster } from "@/lib/arte";
+import { knownCover } from "@/lib/capa";
 import { CATALOG_NAMES } from "@/lib/catalog";
 import { localMode } from "@/lib/env";
 import { fail, sameOrigin } from "@/lib/http";
@@ -19,19 +20,21 @@ export async function POST(request: Request) {
   if (!ids.length) return fail(400, "Jogos inválidos.");
   if (localMode() === null && !(await allow("capas", (await repo.profile()).id, 120, 600))) return fail(429, "Muitos pedidos. Espere um pouco.");
 
-  const found = await getStore(ids).catch(() => null);
-  if (!found) return fail(502, "A Steam não respondeu.");
+  // Sem resposta da Steam, ainda valem a capa conferida e a da loja da Microsoft.
+  const found = await getStore(ids).catch(() => []);
   const db = adminClient();
   const art_synced_at = new Date().toISOString();
   const games = await Promise.all(
     ids.map(async (id) => {
       const art = found.find((a) => a.app_id === id);
       const name = art?.name ?? CATALOG_NAMES.get(id);
-      const cover = art?.cover_url ?? (name ? await findPoster(name) : null);
+      const known = [art?.cover_url, knownCover(id)].filter((u): u is string => Boolean(u));
+      const other = known.length || !name ? null : await findPoster(name);
+      const cover = known[0] ?? other;
       if (art && name) {
         await db.from("games").upsert({ app_id: id, name, cover_url: cover, header_url: art.header_url, hero_url: art.hero_url, tags: art.tags, art_synced_at });
       }
-      return [id, { cover, header: art?.header_url ?? null, hero: art?.hero_url ?? null }] as const;
+      return [id, { covers: [...new Set(cover ? [cover, ...known] : [])], header: art?.header_url ?? null, hero: art?.hero_url ?? null }] as const;
     }),
   );
   return Response.json(Object.fromEntries(games));

@@ -19,6 +19,7 @@ import t1326470 from "./1326470.json";
 import t1433140 from "./1433140.json";
 import t2835590 from "./2835590.json";
 import t2952470 from "./2952470.json";
+import t3107070 from "./3107070.json";
 import t3722330 from "./3722330.json";
 import t3748640 from "./3748640.json";
 import t4705510 from "./4705510.json";
@@ -45,6 +46,7 @@ export const TRADUCOES = new Map<number, Record<string, [name: string, descripti
   [1433140, t1433140 as unknown as Record<string, [string, string | null]>],
   [2835590, t2835590 as unknown as Record<string, [string, string | null]>],
   [2952470, t2952470 as unknown as Record<string, [string, string | null]>],
+  [3107070, t3107070 as unknown as Record<string, [string, string | null]>],
   [3722330, t3722330 as unknown as Record<string, [string, string | null]>],
   [3748640, t3748640 as unknown as Record<string, [string, string | null]>],
   [4705510, t4705510 as unknown as Record<string, [string, string | null]>],

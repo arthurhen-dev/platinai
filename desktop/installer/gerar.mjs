@@ -2,8 +2,8 @@
 //   npm run instalador                          servidor dentro do programa, só neste PC
 //   npm run instalador -- https://endereco      programa ligado a um servidor publicado
 //
-// Além do instalador, sai o platify-atualizacao.json, que o programa procura na pasta "Claude Downloads" do usuário.
-// Para a release do GitHub basta o Instalar.Platify.exe, que é o mesmo instalador com esse aviso no fim do arquivo.
+// Para a release do GitHub basta o Instalar.Platify.exe: o aviso de versão nova vai assinado no fim do próprio arquivo.
+// O programa só procura atualização no GitHub, inclusive no PC de quem o desenvolve.
 // O aviso é assinado com a chave particular em PLATIFY_CHAVE (padrão: platify-chave/atualizacao.pem, ao lado do projeto).
 // O que mudou em cada versão fica em desktop/novidades.json.
 //   --pasta                                     para antes do instalador, só com a pasta do programa
@@ -35,7 +35,7 @@ const signingKey = process.env.PLATIFY_CHAVE ?? path.resolve(site, "..", "platif
 const run = (file, list, cwd = root, env = {}) =>
   execFileSync(file, list, { cwd, stdio: "inherit", env: { ...process.env, ...env }, shell: process.platform === "win32" && file === "npx" });
 
-/** Põe o aviso assinado no fim do instalador e grava o outro aviso, o da pasta do PC. */
+/** Põe o aviso assinado no fim do instalador. */
 function signInstaller() {
   const notes = JSON.parse(readFileSync(path.join(root, "novidades.json"), "utf8"))[version] ?? [];
   const sha256 = (b) => createHash("sha256").update(b).digest("hex");
@@ -47,10 +47,8 @@ function signInstaller() {
   const whole = seal(exe, signed({ version, file, sha256: sha256(exe), size: exe.length, notes }));
   // Com outra chave, os programas já instalados recusariam a versão nova sem avisar ninguém.
   if (readSeal(whole)?.version !== version) throw new Error("Esta chave não é a que os programas instalados aceitam");
-  // Um instalador só: com este nome para a pasta do PC, com o outro para a release.
   writeFileSync(out, whole);
   writeFileSync(path.join(root, "dist", "Instalar.Platify.exe"), whole);
-  writeFileSync(path.join(root, "dist", "platify-atualizacao.json"), signed({ version, file, sha256: sha256(whole), notes }));
   console.log("Atualização assinada");
 }
 

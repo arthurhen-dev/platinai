@@ -1,0 +1,430 @@
+{
+  "appId": 1088850,
+  "name": "Marvel's Guardians of the Galaxy",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina leva cerca de 20 horas e cabe em uma partida, sem conquistas de dificuldade. O que mais pega são as seis que se perdem: colecionáveis, trajes, compêndio e a multa do capítulo 9.",
+  "playthroughs": 1,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Capítulos 1 a 6",
+      "body": "Vasculhe tudo desde o começo, porque os colecionáveis não se recuperam pela seleção de capítulo. Ganhe a aposta do Rocky e economize para a multa.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_1",
+        "NEW_ACHIEVEMENT_2",
+        "NEW_ACHIEVEMENT_3",
+        "NEW_ACHIEVEMENT_4",
+        "NEW_ACHIEVEMENT_5",
+        "NEW_ACHIEVEMENT_6",
+        "NEW_ACHIEVEMENT_18",
+        "NEW_ACHIEVEMENT_19",
+        "NEW_ACHIEVEMENT_20",
+        "NEW_ACHIEVEMENT_26",
+        "NEW_ACHIEVEMENT_27",
+        "NEW_ACHIEVEMENT_29",
+        "NEW_ACHIEVEMENT_36",
+        "NEW_ACHIEVEMENT_54",
+        "NEW_ACHIEVEMENT_52",
+        "NEW_ACHIEVEMENT_58"
+      ],
+      "warnings": [
+        "Explore cada área antes de avançar.",
+        "Não gaste demais no capítulo 6."
+      ]
+    },
+    {
+      "title": "Capítulos 7 a 12",
+      "body": "Pague a multa no capítulo 9 e aproveite os Chamados à Ação que aparecem no 7 e no 10.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_7",
+        "NEW_ACHIEVEMENT_8",
+        "NEW_ACHIEVEMENT_9",
+        "NEW_ACHIEVEMENT_10",
+        "NEW_ACHIEVEMENT_11",
+        "NEW_ACHIEVEMENT_12",
+        "NEW_ACHIEVEMENT_21",
+        "NEW_ACHIEVEMENT_22",
+        "NEW_ACHIEVEMENT_30",
+        "NEW_ACHIEVEMENT_31",
+        "NEW_ACHIEVEMENT_35",
+        "NEW_ACHIEVEMENT_37",
+        "NEW_ACHIEVEMENT_38",
+        "NEW_ACHIEVEMENT_57"
+      ],
+      "warnings": [
+        "A multa só aparece no capítulo 9."
+      ]
+    },
+    {
+      "title": "Capítulos 13 a 16 e final",
+      "body": "Feche os compêndios, trajes e habilidades que faltam e termine a história.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_13",
+        "NEW_ACHIEVEMENT_14",
+        "NEW_ACHIEVEMENT_15",
+        "NEW_ACHIEVEMENT_16",
+        "NEW_ACHIEVEMENT_17",
+        "NEW_ACHIEVEMENT_23",
+        "NEW_ACHIEVEMENT_24",
+        "NEW_ACHIEVEMENT_25",
+        "NEW_ACHIEVEMENT_28",
+        "NEW_ACHIEVEMENT_32",
+        "NEW_ACHIEVEMENT_53",
+        "NEW_ACHIEVEMENT_55",
+        "NEW_ACHIEVEMENT_56"
+      ],
+      "warnings": [
+        "Coletável perdido só volta no Novo Jogo+."
+      ]
+    },
+    {
+      "title": "Façanhas de combate",
+      "body": "Vá fazendo durante a campanha. O que sobrar dá para fechar pela seleção de capítulo, sabendo que a coleta volta atrás.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_33",
+        "NEW_ACHIEVEMENT_34",
+        "NEW_ACHIEVEMENT_39",
+        "NEW_ACHIEVEMENT_40",
+        "NEW_ACHIEVEMENT_41",
+        "NEW_ACHIEVEMENT_42",
+        "NEW_ACHIEVEMENT_43",
+        "NEW_ACHIEVEMENT_44",
+        "NEW_ACHIEVEMENT_45",
+        "NEW_ACHIEVEMENT_46",
+        "NEW_ACHIEVEMENT_47",
+        "NEW_ACHIEVEMENT_48",
+        "NEW_ACHIEVEMENT_49",
+        "NEW_ACHIEVEMENT_50",
+        "NEW_ACHIEVEMENT_51"
+      ],
+      "warnings": [
+        "Proteja o save antes de usar a seleção de capítulo."
+      ]
+    },
+    {
+      "title": "Platina",
+      "body": "Confira a lista.",
+      "achievements": [
+        "NEW_ACHIEVEMENT_0"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_0": {
+      "how": "Vem sozinha quando todas as outras estiverem feitas.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_1": {
+      "how": "Vem pela história ao fechar o capítulo 1.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_2": {
+      "how": "Vem pela história ao fechar o capítulo 2.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_3": {
+      "how": "Vem pela história ao fechar o capítulo 3.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_4": {
+      "how": "Vem pela história ao fechar o capítulo 4.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_5": {
+      "how": "Vem pela história ao fechar o capítulo 5.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_6": {
+      "how": "Vem pela história ao fechar o capítulo 6.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_7": {
+      "how": "Vem pela história ao fechar o capítulo 7.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_8": {
+      "how": "Vem pela história ao fechar o capítulo 8.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_9": {
+      "how": "Vem pela história ao fechar o capítulo 9.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_10": {
+      "how": "Vem pela história ao fechar o capítulo 10.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_11": {
+      "how": "Vem pela história ao fechar o capítulo 11.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_12": {
+      "how": "Vem pela história ao fechar o capítulo 12.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_13": {
+      "how": "Vem pela história ao fechar o capítulo 13.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_14": {
+      "how": "Vem pela história ao fechar o capítulo 14.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_15": {
+      "how": "Vem pela história ao fechar o capítulo 15.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_16": {
+      "how": "Vem pela história ao fechar o capítulo 16.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_17": {
+      "how": "Termine a história. Não precisa de 100% e as escolhas não mudam o final.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_18": {
+      "how": "Chefe do fim do capítulo 1: capture o monstro da Zona de Quarentena.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_19": {
+      "how": "Chefe do capítulo 4, parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_20": {
+      "how": "Chefe do capítulo 6, parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_21": {
+      "how": "No capítulo 8, atire na ilusão de Meredith quando ela tentar te abraçar. A história só anda assim.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_22": {
+      "how": "Chefe do capítulo 11, parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_23": {
+      "how": "Chefe do capítulo 13, Fin Fang Foom.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_24": {
+      "how": "Chefe do capítulo 15.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_25": {
+      "how": "Chefe final do capítulo 16.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_26": {
+      "how": "Compre a primeira habilidade do Senhor das Estrelas, já no capítulo 1.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_27": {
+      "how": "Compre uma habilidade para cada companheiro; as mais baratas bastam.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_28": {
+      "how": "Compre todas as habilidades dos cinco, possível a partir do capítulo 14. Há um bug: deixe uma sem comprar até o capítulo 14 começar.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_29": {
+      "how": "Libera pela história no capítulo 3.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_30": {
+      "how": "Libera pela história no capítulo 7.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_31": {
+      "how": "Libera pela história no capítulo 10.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_32": {
+      "how": "Libera pela história no capítulo 13.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_33": {
+      "how": "Levante um companheiro caído em combate.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_34": {
+      "how": "Atordoe 25 inimigos. O Destruir do Drax ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_35": {
+      "how": "Use a Gamora no Chamado à Ação contra um centurião da Nova, no capítulo 7. Se não aparecer, recarregue o checkpoint.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_36": {
+      "how": "Use o Drax contra um bestabate, no capítulo 3. Recarregue o checkpoint se precisar.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_37": {
+      "how": "Use o Groot contra um Wendigo Agressor, nos capítulos 10 ou 13. É o que mais demora a aparecer.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_38": {
+      "how": "Use o Drax contra um Inquisidor no capítulo 7. Não atordoe: gaste a vida dele com os tiros.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_39": {
+      "how": "Consiga a nota máxima de Rompante em 10 confrontos. Vem jogando normalmente.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_40": {
+      "how": "Faça 10 Ataques Estilosos.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_41": {
+      "how": "Mate 15 inimigos atordoados com o Disparo Carregado. Os vermes do capítulo 11 servem para treinar isso.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_42": {
+      "how": "Mate 15 inimigos com o Engatilhamento Rápido.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_43": {
+      "how": "Mate 10 inimigos marcados pela Fúria de Katath do Drax.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_44": {
+      "how": "Mate 10 inimigos com a Execução da Gamora.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_45": {
+      "how": "Mate 20 inimigos com a Barragem Quíntupla do Rocky.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_46": {
+      "how": "Use a Dádiva dos Colossi do Groot 10 vezes para curar ou levantar aliados (do capítulo 14 em diante).",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_47": {
+      "how": "Mate 20 inimigos com o Olho do Furacão.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_48": {
+      "how": "Ataque corpo a corpo perto da Gamora até sair o combo automático.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_49": {
+      "how": "Ataque corpo a corpo perto do Drax até sair o combo automático.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_50": {
+      "how": "Combo corpo a corpo perto do Rocky. É o mais chato de sair.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_51": {
+      "how": "Ataque corpo a corpo perto do Groot até sair o combo automático.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_ACHIEVEMENT_52": {
+      "how": "Ache metade dos colecionáveis dos Guardiões.",
+      "missable": true,
+      "online": false,
+      "when": "Na seleção de capítulo o progresso de coleta volta atrás: o que ficar para trás só sai no Novo Jogo+."
+    },
+    "NEW_ACHIEVEMENT_53": {
+      "how": "Ache todos os colecionáveis de um Guardião. Na versão migrada do PS4 há relatos de bug.",
+      "missable": true,
+      "online": false,
+      "when": "Na seleção de capítulo o progresso de coleta volta atrás: o que ficar para trás só sai no Novo Jogo+."
+    },
+    "NEW_ACHIEVEMENT_54": {
+      "how": "Ache um traje e equipe.",
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: pegue na primeira campanha; o que faltar, busque no Novo Jogo+."
+    },
+    "NEW_ACHIEVEMENT_55": {
+      "how": "Ache e equipe todos os trajes, seguindo um guia de locais.",
+      "missable": true,
+      "online": false,
+      "when": "Os guias marcam como perdível: pegue na primeira campanha; o que faltar, busque no Novo Jogo+."
+    },
+    "NEW_ACHIEVEMENT_56": {
+      "how": "Junte 65% das entradas do Compêndio em cada categoria. Confira cada uma ao pegar, pois algumas não registram.",
+      "missable": true,
+      "online": false,
+      "when": "Na seleção de capítulo o progresso de coleta volta atrás: o que ficar para trás só sai no Novo Jogo+."
+    },
+    "NEW_ACHIEVEMENT_57": {
+      "how": "No capítulo 9, pague a multa da Tropa Nova. Guarde de 7 a 9 mil (varia com escolhas) e não gaste demais no capítulo 6.",
+      "missable": true,
+      "online": false,
+      "when": "Guarde créditos no capítulo 6: se não der para pagar a multa no capítulo 9, perde."
+    },
+    "NEW_ACHIEVEMENT_58": {
+      "how": "No capítulo 1, faça mais pontos que o Rocky na disputa dos ninhos de parasita. Fácil de repetir pela seleção de capítulo.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/guardians-of-the-galaxy-trophy-guide-roadmap/",
+      "title": "PowerPyx: Guardians of the Galaxy Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/guide/guardians-of-the-galaxy/",
+      "title": "PowerPyx: Guardians of the Galaxy"
+    },
+    {
+      "url": "https://powerpyx.com/?p=123229",
+      "title": "PowerPyx: guia de colecionáveis"
+    }
+  ]
+}

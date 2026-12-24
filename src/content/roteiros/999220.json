@@ -1,0 +1,339 @@
+{
+  "appId": 999220,
+  "name": "Amnesia: Rebirth",
+  "updatedAt": "2026-12-24",
+  "summary": "A platina pede coletáveis, várias ações opcionais, os três finais e terminar correndo. O normal são duas jogadas, de 9 a 20 horas ao todo. O que mais pega são as ações que ficam para trás quando a área fecha.",
+  "playthroughs": 2,
+  "estHours": 15,
+  "stages": [
+    {
+      "title": "Começo: cavernas e deserto",
+      "body": "Jogue primeiro no Modo Original. Saia do jogo no momento do Salim e comece a juntar anotações.",
+      "achievements": [
+        "Amnesiac",
+        "NopeMerci",
+        "Follower",
+        "Dreamer",
+        "Widow",
+        "Pilgrim",
+        "Crewmember",
+        "Archivist",
+        "Curator"
+      ],
+      "warnings": [
+        "O jogo não deixa voltar a áreas anteriores."
+      ]
+    },
+    {
+      "title": "Fortaleza e cisterna",
+      "body": "Olhe a água, pegue a carta, fique parado diante do ghoul, quebre vasos e abra a lata antes de sair.",
+      "achievements": [
+        "Communicator",
+        "Narcissist",
+        "Historian",
+        "Gunner",
+        "EscapeArtist",
+        "Overlooked",
+        "Pathfinder",
+        "Canopener",
+        "Vandal",
+        "Lightbringer"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Oásis, alquimista e fábrica",
+      "body": "Fale com a criança, pegue o tesouro, mande objetos extras pelo portal e faça as duas escolhas da câmara, recarregando entre elas.",
+      "achievements": [
+        "Nomad",
+        "Caregiver",
+        "Trawler",
+        "Somnambulist",
+        "Fugitive",
+        "Tinkerer",
+        "Murderer",
+        "Traveller",
+        "Translocator",
+        "Diagnostician",
+        "Torturer",
+        "Altruist",
+        "Castaway",
+        "Refugee"
+      ],
+      "warnings": [
+        "Salve antes da câmara da fábrica."
+      ]
+    },
+    {
+      "title": "Final",
+      "body": "Salve antes da decisão e recarregue para ver os três finais.",
+      "achievements": [
+        "Mother",
+        "Tasi",
+        "Harvester",
+        "Provider",
+        "Iconoclast",
+        "Stoic"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Corrida e fechamento",
+      "body": "Na segunda jogada, no Aventura, ignore tudo que não for necessário e corra.",
+      "achievements": [
+        "Speedster",
+        "Reborn"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "Amnesiac": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Follower": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Dreamer": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Widow": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Pilgrim": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Communicator": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Gunner": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Pathfinder": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Nomad": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Somnambulist": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Fugitive": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Tinkerer": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Murderer": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Traveller": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Diagnostician": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Castaway": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Refugee": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Mother": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Tasi": {
+      "how": "Conquista de história: avance normalmente até ela liberar.",
+      "missable": false,
+      "online": false
+    },
+    "Reborn": {
+      "how": "Libere todas as outras 40 conquistas.",
+      "missable": false,
+      "online": false
+    },
+    "Speedster": {
+      "how": "Termine mais rápido que os desenvolvedores. Um guia aponta menos de 2h20 no modo Aventura; o jogo não mostra relógio, então conte desde a primeira cena.",
+      "missable": false,
+      "online": false
+    },
+    "NopeMerci": {
+      "how": "Nas cavernas, quando chamarem pelo Salim e a situação esquentar, saia do jogo (salvar e sair).",
+      "missable": true,
+      "online": false,
+      "when": "O momento é logo no começo, nas cavernas; passou, só em outra jogada."
+    },
+    "Narcissist": {
+      "how": "Olhe seu reflexo na água: na fonte da entrada do pátio da fortaleza ou, depois, na Torre.",
+      "missable": true,
+      "online": false,
+      "when": "Há duas chances, na fortaleza e na torre. Passando das duas sem olhar a água, perdeu."
+    },
+    "Historian": {
+      "how": "Na fortaleza, pegue a carta inacabada do arqueólogo (perto de barricadas, depois do elevador).",
+      "missable": true,
+      "online": false,
+      "when": "Saindo da fortaleza sem a carta, ela fica para trás."
+    },
+    "Archivist": {
+      "how": "Pegue anotações suficientes para encher o diário. Vasculhe cada sala.",
+      "missable": true,
+      "online": false,
+      "when": "Anotações em áreas já fechadas não voltam na mesma jogada."
+    },
+    "Curator": {
+      "how": "Encontre todas as memórias registradas por outras pessoas. Use um guia de coletáveis.",
+      "missable": true,
+      "online": false,
+      "when": "Memória deixada numa área já fechada não volta na mesma jogada."
+    },
+    "Crewmember": {
+      "how": "Junte as 14 anotações do Hank sobre a tripulação do Cassandra. As primeiras já ficam no avião e nas cavernas iniciais.",
+      "missable": true,
+      "online": false,
+      "when": "Anotação deixada numa área já fechada não volta na mesma jogada."
+    },
+    "EscapeArtist": {
+      "how": "No arsenal, saia da jaula e chegue ao outro lado sem disparar a armadilha de granada.",
+      "missable": true,
+      "online": false,
+      "when": "Se a granada disparar, só recarregando um save anterior."
+    },
+    "Vandal": {
+      "how": "Quebre uns 20 objetos, como vasos, a partir da fortaleza. Quebre tudo o que aparecer.",
+      "missable": true,
+      "online": false,
+      "when": "A contagem vale na jogada: deixando muitos vasos para trás, pode faltar."
+    },
+    "Overlooked": {
+      "how": "No Modo Original, no segundo encontro com um ghoul na fortaleza, agache e fique parado enquanto ele olha na sua direção.",
+      "missable": true,
+      "online": false,
+      "when": "Só no Modo Original, durante os encontros com o ghoul; no Aventura não sai."
+    },
+    "Canopener": {
+      "how": "Na cisterna, antes de sair do trecho da fortaleza, gire a válvula e abra a porta para achar a carne guardada.",
+      "missable": true,
+      "online": false,
+      "when": "Passada a cisterna, não dá para voltar."
+    },
+    "Caregiver": {
+      "how": "No começo do oásis, interaja várias vezes (de 3 a 5) com a figura azul brilhante para conversar com a criança.",
+      "missable": true,
+      "online": false,
+      "when": "Só no trecho do oásis; seguindo viagem sem falar, perdeu."
+    },
+    "Trawler": {
+      "how": "No oásis, mergulhe até o tesouro submerso e pegue a lamparina a óleo.",
+      "missable": true,
+      "online": false,
+      "when": "Só no oásis; depois não dá para voltar."
+    },
+    "Translocator": {
+      "how": "Nos aposentos do alquimista, mande pelo portal pelo menos 6 objetos extras, como os cubos de pedra da prateleira, além da peça do enigma.",
+      "missable": true,
+      "online": false,
+      "when": "Só antes de deixar os aposentos do alquimista."
+    },
+    "Lightbringer": {
+      "how": "Gaste muitos fósforos (um guia sugere uns 120) acendendo tochas, velas e lampiões nos lugares escuros.",
+      "missable": true,
+      "online": false,
+      "when": "A contagem vale na jogada: economizando demais, o jogo pode acabar antes."
+    },
+    "Torturer": {
+      "how": "Na fábrica/laboratório, monte o aparelho e puxe a alavanca até os gritos pararem.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui a escolha de poupar: faça um save antes, ou fica para outra jogada."
+    },
+    "Altruist": {
+      "how": "No mesmo ponto, vá embora sem torturar a pessoa presa na câmara.",
+      "missable": true,
+      "online": false,
+      "when": "Exclui a escolha de torturar: recarregue o save de antes, ou fica para outra jogada."
+    },
+    "Harvester": {
+      "how": "Um dos finais: deixe a filha aos cuidados da deusa.",
+      "missable": true,
+      "online": false,
+      "when": "É um final excludente: salve antes da escolha e recarregue para os outros."
+    },
+    "Provider": {
+      "how": "Um dos finais: fuja para Paris com a filha.",
+      "missable": true,
+      "online": false,
+      "when": "É um final excludente: salve antes da escolha e recarregue para os outros."
+    },
+    "Iconoclast": {
+      "how": "Um dos finais: sacrifique tudo para derrubar a divindade.",
+      "missable": true,
+      "online": false,
+      "when": "É um final excludente: salve antes da escolha e recarregue para os outros."
+    },
+    "Stoic": {
+      "how": "No Modo Original, chegue ao fim resistindo ao medo e à raiva na sala do trono. Um guia avisa para não morrer mais de 4 vezes.",
+      "missable": true,
+      "online": false,
+      "when": "Só no Modo Original; cedendo ao medo ou morrendo demais, só em outra jogada."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2981457649",
+      "title": "Steam Community: 100% Achievement Guide [Amnesia: Rebirth]"
+    },
+    {
+      "url": "https://gamepretty.com/amnesia-rebirth-100-achievements-guide-all-endings/",
+      "title": "GamePretty: Amnesia Rebirth 100% Achievements Guide"
+    },
+    {
+      "url": "https://metagame.guide/amnesia-rebirth-ps4/trophy-guide",
+      "title": "MetaGame.guide: Amnesia Rebirth Trophy Guide"
+    },
+    {
+      "url": "https://www.neoseeker.com/amnesia-rebirth/Achievements_Guide",
+      "title": "Neoseeker: Amnesia Rebirth Achievements Guide (trechos da busca)"
+    },
+    {
+      "url": "https://www.gamepressure.com/amnesia-rebirth/trophies-and-achievements/zcf402",
+      "title": "Gamepressure: Amnesia Rebirth, troféus e conquistas"
+    }
+  ]
+}

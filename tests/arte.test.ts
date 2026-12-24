@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { PERDIVEIS } from "@/content/perdiveis";
+import { ROTEIROS } from "@/content/roteiros";
 import { findArt } from "@/lib/arte";
 import { artName, sameGame } from "@/lib/arte-nome";
 import { roteiroFacts, roteiroMissable } from "@/lib/roteiros";
@@ -63,21 +63,15 @@ describe("arte de divulgação", () => {
 });
 
 describe("conquistas que dá para perder", () => {
-  it("usa a lista com fonte quando o jogo não tem roteiro", () => {
-    expect(roteiroFacts(1088850, "NEW_ACHIEVEMENT_56")).toMatchObject({ missable: true, sourceUrl: expect.stringContaining("powerpyx") });
+  it("vem do roteiro, com o prazo e a fonte", () => {
+    expect(roteiroFacts(1088850, "NEW_ACHIEVEMENT_56")).toMatchObject({ missable: true, sourceUrl: expect.stringMatching(/^https:/) });
     expect(roteiroFacts(1088850, "NEW_ACHIEVEMENT_1")?.missable).toBe(false);
-    // A fonte não cobre o jogo inteiro: o resto continua sem resposta.
-    expect(roteiroFacts(379430, "Virgin")?.missable).toBe(true);
-    expect(roteiroFacts(379430, "Hunter")).toBeNull();
     expect(roteiroFacts(730, "PLAY_CS2")).toBeNull();
     expect(roteiroMissable(1088850)).toHaveLength(6);
     expect(roteiroMissable(3768760)).toEqual([]);
   });
-  it("cada lista tem fonte e não repete conquista", () => {
-    for (const [id, m] of PERDIVEIS) {
-      expect(m.source, m.name).toMatch(/^https:/);
-      expect(new Set(m.ids).size, String(id)).toBe(m.ids.length);
-      expect(m.safe?.some((s) => m.ids.includes(s)) ?? false).toBe(false);
-    }
+  it("toda perdível diz até quando, e as outras não", () => {
+    for (const [, r] of ROTEIROS)
+      for (const [id, a] of Object.entries(r.achievements)) expect(Boolean(a.when), `${r.name} ${id}`).toBe(a.missable === true);
   });
 });

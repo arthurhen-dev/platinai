@@ -1,0 +1,162 @@
+{
+  "appId": 238320,
+  "name": "Outlast",
+  "updatedAt": "2026-12-24",
+  "summary": "São duas partidas no jogo base, uma delas no Insano sem save, e mais a DLC Whistleblower nos mesmos moldes. Um guia fala em 5 a 10 horas só para o jogo base. O que mais pega são o Insano e os coletáveis, que não somam entre partidas.",
+  "playthroughs": 4,
+  "estHours": 10,
+  "stages": [
+    {
+      "title": "Jogo base no Normal com todos os coletáveis",
+      "body": "Siga um guia de coletáveis e pegue os 31 documentos e as 31 notas na mesma partida. Documento se pega no chão; nota sai filmando cenas com a câmera. As conquistas de história saem sozinhas pelo caminho, do capítulo 1 ao 8.",
+      "achievements": [
+        "Achievement_0",
+        "Achievement_1",
+        "Achievement_2",
+        "Achievement_3",
+        "Achievement_4",
+        "Achievement_6",
+        "Achievement_5"
+      ],
+      "warnings": [
+        "A seleção de capítulo não soma coletáveis e zera a contagem. Faça saves manuais e volte neles se perder algum."
+      ]
+    },
+    {
+      "title": "Jogo base no Insano",
+      "body": "Com o caminho decorado, faça uma partida no Insano sem se preocupar com coletáveis. Não há checkpoint nem save, inimigos comuns matam em dois golpes e chefes em um. Você carrega só duas pilhas.",
+      "achievements": [
+        "Achievement_7"
+      ],
+      "warnings": [
+        "Morreu no Insano, volta para o começo do jogo."
+      ]
+    },
+    {
+      "title": "DLC Whistleblower",
+      "body": "É preciso ter a DLC. Faça uma partida calma pegando todos os documentos e notas dela, que dá também as duas conquistas de história.",
+      "achievements": [
+        "Achievement_8",
+        "Achievement_9",
+        "Achievement_12",
+        "Achievement_13",
+        "Achievement_10"
+      ],
+      "warnings": [
+        "Trate os coletáveis da DLC como os do jogo base: pegue todos na mesma partida."
+      ]
+    },
+    {
+      "title": "DLC no Insano",
+      "body": "Última partida: a DLC inteira sem checkpoint. Você pode recarregar as pilhas à vontade, mas só carrega duas.",
+      "achievements": [
+        "Achievement_11"
+      ],
+      "warnings": [
+        "Morreu no Insano, a DLC recomeça."
+      ]
+    }
+  ],
+  "achievements": {
+    "Achievement_0": {
+      "how": "Restabeleça a energia no Bloco da Administração, no capítulo 1: ligue as duas bombas no porão e depois a força.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_1": {
+      "how": "Drene os esgotos no capítulo 3, fechando as duas válvulas de água.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_2": {
+      "how": "No capítulo 4, ligue as duas bombas e aperte o botão dos aspersores da Ala Masculina.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_3": {
+      "how": "No capítulo 6, coloque os três fusíveis e pegue a chave da Ala Feminina no duto da lavanderia.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_4": {
+      "how": "Junte 15 documentos e 15 notas na mesma partida. Sai no caminho se você estiver atrás de tudo.",
+      "missable": true,
+      "online": false,
+      "when": "Os coletáveis não passam entre partidas nem pela seleção de capítulo: os 15 de cada precisam sair na mesma partida."
+    },
+    "Achievement_6": {
+      "how": "Pegue os 31 documentos e complete as 31 notas em uma única partida.",
+      "missable": true,
+      "online": false,
+      "when": "Perdeu um documento ou nota e passou do ponto sem save anterior, só em uma partida nova."
+    },
+    "Achievement_5": {
+      "how": "Termine o jogo, no fim do capítulo 8, em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_7": {
+      "how": "Termine o jogo no Insano. Ligue a visão noturna só quando precisar, use armários para se esconder e repita a rota que já conhece.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_8": {
+      "how": "Desligue o gás durante a história, escapando do inimigo da motosserra.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_9": {
+      "how": "Numa passagem subterrânea, acione a chave que corta a cerca elétrica.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_12": {
+      "how": "Colete todos os documentos da DLC na mesma partida.",
+      "missable": true,
+      "online": false,
+      "when": "Na DLC os guias marcam como perdível: o que passar sem save anterior só volta em outra partida."
+    },
+    "Achievement_13": {
+      "how": "Filme tudo o que gera nota na DLC, na mesma partida.",
+      "missable": true,
+      "online": false,
+      "when": "Na DLC os guias marcam como perdível: o que passar sem save anterior só volta em outra partida."
+    },
+    "Achievement_10": {
+      "how": "Termine a história da DLC em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_11": {
+      "how": "Termine a DLC Whistleblower no Insano.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/guide/outlast-trophy-guide-and-roadmap.html",
+      "title": "PowerPyx: Outlast Trophy Guide and Roadmap"
+    },
+    {
+      "url": "https://www.playstationtrophies.org/game/outlast/trophy/78734-pulitzer-.html",
+      "title": "PlayStationTrophies: PULITZER"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2035874893",
+      "title": "Steam Community: Outlast 100% Achievements Done"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Outlast/walkthrough/6",
+      "title": "TrueAchievements: Outlast DLC Whistleblower"
+    },
+    {
+      "url": "https://www.xboxachievements.com/forum/topic/406275-whistleblower-dlc-achievement-guide-and-roadmap/",
+      "title": "XboxAchievements: Whistleblower"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/889-outlast-whistleblower-dlc-trophy-guide",
+      "title": "PSNProfiles: Whistleblower"
+    }
+  ]
+}

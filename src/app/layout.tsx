@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { cookies, headers } from "next/headers";
 import { Toaster } from "sonner";
 import { ServiceWorker } from "@/components/pwa";
-import { UpdateCard } from "@/components/update-card";
+import { WindowBar } from "@/components/window-bar";
 import { MOTION_COOKIE, parseTheme, THEME_BG, THEME_COOKIE } from "@/lib/theme";
 import "./globals.css";
 
@@ -35,22 +35,25 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const choice = (await cookies()).get(MOTION_COOKIE)?.value;
   // No programa de PC quem manda é a chave de Ajustes. Muita gente desliga os efeitos do Windows para ganhar
   // desempenho, e isso parava as animações daqui sem avisar. No navegador e no celular, vale o aparelho até a pessoa escolher.
-  const program = /\bElectron\//.test((await headers()).get("user-agent") ?? "");
+  const agent = (await headers()).get("user-agent") ?? "";
+  const program = /\bElectron\//.test(agent);
+  // Só a janela principal se apresenta assim (desktop/src/main.cjs): o overlay e o login têm a própria moldura.
+  const framed = /\bPlatinJanela\//.test(agent);
   const motion = choice === "nao" ? "off" : choice === "sim" || program ? "on" : undefined;
   return (
-    <html lang="pt-BR" data-theme={await readTheme()} data-motion={motion}>
+    <html lang="pt-BR" data-theme={await readTheme()} data-motion={motion} data-janela={framed ? "" : undefined}>
       <body>
         {children}
         <Toaster
           position="top-center"
-          offset="calc(1rem + env(safe-area-inset-top))"
+          offset="calc(1rem + var(--top) + env(safe-area-inset-top))"
           mobileOffset={{ top: "calc(4rem + env(safe-area-inset-top))" }}
           toastOptions={{
             style: { background: "var(--color-pop)", border: "1px solid var(--color-edge)", color: "var(--color-ink)", fontFamily: "inherit", borderRadius: 7 },
           }}
         />
         <ServiceWorker />
-        <UpdateCard />
+        {framed && <WindowBar />}
       </body>
     </html>
   );

@@ -1,8 +1,19 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
+import { type Direction, type PadAction, padOf, readPad } from "@/lib/controle";
 
-type Direction = "up" | "down" | "left" | "right";
+/** Pede o teclado na tela para o campo em `detail`. */
+export const TYPE_EVENT = "platin:teclado";
+/** O teclado na tela fica com os botões enquanto está aberto. */
+let typing: ((action: PadAction) => boolean) | null = null;
+export function onTyping(handler: (action: PadAction) => boolean) {
+  typing = handler;
+  return () => {
+    if (typing === handler) typing = null;
+  };
+}
+
 const TARGETS = 'a[href], button:not([disabled]), select:not([disabled]), input:not([disabled]):not([type="hidden"]), textarea, summary, [tabindex="0"]';
 
 const visible = (el: HTMLElement) => {
@@ -54,6 +65,8 @@ export function move(direction: Direction): boolean {
   return true;
 }
 
+const TEXT = /^(text|search|email|url|tel|password|number)$/;
+
 function confirm() {
   const el = document.activeElement as HTMLElement | null;
   if (!el || el === document.body) return void move("down");
@@ -61,20 +74,69 @@ function confirm() {
     // Lista nativa não abre pelo controle: cada toque passa para a próxima opção.
     el.selectedIndex = (el.selectedIndex + 1) % el.options.length;
     el.dispatchEvent(new Event("change", { bubbles: true }));
-  } else if (el.ariaHasPopup === "menu") el.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }));
+  } else if (el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && TEXT.test(el.type))) dispatchEvent(new CustomEvent(TYPE_EVENT, { detail: el }));
+  else press(el);
+}
+
+function press(el: HTMLElement) {
+  if (el.ariaHasPopup === "menu") el.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }));
   else el.click();
 }
 
-const BUTTONS: Record<number, "confirm" | "back" | "previous" | "next" | Direction> = { 0: "confirm", 1: "back", 4: "previous", 5: "next", 12: "up", 13: "down", 14: "left", 15: "right" };
+const OPEN = '[role="dialog"][data-state="open"], [role="menu"][data-state="open"]';
+const escape = () => (document.activeElement ?? document).dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+const shown = (selector: string) => [...document.querySelectorAll<HTMLElement>(selector)].find(visible);
+
+/** Vai para a busca desta tela. Onde não há busca, `elsewhere` leva à Biblioteca e o campo abre assim que aparecer. */
+function search(elsewhere: () => void) {
+  const open = () => {
+    const field = shown('main input[type="search"]');
+    if (!field) return false;
+    document.documentElement.dataset.pad = "on";
+    scrollTo({ top: 0, behavior: "instant" });
+    field.focus({ preventScroll: true });
+    dispatchEvent(new CustomEvent(TYPE_EVENT, { detail: field }));
+    return true;
+  };
+  if (open()) return;
+  elsewhere();
+  const until = Date.now() + 4000;
+  const timer = setInterval(() => (open() || Date.now() > until) && clearInterval(timer), 100);
+}
+
+const REPEATS = new Set<PadAction>(["up", "down", "left", "right", "pageUp", "pageDown"]);
 const FIRST_REPEAT = 380;
 const REPEAT = 130;
 
+/** Nome do último controle usado. Quem alterna entre dois vê sempre os botões do que está na mão. */
+let last: string | null = null;
+const watchers = new Set<() => void>();
+function hold(id: string | null) {
+  if (last === id) return;
+  last = id;
+  for (const notify of watchers) notify();
+}
+const watch = (notify: () => void) => {
+  watchers.add(notify);
+  return () => void watchers.delete(notify);
+};
+/** Controle em uso, ou null sem nenhum ligado. */
+export const usePadId = () => useSyncExternalStore(watch, () => last, () => null);
+
+interface Actions {
+  back: () => void;
+  section: (step: 1 | -1) => void;
+  home: () => void;
+  library: () => void;
+  /** Coloca na lista o jogo em foco */
+  list: (appId: number) => void;
+}
+
 /** Setas do teclado e controle (qualquer um que o Windows reconheça). Só age com a janela em foco, nunca durante o jogo. */
-export function useControls({ back, section, arrows }: { back: () => void; section: (step: 1 | -1) => void; /** Setas do teclado também movem o foco */ arrows: boolean }) {
-  const [connected, setConnected] = useState(false);
-  const actions = useRef({ back, section });
+export function useControls({ arrows, ...now }: Actions & { /** Setas do teclado também movem o foco */ arrows: boolean }) {
+  const actions = useRef<Actions>(now);
   useEffect(() => {
-    actions.current = { back, section };
+    actions.current = now;
   });
 
   useEffect(() => {
@@ -86,50 +148,71 @@ export function useControls({ back, section, arrows }: { back: () => void; secti
       if (direction && move(direction)) e.preventDefault();
     };
     const onMouse = () => delete document.documentElement.dataset.pad;
+    // Quando a página rola por baixo do cursor parado, o navegador também avisa movimento, só que de zero.
+    const onMove = (e: MouseEvent) => (Math.abs(e.movementX) + Math.abs(e.movementY) > 2 ? onMouse() : undefined);
     addEventListener("keydown", onKey);
     addEventListener("mousedown", onMouse);
+    addEventListener("mousemove", onMove);
     return () => {
       removeEventListener("keydown", onKey);
       removeEventListener("mousedown", onMouse);
+      removeEventListener("mousemove", onMove);
       onMouse();
     };
   }, [arrows]);
 
   useEffect(() => {
-    let frame = 0;
-    const held = new Map<string, number>();
-    const run = (action: string) => {
-      if (action === "confirm") confirm();
-      else if (action === "back") {
-        const open = document.querySelector('[role="dialog"][data-state="open"], [role="menu"][data-state="open"]');
-        if (open) (document.activeElement ?? document).dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
-        else actions.current.back();
-      } else if (action === "previous") actions.current.section(-1);
+    let timer = 0;
+    const held = new Map<PadAction, number>();
+    const run = (action: PadAction) => {
+      if (typing?.(action)) return;
+      const open = document.querySelector(OPEN);
+      if (action === "confirm") return confirm();
+      if (action === "back") return void (open ? escape() : actions.current.back());
+      if (action === "up" || action === "down" || action === "left" || action === "right") return void move(action);
+      if (action === "menu") {
+        document.documentElement.dataset.pad = "on";
+        if (document.querySelector('[role="menu"][data-state="open"]')) return void escape();
+        const profile = !open && shown("[data-perfil]");
+        if (profile) press(profile);
+        return;
+      }
+      // Com uma janela aberta, só vale andar, confirmar e voltar.
+      if (open) return;
+      if (action === "pageUp" || action === "pageDown") return scrollBy({ top: innerHeight * (action === "pageUp" ? -0.8 : 0.8), behavior: "smooth" });
+      if (action === "previous") actions.current.section(-1);
       else if (action === "next") actions.current.section(1);
-      else move(action as Direction);
+      else if (action === "home") actions.current.home();
+      else if (action === "search") search(actions.current.library);
+      else if (action === "list") {
+        const button = shown("main [data-lista]");
+        const game = /^\/jogo\/(\d+)/.exec(document.activeElement?.closest("a")?.getAttribute("href") ?? "");
+        if (button) button.click();
+        else if (game) actions.current.list(Number(game[1]));
+      }
     };
     // Relógio próprio, e não o dos quadros da tela: com a imagem pesada, um toque rápido não se perde.
     const tick = () => {
       const now = performance.now();
-      const pads = navigator.getGamepads().filter((p) => p !== null);
-      const down = new Set<string>();
+      const down = new Set<PadAction>();
       let scroll = 0;
-      for (const pad of pads) {
-        pad.buttons.forEach((b, i) => b.pressed && BUTTONS[i] && down.add(BUTTONS[i]));
-        const [x = 0, y = 0, , right = 0] = pad.axes;
-        if (Math.abs(x) > 0.6 || Math.abs(y) > 0.6) down.add(Math.abs(x) > Math.abs(y) ? (x > 0 ? "right" : "left") : y > 0 ? "down" : "up");
-        if (Math.abs(right) > 0.2) scroll = right;
+      for (const pad of navigator.getGamepads()) {
+        if (!pad) continue;
+        const read = readPad(pad);
+        for (const action of read.down) down.add(action);
+        if (read.scroll) scroll = read.scroll;
+        if (read.down.size || read.scroll) hold(pad.id);
       }
       if (!document.hasFocus()) {
         // O botão apertado no jogo não pode valer aqui quando a janela voltar.
         for (const action of down) held.set(action, Infinity);
         return;
       }
-      if (scroll) scrollBy(0, scroll * 18);
+      if (scroll) scrollBy({ top: scroll * 18, behavior: "instant" });
       for (const action of down) {
         const next = held.get(action);
         if (next === undefined) {
-          held.set(action, ["up", "down", "left", "right"].includes(action) ? now + FIRST_REPEAT : Infinity);
+          held.set(action, REPEATS.has(action) ? now + FIRST_REPEAT : Infinity);
           run(action);
         } else if (now >= next) {
           held.set(action, now + REPEAT);
@@ -139,19 +222,21 @@ export function useControls({ back, section, arrows }: { back: () => void; secti
       for (const action of held.keys()) if (!down.has(action)) held.delete(action);
     };
     const update = () => {
-      const any = navigator.getGamepads().some((p) => p !== null);
-      setConnected(any);
-      clearInterval(frame);
-      if (any) frame = window.setInterval(tick, 16);
+      const pads = navigator.getGamepads().filter((p) => p !== null);
+      if (!pads.some((p) => p.id === last)) hold(pads[0]?.id ?? null);
+      clearInterval(timer);
+      if (pads.length) timer = window.setInterval(tick, 16);
     };
     update();
     addEventListener("gamepadconnected", update);
     addEventListener("gamepaddisconnected", update);
     return () => {
-      clearInterval(frame);
+      clearInterval(timer);
       removeEventListener("gamepadconnected", update);
       removeEventListener("gamepaddisconnected", update);
     };
   }, []);
-  return connected;
+
+  const id = usePadId();
+  return id === null ? null : padOf(id);
 }

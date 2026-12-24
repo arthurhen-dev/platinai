@@ -4,7 +4,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const test = require("node:test");
-const { MANIFEST, Updater, newer, readManifest, seal } = require("../src/updater.cjs");
+const { Updater, newer, readManifest, seal } = require("../src/updater.cjs");
 
 const pair = crypto.generateKeyPairSync("ed25519");
 const pub = pair.publicKey.export({ type: "spki", format: "der" }).toString("base64");
@@ -30,29 +30,6 @@ test("só aceita aviso assinado e bem formado", () => {
   assert.equal(readManifest("lixo", pub), null);
 });
 
-test("espera o arquivo chegar inteiro, recusa o trocado e confere antes de executar", async () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "upd-"));
-  const folder = path.join(dir, "pasta");
-  const seen = [];
-  const u = new Updater({ folder, store: path.join(dir, "guardado"), current: "0.4.0", publicKey: pub, onReady: (r) => seen.push(r.version) });
-  await u.check(); // sem pasta
-  fs.mkdirSync(folder);
-  fs.writeFileSync(path.join(folder, MANIFEST), sign(good));
-  await u.check(); // aviso antes do arquivo
-  fs.writeFileSync(path.join(folder, good.file), "pela metade");
-  await u.check();
-  assert.deepEqual(seen, []);
-  fs.writeFileSync(path.join(folder, good.file), body);
-  await u.check();
-  await u.check();
-  assert.deepEqual(seen, ["0.10.0"]);
-  assert.equal(await u.verified(), u.ready.path);
-  fs.writeFileSync(u.ready.path, "trocado");
-  assert.equal(await u.verified(), null);
-  const same = new Updater({ folder, store: path.join(dir, "g2"), current: "0.10.0", publicKey: pub, onReady: () => assert.fail() });
-  await same.check();
-});
-
 /** GitHub de mentira: lista de versões e arquivos com leitura por partes. */
 async function github(t, state) {
   const http = require("node:http");
@@ -72,7 +49,7 @@ async function github(t, state) {
   const base = `http://127.0.0.1:${server.address().port}`;
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "rel-"));
   const seen = [];
-  const make = (current) => new Updater({ folder: path.join(dir, "nada"), releases: base, api: `${base}/api`, store: path.join(dir, `g${Math.random()}`), current, publicKey: pub, onReady: (r) => seen.push(r.version) });
+  const make = (current) => new Updater({ releases: base, api: `${base}/api`, store: path.join(dir, `g${Math.random()}`), current, publicKey: pub, onReady: (r) => seen.push(r.version) });
   return { make, seen };
 }
 const big = Buffer.alloc(300_000, 7);
@@ -91,6 +68,8 @@ test("basta o instalador na release, com qualquer nome e qualquer tag", async (t
   assert.equal(state.asked.length, 4); // não insiste antes da hora
   await u.check(true);
   assert.deepEqual(seen, ["0.10.0"]);
+  fs.writeFileSync(u.ready.path, "trocado");
+  assert.equal(await u.verified(), null); // conferido outra vez logo antes de executar
   state.asked.length = 0;
   await make("0.10.0").check();
   assert.ok(state.asked.every((a) => !a.startsWith("/download") || a.endsWith("parte"))); // já está em dia: não baixa o programa

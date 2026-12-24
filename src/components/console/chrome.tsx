@@ -7,6 +7,7 @@ import { DropdownMenu as M } from "radix-ui";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { cn } from "@/lib/utils";
 import { Avatar } from "../avatar";
+import { BackButton } from "../back-button";
 import { Mark } from "../logo";
 import { leave, type Me, TABS, useActive } from "../nav";
 import { useSync } from "../sync";
@@ -36,7 +37,7 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
   const item = "flex h-11 cursor-pointer items-center gap-3 rounded-md px-3 outline-none data-highlighted:bg-raise";
   return (
     <M.Root modal={false}>
-      <M.Trigger aria-label={`Perfil de ${me.name}`} className={cn("rounded-full transition-[scale] duration-200 hover:scale-105 active:scale-95", className)}>
+      <M.Trigger data-perfil aria-label={`Perfil de ${me.name}`} className={cn("rounded-full transition-[scale] duration-200 hover:scale-105 active:scale-95", className)}>
         <Avatar name={me.name} url={me.avatarUrl} className="size-10 ring-1 ring-edge" />
       </M.Trigger>
       <M.Portal>
@@ -77,11 +78,14 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
 
 export function TopBar({ me, className }: { me: Me; className?: string }) {
   return (
-    <header data-fixed className={cn("pointer-events-none fixed inset-x-0 top-0 z-30 flex items-center justify-between px-5 pb-6 pt-[calc(1rem+env(safe-area-inset-top))] lg:px-10 lg:pt-6", className)}>
-      <span className="veil-top absolute inset-0 -z-10" aria-hidden="true" />
-      <Link href="/painel" aria-label="Platin.ai, início" className="pointer-events-auto grid size-10 place-items-center rounded-full">
-        <Mark className="size-7" />
-      </Link>
+    <header data-fixed className={cn("pointer-events-none fixed inset-x-0 top-0 z-30 flex items-center justify-between gap-4 px-4 pt-[calc(1rem+env(safe-area-inset-top)+var(--top))] sm:px-8 lg:px-10 lg:pt-[calc(var(--head)+var(--top))]", className)}>
+      <span className="veil-top" aria-hidden="true" />
+      <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+        <Link href="/painel" aria-label="Platin.ai, início" className="pointer-events-auto -ml-1.5 grid size-10 shrink-0 place-items-center rounded-full">
+          <Mark className="size-7" />
+        </Link>
+        <BackButton />
+      </div>
       <div className="pointer-events-auto flex items-center gap-4">
         <Clock className="max-sm:hidden" />
         <ProfileMenu me={me} />

@@ -1,0 +1,57 @@
+import notes from "../../desktop/novidades.json";
+
+/** Mudança que dá para ver. `image` fica em public/novidades/<versão>/. */
+export interface Change {
+  title: string;
+  text: string;
+  image: string;
+}
+export interface News {
+  version: string;
+  changes: Change[];
+  /** O resto, só em texto */
+  more: string[];
+}
+
+/**
+ * Só entra aqui a versão que mudou o visual, com um print de cada mudança.
+ * As outras mostram a lista de desktop/novidades.json, sem imagem.
+ */
+const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.3.0": {
+    changes: [
+      { title: "Janela nova", text: "A imagem do jogo vai até o topo, sem borda, e os botões da janela ficaram menores.", image: "janela.webp" },
+      { title: "Platinados na frente", text: "Seus jogos em 100% abrem a Biblioteca, em destaque.", image: "platinados.webp" },
+      { title: "Tema claro em lilás", text: "Menos branco na tela, e a imagem do jogo aparece de verdade.", image: "claro.webp" },
+      { title: "Perdíveis com prazo", text: "Nos 70 jogos pesquisados, cada conquista que dá para perder diz até quando fazer.", image: "perdiveis.webp" },
+      { title: "Os botões do seu controle", text: "Xbox 360, One, Series, PS3, PS4 e PS5. O app reconhece sozinho, e dá para trocar em Ajustes.", image: "controle.webp" },
+      { title: "Lista minimizada", text: "“Minimizar todos” põe os jogos em duas colunas finas, e cabem muito mais na tela.", image: "lista.webp" },
+    ],
+    more: [
+      "30 jogos novos com roteiro pesquisado, como Icarus, God of War Ragnarök, The Last of Us, Far Cry 5 e a demo de The Joy of Creation",
+      "Mais 819 jogos no Explorar, agora com 2.550",
+      "Capa oficial nos jogos que apareciam sem pôster",
+      "Teclado na tela para buscar com o controle",
+      "Botão Voltar alinhado com o topo em todas as telas",
+      "No tema XCaixa, o perfil fica no canto direito",
+      "Versão nova aparece em uma faixa no topo do app",
+    ],
+  },
+};
+
+const parts = (v: string) => v.split(".").map(Number);
+/** A versão `a` é mais nova que a `b`. */
+export function newer(a: string, b: string) {
+  const [x, y] = [parts(a), parts(b)];
+  for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) > (y[i] ?? 0);
+  return false;
+}
+
+/** Tudo o que mudou depois de `from`, até `to`. Sem `from` (quem vem de antes desta tela existir), só a versão atual. */
+export function newsSince(from: string | null, to: string): News[] {
+  const all = notes as Record<string, string[]>;
+  return Object.keys(all)
+    .filter((v) => (from ? newer(v, from) && !newer(v, to) : v === to))
+    .sort((a, b) => (newer(a, b) ? -1 : 1))
+    .map((version) => ({ version, ...(VISUAL[version] ?? { changes: [], more: all[version] }) }));
+}

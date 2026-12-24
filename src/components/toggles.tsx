@@ -29,11 +29,11 @@ export function FocusToggle({ appId, apiName, name, active, compact }: { appId: 
 export function JourneyToggle({ appId, inJourney }: { appId: number; inJourney: boolean }) {
   const [pending, run] = useAction();
   return inJourney ? (
-    <Button disabled={pending} onClick={() => run(() => removeFromJourney(appId), "Tirado da sua lista.")}>
+    <Button data-lista disabled={pending} onClick={() => run(() => removeFromJourney(appId), "Tirado da sua lista.")}>
       <Check /> Na sua lista
     </Button>
   ) : (
-    <Button variant="primary" disabled={pending} onClick={() => run(() => addToJourney(appId), "Adicionado à sua lista.")}>
+    <Button data-lista variant="primary" disabled={pending} onClick={() => run(() => addToJourney(appId), "Adicionado à sua lista.")}>
       <ListPlus /> Quero platinar
     </Button>
   );

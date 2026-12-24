@@ -1,7 +1,7 @@
 {
   "appId": 254700,
   "name": "Resident Evil 4 (2005)",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "São duas campanhas e o modo Separate Ways: uma no Normal pegando as conquistas perdíveis, a história da Ada para liberar roupas e a última no Profissional. O que mais pega é o que passa rápido na primeira campanha: o lago, o Verdugo e as tampinhas de garrafa.",
   "playthroughs": 2,
   "estHours": null,
@@ -66,7 +66,8 @@
         "Depois do game over, carregue o save e siga a história"
       ],
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Atire na água do lago antes da luta com o Del Lago. Depois do chefe, só numa partida nova."
     },
     "ACHIEVEMENT_3": {
       "how": "Vem na história, ao vencer o El Gigante.",
@@ -92,7 +93,8 @@
         "Com ele congelado, atire o foguete"
       ],
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_7": {
       "how": "Vem na história, ao derrotar o Salazar e sair do castelo.",
@@ -115,7 +117,8 @@
         "Acertou a Ashley? Ela tira 1.000 pontos, então recomece a rodada"
       ],
       "missable": true,
-      "online": null
+      "online": null,
+      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
     },
     "ACHIEVEMENT_9": {
       "how": "Vem na história, ao derrotar o Saddler e escapar. Terminar também libera o primeiro conjunto de roupas.",

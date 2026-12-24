@@ -1,7 +1,7 @@
 {
   "appId": 292030,
   "name": "The Witcher 3: Wild Hunt",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "summary": "Dá para fazer tudo em uma campanha, desde que ela seja inteira em Marcha da Morte. O jogo base leva de 100 a 150 horas segundo o guia, e a Steam ainda pede as conquistas das duas expansões. O que mais pega são as escolhas que se perdem antes da Ilha das Brumas e as cartas de gwent de missão única.",
   "playthroughs": 1,
   "estHours": 150,
@@ -172,6 +172,7 @@
     "FRIENDS_WITH_BENEFITS": {
       "how": "Depois das missões principais com a Keira (Hunting a Witch, Wandering in the Dark), siga os pedidos dela até o fim, a partir de An Invitation from Keira Metz. Não lute com ela no desfecho: a Keira viva também conta para a batalha de Kaer Morhen.",
       "missable": true,
+      "when": "Faça a linha da Keira até o fim antes de ir para a Ilha das Brumas.",
       "online": false
     },
     "SHRIEKER": {
@@ -182,11 +183,12 @@
     "FIST_OF_THE_SOUTH_STAR": {
       "how": "Vença uma luta de punho sem levar nenhum soco. Faça contra um dos primeiros adversários e recarregue o save se ele acertar você.",
       "missable": true,
+      "when": "As lutas de punho são limitadas: se acabarem sem uma vitória limpa, perde.",
       "online": false
     },
     "GERALT_AND_FRIENDS": {
       "how": "Jogue gwent só com cartas neutras na mesa, contra alguém fraco. Quanto antes tiver boas neutras, mais fácil.",
-      "missable": true,
+      "missable": false,
       "online": false
     },
     "BUTCHER_OF_BLAVIKEN": {
@@ -222,11 +224,13 @@
     "THE_DOPPLER_EFFECT": {
       "how": "Em Novigrad, faça o contrato An Elusive Thief e resolva a situação do dúplice. Faça assim que puder, porque o acesso a ele pode sumir.",
       "missable": true,
+      "when": "Se o dúplice fugir ou o contrato An Elusive Thief falhar, não dá para refazer.",
       "online": false
     },
     "GWENT_MASTER": {
       "how": "Faça High Stakes, o torneio do Passiflora, em Novigrad. A inscrição custa 1.000 coroas e são quatro partidas seguidas. Perder uma encerra a missão, então salve entre elas.",
       "missable": true,
+      "when": "O torneio do Passiflora acontece uma vez: perder uma partida só se desfaz carregando save anterior.",
       "online": false
     },
     "BOMBARDIER": {
@@ -246,7 +250,8 @@
     },
     "FEARLESS_VAMPIRE_SLAYER": {
       "how": "Conclua o contrato de Sarasti, que é um vampiro. Também conta para a conquista de todos os contratos.",
-      "missable": false,
+      "missable": true,
+      "when": "Se o contrato Mystery of the Byways Murders acabar sem você pressionar os moradores, perde o Sarasti.",
       "online": false
     },
     "NECROMANCER": {
@@ -257,6 +262,7 @@
     "WOODLAND_SPIRIT": {
       "how": "Em Skellige, na missão In the Heart of the Woods, fique do lado do Sven e mate o espírito do bosque. A outra escolha fecha a missão sem a conquista, então salve antes.",
       "missable": true,
+      "when": "Em In the Heart of the Woods, aceitar a proposta do Harald faz a luta não acontecer.",
       "online": false
     },
     "MAKER": {
@@ -268,6 +274,7 @@
         "Veja a coroação"
       ],
       "missable": true,
+      "when": "Em King's Gambit, apoie Cerys ou Hjalmar antes de Battle Preparations. Sem isso, perde.",
       "online": false
     },
     "SOMETHING_MORE": {
@@ -286,6 +293,7 @@
         "Hjalmar: ajude em Undvik e apoie ele ou a Cerys em King's Gambit"
       ],
       "missable": true,
+      "when": "Os sete aliados precisam estar garantidos antes de ir para a Ilha das Brumas.",
       "online": false
     },
     "ASSASSIN": {
@@ -299,6 +307,7 @@
         "Reason of State"
       ],
       "missable": true,
+      "when": "A cadeia toda precisa ser feita antes de ir para a Ilha das Brumas, sem recusar o Dijkstra.",
       "online": false
     },
     "XENONAUT": {
@@ -319,11 +328,13 @@
     "RAN_THE_GAUNTLET": {
       "how": "Termine a história em Sangue e Glória ou em Marcha da Morte. Quem joga na dificuldade máxima leva esta junto.",
       "missable": true,
+      "when": "Perde nesta partida se você jogar abaixo de Sangue e Glória: não baixe a dificuldade até o fim.",
       "online": false
     },
     "WALKED_THE_PATH": {
       "how": "Comece o jogo em Marcha da Morte e nunca baixe a dificuldade, nem por uma luta. A dificuldade do gwent é separada e pode ficar no fácil.",
       "missable": true,
+      "when": "Baixar de Marcha da Morte uma única vez, até o fim da história, perde nesta partida.",
       "online": false
     },
     "FIEND_OR_FOE": {
@@ -338,27 +349,31 @@
     },
     "THE_PROFESSIONAL": {
       "how": "Conclua os 25 contratos de bruxo que contam, os que pegam nos quadros de aviso e com moradores. O jogo não avisa quais faltam, então mantenha sua própria lista e vá riscando.",
-      "missable": false,
+      "missable": true,
+      "when": "Um contrato que falha não volta. Atenção a An Elusive Thief: se o dúplice fugir, perde.",
       "online": false
     },
     "EVEN_ODDS": {
       "how": "Em dois contratos, mate o monstro só com espada e esquiva. Nada de Sinais, poções, óleos ou bombas, e tire os mutagênicos antes da luta. Escolha contratos de nível baixo.",
-      "missable": false,
+      "missable": true,
+      "when": "Só vale em monstros de contrato: se os contratos acabarem antes dos dois, não dá mais.",
       "online": false
     },
     "BRAWLER": {
       "how": "Vença as outras três lutas de punho de Skellige para abrir o duelo com o Olaf, em Urialla Harbor. Salve antes: ele é bem mais duro que os outros.",
-      "missable": null,
+      "missable": false,
       "online": false
     },
     "BRAWL_MASTER": {
       "how": "Vença as lutas de punho de Velen, Novigrad e Skellige, 14 no total, incluindo os campeões. O campeão de cada região só aparece depois dos outros três. As lutas de Velen abrem após a missão Bloody Baron. Salve antes de cada uma e recarregue se perder.",
       "missable": true,
+      "when": "Uma luta de punho que ficar para trás como derrota não se recupera: recarregue o save na hora.",
       "online": false
     },
     "FAST_AND_FURIOUS": {
       "how": "Vença as 11 corridas: 3 em Velen, 4 em Novigrad e 4 em Skellige. Salve antes de cada uma e, se perder, recarregue na hora, porque a corrida pode não voltar.",
       "missable": true,
+      "when": "Há corrida que não repete, como a do memorial Vegelbud: se perder, carregue o save.",
       "online": false
     },
     "CARD_COLLECTOR": {
@@ -371,6 +386,7 @@
         "Depois, vença os adversários comuns que faltarem"
       ],
       "missable": true,
+      "when": "Cartas de missões e eventos únicos somem de vez se você perder a partida ou passar do momento.",
       "online": false
     },
     "GLOBETROTTER": {
@@ -457,21 +473,25 @@
     "EP1_2": {
       "how": "Na missão Dead Man's Party, faça todas as atividades do casamento antes de voltar a falar com o Gaunter O'Dimm.",
       "missable": true,
+      "when": "Só durante o casamento em Dead Man's Party, antes de encerrar a festa com o Gaunter O'Dimm.",
       "online": false
     },
     "EP1_3": {
       "how": "Na missão Open Sesame!, compre os três itens do leilão. Chegue com mais de 1.000 coroas.",
       "missable": true,
+      "when": "Só no leilão da missão Open Sesame!: saiu de lá sem comprar os três, perdeu.",
       "online": false
     },
     "EP1_4": {
       "how": "Na missão Scenes From a Marriage, recrie as 8 lembranças da Iris no Mundo Pintado antes de sair.",
       "missable": true,
+      "when": "Só dentro do Mundo Pintado em Scenes From a Marriage: recrie tudo antes de sair.",
       "online": false
     },
     "EP1_6": {
       "how": "Também em Scenes From a Marriage, na luta contra os 6 pesadelos: dê um golpe em cada um para que todos lutem juntos e só então derrote o grupo. Salve antes.",
       "missable": true,
+      "when": "Só na luta dos pesadelos em Scenes From a Marriage: se matar um cedo, recarregue o checkpoint.",
       "online": false
     },
     "EP1_5": {
@@ -522,16 +542,19 @@
     "EP2_13": {
       "how": "Na luta de abertura em Toussaint, acerte um virote no olho do Golyat, pela fresta do capacete. Se ele morrer de outro jeito, recarregue o checkpoint.",
       "missable": true,
+      "when": "Só na luta de abertura contra o Golyat: se ele morrer sem o virote no olho, recarregue.",
       "online": false
     },
     "EP2_4": {
       "how": "Vença todas as provas do torneio em The Warble of a Smitten Knight e aceite ir até o fim quando perguntarem. Salve entre as provas.",
       "missable": true,
+      "when": "Só no torneio de The Warble of a Smitten Knight: uma derrota ou desistência perde a chance.",
       "online": false
     },
     "EP2_5": {
       "how": "Mostre as cinco virtudes (compaixão, generosidade, honra, bravura e sabedoria) nas escolhas pelo ducado. Depois termine There Can Be Only One para receber a Aerondight.",
       "missable": true,
+      "when": "As virtudes dependem de escolhas ao longo de Blood and Wine, feitas uma vez só.",
       "online": false
     },
     "EP2_9": {
@@ -542,16 +565,19 @@
         "Volte e fale com Liam e Matilda"
       ],
       "missable": true,
+      "when": "Entregar uma das missões dos vinhedos antes de ajudar os dois lados encerra a chance.",
       "online": false
     },
     "EP2_3": {
       "how": "É o final oposto: não fale com a Little Flint Girl em Beyond Hill and Dale. Sem a fita, a Syanna morre e o Geralt acaba preso. Use o mesmo save da outra para ver os dois.",
       "missable": true,
+      "when": "É o final oposto: se a Syanna sobreviver, não sai. Faça um save antes de The Night of Long Fangs.",
       "online": false
     },
     "EP2_2": {
       "how": "Precisa da Syanna viva no final. Em Beyond Hill and Dale, consiga a fita com a Little Flint Girl e siga até a condecoração. Salve antes dessa parte.",
       "missable": true,
+      "when": "Decidido em Blood and Wine: se a Syanna não sobreviver ao final, perde nesta partida.",
       "online": false
     },
     "EP2_11": {
@@ -597,6 +623,14 @@
     {
       "url": "https://www.keengamer.com/articles/guides/the-witcher-3-remastered-all-trophies-list-and-achievement-guide/",
       "title": "KeenGamer: The Witcher 3 All Trophies List and Achievement Guide"
+    },
+    {
+      "url": "https://allthings.how/the-witcher-3-trophy-guide-all-achievements-and-missables/",
+      "title": "Allthings.how: The Witcher 3 Trophy Guide, All Achievements and Missables"
+    },
+    {
+      "url": "https://consolepulse.com/multiplatform/the-witcher/guides/the-witcher-3-hardest-achievements-troubleshooting-guide",
+      "title": "Consolepulse: The Witcher 3 hardest achievements"
     }
   ]
 }
