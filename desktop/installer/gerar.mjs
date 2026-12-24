@@ -7,6 +7,7 @@
 // O aviso é assinado com a chave particular em PLATIFY_CHAVE (padrão: platify-chave/atualizacao.pem, ao lado do projeto).
 // O que mudou em cada versão fica em desktop/novidades.json.
 //   --pasta                                     para antes do instalador, só com a pasta do programa
+//   --assinar                                   só assina o instalador que já está em desktop/dist, sem montar nada
 //   --linux                                     pasta para Linux, usada nos testes
 import { execFileSync } from "node:child_process";
 import { createHash, sign } from "node:crypto";
@@ -15,7 +16,7 @@ import { createRequire } from "node:module";
 import path from "node:path";
 
 const { cleanUrl } = createRequire(import.meta.url)("../src/config.cjs");
-const { seal } = createRequire(import.meta.url)("../src/updater.cjs");
+const { readSeal, seal } = createRequire(import.meta.url)("../src/updater.cjs");
 const args = process.argv.slice(2);
 const address = args.find((a) => !a.startsWith("--"));
 const server = address ? cleanUrl(address) : "interno";
@@ -33,6 +34,31 @@ const out = path.join(root, "dist", file);
 const signingKey = process.env.PLATIFY_CHAVE ?? path.resolve(site, "..", "platify-chave", "atualizacao.pem");
 const run = (file, list, cwd = root, env = {}) =>
   execFileSync(file, list, { cwd, stdio: "inherit", env: { ...process.env, ...env }, shell: process.platform === "win32" && file === "npx" });
+
+/** Põe o aviso assinado no fim do instalador e grava o outro aviso, o da pasta do PC. */
+function signInstaller() {
+  const notes = JSON.parse(readFileSync(path.join(root, "novidades.json"), "utf8"))[version] ?? [];
+  const sha256 = (b) => createHash("sha256").update(b).digest("hex");
+  const signed = (m) => {
+    const dados = JSON.stringify(m);
+    return JSON.stringify({ dados, assinatura: sign(null, Buffer.from(dados), readFileSync(signingKey, "utf8")).toString("base64") }, null, 2);
+  };
+  const exe = readFileSync(out);
+  const whole = seal(exe, signed({ version, file, sha256: sha256(exe), size: exe.length, notes }));
+  // Com outra chave, os programas já instalados recusariam a versão nova sem avisar ninguém.
+  if (readSeal(whole)?.version !== version) throw new Error("Esta chave não é a que os programas instalados aceitam");
+  // Um instalador só: com este nome para a pasta do PC, com o outro para a release.
+  writeFileSync(out, whole);
+  writeFileSync(path.join(root, "dist", "Instalar.Platify.exe"), whole);
+  writeFileSync(path.join(root, "dist", "platify-atualizacao.json"), signed({ version, file, sha256: sha256(whole), notes }));
+  console.log("Atualização assinada");
+}
+
+if (args.includes("--assinar")) {
+  if (readSeal(readFileSync(out))) throw new Error(`${file} já está assinado`);
+  signInstaller();
+  process.exit(0);
+}
 
 mkdirSync(path.join(root, "dist"), { recursive: true });
 rmSync(app, { recursive: true, force: true });
@@ -89,20 +115,7 @@ if (server === "interno") {
 if (!linux && !args.includes("--pasta")) {
   run("makensis", ["-V2", "-INPUTCHARSET", "UTF8", `-DVERSION=${version}`, `-DAPP=${app}`, `-DOUT=${out}`, path.join(root, "installer", "platify.nsi")]);
   console.log(`Pronto: ${out}`);
-  if (existsSync(signingKey)) {
-    const notes = JSON.parse(readFileSync(path.join(root, "novidades.json"), "utf8"))[version] ?? [];
-    const sha256 = (b) => createHash("sha256").update(b).digest("hex");
-    const signed = (m) => {
-      const dados = JSON.stringify(m);
-      return JSON.stringify({ dados, assinatura: sign(null, Buffer.from(dados), readFileSync(signingKey, "utf8")).toString("base64") }, null, 2);
-    };
-    const exe = readFileSync(out);
-    const whole = seal(exe, signed({ version, file, sha256: sha256(exe), size: exe.length, notes }));
-    // Um instalador só: com este nome para a pasta do PC, com o outro para a release.
-    writeFileSync(out, whole);
-    writeFileSync(path.join(root, "dist", "Instalar.Platify.exe"), whole);
-    writeFileSync(path.join(root, "dist", "platify-atualizacao.json"), signed({ version, file, sha256: sha256(whole), notes }));
-    console.log("Atualização assinada");
-  } else console.warn(`Sem a chave ${signingKey}: esta versão não chega como atualização, só instalando na mão.`);
+  if (existsSync(signingKey)) signInstaller();
+  else console.warn(`Sem a chave ${signingKey}: esta versão não chega como atualização, só instalando na mão.`);
 }
 console.log(`Servidor: ${server}`);

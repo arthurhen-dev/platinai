@@ -119,3 +119,22 @@ test("recusa instalador trocado, de outra chave, sem aviso ou de outro endereço
     assert.deepEqual(seen, []);
   }
 });
+
+test("procura a cada 30 minutos e só lê de novo o instalador que mudou", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: 1_000_000_000 });
+  const state = { asked: [], releases: [{ tag: "v0.9.0", files: { "Instalar.Platify.exe": release("0.9.0") } }] };
+  const { make, seen } = await github(t, state);
+  const u = make("0.9.0");
+  await u.check();
+  assert.deepEqual(state.asked, ["/api?per_page=5", "/download/v0.9.0/Instalar.Platify.exe parte"]);
+  t.mock.timers.tick(29 * 60_000);
+  await u.check();
+  assert.equal(state.asked.length, 2);
+  t.mock.timers.tick(2 * 60_000);
+  await u.check();
+  assert.deepEqual(state.asked.slice(2), ["/api?per_page=5"]); // nada novo: só a lista
+  state.releases.unshift({ tag: "v0.10.0", files: { "Instalar.Platify.exe": release("0.10.0") } });
+  t.mock.timers.tick(31 * 60_000);
+  await u.check();
+  assert.deepEqual(seen, ["0.10.0"]);
+});

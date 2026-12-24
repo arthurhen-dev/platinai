@@ -9,7 +9,7 @@ const { pipeline } = require("node:stream/promises");
 const PUBLIC_KEY = "MCowBQYDK2VwAyEAuyz/ZZZ5gyJbvwkZdUTN4STFYNotoiK9wauX4M9C5xM=";
 const MANIFEST = "platify-atualizacao.json";
 /** De quanto em quanto tempo pergunta ao GitHub. */
-const EVERY = 6 * 60 * 60_000;
+const EVERY = 30 * 60_000;
 /** O instalador publicado leva o próprio aviso assinado no fim do arquivo: aviso, marca e tamanho do aviso. */
 const MARK = Buffer.from("PLATINAI-AVISO-1");
 const TAIL = 64 * 1024;
@@ -58,6 +58,8 @@ class Updater {
   constructor({ folder, releases, api, store, current, publicKey, onReady }) {
     Object.assign(this, { folder, releases, api, store, current, publicKey, onReady });
     this.asked = 0;
+    /** Instaladores do GitHub cujo aviso já foi lido: só os novos são consultados de novo. */
+    this.seen = new Map();
     this.ready = null;
     this.checking = null;
     /** A última conferência chegou a falar com o GitHub */
@@ -125,13 +127,17 @@ class Updater {
       .filter((a) => /\.exe$/i.test(a?.name) && Number.isSafeInteger(a.size) && String(a.browser_download_url).startsWith(`${this.releases}/download/`))
       .slice(0, 5);
     let best = null;
-    for (const { browser_download_url: url, size } of files) {
-      const part = await get(url, 30_000, { range: `bytes=${Math.max(0, size - TAIL)}-${size - 1}` });
-      if (part.status !== 206) {
-        await part.body?.cancel();
-        continue;
+    for (const { browser_download_url: url, size, updated_at } of files) {
+      const id = `${url} ${size} ${updated_at}`;
+      if (!this.seen.has(id)) {
+        const part = await get(url, 30_000, { range: `bytes=${Math.max(0, size - TAIL)}-${size - 1}` });
+        if (part.status !== 206) {
+          await part.body?.cancel();
+          continue;
+        }
+        this.seen.set(id, readSeal(Buffer.from(await part.arrayBuffer()), this.publicKey));
       }
-      const found = readSeal(Buffer.from(await part.arrayBuffer()), this.publicKey);
+      const found = this.seen.get(id);
       if (found?.size && newer(found.version, best?.found.version ?? wanted)) best = { found, url };
     }
     if (!best) return false;

@@ -20,6 +20,8 @@ next-env.d.ts
 *.idsig
 *.zip
 platify-atualizacao.json
+# O app de Android já pronto, que o GitHub anexa a cada release
+!/android/Platin.apk
 
 # Chaves e senhas: nunca no repositório
 .env*
