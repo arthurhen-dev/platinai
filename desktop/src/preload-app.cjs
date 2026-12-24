@@ -14,6 +14,8 @@ contextBridge.exposeInMainWorld("platifyApp", {
   minimize: () => ipcRenderer.send("app:minimize"),
   maximize: () => ipcRenderer.send("app:maximize"),
   close: () => ipcRenderer.send("app:close"),
+  fullscreen: () => ipcRenderer.send("app:fullscreen"),
+  play: (appId) => ipcRenderer.invoke("app:play", appId),
   news: () => ipcRenderer.invoke("app:news"),
   newsSeen: () => ipcRenderer.send("app:news-seen"),
   onWindow: (callback) => {

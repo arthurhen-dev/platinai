@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AchievementList } from "@/components/achievement-list";
 import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
 import { ReplayCelebration } from "@/components/celebration";
 import { GameRoteiro } from "@/components/game-roteiro";
+import { GameTabs, parseTab } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
 import { Empty } from "@/components/page";
+import { PlayButton } from "@/components/play-button";
 import { ProgressBar } from "@/components/progress-bar";
 import { ReadNow, SyncButton } from "@/components/sync";
 import { JourneyToggle } from "@/components/toggles";
@@ -17,11 +18,7 @@ import { dateTime, hours } from "@/lib/format";
 import { gameState, percent } from "@/lib/progress";
 import { requireRepo } from "@/lib/session";
 import { cn } from "@/lib/utils";
-
-const TABS = [
-  { id: "roteiro", label: "Roteiro" },
-  { id: "conquistas", label: "Conquistas" },
-] as const;
+import { inWindow } from "@/lib/window";
 
 async function load(params: Promise<{ appId: string }>) {
   const { appId } = await params;
@@ -40,9 +37,9 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
   const { repo, game } = await load(params);
   const asked = (await searchParams).aba;
   const state = gameState(game);
-  const [achievements, journey] = await Promise.all([repo.achievements(game.appId), repo.journey()]);
+  const [achievements, journey, window] = await Promise.all([repo.achievements(game.appId), repo.journey(), inWindow()]);
   // Todo jogo tem roteiro. Platinado, abre nas conquistas.
-  const tab = TABS.find((t) => t.id === asked)?.id ?? (state === "completed" ? "conquistas" : "roteiro");
+  const tab = parseTab(asked) ?? (state === "completed" ? "conquistas" : "roteiro");
   const done = state === "completed";
 
   return (
@@ -69,7 +66,8 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             )}
             <GameTags tags={game.tags.slice(0, 4)} className="mt-4" />
             <div className="mt-5 flex flex-wrap gap-2">
-              {!done && state !== "unavailable" && <JourneyToggle appId={game.appId} inJourney={journey.some((j) => j.appId === game.appId && !j.archivedAt)} />}
+              {window && <PlayButton appId={game.appId} name={game.name} />}
+              {!done && state !== "unavailable" && <JourneyToggle second={window} appId={game.appId} inJourney={journey.some((j) => j.appId === game.appId && !j.archivedAt)} />}
               {done && <ReplayCelebration game={game} />}
               {state !== "unavailable" && <SyncButton appId={game.appId} />}
             </div>
@@ -115,18 +113,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
               A última atualização falhou. Este é o progresso da leitura anterior.
             </p>
           )}
-          <nav className="segmented mb-7" aria-label="Seções do jogo">
-            {TABS.map((t) => (
-              <Link
-                key={t.id}
-                href={`/jogo/${game.appId}?aba=${t.id}`}
-                scroll={false}
-                aria-current={tab === t.id ? "page" : undefined}
-              >
-                {t.label}
-              </Link>
-            ))}
-          </nav>
+          <GameTabs base={`/jogo/${game.appId}`} tab={tab} />
           {tab === "conquistas" && <AchievementList achievements={achievements} gameName={game.name} active={game.activeApiName} />}
           {tab === "roteiro" && <GameRoteiro repo={repo} game={game} achievements={achievements} base="/jogo" />}
         </>

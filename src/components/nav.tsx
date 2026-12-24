@@ -2,6 +2,7 @@
 
 import { ChartNoAxesColumn, Compass, House, LibraryBig, ListChecks, Settings, Trophy } from "lucide-react";
 import { usePathname } from "next/navigation";
+import { createContext, useContext } from "react";
 
 /** Nomes curtos, de uma palavra: é o que cabe em uma aba e se lê de relance. */
 export const ITEMS = [
@@ -31,7 +32,10 @@ export async function leave() {
   window.location.assign("/");
 }
 
+/** Para onde a pessoa está indo. A barra acende a aba nova na hora, antes de a tela dela chegar. */
+export const Heading = createContext<string | null>(null);
 export const useActive = () => {
-  const path = usePathname();
+  const here = usePathname();
+  const path = useContext(Heading) ?? here;
   return (item: (typeof ITEMS)[number]) => path.startsWith(item.href) || Boolean(item.also && path.startsWith(item.also));
 };

@@ -115,6 +115,11 @@ function showMain(to) {
   for (const change of ["maximize", "unmaximize", "enter-full-screen", "leave-full-screen", "enter-html-full-screen", "leave-html-full-screen", "restore"]) {
     main.on(change, () => setImmediate(() => main && !main.isDestroyed() && main.webContents.send("app:window", windowState())));
   }
+  wc.on("before-input-event", (event, input) => {
+    if (input.key !== "F11" || input.type !== "keyDown" || input.isAutoRepeat) return;
+    event.preventDefault();
+    toggleFull();
+  });
   wc.setWindowOpenHandler(({ url }) => {
     if (fromServer(url)) showMain(pathOf(url));
     else openOutside(url);
@@ -154,6 +159,7 @@ function showMain(to) {
   loadMain(to);
 }
 
+const toggleFull = () => main?.setFullScreen(!main.isFullScreen());
 const windowState = () => ({ maximized: Boolean(main?.isMaximized()), fullscreen: Boolean(main?.isFullScreen()) });
 
 /** As telas que não vêm do servidor seguem o tema escolhido no app, e não o do Windows. */
@@ -552,6 +558,17 @@ ipcMain.handle("app:window", (e) => (isMain(e) ? windowState() : null));
 ipcMain.on("app:minimize", (e) => isMain(e) && main.minimize());
 ipcMain.on("app:maximize", (e) => isMain(e) && (main.isMaximized() ? main.unmaximize() : main.maximize()));
 ipcMain.on("app:close", (e) => isMain(e) && main.close());
+ipcMain.on("app:fullscreen", (e) => isMain(e) && toggleFull());
+// Só o número do jogo vem da página: o endereço é sempre o da Steam.
+ipcMain.handle("app:play", async (e, appId) => {
+  if (!isMain(e) || !Number.isSafeInteger(appId) || appId <= 0) return null;
+  try {
+    await shell.openExternal(`steam://rungameid/${appId}`);
+    return {};
+  } catch {
+    return { error: "A Steam não abriu. Confira se ela está instalada neste PC." };
+  }
+});
 ipcMain.on("app:retry", (e) => isMain(e) && retry(loadMain));
 // Reserva: o servidor também vê a conquista pela Steam. A que já foi avisada pelo arquivo local não repete.
 ipcMain.on("overlay:unlocks", (e, list) => {

@@ -1,4 +1,12 @@
 {
+  "1.4.0": [
+    "Botão Jogar na página do jogo: abre o jogo pela Steam",
+    "Controle: o foco desce a página inteira, sem travar em etapa fechada nem pular opções",
+    "Controle: LB e RB trocam as abas do app, LT e RT trocam Roteiro e Conquistas",
+    "Controle: o botão do meio volta ao Início, e o Back abre os Ajustes",
+    "Setas do Início mais limpas, e elas somem quando você usa o controle",
+    "F11 põe o app em tela cheia"
+  ],
   "1.3.3": [
     "Início: as capas giram lisas, mesmo com o app carregando imagens",
     "Botões de anterior e próximo nas pontas da tela"

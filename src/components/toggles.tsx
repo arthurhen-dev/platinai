@@ -26,14 +26,14 @@ export function FocusToggle({ appId, apiName, name, active, compact }: { appId: 
   );
 }
 
-export function JourneyToggle({ appId, inJourney }: { appId: number; inJourney: boolean }) {
+export function JourneyToggle({ appId, inJourney, second }: { appId: number; inJourney: boolean; /** Já há um botão principal ao lado */ second?: boolean }) {
   const [pending, run] = useAction();
   return inJourney ? (
     <Button data-lista disabled={pending} onClick={() => run(() => removeFromJourney(appId), "Tirado da sua lista.")}>
       <Check /> Na sua lista
     </Button>
   ) : (
-    <Button data-lista variant="primary" disabled={pending} onClick={() => run(() => addToJourney(appId), "Adicionado à sua lista.")}>
+    <Button data-lista variant={second ? "outline" : "primary"} disabled={pending} onClick={() => run(() => addToJourney(appId), "Adicionado à sua lista.")}>
       <ListPlus /> Quero platinar
     </Button>
   );

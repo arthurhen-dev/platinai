@@ -55,7 +55,7 @@ export function PadKeyboard({ pad }: { pad: Pad }) {
     if (!field) return;
     return onTyping((action) => {
       run.current[action]?.();
-      return action in run.current || action === "previous" || action === "next" || action === "home" || action === "pageUp" || action === "pageDown";
+      return action in run.current || action === "previous" || action === "next" || action === "home" || action === "settings" || action === "pageUp" || action === "pageDown";
     });
   }, [field]);
 

@@ -604,6 +604,32 @@ html:has([data-overlay]) body::before {
   outline: 3px solid var(--color-cta);
   outline-offset: 4px;
 }
+/* Opção de tema ou de controle é um campo escondido: o contorno vai no cartão em volta dele. */
+[data-pad] label:has(> input.sr-only:focus) {
+  outline: 3px solid var(--color-cta);
+  outline-offset: 4px;
+}
+/* Link que ocupa a linha toda: o contorno também. */
+[data-pad] [data-estica]:focus {
+  outline: none;
+}
+[data-pad] [data-linha]:has([data-estica]:focus) {
+  outline: 3px solid var(--color-cta);
+  outline-offset: -1px;
+  border-radius: var(--radius-md);
+}
+/* As setas das pontas são do mouse: com o controle em uso, somem. Voltam assim que o mouse anda. */
+[data-lado] {
+  transition: opacity 220ms ease-out;
+}
+[data-controle] [data-lado] {
+  opacity: 0;
+  pointer-events: none;
+}
+/* O contrário: o que só interessa a quem está com o controle na mão. */
+html:not([data-controle]) .so-controle {
+  display: none;
+}
 /* O cursor parado no meio da capa atrapalha. Ele volta assim que o mouse anda. */
 [data-pad],
 [data-pad] * {

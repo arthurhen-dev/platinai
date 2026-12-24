@@ -33,6 +33,10 @@ declare global {
       minimize(): void;
       maximize(): void;
       close(): void;
+      /** Entra e sai da tela cheia, como o F11 */
+      fullscreen(): void;
+      /** Abre o jogo pela Steam */
+      play(appId: number): Promise<{ error?: string } | null>;
       /** Versões que a pessoa ainda não viu, contando a partir da última. Vazio quando não há novidade para mostrar. */
       news(): Promise<{ from: string | null; to: string } | null>;
       newsSeen(): void;

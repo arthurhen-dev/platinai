@@ -1,6 +1,5 @@
 "use client";
 
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { hours, plural } from "@/lib/format";
@@ -86,9 +85,12 @@ const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
 };
 const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase()}` : `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`);
 
-/** Nas pontas da tela, na altura das capas e na margem do app: sempre no mesmo lugar, dá para clicar várias vezes sem mirar de novo. */
+/**
+ * Nas pontas da tela, na altura das capas: só a seta, sem fundo. Um contorno macio da cor do app a separa de qualquer capa.
+ * A área de clique é bem maior que o desenho. Com o controle em uso, some (globals.css).
+ */
 function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
-  const Icon = to === "left" ? ChevronLeft : ChevronRight;
+  const arrow = to === "left" ? "M10 3 3 15l7 12" : "M3 3l7 12-7 12";
   return (
     <button
       type="button"
@@ -98,13 +100,24 @@ function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
       aria-label={to === "left" ? "Jogo anterior" : "Próximo jogo"}
       onMouseDown={hold}
       onClick={onClick}
-      // Cor lisa, sem desfocar o que está atrás: as capas passam por baixo, e refazer o desfoque a cada quadro pesa.
-      className={cn(
-        "absolute top-1/2 z-[60] grid size-14 -translate-y-1/2 place-items-center rounded-control border border-edge bg-bg/85 text-ink transition-[background-color,scale] duration-150 hover:bg-bg active:scale-[0.92] min-[1800px]:size-16",
-        to === "left" ? "left-10" : "right-10",
-      )}
+      className={cn("group/lado absolute top-1/2 z-[60] grid h-[22dvh] w-28 -translate-y-1/2 place-items-center text-ink", to === "left" ? "left-0" : "right-0")}
     >
-      <Icon className="size-7" aria-hidden="true" />
+      <svg
+        viewBox="0 0 13 30"
+        className={cn(
+          "h-10 opacity-70 transition-[opacity,translate,scale] duration-200 ease-out group-hover/lado:opacity-100 group-active/lado:scale-90 min-[1800px]:h-12",
+          to === "left" ? "group-hover/lado:-translate-x-1" : "group-hover/lado:translate-x-1",
+        )}
+        fill="none"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        overflow="visible"
+        aria-hidden="true"
+      >
+        <path d={arrow} className="stroke-bg" strokeWidth="9" opacity="0.14" />
+        <path d={arrow} className="stroke-bg" strokeWidth="5.5" opacity="0.3" />
+        <path d={arrow} stroke="currentColor" strokeWidth="2.25" />
+      </svg>
     </button>
   );
 }
@@ -130,7 +143,7 @@ function Stage({ items, at, select, go, current: { game } }: View) {
     if (spot) go(at + spot);
   };
   return (
-    <section data-stage className="relative flex h-full flex-col items-center" aria-label="Seus jogos">
+    <section data-stage className="relative isolate flex h-full flex-col items-center" aria-label="Seus jogos">
       <FadingArt game={game} near={[1, -1].map((d) => items[(at + d + items.length) % items.length].game)} className="stage-art" />
       <div className="relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full">
         {/* A sombra é uma só, parada no centro: redesenhar uma por capa a cada quadro pesa. */}
@@ -143,6 +156,7 @@ function Stage({ items, at, select, go, current: { game } }: View) {
             <li key={g.appId} className="absolute left-1/2 h-[44dvh] will-change-[transform,opacity]" style={{ aspectRatio: "2 / 3", ...place, visibility: place.opacity ? "visible" : "hidden" }}>
               <Link
                 data-i={i}
+                data-on={i === at || undefined}
                 href={gameHref(g.appId)}
                 draggable={false}
                 onMouseDown={hold}
@@ -217,6 +231,7 @@ function Rental({ items, at, select, current: { game, why } }: View) {
               <li key={g.appId} className={cn("relative h-full shrink-0 [transition:width_420ms_var(--ease-out),translate_420ms_var(--ease-out),padding_420ms_var(--ease-out)]", on ? "z-10 w-(--box) -translate-y-[1.5dvh]" : "w-(--spine) pt-[5dvh]")}>
                 <Link
                   data-i={i}
+                  data-on={i === at || undefined}
                   href={gameHref(g.appId)}
                   onFocus={() => select(i)}
                   onMouseDown={hold}
@@ -288,7 +303,7 @@ function Emerald({ items, at, select }: View) {
           const p = percent(g.unlocked, g.total);
           return (
             <li key={g.appId}>
-              <Link data-i={i} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} className={cn("neon-card relative block overflow-hidden rounded-md", i === at && "is-last")}>
+              <Link data-i={i} data-on={i === at || undefined} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} className={cn("neon-card relative block overflow-hidden rounded-md", i === at && "is-last")}>
                 <GameCover game={g} className="w-full rounded-md" />
                 <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
                   <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
@@ -332,6 +347,7 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
           <li key={g.appId}>
             <Link
               data-i={i}
+              data-on={i === at || undefined}
               href={gameHref(g.appId)}
               onMouseDown={hold}
               onFocus={() => select(i)}

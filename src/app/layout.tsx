@@ -4,6 +4,7 @@ import { Toaster } from "sonner";
 import { ServiceWorker } from "@/components/pwa";
 import { WindowBar } from "@/components/window-bar";
 import { MOTION_COOKIE, parseTheme, THEME_BG, THEME_COOKIE } from "@/lib/theme";
+import { inWindow } from "@/lib/window";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -37,8 +38,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   // desempenho, e isso parava as animações daqui sem avisar. No navegador e no celular, vale o aparelho até a pessoa escolher.
   const agent = (await headers()).get("user-agent") ?? "";
   const program = /\bElectron\//.test(agent);
-  // Só a janela principal se apresenta assim (desktop/src/main.cjs): o overlay e o login têm a própria moldura.
-  const framed = /\bPlatinJanela\//.test(agent);
+  const framed = await inWindow();
   const motion = choice === "nao" ? "off" : choice === "sim" || program ? "on" : undefined;
   return (
     <html lang="pt-BR" data-theme={await readTheme()} data-motion={motion} data-janela={framed ? "" : undefined}>

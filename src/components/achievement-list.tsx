@@ -28,11 +28,11 @@ type FilterId = (typeof FILTERS)[number]["id"];
 
 export function AchievementRow({ a, base, dense, active }: { a: Achievement; base: string | null; dense?: boolean; active?: string | null }) {
   return (
-    <li className="group relative flex items-start gap-3.5 border-b border-line py-3.5 last:border-b-0 hover:bg-panel sm:px-2">
+    <li data-linha className="group relative flex items-start gap-3.5 border-b border-line py-3.5 last:border-b-0 hover:bg-panel sm:px-2">
       <AchievementIcon achievement={a} className={dense ? "size-10" : undefined} />
       <div className="min-w-0 flex-1">
         {base ? (
-          <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} className="font-medium after:absolute after:inset-0">
+          <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} data-estica className="font-medium after:absolute after:inset-0">
             {a.name}
           </Link>
         ) : (

@@ -2,16 +2,18 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
+import { startTransition, useEffect, useOptimistic, useRef } from "react";
 import { addToJourney } from "@/app/actions";
 import type { Pad } from "@/lib/controle";
 import type { Skin } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { Mark } from "../logo";
 import { BackButton, BackRow, useBack } from "../back-button";
-import { ITEMS, type Me, TABS, useActive } from "../nav";
+import { Heading, ITEMS, type Me, TABS, useActive } from "../nav";
 import { useAction } from "../use-action";
 import { Clock, Dock, ProfileMenu, TopBar } from "./chrome";
 import { PadButton } from "./buttons";
+import { CurrentPad } from "./pad-hint";
 import { useControls } from "./controls";
 import { PadKeyboard } from "./pad-keyboard";
 
@@ -44,49 +46,71 @@ function Hints({ pad, className }: { pad: Pad; className?: string }) {
 export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me; /** Botões escolhidos em Ajustes. Vazio: os do controle ligado */ pad: Pad | null; children: React.ReactNode }) {
   const router = useRouter();
   const path = usePathname();
-  const active = useActive();
   const back = useBack();
   const home = path.startsWith("/painel");
   const glass = skin === "vidro";
   const list = glass ? TABS : ITEMS;
-  const at = list.findIndex(active);
+  const [heading, head] = useOptimistic<string | null, string>(null, (_, to) => to);
+  // Apertar várias vezes seguidas conta da última aba pedida, e não da que ainda está na tela.
+  const asked = useRef<string | null>(null);
+  useEffect(() => {
+    asked.current = null;
+  }, [path]);
+  const open = (href: string) => {
+    asked.current = href;
+    startTransition(() => {
+      head(href);
+      router.push(href);
+    });
+  };
   const [, run] = useAction();
   const found = useControls({
     back,
-    home: () => router.push("/painel"),
-    library: () => router.push("/biblioteca"),
+    path,
+    home: () => !home && open("/painel"),
+    settings: () => (path.startsWith("/configuracoes") ? back() : open("/configuracoes")),
+    library: () => open("/biblioteca"),
     list: (appId) => run(() => addToJourney(appId), "Na sua lista."),
-    section: (step) => router.push(list[(Math.max(0, at) + step + list.length) % list.length].href),
+    section: (step) => {
+      const from = asked.current ?? path;
+      const at = list.findIndex((item) => from.startsWith(item.href) || Boolean(item.also && from.startsWith(item.also)));
+      // Fora das abas, como em Ajustes: para a direita começa na primeira, para a esquerda na última.
+      open(list[at < 0 ? (step > 0 ? 0 : list.length - 1) : (at + step + list.length) % list.length].href);
+    },
     // No tema principal, fora do Início, as setas continuam rolando a página.
     arrows: !glass || home,
   });
   const pad = found && (chosen ?? found);
   return (
-    <div className="console">
-      <TopBar me={me} className={glass ? undefined : "lg:hidden"} />
-      {skin === "locadora" && <Signs me={me} />}
-      {skin === "fliperama" && <Marquee me={me} />}
-      {skin === "esmeralda" && <Icons me={me} />}
-      <main
-        id="conteudo"
-        className={cn(
-          "mx-auto w-full px-4 pb-32 pt-[calc(6rem+var(--top))] sm:px-8",
-          home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-(--pad)",
-          // As placas penduradas descem mais que as outras barras.
-          !home && skin === "locadora" && "lg:[--pad:calc(7rem+var(--head)+var(--top))]",
-        )}
-      >
-        {!home && <BackRow />}
-        {children}
-      </main>
-      <Dock className={glass ? undefined : "lg:hidden"} hint={glass && pad && <Hints pad={pad} className="rounded-full bg-bg/90 px-5 py-1.5" />} />
-      {!glass && pad && (
-        <footer data-fixed className="fixed inset-x-0 bottom-0 z-30 hidden h-12 items-center border-t border-line bar px-8 lg:flex">
-          <Hints pad={pad} />
-        </footer>
-      )}
-      <PadKeyboard pad={pad ?? "xboxone"} />
-    </div>
+    <Heading value={heading}>
+      <CurrentPad value={pad}>
+        <div className="console">
+          <TopBar me={me} className={glass ? undefined : "lg:hidden"} />
+          {skin === "locadora" && <Signs me={me} />}
+          {skin === "fliperama" && <Marquee me={me} />}
+          {skin === "esmeralda" && <Icons me={me} />}
+          <main
+            id="conteudo"
+            className={cn(
+              "mx-auto w-full px-4 pb-32 pt-[calc(6rem+var(--top))] sm:px-8",
+              home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-(--pad)",
+              // As placas penduradas descem mais que as outras barras.
+              !home && skin === "locadora" && "lg:[--pad:calc(7rem+var(--head)+var(--top))]",
+            )}
+          >
+            {!home && <BackRow />}
+            {children}
+          </main>
+          <Dock className={glass ? undefined : "lg:hidden"} hint={glass && pad && <Hints pad={pad} className="rounded-full bg-bg/90 px-5 py-1.5" />} />
+          {!glass && pad && (
+            <footer data-fixed className="fixed inset-x-0 bottom-0 z-30 hidden h-12 items-center border-t border-line bar px-8 lg:flex">
+              <Hints pad={pad} />
+            </footer>
+          )}
+          <PadKeyboard pad={pad ?? "xboxone"} />
+        </div>
+      </CurrentPad>
+    </Heading>
   );
 }
 

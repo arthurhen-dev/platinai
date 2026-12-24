@@ -15,8 +15,9 @@ const USES = [
   [["list"], "Quero platinar"],
   [["search"], "Buscar um jogo"],
   [["previous", "next"], "Trocar de aba"],
-  [["pageUp", "pageDown"], "Subir e descer a página"],
+  [["pageUp", "pageDown"], "Roteiro e Conquistas. Nas outras telas, sobe e desce a página"],
   [["home"], "Ir para o Início"],
+  [["settings"], "Abrir os Ajustes"],
   [["menu"], "Abrir o menu do perfil"],
 ] as const;
 
@@ -64,7 +65,7 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
       </p>
       <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
         {USES.map(([buttons, label]) => (
-          <li key={label} className="flex items-center gap-3 text-sm">
+          <li key={label} className="flex items-start gap-3 text-sm leading-[1.375rem]">
             <span className="flex w-[4.5rem] shrink-0 justify-end gap-1">
               {buttons.map((b) => (
                 <PadButton key={b} pad={pad} button={b} />

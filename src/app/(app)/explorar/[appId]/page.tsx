@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { ShoppingCart } from "lucide-react";
-import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
 import { AchievementList } from "@/components/achievement-list";
 import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
 import { GameRoteiro } from "@/components/game-roteiro";
+import { GameTabs } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
 import { Empty } from "@/components/page";
 import { TranslateNow } from "@/components/translate-now";
@@ -98,21 +98,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
       ) : (
         <>
           {achievements.some((a) => a.untranslated) && <TranslateNow appId={appId} />}
-          <nav className="segmented mb-7" aria-label="Seções do jogo">
-            {[
-              { id: "roteiro", label: "Roteiro", on: guide },
-              { id: "conquistas", label: "Conquistas", on: !guide },
-            ].map((t) => (
-              <Link
-                key={t.id}
-                href={`/explorar/${appId}?aba=${t.id}`}
-                scroll={false}
-                aria-current={t.on ? "page" : undefined}
-              >
-                {t.label}
-              </Link>
-            ))}
-          </nav>
+          <GameTabs base={`/explorar/${appId}`} tab={guide ? "roteiro" : "conquistas"} />
           {guide ? (
             <GameRoteiro repo={repo} game={game} achievements={achievements} base={null} />
           ) : (

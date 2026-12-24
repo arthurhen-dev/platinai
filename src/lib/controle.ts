@@ -49,7 +49,7 @@ export function padOf(id: string): Pad {
 }
 
 export type Direction = "up" | "down" | "left" | "right";
-export type PadAction = "confirm" | "back" | "list" | "search" | "previous" | "next" | "pageUp" | "pageDown" | "home" | "menu" | Direction;
+export type PadAction = "confirm" | "back" | "list" | "search" | "previous" | "next" | "pageUp" | "pageDown" | "home" | "settings" | "menu" | Direction;
 
 /** Posições do padrão da web: 0 é sempre o botão de baixo, 3 o de cima, em qualquer marca. */
 const BUTTONS: Record<number, PadAction> = {
@@ -61,15 +61,18 @@ const BUTTONS: Record<number, PadAction> = {
   5: "next",
   6: "pageUp",
   7: "pageDown",
-  8: "home",
+  8: "settings",
   9: "menu",
   12: "up",
   13: "down",
   14: "left",
   15: "right",
+  // O botão do meio, com a marca, e o de tocar dos controles de PlayStation.
+  16: "home",
+  17: "home",
 };
 /** Controle da Sony que o PC não converteu: quadrado, xis, bola e triângulo vêm nesta ordem. */
-const SONY_RAW: Record<number, number> = { 0: 2, 1: 0, 2: 1, 3: 3 };
+const SONY_RAW: Record<number, number> = { 0: 2, 1: 0, 2: 1, 3: 3, 12: 16, 13: 17 };
 const HAT: Direction[][] = [["up"], ["up", "right"], ["right"], ["right", "down"], ["down"], ["down", "left"], ["left"], ["left", "up"]];
 
 type Raw = Pick<Gamepad, "id" | "mapping"> & { buttons: readonly { pressed: boolean; value?: number }[]; axes: readonly number[] };
@@ -82,7 +85,7 @@ export function readPad(pad: Raw): { down: Set<PadAction>; scroll: number } {
   pad.buttons.forEach((b, i) => {
     const at = sony ? (SONY_RAW[i] ?? i) : i;
     // Sem conversão, só os doze primeiros têm posição conhecida: as setas vêm em um eixo à parte.
-    const action = raw && at > 11 ? undefined : BUTTONS[at];
+    const action = raw && at > 11 && !(sony && at > 15) ? undefined : BUTTONS[at];
     // Os gatilhos são analógicos: um toque leve de quem só apoia o dedo não conta.
     if (action && (at === 6 || at === 7 ? b.pressed && (b.value ?? 1) > 0.4 : b.pressed)) down.add(action);
   });

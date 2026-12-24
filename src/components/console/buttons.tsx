@@ -62,17 +62,18 @@ function Shoulder({ pad, button }: { pad: Pad; button: keyof typeof LABELS }) {
 const line = { fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
 const BARS = <path d="M4 5h8M4 8h8M4 11h8" />;
 /** Os dois botões do meio mudaram de nome e de desenho a cada geração. */
-const MIDDLE: Record<Pad, Record<"home" | "menu", React.ReactNode>> = {
-  xbox360: { home: "Back", menu: "Start" },
-  xboxone: { home: <path d="M3.5 3.5h6v5h-6zM6.5 11v1.5h6v-5H11" />, menu: BARS },
-  xboxseries: { home: <path d="M3.5 3.5h6v5h-6zM6.5 11v1.5h6v-5H11" />, menu: BARS },
-  ps3: { home: "Select", menu: "Start" },
-  ps4: { home: "Share", menu: "Options" },
-  ps5: { home: <path d="M8 6.4V3M5.2 7.4 3 4.9M10.8 7.4 13 4.9M6 11.5h4" />, menu: BARS },
+const MIDDLE: Record<Pad, Record<"settings" | "menu", React.ReactNode>> = {
+  xbox360: { settings: "Back", menu: "Start" },
+  xboxone: { settings: <path d="M3.5 3.5h6v5h-6zM6.5 11v1.5h6v-5H11" />, menu: BARS },
+  xboxseries: { settings: <path d="M3.5 3.5h6v5h-6zM6.5 11v1.5h6v-5H11" />, menu: BARS },
+  ps3: { settings: "Select", menu: "Start" },
+  ps4: { settings: "Share", menu: "Options" },
+  ps5: { settings: <path d="M8 6.4V3M5.2 7.4 3 4.9M10.8 7.4 13 4.9M6 11.5h4" />, menu: BARS },
 };
 
-function Middle({ pad, button }: { pad: Pad; button: "home" | "menu" }) {
-  const mark = MIDDLE[pad][button];
+function Middle({ pad, button }: { pad: Pad; button: "home" | "settings" | "menu" }) {
+  // O do meio leva a marca do controle: aqui, só o nome dela.
+  const mark = button === "home" ? (isXbox(pad) ? "Xbox" : "PS") : MIDDLE[pad][button];
   return (
     <span aria-hidden="true" className={cn("inline-grid h-[1.375rem] shrink-0 place-items-center rounded-full border border-edge bg-raise text-ink", typeof mark === "string" ? "px-2 text-[0.6875rem] font-semibold leading-none" : pad === "ps5" ? "w-7" : "w-[1.375rem]")}>
       {typeof mark === "string" ? (
@@ -88,7 +89,7 @@ function Middle({ pad, button }: { pad: Pad; button: "home" | "menu" }) {
 
 /** O desenho de um botão no controle escolhido. O nome da ação vem sempre escrito ao lado. */
 export function PadButton({ pad, button }: { pad: Pad; button: Exclude<PadAction, "up" | "down" | "left" | "right"> }) {
-  if (button === "home" || button === "menu") return <Middle pad={pad} button={button} />;
+  if (button === "home" || button === "settings" || button === "menu") return <Middle pad={pad} button={button} />;
   if (button in LABELS) return <Shoulder pad={pad} button={button as keyof typeof LABELS} />;
   return <FaceButton pad={pad} button={button as Face} />;
 }

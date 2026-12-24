@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useSyncExternalStore } from "react";
-import { type Direction, type PadAction, padOf, readPad } from "@/lib/controle";
+import { type PadAction, padOf, readPad } from "@/lib/controle";
+import { focused, land, move, roll, shown, start } from "./focus";
 
 /** Pede o teclado na tela para o campo em `detail`. */
 export const TYPE_EVENT = "platin:teclado";
@@ -14,62 +15,12 @@ export function onTyping(handler: (action: PadAction) => boolean) {
   };
 }
 
-const TARGETS = 'a[href], button:not([disabled]), select:not([disabled]), input:not([disabled]):not([type="hidden"]), textarea, summary, [tabindex="0"]';
-
-const visible = (el: HTMLElement) => {
-  if (el.tabIndex < 0 || el.closest("[inert], [aria-hidden='true']")) return false;
-  const r = el.getBoundingClientRect();
-  return r.width > 1 && r.height > 1 && getComputedStyle(el).visibility !== "hidden";
-};
-
-/** Leva o foco ao elemento mais próximo naquela direção, como em um console. */
-export function move(direction: Direction): boolean {
-  document.documentElement.dataset.pad = "on";
-  const menu = document.activeElement?.closest('[role="menu"]');
-  if (menu) {
-    // O menu já sabe andar com as setas: só repassa a direção.
-    const key = { up: "ArrowUp", down: "ArrowDown", left: "ArrowLeft", right: "ArrowRight" }[direction];
-    document.activeElement!.dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true, cancelable: true }));
-    return true;
-  }
-  const root: ParentNode = document.querySelector('[role="dialog"][data-state="open"]') ?? document;
-  const list = [...root.querySelectorAll<HTMLElement>(TARGETS)].filter(visible);
-  const from = document.activeElement as HTMLElement | null;
-  if (!from || from === document.body || !list.includes(from)) {
-    const first = list.find((el) => el.closest("[data-first]")) ?? list.find((el) => el.closest("main") && !el.closest("[data-volta]")) ?? list[0];
-    first?.focus({ preventScroll: true });
-    return Boolean(first);
-  }
-  const a = from.getBoundingClientRect();
-  const horizontal = direction === "left" || direction === "right";
-  const sign = direction === "right" || direction === "down" ? 1 : -1;
-  let best: { el: HTMLElement; score: number } | null = null;
-  for (const el of list) {
-    if (el === from) continue;
-    const b = el.getBoundingClientRect();
-    // Distância entre as bordas na direção pedida e desvio para os lados.
-    const ahead = horizontal ? (sign > 0 ? b.left - a.right : a.left - b.right) : sign > 0 ? b.top - a.bottom : a.top - b.bottom;
-    const middle = horizontal ? (b.left + b.right - a.left - a.right) / 2 : (b.top + b.bottom - a.top - a.bottom) / 2;
-    if (middle * sign <= 2 || ahead < -Math.min(horizontal ? a.width : a.height, horizontal ? b.width : b.height) * 0.6) continue;
-    const overlap = horizontal ? Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) : Math.min(a.right, b.right) - Math.max(a.left, b.left);
-    const score = Math.max(0, ahead) + (overlap > 0 ? 0 : -overlap * 2.5 + 40);
-    if (!best || score < best.score) best = { el, score };
-  }
-  if (!best) return false;
-  best.el.focus({ preventScroll: true });
-  if (!best.el.closest("[data-fixed]")) {
-    const { motion } = document.documentElement.dataset;
-    const still = motion === "off" || (motion !== "on" && matchMedia("(prefers-reduced-motion: reduce)").matches);
-    best.el.scrollIntoView({ block: "center", inline: "nearest", behavior: still ? "auto" : "smooth" });
-  }
-  return true;
-}
-
 const TEXT = /^(text|search|email|url|tel|password|number)$/;
 
 function confirm() {
-  const el = document.activeElement as HTMLElement | null;
-  if (!el || el === document.body) return void move("down");
+  const el = document.activeElement?.closest('[role="menu"]') ? (document.activeElement as HTMLElement) : focused();
+  // Nada escolhido, ou a escolha ficou fora da tela: primeiro mostra onde a pessoa está.
+  if (!el) return void start();
   if (el instanceof HTMLSelectElement) {
     // Lista nativa não abre pelo controle: cada toque passa para a próxima opção.
     el.selectedIndex = (el.selectedIndex + 1) % el.options.length;
@@ -85,7 +36,6 @@ function press(el: HTMLElement) {
 
 const OPEN = '[role="dialog"][data-state="open"], [role="menu"][data-state="open"]';
 const escape = () => (document.activeElement ?? document).dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
-const shown = (selector: string) => [...document.querySelectorAll<HTMLElement>(selector)].find(visible);
 
 /** Vai para a busca desta tela. Onde não há busca, `elsewhere` leva à Biblioteca e o campo abre assim que aparecer. */
 function search(elsewhere: () => void) {
@@ -127,44 +77,119 @@ interface Actions {
   back: () => void;
   section: (step: 1 | -1) => void;
   home: () => void;
+  settings: () => void;
   library: () => void;
   /** Coloca na lista o jogo em foco */
   list: (appId: number) => void;
 }
 
+/** O controle está em uso, e não só ligado: some o que é do mouse (globals.css). */
+const using = () => document.documentElement.dataset.controle !== undefined;
+
+/** Troca entre as abas de dentro da página, como Roteiro e Conquistas. */
+function innerTab(step: 1 | -1): boolean {
+  const tabs = [...document.querySelectorAll<HTMLElement>("main [data-abas] a")];
+  if (!tabs.length) return false;
+  const next = tabs[tabs.findIndex((t) => t.ariaCurrent === "page") + step];
+  if (next) {
+    document.documentElement.dataset.pad = "on";
+    next.click();
+    land(next);
+  }
+  return true;
+}
+
+/**
+ * A Steam aberta costuma transformar o controle em teclado e mouse na área de trabalho. O mesmo toque chega
+ * duas vezes: pelo controle e como tecla ou clique. Vale só o do controle.
+ */
+const ECHO = 150;
+/** Alavanca gasta fica um pouco torta parada. Só conta como uso quando passa daqui. */
+const LEANING = 0.5;
+const KEYS: Record<string, PadAction> = { ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right", Enter: "confirm", " ": "confirm", Escape: "back" };
+const WAYS = new Set<PadAction>(["up", "down", "left", "right"]);
+const pressed = new Map<PadAction, number>();
+/** O eco às vezes chega antes do próprio controle: aí quem fica de fora é o controle. */
+const keyed = new Map<PadAction, number>();
+const EARLY = 60;
+let leaning = -Infinity;
+function echo(e: Event) {
+  if (!e.isTrusted || last === null) return false;
+  const now = performance.now();
+  const down = new Set(navigator.getGamepads().flatMap((p) => (p ? [...readPad(p).down] : [])));
+  for (const [action, at] of pressed) if (now - at < ECHO) down.add(action);
+  // Setas: só a mesma direção. O resto: qualquer botão apertado agora, porque a Steam pode mandar qualquer tecla por ele.
+  const action = e instanceof KeyboardEvent ? KEYS[e.key] : undefined;
+  return action && WAYS.has(action) ? down.has(action) : [...down].some((a) => !WAYS.has(a));
+}
+
 /** Setas do teclado e controle (qualquer um que o Windows reconheça). Só age com a janela em foco, nunca durante o jogo. */
-export function useControls({ arrows, ...now }: Actions & { /** Setas do teclado também movem o foco */ arrows: boolean }) {
+export function useControls({ arrows, path, ...now }: Actions & { /** Setas do teclado também movem o foco */ arrows: boolean; path: string }) {
   const actions = useRef<Actions>(now);
+  const walk = useRef(arrows);
   useEffect(() => {
     actions.current = now;
+    walk.current = arrows;
   });
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!arrows && !document.documentElement.dataset.pad) return;
+      if (!walk.current && !document.documentElement.dataset.pad) return;
       const el = e.target as HTMLElement;
       if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || el.matches("input, textarea, select")) return;
       const direction = ({ ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right" } as const)[e.key];
       if (direction && move(direction)) e.preventDefault();
     };
-    const onMouse = () => delete document.documentElement.dataset.pad;
+    const onMouse = () => {
+      delete document.documentElement.dataset.pad;
+      delete document.documentElement.dataset.controle;
+    };
     // Quando a página rola por baixo do cursor parado, o navegador também avisa movimento, só que de zero.
-    const onMove = (e: MouseEvent) => (Math.abs(e.movementX) + Math.abs(e.movementY) > 2 ? onMouse() : undefined);
+    const onMove = (e: MouseEvent) => (Math.abs(e.movementX) + Math.abs(e.movementY) > 2 && performance.now() - leaning > ECHO ? onMouse() : undefined);
+    const mute = (e: Event) => {
+      if (!echo(e)) {
+        const action = e.isTrusted && e.type === "keydown" && KEYS[(e as KeyboardEvent).key];
+        // Só conta a tecla que já fez a mesma coisa que o botão faria.
+        if (action && (action === "confirm" || (WAYS.has(action) && (walk.current || document.documentElement.dataset.pad)))) keyed.set(action, performance.now());
+        return;
+      }
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    };
+    const doubled = ["keydown", "keyup", "pointerdown", "mousedown", "pointerup", "mouseup", "click"];
+    // Antes de todo mundo: o eco não pode chegar nem aos botões nem às janelas abertas.
+    for (const type of doubled) addEventListener(type, mute, { capture: true });
     addEventListener("keydown", onKey);
     addEventListener("mousedown", onMouse);
     addEventListener("mousemove", onMove);
     return () => {
+      for (const type of doubled) removeEventListener(type, mute, { capture: true });
       removeEventListener("keydown", onKey);
       removeEventListener("mousedown", onMouse);
       removeEventListener("mousemove", onMove);
       onMouse();
     };
-  }, [arrows]);
+  }, []);
+
+  // Tela nova aberta pelo controle: o foco já começa nela, assim que o conteúdo chega.
+  useEffect(() => {
+    if (!using()) return;
+    const until = Date.now() + 4000;
+    const timer = setInterval(() => {
+      const free = !document.activeElement || document.activeElement === document.body;
+      if (free && using() && document.querySelector("main a[href], main button:not([data-volta] *)")) start();
+      if (!free || !using() || Date.now() > until) clearInterval(timer);
+    }, 80);
+    return () => clearInterval(timer);
+  }, [path]);
 
   useEffect(() => {
     let timer = 0;
     const held = new Map<PadAction, number>();
     const run = (action: PadAction) => {
+      pressed.set(action, performance.now());
+      document.documentElement.dataset.controle = "";
+      if (performance.now() - (keyed.get(action) ?? -Infinity) < EARLY) return void keyed.delete(action);
       if (typing?.(action)) return;
       const open = document.querySelector(OPEN);
       if (action === "confirm") return confirm();
@@ -179,10 +204,14 @@ export function useControls({ arrows, ...now }: Actions & { /** Setas do teclado
       }
       // Com uma janela aberta, só vale andar, confirmar e voltar.
       if (open) return;
-      if (action === "pageUp" || action === "pageDown") return scrollBy({ top: innerHeight * (action === "pageUp" ? -0.8 : 0.8), behavior: "smooth" });
+      if (action === "pageUp" || action === "pageDown") {
+        const step = action === "pageUp" ? -1 : 1;
+        return void (innerTab(step) || roll(step, 0.8));
+      }
       if (action === "previous") actions.current.section(-1);
       else if (action === "next") actions.current.section(1);
       else if (action === "home") actions.current.home();
+      else if (action === "settings") actions.current.settings();
       else if (action === "search") search(actions.current.library);
       else if (action === "list") {
         const button = shown("main [data-lista]");
@@ -201,6 +230,7 @@ export function useControls({ arrows, ...now }: Actions & { /** Setas do teclado
         const read = readPad(pad);
         for (const action of read.down) down.add(action);
         if (read.scroll) scroll = read.scroll;
+        if (Math.abs(read.scroll) > LEANING) leaning = now;
         if (read.down.size || read.scroll) hold(pad.id);
       }
       if (!document.hasFocus()) {
@@ -208,7 +238,10 @@ export function useControls({ arrows, ...now }: Actions & { /** Setas do teclado
         for (const action of down) held.set(action, Infinity);
         return;
       }
-      if (scroll) scrollBy({ top: scroll * 18, behavior: "instant" });
+      if (scroll) {
+        if (leaning === now) document.documentElement.dataset.controle = "";
+        scrollBy({ top: scroll * 18, behavior: "instant" });
+      }
       for (const action of down) {
         const next = held.get(action);
         if (next === undefined) {

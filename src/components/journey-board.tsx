@@ -91,7 +91,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           );
           if (entry.compact) {
             return (
-              <li key={game.appId} className="relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2.5 pr-2 transition-colors hover:border-edge">
+              <li data-linha key={game.appId} className="relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2.5 pr-2 transition-colors hover:border-edge">
                 <Link href={gameHref(game.appId)} className={cn("w-9 shrink-0 rounded-md p-0.5", done && "metal")} tabIndex={-1} aria-hidden="true">
                   <GameCover game={game} small />
                 </Link>
@@ -99,7 +99,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                   <div className="flex items-baseline justify-between gap-3">
                     <h2 className="display min-w-0 truncate text-base">
                       {/* A linha inteira abre o jogo; os botões ficam por cima. */}
-                      <Link href={gameHref(game.appId)} className="after:absolute after:inset-0 after:rounded-lg">
+                      <Link data-estica href={gameHref(game.appId)} className="after:absolute after:inset-0 after:rounded-lg">
                         {game.name}
                       </Link>
                     </h2>

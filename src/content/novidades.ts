@@ -18,11 +18,22 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
-  "1.3.3": {
+  "1.4.0": {
     changes: [
-      { title: "Passe os jogos sem travar", text: "As capas giram lisas, por mais rápido que você clique. Os botões nas pontas da tela levam ao jogo anterior e ao próximo.", image: "inicio.webp" },
+      { title: "Botão Jogar", text: "Na página do jogo, abre o jogo pela Steam.", image: "jogar.webp" },
+      { title: "Controle em todas as telas", text: "O foco desce a página inteira, sem travar. LB e RB trocam as abas do app, LT e RT trocam Roteiro e Conquistas.", image: "controle.webp" },
+      { title: "Setas mais limpas", text: "No Início, só a seta, sem fundo. Com o controle em uso, elas somem.", image: "setas.webp" },
     ],
-    more: [],
+    more: [
+      "F11 põe o app em tela cheia",
+      "No controle, o botão do meio volta ao Início, e o Back abre os Ajustes",
+      "Com o controle, dá para trocar o tema e o desenho dos botões em Ajustes",
+      "No roteiro, dá para passar pelas etapas sem abrir cada uma",
+    ],
+  },
+  "1.3.3": {
+    changes: [],
+    more: ["No Início, as capas giram lisas, por mais rápido que você clique"],
   },
   "1.3.2": {
     changes: [

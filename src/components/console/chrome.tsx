@@ -10,6 +10,7 @@ import { Avatar } from "../avatar";
 import { BackButton } from "../back-button";
 import { Mark } from "../logo";
 import { leave, type Me, TABS, useActive } from "../nav";
+import type { WindowState } from "../desktop-app";
 import { useSync } from "../sync";
 import { Glass } from "./glass";
 
@@ -24,16 +25,29 @@ export function Clock({ className }: { className?: string }) {
   return <time className={cn("nums min-w-14 text-right text-lg font-semibold", className)}>{now}</time>;
 }
 
+/** No programa quem fica em tela cheia é a janela, e só ele sabe disso. No navegador, é a página. */
+let windowFull = false;
 const onFull = (notify: () => void) => {
+  const app = window.platifyApp;
+  const keep = (state: WindowState | null) => {
+    if (state) windowFull = state.fullscreen;
+    notify();
+  };
   document.addEventListener("fullscreenchange", notify);
-  return () => document.removeEventListener("fullscreenchange", notify);
+  void app?.windowState().then(keep);
+  const stop = app?.onWindow(keep);
+  return () => {
+    document.removeEventListener("fullscreenchange", notify);
+    stop?.();
+  };
 };
+const isFull = () => windowFull || Boolean(document.fullscreenElement);
 
 /** A foto abre o resto do app: o que não é do dia a dia não ocupa a barra. */
 export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
   const router = useRouter();
   const { running, start } = useSync();
-  const full = useSyncExternalStore(onFull, () => Boolean(document.fullscreenElement), () => false);
+  const full = useSyncExternalStore(onFull, isFull, () => false);
   const item = "flex h-11 cursor-pointer items-center gap-3 rounded-md px-3 outline-none data-highlighted:bg-raise";
   return (
     <M.Root modal={false}>
@@ -58,9 +72,10 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
           </M.Item>
           <M.Item
             className={cn(item, "max-lg:hidden")}
-            onSelect={() => void (full ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {})}
+            onSelect={() => (window.platifyApp ? window.platifyApp.fullscreen() : void (full ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}))}
           >
             {full ? <Minimize className="size-5 text-ink-2" /> : <Maximize className="size-5 text-ink-2" />} {full ? "Sair da tela cheia" : "Tela cheia"}
+            <kbd className="ml-auto font-sans text-xs text-ink-3">F11</kbd>
           </M.Item>
           {!me.local && (
             <>
