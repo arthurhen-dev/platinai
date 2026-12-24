@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    id: "/painel",
-    name: "Platin.aí",
-    short_name: "Platin.aí",
+    id: "/painel", // o programa de PC reconhece o servidor por este id (desktop/src/server.cjs)
+    name: "Platin.ai",
+    short_name: "Platin.ai",
     description: "Guias e progresso das suas conquistas da Steam.",
     lang: "pt-BR",
     start_url: "/painel",

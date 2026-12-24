@@ -17,7 +17,7 @@ export function PhoneLink() {
   }, [inside]);
 
   if (inside === null) return null;
-  if (!inside) return <p className="text-ink-2">Este celular está ligado ao seu PC. Ele funciona no mesmo Wi-Fi, com o Platin.aí aberto no computador.</p>;
+  if (!inside) return <p className="text-ink-2">Este celular está ligado ao seu PC. Ele funciona no mesmo Wi-Fi, com o Platin.ai aberto no computador.</p>;
   const change = async (action: "on" | "off" | "renew") => {
     setBusy(true);
     setPhone(await window.platifyApp!.setPhone(action));

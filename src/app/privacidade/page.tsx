@@ -74,14 +74,14 @@ export default function PrivacyPage() {
   const { contactEmail, local } = env();
   return (
     <main className="mx-auto max-w-[44rem] px-5 pb-20 pt-6 sm:px-8">
-      <Link href="/" aria-label="Platin.aí, início">
+      <Link href="/" aria-label="Platin.ai, início">
         <Logo />
       </Link>
       <div className="mt-8">
         <BackButton />
       </div>
       <h1 className="display mt-4 text-3xl sm:text-4xl">Política de privacidade</h1>
-      <p className="mt-3 text-ink-2">Atualizada em 23 de dezembro de 2026. O Platin.aí é um projeto independente, sem vínculo com a Valve.</p>
+      <p className="mt-3 text-ink-2">Atualizada em 23 de dezembro de 2026. O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>
       {(local ? LOCAL : PARTS).map((p) => (
         <section key={p.title} className="mt-10">
           <h2 className="display mb-3 text-lg">{p.title}</h2>

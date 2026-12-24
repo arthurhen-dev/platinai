@@ -74,7 +74,7 @@ export function PushToggle({ publicKey }: { publicKey: string | null }) {
   if (state === "install") {
     return (
       <p className="text-ink-2">
-        No iPhone, as notificações só funcionam com o Platin.aí na Tela de Início. Toque em Compartilhar, depois em “Adicionar à Tela de Início”, abra o app por lá e
+        No iPhone, as notificações só funcionam com o Platin.ai na Tela de Início. Toque em Compartilhar, depois em “Adicionar à Tela de Início”, abra o app por lá e
         volte aqui.
       </p>
     );
@@ -89,7 +89,7 @@ export function PushToggle({ publicKey }: { publicKey: string | null }) {
         </label>
         <Switch id="avisos" checked={state === "on"} disabled={busy || state === "loading" || state === "denied"} onCheckedChange={change} />
       </div>
-      {state === "denied" && <p className="mt-3 text-sm text-ink-2">Você bloqueou as notificações do Platin.aí. Libere nas configurações do navegador ou do celular e recarregue esta página.</p>}
+      {state === "denied" && <p className="mt-3 text-sm text-ink-2">Você bloqueou as notificações do Platin.ai. Libere nas configurações do navegador ou do celular e recarregue esta página.</p>}
     </div>
   );
 }

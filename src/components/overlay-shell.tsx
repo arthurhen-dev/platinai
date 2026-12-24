@@ -93,9 +93,9 @@ function Shell({ demo, running, children }: { demo: boolean; running: number | n
   return (
     <OverlayFrame key={mode}>
       <header className="flex h-14 shrink-0 items-center gap-1 border-b border-line pl-4 pr-2">
-        <Link href={running ? `/overlay/${running}` : "/overlay"} className="mr-4 flex h-full shrink-0 items-center gap-2" aria-label="Platin.aí, jogo aberto">
+        <Link href={running ? `/overlay/${running}` : "/overlay"} className="mr-4 flex h-full shrink-0 items-center gap-2" aria-label="Platin.ai, jogo aberto">
           <Mark className="size-6" />
-          <span className="display hidden sm:inline">Platin.aí</span>
+          <span className="display hidden sm:inline">Platin.ai</span>
         </Link>
         <nav className="flex h-full min-w-0 flex-1 gap-1" aria-label="Overlay">
           {running && <TopTab href={`/overlay/${running}`} on={path.startsWith(`/overlay/${running}`)} label="Jogando agora" />}

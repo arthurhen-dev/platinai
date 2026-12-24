@@ -1,31 +1,34 @@
-; Instalador do Platin.aí para Windows. O app já se chamou Platify: a pasta e o nome interno do programa continuam os mesmos,
+; Instalador do Platin.ai para Windows. O app já se chamou Platify: a pasta e o nome interno do programa continuam os mesmos,
 ; para as versões antigas conseguirem se atualizar. Não pede administrador: instala só para o usuário atual.
 ; Gerado por: npm run instalador
 Unicode true
 Target amd64-unicode
 !include "LogicLib.nsh"
 !include "MUI2.nsh"
+; Nomes que o atalho já teve, para a atualização trocar o antigo pelo novo
+!define OLD1 "Platify.lnk"
+!define OLD2 "Platin.a${U+00ED}.lnk"
 !define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Platify"
 
-Name "Platin.aí"
+Name "Platin.ai"
 OutFile "${OUT}"
 RequestExecutionLevel user
 InstallDir "$LOCALAPPDATA\Programs\Platify"
 SetCompressor /SOLID zlib
-BrandingText "Platin.aí ${VERSION}"
+BrandingText "Platin.ai ${VERSION}"
 
 VIProductVersion "${VERSION}.0"
-VIAddVersionKey "ProductName" "Platin.aí"
-VIAddVersionKey "FileDescription" "Instalador do Platin.aí"
+VIAddVersionKey "ProductName" "Platin.ai"
+VIAddVersionKey "FileDescription" "Instalador do Platin.ai"
 VIAddVersionKey "FileVersion" "${VERSION}"
-VIAddVersionKey "LegalCopyright" "Platin.aí"
+VIAddVersionKey "LegalCopyright" "Platin.ai"
 
 !define MUI_ICON "icon.ico"
 !define MUI_UNICON "icon.ico"
 !define MUI_FINISHPAGE_TITLE "Pronto"
-!define MUI_FINISHPAGE_TEXT "O Platin.aí foi instalado. Crie sua conta e conecte sua Steam."
+!define MUI_FINISHPAGE_TEXT "O Platin.ai foi instalado. Abra e conecte sua Steam."
 !define MUI_FINISHPAGE_RUN "$INSTDIR\Platify.exe"
-!define MUI_FINISHPAGE_RUN_TEXT "Abrir o Platin.aí"
+!define MUI_FINISHPAGE_RUN_TEXT "Abrir o Platin.ai"
 !insertmacro MUI_PAGE_INSTFILES
 !insertmacro MUI_PAGE_FINISH
 !insertmacro MUI_UNPAGE_CONFIRM
@@ -50,7 +53,7 @@ VIAddVersionKey "LegalCopyright" "Platin.aí"
     IntOp $1 $1 + 1
     ${If} $1 > 40
       ; Nada foi trocado ainda: a versão atual continua inteira.
-      MessageBox MB_OK|MB_ICONEXCLAMATION "O Platin.aí ainda está aberto. Feche o programa e tente de novo." /SD IDOK
+      MessageBox MB_OK|MB_ICONEXCLAMATION "O Platin.ai ainda está aberto. Feche o programa e tente de novo." /SD IDOK
       Abort
     ${EndIf}
     Sleep 500
@@ -64,18 +67,21 @@ Section
   SetOutPath "$INSTDIR"
   File /r "${APP}/*"
   WriteUninstaller "$INSTDIR\Desinstalar.exe"
-  Delete "$SMPROGRAMS\Platify.lnk"
-  CreateShortCut "$SMPROGRAMS\Platin.aí.lnk" "$INSTDIR\Platify.exe"
+  Delete "$SMPROGRAMS\${OLD1}"
+  Delete "$SMPROGRAMS\${OLD2}"
+  CreateShortCut "$SMPROGRAMS\Platin.ai.lnk" "$INSTDIR\Platify.exe"
   ; A atualização troca o atalho antigo, mas não recria um que a pessoa apagou.
-  ${If} ${FileExists} "$DESKTOP\Platify.lnk"
+  ${If} ${FileExists} "$DESKTOP\${OLD1}"
+  ${OrIf} ${FileExists} "$DESKTOP\${OLD2}"
   ${OrIfNot} ${Silent}
-    Delete "$DESKTOP\Platify.lnk"
-    CreateShortCut "$DESKTOP\Platin.aí.lnk" "$INSTDIR\Platify.exe"
+    Delete "$DESKTOP\${OLD1}"
+    Delete "$DESKTOP\${OLD2}"
+    CreateShortCut "$DESKTOP\Platin.ai.lnk" "$INSTDIR\Platify.exe"
   ${EndIf}
-  WriteRegStr HKCU "${KEY}" "DisplayName" "Platin.aí"
+  WriteRegStr HKCU "${KEY}" "DisplayName" "Platin.ai"
   WriteRegStr HKCU "${KEY}" "DisplayVersion" "${VERSION}"
   WriteRegStr HKCU "${KEY}" "DisplayIcon" "$INSTDIR\Platify.exe"
-  WriteRegStr HKCU "${KEY}" "Publisher" "Platin.aí"
+  WriteRegStr HKCU "${KEY}" "Publisher" "Platin.ai"
   WriteRegStr HKCU "${KEY}" "UninstallString" '"$INSTDIR\Desinstalar.exe"'
   WriteRegDWORD HKCU "${KEY}" "NoModify" 1
   WriteRegDWORD HKCU "${KEY}" "NoRepair" 1
@@ -87,8 +93,8 @@ SectionEnd
 
 Section "Uninstall"
   !insertmacro CLOSE
-  Delete "$SMPROGRAMS\Platin.aí.lnk"
-  Delete "$DESKTOP\Platin.aí.lnk"
+  Delete "$SMPROGRAMS\Platin.ai.lnk"
+  Delete "$DESKTOP\Platin.ai.lnk"
   RMDir /r "$INSTDIR"
   DeleteRegKey HKCU "${KEY}"
 SectionEnd

@@ -57,9 +57,9 @@ export function UpdateCard() {
     setError(result?.error ?? "Não foi possível atualizar agora. Tente de novo.");
   };
   return (
-    <section aria-label="Atualização do Platin.aí" className="fixed inset-x-4 bottom-24 z-50 rounded-lg border border-edge bg-pop p-5 sm:left-auto sm:w-[22rem] lg:bottom-6 lg:right-6">
+    <section aria-label="Atualização do Platin.ai" className="fixed inset-x-4 bottom-24 z-50 rounded-lg border border-edge bg-pop p-5 sm:left-auto sm:w-[22rem] lg:bottom-6 lg:right-6">
       <div role="status">
-        <p className="font-semibold">Platin.aí {update.version} está pronto</p>
+        <p className="font-semibold">Platin.ai {update.version} está pronto</p>
         {update.notes.length > 0 && (
           <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-2">
             {update.notes.map((n) => (

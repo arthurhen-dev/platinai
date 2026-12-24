@@ -83,7 +83,7 @@ const pathOf = (url) => {
 
 // ───────────── Janela principal ─────────────
 
-/** O Platin.aí em uma janela comum: jogos, gráficos, guias e conta. */
+/** O Platin.ai em uma janela comum: jogos, gráficos, guias e conta. */
 function showMain(to) {
   if (main) {
     if (to || main.webContents.getURL().startsWith("file:")) loadMain(to);
@@ -99,7 +99,7 @@ function showMain(to) {
     minWidth: 380,
     minHeight: 560,
     show: false,
-    title: "Platin.aí",
+    title: "Platin.ai",
     icon,
     autoHideMenuBar: true,
     backgroundColor: "#150f24",
@@ -141,7 +141,7 @@ function showMain(to) {
     config = { ...config, trayHint: true };
     store.save(app.getPath("userData"), config);
     if (Notification.isSupported()) {
-      new Notification({ title: "O Platin.aí continua ligado", body: `${config.shortcuts.toggle} abre o guia durante o jogo. Para sair, use o ícone perto do relógio.`, icon }).show();
+      new Notification({ title: "O Platin.ai continua ligado", body: `${config.shortcuts.toggle} abre o guia durante o jogo. Para sair, use o ícone perto do relógio.`, icon }).show();
     }
   });
   loadMain(to);
@@ -219,7 +219,7 @@ function createOverlay() {
     maximizable: false,
     fullscreenable: false,
     skipTaskbar: true,
-    title: "Guia do Platin.aí",
+    title: "Guia do Platin.ai",
     icon,
     webPreferences: {
       preload: path.join(__dirname, "preload.cjs"),
@@ -459,7 +459,7 @@ function openSettings() {
     width: 540,
     height: 800,
     icon,
-    title: "Configurações do Platin.aí",
+    title: "Configurações do Platin.ai",
     autoHideMenuBar: true,
     backgroundColor: "#150f24",
     alwaysOnTop: true,
@@ -553,7 +553,7 @@ async function openPhone() {
     return null;
   } catch (error) {
     console.error("Celular", error.message);
-    return "Não consegui abrir a entrada do celular. Reinicie o Platin.aí e tente de novo.";
+    return "Não consegui abrir a entrada do celular. Reinicie o Platin.ai e tente de novo.";
   }
 }
 const remember = (patch) => {
@@ -589,8 +589,8 @@ async function announceUpdate() {
   if (!parent) return;
   const { response } = await dialog.showMessageBox(parent, {
     type: "info",
-    title: "Platin.aí",
-    message: `Platin.aí ${update.version} está pronto`,
+    title: "Platin.ai",
+    message: `Platin.ai ${update.version} está pronto`,
     detail: update.notes.join("\n"),
     buttons: ["Reiniciar para atualizar", "Depois"],
     defaultId: 0,
@@ -599,7 +599,7 @@ async function announceUpdate() {
   });
   if (response !== 0) return;
   const { error } = await install();
-  if (error) dialog.showErrorBox("Platin.aí", error);
+  if (error) dialog.showErrorBox("Platin.ai", error);
 }
 
 async function install() {
@@ -693,15 +693,15 @@ async function watchSteam() {
 
 function updateTray() {
   if (!tray) return;
-  tray.setToolTip(`Platin.aí (${config.shortcuts.toggle})`);
+  tray.setToolTip(`Platin.ai (${config.shortcuts.toggle})`);
   tray.setContextMenu(
     Menu.buildFromTemplate([
-      { label: "Abrir o Platin.aí", click: () => showMain() },
+      { label: "Abrir o Platin.ai", click: () => showMain() },
       { label: `Guia por cima do jogo\t${config.shortcuts.toggle}`, click: () => setMode("panel") },
       { label: "Configurações", click: openSettings },
       ...(updater?.ready ? [{ label: `Atualizar para ${updater.ready.version}`, click: () => void install() }] : []),
       { type: "separator" },
-      { label: "Sair do Platin.aí", click: () => app.quit() },
+      { label: "Sair do Platin.ai", click: () => app.quit() },
     ]),
   );
 }

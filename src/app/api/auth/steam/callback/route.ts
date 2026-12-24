@@ -35,7 +35,7 @@ export async function GET(request: Request) {
       const linkedTo = await linkSteam((await repo.profile()).id, result.steamId);
       if (linkedTo !== "ok") return go(`${back}?erro=${linkedTo === "taken" ? "ocupada" : "outra"}`);
     } else if ((await signInWithSteam(result.steamId)) === "unknown") {
-      // A conta do Platin.aí vem primeiro: é ela que guarda o progresso.
+      // A conta do Platin.ai vem primeiro: é ela que guarda o progresso.
       return go(overlay ? "/overlay/entrar?erro=semconta" : "/criar-conta?aviso=steam");
     }
   } catch (error) {

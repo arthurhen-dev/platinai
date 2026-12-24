@@ -79,7 +79,7 @@ export function TopBar({ me, className }: { me: Me; className?: string }) {
   return (
     <header data-fixed className={cn("pointer-events-none fixed inset-x-0 top-0 z-30 flex items-center justify-between px-5 pb-6 pt-[calc(1rem+env(safe-area-inset-top))] lg:px-10 lg:pt-6", className)}>
       <span className="veil-top absolute inset-0 -z-10" aria-hidden="true" />
-      <Link href="/painel" aria-label="Platin.aí, início" className="pointer-events-auto grid size-10 place-items-center rounded-full">
+      <Link href="/painel" aria-label="Platin.ai, início" className="pointer-events-auto grid size-10 place-items-center rounded-full">
         <Mark className="size-7" />
       </Link>
       <div className="pointer-events-auto flex items-center gap-4">

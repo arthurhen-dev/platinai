@@ -7,10 +7,10 @@ import { MOTION_COOKIE, parseTheme, THEME_BG, THEME_COOKIE } from "@/lib/theme";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "Platin.aí", template: "%s | Platin.aí" },
+  title: { default: "Platin.ai", template: "%s | Platin.ai" },
   description: "Conecte sua Steam, veja o que falta em cada jogo e siga o guia até 100%.",
-  applicationName: "Platin.aí",
-  appleWebApp: { capable: true, title: "Platin.aí", statusBarStyle: "black-translucent" },
+  applicationName: "Platin.ai",
+  appleWebApp: { capable: true, title: "Platin.ai", statusBarStyle: "black-translucent" },
 };
 
 const readTheme = async () => parseTheme((await cookies()).get(THEME_COOKIE)?.value);

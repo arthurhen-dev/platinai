@@ -40,7 +40,7 @@ self.addEventListener("push", (e) => {
   }
   e.waitUntil(
     Promise.all([
-      self.registration.showNotification(data.title || "Platin.aí", {
+      self.registration.showNotification(data.title || "Platin.ai", {
         body: data.body || "Há novidade nas suas conquistas.",
         icon: data.icon || "/icons/192.png",
         badge: "/icons/badge.png",

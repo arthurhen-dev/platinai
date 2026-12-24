@@ -1,7 +1,7 @@
 {
   "name": "platify-overlay",
-  "productName": "Platin.aí",
-  "version": "1.2.1",
+  "productName": "Platin.ai",
+  "version": "1.2.2",
   "description": "Suas conquistas da Steam, com guias em uma janela normal e por cima do jogo.",
   "author": "Platify",
   "private": true,
@@ -17,7 +17,7 @@
   },
   "build": {
     "appId": "app.platify.overlay",
-    "productName": "Platin.aí",
+    "productName": "Platin.ai",
     "files": [
       "src/**/*",
       "assets/**/*"
