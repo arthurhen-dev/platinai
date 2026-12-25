@@ -1,4 +1,9 @@
 {
+  "1.5.2": [
+    "Início: a imagem de fundo muda junto com a capa, sem atraso",
+    "Passando rápido pelos jogos, o fundo acompanha cada um",
+    "Logo da Steam em Ajustes"
+  ],
   "1.5.1": [
     "Versão nova aparece no app em até 30 segundos, em vez de até 30 minutos",
     "O aviso chega na hora, e o download continua por trás. Se a internet cair, segue de onde parou",

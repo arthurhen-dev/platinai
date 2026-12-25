@@ -1,14 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { hours, plural } from "@/lib/format";
 import { gameHref } from "@/lib/links";
 import { gameState, percent } from "@/lib/progress";
 import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { EmptyScene, GameCover, useScene } from "../art";
+import { GameCover } from "../art";
 import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
@@ -21,15 +21,6 @@ export interface ConsoleItem {
   game: Game;
   /** Por que está aqui: "Quase lá", "Da sua lista"… */
   why: string;
-}
-
-function Art({ game, className }: { game: Game; className?: string }) {
-  const { image } = useScene(game);
-  return (
-    <span className={cn("absolute inset-0 block overflow-hidden", className)} aria-hidden="true">
-      {image ? <span className="fade-in block size-full">{image}</span> : <EmptyScene appId={game.appId} name={game.name} />}
-    </span>
-  );
 }
 
 const unread = (g: Game) => g.total === 0;
@@ -52,7 +43,8 @@ export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] 
     turned.current = e.timeStamp;
     go(at + Math.sign(force));
   };
-  const view = { items, at, go, select: (i: number) => setChosen(items[i].game.appId), current: items[at] };
+  const games = useMemo(() => items.map((i) => i.game), [items]);
+  const view = { items, games, at, go, select: (i: number) => setChosen(items[i].game.appId), current: items[at] };
   if (skin === "esmeralda") {
     return (
       <div ref={box} data-first className="hidden lg:block">
@@ -69,6 +61,7 @@ export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] 
 
 interface View {
   items: ConsoleItem[];
+  games: Game[];
   at: number;
   select: (i: number) => void;
   /** Leva o foco a esta posição, dando a volta nas pontas */
@@ -124,7 +117,7 @@ function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
 }
 
 /** Principal: a capa escolhida de frente, as vizinhas viradas para ela, e só o essencial escrito. */
-function Stage({ items, at, select, go, current: { game } }: View) {
+function Stage({ items, games, at, select, go, current: { game } }: View) {
   const p = percent(game.unlocked, game.total);
   const { row, arrived } = useCarousel(items.map((i) => i.game.appId), at);
   const click = (i: number) => (e: React.MouseEvent<HTMLElement>) => {
@@ -145,7 +138,7 @@ function Stage({ items, at, select, go, current: { game } }: View) {
   };
   return (
     <section data-stage className="relative isolate flex h-full flex-col items-center" aria-label="Seus jogos">
-      <FadingArt game={game} near={[1, -1].map((d) => items[(at + d + items.length) % items.length].game)} className="stage-art" />
+      <FadingArt game={game} games={games} className="stage-art" />
       <div className="relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full">
         {/* A sombra é uma só, parada no centro: redesenhar uma por capa a cada quadro pesa. */}
         <span className="absolute left-1/2 top-[6dvh] aspect-2/3 h-[44dvh] -translate-x-1/2 rounded-lg shadow-[0_36px_70px_-24px_#000]" aria-hidden="true" />
@@ -216,12 +209,12 @@ const hue = (appId: number) => (appId * 47) % 360;
  * Locadora: as caixas ficam de lombada na prateleira. A escolhida sai da fila e vira de frente,
  * com a ficha de empréstimo ao lado e a placa do corredor acesa em cima.
  */
-function Rental({ items, at, select, current: { game, why } }: View) {
+function Rental({ items, games, at, select, current: { game, why } }: View) {
   const p = percent(game.unlocked, game.total);
   const done = p === 100;
   return (
     <section className="relative h-full overflow-hidden" aria-label="Seus jogos">
-      <Art key={game.appId} game={game} className="opacity-25 blur-2xl saturate-125 [mask-image:linear-gradient(#000,transparent_72%)]" />
+      <FadingArt game={game} games={games} sharp={false} className="opacity-25 blur-2xl saturate-125 [mask-image:linear-gradient(#000,transparent_72%)]" />
       <p key={why} className="neon brutal absolute left-10 top-[16dvh] text-[clamp(2.5rem,7.5dvh,5rem)]">
         {why}
       </p>
@@ -335,7 +328,7 @@ function Emerald({ items, at, select }: View) {
 const LIGHTS = 24;
 
 /** Fliperama: a lista de jogos fica de um lado, e o escolhido toma o resto da tela em um corte diagonal. */
-function Cabinet({ items, at, select, current: { game, why } }: View) {
+function Cabinet({ items, games, at, select, current: { game, why } }: View) {
   const list = useRef<HTMLUListElement>(null);
   useEffect(() => {
     const row = list.current?.children[at];
@@ -346,7 +339,7 @@ function Cabinet({ items, at, select, current: { game, why } }: View) {
   return (
     <section className="relative grid h-full grid-cols-[minmax(20rem,30rem)_1fr] pt-[calc(4rem+var(--top))]" aria-label="Seus jogos">
       <div className="absolute inset-y-0 right-0 top-[calc(4rem+var(--top))] left-[24rem] [clip-path:polygon(9rem_0,100%_0,100%_100%,0_100%)]">
-        <Art key={game.appId} game={game} />
+        <FadingArt game={game} games={games} />
         <span className="absolute inset-0 bg-linear-to-t from-bg via-bg/55 via-45% to-bg/5" />
       </div>
       <ul ref={list} className="scroll-hide relative overflow-y-auto py-[36dvh] pl-8 [mask-image:linear-gradient(#0000,#000_22%,#000_78%,#0000)]">

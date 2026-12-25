@@ -989,9 +989,6 @@ html:has([data-stage]) .veil-top {
 }
 
 /* ───── Início principal ───── */
-.melt-in {
-  animation: fade-in 550ms cubic-bezier(0.45, 0, 0.3, 1) both;
-}
 /*
  * O fundo do app volta por cima da imagem, no quanto ela deve sumir. É um desenho só, feito uma vez:
  * opacity e mask na própria imagem dariam o mesmo resultado, mas refeito a cada quadro do giro.

@@ -148,26 +148,27 @@ interface SceneGame {
  * Maior que a tela não aparece melhor, e abrir uma de 4K em tela de 2560 leva o dobro do tempo.
  * A PlayStation só entrega 1920 e 3840: pedindo 2560, ela manda a de 4K.
  * A faixa da Steam é três vezes mais larga que alta e sobra dos lados, então pede sempre a grande.
+ * `light` é a mesma imagem bem menor, que abre na hora: é a que aparece enquanto a pessoa passa pelos jogos.
  */
-export function scene(url: string): { src: string; srcSet?: string; sizes?: string; soft: string } {
-  const at = (small: string, large: string, soft: string, { middle = "", sizes = "100vw" } = {}) => ({ src: small, srcSet: `${small} 1920w, ${middle && `${middle} 2560w, `}${large} 3840w`, sizes, soft });
+export function scene(url: string): { src: string; srcSet?: string; sizes?: string; soft: string; light: string } {
+  const at = (small: string, large: string, soft: string, light: string, { middle = "", sizes = "100vw" } = {}) => ({ src: small, srcSet: `${small} 1920w, ${middle && `${middle} 2560w, `}${large} 3840w`, sizes, soft, light });
   if (/\/\/store-images\.s-microsoft\.com\//.test(url)) {
     const size = (w: number, h: number) => `${url}?w=${w}&h=${h}&q=90&mode=scale&format=jpg`;
-    return at(size(1920, 1080), size(3840, 2160), size(1280, 720), { middle: size(2560, 1440) });
+    return at(size(1920, 1080), size(3840, 2160), size(1280, 720), size(960, 540), { middle: size(2560, 1440) });
   }
   if (/\/\/image\.api\.playstation\.com\//.test(url)) {
     const size = (w: number) => `${url}?w=${w}&thumb=false`;
-    return at(size(1920), size(3840), size(1280));
+    return at(size(1920), size(3840), size(1280), size(960));
   }
   if (url.includes("library_hero_2x.")) {
     const small = url.replace("library_hero_2x.", "library_hero.");
-    return at(small, url, small, { sizes: "175vw" });
+    return at(small, url, small, small, { sizes: "175vw" });
   }
-  return { src: url, soft: url };
+  return { src: url, soft: url, light: url };
 }
 
-/** Imagem de tela cheia do jogo: a arte de divulgação em 4K e, na falta dela, a da biblioteca da Steam. */
-export function useScene(game: SceneGame) {
+/** Imagem de tela cheia do jogo: a arte de divulgação em 4K e, na falta dela, a da biblioteca da Steam. `light`: a versão pequena dela. */
+export function useScene(game: SceneGame, light = false) {
   // O endereço guardado parou de funcionar: enquanto tenta os outros, pergunta o de agora.
   const [broken, setBroken] = useState(false);
   const failed = useCallback(() => setBroken(true), []);
@@ -181,13 +182,15 @@ export function useScene(game: SceneGame) {
     <img
       key={src}
       ref={ref}
-      sizes={show.sizes}
-      srcSet={show.srcSet}
-      src={show.src}
+      sizes={light ? undefined : show.sizes}
+      srcSet={light ? undefined : show.srcSet}
+      src={light ? show.light : show.src}
       onError={onError}
       onLoad={onLoad}
       alt=""
-      fetchPriority="high"
+      fetchPriority={light ? "low" : "high"}
+      // A pequena abre em um instante: aparece já inteira, sem um quadro vazio antes.
+      decoding={light ? "sync" : "auto"}
       className="scene"
     />
   );

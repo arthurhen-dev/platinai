@@ -25,10 +25,13 @@ export function Section({ title, action, children, className }: { title: string;
 }
 
 /** Parte de Ajustes: o nome à esquerda e as opções ao lado. Em tela estreita, um embaixo do outro. */
-export function SettingsRow({ title, children, className }: { title: string; children: React.ReactNode; className?: string }) {
+export function SettingsRow({ title, icon, children, className }: { title: string; icon?: React.ReactNode; children: React.ReactNode; className?: string }) {
   return (
     <section className={cn("border-t border-line py-8 first-of-type:border-t-0 first-of-type:pt-0 lg:grid lg:grid-cols-[13rem_minmax(0,42rem)] lg:gap-x-10", className)}>
-      <h2 className="display mb-4 text-lg">{title}</h2>
+      <h2 className={cn("display mb-4 text-lg", icon && "flex items-center gap-2.5 self-start")}>
+        {icon}
+        {title}
+      </h2>
       <div className="min-w-0">{children}</div>
     </section>
   );

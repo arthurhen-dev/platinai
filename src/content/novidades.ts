@@ -18,6 +18,13 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.5.2": {
+    changes: [
+      { title: "Fundo junto com a capa", text: "No Início, a imagem de trás começa a mudar no mesmo instante em que as capas giram.", image: "fundo.webp" },
+      { title: "Logo da Steam", text: "Em Ajustes, ao lado da sua conta.", image: "steam.webp" },
+    ],
+    more: ["Passando rápido pelos jogos, o fundo acompanha cada um", "Vale também nos temas Locadora e Fliperama"],
+  },
   "1.5.0": {
     changes: [
       { title: "O jogo escolhido se acende", text: "Com o controle, a capa vem para a frente e se ilumina com as próprias cores. As vizinhas escurecem.", image: "destaque.webp" },

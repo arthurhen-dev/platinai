@@ -10,6 +10,7 @@ import { PushToggle } from "@/components/push-toggle";
 import { InstallApp } from "@/components/pwa";
 import { DeleteAccount, FullSync, GameList, LeaveButton, LeaveEverywhere, PreferencesForm } from "@/components/settings";
 import { OverlaySettings, ProgramSection } from "@/components/program-settings";
+import { SteamLogo } from "@/components/steam-logo";
 import { MotionToggle, ThemePicker } from "@/components/theme-picker";
 import { Button } from "@/components/ui/button";
 import { PAD_COOKIE, parsePad } from "@/lib/controle";
@@ -67,7 +68,7 @@ export default async function SettingsPage() {
       )}
 
       {!demo && (
-        <SettingsRow title="Steam">
+        <SettingsRow title="Steam" icon={<SteamLogo className="size-7 shrink-0" />}>
           <div className="flex items-center gap-4">
             <Avatar name={profile.name} url={profile.avatarUrl} className="size-12 text-lg" />
             <div className="min-w-0 flex-1">
