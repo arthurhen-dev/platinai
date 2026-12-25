@@ -8,8 +8,8 @@ import type { ActionResult } from "@/app/actions";
 const REGRET = 9000;
 
 async function attempt(action: () => Promise<ActionResult>) {
-  const result = await action().catch(() => ({ ok: false as const, error: "Sem conexão. Tente de novo." }));
-  if (!result?.ok) toast.error(result?.error ?? "Não foi possível salvar.");
+  const result = await action().catch(() => ({ ok: false as const, error: "Sem conexão. Tente novamente." }));
+  if (!result?.ok) toast.error(result?.error ?? "Não foi possível salvar. Tente novamente.");
   return Boolean(result?.ok);
 }
 

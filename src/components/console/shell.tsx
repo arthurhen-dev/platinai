@@ -27,7 +27,7 @@ function Hints({ pad, className }: { pad: Pad; className?: string }) {
           [["back"], "Voltar"],
           [["list"], "Quero platinar"],
           [["search"], "Buscar"],
-          [["previous", "next"], "Trocar aba"],
+          [["previous", "next"], "Trocar de aba"],
           [["menu"], "Menu"],
         ] as const
       ).map(([buttons, label]) => (
@@ -69,7 +69,7 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
     home: () => !home && open("/painel"),
     settings: () => (path.startsWith("/configuracoes") ? back() : open("/configuracoes")),
     library: () => open("/biblioteca"),
-    list: (appId) => run(() => addToJourney(appId), "Na sua lista."),
+    list: (appId) => run(() => addToJourney(appId), "Jogo adicionado à lista."),
     section: (step) => {
       const from = asked.current ?? path;
       const at = TABS.findIndex((item) => from.startsWith(item.href) || Boolean(item.also && from.startsWith(item.also)));

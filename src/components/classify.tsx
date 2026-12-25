@@ -20,13 +20,13 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
         <Button>
-          <Tags /> Classificar
+          <Tags /> Alterar tipo
         </Button>
       </DialogTrigger>
       <DialogContent>
-        <DialogTitle className="display pr-10 text-lg">Classificar “{a.name}”</DialogTitle>
+        <DialogTitle className="display pr-10 text-lg">Alterar tipo</DialogTitle>
         <DialogDescription className="mt-1 text-sm text-ink-2">
-          Só você vê. A conquista muda de grupo no roteiro.
+          {a.name}. Visível somente para você.
         </DialogDescription>
         <form
           className="mt-6 grid gap-4"
@@ -50,15 +50,15 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
             </Select>
           </label>
           <label className="grid gap-2 text-sm">
-            É perdível?
+            Perdível
             <Select value={missable} onChange={(e) => setMissable(e.target.value)}>
-              <option value="">Não sei</option>
-              <option value="true">Sim, pode ser perdida</option>
-              <option value="false">Não, dá para fazer a qualquer momento</option>
+              <option value="">Não informado</option>
+              <option value="true">Sim</option>
+              <option value="false">Não</option>
             </Select>
           </label>
           <Button type="submit" variant="primary" disabled={pending}>
-            Salvar classificação
+            Salvar
           </Button>
         </form>
       </DialogContent>

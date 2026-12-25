@@ -53,7 +53,7 @@ export function NowPlaying({ last }: { last: Playing | null }) {
       <div className="flex min-w-0 gap-4">
         <GameCover game={game} className="w-20 shrink-0 self-start sm:w-24" />
         <div className="flex min-w-0 flex-1 flex-col">
-          <p className="text-sm text-blue-ink">{live ? "Você está jogando" : "Continue de onde parou"}</p>
+          <p className="text-sm text-blue-ink">{live ? "Jogando agora" : "Último jogo"}</p>
           <h2 className="display line-clamp-2 text-xl">{game.name}</h2>
           {game.total > 0 && (
             <>
@@ -64,13 +64,13 @@ export function NowPlaying({ last }: { last: Playing | null }) {
             </>
           )}
           <Button asChild variant="primary" className="mt-4 self-start">
-            <Link href={gameHref(game.appId)}>{game.unlocked < game.total ? "Ver o que falta" : "Abrir o jogo"}</Link>
+            <Link href={gameHref(game.appId)}>{game.unlocked < game.total ? "Ver o que falta" : "Ver conquistas"}</Link>
           </Button>
         </div>
       </div>
       {game.next.length > 0 && (
         <div className="min-w-0">
-          <h3 className="mb-1 text-sm font-medium">Tente estas</h3>
+          <h3 className="mb-1 text-sm font-medium">Próximas conquistas</h3>
           <ul>
             {game.next.map((a) => (
               <li key={a.apiName}>

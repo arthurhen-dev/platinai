@@ -77,6 +77,7 @@ const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
   e.preventDefault();
   e.currentTarget.focus();
 };
+const action = (g: Game) => (unread(g) || gameState(g) === "completed" ? "Ver conquistas" : "Ver o que falta");
 const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase()}` : `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`);
 
 /**
@@ -157,7 +158,7 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
                 onFocus={() => select(i)}
                 onClick={click(i)}
                 data-jogo="palco"
-                aria-label={spoken(g)}
+                aria-label={i === at ? `${spoken(g)}. ${action(g)}` : spoken(g)}
                 className="group/capa relative block h-full rounded-lg"
               >
                 <span className="salta h-full">
@@ -167,7 +168,7 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
                 </span>
                 {i === at && (
                   <span className="absolute inset-x-0 bottom-0 rounded-b-lg bg-linear-to-t from-black/85 to-transparent pb-4 pt-16 text-center text-sm font-semibold text-white opacity-0 transition-opacity duration-200 group-hover/capa:opacity-100" aria-hidden="true">
-                    Abrir o jogo
+                    {action(g)}
                   </span>
                 )}
                 <span data-shade className="absolute inset-0 rounded-lg bg-black will-change-[opacity]" style={{ opacity: shade }} aria-hidden="true" />
@@ -284,7 +285,7 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
           <dl className="nums mt-3 text-sm">
             {!unread(game) && (
               <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
-                <dt>Feitas</dt>
+                <dt>Conquistas</dt>
                 <dd className="font-bold">
                   {game.unlocked} de {game.total}
                 </dd>
@@ -383,7 +384,7 @@ function Cabinet({ items, games, at, select, current: { game, why } }: View) {
         </div>
         <div className="mt-7 flex items-center gap-5">
           <Button asChild variant="primary" size="lg">
-            <Link href={gameHref(game.appId)}>{gameState(game) === "completed" ? "Abrir o jogo" : "Ver o que falta"}</Link>
+            <Link href={gameHref(game.appId)}>{action(game)}</Link>
           </Button>
           {!unread(game) && <span className="nums text-ink-2">{plural(game.total, "conquista", "conquistas")} no total</span>}
         </div>

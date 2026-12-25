@@ -392,7 +392,7 @@ export class SupabaseRepo implements Repo {
 
   async addChecklistItems(appId: number, apiName: string, bodies: string[]) {
     const current = await this.checklist(appId, apiName);
-    if (current.length + bodies.length > 100) throw new Error("Limite de 100 etapas por conquista.");
+    if (current.length + bodies.length > 100) throw new Error("Limite de 100 passos por conquista.");
     const start = (current.at(-1)?.position ?? -1) + 1;
     check(
       await this.db

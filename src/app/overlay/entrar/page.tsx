@@ -23,19 +23,19 @@ export default async function OverlayEnter({ searchParams }: PageProps<"/overlay
         <Notice query={await searchParams} className="mb-6" />
         {!ready ? (
           <>
-            <h1 className="display text-2xl">Este servidor ainda não foi configurado</h1>
-            <p className="mb-6 mt-2 text-ink-2">Falta ligar o servidor à Steam. Depois disso, você entra aqui com sua conta.</p>
+            <h1 className="display text-2xl">Servidor não configurado</h1>
+            <p className="mb-6 mt-2 text-ink-2">Configure o acesso do servidor à Steam para continuar.</p>
             {demoAllowed() && <DemoButton to="/overlay" />}
           </>
         ) : repo ? (
           <>
-            <h1 className="display text-2xl">Falta conectar sua Steam</h1>
-            <p className="mb-6 mt-2 text-ink-2">O login é no site da Steam. Sua senha nunca passa por aqui.</p>
+            <h1 className="display text-2xl">Conecte sua Steam</h1>
+            <p className="mb-6 mt-2 text-ink-2">O login é feito no site da Steam. O Platin.ai não tem acesso à sua senha.</p>
             <SteamButton overlay>Conectar minha Steam</SteamButton>
           </>
         ) : (
           <>
-            <h1 className="display mb-6 text-2xl">Entre com a sua conta</h1>
+            <h1 className="display mb-6 text-2xl">Entrar</h1>
             <SignInForm overlay />
             <div className="mt-6 grid gap-4 border-t border-line pt-5 text-sm text-ink-2">
               <SteamButton overlay outline>

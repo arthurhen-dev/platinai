@@ -6,7 +6,7 @@ export const CATEGORY_LABEL: Record<Category, string> = {
   collectible: "Colecionáveis",
   challenge: "Desafios",
   misc: "Outras",
-  online: "Multiplayer e online",
+  online: "Online ou cooperativas",
   final: "Requisitos finais",
 };
 export const CATEGORY_SHORT: Record<Category, string> = {
@@ -15,7 +15,7 @@ export const CATEGORY_SHORT: Record<Category, string> = {
   collectible: "Colecionável",
   challenge: "Desafio",
   misc: "Outra",
-  online: "Online/Coop",
+  online: "Online ou cooperativa",
   final: "Final",
 };
 

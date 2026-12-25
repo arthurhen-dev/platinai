@@ -43,10 +43,10 @@ function CelebrationDialog({ game, open, onClose, overlay }: { game: Game; open:
           <Button asChild variant="primary">
             {/* No overlay, abre na janela do app e não por cima do jogo. */}
             <Link href="/concluidos" target={overlay ? "_blank" : undefined} onClick={onClose}>
-              Ver meus platinados
+              Ver platinas
             </Link>
           </Button>
-          <Button onClick={onClose}>{overlay ? "Fechar" : "Continuar"}</Button>
+          <Button onClick={onClose}>Fechar</Button>
         </div>
       </DialogContent>
     </Dialog>
@@ -72,7 +72,7 @@ export function ReplayCelebration({ game }: { game: Game }) {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <Button onClick={() => setOpen(true)}>Rever a celebração</Button>
+      <Button onClick={() => setOpen(true)}>Ver animação de platina</Button>
       {open && <CelebrationDialog game={game} open onClose={() => setOpen(false)} />}
     </>
   );

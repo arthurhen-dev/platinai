@@ -14,11 +14,11 @@ const MAX = 60;
 export async function POST(request: Request) {
   if (!sameOrigin(request)) return fail(403, "Origem não permitida.");
   const repo = await getRepo();
-  if (!repo || repo.mode === "demo") return fail(401, "Entre na sua conta.");
+  if (!repo || repo.mode === "demo") return fail(401, "Sessão encerrada. Abra o Platin.ai novamente.");
   const body = (await request.json().catch(() => null)) as { ids?: unknown } | null;
   const ids = Array.isArray(body?.ids) ? [...new Set(body.ids.filter((n): n is number => Number.isInteger(n) && n > 0 && n < 2 ** 31))].slice(0, MAX) : [];
   if (!ids.length) return fail(400, "Jogos inválidos.");
-  if (localMode() === null && !(await allow("capas", (await repo.profile()).id, 120, 600))) return fail(429, "Muitos pedidos. Espere um pouco.");
+  if (localMode() === null && !(await allow("capas", (await repo.profile()).id, 120, 600))) return fail(429, "Muitas solicitações. Aguarde um momento.");
 
   // Sem resposta da Steam, ainda valem a capa conferida e a da loja da Microsoft.
   const found = await getStore(ids).catch(() => []);

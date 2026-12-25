@@ -39,7 +39,7 @@ test("só aparelho pareado passa, e nunca recebe o segredo do programa", async (
   assert.equal(seen.length, 0);
 
   const wrong = await ask(port, "/parear?c=errado");
-  assert.ok(!wrong.headers["set-cookie"] && wrong.text.includes("venceu"));
+  assert.ok(!wrong.headers["set-cookie"] && wrong.text.includes("expirado"));
   const paired = await ask(port, `/parear?c=${door.secret}`);
   assert.equal(paired.headers["set-cookie"][0].split(";")[0], cookie);
 

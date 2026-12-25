@@ -45,14 +45,14 @@ export default async function JourneyPage() {
         <JourneyBoard items={items} />
       ) : (
         <Empty
-          title="Qual vai ser o próximo?"
+          title="Sua lista está vazia"
           action={
             <Button asChild variant="primary">
-              <Link href="/biblioteca">Escolher um jogo</Link>
+              <Link href="/biblioteca">Abrir Biblioteca</Link>
             </Button>
           }
         >
-          Toque em “Quero platinar” em um jogo.
+          Selecione “Quero platinar” em um jogo para adicioná-lo.
         </Empty>
       )}
     </>

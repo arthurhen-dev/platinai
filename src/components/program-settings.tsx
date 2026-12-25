@@ -6,11 +6,12 @@ import { showNews } from "./whats-new";
 import type { Update } from "./desktop-app";
 import { Button } from "./ui/button";
 import { Switch } from "./ui/switch";
-import { useInside, useToasts } from "./use-program";
+import { useInside, useShortcuts, useToasts } from "./use-program";
 
 export function OverlaySettings() {
   const inside = useInside();
   const [toasts, setToasts] = useToasts();
+  const keys = useShortcuts();
   if (!inside) return null;
   return (
     <SettingsRow title="Durante o jogo">
@@ -19,7 +20,7 @@ export function OverlaySettings() {
           <div className="flex items-center justify-between gap-6 border-b border-line py-4">
             <label htmlFor="avisos" className="min-w-0">
               Notificar conquistas
-              <span className="block text-sm text-ink-2">{toasts ? "Um aviso aparece na tela quando você faz uma." : "Desligado: só a Steam avisa."}</span>
+              <span className="block text-sm text-ink-2">Exibe uma notificação na tela do jogo.</span>
             </label>
             <Switch id="avisos" checked={toasts} onCheckedChange={setToasts} />
           </div>
@@ -27,7 +28,7 @@ export function OverlaySettings() {
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
           <span className="min-w-0">
             Overlay
-            <span className="block text-sm text-ink-2">Atalhos, canto da tela e teste do aviso.</span>
+            <span className="block text-sm text-ink-2">Pressione {keys.toggle} durante o jogo para abrir.</span>
           </span>
           <Button onClick={() => window.platifyApp?.settings()}>Configurações de overlay</Button>
         </div>
@@ -59,16 +60,16 @@ export function ProgramSection() {
     if (update) {
       const result = await window.platifyApp!.install().catch(() => null);
       if (result && !result.error && !result.waiting) return; // o programa fecha sozinho
-      if (!result?.waiting) setMessage(result?.error ?? "Não foi possível atualizar agora.");
+      if (!result?.waiting) setMessage(result?.error ?? "Não foi possível atualizar. Tente novamente.");
     } else {
       const found = await window.platifyApp!.check().catch(() => null);
       if (found?.update) setUpdate(found.update);
-      else setMessage(found?.reached ? "Você já está na versão mais recente." : "Não deu para conferir agora. Veja sua internet e tente de novo.");
+      else setMessage(found?.reached ? "Esta é a versão mais recente." : "Não foi possível verificar. Confira sua conexão e tente novamente.");
     }
     setBusy(false);
   };
   const waiting = update?.asked && update.percent !== null;
-  const status = update && (update.percent === null ? `A versão ${update.version} está pronta.` : `A versão ${update.version} está baixando, ${update.percent}%.`);
+  const status = update && (update.percent === null ? `Versão ${update.version} disponível.` : `Baixando a versão ${update.version}: ${update.percent}%.`);
   return (
     <SettingsRow title="Programa">
       <div className="group-box px-4">
@@ -94,7 +95,7 @@ export function ProgramSection() {
             {(message || status) && <span className="nums block text-sm text-ink-2">{message || status}</span>}
           </p>
           <Button variant={update ? "primary" : undefined} disabled={busy || waiting} onClick={act}>
-            {waiting ? "Atualiza ao terminar" : update ? "Atualizar agora" : busy ? "Procurando" : "Procurar atualização"}
+            {waiting ? "Instalação automática" : update ? "Atualizar agora" : busy ? "Verificando" : "Verificar atualizações"}
           </Button>
         </div>
       </div>

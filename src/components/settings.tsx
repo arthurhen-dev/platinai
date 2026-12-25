@@ -14,7 +14,7 @@ import { Switch } from "./ui/switch";
 import { useAction } from "./use-action";
 
 const SWITCHES: { key: "autoSync" | "celebrations"; label: string; help?: string }[] = [
-  { key: "autoSync", label: "Atualizar ao abrir", help: "Uma vez por dia." },
+  { key: "autoSync", label: "Atualizar jogos ao abrir", help: "Uma vez por dia." },
   { key: "celebrations", label: "Animação de platina" },
 ];
 
@@ -55,7 +55,7 @@ export function FullSync() {
   return (
     <Button disabled={running} onClick={() => start({ full: true })}>
       <RefreshCw className={running ? "animate-spin" : undefined} />
-      <span className="nums">{running ? (total ? `Buscando ${done} de ${total}` : "Atualizando") : "Atualizar"}</span>
+      <span className="nums">{running ? (total ? `Atualizando ${done} de ${total}` : "Atualizando") : "Atualizar jogos"}</span>
     </Button>
   );
 }
@@ -90,9 +90,15 @@ export function GameList() {
   if (!inside) return null;
   return (
     <Button asChild>
-      <a href="/api/auth/steam?lista=1">Faltou algum jogo?</a>
+      <a href="/api/auth/steam?lista=1">Buscar jogos ausentes</a>
     </Button>
   );
+}
+
+/** O botão abre o login da Steam: a pessoa sabe antes de apertar. */
+export function GameListNote() {
+  const inside = useSyncExternalStore(never, () => Boolean(window.platifyApp), () => false);
+  return inside ? <p className="mt-3 text-sm text-ink-2">A busca de jogos ausentes requer login na Steam.</p> : null;
 }
 
 export function DeleteAccount({ demo, local }: { demo: boolean; local?: boolean }) {
@@ -102,20 +108,20 @@ export function DeleteAccount({ demo, local }: { demo: boolean; local?: boolean 
     <>
       <p className="mb-4 text-ink-2">
         {demo
-          ? "Apaga o que você marcou nesta demonstração."
+          ? "Remove os registros desta demonstração."
           : local
-            ? "Apaga suas listas e seu histórico deste PC."
-            : "Apaga sua conta, suas listas e seu histórico daqui. Sua Steam continua igual."}
+            ? "Remove listas, metas e histórico deste PC."
+            : "Remove a conta, as listas e o histórico. A Steam não é alterada."}
       </p>
       <Dialog>
         <DialogTrigger asChild>
           <Button variant="danger">Excluir meus dados</Button>
         </DialogTrigger>
         <DialogContent>
-          <DialogTitle className="display pr-10 text-lg">{local ? "Excluir tudo deste PC?" : "Excluir sua conta?"}</DialogTitle>
-          <DialogDescription className="mt-1 text-sm text-ink-2">Não dá para desfazer. Digite EXCLUIR para confirmar.</DialogDescription>
+          <DialogTitle className="display pr-10 text-lg">{local ? "Excluir dados do Platin.ai?" : "Excluir sua conta?"}</DialogTitle>
+          <DialogDescription className="mt-1 text-sm text-ink-2">{local ? "Listas, metas e histórico serão apagados e a Steam será desconectada. As conquistas na Steam não serão alteradas." : "Conta, listas e histórico serão apagados. As conquistas na Steam não serão alteradas."} Esta ação não pode ser desfeita.</DialogDescription>
           <form
-            className="mt-4 flex gap-2"
+            className="mt-5 grid gap-4"
             onSubmit={(e) => {
               e.preventDefault();
               run(
@@ -125,9 +131,12 @@ export function DeleteAccount({ demo, local }: { demo: boolean; local?: boolean 
               );
             }}
           >
-            <Input value={text} onChange={(e) => setText(e.target.value)} aria-label="Digite EXCLUIR" autoComplete="off" />
+            <label className="grid gap-2 text-sm">
+              Digite EXCLUIR para confirmar
+              <Input value={text} onChange={(e) => setText(e.target.value)} autoComplete="off" />
+            </label>
             <Button type="submit" variant="danger" disabled={pending || text !== "EXCLUIR"}>
-              Excluir
+              Excluir meus dados
             </Button>
           </form>
         </DialogContent>

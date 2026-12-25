@@ -9,7 +9,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "Platin.ai", template: "%s | Platin.ai" },
-  description: "Conecte sua Steam, veja o que falta em cada jogo e siga o guia até 100%.",
+  description: "Acompanhe suas conquistas da Steam e siga o roteiro até a platina.",
   applicationName: "Platin.ai",
   appleWebApp: { capable: true, title: "Platin.ai", statusBarStyle: "black-translucent" },
 };

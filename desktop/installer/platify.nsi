@@ -25,8 +25,8 @@ VIAddVersionKey "LegalCopyright" "Platin.ai"
 
 !define MUI_ICON "icon.ico"
 !define MUI_UNICON "icon.ico"
-!define MUI_FINISHPAGE_TITLE "Pronto"
-!define MUI_FINISHPAGE_TEXT "O Platin.ai foi instalado. Abra e conecte sua Steam."
+!define MUI_FINISHPAGE_TITLE "Instalação concluída"
+!define MUI_FINISHPAGE_TEXT "O Platin.ai foi instalado neste PC."
 !define MUI_FINISHPAGE_RUN "$INSTDIR\Platify.exe"
 !define MUI_FINISHPAGE_RUN_TEXT "Abrir o Platin.ai"
 !insertmacro MUI_PAGE_INSTFILES
@@ -53,7 +53,7 @@ VIAddVersionKey "LegalCopyright" "Platin.ai"
     IntOp $1 $1 + 1
     ${If} $1 > 40
       ; Nada foi trocado ainda: a versão atual continua inteira.
-      MessageBox MB_OK|MB_ICONEXCLAMATION "O Platin.ai ainda está aberto. Feche o programa e tente de novo." /SD IDOK
+      MessageBox MB_OK|MB_ICONEXCLAMATION "O Platin.ai está em execução. Clique com o botão direito no ícone próximo ao relógio, selecione “Sair do Platin.ai” e tente novamente." /SD IDOK
       Abort
     ${EndIf}
     Sleep 500

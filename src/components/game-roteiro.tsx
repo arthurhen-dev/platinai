@@ -21,7 +21,7 @@ export async function GameRoteiro({ repo, game, achievements, base }: { repo: Re
       <PlatinumGuideView guide={autoRoteiro(achievements)} achievements={achievements} base={base} active={game.activeApiName}>
         {achievements.some((a) => !a.unlocked && a.missable === null) && (
           <p className="mt-2 text-sm text-ink-2">
-            A Steam não avisa quais dá para perder.{" "}
+            A Steam não informa as conquistas perdíveis.{" "}
             <a href={missableSearch(game.name)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-ink underline underline-offset-3">
               Pesquisar <ExternalLink className="size-3" />
             </a>

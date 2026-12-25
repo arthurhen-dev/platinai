@@ -19,7 +19,7 @@ export interface AuthState {
 const email = z.string().trim().toLowerCase().pipe(z.email().max(200));
 // O bcrypt do Supabase considera só os primeiros 72 bytes.
 const password = z.string().min(8).refine((v) => Buffer.byteLength(v) <= 72);
-const TOO_MANY = "Muitas tentativas seguidas. Espere alguns minutos.";
+const TOO_MANY = "Muitas tentativas. Aguarde alguns minutos.";
 const confirmUrl = (next?: string) => `${env().appUrl}/auth/confirmar${next ? `?proximo=${next}` : ""}`;
 
 async function guard(action: string, address: string) {
@@ -43,21 +43,21 @@ export async function signUp(_: AuthState, form: FormData): Promise<AuthState> {
   const db = await userClient();
   if (!env().emailConfirm) {
     const { error } = await adminClient().auth.admin.createUser({ ...input, email_confirm: true });
-    if (error?.code === "weak_password") return { error: "Essa senha é fácil de adivinhar. Escolha outra.", field: "password", email: input.email };
-    if (error?.code === "email_exists") return { error: "Já existe uma conta com este e-mail. Toque em Entrar.", field: "email", email: input.email };
+    if (error?.code === "weak_password") return { error: "Senha fraca. Escolha outra.", field: "password", email: input.email };
+    if (error?.code === "email_exists") return { error: "Já existe uma conta com este e-mail. Entre para continuar.", field: "email", email: input.email };
     const { error: signInError } = error ? { error } : await db.auth.signInWithPassword(input);
     if (signInError) {
       console.error("Falha no cadastro", signInError.code ?? signInError.message);
-      return { error: "Não foi possível criar a conta agora. Confira sua internet e tente de novo.", email: input.email };
+      return { error: "Não foi possível criar a conta. Verifique sua conexão e tente novamente.", email: input.email };
     }
     redirect("/conectar");
   }
   const { data, error } = await db.auth.signUp({ ...input, options: { emailRedirectTo: confirmUrl() } });
   if (error) {
-    if (error.code === "weak_password") return { error: "Essa senha é fácil de adivinhar. Escolha outra.", field: "password", email: input.email };
+    if (error.code === "weak_password") return { error: "Senha fraca. Escolha outra.", field: "password", email: input.email };
     if (error.code !== "user_already_exists") {
       console.error("Falha no cadastro", error.code ?? error.message);
-      return { error: "Não foi possível criar a conta agora. Tente de novo em alguns minutos.", email: input.email };
+      return { error: "Não foi possível criar a conta. Tente novamente em alguns minutos.", email: input.email };
     }
   }
   if (data.session) redirect("/conectar");
@@ -80,10 +80,10 @@ export async function signIn(_: AuthState, form: FormData): Promise<AuthState> {
   if (!(await guard("entrada", input.email))) return { error: TOO_MANY, email: input.email };
   const { data, error } = await (await userClient()).auth.signInWithPassword(input);
   if (error) {
-    if (error.code === "email_not_confirmed") return { error: "Falta confirmar seu e-mail.", unconfirmed: true, email: input.email };
+    if (error.code === "email_not_confirmed") return { error: "Confirme seu e-mail para entrar.", unconfirmed: true, email: input.email };
     if (error.code === "invalid_credentials") return { error: "E-mail ou senha incorretos.", field: "password", email: input.email };
     console.error("Falha no login", error.code ?? error.message);
-    return { error: "Não foi possível entrar agora. Tente de novo em alguns minutos.", email: input.email };
+    return { error: "Não foi possível entrar. Tente novamente em alguns minutos.", email: input.email };
   }
   await adminClient().from("profiles").update({ last_login_at: new Date().toISOString() }).eq("id", data.user.id);
   redirect(form.get("destino") === "overlay" ? "/overlay?entrou=1" : "/painel");
@@ -110,9 +110,9 @@ export async function setPassword(_: AuthState, form: FormData): Promise<AuthSta
   const fresh = Array.isArray(amr) && amr.some((a) => a.method !== "password" && Date.now() / 1000 - a.timestamp < 20 * 60);
   if (!fresh) redirect("/esqueci-senha?erro=link");
   const { error } = await db.auth.updateUser({ password: parsed.data });
-  if (error?.code === "same_password") return { error: "Essa já é a sua senha. Escolha outra.", field: "password" };
-  if (error?.code === "weak_password") return { error: "Essa senha é fácil de adivinhar. Escolha outra.", field: "password" };
-  if (error) return { error: "Não foi possível trocar a senha. Peça um novo link." };
+  if (error?.code === "same_password") return { error: "A nova senha deve ser diferente da atual.", field: "password" };
+  if (error?.code === "weak_password") return { error: "Senha fraca. Escolha outra.", field: "password" };
+  if (error) return { error: "Não foi possível alterar a senha. Solicite um novo link." };
   await db.auth.signOut({ scope: "others" });
   redirect("/painel?aviso=senha");
 }

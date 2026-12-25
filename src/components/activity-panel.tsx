@@ -52,7 +52,7 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
     <div className="grid gap-x-10 gap-y-10 xl:grid-cols-2">
       <section aria-labelledby="g-conquistas">
         <h2 id="g-conquistas" className="display mb-4 text-lg">
-          Conquistas
+          Conquistas recentes
         </h2>
         <Totals title="Conquistas" value={unlocks} onChange={setUnlocks} format={(p) => num(activity[p].achievements)} />
         <ColumnChart
@@ -64,7 +64,7 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
       </section>
       <section aria-labelledby="g-horas">
         <h2 id="g-horas" className="display mb-4 text-lg">
-          Horas jogadas
+          Horas recentes
         </h2>
         <Totals title="Horas" value={time} onChange={setTime} format={minutes} />
         {hasTime ? (
@@ -76,7 +76,7 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
           />
         ) : (
           <p className="rounded-lg border border-dashed border-edge px-4 py-6 text-sm text-ink-2">
-            A Steam não guarda suas sessões antigas, então a contagem começa agora. Jogue um pouco e a primeira barra aparece aqui.
+            O registro começa na próxima sessão de jogo.
           </p>
         )}
         {hoursNote && <p className="mt-2 text-sm text-ink-2">{hoursNote}</p>}

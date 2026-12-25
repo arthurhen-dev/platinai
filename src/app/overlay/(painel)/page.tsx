@@ -14,8 +14,8 @@ export default async function OverlayHome() {
   const list = [...chosen, ...others].slice(0, 40);
   return (
     <main className="min-h-0 flex-1 overflow-y-auto p-5">
-      <h1 className="display text-xl">Escolha um jogo</h1>
-      <p className="mb-6 mt-1 text-ink-2">Abra um jogo pela Steam e o guia dele aparece aqui sozinho.</p>
+      <h1 className="display text-xl">Selecione um jogo</h1>
+      <p className="mb-6 mt-1 text-ink-2">Ao abrir um jogo pela Steam, o roteiro aparece aqui.</p>
       {list.length === 0 && <SyncButton />}
       <ul className="grid gap-2 md:grid-cols-2 xl:grid-cols-3">
         {list.map((g) => (

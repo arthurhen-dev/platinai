@@ -48,7 +48,7 @@ export function WhatsNew() {
     <section aria-labelledby="tambem">
       {changes.length > 0 && (
         <h3 id="tambem" className="mb-2 font-semibold">
-          Também mudou
+          Outras alterações
         </h3>
       )}
       <ul className={cn("list-disc space-y-2 pl-4 text-ink-2 marker:text-blue-ink", changes.length > 0 ? "text-sm" : "text-lg")}>
@@ -74,10 +74,10 @@ export function WhatsNew() {
             {wasOff && (
               <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-lg border border-line bg-panel p-4">
                 <p className="min-w-0" role="status">
-                  <span className="block font-semibold">{toasts ? "Aviso de conquista ligado" : "O aviso de conquista está desligado neste PC"}</span>
-                  <span className="block text-sm text-ink-2">{toasts ? "Ele aparece na tela quando você faz uma." : "Hoje só a notificação da Steam aparece."}</span>
+                  <span className="block font-semibold">{toasts ? "Notificações de conquistas ativadas" : "Notificações de conquistas desativadas"}</span>
+                  <span className="block text-sm text-ink-2">{toasts ? "Exibidas na tela do jogo." : "Somente a notificação da Steam é exibida."}</span>
                 </p>
-                {!toasts && <Button onClick={() => setToasts(true)}>Ligar aviso</Button>}
+                {!toasts && <Button onClick={() => setToasts(true)}>Ativar</Button>}
               </div>
             )}
             {changes.length > 0 ? (
@@ -85,7 +85,7 @@ export function WhatsNew() {
                 {/* A imagem fica em uma camada só: trocar de item não mexe no resto da tela. */}
                 <div className="relative order-first aspect-[16/10] self-start max-lg:max-h-[48dvh] overflow-hidden rounded-lg border border-line bg-panel shadow-[0_40px_90px_-40px_#000] lg:order-last">
                   {changes.map((c, i) => (
-                    <Image key={c.src} src={c.src} alt={`Print do app: ${c.title}`} aria-hidden={i !== at} fill unoptimized priority={i === 0} className={cn("object-cover object-top transition-opacity duration-300", i === at ? "opacity-100" : "opacity-0")} />
+                    <Image key={c.src} src={c.src} alt={`Captura de tela: ${c.title}`} aria-hidden={i !== at} fill unoptimized priority={i === 0} className={cn("object-cover object-top transition-opacity duration-300", i === at ? "opacity-100" : "opacity-0")} />
                   ))}
                 </div>
                 <div className="flex flex-col gap-6">

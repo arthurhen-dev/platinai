@@ -16,9 +16,9 @@ const input = z.object({ appId: z.number().int().positive(), since: z.iso.dateti
 export async function POST(request: Request) {
   if (!sameOrigin(request)) return fail(403, "Origem não permitida.");
   const repo = await getRepo();
-  if (!repo) return fail(401, "Entre na sua conta.");
+  if (!repo) return fail(401, "Sessão encerrada. Abra o Platin.ai novamente.");
   const parsed = input.safeParse(await request.json().catch(() => null));
-  if (!parsed.success) return fail(400, "Pedido inválido.");
+  if (!parsed.success) return fail(400, "Solicitação inválida.");
   const { appId } = parsed.data;
   // Nunca olha mais de um dia para trás.
   const since = new Date(Math.max(Date.parse(parsed.data.since), Date.now() - 86_400_000)).toISOString();
@@ -26,8 +26,8 @@ export async function POST(request: Request) {
   let startedAt: string | null = null;
   if (repo.mode === "steam") {
     const { id, steamId } = await repo.profile();
-    if (!steamId) return fail(409, "Conecte sua Steam primeiro.", "steam");
-    if (!(await allow("ao-vivo", id, 40, 60))) return fail(429, "Muitas consultas seguidas.");
+    if (!steamId) return fail(409, "Conecte sua Steam para continuar.", "steam");
+    if (!(await allow("ao-vivo", id, 40, 60))) return fail(429, "Muitas solicitações. Aguarde um momento.");
     try {
       if (parsed.data.expect && localMode()) await recordUnlock(id, appId, parsed.data.expect);
       startedAt = await followGame(id, steamId, appId, parsed.data.expect ? 3 : 12);

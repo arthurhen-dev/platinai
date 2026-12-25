@@ -4,9 +4,9 @@ import type { Achievement, Origin } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 const ORIGIN: Record<Origin, string> = {
-  verified: "confirmado por uma fonte",
+  verified: "confirmado",
   user: "definido por você",
-  estimate: "estimado pelo texto oficial",
+  estimate: "estimativa",
 };
 
 export function Tag({ children, tone = "plain", title }: { children: React.ReactNode; tone?: "plain" | "rose" | "dashed"; title?: string }) {

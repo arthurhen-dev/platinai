@@ -6,7 +6,7 @@ import { GameRoteiro } from "@/components/game-roteiro";
 import { OverlayTabs } from "@/components/overlay-shell";
 import { SyncButton } from "@/components/sync";
 import { Button } from "@/components/ui/button";
-import { dateTime, hours } from "@/lib/format";
+import { dateTime, hours, plural } from "@/lib/format";
 import { gameState } from "@/lib/progress";
 import { requireRepo } from "@/lib/session";
 import type { Game } from "@/lib/types";
@@ -19,8 +19,8 @@ export default async function OverlayGame({ params, searchParams }: PageProps<"/
   if (!game) {
     return (
       <>
-        <h1 className="display text-xl">Ainda não temos este jogo</h1>
-        <p className="mb-6 mt-1 max-w-[60ch] text-ink-2">Ele pode ser novo ou da biblioteca da família. Atualize seus jogos para tentar trazer.</p>
+        <h1 className="display text-xl">Jogo não encontrado</h1>
+        <p className="mb-6 mt-1 max-w-[60ch] text-ink-2">O jogo pode ser recente ou da biblioteca da família. Atualize os jogos e tente novamente.</p>
         <SyncButton />
       </>
     );
@@ -30,7 +30,7 @@ export default async function OverlayGame({ params, searchParams }: PageProps<"/
   if (achievements.length === 0) {
     return (
       <>
-        <p className="mb-4 text-ink-2">Ainda não buscamos as conquistas deste jogo.</p>
+        <p className="mb-4 text-ink-2">Conquistas não carregadas.</p>
         <SyncButton appId={game.appId} />
       </>
     );
@@ -57,13 +57,14 @@ function Done({ game }: { game: Game }) {
       <span className="metal w-32 rounded-md p-1">
         <GameCover game={game} />
       </span>
-      <h2 className="display mt-6 text-3xl">Platinado!</h2>
+      <h2 className="display mt-6 text-3xl">Platinado</h2>
       <p className="nums mt-2 max-w-[44ch] text-ink-2">
-        Você fez todas as {game.total} conquistas de {game.name}
-        {game.playtimeMinutes > 0 && ` em ${hours(game.playtimeMinutes)}`}.{game.completedAt && ` Completo desde ${dateTime(game.completedAt)}.`}
+        {plural(game.total, "conquista", "conquistas")}
+        {game.playtimeMinutes > 0 && ` em ${hours(game.playtimeMinutes)}`}
+        {game.completedAt && <span className="block">Platinado em {dateTime(game.completedAt)}</span>}
       </p>
       <Button asChild className="mt-6">
-        <Link href={`/overlay/${game.appId}?aba=faltam`}>Ver as conquistas</Link>
+        <Link href={`/overlay/${game.appId}?aba=faltam`}>Ver conquistas</Link>
       </Button>
     </div>
   );

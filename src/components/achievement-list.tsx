@@ -21,7 +21,7 @@ const FILTERS = [
   { id: "all", label: "Todas", test: () => true },
   { id: "hidden", label: "Ocultas", test: (a: Achievement) => a.hidden },
   { id: "missable", label: "Perdíveis", test: (a: Achievement) => a.missable === true },
-  { id: "online", label: "Online/Cooperativas", test: (a: Achievement) => a.online },
+  { id: "online", label: "Online ou cooperativas", test: (a: Achievement) => a.online },
   { id: "collectible", label: "Colecionáveis", test: (a: Achievement) => a.category === "collectible" },
   { id: "challenge", label: "Desafios", test: (a: Achievement) => a.category === "challenge" },
 ] as const;
@@ -42,7 +42,7 @@ export function AchievementRow({ a, base, dense, active }: { a: Achievement; bas
         <p className="leitura text-sm text-ink-2">{describe(a)}</p>
         {a.how && !a.unlocked && (
           <p className="mt-2 leitura line-clamp-2 border-l-2 border-blue pl-3 text-sm">
-            <span className="sr-only">Como fazer: </span>
+            <span className="sr-only">Como desbloquear: </span>
             {a.how}
           </p>
         )}
@@ -122,22 +122,22 @@ export function AchievementList({
           <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Buscar conquista" className="pl-10" type="search" />
         </label>
       </div>
-      {filter === "locked" && shown.length > 1 && <p className="mt-4 text-sm text-ink-2">Da mais comum para a mais rara.</p>}
+      {filter === "locked" && shown.length > 1 && <p className="mt-4 text-sm text-ink-2">Ordenadas da mais comum à mais rara.</p>}
       {filter === "missable" && (
         <p className="leitura mt-4 border-l-2 border-rose pl-3 text-sm text-ink-2">
           {!known
-            ? "A Steam não informa quais conquistas dá para perder, e este jogo ainda não foi pesquisado. Por isso o “?”."
+            ? "Não há informações sobre conquistas perdíveis neste jogo."
             : shown.length
-              ? `Dá para perder ${shown.length === 1 ? "esta" : "estas"}. Veja até quando em cada uma${whole ? "." : ". Pode faltar alguma."}`
+              ? `${shown.length === 1 ? "Esta conquista pode ser perdida." : "Estas conquistas podem ser perdidas."}${whole ? "" : " A lista pode estar incompleta."}`
               : whole
-                ? "Pesquisamos este jogo: nenhuma dá para perder."
-                : "Nenhuma confirmada até agora, mas pode faltar alguma."}{" "}
+                ? "Nenhuma conquista deste jogo pode ser perdida."
+                : "Nenhuma conquista perdível confirmada."}{" "}
           {!whole && (
             <a className="text-ink underline underline-offset-3" href={missableSearch(gameName)} target="_blank" rel="noreferrer">
               Pesquisar na internet
             </a>
           )}
-          {base !== null && !known && " Se achar alguma, abra a conquista e marque em Classificar."}
+          {base !== null && !known && " Para registrar uma, abra a conquista e selecione “Alterar tipo”."}
         </p>
       )}
       {shown.length ? (
@@ -147,7 +147,7 @@ export function AchievementList({
           ))}
         </ul>
       ) : (
-        (query || filter !== "missable") && <p className="mt-6 text-ink-2">{query ? `Nenhuma conquista com “${query}” neste filtro.` : "Nada por aqui."}</p>
+        (query || filter !== "missable") && <p className="mt-6 text-ink-2">{query ? `Nenhum resultado para “${query}” neste filtro.` : "Nenhuma conquista neste filtro."}</p>
       )}
     </div>
   );

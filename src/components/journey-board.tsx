@@ -14,7 +14,6 @@ import { cn } from "@/lib/utils";
 import { AchievementIcon, GameCover } from "./art";
 import { Mover, useDragOrder } from "./mover";
 import { ProgressBar } from "./progress-bar";
-import { Tag } from "./tags";
 import { Button } from "./ui/button";
 import { Input, Select } from "./ui/field";
 import { undoable } from "./use-action";
@@ -34,6 +33,8 @@ export interface JourneyItem {
   next: Slim[];
   groups: { category: Category; done: number; total: number }[];
 }
+/** Quantas perdíveis aparecem pelo nome. O resto fica na aba Conquistas. */
+const NAMED = 3;
 const PRIORITY = { 1: "Alta", 2: "Média", 3: "Baixa" } as const;
 
 export function JourneyBoard({ items }: { items: JourneyItem[] }) {
@@ -45,7 +46,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
   const save = (action: () => Promise<ActionResult>, preview?: JourneyItem[], done?: () => void) =>
     start(async () => {
       if (preview) setOrder(preview);
-      const r = await action().catch(() => ({ ok: false as const, error: "Sem conexão. Tente de novo." }));
+      const r = await action().catch(() => ({ ok: false as const, error: "Sem conexão. Tente novamente." }));
       if (!r.ok) toast.error(r.error);
       else done?.();
     });
@@ -65,7 +66,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
     const before = ids(order);
     arrange(
       [...order].sort((a, b) => a.entry.priority - b.entry.priority),
-      () => undoable("Lista em ordem de prioridade.", () => reorderJourney(before)),
+      () => undoable("Lista ordenada por prioridade.", () => reorderJourney(before)),
     );
   };
   const remove = ({ entry, game }: JourneyItem) => {
@@ -73,14 +74,14 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
     save(
       () => removeFromJourney(game.appId),
       order.filter((i) => i.game.appId !== game.appId),
-      () => undoable(`${game.name} saiu da lista.`, () => restoreJourney({ appId: game.appId, priority: entry.priority, targetDate: entry.targetDate, compact: entry.compact, order: before })),
+      () => undoable(`${game.name} removido da lista.`, () => restoreJourney({ appId: game.appId, priority: entry.priority, targetDate: entry.targetDate, compact: entry.compact, order: before })),
     );
   };
   const archive = ({ game }: JourneyItem) =>
     save(
       () => updateJourney({ appId: game.appId, archived: true }),
       order.filter((i) => i.game.appId !== game.appId),
-      () => undoable(`${game.name} foi para os arquivados.`, () => updateJourney({ appId: game.appId, archived: false })),
+      () => undoable(`${game.name} arquivado.`, () => updateJourney({ appId: game.appId, archived: false })),
     );
 
   const compact = (appIds: number[], on: boolean) =>
@@ -117,7 +118,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           )}
         </div>
       )}
-      {order.length === 0 && <p className="text-ink-2">Nenhum jogo ativo. Os arquivados estão abaixo.</p>}
+      {order.length === 0 && <p className="text-ink-2">Nenhum jogo ativo na lista.</p>}
       <ol className={cn("grid items-start gap-4 lg:grid-cols-2 min-[112rem]:grid-cols-3", drag && "cursor-grabbing select-none")}>
         {shown.map((item, index) => {
           const { entry, game, missable, unchecked, next, groups } = item;
@@ -156,7 +157,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                 </div>
                 <div className="relative z-10 flex shrink-0 gap-0.5">
                   {mover}
-                  <Button variant="quiet" size="icon-sm" aria-label={`Abrir ${game.name} na lista`} title="Mais detalhes" aria-expanded={false} disabled={pending} data-dobra onClick={() => fold(game.appId, false)}>
+                  <Button variant="quiet" size="icon-sm" aria-label={`Abrir ${game.name} na lista`} title="Abrir" aria-expanded={false} disabled={pending} data-dobra onClick={() => fold(game.appId, false)}>
                     <ChevronDown />
                   </Button>
                 </div>
@@ -187,16 +188,16 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                     ? done
                       ? `Todas as ${game.total} conquistas desbloqueadas`
                       : `${percent(game.unlocked, game.total)}%, ${missing === 1 ? "falta 1 conquista" : `faltam ${missing} conquistas`}`
-                    : "Buscando conquistas"}
-                  {entry.targetDate && `, meta para ${day(entry.targetDate)}`}
+                    : "Aguardando atualização"}
+                  {entry.targetDate && `, prazo em ${day(entry.targetDate)}`}
                 </p>
                 <ProgressBar unlocked={game.unlocked} total={game.total} label={`Progresso em ${game.name}`} className="mt-4" />
               </div>
               <div className="col-span-2 mt-4 grid content-start gap-4 sm:col-span-1 sm:col-start-2">
                 {missable.length > 0 && (
                   <p className="text-sm">
-                    <Tag tone="rose">Perdível</Tag>{" "}
-                    {missable.map((m, i) => (
+                    <span className="font-medium text-rose">{missable.length === 1 ? "Pode ser perdida" : `${missable.length} podem ser perdidas`}:</span>{" "}
+                    {missable.slice(0, NAMED).map((m, i) => (
                       <span key={m.apiName}>
                         {i > 0 && ", "}
                         <Link href={achievementHref(game.appId, m.apiName)} className="underline decoration-rose/50 underline-offset-4 hover:decoration-rose">
@@ -204,12 +205,20 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                         </Link>
                       </span>
                     ))}
-                    . Faça antes de avançar na história.
+                    {missable.length > NAMED && (
+                      <>
+                        {" e "}
+                        <Link href={`${gameHref(game.appId)}?aba=conquistas&filtro=missable`} className="underline decoration-rose/50 underline-offset-4 hover:decoration-rose">
+                          mais {missable.length - NAMED}
+                        </Link>
+                      </>
+                    )}
+                    . Conclua antes de avançar na história.
                   </p>
                 )}
                 {next.length > 0 && (
                   <div>
-                    <h3 className="mb-2 text-sm font-medium">Próximas</h3>
+                    <h3 className="mb-2 text-sm font-medium">Próximas conquistas</h3>
                     <ul className="flex flex-wrap gap-2">
                       {next.map((a) => (
                         <li key={a.apiName} className="min-w-0 max-w-full">
@@ -233,7 +242,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                 )}
                 {!done && unchecked > 0 && (
                   <p className="text-xs text-ink-3">
-                    {plural(unchecked, "conquista", "conquistas")} que ainda não sabemos se dá para perder.{" "}
+                    Sem informação de perdíveis para {plural(unchecked, "conquista", "conquistas")}.{" "}
                     <Link href={`${gameHref(game.appId)}?aba=roteiro`} className="text-ink-2 underline underline-offset-3">
                       Ver roteiro
                     </Link>
@@ -256,7 +265,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                     </Select>
                   </label>
                   <label className="grid gap-1 text-xs text-ink-2">
-                    Terminar até
+                    Prazo
                     <Input
                       type="date"
                       className="w-40"
@@ -270,10 +279,10 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                   {/* Guardar e tirar são coisas diferentes: cada uma com o nome escrito e longe uma da outra. */}
                   <span className="ml-auto flex flex-wrap gap-4">
                     <Button variant={done ? "primary" : "outline"} disabled={pending} onClick={() => archive(item)}>
-                      <Archive /> {done ? "Concluir" : "Arquivar"}
+                      <Archive /> Arquivar
                     </Button>
-                    <Button variant="quiet" className="px-3" aria-label={`Tirar ${game.name} da lista`} disabled={pending} onClick={() => remove(item)}>
-                      <X /> Tirar da lista
+                    <Button variant="quiet" className="px-3" aria-label={`Remover ${game.name} da lista`} disabled={pending} onClick={() => remove(item)}>
+                      <X /> Remover da lista
                     </Button>
                   </span>
                 </div>

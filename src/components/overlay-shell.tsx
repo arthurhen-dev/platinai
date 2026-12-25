@@ -44,10 +44,10 @@ export function OverlayWindowButtons() {
   if (!state) return null;
   return (
     <>
-      <Button variant="quiet" size="icon" aria-label="Configurações do overlay" title="Configurações" onClick={() => desktop()?.settings()}>
+      <Button variant="quiet" size="icon" aria-label="Configurações de overlay" title="Configurações de overlay" onClick={() => desktop()?.settings()}>
         <Settings />
       </Button>
-      <Button variant="quiet" size="icon" aria-label="Fechar painel" title={`Fechar (${state.shortcuts.toggle})`} onClick={() => desktop()?.hide()}>
+      <Button variant="quiet" size="icon" aria-label="Fechar overlay" title={`Fechar (${state.shortcuts.toggle})`} onClick={() => desktop()?.hide()}>
         <X />
       </Button>
     </>
@@ -107,7 +107,7 @@ function Shell({ demo, running, children }: { demo: boolean; running: number | n
           </p>
         )}
         {state && (
-          <Button variant="quiet" size="icon" aria-label="Deixar o próximo passo na tela" title={`Deixar o próximo passo na tela (${keys.pin})`} onClick={() => desktop()?.pin()}>
+          <Button variant="quiet" size="icon" aria-label="Fixar conquista na tela" title={`Fixar conquista na tela (${keys.pin})`} onClick={() => desktop()?.pin()}>
             <Pin />
           </Button>
         )}
@@ -117,9 +117,9 @@ function Shell({ demo, running, children }: { demo: boolean; running: number | n
       <div className="flex min-h-0 flex-1 flex-col">{children}</div>
       <footer className="hidden h-10 shrink-0 items-center gap-6 border-t border-line px-4 text-xs text-ink-2 md:flex" aria-label="Atalhos">
         {[
-          [keys.toggle, "abre e fecha o overlay"],
-          [keys.pin, "fixa a conquista na tela"],
-          [keys.step, "marca o passo como feito"],
+          [keys.toggle, "Abrir/fechar overlay"],
+          [keys.pin, "Fixar conquista na tela"],
+          [keys.step, "Concluir passo"],
         ].map(([k, label]) => (
           <span key={k} className="flex items-center gap-2">
             <kbd className="rounded-sm border border-edge px-1.5 py-0.5 font-sans font-medium text-ink">{k}</kbd> {label}

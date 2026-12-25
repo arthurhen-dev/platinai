@@ -24,20 +24,20 @@ export default async function CompletedPage() {
   return (
     <>
       <PageHeader title="Platinas">
-        {done.length ? `${plural(done.length, "jogo", "jogos")} e ${plural(total, "conquista", "conquistas")}.` : undefined}
+        {done.length ? `${plural(done.length, "jogo", "jogos")}, ${plural(total, "conquista", "conquistas")}` : undefined}
       </PageHeader>
       {done.length === 0 ? (
         <Empty
-          title="Sua primeira platina vai aparecer aqui"
+          title="Nenhuma platina ainda"
           action={
             closest && (
               <Button asChild variant="primary">
-                <Link href={gameHref(closest.appId)}>Continuar {closest.name}</Link>
+                <Link href={gameHref(closest.appId)}>Ver o que falta</Link>
               </Button>
             )
           }
         >
-          {closest ? `${closest.name} é o mais perto, com ${percent(closest.unlocked, closest.total)}%.` : "Feche 100% de um jogo e ele entra aqui."}
+          {closest ? `Mais próximo: ${closest.name}, ${percent(closest.unlocked, closest.total)}%.` : "Os jogos com todas as conquistas aparecem aqui."}
         </Empty>
       ) : (
         <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">

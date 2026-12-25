@@ -17,7 +17,7 @@ import type { Game } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Explorar jogos" };
 
-/** Quantas capas cada categoria leva antes do "Ver os…": o que cabe em uma fileira da tela mais larga. A primeira leva duas. O CSS corta na última fileira inteira. */
+/** Quantas capas cada categoria leva antes do "Ver todos": o que cabe em uma fileira da tela mais larga. A primeira leva duas. O CSS corta na última fileira inteira. */
 const preview = (i: number) => (i === 0 ? 22 : 11);
 
 function Grid({ games, owned, covers }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game>; covers: Map<number, string> }) {
@@ -79,17 +79,17 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
       {term ? (
         <section className="mt-10" aria-live="polite">
           <div className="mb-4 flex items-baseline justify-between gap-4">
-            <h2 className="display text-xl">{results.length ? `${plural(results.length, "jogo", "jogos")} com “${term}”` : `Nenhum jogo com “${term}”`}</h2>
+            <h2 className="display text-xl">{results.length ? `${plural(results.length, "resultado", "resultados")} para “${term}”` : `Nenhum resultado para “${term}”`}</h2>
             <Link href="/explorar" className="-my-2.5 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
               Limpar
             </Link>
           </div>
           {partial && (
             <p className="mb-6 text-sm text-ink-2">
-              {repo.mode === "demo" ? "Na demonstração, a busca olha só os jogos em destaque." : "A busca da Steam não respondeu. Aqui estão só os seus jogos e os destaques."}
+              {repo.mode === "demo" ? "Na demonstração, a busca inclui somente os destaques." : "A busca da Steam está indisponível. Exibindo seus jogos e os destaques."}
             </p>
           )}
-          {results.length > 0 ? <Grid games={results} owned={owned} covers={covers} /> : <p className="text-ink-2">Tente só uma palavra do nome.</p>}
+          {results.length > 0 ? <Grid games={results} owned={owned} covers={covers} /> : <p className="text-ink-2">Tente usar apenas parte do nome.</p>}
         </section>
       ) : (
         <>
@@ -100,7 +100,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
                 <h2 className="display text-xl">{s.name}</h2>
                 {!category && s.games.length > 6 && (
                   <Link href={`/explorar?categoria=${s.slug}`} className="shrink-0 -my-2.5 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
-                    Ver os {s.games.length}
+                    Ver todos ({s.games.length})
                   </Link>
                 )}
               </div>

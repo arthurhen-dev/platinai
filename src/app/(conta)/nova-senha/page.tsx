@@ -12,7 +12,7 @@ export default async function NewPasswordPage() {
   if (!repo || repo.mode === "demo") redirect("/esqueci-senha?erro=link");
   return (
     <>
-      <h1 className="display mb-6 text-3xl">Escolha a nova senha</h1>
+      <h1 className="display mb-6 text-3xl">Definir nova senha</h1>
       <NewPasswordForm />
     </>
   );

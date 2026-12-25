@@ -102,7 +102,7 @@ export function Mover({ name, index, count, grab, move }: { name: string; index:
     <M.Root open={open} onOpenChange={setOpen} modal={false}>
       <M.Trigger
         aria-label={`Mover ${name}`}
-        title="Arraste para mudar de lugar, ou clique"
+        title="Arraste ou clique para mover"
         className={cn(buttonVariants({ variant: "quiet", size: "icon-sm" }), "cursor-grab touch-none active:cursor-grabbing")}
         onPointerDown={(e) => {
           // O menu abriria já ao apertar, e aí não daria para arrastar.
@@ -117,16 +117,16 @@ export function Mover({ name, index, count, grab, move }: { name: string; index:
       <M.Portal>
         <M.Content align="end" sideOffset={6} collisionPadding={16} className="menu-in z-50 w-48 rounded-lg border border-edge bg-pop p-1.5 shadow-[0_24px_60px_-16px_rgb(0_0_0/0.6)]">
           <M.Item className={item} disabled={first} onSelect={() => move(index - 1)}>
-            <ArrowUp /> Subir
+            <ArrowUp /> Mover para cima
           </M.Item>
           <M.Item className={item} disabled={last} onSelect={() => move(index + 1)}>
-            <ArrowDown /> Descer
+            <ArrowDown /> Mover para baixo
           </M.Item>
           <M.Item className={item} disabled={first} onSelect={() => move(0)}>
-            <ArrowUpToLine /> Para o topo
+            <ArrowUpToLine /> Mover para o topo
           </M.Item>
           <M.Item className={item} disabled={last} onSelect={() => move(count - 1)}>
-            <ArrowDownToLine /> Para o fim
+            <ArrowDownToLine /> Mover para o fim
           </M.Item>
         </M.Content>
       </M.Portal>

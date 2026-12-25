@@ -44,9 +44,9 @@ export async function generateMetadata({ params }: PageProps<"/explorar/[appId]"
 }
 
 const WHY = {
-  demo: "A demonstração não está ligada à Steam, então não consegue ler as conquistas deste jogo.",
-  steam: "A Steam não respondeu. Tente de novo em instantes.",
-  limit: "Você abriu muitos jogos novos em pouco tempo. Espere alguns minutos.",
+  demo: "Conquistas indisponíveis na demonstração.",
+  steam: "A Steam não respondeu. Tente novamente em instantes.",
+  limit: "Muitos jogos abertos em pouco tempo. Aguarde alguns minutos.",
 };
 
 export default async function CatalogGamePage({ params, searchParams }: PageProps<"/explorar/[appId]">) {
@@ -59,14 +59,14 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
           <ShoppingCart aria-hidden="true" /> {offer?.free ? "Baixar grátis na Steam" : offer?.price ? `Comprar na Steam por ${offer.price}` : "Comprar na Steam"}
         </a>
       </Button>
-      {offer && offer.discount > 0 && <span className="nums text-sm font-medium">{offer.discount}% de desconto agora</span>}
+      {offer && offer.discount > 0 && <span className="nums text-sm font-medium">{offer.discount}% de desconto</span>}
     </div>
   );
   if (typeof opened === "string") {
     return (
       <>
         <h1 className="display mb-6 text-[1.75rem]">{CATALOG_NAMES.get(appId) ?? "Jogo"}</h1>
-        <Empty title="Não deu para abrir as conquistas" action={store}>
+        <Empty title="Não foi possível carregar as conquistas" action={store}>
           {WHY[opened]}
         </Empty>
       </>
@@ -94,7 +94,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
         </div>
       </div>
       {achievements.length === 0 ? (
-        <Empty title="Este jogo não tem conquistas na Steam">Não há o que platinar aqui.</Empty>
+        <Empty title="Jogo sem conquistas na Steam">Não é possível platinar este jogo.</Empty>
       ) : (
         <>
           {achievements.some((a) => a.untranslated) && <TranslateNow appId={appId} />}

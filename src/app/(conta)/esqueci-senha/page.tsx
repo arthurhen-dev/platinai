@@ -11,8 +11,8 @@ export default async function ForgotPage({ searchParams }: PageProps<"/esqueci-s
   if (localMode()) redirect("/painel");
   return (
     <>
-      <h1 className="display text-3xl">Crie uma nova senha</h1>
-      <p className="mb-6 mt-2 text-ink-2">Enviamos um link para o e-mail da sua conta. Abra-o neste mesmo navegador.</p>
+      <h1 className="display text-3xl">Redefinir senha</h1>
+      <p className="mb-6 mt-2 text-ink-2">O link será enviado para o e-mail da conta. Abra-o neste navegador.</p>
       <Notice query={await searchParams} />
       <ResetForm />
       <p className="mt-10 border-t border-line pt-5 text-sm">

@@ -6,6 +6,22 @@ const never = () => () => {};
 /** Só a janela do programa de PC tem o que ajustar aqui. No celular, estas partes não aparecem. */
 export const useInside = () => useSyncExternalStore(never, () => Boolean(window.platifyApp?.program), () => false);
 
+const KEYS = { toggle: "Shift+F1", pin: "Shift+F2", step: "Shift+F3" };
+/** Atalhos do overlay como a pessoa deixou. Fora do programa, os de fábrica. */
+export function useShortcuts() {
+  const inside = useInside();
+  const [keys, setKeys] = useState(KEYS);
+  useEffect(() => {
+    if (!inside) return;
+    const read = () => void window.platifyApp!.program().then((p) => p?.shortcuts && setKeys(p.shortcuts));
+    read();
+    // Eles mudam na janela de overlay: ao voltar dela, confere.
+    addEventListener("focus", read);
+    return () => removeEventListener("focus", read);
+  }, [inside]);
+  return keys;
+}
+
 /** Estado do aviso de conquista. undefined: fora do programa, ou uma versão dele sem esta chave. */
 export function useToasts() {
   const inside = useInside();

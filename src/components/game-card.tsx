@@ -12,7 +12,7 @@ export function stateText(g: Game): string {
   const s = gameState(g);
   if (s === "unavailable") return "Sem conquistas na Steam";
   if (s === "unread") {
-    return g.achStatus === "private" ? "Perfil privado na Steam" : g.achStatus === "error" ? "A Steam não respondeu" : "Buscando conquistas";
+    return g.achStatus === "private" ? "Perfil privado na Steam" : g.achStatus === "error" ? "A Steam não respondeu" : "Aguardando atualização";
   }
   if (s === "completed") return `${g.total} de ${g.total}`;
   return `${g.unlocked} de ${g.total}`;

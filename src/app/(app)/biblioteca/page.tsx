@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Library } from "@/components/library";
-import { Empty, PageHeader } from "@/components/page";
+import { PageHeader } from "@/components/page";
 import { PrivacyNotice } from "@/components/privacy-notice";
-import { SyncButton } from "@/components/sync";
+import { EmptyLibrary } from "@/components/sync";
 import { requireRepo } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Biblioteca" };
@@ -17,9 +17,7 @@ export default async function LibraryPage() {
       {games.length ? (
         <Library games={games} view={prefs.libraryView} sort={prefs.librarySort} />
       ) : (
-        <Empty title="Nenhum jogo por aqui" action={<SyncButton />}>
-          Toque em Atualizar para buscar seus jogos na Steam.
-        </Empty>
+        profile.libraryPublic !== false && <EmptyLibrary />
       )}
     </>
   );

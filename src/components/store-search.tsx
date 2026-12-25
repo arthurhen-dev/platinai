@@ -42,7 +42,7 @@ export function StoreSearch({ term }: { term: string }) {
       }}
     >
       <label className="relative block">
-        <span className="sr-only">Buscar na Steam inteira</span>
+        <span className="sr-only">Buscar jogo na Steam</span>
         {busy ? (
           <LoaderCircle className="absolute left-4 top-1/2 size-4 -translate-y-1/2 animate-spin text-ink-2" aria-label="Buscando" />
         ) : (

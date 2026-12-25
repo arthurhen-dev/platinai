@@ -16,17 +16,17 @@ export default async function ConnectPage({ searchParams }: PageProps<"/conectar
   return (
     <>
       <h1 className="display text-3xl">{local ? "Conecte sua Steam" : "Agora conecte sua Steam"}</h1>
-      <p className="mb-6 mt-2 text-ink-2">É de lá que vêm seus jogos, horas e conquistas. Você só faz isso uma vez.</p>
+      <p className="mb-6 mt-2 text-ink-2">Seus jogos, horas e conquistas são carregados da Steam.</p>
       <Notice query={await searchParams} />
       <Button asChild variant="primary" size="lg" className="w-full">
         <a href="/api/auth/steam">Conectar minha Steam</a>
       </Button>
       <ul className="mt-6 grid gap-3 text-sm text-ink-2">
-        <li>O login é no site da Steam. Sua senha nunca passa por aqui.</li>
-        <li>A gente só lê seus dados. Nada muda na sua Steam, e as conquistas quem faz é você.</li>
-        {local && <li>Tudo fica guardado neste PC. Não precisa criar conta.</li>}
+        <li>O login é feito no site da Steam. O Platin.ai não tem acesso à sua senha.</li>
+        <li>O Platin.ai apenas lê seus dados. Nada é alterado na Steam.</li>
+        {local && <li>Os dados ficam salvos somente neste PC.</li>}
         <li>
-          Deixe “Detalhes dos jogos” como público na Steam.{" "}
+          “Detalhes dos jogos” precisa estar público na Steam.{" "}
           <a className="text-ink underline decoration-edge underline-offset-4" href="https://steamcommunity.com/my/edit/settings" target="_blank" rel="noreferrer">
             Abrir privacidade da Steam
           </a>

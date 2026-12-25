@@ -6,9 +6,9 @@ import { getRepo } from "@/lib/session";
 /** Cópia dos dados da própria conta, em JSON. */
 export async function GET() {
   const repo = await getRepo();
-  if (!repo) return fail(401, "Entre na sua conta.");
+  if (!repo) return fail(401, "Sessão encerrada. Abra o Platin.ai novamente.");
   const profile = await repo.profile();
-  if (repo.mode === "steam" && !localMode() && !(await allow("dados", profile.id, 5, 3600))) return fail(429, "Você já baixou seus dados há pouco. Tente em uma hora.");
+  if (repo.mode === "steam" && !localMode() && !(await allow("dados", profile.id, 5, 3600))) return fail(429, "Download recente. Tente novamente em uma hora.");
   const all = new Date(0).toISOString();
   const [preferences, games, journey, goals, objectives, sessions] = await Promise.all([
     repo.preferences(),

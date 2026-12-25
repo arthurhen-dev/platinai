@@ -7,7 +7,7 @@ export default function NotFound() {
     <main className="mx-auto grid min-h-dvh max-w-xl content-center gap-3 px-6">
       <Logo />
       <h1 className="display mt-6 text-3xl">Página não encontrada</h1>
-      <p className="text-ink-2">Essa página não existe ou o jogo não está na sua conta.</p>
+      <p className="text-ink-2">A página não existe ou o jogo não está na sua biblioteca.</p>
       <div className="mt-3">
         <Button asChild variant="primary">
           <Link href="/painel">Ir para o Início</Link>

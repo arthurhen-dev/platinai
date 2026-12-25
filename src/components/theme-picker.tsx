@@ -8,12 +8,12 @@ import { cn } from "@/lib/utils";
 import { Switch } from "./ui/switch";
 
 const OPTIONS = [
-  { id: "dark", label: "Escuro", help: "O principal", icon: Moon },
-  { id: "light", label: "Claro", help: "Lilás suave", icon: Sun },
-  { id: "system", label: "Automático", help: "Segue o aparelho", icon: Monitor },
-  { id: "locadora", label: "Locadora", help: "Jogos na prateleira", icon: LibraryBig },
-  { id: "fliperama", label: "Fliperama", help: "Lista de máquina", icon: Joystick },
-  { id: "esmeralda", label: "XCaixa", help: "Grade com luz verde", icon: LayoutGrid },
+  { id: "dark", label: "Escuro", help: "Padrão", icon: Moon },
+  { id: "light", label: "Claro", help: "Lilás", icon: Sun },
+  { id: "system", label: "Automático", help: "Do sistema", icon: Monitor },
+  { id: "locadora", label: "Locadora", help: "Prateleira", icon: LibraryBig },
+  { id: "fliperama", label: "Fliperama", help: "Estilo arcade", icon: Joystick },
+  { id: "esmeralda", label: "XCaixa", help: "Grade verde", icon: LayoutGrid },
 ] as const;
 
 export function remember(name: string, value: string) {
@@ -72,7 +72,7 @@ export function MotionToggle({ initial }: { initial: boolean }) {
     <div className="group-box mt-4 flex items-center justify-between gap-6 px-4 py-4">
       <label htmlFor="animacoes" className="min-w-0">
         Animações
-        <span className="block text-sm text-ink-2">Desligue se o PC estiver lento.</span>
+        <span className="block text-sm text-ink-2">Desative para melhorar o desempenho.</span>
       </label>
       <Switch
         id="animacoes"

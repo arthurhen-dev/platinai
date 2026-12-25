@@ -13,12 +13,12 @@ const USES = [
   [["confirm"], "Abrir ou confirmar"],
   [["back"], "Voltar"],
   [["list"], "Quero platinar"],
-  [["search"], "Buscar um jogo"],
+  [["search"], "Buscar jogo"],
   [["previous", "next"], "Trocar de aba"],
-  [["pageUp", "pageDown"], "Roteiro e Conquistas. Nas outras telas, sobe e desce a página"],
+  [["pageUp", "pageDown"], "Alternar Roteiro e Conquistas ou rolar a página"],
   [["home"], "Ir para o Início"],
-  [["settings"], "Abrir os Ajustes"],
-  [["menu"], "Abrir o menu do perfil"],
+  [["settings"], "Abrir Ajustes"],
+  [["menu"], "Abrir menu do perfil"],
 ] as const;
 
 /** Escolhe o desenho dos botões. O que cada um faz é igual em todos. */
@@ -58,10 +58,10 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
       </fieldset>
       <p className="mt-4 text-sm text-ink-2">
         {chosen !== null
-          ? "Vale para qualquer controle ligado neste PC."
+          ? "Aplicado a qualquer controle conectado."
           : found
-            ? `Controle ligado: ${PADS.find((p) => p.id === found)!.label}. Se não for o seu, escolha acima.`
-            : "Ligue o controle e aperte um botão. O app reconhece qual é."}
+            ? `Controle detectado: ${PADS.find((p) => p.id === found)!.label}.`
+            : "Conecte o controle e pressione um botão para detectá-lo."}
       </p>
       <ul className="mt-6 grid gap-x-10 gap-y-3 @[30rem]:grid-cols-2">
         {USES.map(([buttons, label]) => (

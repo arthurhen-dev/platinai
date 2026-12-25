@@ -86,11 +86,11 @@ function Resend({ address }: { address: string }) {
         start(async () => {
           const r = await resendConfirmation(address);
           if (r.error) toast.error(r.error);
-          else toast.success("Enviamos outro link.");
+          else toast.success("Novo link enviado.");
         })
       }
     >
-      Enviar o link de novo
+      Reenviar link
     </button>
   );
 }

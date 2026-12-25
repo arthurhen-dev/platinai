@@ -68,7 +68,7 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
             <Settings className="size-5 text-ink-2" /> Ajustes
           </M.Item>
           <M.Item className={item} disabled={running} onSelect={() => start()}>
-            <RefreshCw className={cn("size-5 text-ink-2", running && "animate-spin")} /> {running ? "Atualizando" : "Atualizar"}
+            <RefreshCw className={cn("size-5 text-ink-2", running && "animate-spin")} /> {running ? "Atualizando" : "Atualizar jogos"}
           </M.Item>
           <M.Item
             className={cn(item, "max-lg:hidden")}

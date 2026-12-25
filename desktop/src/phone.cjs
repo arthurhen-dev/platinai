@@ -42,7 +42,7 @@ const page = (title, body) => `<!doctype html><html lang="pt-BR"><meta charset="
 <style>:root{color-scheme:dark}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:linear-gradient(160deg,#1f1633,#150f24 42%,#0a0712);color:#fff;font:17px/1.5 system-ui,sans-serif;-webkit-user-select:none;user-select:none}main{width:100%;max-width:22rem}h1{font-size:1.75rem;line-height:1.15;margin:0 0 .5rem}p{margin:0;color:#cfc6e2}input,button{width:100%;box-sizing:border-box;height:56px;border-radius:28px;font:inherit;margin-top:16px}input{border:1px solid rgb(255 255 255/.38);background:#0c0915;color:#fff;text-align:center;font-size:1.5rem;letter-spacing:.15em}button{border:0;background:#ebe3ff;color:#2a1a4a;font-weight:600}.e{color:#ffb3bf;margin-top:16px}</style>
 <main><h1>${title}</h1>${body}</main></html>`;
 const ask = (error) =>
-  page("Ligar ao seu PC", `<p>No PC, abra Ajustes, Celular, e digite o código que aparece lá.</p><form method="post" action="/parear"><input name="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="9" required autofocus aria-label="Código de 8 números"><button>Ligar</button></form>${error ? `<p class="e" role="alert">${error}</p>` : ""}`);
+  page("Código de conexão", `<p>Digite o código exibido em Ajustes &gt; Celular, no Platin.ai do PC.</p><form method="post" action="/parear"><input name="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="9" required autofocus aria-label="Código de 8 números"><button>Conectar</button></form>${error ? `<p class="e" role="alert">${error}</p>` : ""}`);
 
 class PhoneDoor {
   /** @param {{ port: number, target: number, local: () => string, secret: string, onSecret?: (s: string) => void }} o */
@@ -86,7 +86,7 @@ class PhoneDoor {
   async state() {
     if (!this.server) return { on: false };
     const ip = await this.address();
-    if (!ip) return { on: true, error: "Este PC não está em uma rede de casa. Ligue o Wi-Fi ou o cabo e tente de novo." };
+    if (!ip) return { on: true, error: "Este PC não está em uma rede local. Conecte-o à rede e tente novamente." };
     const address = `${ip}:${this.port}`;
     return { on: true, address, link: `http://${address}/parear?c=${this.secret}`, code: this.code };
   }
@@ -108,7 +108,7 @@ class PhoneDoor {
 
     if (url.pathname === "/parear") {
       const link = url.searchParams.get("c");
-      if (req.method === "GET") return link && same(link, this.secret) ? enter() : send(200, ask(link ? "Esse código venceu. Pegue o novo no PC." : ""));
+      if (req.method === "GET") return link && same(link, this.secret) ? enter() : send(200, ask(link ? "Código expirado. Use o novo código exibido no PC." : ""));
       if (req.method !== "POST" || origin !== here) return send(403, "");
       let body = "";
       for await (const chunk of req) {
@@ -117,7 +117,7 @@ class PhoneDoor {
       }
       // São 100 milhões de códigos e poucas tentativas: adivinhar não funciona.
       this.tries = this.tries.filter((t) => Date.now() - t < 10 * 60_000);
-      if (this.tries.length >= 8) return send(429, ask("Muitas tentativas. Espere 10 minutos ou gere outro código no PC."));
+      if (this.tries.length >= 8) return send(429, ask("Muitas tentativas. Aguarde 10 minutos ou gere outro código no PC."));
       const typed = (new URLSearchParams(body).get("codigo") ?? "").replace(/\D/g, "");
       if (typed.length === 8 && same(typed, this.code)) {
         // Cada código serve uma vez.
@@ -126,7 +126,7 @@ class PhoneDoor {
         return enter();
       }
       this.tries.push(Date.now());
-      return send(200, ask("Código errado. Confira no PC."));
+      return send(200, ask("Código incorreto. Confira o código exibido no PC."));
     }
 
     const cookies = String(req.headers.cookie ?? "").split(/;\s*/).filter(Boolean);
@@ -135,7 +135,7 @@ class PhoneDoor {
       return req.method === "GET" && String(req.headers.accept ?? "").includes("text/html") ? send(303, "", { location: "/parear" }) : send(401, "");
     }
     // O login da Steam acontece na janela do programa, com o endereço à vista.
-    if (url.pathname.startsWith("/api/auth/")) return send(200, page("Conecte a Steam no PC", "<p>Abra o Platin.ai no computador e toque em Conectar minha Steam. Depois volte aqui.</p><form action=\"/painel\"><button>Já conectei</button></form>"));
+    if (url.pathname.startsWith("/api/auth/")) return send(200, page("Conecte a Steam no PC", "<p>Abra o Platin.ai no PC, conecte sua Steam e volte a esta tela.</p><form action=\"/painel\"><button>Continuar</button></form>"));
 
     const inside = `http://localhost:${this.target}`;
     const headers = { ...req.headers, host: `localhost:${this.target}` };
@@ -151,7 +151,7 @@ class PhoneDoor {
       from.pipe(res);
       from.on("error", () => res.destroy());
     });
-    up.on("error", () => (res.headersSent ? res.destroy() : send(502, page("O Platin.ai está abrindo", "<p>Espere um instante e toque em tentar de novo.</p><form action=\"/painel\"><button>Tentar de novo</button></form>"))));
+    up.on("error", () => (res.headersSent ? res.destroy() : send(502, page("O Platin.ai está abrindo", "<p>Aguarde um momento e tente novamente.</p><form action=\"/painel\"><button>Tentar novamente</button></form>"))));
     res.on("close", () => up.destroy());
     req.pipe(up);
   }

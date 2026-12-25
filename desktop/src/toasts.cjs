@@ -44,7 +44,7 @@ class Toasts {
       resizable: false,
       focusable: false,
       skipTaskbar: true,
-      title: "Avisos do Platin.ai",
+      title: "Notificações do Platin.ai",
       icon: windowIcon,
       webPreferences: { preload: path.join(__dirname, "preload-toast.cjs"), sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
     });

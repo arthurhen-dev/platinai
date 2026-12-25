@@ -58,7 +58,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             {/* A próxima conquista fica à direita do progresso na tela grande e logo embaixo dele no celular. */}
             <div className={cn("max-lg:flex max-lg:flex-col", next && "lg:grid lg:grid-cols-[minmax(0,36rem)_minmax(0,28rem)] lg:items-end lg:gap-x-10")}>
               <div className="min-w-0 max-lg:contents">
-                {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)}</p>}
+                {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)} jogadas</p>}
                 {game.total > 0 && (
                   <div className="mt-6 lg:max-w-xl">
                     <div className="nums mb-2 flex items-baseline justify-between gap-4">
@@ -77,7 +77,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
                   {done && <ReplayCelebration game={game} />}
                   {state !== "unavailable" && <SyncButton appId={game.appId} />}
                 </div>
-                {done && game.completedAt && <p className="mt-3 text-sm text-done-2 max-lg:order-2">Desde {dateTime(game.completedAt)}.</p>}
+                {done && game.completedAt && <p className="mt-3 text-sm text-done-2 max-lg:order-2">Platinado em {dateTime(game.completedAt)}</p>}
               </div>
               {next && <NextUp a={next} active={game.activeApiName === next.apiName} className="mt-6 max-lg:order-1 lg:mt-0" />}
             </div>
@@ -86,18 +86,18 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
       </div>
 
       {state === "unavailable" ? (
-        <Empty title="Este jogo não tem conquistas na Steam">
-          A Steam não publica conquistas para {game.name}. Ele fica na sua biblioteca, mas não entra nas contas de 100%.
+        <Empty title="Jogo sem conquistas na Steam">
+          {game.name} permanece na biblioteca, mas não pode ser platinado.
         </Empty>
       ) : achievements.length === 0 && game.achStatus !== "private" && game.achStatus !== "error" ? (
         <ReadNow appId={game.appId}>
-          <Empty title="As conquistas ainda não foram lidas" action={<SyncButton appId={game.appId} />}>
-            A Steam não respondeu agora. Tente de novo em instantes.
+          <Empty title="Conquistas não carregadas" action={<SyncButton appId={game.appId} />}>
+            A Steam não respondeu. Tente novamente em instantes.
           </Empty>
         </ReadNow>
       ) : achievements.length === 0 ? (
         <Empty
-          title={game.achStatus === "private" ? "A Steam escondeu as conquistas deste jogo" : "As conquistas ainda não foram lidas"}
+          title={game.achStatus === "private" ? "Perfil da Steam privado" : "Conquistas não carregadas"}
           action={
             <>
               <SyncButton appId={game.appId} />
@@ -111,7 +111,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             </>
           }
         >
-          {game.achStatus === "private" ? "Deixe “Meu perfil” e “Detalhes dos jogos” públicos na Steam e atualize." : "A Steam não respondeu na última tentativa. Atualize para tentar de novo."}
+          {game.achStatus === "private" ? "Defina “Meu perfil” e “Detalhes dos jogos” como públicos na Steam e atualize." : "A Steam não respondeu. Atualize para tentar novamente."}
         </Empty>
       ) : (
         <>
@@ -119,7 +119,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
           {achievements.some((a) => a.untranslated) && <TranslateNow appId={game.appId} />}
           {(game.achStatus === "error" || game.achStatus === "private") && (
             <p className="mb-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
-              A última atualização falhou. Este é o progresso da leitura anterior.
+              Não foi possível atualizar. Exibindo o último progresso salvo.
             </p>
           )}
           <GameTabs base={`/jogo/${game.appId}`} tab={tab} />

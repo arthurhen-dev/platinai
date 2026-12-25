@@ -20,15 +20,15 @@ const ymd = z.iso.date();
 /** Valida a entrada, exige sessão e devolve um erro legível em vez de derrubar a página. */
 async function run<T>(schema: z.ZodType<T>, value: unknown, work: (repo: Repo, input: T) => Promise<void>): Promise<ActionResult> {
   const parsed = schema.safeParse(value);
-  if (!parsed.success) return { ok: false, error: "Os dados enviados são inválidos." };
+  if (!parsed.success) return { ok: false, error: "Não foi possível salvar. Verifique os dados informados." };
   const repo = await getRepo();
-  if (!repo) return { ok: false, error: "Sua sessão terminou. Entre de novo." };
+  if (!repo) return { ok: false, error: "Sessão encerrada. Abra o Platin.ai novamente." };
   try {
     await work(repo, parsed.data);
   } catch (error) {
     console.error("Falha ao salvar", error);
     const limit = error instanceof Error && error.message.startsWith("Limite");
-    return { ok: false, error: limit ? error.message : "Não foi possível salvar. Tente de novo." };
+    return { ok: false, error: limit ? error.message : "Não foi possível salvar. Tente novamente." };
   }
   revalidatePath("/", "layout");
   return { ok: true };
@@ -153,24 +153,24 @@ export async function savePreferences(input: Record<string, unknown>) {
 /** Encerra a sessão em todos os aparelhos, inclusive neste. */
 export async function leaveEverywhere(): Promise<ActionResult> {
   const { error } = await (await userClient()).auth.signOut({ scope: "global" });
-  return error ? { ok: false, error: "Não foi possível sair dos outros aparelhos. Tente de novo." } : { ok: true };
+  return error ? { ok: false, error: "Não foi possível sair dos outros aparelhos. Tente novamente." } : { ok: true };
 }
 
 /** Apaga a conta e todos os dados ligados a ela. A conta Steam não é afetada. */
 export async function deleteAccount(confirmation: string): Promise<ActionResult> {
   if (confirmation !== "EXCLUIR") return { ok: false, error: "Digite EXCLUIR para confirmar." };
   const repo = await getRepo();
-  if (!repo) return { ok: false, error: "Sua sessão terminou. Entre de novo." };
+  if (!repo) return { ok: false, error: "Sessão encerrada. Abra o Platin.ai novamente." };
   if (repo.mode === "steam") {
     const { id } = await repo.profile();
     if (localMode()) {
       const db = adminClient();
       const { error } = await db.from("profiles").delete().eq("id", id);
       const { error: again } = error ? { error } : await db.from("profiles").insert({ id });
-      return again ? { ok: false, error: "Não foi possível excluir. Tente de novo." } : { ok: true };
+      return again ? { ok: false, error: "Não foi possível excluir os dados. Tente novamente." } : { ok: true };
     }
     const { error } = await adminClient().auth.admin.deleteUser(id);
-    if (error) return { ok: false, error: "Não foi possível excluir a conta. Tente de novo." };
+    if (error) return { ok: false, error: "Não foi possível excluir a conta. Tente novamente." };
     await (await userClient()).auth.signOut({ scope: "local" });
   }
   (await cookies()).delete(DEMO_COOKIE);

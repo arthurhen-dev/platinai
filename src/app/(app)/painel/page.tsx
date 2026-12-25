@@ -9,8 +9,9 @@ import { Warning } from "@/components/guides";
 import { Notice } from "@/components/notice";
 import { NowPlaying } from "@/components/now-playing";
 import { Empty, Section } from "@/components/page";
+import { OverlayTip } from "@/components/overlay-tip";
 import { PrivacyNotice } from "@/components/privacy-notice";
-import { SyncButton } from "@/components/sync";
+import { EmptyLibrary, SyncButton } from "@/components/sync";
 import { Button } from "@/components/ui/button";
 import { dateTime, plural, rarity } from "@/lib/format";
 import { achievementHref } from "@/lib/links";
@@ -46,31 +47,34 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
       {items.length > 0 && <ConsoleHome skin={skin} items={items} />}
       <div className={items.length > 0 ? "lg:hidden" : "mx-auto max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(6.5rem+var(--head)+var(--top))]"}>
       <Notice query={query} />
+      {query.conectada === "1" && <OverlayTip />}
       <header className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex min-w-0 items-center gap-4">
           <Avatar name={profile.name} url={profile.avatarUrl} className="size-14 text-xl" />
           <div className="min-w-0">
             <h1 className="display truncate text-2xl">{profile.name}</h1>
             <p className="nums text-sm text-ink-2">
-              {plural(o.games, "jogo", "jogos")} na sua Steam
+              {plural(o.games, "jogo", "jogos")} na Steam
               {o.count.completed > 0 && `, ${plural(o.count.completed, "platinado", "platinados")}`}
             </p>
           </div>
         </div>
-        <span className="hidden lg:block">
-          <SyncButton />
-        </span>
+        {games.length > 0 && (
+          <span className="hidden lg:block">
+            <SyncButton />
+          </span>
+        )}
       </header>
 
       {profile.libraryPublic === false && <PrivacyNotice className="mt-6" />}
       <NowPlaying last={last} />
 
       {games.length === 0 ? (
-        <div className="mt-10">
-          <Empty title="Buscando seus jogos na Steam" action={<SyncButton />}>
-            Leva só um instante. Se seu perfil estiver privado, a gente mostra como liberar.
-          </Empty>
-        </div>
+        profile.libraryPublic !== false && (
+          <div className="mt-10">
+            <EmptyLibrary />
+          </div>
+        )
       ) : reading ? (
         <Section title="Seus jogos">
           <Shelf games={items.slice(0, 12).map((i) => i.game)} />
@@ -90,11 +94,11 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
                 title="Sua lista está vazia"
                 action={
                   <Button asChild>
-                    <Link href="/biblioteca">Escolher um jogo</Link>
+                    <Link href="/biblioteca">Abrir Biblioteca</Link>
                   </Button>
                 }
               >
-                Toque em “Quero platinar” em um jogo.
+                Selecione “Quero platinar” em um jogo para adicioná-lo.
               </Empty>
             )}
           </Section>
@@ -105,12 +109,12 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
           )}
           <div className="grid gap-x-10 lg:grid-cols-2">
             {missable.length > 0 && (
-              <Section title="Dá para perder">
+              <Section title="Perdíveis">
                 <div className="grid gap-2">
                   {missable.slice(0, 4).map((m) => (
                     <Link key={m.appId + m.apiName} href={achievementHref(m.appId, m.apiName)} className="block rounded-md hover:brightness-125">
                       <Warning>
-                        <span className="font-medium">{m.name}</span> dá para perder em {m.gameName}.
+                        <span className="font-medium">{m.name}</span>, em {m.gameName}
                       </Warning>
                     </Link>
                   ))}
@@ -168,7 +172,7 @@ function UnlockList({ items }: { items: { appId: number; apiName: string; name: 
               <span className="block truncate text-sm font-medium">{u.name}</span>
               <span className="block truncate text-xs text-ink-2">{u.gameName}</span>
             </span>
-            <span className="nums text-right text-xs text-ink-3">{u.unlockedAt ? dateTime(u.unlockedAt) : u.percent !== null ? `${rarity(u.percent)} têm` : ""}</span>
+            <span className="nums text-right text-xs text-ink-3">{u.unlockedAt ? dateTime(u.unlockedAt) : u.percent !== null ? `${rarity(u.percent)} dos jogadores` : ""}</span>
           </Link>
         </li>
       ))}

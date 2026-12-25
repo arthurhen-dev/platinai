@@ -21,7 +21,7 @@ export function PlayButton({ appId, name }: { appId: number; name: string }) {
     if (result && !result.error) return;
     clearTimeout(timer.current);
     setOpening(false);
-    toast.error(result?.error ?? "Não deu para abrir o jogo. Tente de novo.");
+    toast.error(result?.error ?? "Não foi possível abrir o jogo. Tente novamente.");
   };
   return (
     // aria-disabled, e não disabled: desligado de verdade, ele perderia o foco do controle.

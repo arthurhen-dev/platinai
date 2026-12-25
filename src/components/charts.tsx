@@ -13,7 +13,7 @@ export interface ChartRow {
 type Kind = "achievements" | "minutes";
 
 const show = (kind: Kind, value: number | null) =>
-  value === null ? "Duração não registrada" : kind === "minutes" ? (value === 0 ? "Nada jogado" : hours(value)) : plural(value, "conquista", "conquistas");
+  value === null ? "Duração não registrada" : kind === "minutes" ? (value === 0 ? "Sem registro" : hours(value)) : plural(value, "conquista", "conquistas");
 
 function Tip({ active, payload, kind }: { active?: boolean; payload?: readonly { payload?: ChartRow }[]; kind: Kind }) {
   const row = payload?.[0]?.payload;

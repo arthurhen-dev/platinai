@@ -59,7 +59,7 @@ export function WindowBar() {
     const result = await window.platifyApp?.install().catch(() => null);
     if (result && !result.error && !result.waiting) return; // o programa fecha sozinho
     setBusy(false);
-    if (!result?.waiting) setError(result?.error ?? "Não deu para atualizar agora. Tente de novo.");
+    if (!result?.waiting) setError(result?.error ?? "Não foi possível atualizar. Tente novamente.");
   };
   const waiting = update?.asked && update.percent !== null;
 
@@ -69,9 +69,9 @@ export function WindowBar() {
         {update && (
           <div role="status" className="absolute inset-0 flex items-center justify-center gap-4 text-sm max-sm:justify-between max-sm:pl-4 max-sm:pr-[8.5rem] sm:px-36">
             <span className="min-w-0 truncate font-medium" title={error || undefined}>
-              {error || (waiting && update.failed && "O download parou. Vou tentar de novo sozinho.") || (
+              {error || (waiting && update.failed && "Download interrompido. Uma nova tentativa será feita em instantes.") || (
                 <>
-                  <span className="max-sm:hidden">{`A versão ${update.version} do Platin.ai chegou.`}</span>
+                  <span className="max-sm:hidden">{`A versão ${update.version} do Platin.ai está disponível.`}</span>
                   <span className="sm:hidden">Versão {update.version}</span>
                 </>
               )}

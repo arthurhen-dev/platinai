@@ -134,7 +134,7 @@ public class MainActivity extends Activity {
       boolean mine = server.equals(Address.origin(url));
       if (mine && !"/api/auth/steam".equals(Uri.parse(url).getPath())) steamLogin = false;
       // Fora do Platin.ai, o endereço fica à vista: é nele que a pessoa digita a senha da Steam.
-      hostBar.setText(mine ? "" : "Você está em " + Uri.parse(url).getHost());
+      hostBar.setText(mine ? "" : "Site atual: " + Uri.parse(url).getHost());
       hostBar.setVisibility(mine ? View.GONE : View.VISIBLE);
     }
 
@@ -152,13 +152,13 @@ public class MainActivity extends Activity {
     public void onReceivedError(WebView view, int code, String description, String url) {
       web.removeCallbacks(giveUp);
       failed = true;
-      if (steamLogin && !server.equals(Address.origin(url))) showConnect("A Steam não respondeu. Toque em Abrir para voltar ao Platin.ai.");
+      if (steamLogin && !server.equals(Address.origin(url))) showConnect("A Steam não respondeu. Tente novamente.");
       else showConnect(notFound());
     }
   }
 
   private String notFound() {
-    return "Não encontrei o Platin.ai em " + server + ". Confira se o Platin.ai está aberto no PC, com “Usar no celular” ligado, e se os dois estão no mesmo Wi-Fi.";
+    return "Não foi possível conectar a " + server + ". Verifique se o Platin.ai está aberto no PC, com “Usar no celular” ativado, e se os dois estão na mesma rede Wi-Fi.";
   }
 
   private void openOutside(String url) {
@@ -166,7 +166,7 @@ public class MainActivity extends Activity {
     try {
       startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE));
     } catch (Exception e) {
-      Toast.makeText(this, "Nenhum app para abrir este link.", Toast.LENGTH_SHORT).show();
+      Toast.makeText(this, "Nenhum aplicativo disponível para abrir este link.", Toast.LENGTH_SHORT).show();
     }
   }
 
@@ -203,8 +203,8 @@ public class MainActivity extends Activity {
     logo.setImageResource(R.mipmap.ic_launcher);
     logo.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
     box.addView(logo, new LinearLayout.LayoutParams(dp(64), dp(64)));
-    box.addView(text("Ligar ao seu PC", 26, INK, true), spaced(20));
-    box.addView(text("No PC, abra o Platin.ai, vá em Ajustes, Celular, e ligue “Usar no celular”. Digite aqui o endereço que aparece lá.", 16, INK2, false), spaced(8));
+    box.addView(text("Endereço do PC", 26, INK, true), spaced(20));
+    box.addView(text("Digite o endereço exibido em Ajustes > Celular, no Platin.ai do PC.", 16, INK2, false), spaced(8));
 
     field = new EditText(this);
     field.setHint("192.168.0.10");
@@ -231,7 +231,7 @@ public class MainActivity extends Activity {
     box.addView(message, spaced(8));
 
     Button go = new Button(this);
-    go.setText("Abrir");
+    go.setText("Conectar");
     go.setAllCaps(false);
     go.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
     go.setTextColor(Color.rgb(42, 26, 74));
@@ -256,7 +256,7 @@ public class MainActivity extends Activity {
   private void submit() {
     String address = Address.clean(field.getText().toString());
     if (address == null) {
-      showMessage("Esse endereço não serve. Copie igual ao que aparece no PC, como 192.168.0.10:47616.");
+      showMessage("Endereço inválido. Exemplo: 192.168.0.10:47616.");
       return;
     }
     server = address;
@@ -270,7 +270,7 @@ public class MainActivity extends Activity {
     steamLogin = false;
     failed = false;
     loaded = false;
-    showMessage("Procurando o Platin.ai em " + server);
+    showMessage("Conectando a " + server);
     message.setTextColor(INK2);
     web.removeCallbacks(giveUp);
     web.postDelayed(giveUp, 20000);
@@ -308,13 +308,13 @@ public class MainActivity extends Activity {
               finish();
             }
           })
-          .setNeutralButton("Trocar endereço", new DialogInterface.OnClickListener() {
+          .setNeutralButton("Alterar endereço", new DialogInterface.OnClickListener() {
             @Override
             public void onClick(DialogInterface d, int which) {
               showConnect(null);
             }
           })
-          .setNegativeButton("Ficar", null)
+          .setNegativeButton("Cancelar", null)
           .show();
     }
   }

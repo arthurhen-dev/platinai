@@ -33,7 +33,7 @@ declare global {
       install(): Promise<{ error?: string; waiting?: boolean }>;
       /** Procura versão nova agora. `reached` é falso quando não deu para falar com o GitHub. */
       check(): Promise<{ update: Update | null; reached: boolean } | null>;
-      program(): Promise<{ version: string; openAtLogin: boolean; toasts?: boolean } | null>;
+      program(): Promise<{ version: string; openAtLogin: boolean; toasts?: boolean; shortcuts?: { toggle: string; pin: string; step: string } } | null>;
       openAtLogin(on: boolean): Promise<boolean | null>;
       /** Liga ou desliga o aviso de conquista. Devolve como ficou. */
       toasts(on: boolean): Promise<boolean | null>;

@@ -31,7 +31,7 @@ if (app) {
     bar.classList.toggle("nova", Boolean(update));
     if (!update) return;
     const waiting = update.asked && update.percent !== null;
-    text.textContent = waiting && update.failed ? "O download parou. Vou tentar de novo sozinho." : `A versão ${update.version} do Platin.ai chegou.`;
+    text.textContent = waiting && update.failed ? "Download interrompido. Uma nova tentativa será feita em instantes." : `A versão ${update.version} do Platin.ai está disponível.`;
     go.disabled = update.asked;
     go.textContent = waiting ? `Baixando ${update.percent}%` : update.asked ? "Atualizando" : "Atualizar agora";
   };
@@ -42,7 +42,7 @@ if (app) {
     if (result && !result.error) return; // fecha sozinho, ou espera o download
     go.disabled = false;
     go.textContent = "Atualizar agora";
-    text.textContent = result?.error ?? "Não deu para atualizar agora. Tente de novo.";
+    text.textContent = result?.error ?? "Não foi possível atualizar. Tente novamente.";
   };
   document.body.append(bar);
   app.onUpdate(show);

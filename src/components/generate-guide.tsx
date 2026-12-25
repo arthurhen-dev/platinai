@@ -14,25 +14,25 @@ export function GenerateGuide({ appId, apiName }: { appId: number; apiName: stri
     try {
       const res = await fetch("/api/guides", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ appId, apiName }) });
       const body = await res.json().catch(() => null);
-      if (!res.ok) throw new Error(body?.error ?? "Não foi possível gerar o guia.");
+      if (!res.ok) throw new Error(body?.error ?? "Não foi possível gerar o roteiro.");
       if (body.status === "not_found") return setState("none");
       router.refresh();
       setState("idle");
     } catch (error) {
-      toast.error(error instanceof Error ? error.message : "Não foi possível gerar o guia.");
+      toast.error(error instanceof Error ? error.message : "Não foi possível gerar o roteiro.");
       setState("idle");
     }
   }
   if (state === "none") {
-    return <p className="text-ink-2">A pesquisa não achou uma fonte confiável, então nenhum guia foi salvo. Use os links de pesquisa.</p>;
+    return <p className="text-ink-2">Nenhuma fonte confiável encontrada. O roteiro não foi salvo.</p>;
   }
   return (
     <div>
       <Button variant="primary" onClick={run} disabled={state === "running"}>
-        <Sparkles /> {state === "running" ? "Pesquisando fontes" : apiName ? "Pesquisar e montar guia" : "Montar guia de 100%"}
+        <Sparkles /> {state === "running" ? "Pesquisando fontes" : apiName ? "Gerar roteiro" : "Gerar roteiro de platina"}
       </Button>
       <p className="mt-2 text-sm text-ink-3" aria-live="polite">
-        {state === "running" ? "Isso pode levar alguns minutos. Mantenha esta tela aberta." : "A IA pesquisa na web e só salva o guia se houver fontes."}
+        {state === "running" ? "A geração pode levar alguns minutos. Mantenha esta tela aberta." : "Gerado por IA a partir de fontes da internet."}
       </p>
     </div>
   );

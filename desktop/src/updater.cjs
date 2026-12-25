@@ -324,7 +324,7 @@ class Updater {
       this.tag = null;
       this.onChange();
       void this.check(true);
-      return "O arquivo da atualização estragou. Estou baixando de novo, tente daqui a pouco.";
+      return "O arquivo da atualização está corrompido. Um novo download foi iniciado.";
     }
     const child = spawn(file, ["/S"], { detached: true, stdio: "ignore", cwd: path.dirname(file) });
     const failed = await new Promise((done) => {
@@ -333,7 +333,7 @@ class Updater {
     });
     if (failed) {
       console.error("Atualização", failed.message);
-      return "O Windows não deixou abrir o instalador. Tente de novo ou baixe a versão nova no GitHub.";
+      return "O Windows bloqueou o instalador. Tente novamente ou baixe a nova versão no GitHub.";
     }
     child.unref();
     return null;

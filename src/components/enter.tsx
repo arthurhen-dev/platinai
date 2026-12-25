@@ -37,7 +37,7 @@ export function DemoButton({ to = "/painel" }: { to?: "/painel" | "/overlay" }) 
         if (res?.ok) window.location.assign(to);
         else {
           setPending(false);
-          toast.error("Não consegui abrir a demonstração. Confira se APP_URL é o endereço que você está usando.");
+          toast.error("Não foi possível abrir a demonstração. Verifique o endereço do servidor.");
         }
       }}
     >

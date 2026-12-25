@@ -14,9 +14,9 @@ import { getRepo } from "@/lib/session";
 export const dynamic = "force-dynamic";
 
 const PARTS = [
-  { title: "No PC, por cima do jogo", body: "Um atalho do teclado abre o guia do que você está jogando. Quando sai uma conquista, o aviso do Platin.ai aparece logo depois do aviso da Steam." },
-  { title: "No celular, no seu bolso", body: "Cada conquista vira uma notificação, mesmo com o app fechado. Os passos que você marca em um aparelho aparecem marcados no outro." },
-  { title: "Funciona com qualquer jogo", body: "Se o jogo tem conquistas na Steam, ele funciona aqui. Todo guia mostra as fontes, e o que é estimativa aparece como estimativa." },
+  { title: "No PC, por cima do jogo", body: "Um atalho do teclado abre o roteiro do jogo atual. Cada conquista gera uma notificação na tela." },
+  { title: "No celular", body: "Cada conquista gera uma notificação. Os passos ficam sincronizados entre os aparelhos." },
+  { title: "Qualquer jogo com conquistas", body: "Todos os jogos com conquistas na Steam são compatíveis." },
 ];
 
 /** Cenário original que faz o papel do jogo por trás do painel. */
@@ -40,8 +40,8 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       <main className="grid min-h-svh place-items-center p-6 text-center">
         <div>
           <Logo />
-          <h1 className="display mt-10 text-2xl">Abra pelo programa</h1>
-          <p className="mt-2 max-w-[40ch] text-ink-2">Os seus dados só aparecem no Platin.ai deste PC e nos celulares que você ligou a ele.</p>
+          <h1 className="display mt-10 text-2xl">Abra o Platin.ai no PC</h1>
+          <p className="mt-2 max-w-[40ch] text-ink-2">Seus dados ficam disponíveis somente no programa e nos celulares conectados.</p>
         </div>
       </main>
     );
@@ -68,7 +68,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
           Não apenas jogue. Conclua.
         </h1>
         <div>
-          <p className="max-w-[46ch] text-lg text-ink-2">Conecte sua Steam, veja o que falta em cada jogo e siga o guia até 100%, no celular ou por cima do jogo.</p>
+          <p className="max-w-[46ch] text-lg text-ink-2">Conecte sua Steam, veja o que falta em cada jogo e siga o roteiro até a platina.</p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             {ready ? (
               <>
@@ -88,7 +88,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       <Notice query={await searchParams} className="mt-10" />
       {!ready && (
         <p className="mt-10 rounded-md border border-line px-4 py-3 text-sm text-ink-2">
-          Este servidor ainda não está ligado à Steam, então não dá para criar conta.
+          Servidor não configurado. A criação de contas está indisponível.
           {process.env.NODE_ENV !== "production" && <> Falta definir: {missing.join(", ")}.</>}
         </p>
       )}
@@ -99,7 +99,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
           <div className="absolute inset-0 hidden bg-black/45 sm:block" />
           <div className="absolute inset-x-[6%] bottom-0 top-[13%] hidden overflow-hidden rounded-t-lg border border-b-0 border-edge glow sm:flex">
             <div className="hidden w-64 shrink-0 border-r border-line p-3 lg:block">
-              <p className="mb-2 px-1 font-medium">7 conquistas faltam</p>
+              <p className="mb-2 px-1 font-medium">Faltam 7 conquistas</p>
               {waiting.map((a, i) => (
                 <div key={a.apiName} className={`flex items-center gap-3 rounded-md px-2 py-2 ${i === 0 ? "bg-cta text-on-cta" : ""}`}>
                   <AchievementIcon achievement={a} className="size-9" />
@@ -133,7 +133,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
             <p className="mt-2 text-lg font-medium leading-snug">Fale com o faroleiro e escolha perguntar sobre Inês.</p>
           </div>
         </div>
-        <figcaption className="mt-3 text-sm text-ink-2">O overlay por cima do jogo, com o aviso de uma conquista. Jogo e guia fictícios.</figcaption>
+        <figcaption className="mt-3 text-sm text-ink-2">Overlay com a notificação de uma conquista. Jogo e roteiro fictícios.</figcaption>
       </figure>
 
       <dl className="mt-16 grid gap-x-10 gap-y-10 md:grid-cols-3">
@@ -146,7 +146,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       </dl>
 
       <footer className="mt-20 max-w-[80ch] border-t border-line pt-6 text-sm text-ink-2">
-        O login da Steam acontece no site dela: o Platin.ai nunca vê sua senha e não desbloqueia conquistas por você. Projeto independente, sem vínculo com a Valve.
+        O login é feito no site da Steam. O Platin.ai não tem acesso à sua senha e não desbloqueia conquistas. Projeto independente, sem vínculo com a Valve.
         {env().steamKey && " Dados fornecidos pela Steam."}{" "}
         <Link href="/privacidade" className="underline decoration-edge underline-offset-4 hover:text-ink">
           Política de privacidade

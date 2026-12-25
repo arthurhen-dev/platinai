@@ -20,8 +20,8 @@ import { useUrl, useUrlText } from "./use-url";
 const FILTERS: { id: "all" | GameState; label: string }[] = [
   { id: "all", label: "Todos os jogos" },
   { id: "completed", label: "Platinados" },
-  { id: "in_progress", label: "Começados" },
-  { id: "not_started", label: "Sem começar" },
+  { id: "in_progress", label: "Iniciados" },
+  { id: "not_started", label: "Não iniciados" },
   { id: "unavailable", label: "Sem conquistas" },
 ];
 export const SORTS: { id: LibrarySort; label: string }[] = [
@@ -47,7 +47,7 @@ function Platinums({ games }: { games: Game[] }) {
         </h2>
         {done.length > SHOWN && (
           <Link href="/concluidos" className="-my-2.5 shrink-0 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
-            Ver as {done.length}
+            Ver todos ({done.length})
           </Link>
         )}
       </div>
@@ -86,7 +86,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
   const q = useDeferredValue(query.trim());
 
   const unread = games.filter((g) => gameState(g) === "unread").length;
-  const filters = unread ? [...FILTERS, { id: "unread" as const, label: "Ainda carregando" }] : FILTERS;
+  const filters = unread ? [...FILTERS, { id: "unread" as const, label: "Carregando" }] : FILTERS;
   const shown = useMemo(
     () => sortGames(games.filter((g) => (filter === "all" || gameState(g) === filter) && (!tag || g.tags.includes(tag)) && matches(g.name, q)), sort),
     [games, filter, sort, q, tag],
@@ -176,7 +176,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
         {vitrine && list.length > 0 && <h2 className="display mb-4 text-xl">Outros jogos</h2>}
         {shown.length === 0 ? (
           <div className="py-10">
-            <p>{q ? `Nenhum jogo com “${query.trim()}” neste filtro.` : "Nenhum jogo por aqui."}</p>
+            <p>{q ? `Nenhum resultado para “${query.trim()}” neste filtro.` : "Nenhum jogo neste filtro."}</p>
             <Button className="mt-4" onClick={() => (setQuery(""), set({ filtro: null, tag: null, ver: null, ate: null }))}>
               Mostrar todos os jogos
             </Button>

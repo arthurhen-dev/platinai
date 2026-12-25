@@ -158,7 +158,7 @@ function showMain(to) {
     config = { ...config, trayHint: true };
     store.save(app.getPath("userData"), config);
     if (Notification.isSupported()) {
-      new Notification({ title: "O Platin.ai continua ligado", body: `${config.shortcuts.toggle} abre o guia durante o jogo. Para sair, use o ícone perto do relógio.`, icon }).show();
+      new Notification({ title: "O Platin.ai continua em execução", body: `${config.shortcuts.toggle} abre o overlay durante o jogo. Para encerrar, use o ícone próximo ao relógio.`, icon }).show();
     }
   });
   loadMain(to);
@@ -247,7 +247,7 @@ function createOverlay() {
     maximizable: false,
     fullscreenable: false,
     skipTaskbar: true,
-    title: "Guia do Platin.ai",
+    title: "Overlay do Platin.ai",
     icon,
     webPreferences: {
       preload: path.join(__dirname, "preload.cjs"),
@@ -487,7 +487,7 @@ function openSettings() {
     width: 540,
     height: 800,
     icon,
-    title: "Configurações do Platin.ai",
+    title: "Configurações de overlay",
     autoHideMenuBar: true,
     backgroundColor: "#150f24",
     alwaysOnTop: true,
@@ -525,7 +525,7 @@ function registerShortcuts() {
   });
   updateTray();
   if (failed.length && Notification.isSupported()) {
-    new Notification({ title: "Atalho em uso por outro programa", body: `${failed.join(", ")} não funcionou. Escolha outro nas configurações.`, icon }).show();
+    new Notification({ title: "Atalho indisponível", body: `${failed.join(", ")} já está em uso por outro programa. Altere em Configurações de overlay.`, icon }).show();
   }
 }
 
@@ -571,7 +571,7 @@ ipcMain.handle("app:play", async (e, appId) => {
     await shell.openExternal(`steam://rungameid/${appId}`);
     return {};
   } catch {
-    return { error: "A Steam não abriu. Confira se ela está instalada neste PC." };
+    return { error: "Não foi possível abrir a Steam. Verifique se ela está instalada." };
   }
 });
 ipcMain.on("app:retry", (e) => isMain(e) && retry(loadMain));
@@ -596,7 +596,7 @@ async function openPhone() {
     return null;
   } catch (error) {
     console.error("Celular", error.message);
-    return "Não consegui abrir a entrada do celular. Reinicie o Platin.ai e tente de novo.";
+    return "Não foi possível ativar o acesso pelo celular. Reinicie o Platin.ai e tente novamente.";
   }
 }
 const remember = (patch) => {
@@ -642,7 +642,7 @@ function announceUpdate() {
 function tellUpdate() {
   const version = updater?.ready?.version;
   if (!version || told.version === version || watching() || state.appId || !Notification.isSupported()) return;
-  const note = new Notification({ title: `A versão ${version} do Platin.ai chegou`, body: "Clique para abrir e atualizar.", icon });
+  const note = new Notification({ title: `A versão ${version} do Platin.ai está disponível`, body: "Clique para atualizar.", icon });
   note.on("click", () => showMain());
   told = { version, note };
   note.show();
@@ -656,7 +656,7 @@ async function install() {
     return { waiting: true };
   }
   wantsUpdate = false;
-  const error = updater ? await updater.launch() : "Nenhuma atualização pronta.";
+  const error = updater ? await updater.launch() : "Nenhuma atualização disponível.";
   if (error) return { error };
   setTimeout(() => app.quit(), 300);
   return {};
@@ -674,7 +674,7 @@ ipcMain.handle("app:check", async (e) => {
   return { update: publicUpdate(), reached: updater.reached };
 });
 
-ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin, toasts: config.toasts } : null));
+ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin, toasts: config.toasts, shortcuts: config.shortcuts } : null));
 /** A mesma chave da janela de overlay, também em Ajustes: desligada sem querer, ninguém achava. */
 ipcMain.handle("app:toasts", (e, on) => {
   if (!isMain(e)) return null;
@@ -698,21 +698,21 @@ ipcMain.on("settings:close", (e) => {
 ipcMain.on("settings:test", (e, corner) => {
   if (!isSettings(e)) return;
   const { corner: safe } = store.normalize({ corner }, config);
-  toasts.push({ kicker: "Aviso de teste", name: "Nome da conquista", detail: "É assim que ela aparece durante o jogo.", iconUrl: null, corner: safe });
+  toasts.push({ kicker: "Teste de notificação", name: "Nome da conquista", detail: "Exemplo de notificação durante o jogo.", iconUrl: null, corner: safe });
 });
 ipcMain.handle("settings:save", (e, value) => {
   if (!isSettings(e)) return null;
-  if (!store.cleanUrl(value?.serverUrl)) return { error: "Endereço inválido. Use https://, ou http:// só para este PC ou a rede de casa.", field: "serverUrl" };
+  if (!store.cleanUrl(value?.serverUrl)) return { error: "Endereço inválido. Use https:// ou, na rede local, http://.", field: "serverUrl" };
   const keys = Object.entries(value?.shortcuts ?? {});
   const bad = keys.find(([, k]) => !store.validShortcut(k));
-  if (bad) return { error: "Esse atalho não serve. Use uma tecla F ou combine com Ctrl, Alt ou Shift.", field: bad[0] };
-  if (new Set(keys.map(([, k]) => k)).size !== keys.length) return { error: "Cada ação precisa de um atalho diferente.", field: "toggle" };
+  if (bad) return { error: "Atalho inválido. Use uma tecla F ou uma combinação com Ctrl, Alt ou Shift.", field: bad[0] };
+  if (new Set(keys.map(([, k]) => k)).size !== keys.length) return { error: "Defina um atalho diferente para cada ação.", field: "toggle" };
   const taken = keys.find(([, k]) => {
     const free = globalShortcut.register(k, () => {});
     globalShortcut.unregister(k);
     return !free;
   });
-  if (taken) return { error: `${taken[1]} já é usado por outro programa. Escolha outro.`, field: taken[0] };
+  if (taken) return { error: `${taken[1]} já está em uso por outro programa. Escolha outro atalho.`, field: taken[0] };
   applyConfig(store.normalize(value, config));
   return { ok: true };
 });
@@ -763,9 +763,9 @@ function updateTray() {
   tray.setContextMenu(
     Menu.buildFromTemplate([
       { label: "Abrir o Platin.ai", click: () => showMain() },
-      { label: `Guia por cima do jogo\t${config.shortcuts.toggle}`, click: () => setMode("panel") },
-      { label: "Configurações", click: openSettings },
-      ...(updater?.ready ? [{ label: `Atualizar para ${updater.ready.version}`, click: () => void install() }] : []),
+      { label: `Abrir overlay\t${config.shortcuts.toggle}`, click: () => setMode("panel") },
+      { label: "Configurações de overlay", click: openSettings },
+      ...(updater?.ready ? [{ label: `Atualizar para a versão ${updater.ready.version}`, click: () => void install() }] : []),
       { type: "separator" },
       { label: "Sair do Platin.ai", click: () => app.quit() },
     ]),

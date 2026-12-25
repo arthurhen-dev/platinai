@@ -93,7 +93,7 @@ $("form").addEventListener("submit", async (e) => {
   document.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
   const result = await window.settings.save(values());
   if (result?.ok) return window.settings.close();
-  $("error").textContent = result?.error ?? "Não foi possível salvar.";
+  $("error").textContent = result?.error ?? "Não foi possível salvar. Tente novamente.";
   if (result?.field) {
     $(result.field).setAttribute("aria-invalid", "true");
     $(result.field).focus();

@@ -14,7 +14,7 @@ export default async function SignUpPage({ searchParams }: PageProps<"/criar-con
   return (
     <>
       <h1 className="display text-3xl">Crie sua conta</h1>
-      <p className="mb-6 mt-2 text-ink-2">Leva um minuto. Depois é só conectar sua Steam.</p>
+      <p className="mb-6 mt-2 text-ink-2">Após criar a conta, conecte sua Steam.</p>
       <Notice query={await searchParams} />
       <SignUpForm />
       <p className="mt-10 border-t border-line pt-5 text-sm text-ink-2">

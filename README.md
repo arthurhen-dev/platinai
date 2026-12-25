@@ -37,7 +37,7 @@ No iPhone funciona pelo Safari, com o mesmo código. Use só em uma rede em que 
 |---|---|
 | `Shift+F1` | Abrir/fechar overlay |
 | `Shift+F2` | Fixar conquista na tela |
-| `Shift+F3` | Marcar passo do guia como feito |
+| `Shift+F3` | Concluir passo |
 
 O jogo precisa estar em janela ou em tela cheia sem bordas. O programa não injeta nada no jogo e não lê a memória dele. Mesmo assim, em jogos com anti-cheat, confira as regras antes de usar.
 

@@ -14,8 +14,8 @@ function DemoNote({ status }: { status: PlatinumGuide["status"] }) {
   if (status !== "demo") return null;
   return (
     <p className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-2">
-      <Tag tone="dashed">Guia de exemplo</Tag>
-      <span>Conteúdo fictício, só para mostrar como um guia aparece.</span>
+      <Tag tone="dashed">Roteiro de exemplo</Tag>
+      <span>Conteúdo fictício.</span>
     </p>
   );
 }
@@ -71,7 +71,7 @@ export function GuideView({ guide }: { guide: Guide }) {
         </ol>
       </div>}
       <Bullets title="Dicas" items={guide.tips} />
-      <Bullets title="Onde costuma dar errado" items={guide.pitfalls} />
+      <Bullets title="Erros comuns" items={guide.pitfalls} />
     </div>
   );
 }
@@ -157,7 +157,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                             {a.missable && !a.unlocked && <Tag tone="rose">Perdível</Tag>}
                           </span>
                           {a.unlocked ? (
-                            <span className="nums block text-sm text-done-2">Feita{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
+                            <span className="nums block text-sm text-done-2">Desbloqueada{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
                           ) : (
                             <>
                               <span className="leitura block text-sm text-ink-2">{a.how ?? describe(a)}</span>
@@ -184,7 +184,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                     );
                   })}
                 </ul>
-                {s.items.length > LIMIT && <p className="nums text-sm text-ink-2">E mais {s.items.length - LIMIT} na aba Conquistas.</p>}
+                {s.items.length > LIMIT && <p className="nums text-sm text-ink-2">Mais {s.items.length - LIMIT} na aba Conquistas</p>}
               </div>
             </details>
           </li>
@@ -192,7 +192,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
       </ol>
       {loose.length > 0 && (
         <p className="leitura border-l-2 border-edge pl-3 text-sm text-ink-2">
-          {plural(loose.length, "conquista pendente ficou", "conquistas pendentes ficaram")} fora deste roteiro: {loose.map((a) => a.name).join(", ")}.
+          {plural(loose.length, "conquista pendente", "conquistas pendentes")} fora deste roteiro: {loose.map((a) => a.name).join(", ")}.
         </p>
       )}
     </div>

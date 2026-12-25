@@ -22,7 +22,7 @@ export function Checklist({ appId, apiName, items, guideSteps }: { appId: number
   const apply = (c: Change, action: () => Promise<ActionResult>) =>
     start(async () => {
       change(c);
-      const result = await action().catch(() => ({ ok: false as const, error: "Sem conexão. Tente de novo." }));
+      const result = await action().catch(() => ({ ok: false as const, error: "Sem conexão. Tente novamente." }));
       if (!result.ok) toast.error(result.error);
     });
   const toggle = (i: ChecklistItem) => apply({ type: "toggle", id: i.id }, () => updateStep({ id: i.id, done: !i.done }));
@@ -33,7 +33,7 @@ export function Checklist({ appId, apiName, items, guideSteps }: { appId: number
     <div>
       {list.length > 0 && (
         <p className="nums mb-2 text-sm text-ink-2" aria-live="polite">
-          {done} de {list.length} {list.length === 1 ? "passo feito" : "passos feitos"}
+          {done} de {list.length} {list.length === 1 ? "passo concluído" : "passos concluídos"}
         </p>
       )}
       <ul>
@@ -66,7 +66,7 @@ export function Checklist({ appId, apiName, items, guideSteps }: { appId: number
       </ul>
       {missing.length > 0 && (
         <Button className="mt-3" onClick={() => apply({ type: "add", bodies: missing }, () => addSteps({ appId, apiName, bodies: missing }))}>
-          <ListPlus /> Usar os passos do guia
+          <ListPlus /> Usar os passos do roteiro
         </Button>
       )}
       <form
@@ -79,7 +79,7 @@ export function Checklist({ appId, apiName, items, guideSteps }: { appId: number
           apply({ type: "add", bodies: [body] }, () => addSteps({ appId, apiName, bodies: [body] }));
         }}
       >
-        <Input value={text} onChange={(e) => setText(e.target.value)} maxLength={500} placeholder="Escreva um passo" aria-label="Novo passo" />
+        <Input value={text} onChange={(e) => setText(e.target.value)} maxLength={500} placeholder="Adicionar passo" aria-label="Novo passo" />
         <Button type="submit" size="icon" aria-label="Adicionar passo">
           <Plus />
         </Button>

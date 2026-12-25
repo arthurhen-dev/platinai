@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     id: "/painel", // o programa de PC reconhece o servidor por este id (desktop/src/server.cjs)
     name: "Platin.ai",
     short_name: "Platin.ai",
-    description: "Guias e progresso das suas conquistas da Steam.",
+    description: "Roteiros e progresso das conquistas da Steam.",
     lang: "pt-BR",
     start_url: "/painel",
     scope: "/",

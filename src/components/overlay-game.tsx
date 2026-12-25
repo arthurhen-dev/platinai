@@ -31,7 +31,7 @@ export function MissingList({ appId, items }: { appId: number; items: MissingIte
   return (
     <aside className="hidden w-72 shrink-0 flex-col border-r border-line lg:flex" aria-label="Conquistas que faltam">
       <div className="px-3 pb-2 pt-3">
-        <h2 className="nums mb-2 px-1 font-medium">{plural(items.length, "conquista falta", "conquistas faltam")}</h2>
+        <h2 className="nums mb-2 px-1 font-medium">{items.length === 1 ? "Falta" : "Faltam"} {plural(items.length, "conquista", "conquistas")}</h2>
         {items.length > 8 && (
           <label className="relative block">
             <span className="sr-only">Buscar conquista</span>
@@ -51,14 +51,14 @@ export function MissingList({ appId, items }: { appId: number; items: MissingIte
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-medium">{i.name}</span>
                   <span className={cn("nums block truncate text-xs", on ? "text-on-cta" : i.missable ? "text-rose" : "text-ink-2")}>
-                    {i.active ? "Aparecendo no jogo" : i.missable ? "Dá para perder" : i.percent !== null ? `${rarity(i.percent)} dos jogadores` : "Raridade desconhecida"}
+                    {i.active ? "Fixada na tela" : i.missable ? "Perdível" : i.percent !== null ? `${rarity(i.percent)} dos jogadores` : "Raridade não informada"}
                   </span>
                 </span>
               </Link>
             </li>
           );
         })}
-        {shown.length === 0 && <li className="px-2 py-3 text-sm text-ink-2">Nenhuma com “{query}”.</li>}
+        {shown.length === 0 && <li className="px-2 py-3 text-sm text-ink-2">Nenhum resultado para “{query}”.</li>}
       </ul>
     </aside>
   );
@@ -95,22 +95,22 @@ export function SessionPanel({
   const list = now.length ? now : latest;
   return (
     <aside className="hidden w-64 shrink-0 overflow-y-auto border-l border-line p-4 xl:block" aria-label="Sua sessão">
-      <h2 className="font-medium">{playing ? "Esta sessão" : "Este jogo não está aberto"}</h2>
+      <h2 className="font-medium">{playing ? "Esta sessão" : "Jogo fechado"}</h2>
       {playing && (
         <dl className="mt-3 grid grid-cols-2 divide-x divide-line overflow-hidden rounded-md border border-line">
           <Stat label="de jogo" value={minutes === null ? "–" : hours(minutes)} />
           <Stat label={now.length === 1 ? "conquista" : "conquistas"} value={String(now.length)} strong={now.length > 0} />
         </dl>
       )}
-      <h3 className="mt-6 text-sm font-medium">Nos últimos 7 dias</h3>
+      <h3 className="mt-6 text-sm font-medium">Últimos 7 dias</h3>
       <dl className="mt-2 grid grid-cols-2 divide-x divide-line overflow-hidden rounded-md border border-line">
         <Stat label="de jogo" value={hours(weekMinutes)} />
         <Stat label={weekUnlocks === 1 ? "conquista" : "conquistas"} value={String(weekUnlocks)} />
       </dl>
-      <p className="nums mt-3 text-sm text-ink-2">{hours(playtimeMinutes)} no total, segundo a Steam.</p>
+      <p className="nums mt-3 text-sm text-ink-2">{hours(playtimeMinutes)} no total</p>
       {list.length > 0 && (
         <>
-          <h3 className="mb-1 mt-6 text-sm font-medium">{now.length ? "Saíram agora" : "Últimas que você fez"}</h3>
+          <h3 className="mb-1 mt-6 text-sm font-medium">{now.length ? "Desbloqueadas nesta sessão" : "Últimas conquistas"}</h3>
           <ul>
             {list.slice(0, 5).map((u) => (
               <li key={u.apiName}>

@@ -9,18 +9,18 @@
   <h2>Atalhos</h2>
   <label><span>Abrir/fechar overlay</span><input id="toggle" type="text" readonly data-shortcut /></label>
   <label><span>Fixar conquista na tela</span><input id="pin" type="text" readonly data-shortcut /></label>
-  <label><span>Marcar passo do guia como feito</span><input id="step" type="text" readonly data-shortcut /></label>
-  <small>Clique em um campo e aperte as teclas.</small>
-  <h2>Avisos e cartão</h2>
+  <label><span>Concluir passo</span><input id="step" type="text" readonly data-shortcut /></label>
+  <small>Selecione um campo e pressione as teclas.</small>
+  <h2>Exibição no jogo</h2>
   <label class="check"><input id="toasts" type="checkbox" /> Notificar conquistas</label>
-  <small id="off" hidden>Desligado: o app não avisa quando você faz uma conquista.</small>
+  <small id="off" hidden>Somente a notificação da Steam será exibida.</small>
   <div class="grid">
     <label><span>Canto da tela</span><select id="corner"><option value="top-right">Superior direito</option><option value="top-left">Superior esquerdo</option><option value="bottom-right">Inferior direito</option><option value="bottom-left">Inferior esquerdo</option></select></label>
     <label><span>Delay da notificação: <output id="delayOut"></output> s</span><input id="toastDelay" type="range" min="0" max="15" step="1" /></label>
   </div>
-  <label><span>Opacidade do cartão: <output id="opacityOut"></output>%</span><input id="cardOpacity" type="range" min="0.8" max="1" step="0.05" /></label>
-  <div class="row"><button type="button" id="test">Testar aviso</button></div>
-  <small>Se não aparecer no jogo, mude a tela dele para “sem borda”.</small>
+  <label><span>Opacidade da conquista fixada: <output id="opacityOut"></output>%</span><input id="cardOpacity" type="range" min="0.8" max="1" step="0.05" /></label>
+  <div class="row"><button type="button" id="test">Testar notificação</button></div>
+  <small>Se a notificação não aparecer, use o modo “sem borda” no jogo.</small>
   <div id="serverRow">
     <h2>Servidor</h2>
     <label><span>Endereço do Platin.ai</span><input id="serverUrl" type="url" required spellcheck="false" /></label>
@@ -30,7 +30,7 @@
 </form>
 <dialog id="leave" aria-labelledby="leaveTitle" aria-describedby="leaveText">
   <h2 id="leaveTitle">Salvar antes de sair?</h2>
-  <p id="leaveText">As alterações não serão salvas.</p>
+  <p id="leaveText">As alterações não salvas serão perdidas.</p>
   <div class="row"><button class="primary" type="button" id="leaveSave">Salvar</button><button type="button" id="leaveDiscard">Desfazer alterações</button></div>
 </dialog>
 <script src="settings.js"></script>

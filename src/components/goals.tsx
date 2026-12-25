@@ -29,14 +29,14 @@ export function GoalForm() {
       }}
     >
       <label className="grid gap-1 text-xs text-ink-2">
-        Chegar a
+        Quantidade
         <Input name="target" type="number" inputMode="numeric" min={1} max={1000000} required placeholder="10" className="w-24" />
       </label>
       <label className="grid gap-1 text-xs text-ink-2">
         Tipo
         <Select name="kind" wrap="w-44">
-          <option value="games">jogos platinados</option>
-          <option value="achievements">conquistas</option>
+          <option value="games">Jogos platinados</option>
+          <option value="achievements">Conquistas</option>
         </Select>
       </label>
       <label className="grid gap-1 text-xs text-ink-2">
@@ -50,10 +50,10 @@ export function GoalForm() {
   );
 }
 
-export function RemoveGoal({ id }: { id: string }) {
+export function RemoveGoal({ id, name }: { id: string; name: string }) {
   const [pending, run] = useAction();
   return (
-    <Button variant="quiet" size="icon" className="-mr-2 -mt-2" aria-label="Remover meta" title="Remover meta" disabled={pending} onClick={() => run(() => removeCompletionGoal(id))}>
+    <Button variant="quiet" size="icon" className="-mr-2 -mt-2" aria-label={`Remover meta: ${name}`} title="Remover meta" disabled={pending} onClick={() => run(() => removeCompletionGoal(id))}>
       <X />
     </Button>
   );

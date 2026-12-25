@@ -10,7 +10,7 @@ const game = (request: Request) => {
 /** Conquista em foco e o próximo passo, para o cartão fixado do overlay. */
 export async function GET(request: Request) {
   const repo = await getRepo();
-  if (!repo) return fail(401, "Entre na sua conta.");
+  if (!repo) return fail(401, "Sessão encerrada. Abra o Platin.ai novamente.");
   const appId = game(request);
   if (!appId) return fail(400, "Jogo inválido.");
   return Response.json({ focus: await getFocus(repo, appId) });
@@ -20,7 +20,7 @@ export async function GET(request: Request) {
 export async function POST(request: Request) {
   if (!sameOrigin(request)) return fail(403, "Origem não permitida.");
   const repo = await getRepo();
-  if (!repo) return fail(401, "Entre na sua conta.");
+  if (!repo) return fail(401, "Sessão encerrada. Abra o Platin.ai novamente.");
   const appId = game(request);
   if (!appId) return fail(400, "Jogo inválido.");
   const done = await completeStep(repo, appId);

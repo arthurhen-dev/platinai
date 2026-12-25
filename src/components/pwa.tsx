@@ -57,7 +57,7 @@ export function InstallApp() {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- só o navegador sabe a plataforma
     setPlatform(standalone ? "installed" : /iphone|ipad/i.test(navigator.userAgent) ? "ios" : "other");
   }, []);
-  if (platform === "installed") return <p className="text-sm text-ink-2">Você já está usando o app instalado.</p>;
+  if (platform === "installed") return <p className="text-sm text-ink-2">O aplicativo já está instalado.</p>;
   if (event) {
     return (
       <Button variant="primary" onClick={() => event.prompt()}>

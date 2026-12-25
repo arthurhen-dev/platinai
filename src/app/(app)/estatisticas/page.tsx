@@ -51,7 +51,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
     return (
       <>
         <PageHeader title="Estatísticas" />
-        <Empty title="Sem números por enquanto">Atualize seus jogos para ver suas estatísticas.</Empty>
+        <Empty title="Sem estatísticas">Atualize os jogos para gerar as estatísticas.</Empty>
       </>
     );
   }
@@ -71,7 +71,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
       <div className="mt-10">
         <ActivityPanel
           activity={buildActivity({ sessions, unlocks, now })}
-          hoursNote={fortnight > 0 ? `Pela Steam, foram ${hours(fortnight)} nas últimas duas semanas.` : null}
+          hoursNote={fortnight > 0 ? `Últimas duas semanas, segundo a Steam: ${hours(fortnight)}` : null}
         />
       </div>
 
@@ -80,8 +80,8 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
           <div className="mb-10 flex items-center gap-4">
             <Ring unlocked={average.percent} total={100} size={72} />
             <p className="max-w-[44ch] text-ink-2">
-              Você costuma fazer <strong className="font-semibold text-ink">{average.percent}% das conquistas</strong> dos jogos que começa. É a média de{" "}
-              {plural(average.games, "jogo", "jogos")}.
+              <strong className="block font-semibold text-ink">{average.percent}% de conclusão média</strong>
+              {plural(average.games, "jogo iniciado", "jogos iniciados")}
             </p>
           </div>
         )}
@@ -94,14 +94,14 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
 
       <div className="grid gap-x-10 lg:grid-cols-2">
         <Section title="Raridade das suas conquistas">
-          <p className="-mt-2 mb-6 text-sm text-ink-2">Quantos jogadores também têm cada conquista que você fez.</p>
+          <p className="-mt-2 mb-6 text-sm text-ink-2">Percentual de jogadores que também desbloquearam.</p>
           <RankedBars rows={rare} />
         </Section>
         <Section title="Mais jogados">
           {most.length ? (
             <RankedBars rows={most.map((g) => ({ label: g.name, value: g.playtimeMinutes }))} format={hours} />
           ) : (
-            <p className="text-ink-2">A Steam não mostrou suas horas. Elas podem estar ocultas na privacidade do perfil.</p>
+            <p className="text-ink-2">Horas indisponíveis. Verifique a privacidade do perfil na Steam.</p>
           )}
         </Section>
       </div>
@@ -120,11 +120,11 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
                         {num(g.target)} {g.kind === "games" ? "jogos platinados" : "conquistas"}
                       </p>
                       <p className="nums text-sm text-ink-2">
-                        {reached ? "Meta alcançada" : `${num(value)} até agora, faltam ${num(g.target - value)}`}
-                        {g.deadline && !reached && `, prazo em ${day(g.deadline)}`}
+                        {reached ? "Meta concluída" : `${num(value)} de ${num(g.target)}`}
+                        {g.deadline && !reached && `, até ${day(g.deadline)}`}
                       </p>
                     </div>
-                    <RemoveGoal id={g.id} />
+                    <RemoveGoal id={g.id} name={`${num(g.target)} ${g.kind === "games" ? "jogos platinados" : "conquistas"}`} />
                   </div>
                   <ProgressBar unlocked={Math.min(value, g.target)} total={g.target} label="Progresso da meta" className="mt-3" />
                 </li>
@@ -162,7 +162,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
             ))}
           </ul>
         ) : (
-          <p className="text-ink-2">Nada por aqui ainda.</p>
+          <p className="text-ink-2">Nenhuma conquista registrada.</p>
         )}
         <div className="mt-6 flex gap-2">
           {page > 1 && (
@@ -186,7 +186,7 @@ function Ladder({ title, reached, next, value, unit }: { title: string; reached:
   return (
     <div>
       <h3 className="font-medium">{title}</h3>
-      <p className="nums mb-3 text-sm text-ink-2">{next ? `Próximo marco: ${plural(next, ...unit)}. Faltam ${num(next - value)}.` : "Você já passou por todos."}</p>
+      <p className="nums mb-3 text-sm text-ink-2">{next ? `Próximo marco: ${plural(next, ...unit)}. Faltam ${num(next - value)}.` : "Todos os marcos foram alcançados."}</p>
       <ol className="flex gap-2">
         {steps.map((s) => (
           <li key={s} className={cn("display nums flex h-12 min-w-0 flex-1 items-center justify-center rounded-sm text-base", s <= value ? "plate text-bg" : "border border-dashed border-edge text-ink-2")}>

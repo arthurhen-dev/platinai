@@ -32,8 +32,8 @@ export function LibraryStrip({ games }: { games: Game[] }) {
       </ul>
       <p className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-xs text-ink-2">
         <span className="flex items-center gap-2"><span className="plate size-2.5" />Platinado</span>
-        <span className="flex items-center gap-2"><span className="size-2.5 bg-blue" />Começado</span>
-        <span>Cada barra é um jogo com conquistas.</span>
+        <span className="flex items-center gap-2"><span className="size-2.5 bg-blue" />Iniciado</span>
+        <span>Cada barra representa um jogo.</span>
       </p>
     </div>
   );

@@ -28,23 +28,23 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
   if (!a) notFound();
 
   const by = (origin: string) =>
-    origin === "user" ? "definido por você" : origin === "estimate" ? "estimativa pelo texto" : a.facts?.sourceUrl ? "confirmado por fonte" : "dado de exemplo";
-  const fromGuide = guide ? (guide.status === "verified" ? "segundo o guia" : guide.status === "demo" ? "dado de exemplo" : "segundo o guia, não revisado") : "";
+    origin === "user" ? "definido por você" : origin === "estimate" ? "estimativa" : a.facts?.sourceUrl ? undefined : "dado de exemplo";
+  const fromGuide = guide?.status === "demo" ? "dado de exemplo" : undefined;
   const missable = a.missable ?? guide?.missable ?? null;
   const online = a.onlineOrigin === "verified" ? a.online : (guide?.online ?? a.online);
   const difficulty = a.facts?.difficulty ?? guide?.difficulty ?? null;
   const minutes = a.facts?.estMinutes ?? guide?.estMinutes ?? null;
   const details: [string, string, string?][] = [
-    ["Raridade", a.percent === null ? "A Steam não informa" : `${rarity(a.percent)} dos jogadores`],
+    ["Raridade", a.percent === null ? "Não informada" : `${rarity(a.percent)} dos jogadores`],
     ["Tipo", CATEGORY_LABEL[a.category], by(a.categoryOrigin)],
     [
       "Perdível",
-      missable === null ? "Não confirmado" : missable ? "Sim" : "Não",
+      missable === null ? "Não informado" : missable ? "Sim" : "Não",
       a.missableOrigin ? by(a.missableOrigin) : missable !== null ? fromGuide : undefined,
     ],
-    ["Multiplayer ou coop", online ? "Sim" : guide?.online === false || a.onlineOrigin === "verified" ? "Não" : "Não mencionado", online && guide?.online == null ? by(a.onlineOrigin) : undefined],
-    ["Dificuldade", difficulty ? `${difficulty} de 5` : "Ainda não sabemos", difficulty ? (a.facts?.difficulty ? by("verified") : fromGuide) : undefined],
-    ["Tempo", minutes ? `Cerca de ${hours(minutes)}` : "Ainda não sabemos", minutes ? "estimativa" : undefined],
+    ["Online ou cooperativa", online ? "Sim" : guide?.online === false || a.onlineOrigin === "verified" ? "Não" : "Não informado", online && guide?.online == null ? by(a.onlineOrigin) : undefined],
+    ["Dificuldade", difficulty ? `${difficulty} de 5` : "Não informada", difficulty ? (a.facts?.difficulty ? by("verified") : fromGuide) : undefined],
+    ["Tempo", minutes ? `Cerca de ${hours(minutes)}` : "Não informado", minutes ? "estimativa" : undefined],
   ];
 
   return (
@@ -88,20 +88,19 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
           ) : (
             <div className="grid gap-6">
               <p className="leitura text-ink-2">
-                Ainda não pesquisamos esta conquista. Pesquise nos sites abaixo e anote os passos na sua lista.
+                Esta conquista ainda não tem instruções. Consulte os sites abaixo.
               </p>
               {repo.mode === "steam" && canResearch() && <GenerateGuide appId={appId} apiName={apiName} />}
             </div>
           )}
-          <h3 className="mb-3 mt-10 font-medium">Pesquisar esta conquista</h3>
+          <h3 className="mb-3 mt-10 font-medium">Pesquisar na internet</h3>
           <SearchLinks game={game.name} achievement={a.original?.name ?? a.name} />
           {a.facts?.sourceUrl && (
             <p className="mt-4 text-sm text-ink-2">
-              Classificação confirmada em{" "}
+              Fonte:{" "}
               <a className="text-ink underline underline-offset-3" href={a.facts.sourceUrl} target="_blank" rel="noreferrer">
                 {new URL(a.facts.sourceUrl).hostname}
               </a>
-              .
             </p>
           )}
         </section>

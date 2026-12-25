@@ -42,5 +42,6 @@ export async function GET(request: Request) {
     console.error("Falha ao abrir a sessão com a Steam", error);
     return go(`${back}?erro=sessao`);
   }
-  return go(overlay ? "/overlay?entrou=1" : "/painel");
+  // Na primeira conexão pelo programa, o Início ensina o atalho do overlay.
+  return go(overlay ? "/overlay?entrou=1" : mine && !again ? "/painel?conectada=1" : "/painel");
 }

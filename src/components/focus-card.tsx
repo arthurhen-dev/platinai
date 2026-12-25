@@ -56,9 +56,9 @@ export function useFocus(appId: number | null, visible: boolean) {
       .catch(() => null);
     busy.current = false;
     last.current = Date.now();
-    if (!body) return setFlash({ text: "Não salvou. Tente de novo.", bad: true });
+    if (!body) return setFlash({ text: "Não foi possível salvar. Tente novamente.", bad: true });
     setFocus(body.focus);
-    setFlash(body.done ? { text: `Feito: ${body.done}` } : { text: "Nenhum passo para concluir.", bad: true });
+    setFlash(body.done ? { text: `Concluído: ${body.done}` } : { text: "Nenhum passo para concluir.", bad: true });
   });
   return { focus, flash, reload: load };
 }
@@ -71,11 +71,11 @@ export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus |
   return (
     <div className="flex h-dvh flex-col overflow-hidden rounded-lg border border-edge glow px-4 pb-3 pt-3.5" role="status">
       {!running ? (
-        <p className="my-auto text-lg font-medium">Abra um jogo pela Steam para ver o próximo passo aqui.</p>
+        <p className="my-auto text-lg font-medium">Abra um jogo pela Steam para ver o próximo passo.</p>
       ) : focus === undefined ? (
-        <p className="my-auto text-lg font-medium text-ink-2">Buscando o próximo passo</p>
+        <p className="my-auto text-lg font-medium text-ink-2">Carregando</p>
       ) : !focus ? (
-        <p className="my-auto text-lg font-medium">Ainda não temos este jogo. Atualize seus jogos no app.</p>
+        <p className="my-auto text-lg font-medium">Jogo não encontrado. Atualize os jogos no Platin.ai.</p>
       ) : (
         <>
           <div className="flex items-center gap-3">
@@ -101,26 +101,26 @@ export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus |
             ) : focus.step ? (
               focus.step.body
             ) : focus.finished ? (
-              "Passos feitos! Agora falta a Steam liberar."
+              "Passos concluídos. Aguardando o registro da Steam."
             ) : a ? (
-              (a.description ?? "Conquista secreta. A Steam não conta como fazer.")
+              (a.description ?? "Conquista oculta. A Steam não informa como desbloquear.")
             ) : (
-              "Platinado! Não falta mais nada."
+              "Todas as conquistas desbloqueadas."
             )}
           </p>
           <div className="mt-auto flex items-center gap-x-4 gap-y-1 text-xs text-ink-2">
             {a?.missable ? (
               <span className="flex min-w-0 items-center gap-2 truncate text-rose">
-                <TriangleAlert className="size-3.5 shrink-0" aria-hidden="true" /> Dá para perder
+                <TriangleAlert className="size-3.5 shrink-0" aria-hidden="true" /> Perdível
               </span>
             ) : null}
             {focus.step && (
               <span className="shrink-0">
-                <kbd className={hint}>{shortcuts.step}</kbd> conclui
+                <kbd className={hint}>{shortcuts.step}</kbd> Concluir
               </span>
             )}
             <span className="shrink-0">
-              <kbd className={hint}>{shortcuts.toggle}</kbd> abre
+              <kbd className={hint}>{shortcuts.toggle}</kbd> Overlay
             </span>
           </div>
         </>
