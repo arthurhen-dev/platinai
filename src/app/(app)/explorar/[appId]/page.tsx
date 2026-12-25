@@ -84,7 +84,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
             <GameCover game={game} large />
           </span>
           <div className="min-w-0 flex-1">
-          <h1 className="brutal text-[2.125rem] sm:text-6xl">{game.name}</h1>
+          <h1 className="brutal text-[2.125rem] text-title sm:text-6xl">{game.name}</h1>
           <p className="nums mt-2 text-ink-2">
             {achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}
           </p>

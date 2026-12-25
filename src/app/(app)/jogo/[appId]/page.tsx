@@ -51,7 +51,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             <GameCover game={game} large />
           </span>
           <div className="min-w-0 flex-1">
-            <h1 className="brutal text-[2.125rem] sm:text-6xl">{game.name}</h1>
+            <h1 className="brutal text-[2.125rem] text-title sm:text-6xl">{game.name}</h1>
             {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)}</p>}
             {game.total > 0 && (
               <div className="mt-5 max-w-xl">

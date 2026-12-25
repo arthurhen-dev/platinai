@@ -1,4 +1,9 @@
 {
+  "1.5.3": [
+    "Tema claro: o nome do jogo agora é roxo e dá para ler em cima de qualquer imagem",
+    "Início: o fundo não fica mais forte demais depois de passar por vários jogos",
+    "Início: o topo da tela não tem mais uma faixa atrás do relógio"
+  ],
   "1.5.2": [
     "Início: a imagem de fundo muda junto com a capa, sem atraso",
     "Passando rápido pelos jogos, o fundo acompanha cada um",

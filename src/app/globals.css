@@ -17,6 +17,8 @@
   --color-line: rgb(214 198 255 / 0.13);
   --color-edge: rgb(214 198 255 / 0.32);
   --color-ink: #f4f0fb;
+  /* Nome do jogo sobre a imagem. */
+  --color-title: var(--color-ink);
   --color-ink-2: #cfc6e2;
   --color-ink-3: #aba0c4;
   --color-blue: #a58ee6;
@@ -50,6 +52,7 @@
   --color-line: rgb(72 44 134 / 0.15);
   --color-edge: rgb(72 44 134 / 0.36);
   --color-ink: #1c1132;
+  --color-title: #4719ab;
   --color-ink-2: #44365f;
   --color-ink-3: #5a4b77;
   --color-blue: #6d47c4;
@@ -552,11 +555,18 @@ html:has([data-overlay]) body::before {
 /* Fundo da página do jogo: duas cópias embaçadas entram conforme a página rola. O borrão é leve: o jogo continua reconhecível. */
 .backdrop {
   --s: 0;
+  /* Onde começa o nome do jogo: em janela baixa ele sobe, e o véu precisa subir junto. */
+  --nome: calc(4.5rem + clamp(7rem, 100dvh - 37rem, 34dvh));
   position: fixed;
   inset: 0;
   z-index: -1;
   overflow: hidden;
   background: var(--color-bg);
+}
+@media (min-width: 64rem) {
+  .backdrop {
+    --nome: calc(var(--pad) + clamp(5rem, 100dvh - 39rem, 42dvh));
+  }
 }
 /* Todas as camadas têm a mesma medida, para não duplicar a imagem na troca, e passam da borda para o borrão cobrir a tela inteira. */
 .backdrop .scene,
@@ -586,7 +596,7 @@ html:has([data-overlay]) body::before {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, transparent 14%, color-mix(in srgb, var(--color-bg) calc(var(--fade, 92%) - var(--s) * 36%), transparent) var(--end, 76%)),
+    linear-gradient(to bottom, transparent min(14%, var(--nome) - 16rem), color-mix(in srgb, var(--color-bg) calc(var(--fade, 92%) - var(--s) * 36%), transparent) min(var(--end, 76%), var(--nome) + var(--reach, 10rem))),
     linear-gradient(to right, transparent, color-mix(in srgb, var(--color-bg) calc(var(--s) * 50%), transparent) 27% 73%, transparent),
     color-mix(in srgb, var(--color-bg) min(var(--veil-max, 66%), calc(var(--veil, 18%) + var(--s) * 130%)), transparent);
 }
@@ -596,6 +606,7 @@ html:has([data-overlay]) body::before {
   --veil: 10%;
   --fade: 96%;
   --end: 60%;
+  --reach: 3rem;
 }
 @media (prefers-color-scheme: light) {
   [data-theme="system"] .backdrop {
@@ -603,6 +614,7 @@ html:has([data-overlay]) body::before {
     --veil: 10%;
     --fade: 96%;
     --end: 60%;
+    --reach: 3rem;
   }
 }
 
@@ -904,9 +916,11 @@ html:not([data-controle]) .so-controle {
 html:has([data-stage]) .veil-bottom {
   display: none;
 }
-/* No Início a imagem é a tela: basta escurecer o bastante para ler o relógio. */
-html:has([data-stage]) .veil-top {
-  opacity: 0.5;
+/* No Início de tela grande o véu do topo é o da própria imagem (.stage-art), atrás das capas. */
+@media (min-width: 64rem) {
+  html:has([data-stage]) .veil-top {
+    display: none;
+  }
 }
 
 /* O Voltar do topo, na tela grande: entra quando o da página sai de vista. */
@@ -994,6 +1008,8 @@ html:has([data-stage]) .veil-top {
  * opacity e mask na própria imagem dariam o mesmo resultado, mas refeito a cada quadro do giro.
  */
 .stage-art {
+  --haze: 56%;
+  --halo: linear-gradient(transparent, transparent);
   isolation: isolate;
 }
 .stage-art::before {
@@ -1011,6 +1027,17 @@ html:has([data-stage]) .veil-top {
   inset: 0;
   z-index: 4;
   background:
+    /* Atrás da marca, do relógio e dos botões da janela: some aos poucos, sem faixa. */
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-bg) var(--haze), transparent) 0%,
+      color-mix(in srgb, var(--color-bg) calc(var(--haze) * 0.9), transparent) 6%,
+      color-mix(in srgb, var(--color-bg) calc(var(--haze) * 0.62), transparent) 12%,
+      color-mix(in srgb, var(--color-bg) calc(var(--haze) * 0.3), transparent) 18%,
+      color-mix(in srgb, var(--color-bg) calc(var(--haze) * 0.09), transparent) 24%,
+      transparent 30%
+    ),
+    var(--halo),
     linear-gradient(to right, color-mix(in srgb, var(--color-bg) 72%, transparent), transparent 16% 84%, color-mix(in srgb, var(--color-bg) 72%, transparent)),
     linear-gradient(to top, color-mix(in srgb, var(--color-bg) 70%, transparent), transparent 26%);
 }
@@ -1019,6 +1046,21 @@ html:has([data-stage]) .veil-top {
   mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 0.5) 4%, #000 11% 89%, rgb(0 0 0 / 0.5) 96%, transparent);
 }
 @utility light-stage {
+  /* A sombra da capa cai em cima do nome: preta, ela o apagaria. */
+  & [data-stage] {
+    --drop: rgb(40 20 84 / 0.55);
+  }
+  /* Texto escuro pede fundo claro: além do véu, uma luz macia atrás do nome do jogo e da porcentagem. */
+  & .stage-art {
+    --haze: 78%;
+    --halo: radial-gradient(
+      54% 21% at 50% 64%,
+      color-mix(in srgb, var(--color-bg) 72%, transparent) 0%,
+      color-mix(in srgb, var(--color-bg) 64%, transparent) 42%,
+      color-mix(in srgb, var(--color-bg) 28%, transparent) 74%,
+      transparent 100%
+    );
+  }
   & .stage-art::before {
     mask-image: linear-gradient(to bottom, transparent 34%, rgb(0 0 0 / 0.7) 58%, rgb(0 0 0 / 0.8));
   }

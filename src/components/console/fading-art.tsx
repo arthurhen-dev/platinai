@@ -219,8 +219,11 @@ export function FadingArt({ game, games, sharp = true, className }: { game: Game
 
   return (
     <span className={cn("absolute inset-0 isolate block overflow-hidden", className)} aria-hidden="true">
-      {games.map((g) => asked.has(g.appId) && <Picture key={keyOf(g.appId, "light")} game={g} kind="light" onReady={onReady} hold={hold} />)}
-      {games.map((g) => fulls.has(g.appId) && <Picture key={keyOf(g.appId, "full")} game={g} kind="full" onReady={onReady} hold={hold} />)}
+      {/* Um grupo só delas: a ordem das imagens cresce a cada troca e não pode passar por cima do véu que deixa o texto legível. */}
+      <span className="absolute inset-0 isolate block">
+        {games.map((g) => asked.has(g.appId) && <Picture key={keyOf(g.appId, "light")} game={g} kind="light" onReady={onReady} hold={hold} />)}
+        {games.map((g) => fulls.has(g.appId) && <Picture key={keyOf(g.appId, "full")} game={g} kind="full" onReady={onReady} hold={hold} />)}
+      </span>
     </span>
   );
 }

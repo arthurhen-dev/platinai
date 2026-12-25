@@ -18,6 +18,12 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.5.3": {
+    changes: [
+      { title: "Nome do jogo em roxo", text: "No tema claro, o nome se destaca e dá para ler em cima de qualquer imagem.", image: "nome.webp" },
+    ],
+    more: ["No Início, o fundo não fica mais forte demais depois de passar por vários jogos", "O topo da tela não tem mais uma faixa atrás do relógio"],
+  },
   "1.5.2": {
     changes: [
       { title: "Fundo junto com a capa", text: "No Início, a imagem de trás começa a mudar no mesmo instante em que as capas giram.", image: "fundo.webp" },

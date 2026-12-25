@@ -141,7 +141,7 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
       <FadingArt game={game} games={games} className="stage-art" />
       <div className="relative -mb-[7dvh] mt-[7dvh] h-[56dvh] w-full">
         {/* A sombra é uma só, parada no centro: redesenhar uma por capa a cada quadro pesa. */}
-        <span className="absolute left-1/2 top-[6dvh] aspect-2/3 h-[44dvh] -translate-x-1/2 rounded-lg shadow-[0_36px_70px_-24px_#000]" aria-hidden="true" />
+        <span className="absolute left-1/2 top-[6dvh] aspect-2/3 h-[44dvh] -translate-x-1/2 rounded-lg shadow-[0_36px_70px_-24px_var(--drop,#000)]" aria-hidden="true" />
         <ul ref={row} className="stage-row relative size-full py-[6dvh] [perspective:1400px]">
           {items.map(({ game: g }, i) => {
             // Este estilo é só o da primeira pintura. Depois dela quem posiciona é o useCarousel.
@@ -180,7 +180,7 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
       </div>
       <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center" aria-live="polite">
         {/* Nome comprido diminui para caber em uma linha. */}
-        <h1 className="brutal w-full truncate" style={{ fontSize: `clamp(1.75rem, min(8.4dvh, ${Math.round(1420 / Math.max(12, game.name.length)) / 10}vw), 6.75rem)` }}>
+        <h1 className="brutal w-full truncate text-title" style={{ fontSize: `clamp(1.75rem, min(8.4dvh, ${Math.round(1420 / Math.max(12, game.name.length)) / 10}vw), 6.75rem)` }}>
           {game.name}
         </h1>
         <div className="mt-[1.8dvh] flex items-center gap-4 text-lg">
