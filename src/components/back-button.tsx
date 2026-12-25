@@ -81,7 +81,7 @@ export function BackRow() {
   }, [path]);
   if (isTab(path)) return null;
   return (
-    <div ref={row} data-volta className={cn("w-fit max-lg:hidden", hasArt(path) ? "mt-(--art-back)" : "-mt-3 mb-5")}>
+    <div ref={row} data-volta className={cn("w-fit max-lg:hidden", hasArt(path) ? "mt-(--art-back)" : "-mt-3 mb-6")}>
       <BackFace />
     </div>
   );

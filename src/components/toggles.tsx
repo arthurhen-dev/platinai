@@ -1,19 +1,20 @@
 "use client";
 
 import { Check, ListPlus, MonitorCheck, MonitorPlay } from "lucide-react";
-import { addToJourney, removeFromJourney, setFocus } from "@/app/actions";
+import { addToJourney, removeFromJourney, restoreJourney, setFocus } from "@/app/actions";
+import type { JourneyEntry } from "@/lib/types";
 import { useDesktop } from "./desktop";
 import { Button } from "./ui/button";
-import { useAction } from "./use-action";
+import { undoable, useAction } from "./use-action";
 
 /** Uma conquista por jogo aparece no cartão fixado do PC. Escolher outra troca a anterior. */
-export function FocusToggle({ appId, apiName, name, active, compact }: { appId: number; apiName: string; name: string; active: boolean; compact?: boolean }) {
+export function FocusToggle({ appId, apiName, name, active, compact, quiet }: { appId: number; apiName: string; name: string; active: boolean; /** Só o ícone */ compact?: boolean; /** Já há um botão principal na mesma tela */ quiet?: boolean }) {
   const [pending, run] = useAction();
   const pin = useDesktop()?.shortcuts.pin ?? "Shift+F2";
   const label = active ? "Parar de mostrar no jogo" : "Mostrar no jogo";
   return (
     <Button
-      variant={compact || active ? "outline" : "primary"}
+      variant={compact || quiet || active ? "outline" : "primary"}
       size={compact ? "icon" : "md"}
       aria-label={`${label}: ${name}`}
       title={label}
@@ -26,10 +27,22 @@ export function FocusToggle({ appId, apiName, name, active, compact }: { appId: 
   );
 }
 
-export function JourneyToggle({ appId, inJourney, second }: { appId: number; inJourney: boolean; /** Já há um botão principal ao lado */ second?: boolean }) {
+/** `journey`: a lista inteira, para devolver o jogo ao mesmo lugar quando a pessoa desfaz. */
+export function JourneyToggle({ appId, journey, second }: { appId: number; journey: JourneyEntry[]; /** Já há um botão principal ao lado */ second?: boolean }) {
   const [pending, run] = useAction();
-  return inJourney ? (
-    <Button data-lista disabled={pending} onClick={() => run(() => removeFromJourney(appId), "Tirado da sua lista.")}>
+  const entry = journey.find((j) => j.appId === appId && !j.archivedAt);
+  return entry ? (
+    <Button
+      data-lista
+      title="Tirar da sua lista"
+      disabled={pending}
+      onClick={() =>
+        run(
+          () => removeFromJourney(appId),
+          () => undoable("Tirado da sua lista.", () => restoreJourney({ appId, priority: entry.priority, targetDate: entry.targetDate, compact: entry.compact, order: journey.map((j) => j.appId) })),
+        )
+      }
+    >
       <Check /> Na sua lista
     </Button>
   ) : (

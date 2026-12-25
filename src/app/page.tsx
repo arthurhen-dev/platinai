@@ -40,7 +40,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       <main className="grid min-h-svh place-items-center p-6 text-center">
         <div>
           <Logo />
-          <h1 className="display mt-8 text-2xl">Abra pelo programa</h1>
+          <h1 className="display mt-10 text-2xl">Abra pelo programa</h1>
           <p className="mt-2 max-w-[40ch] text-ink-2">Os seus dados só aparecem no Platin.ai deste PC e nos celulares que você ligou a ele.</p>
         </div>
       </main>
@@ -63,7 +63,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
           </Button>
         )}
       </div>
-      <div className="mt-14 grid items-end gap-8 lg:mt-20 lg:grid-cols-[1.25fr_1fr]">
+      <div className="mt-10 grid items-end gap-10 lg:mt-20 lg:grid-cols-[1.25fr_1fr]">
         <h1 className="display text-[2.75rem] leading-[1.02] sm:text-6xl lg:text-[4.75rem]">
           Não apenas jogue. Conclua.
         </h1>
@@ -85,15 +85,15 @@ export default async function Home({ searchParams }: PageProps<"/">) {
           </div>
         </div>
       </div>
-      <Notice query={await searchParams} className="mt-8" />
+      <Notice query={await searchParams} className="mt-10" />
       {!ready && (
-        <p className="mt-8 rounded-md border border-line px-4 py-3 text-sm text-ink-2">
+        <p className="mt-10 rounded-md border border-line px-4 py-3 text-sm text-ink-2">
           Este servidor ainda não está ligado à Steam, então não dá para criar conta.
           {process.env.NODE_ENV !== "production" && <> Falta definir: {missing.join(", ")}.</>}
         </p>
       )}
 
-      <figure className="mt-14">
+      <figure className="mt-10">
         <div className="dark-tokens relative h-[30rem] overflow-hidden rounded-lg text-ink sm:h-[38rem]" aria-hidden="true" inert>
           <Scene />
           <div className="absolute inset-0 hidden bg-black/45 sm:block" />
@@ -108,7 +108,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
               ))}
             </div>
             <div className="min-w-0 flex-1 p-5">
-              <div className="mb-5 flex items-center gap-3">
+              <div className="mb-6 flex items-center gap-3">
                 <Ring unlocked={9} total={16} />
                 <div>
                   <p className="display text-lg">O Último Cartógrafo</p>
@@ -118,7 +118,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
               <PlatinumGuideView guide={sample} achievements={achievements.filter((a) => a.position < 12)} base={null} />
             </div>
           </div>
-          <div className="absolute right-3 top-3 flex w-[min(23rem,calc(100%-1.5rem))] items-center gap-3.5 overflow-hidden rounded-lg border border-edge glow p-3">
+          <div className="absolute right-3 top-3 flex w-[min(23rem,calc(100%-1.5rem))] items-center gap-4 overflow-hidden rounded-lg border border-edge glow p-3">
             <AchievementIcon achievement={{ ...achievements[8], unlocked: true }} className="size-16 bg-blue" />
             <div className="min-w-0">
               <p className="text-sm font-semibold text-blue-ink">Conquista desbloqueada</p>
@@ -129,14 +129,14 @@ export default async function Home({ searchParams }: PageProps<"/">) {
           </div>
           <div className="absolute inset-x-3 bottom-3 rounded-lg border border-edge glow p-4 sm:hidden">
             <p className="font-semibold">Carta para Inês</p>
-            <p className="text-[0.8125rem] text-ink-2">Passo 2 de 5</p>
+            <p className="text-xs text-ink-2">Passo 2 de 5</p>
             <p className="mt-2 text-lg font-medium leading-snug">Fale com o faroleiro e escolha perguntar sobre Inês.</p>
           </div>
         </div>
         <figcaption className="mt-3 text-sm text-ink-2">O overlay por cima do jogo, com o aviso de uma conquista. Jogo e guia fictícios.</figcaption>
       </figure>
 
-      <dl className="mt-16 grid gap-x-12 gap-y-8 md:grid-cols-3">
+      <dl className="mt-16 grid gap-x-10 gap-y-10 md:grid-cols-3">
         {PARTS.map((p) => (
           <div key={p.title}>
             <dt className="display text-lg">{p.title}</dt>

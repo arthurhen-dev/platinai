@@ -21,7 +21,7 @@ function Field({ state, name, label, hint, ...props }: { state: AuthState; name:
   const note = wrong ? state.error : hint;
   return (
     <div>
-      <label htmlFor={id} className="mb-1.5 block text-sm font-medium">
+      <label htmlFor={id} className="mb-2 block text-sm font-medium">
         {label}
       </label>
       <span className="relative block">
@@ -52,7 +52,7 @@ function Field({ state, name, label, hint, ...props }: { state: AuthState; name:
         )}
       </span>
       {note && (
-        <p id={`${id}-nota`} className={`mt-1.5 text-sm ${wrong ? "text-rose" : "text-ink-2"}`} role={wrong ? "alert" : undefined}>
+        <p id={`${id}-nota`} className={`mt-2 text-sm ${wrong ? "text-rose" : "text-ink-2"}`} role={wrong ? "alert" : undefined}>
           {note}
         </p>
       )}
@@ -122,7 +122,7 @@ export function SignUpForm() {
     );
   }
   return (
-    <form action={action} className="grid gap-5">
+    <form action={action} className="grid gap-6">
       <General state={state} />
       <Field state={state} name="email" label="E-mail" autoComplete="email" inputMode="email" defaultValue={state.email} />
       <Field state={state} name="password" label="Senha" hint="Pelo menos 8 caracteres. Não use a senha da Steam." autoComplete="new-password" minLength={8} />
@@ -141,7 +141,7 @@ export function SignUpForm() {
 export function SignInForm({ overlay }: { overlay?: boolean }) {
   const [state, action, pending] = useActionState<AuthState, FormData>(signIn, {});
   return (
-    <form action={action} className="grid gap-5">
+    <form action={action} className="grid gap-6">
       <General state={state} />
       {state.unconfirmed && state.email && (
         <p className="-mt-3 text-sm text-ink-2">
@@ -165,7 +165,7 @@ export function ResetForm() {
   const [state, action, pending] = useActionState<AuthState, FormData>(requestReset, {});
   if (state.sentTo) return <Sent address={state.sentTo}>Se houver uma conta com este e-mail, o link para criar uma nova senha foi para</Sent>;
   return (
-    <form action={action} className="grid gap-5">
+    <form action={action} className="grid gap-6">
       <General state={state} />
       <Field state={state} name="email" label="E-mail" autoComplete="email" inputMode="email" defaultValue={state.email} />
       <Submit pending={pending} idle="Enviar link" busy="Enviando" />
@@ -176,7 +176,7 @@ export function ResetForm() {
 export function NewPasswordForm() {
   const [state, action, pending] = useActionState<AuthState, FormData>(setPassword, {});
   return (
-    <form action={action} className="grid gap-5">
+    <form action={action} className="grid gap-6">
       <General state={state} />
       <Field state={state} name="password" label="Nova senha" hint="Pelo menos 8 caracteres." autoComplete="new-password" minLength={8} />
       <Submit pending={pending} idle="Salvar senha" busy="Salvando" />

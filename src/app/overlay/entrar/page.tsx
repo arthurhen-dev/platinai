@@ -20,7 +20,7 @@ export default async function OverlayEnter({ searchParams }: PageProps<"/overlay
         </span>
       </div>
       <main className="min-h-0 overflow-y-auto px-6 pb-7 pt-4">
-        <Notice query={await searchParams} className="mb-5" />
+        <Notice query={await searchParams} className="mb-6" />
         {!ready ? (
           <>
             <h1 className="display text-2xl">Este servidor ainda não foi configurado</h1>

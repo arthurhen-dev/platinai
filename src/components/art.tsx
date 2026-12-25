@@ -246,7 +246,7 @@ export function EmptyScene({ appId, name }: { appId: number; name: string }) {
 /** O jogo não tem imagem nenhuma na Steam: o nome, nas cores do app. */
 function PlainCover({ name, small }: { name: string; small?: boolean }) {
   return (
-    <span className="@container absolute inset-0 block bg-linear-to-br from-[#4a3580] to-[#140d26] text-white [--color-ink:#fff]">
+    <span className="@container absolute inset-0 block bg-linear-to-br from-(--capa-a) to-(--capa-b) text-white [--color-ink:#fff]">
       <span className="flex size-full flex-col items-center justify-center gap-[7cqw] p-[9cqw] text-center">
         <Mark className={small ? "size-[46cqw]" : "size-[26cqw]"} />
         {!small && <span className="display line-clamp-4 text-[11cqw] leading-[1.1]">{name}</span>}

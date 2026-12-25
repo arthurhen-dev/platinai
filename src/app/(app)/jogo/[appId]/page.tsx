@@ -7,6 +7,7 @@ import { ReplayCelebration } from "@/components/celebration";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTabs, parseTab } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
+import { NextUp } from "@/components/next-up";
 import { Empty } from "@/components/page";
 import { PlayButton } from "@/components/play-button";
 import { ProgressBar } from "@/components/progress-bar";
@@ -16,6 +17,7 @@ import { TranslateNow } from "@/components/translate-now";
 import { Button } from "@/components/ui/button";
 import { dateTime, hours } from "@/lib/format";
 import { gameState, percent } from "@/lib/progress";
+import { nextSteps } from "@/lib/roadmap";
 import { requireRepo } from "@/lib/session";
 import { cn } from "@/lib/utils";
 import { inWindow } from "@/lib/window";
@@ -37,7 +39,8 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
   const { repo, game } = await load(params);
   const asked = (await searchParams).aba;
   const state = gameState(game);
-  const [achievements, journey, window] = await Promise.all([repo.achievements(game.appId), repo.journey(), inWindow()]);
+  const [achievements, journey, window, guide] = await Promise.all([repo.achievements(game.appId), repo.journey(), inWindow(), repo.platinumGuide(game.appId)]);
+  const next = nextSteps(achievements, 1, game.activeApiName, guide)[0];
   // Todo jogo tem roteiro. Platinado, abre nas conquistas.
   const tab = parseTab(asked) ?? (state === "completed" ? "conquistas" : "roteiro");
   const done = state === "completed";
@@ -51,27 +54,33 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             <GameCover game={game} large />
           </span>
           <div className="min-w-0 flex-1">
-            <h1 className="brutal text-[2.125rem] text-title sm:text-6xl">{game.name}</h1>
-            {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)}</p>}
-            {game.total > 0 && (
-              <div className="mt-5 max-w-xl">
-                <div className="nums mb-2 flex items-baseline justify-between gap-4">
-                  <span className="display text-3xl">{percent(game.unlocked, game.total)}%</span>
-                  <span className="text-right text-sm text-ink-2">
-                    {game.unlocked} de {game.total}
-                  </span>
+            <h1 className="brutal text-3xl text-title sm:text-6xl">{game.name}</h1>
+            {/* A próxima conquista fica à direita do progresso na tela grande e logo embaixo dele no celular. */}
+            <div className={cn("max-lg:flex max-lg:flex-col", next && "lg:grid lg:grid-cols-[minmax(0,36rem)_minmax(0,28rem)] lg:items-end lg:gap-x-10")}>
+              <div className="min-w-0 max-lg:contents">
+                {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)}</p>}
+                {game.total > 0 && (
+                  <div className="mt-6 lg:max-w-xl">
+                    <div className="nums mb-2 flex items-baseline justify-between gap-4">
+                      <span className="display text-3xl">{percent(game.unlocked, game.total)}%</span>
+                      <span className="text-right text-sm text-ink-2">
+                        {game.unlocked} de {game.total}
+                      </span>
+                    </div>
+                    <ProgressBar unlocked={game.unlocked} total={game.total} label="Progresso nas conquistas" className="h-1.5" />
+                  </div>
+                )}
+                <GameTags tags={game.tags.slice(0, 4)} className={cn("max-lg:order-2", next ? "mt-4 max-lg:mt-6" : "mt-4")} />
+                <div className="mt-6 flex flex-wrap gap-2 max-lg:order-2">
+                  {window && <PlayButton appId={game.appId} name={game.name} />}
+                  {!done && state !== "unavailable" && <JourneyToggle second={window} appId={game.appId} journey={journey} />}
+                  {done && <ReplayCelebration game={game} />}
+                  {state !== "unavailable" && <SyncButton appId={game.appId} />}
                 </div>
-                <ProgressBar unlocked={game.unlocked} total={game.total} label="Progresso nas conquistas" className="h-1.5" />
+                {done && game.completedAt && <p className="mt-3 text-sm text-done-2 max-lg:order-2">Desde {dateTime(game.completedAt)}.</p>}
               </div>
-            )}
-            <GameTags tags={game.tags.slice(0, 4)} className="mt-4" />
-            <div className="mt-5 flex flex-wrap gap-2">
-              {window && <PlayButton appId={game.appId} name={game.name} />}
-              {!done && state !== "unavailable" && <JourneyToggle second={window} appId={game.appId} inJourney={journey.some((j) => j.appId === game.appId && !j.archivedAt)} />}
-              {done && <ReplayCelebration game={game} />}
-              {state !== "unavailable" && <SyncButton appId={game.appId} />}
+              {next && <NextUp a={next} active={game.activeApiName === next.apiName} className="mt-6 max-lg:order-1 lg:mt-0" />}
             </div>
-            {done && game.completedAt && <p className="mt-3 text-sm text-done-2">Desde {dateTime(game.completedAt)}.</p>}
           </div>
         </div>
       </div>

@@ -34,7 +34,7 @@ export function PhoneLink() {
       </div>
       {phone?.error && <p className="mt-3 text-sm text-rose">{phone.error}</p>}
       {phone?.on && phone.address && (
-        <div className="mt-5 flex flex-wrap items-center gap-6">
+        <div className="mt-6 flex flex-wrap items-center gap-6">
           <Code text={phone.link!} />
           <div className="min-w-0 flex-1 basis-64">
             <p>Aponte a câmera do celular para o código.</p>

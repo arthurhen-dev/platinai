@@ -9,7 +9,7 @@ import type { Skin } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { Mark } from "../logo";
 import { BackButton, BackRow, useBack } from "../back-button";
-import { Heading, ITEMS, type Me, TABS, useActive } from "../nav";
+import { Heading, type Me, TABS, useActive } from "../nav";
 import { useAction } from "../use-action";
 import { Clock, Dock, ProfileMenu, TopBar } from "./chrome";
 import { PadButton } from "./buttons";
@@ -20,7 +20,7 @@ import { PadKeyboard } from "./pad-keyboard";
 /** O que cada botão faz, com o desenho do controle da pessoa. */
 function Hints({ pad, className }: { pad: Pad; className?: string }) {
   return (
-    <ul className={cn("flex items-center gap-5 whitespace-nowrap text-sm text-ink-2 max-lg:hidden", className)} aria-label="Botões do controle">
+    <ul className={cn("flex items-center gap-6 whitespace-nowrap text-sm text-ink-2 max-lg:hidden", className)} aria-label="Botões do controle">
       {(
         [
           [["confirm"], "Abrir"],
@@ -31,7 +31,7 @@ function Hints({ pad, className }: { pad: Pad; className?: string }) {
           [["menu"], "Menu"],
         ] as const
       ).map(([buttons, label]) => (
-        <li key={label} className="flex items-center gap-1.5">
+        <li key={label} className="flex items-center gap-2">
           {buttons.map((b) => (
             <PadButton key={b} pad={pad} button={b} />
           ))}
@@ -49,7 +49,6 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
   const back = useBack();
   const home = path.startsWith("/painel");
   const glass = skin === "vidro";
-  const list = glass ? TABS : ITEMS;
   const [heading, head] = useOptimistic<string | null, string>(null, (_, to) => to);
   // Apertar várias vezes seguidas conta da última aba pedida, e não da que ainda está na tela.
   const asked = useRef<string | null>(null);
@@ -73,9 +72,9 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
     list: (appId) => run(() => addToJourney(appId), "Na sua lista."),
     section: (step) => {
       const from = asked.current ?? path;
-      const at = list.findIndex((item) => from.startsWith(item.href) || Boolean(item.also && from.startsWith(item.also)));
+      const at = TABS.findIndex((item) => from.startsWith(item.href) || Boolean(item.also && from.startsWith(item.also)));
       // Fora das abas, como em Ajustes: para a direita começa na primeira, para a esquerda na última.
-      open(list[at < 0 ? (step > 0 ? 0 : list.length - 1) : (at + step + list.length) % list.length].href);
+      open(TABS[at < 0 ? (step > 0 ? 0 : TABS.length - 1) : (at + step + TABS.length) % TABS.length].href);
     },
     // No tema principal, fora do Início, as setas continuam rolando a página.
     arrows: !glass || home,
@@ -93,7 +92,8 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
             id="conteudo"
             className={cn(
               "mx-auto w-full px-4 pb-32 pt-[calc(6rem+var(--top))] sm:px-8",
-              home ? "lg:max-w-none lg:p-0" : "max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-(--pad)",
+              // Em monitor grande a página acompanha a tela, até onde ainda dá para olhar tudo sem virar a cabeça.
+              home ? "lg:max-w-none lg:p-0" : "max-w-[clamp(80rem,74vw,126rem)] lg:px-12 lg:pb-40 lg:pt-(--pad)",
               // As placas penduradas descem mais que as outras barras.
               !home && skin === "locadora" && "lg:[--pad:calc(7rem+var(--head)+var(--top))]",
             )}
@@ -120,26 +120,28 @@ function Signs({ me }: { me: Me }) {
   return (
     <header data-fixed className="pointer-events-none fixed inset-x-0 top-0 z-30 hidden items-start justify-between px-10 pt-(--top) lg:flex">
       <span className="veil-top" aria-hidden="true" />
-      <nav aria-label="Principal" className="pointer-events-auto flex gap-3">
-        {ITEMS.map((item) => {
-          const on = active(item);
-          return (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={on ? "page" : undefined}
-              className={cn(
-                "sign relative rounded-sm px-4 py-2 text-[0.9375rem] font-bold transition-[margin,background-color] duration-300",
-                on ? "mt-11 bg-cta text-on-cta" : "mt-6 bg-pop text-ink-2 hover:mt-8 hover:text-ink",
-              )}
-            >
-              {item.label}
-            </Link>
-          );
-        })}
-      </nav>
+      <div className="pointer-events-auto flex items-start gap-6">
+        <nav aria-label="Principal" className="flex gap-3">
+          {TABS.map((item) => {
+            const on = active(item);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={on ? "page" : undefined}
+                className={cn(
+                  "sign relative rounded-sm px-4 py-2 text-sm font-bold transition-[margin,background-color] duration-300",
+                  on ? "mt-11 bg-cta text-on-cta" : "mt-6 bg-pop text-ink-2 hover:mt-10 hover:text-ink",
+                )}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+        </nav>
+        <BackButton className="mt-6" />
+      </div>
       <div className="pointer-events-auto flex items-center gap-4 pt-5">
-        <BackButton />
         <Clock />
         <ProfileMenu me={me} />
       </div>
@@ -155,23 +157,25 @@ function Marquee({ me }: { me: Me }) {
       <Link href="/painel" aria-label="Platin.ai, início" className="mr-6 flex items-center">
         <Mark className="size-8" />
       </Link>
-      <nav aria-label="Principal" className="flex min-w-0 flex-1">
-        {ITEMS.map((item) => {
+      <nav aria-label="Principal" className="mr-6 flex min-w-0">
+        {TABS.map((item) => {
           const on = active(item);
           return (
             <Link
               key={item.href}
               href={item.href}
               aria-current={on ? "page" : undefined}
-              className={cn("display flex -skew-x-12 items-center px-5 text-[0.9375rem]", on ? "bg-cta text-on-cta" : "text-ink-2 hover:bg-raise hover:text-ink")}
+              className={cn("display flex -skew-x-12 items-center px-5 text-sm", on ? "bg-cta text-on-cta" : "text-ink-2 hover:bg-raise hover:text-ink")}
             >
               <span className="skew-x-12 whitespace-nowrap">{item.label}</span>
             </Link>
           );
         })}
       </nav>
-      <div className="flex items-center gap-4">
+      <div className="flex items-center">
         <BackButton />
+      </div>
+      <div className="ml-auto flex items-center gap-4">
         <Clock />
         <ProfileMenu me={me} />
       </div>
@@ -179,32 +183,30 @@ function Marquee({ me }: { me: Me }) {
   );
 }
 
-/** Esmeralda: só ícones, o relógio e o perfil. */
+/** Esmeralda: ícone e nome de cada aba, o relógio e o perfil. */
 function Icons({ me }: { me: Me }) {
   const active = useActive();
   return (
     <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-[calc(5rem+var(--top))] items-center gap-6 px-10 pt-(--top) lg:flex">
       <span className="veil-top" aria-hidden="true" />
-      <nav aria-label="Principal" className="flex flex-1 items-center gap-1">
+      <nav aria-label="Principal" className="-ml-3 flex items-center gap-1">
         {TABS.map((item) => {
           const on = active(item);
           return (
             <Link
               key={item.href}
               href={item.href}
-              title={item.label}
-              aria-label={item.label}
               aria-current={on ? "page" : undefined}
-              className={cn("flex h-11 items-center gap-2.5 rounded-md px-3 transition-colors", on ? "text-blue-ink" : "text-ink-3 hover:text-ink")}
+              className={cn("flex h-11 items-center gap-2 rounded-md px-3 text-sm font-medium transition-colors", on ? "bg-raise text-ink" : "text-ink-2 hover:text-ink")}
             >
-              <item.icon className="size-[1.375rem]" aria-hidden="true" />
-              {on && <span className="text-[0.9375rem] font-medium text-ink">{item.label}</span>}
+              <item.icon className={cn("size-5", on && "text-blue-ink")} aria-hidden="true" />
+              {item.label}
             </Link>
           );
         })}
       </nav>
-      <div className="flex items-center gap-4">
-        <BackButton />
+      <BackButton />
+      <div className="ml-auto flex items-center gap-4">
         <Clock />
         <ProfileMenu me={me} />
       </div>

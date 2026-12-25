@@ -16,7 +16,7 @@ export default async function JourneyPage() {
       entries.map(async (entry) => {
         const game = games.find((g) => g.appId === entry.appId);
         if (!game) return [];
-        const map = entry.archivedAt ? null : buildRoadmap(await repo.achievements(entry.appId), game.activeApiName);
+        const map = entry.archivedAt ? null : buildRoadmap(await repo.achievements(entry.appId), game.activeApiName, await repo.platinumGuide(entry.appId));
         const slim = (a: { apiName: string; name: string; iconUrl: string | null; iconGrayUrl: string | null }) => ({
           apiName: a.apiName,
           name: a.name,

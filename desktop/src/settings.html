@@ -13,12 +13,14 @@
   <small>Clique em um campo e aperte as teclas.</small>
   <h2>Avisos e cartão</h2>
   <label class="check"><input id="toasts" type="checkbox" /> Notificar conquistas</label>
+  <small id="off" hidden>Desligado: o app não avisa quando você faz uma conquista.</small>
   <div class="grid">
     <label><span>Canto da tela</span><select id="corner"><option value="top-right">Superior direito</option><option value="top-left">Superior esquerdo</option><option value="bottom-right">Inferior direito</option><option value="bottom-left">Inferior esquerdo</option></select></label>
     <label><span>Delay da notificação: <output id="delayOut"></output> s</span><input id="toastDelay" type="range" min="0" max="15" step="1" /></label>
   </div>
   <label><span>Opacidade do cartão: <output id="opacityOut"></output>%</span><input id="cardOpacity" type="range" min="0.8" max="1" step="0.05" /></label>
   <div class="row"><button type="button" id="test">Testar aviso</button></div>
+  <small>Se não aparecer no jogo, mude a tela dele para “sem borda”.</small>
   <div id="serverRow">
     <h2>Servidor</h2>
     <label><span>Endereço do Platin.ai</span><input id="serverUrl" type="url" required spellcheck="false" /></label>

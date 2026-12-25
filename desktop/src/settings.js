@@ -27,6 +27,10 @@ const changed = () => saved !== null && JSON.stringify(values()) !== saved;
 const refresh = () => {
   $("delayOut").value = $("toastDelay").value;
   $("opacityOut").value = Math.round($("cardOpacity").value * 100);
+  // Com o aviso desligado, o teste não pode dar a entender que está tudo certo.
+  const on = $("toasts").checked;
+  $("off").hidden = on;
+  for (const id of ["test", "toastDelay"]) $(id).disabled = !on;
   window.settings.unsaved(changed());
 };
 $("form").addEventListener("input", refresh);
@@ -63,6 +67,14 @@ $("leaveSave").onclick = () => {
   $("leave").close();
   $("form").requestSubmit();
 };
+
+// Mudou em Ajustes com esta janela aberta: acompanha, sem contar como mudança daqui.
+window.settings.onToasts((on) => {
+  const clean = !changed();
+  $("toasts").checked = on;
+  if (clean) saved = JSON.stringify(values());
+  refresh();
+});
 
 window.settings.get().then((c) => {
   $("serverUrl").value = c.serverUrl;

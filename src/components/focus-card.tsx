@@ -82,7 +82,7 @@ export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus |
             {a ? <AchievementIcon achievement={{ ...a, unlocked: false }} className="size-10" /> : <Ring unlocked={focus.game.unlocked} total={focus.game.total} size={40} />}
             <div className="min-w-0 flex-1">
               <p className="truncate font-semibold">{a?.name ?? focus.game.name}</p>
-              <p className="nums truncate text-[0.8125rem] text-ink-2">
+              <p className="nums truncate text-xs text-ink-2">
                 {focus.game.unlocked} de {focus.game.total} em {focus.game.name}
               </p>
             </div>
@@ -92,7 +92,7 @@ export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus |
               </span>
             )}
           </div>
-          <p className="mt-2.5 line-clamp-3 text-[1.0625rem] font-medium leading-snug">
+          <p className="mt-3 line-clamp-3 text-[1.0625rem] font-medium leading-snug">
             {flash ? (
               <span className={flash.bad ? "text-rose" : undefined}>
                 {!flash.bad && <Check className="mr-1.5 inline size-5 text-blue-ink" aria-hidden="true" />}
@@ -110,7 +110,7 @@ export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus |
           </p>
           <div className="mt-auto flex items-center gap-x-4 gap-y-1 text-xs text-ink-2">
             {a?.missable ? (
-              <span className="flex min-w-0 items-center gap-1.5 truncate text-rose">
+              <span className="flex min-w-0 items-center gap-2 truncate text-rose">
                 <TriangleAlert className="size-3.5 shrink-0" aria-hidden="true" /> Dá para perder
               </span>
             ) : null}

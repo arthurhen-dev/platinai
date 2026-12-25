@@ -15,6 +15,7 @@ import { GameCard, GameRow } from "./game-card";
 import { Medal } from "./medal";
 import { Button } from "./ui/button";
 import { Input, Select } from "./ui/field";
+import { useUrl, useUrlText } from "./use-url";
 
 const FILTERS: { id: "all" | GameState; label: string }[] = [
   { id: "all", label: "Todos os jogos" },
@@ -31,24 +32,28 @@ export const SORTS: { id: LibrarySort; label: string }[] = [
   { id: "name", label: "Ordem alfabética" },
 ];
 const PAGE = 60;
+/** Quantos platinados cabem na vitrine. Os demais ficam na aba Platinas. */
+const SHOWN = 30;
 
 /** Os jogos em 100%, na frente de todos, em uma vitrine que rola para o lado. */
 function Platinums({ games }: { games: Game[] }) {
   const done = games.filter((g) => gameState(g) === "completed").sort((a, b) => (b.completedAt ?? "").localeCompare(a.completedAt ?? ""));
   if (!done.length) return null;
   return (
-    <section className="showcase mt-7 rounded-lg px-4 pb-5 pt-4 sm:px-6 sm:pb-6 sm:pt-5" aria-labelledby="platinados">
+    <section className="showcase mt-6 rounded-lg px-4 pb-6 pt-4 sm:px-6" aria-labelledby="platinados">
       <div className="relative z-10 mb-4 flex items-center justify-between gap-4">
-        <h2 id="platinados" className="display flex items-center gap-2.5 text-xl">
+        <h2 id="platinados" className="display flex items-center gap-3 text-xl">
           <Medal className="size-6 text-blue-ink" /> Platinados
         </h2>
-        <Link href="/concluidos" className="-my-2.5 shrink-0 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
-          Ver {done.length === 1 ? "a platina" : `as ${done.length}`}
-        </Link>
+        {done.length > SHOWN && (
+          <Link href="/concluidos" className="-my-2.5 shrink-0 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
+            Ver as {done.length}
+          </Link>
+        )}
       </div>
       {/* Folga em cima e embaixo para a capa crescer e a luz dela se espalhar: lista que rola corta o que passa da borda. */}
-      <ul className="scroll-hide -mx-4 -mb-5 -mt-15 flex snap-x gap-4 overflow-x-auto px-4 pb-6 pt-16 sm:-mx-6 sm:gap-5 sm:px-6">
-        {done.slice(0, 30).map((g) => (
+      <ul className="scroll-hide -mx-4 -mb-6 -mt-15 flex snap-x gap-4 overflow-x-auto px-4 pb-6 pt-16 sm:-mx-6 sm:gap-6 sm:px-6">
+        {done.slice(0, SHOWN).map((g) => (
           <li key={g.appId} className="w-32 shrink-0 snap-start scroll-ml-6 sm:w-40">
             <Link href={gameHref(g.appId)} data-jogo className="group block">
               <span className="salta">
@@ -58,7 +63,7 @@ function Platinums({ games }: { games: Game[] }) {
               </span>
               <span className="legenda">
                 <span className="mt-2 block truncate text-sm font-semibold">{g.name}</span>
-                <span className="nums block text-[0.8125rem] text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
+                <span className="nums block text-xs text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
               </span>
             </Link>
           </li>
@@ -68,13 +73,16 @@ function Platinums({ games }: { games: Game[] }) {
   );
 }
 
-export function Library({ games, view: initialView, sort: initialSort, filter: initialFilter = "all", tag: initialTag = "" }: { games: Game[]; view: LibraryView; sort: LibrarySort; filter?: "all" | GameState; tag?: string }) {
-  const [tag, setTag] = useState(initialTag);
-  const [filter, setFilter] = useState(initialFilter);
-  const [sort, setSort] = useState(initialSort);
+/** `ver=quase-la`, vindo do Início: os começados, do mais perto do 100% ao mais longe. */
+export function Library({ games, view: initialView, sort: savedSort }: { games: Game[]; view: LibraryView; sort: LibrarySort }) {
+  const [params, set] = useUrl();
+  const closest = params.get("ver") === "quase-la";
+  const tag = params.get("tag") ?? "";
+  const filter = [...FILTERS.map((f) => f.id), "unread" as const].find((id) => id === params.get("filtro")) ?? (closest ? "in_progress" : "all");
+  const sort = SORTS.find((s) => s.id === params.get("ordem"))?.id ?? (closest ? "percent_desc" : savedSort);
+  const limit = Math.max(PAGE, Number(params.get("ate")) || 0);
   const [view, setView] = useState(initialView);
-  const [query, setQuery] = useState("");
-  const [limit, setLimit] = useState(PAGE);
+  const [query, setQuery] = useUrlText("busca", { ate: null });
   const q = useDeferredValue(query.trim());
 
   const unread = games.filter((g) => gameState(g) === "unread").length;
@@ -87,10 +95,12 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
   const tags = useMemo(() => {
     const total = new Map<string, number>();
     for (const g of games) for (const t of g.tags) total.set(t, (total.get(t) ?? 0) + 1);
-    return [...total].filter(([t, n]) => n > 1 || t === initialTag).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"));
-  }, [games, initialTag]);
+    return [...total].filter(([t, n]) => n > 1 || t === tag).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"));
+  }, [games, tag]);
   const count = (id: string) => (id === "all" ? games.length : games.filter((g) => gameState(g) === id).length);
-  const reset = () => setLimit(PAGE);
+  // Com a vitrine à vista, os platinados não se repetem embaixo dela.
+  const vitrine = filter === "all" && !tag && !q && view === "grid" && games.some((g) => gameState(g) === "completed");
+  const list = vitrine ? shown.filter((g) => gameState(g) !== "completed") : shown;
 
   return (
     <>
@@ -98,10 +108,10 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
         <label className="relative col-span-2 sm:w-72 lg:w-80">
           <span className="sr-only">Buscar jogo</span>
           <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
-          <Input type="search" value={query} placeholder="Buscar jogo" className="pl-10" onChange={(e) => (setQuery(e.target.value), reset())} />
+          <Input type="search" value={query} placeholder="Buscar jogo" className="pl-10" onChange={(e) => setQuery(e.target.value)} />
         </label>
         {tags.length > 0 && (
-          <Select aria-label="Filtrar por tag" wrap="col-span-2 sm:w-52" value={tag} onChange={(e) => (setTag(e.target.value), reset())}>
+          <Select aria-label="Filtrar por tag" wrap="col-span-2 sm:w-52" value={tag} onChange={(e) => set({ tag: e.target.value, ate: null })}>
             <option value="">Todas as tags</option>
             {tags.map(([t, n]) => (
               <option key={t} value={t}>
@@ -116,7 +126,7 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
           value={sort}
           onChange={(e) => {
             const value = e.target.value as LibrarySort;
-            setSort(value);
+            set({ ordem: value });
             void savePreferences({ librarySort: value });
           }}
         >
@@ -152,7 +162,7 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
             key={f.id}
             type="button"
             aria-pressed={filter === f.id}
-            onClick={() => (setFilter(f.id), reset())}
+            onClick={() => set({ filtro: f.id, ate: null })}
             className="chip nums"
           >
             {f.label} <span className={filter === f.id ? "opacity-70" : "text-ink-3"}>{count(f.id)}</span>
@@ -160,36 +170,37 @@ export function Library({ games, view: initialView, sort: initialSort, filter: i
         ))}
       </div>
 
-      {filter === "all" && !tag && !q && view === "grid" && <Platinums games={games} />}
+      {vitrine && <Platinums games={games} />}
 
-      <div className="mt-6">
+      <div className={vitrine ? "mt-10" : "mt-6"}>
+        {vitrine && list.length > 0 && <h2 className="display mb-4 text-xl">Outros jogos</h2>}
         {shown.length === 0 ? (
           <div className="py-10">
             <p>{q ? `Nenhum jogo com “${query.trim()}” neste filtro.` : "Nenhum jogo por aqui."}</p>
-            <Button className="mt-4" onClick={() => (setQuery(""), setFilter("all"), setTag(""), reset())}>
+            <Button className="mt-4" onClick={() => (setQuery(""), set({ filtro: null, tag: null, ver: null, ate: null }))}>
               Mostrar todos os jogos
             </Button>
           </div>
         ) : view === "grid" ? (
-          <ul className="grid grid-cols-2 gap-x-3 gap-y-7 min-[430px]:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
-            {shown.slice(0, limit).map((g) => (
-              <li key={g.appId}>
+          <ul className="capas max-[430px]:[--n:2]">
+            {list.slice(0, limit).map((g) => (
+              <li key={g.appId} className="cartao">
                 <GameCard game={g} tags />
               </li>
             ))}
           </ul>
         ) : (
           <ul className="border-t border-line">
-            {shown.slice(0, limit).map((g) => (
+            {list.slice(0, limit).map((g) => (
               <li key={g.appId}>
                 <GameRow game={g} />
               </li>
             ))}
           </ul>
         )}
-        {shown.length > limit && (
-          <div className="mt-8 text-center">
-            <Button onClick={() => setLimit(limit + PAGE)}>Mostrar mais {Math.min(PAGE, shown.length - limit)}</Button>
+        {list.length > limit && (
+          <div className="mt-10 text-center">
+            <Button onClick={() => set({ ate: String(limit + PAGE) })}>Mostrar mais {Math.min(PAGE, list.length - limit)}</Button>
           </div>
         )}
       </div>

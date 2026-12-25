@@ -35,11 +35,11 @@ function CelebrationDialog({ game, open, onClose, overlay }: { game: Game; open:
         </div>
         <DialogTitle className="display mt-6 text-2xl">100% em {game.name}</DialogTitle>
         <DialogDescription className="nums mt-1 text-ink-2">Todas as {game.total} conquistas desbloqueadas.</DialogDescription>
-        <div className="relative mx-auto mt-5 h-2 w-full max-w-72 overflow-hidden bg-line">
+        <div className="relative mx-auto mt-6 h-2 w-full max-w-72 overflow-hidden bg-line">
           <span className="absolute inset-0 origin-left bg-blue" style={{ animation: "fill-up .7s var(--ease-out) both" }} />
           <span className="plate absolute inset-0" style={{ animation: "to-plate .4s ease-out .7s both" }} />
         </div>
-        <div className="mt-7 flex justify-center gap-2">
+        <div className="mt-6 flex justify-center gap-2">
           <Button asChild variant="primary">
             {/* No overlay, abre na janela do app e não por cima do jogo. */}
             <Link href="/concluidos" target={overlay ? "_blank" : undefined} onClick={onClose}>

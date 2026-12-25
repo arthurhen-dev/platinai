@@ -1,4 +1,13 @@
 {
+  "1.6.0": [
+    "O aviso de conquista ficou mais confiável, e o app mostra quando ele está desligado",
+    "Página do jogo: a próxima conquista aparece sem rolar",
+    "Início: mostra o que tentar agora em cada jogo",
+    "Em tela grande cabem mais capas por linha",
+    "Lista: arraste para mudar a ordem, e Desfazer para o que você tirou",
+    "Voltar devolve o filtro e a busca que você deixou",
+    "Explorar busca enquanto você digita"
+  ],
   "1.5.3": [
     "Tema claro: o nome do jogo agora é roxo e dá para ler em cima de qualquer imagem",
     "Início: o fundo não fica mais forte demais depois de passar por vários jogos",

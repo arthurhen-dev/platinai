@@ -13,7 +13,7 @@ import { FocusToggle } from "./toggles";
 function DemoNote({ status }: { status: PlatinumGuide["status"] }) {
   if (status !== "demo") return null;
   return (
-    <p className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm text-ink-2">
+    <p className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-2">
       <Tag tone="dashed">Guia de exemplo</Tag>
       <span>Conteúdo fictício, só para mostrar como um guia aparece.</span>
     </p>
@@ -22,9 +22,9 @@ function DemoNote({ status }: { status: PlatinumGuide["status"] }) {
 
 export function Warning({ children }: { children: React.ReactNode }) {
   return (
-    <p className="flex gap-2.5 rounded-md bg-rose-deep px-3 py-2.5 text-sm text-ink">
+    <p className="flex w-fit gap-3 rounded-md bg-rose-deep px-3 py-2.5 text-sm text-ink">
       <TriangleAlert className="mt-0.5 size-4 shrink-0 text-rose" aria-label="Aviso" />
-      <span>{children}</span>
+      <span className="leitura">{children}</span>
     </p>
   );
 }
@@ -33,8 +33,8 @@ function Bullets({ title, items }: { title: string; items: string[] }) {
   if (!items.length) return null;
   return (
     <div>
-      <h3 className="mb-1.5 font-medium">{title}</h3>
-      <ul className="grid list-disc gap-1.5 pl-5 text-ink-2 marker:text-ink-3">
+      <h3 className="mb-2 font-medium">{title}</h3>
+      <ul className="grid list-disc gap-2 pl-5 text-ink-2 marker:text-ink-3">
         {items.map((t) => (
           <li key={t}>{t}</li>
         ))}
@@ -45,17 +45,17 @@ function Bullets({ title, items }: { title: string; items: string[] }) {
 
 export function GuideView({ guide }: { guide: Guide }) {
   return (
-    <div className="grid max-w-[68ch] gap-6">
+    <div className="leitura grid gap-6">
       <DemoNote status={guide.status} />
       {guide.warnings.map((w) => (
         <Warning key={w}>{w}</Warning>
       ))}
       <div>
-        <p className="text-lg leading-relaxed">{guide.objective}</p>
+        <p className="font-medium">{guide.objective}</p>
       </div>
       {guide.strategy && (
         <div>
-          <h3 className="mb-1.5 font-medium">Estratégia recomendada</h3>
+          <h3 className="mb-2 font-medium">Estratégia recomendada</h3>
           <p className="text-ink-2">{guide.strategy}</p>
         </div>
       )}
@@ -105,9 +105,9 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
   const placed = new Set(stages.flatMap((s) => s.achievements));
   const loose = achievements.filter((a) => !a.unlocked && !placed.has(a.apiName));
   return (
-    <div className="max-w-[72ch]">
+    <div>
       <DemoNote status={guide.status} />
-      <p>{guide.summary}</p>
+      <p className="leitura">{guide.summary}</p>
       {(guide.playthroughs || guide.estHours) && (
         <p className="nums mt-2 text-sm text-ink-2">
           {[
@@ -135,17 +135,18 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
             </span>
             <details open={i === current} className="min-w-0 pb-6 pl-3">
               <summary className="cursor-pointer list-none pointer-coarse:pb-4 [&::-webkit-details-marker]:hidden">
-                <span className={cn("display text-base leading-7", s.done && "text-ink-2")}>{s.title}</span>
+                <span className={cn("display text-lg leading-7", s.done && "text-ink-2")}>{s.title}</span>
                 <span className="nums ml-3 text-sm text-ink-3">
                   {s.items.length > 0 && `${s.items.filter((a) => a.unlocked).length}/${s.items.length}`}
                 </span>
               </summary>
-              <div className="mt-2 grid gap-3">
+              <div className="@container mt-2 grid gap-3">
                 {s.warnings.map((w) => (
                   <Warning key={w}>{w}</Warning>
                 ))}
-                <p className="text-ink-2">{s.body}</p>
-                <ul className="grid gap-1">
+                <p className="leitura text-ink-2">{s.body}</p>
+                {/* O texto fica em uma linha boa de ler; quem usa a largura da tela são as conquistas. */}
+                <ul className={cn("grid gap-1", s.items.length > 1 && "gap-x-10 @min-[56rem]:grid-cols-2 @min-[96rem]:grid-cols-3")}>
                   {s.items.slice(0, LIMIT).map((a) => {
                     const row = (
                       <>
@@ -159,7 +160,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                             <span className="nums block text-sm text-done-2">Feita{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
                           ) : (
                             <>
-                              <span className="block text-sm text-ink-2">{a.how ?? describe(a)}</span>
+                              <span className="leitura block text-sm text-ink-2">{a.how ?? describe(a)}</span>
                               {a.missable && a.missableWhen && <Deadline>{a.missableWhen}</Deadline>}
                             </>
                           )}
@@ -168,7 +169,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                       </>
                     );
                     return (
-                      <li key={a.apiName} className="flex items-center gap-1">
+                      <li key={a.apiName} className="flex min-w-0 items-center gap-1">
                         {base ? (
                           <>
                             <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} className="flex min-w-0 flex-1 items-start gap-3 rounded-md py-2 hover:bg-raise">
@@ -190,7 +191,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
         ))}
       </ol>
       {loose.length > 0 && (
-        <p className="border-l-2 border-edge pl-3 text-sm text-ink-2">
+        <p className="leitura border-l-2 border-edge pl-3 text-sm text-ink-2">
           {plural(loose.length, "conquista pendente ficou", "conquistas pendentes ficaram")} fora deste roteiro: {loose.map((a) => a.name).join(", ")}.
         </p>
       )}

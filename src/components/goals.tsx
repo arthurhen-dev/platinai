@@ -28,18 +28,18 @@ export function GoalForm() {
         );
       }}
     >
-      <label className="grid gap-1 text-[0.8125rem] text-ink-2">
+      <label className="grid gap-1 text-xs text-ink-2">
         Chegar a
         <Input name="target" type="number" inputMode="numeric" min={1} max={1000000} required placeholder="10" className="w-24" />
       </label>
-      <label className="grid gap-1 text-[0.8125rem] text-ink-2">
+      <label className="grid gap-1 text-xs text-ink-2">
         Tipo
         <Select name="kind" wrap="w-44">
           <option value="games">jogos platinados</option>
           <option value="achievements">conquistas</option>
         </Select>
       </label>
-      <label className="grid gap-1 text-[0.8125rem] text-ink-2">
+      <label className="grid gap-1 text-xs text-ink-2">
         Prazo (opcional)
         <Input name="deadline" type="date" className="w-40" />
       </label>

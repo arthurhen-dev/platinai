@@ -27,7 +27,7 @@ export function Tag({ children, tone = "plain", title }: { children: React.React
 /** Até quando dá para fazer uma conquista que se perde. */
 export function Deadline({ children }: { children: React.ReactNode }) {
   return (
-    <span className="mt-1.5 flex max-w-[72ch] gap-1.5 text-sm text-rose">
+    <span className="mt-2 flex leitura gap-2 text-sm text-rose">
       <Hourglass className="mt-[0.2rem] size-3.5 shrink-0" aria-hidden="true" />
       <span>{children}</span>
     </span>
@@ -39,7 +39,7 @@ export function AchievementTags({ a }: { a: Achievement }) {
   const sample = a.facts && !a.facts.sourceUrl ? "dado de exemplo" : null;
   if (!a.missable && a.category === "misc" && !a.facts?.difficulty && (!a.hidden || a.unlocked)) return null;
   return (
-    <span className="flex flex-wrap gap-1.5">
+    <span className="flex flex-wrap gap-2">
       {a.missable && (
         <Tag tone="rose" title={`Perdível: ${(a.missableOrigin === "verified" && sample) || ORIGIN[a.missableOrigin!]}`}>
           Perdível

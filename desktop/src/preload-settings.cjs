@@ -7,5 +7,6 @@ contextBridge.exposeInMainWorld("settings", {
   unsaved: (value) => ipcRenderer.send("settings:unsaved", value),
   /** Fecha sem perguntar: a pergunta já foi respondida. */
   close: () => ipcRenderer.send("settings:close"),
+  onToasts: (listener) => ipcRenderer.on("settings:toasts", (_e, on) => listener(on)),
   onLeave: (listener) => ipcRenderer.on("settings:leave", () => listener()),
 });

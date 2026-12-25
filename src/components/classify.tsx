@@ -29,7 +29,7 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
           Só você vê. A conquista muda de grupo no roteiro.
         </DialogDescription>
         <form
-          className="mt-5 grid gap-4"
+          className="mt-6 grid gap-4"
           onSubmit={(e) => {
             e.preventDefault();
             run(
@@ -38,7 +38,7 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
             );
           }}
         >
-          <label className="grid gap-1.5 text-sm">
+          <label className="grid gap-2 text-sm">
             Tipo
             <Select value={category} onChange={(e) => setCategory(e.target.value as typeof category)}>
               <option value="">Automático</option>
@@ -49,7 +49,7 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
               ))}
             </Select>
           </label>
-          <label className="grid gap-1.5 text-sm">
+          <label className="grid gap-2 text-sm">
             É perdível?
             <Select value={missable} onChange={(e) => setMissable(e.target.value)}>
               <option value="">Não sei</option>

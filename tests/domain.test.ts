@@ -5,7 +5,7 @@ import { autoRoteiro } from "@/lib/auto-roteiro";
 import { CATALOG, CATALOG_NAMES } from "@/lib/catalog";
 import { buildRoadmap, nextSteps } from "@/lib/roadmap";
 import { matches } from "@/lib/text";
-import type { Game } from "@/lib/types";
+import type { Game, PlatinumGuide } from "@/lib/types";
 
 const game = (o: Partial<Game> = {}): Game => ({
   appId: 1, name: "Jogo", coverUrl: null, headerUrl: null, heroUrl: null, wideUrl: null, playtimeMinutes: 0, playtime2Weeks: 0, lastPlayedAt: null,
@@ -156,6 +156,10 @@ describe("roteiro", () => {
   it("a conquista escolhida para o jogo vem antes de todas", () => {
     const list = [ach("comum", { percent: 90 }), ach("perdivel", { missable: true }), ach("escolhida", { percent: 1 })];
     expect(nextSteps(list, 5, "escolhida").map((a) => a.name)).toEqual(["escolhida", "perdivel", "comum"]);
+    // Com roteiro pesquisado, vale a ordem dele, e o que ficou de fora vem depois.
+    const guide = { stages: [{ achievements: ["comum"] }, { achievements: ["escolhida"] }] } as unknown as PlatinumGuide;
+    expect(nextSteps(list, 5, null, guide).map((a) => a.name)).toEqual(["comum", "escolhida", "perdivel"]);
+    expect(nextSteps(list, 1, "escolhida", guide)[0].name).toBe("escolhida");
   });
 });
 

@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { hours, plural } from "@/lib/format";
-import { gameHref } from "@/lib/links";
+import { achievementHref, gameHref } from "@/lib/links";
 import { gameState, percent } from "@/lib/progress";
 import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { GameCover } from "../art";
-import { stateText } from "../game-card";
+import { AchievementIcon, GameCover } from "../art";
+import { GameCard, stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { Medal } from "../medal";
@@ -23,10 +23,12 @@ export interface ConsoleItem {
   why: string;
 }
 
+type Step = { apiName: string; name: string; iconUrl: string | null; iconGrayUrl: string | null };
+
 const unread = (g: Game) => g.total === 0;
 const remaining = (g: Game) => (unread(g) ? stateText(g) : gameState(g) === "completed" ? "Platinado" : `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}`);
 
-export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] }) {
+export function ConsoleHome({ skin, items, first }: { skin: Skin; items: ConsoleItem[]; /** A próxima conquista do jogo que abre a fila: já vem pronta */ first?: Step }) {
   // A escolha é o jogo, não a posição: a fila pode mudar enquanto as conquistas chegam.
   const [chosen, setChosen] = useState<number | null>(null);
   const at = Math.max(0, items.findIndex((i) => i.game.appId === chosen));
@@ -54,7 +56,7 @@ export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] 
   }
   return (
     <div ref={box} data-first data-fixed onWheel={skin === "fliperama" ? undefined : wheel} className="hidden h-dvh overflow-hidden lg:block">
-      {skin === "vidro" ? <Stage {...view} /> : skin === "locadora" ? <Rental {...view} /> : <Cabinet {...view} />}
+      {skin === "vidro" ? <Stage {...view} first={first} /> : skin === "locadora" ? <Rental {...view} /> : <Cabinet {...view} />}
     </div>
   );
 }
@@ -116,9 +118,59 @@ function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
   );
 }
 
+/** Muda quando sai uma conquista ou a pessoa escolhe outra: aí o que foi guardado não vale mais. */
+const stepKey = (g: Game) => `${g.appId}/${g.unlocked}/${g.activeApiName}`;
+const hasStep = (g: Game) => g.total > 0 && gameState(g) !== "completed";
+/** Só pergunta depois de a pessoa parar em um jogo: passando rápido, ninguém lê. */
+const SETTLE = 160;
+
+/** A próxima conquista do jogo da vez. As dos vizinhos chegam em seguida, para já estarem prontas ao andar. */
+function useNextStep(games: Game[], at: number, first?: Step): Step | null {
+  const [known, setKnown] = useState<Record<string, Step | null>>(() => (first && games[0] ? { [stepKey(games[0])]: first } : {}));
+  const seen = useRef(known);
+  useEffect(() => {
+    seen.current = known;
+  });
+  useEffect(() => {
+    let alive = true;
+    const timer = setTimeout(async () => {
+      for (const step of [0, 1, -1]) {
+        const g = games[(at + step + games.length) % games.length];
+        if (!alive) return;
+        if (!hasStep(g) || stepKey(g) in seen.current) continue;
+        const next: Step | null = await fetch(`/api/proxima?jogo=${g.appId}`)
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null);
+        setKnown((k) => ({ ...k, [stepKey(g)]: next }));
+      }
+    }, SETTLE);
+    return () => {
+      alive = false;
+      clearTimeout(timer);
+    };
+  }, [games, at]);
+  return known[stepKey(games[at])] ?? null;
+}
+
+/** O passo seguinte, sem precisar abrir o jogo. */
+function NextPill({ a, appId }: { a: Step; appId: number }) {
+  return (
+    <Link
+      key={appId}
+      href={achievementHref(appId, a.apiName)}
+      className="fade-in flex h-10 max-w-[min(34rem,60vw)] items-center gap-3 rounded-full border border-line bg-bg/60 pl-1 pr-4 text-sm hover:bg-bg/90"
+    >
+      <AchievementIcon achievement={{ ...a, unlocked: false }} className="size-8 rounded-full" />
+      <span className="text-ink-2">Próxima</span>
+      <span className="min-w-0 truncate font-semibold">{a.name}</span>
+    </Link>
+  );
+}
+
 /** Principal: a capa escolhida de frente, as vizinhas viradas para ela, e só o essencial escrito. */
-function Stage({ items, games, at, select, go, current: { game } }: View) {
+function Stage({ items, games, at, select, go, current: { game }, first }: View & { first?: Step }) {
   const p = percent(game.unlocked, game.total);
+  const step = useNextStep(games, at, first);
   const { row, arrived } = useCarousel(items.map((i) => i.game.appId), at);
   const click = (i: number) => (e: React.MouseEvent<HTMLElement>) => {
     // Enter e o botão do controle não têm posição na tela: abrem o jogo escolhido.
@@ -158,13 +210,18 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
                 onClick={click(i)}
                 data-jogo="palco"
                 aria-label={spoken(g)}
-                className="relative block h-full rounded-lg"
+                className="group/capa relative block h-full rounded-lg"
               >
                 <span className="salta h-full">
                   <span className={cn("block h-full rounded-lg", !unread(g) && g.total > 0 && g.unlocked === g.total && "shine")}>
                     <GameCover game={g} large eager className="h-full rounded-lg" />
                   </span>
                 </span>
+                {i === at && (
+                  <span className="absolute inset-x-0 bottom-0 rounded-b-lg bg-linear-to-t from-black/85 to-transparent pb-4 pt-16 text-center text-sm font-semibold text-white opacity-0 transition-opacity duration-200 group-hover/capa:opacity-100" aria-hidden="true">
+                    Abrir o jogo
+                  </span>
+                )}
                 <span data-shade className="absolute inset-0 rounded-lg bg-black will-change-[opacity]" style={{ opacity: shade }} aria-hidden="true" />
               </Link>
             </li>
@@ -178,12 +235,13 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
           </>
         )}
       </div>
-      <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center" aria-live="polite">
+      {/* Em janela baixa, tudo um pouco mais junto: com o controle, a barra de baixo ainda sobe para mostrar os botões. */}
+      <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center [@media(height<50rem)]:mt-[2.2dvh]" aria-live="polite">
         {/* Nome comprido diminui para caber em uma linha. */}
         <h1 className="brutal w-full truncate text-title" style={{ fontSize: `clamp(1.75rem, min(8.4dvh, ${Math.round(1420 / Math.max(12, game.name.length)) / 10}vw), 6.75rem)` }}>
           {game.name}
         </h1>
-        <div className="mt-[1.8dvh] flex items-center gap-4 text-lg">
+        <div className="mt-[1.8dvh] flex items-center gap-4 text-lg [@media(height<50rem)]:mt-[1dvh]">
           {!unread(game) && (
             <>
               <span className="nums flex items-center gap-1.5 font-semibold">
@@ -196,6 +254,10 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
             </>
           )}
           <span className="nums text-ink-2">{remaining(game)}</span>
+        </div>
+        {/* A altura fica reservada: a pílula chega um instante depois e nada se mexe. */}
+        <div className="mt-[1.6dvh] flex h-10 max-w-full justify-center [@media(height<50rem)]:mt-[0.8dvh]">
+          {step && <NextPill a={step} appId={game.appId} />}
         </div>
       </div>
     </section>
@@ -215,19 +277,26 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
   return (
     <section className="relative h-full overflow-hidden" aria-label="Seus jogos">
       <FadingArt game={game} games={games} sharp={false} className="opacity-25 blur-2xl saturate-125 [mask-image:linear-gradient(#000,transparent_72%)]" />
-      <p key={why} className="neon brutal absolute left-10 top-[16dvh] text-[clamp(2.5rem,7.5dvh,5rem)]">
+      <p key={why} className="neon brutal absolute left-10 top-[max(16dvh,calc(7rem+var(--top)))] text-[clamp(2.5rem,7.5dvh,5rem)]">
         {why}
       </p>
       {/* A prateleira começa encostada na esquerda e só anda quando a caixa escolhida passa do meio da tela. */}
       <div
-        className="absolute inset-x-0 bottom-[15dvh] top-[30dvh] [--box:calc(55dvh*0.6667)] [--spine:3.25rem]"
-        style={{ "--x": `min(2.5rem, 50vw - var(--box) / 2 - ${at} * var(--spine))` } as React.CSSProperties}
+        className="absolute inset-x-0 bottom-[15dvh] top-(--teto) [--box:calc((85dvh-var(--teto))*0.6667)] [--gap:18.5rem] [--teto:max(30dvh,calc(12.75rem+var(--top)))]"
+        style={
+          {
+            // As lombadas engordam até a prateleira ocupar a tela, com um limite para continuarem parecendo caixas.
+            "--spine": `clamp(3.25rem, (100vw - 5rem - var(--box) - var(--gap)) / ${Math.max(1, items.length - 1)}, 5.5rem)`,
+            // Na ponta direita a prateleira para, em vez de deixar um vazio depois da última caixa.
+            "--x": `min(2.5rem, max(50vw - var(--box) / 2 - ${at} * var(--spine), 100vw - 2.5rem - var(--box) - var(--gap) - ${items.length - 1} * var(--spine)))`,
+          } as React.CSSProperties
+        }
       >
         <ul className="absolute inset-y-0 left-0 flex items-end [transition:transform_420ms_var(--ease-out)]" style={{ transform: "translateX(var(--x))" }}>
           {items.map(({ game: g }, i) => {
             const on = i === at;
             return (
-              <li key={g.appId} className={cn("relative h-full shrink-0 [transition:width_420ms_var(--ease-out),translate_420ms_var(--ease-out),padding_420ms_var(--ease-out)]", on ? "z-10 w-(--box) -translate-y-[1.5dvh]" : "w-(--spine) pt-[5dvh]")}>
+              <li key={g.appId} className={cn("relative h-full shrink-0 [transition:width_420ms_var(--ease-out),translate_420ms_var(--ease-out),padding_420ms_var(--ease-out),margin_420ms_var(--ease-out)]", on ? "z-10 mr-(--gap) w-(--box) -translate-y-[1.5dvh]" : "w-(--spine) pt-[5dvh]")}>
                 <Link
                   data-i={i}
                   data-on={i === at || undefined}
@@ -261,7 +330,7 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
             );
           })}
         </ul>
-        {/* A ficha acompanha a caixa que está fora da prateleira. */}
+        {/* A ficha fica no vão que a caixa deixou, sem cobrir o nome de nenhuma vizinha. */}
         <div
           key={game.appId}
           className="ticket slip-in absolute bottom-[7dvh] z-20 w-60 px-5 pb-5 pt-4"
@@ -269,7 +338,7 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
           aria-live="polite"
         >
           <h1 className="text-lg font-bold leading-tight">{game.name}</h1>
-          <dl className="nums mt-3 text-[0.9375rem]">
+          <dl className="nums mt-3 text-sm">
             {!unread(game) && (
               <div className="flex justify-between border-t border-dashed border-[#2a1212]/40 py-1.5">
                 <dt>Feitas</dt>
@@ -293,33 +362,16 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
   );
 }
 
-/** Esmeralda: tudo em grade. O foco acende a borda e aproxima o cartão. */
+/** Esmeralda: tudo em grade, com o nome sempre escrito. O foco acende a borda e aproxima o cartão. */
 function Emerald({ items, at, select }: View) {
   return (
-    <section aria-label="Seus jogos" className="px-10 pb-20 pt-[calc(6.5rem+var(--top))]">
-      <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-5 2xl:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">
-        {items.map(({ game: g }, i) => {
-          const p = percent(g.unlocked, g.total);
-          return (
-            <li key={g.appId}>
-              <Link data-i={i} data-on={i === at || undefined} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} data-jogo="neon" className={cn("neon-card relative block overflow-hidden rounded-md", p === 100 && "shine", i === at && "is-last")}>
-                <GameCover game={g} className="w-full rounded-md" />
-                <span className="caption absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-3 pb-3.5 pt-14">
-                  <span className="line-clamp-2 text-[0.9375rem] font-semibold leading-tight">{g.name}</span>
-                  {!unread(g) && (
-                    <span className="nums flex shrink-0 items-center gap-1 text-[0.9375rem] font-semibold">
-                      <Medal className="size-[1.15em] text-blue-ink" />
-                      {p}%
-                    </span>
-                  )}
-                </span>
-                <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
-                  <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
-                </span>
-              </Link>
-            </li>
-          );
-        })}
+    <section aria-label="Seus jogos" className="px-10 pb-24 pt-[calc(6.5rem+var(--top))]">
+      <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-x-4 gap-y-6 2xl:grid-cols-[repeat(auto-fill,minmax(13rem,1fr))]">
+        {items.map(({ game: g }, i) => (
+          <li key={g.appId} className="cartao">
+            <GameCard game={g} left at={{ "data-i": i, "data-on": i === at || undefined, onFocus: () => select(i), "aria-label": spoken(g) }} />
+          </li>
+        ))}
       </ul>
     </section>
   );
@@ -370,7 +422,7 @@ function Cabinet({ items, games, at, select, current: { game, why } }: View) {
         <h1 className="display mt-1 line-clamp-2 text-6xl">{game.name}</h1>
         <div className="mt-6 flex items-end gap-6">
           {!unread(game) && (
-            <span className="display nums flex items-center gap-3 text-7xl leading-none">
+            <span className="display nums flex items-center gap-3 text-6xl leading-none">
               <Medal className="size-[0.8em] text-blue-ink" />
               {p}%
             </span>

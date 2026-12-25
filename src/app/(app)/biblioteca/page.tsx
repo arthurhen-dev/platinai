@@ -7,18 +7,15 @@ import { requireRepo } from "@/lib/session";
 
 export const metadata: Metadata = { title: "Biblioteca" };
 
-export default async function LibraryPage({ searchParams }: PageProps<"/biblioteca">) {
+export default async function LibraryPage() {
   const repo = await requireRepo();
-  const [games, prefs, profile, query] = await Promise.all([repo.games(), repo.preferences(), repo.profile(), searchParams]);
-  // Vindo do Início: os começados, do mais perto do 100% ao mais longe.
-  const closest = query.ver === "quase-la";
-  const tag = typeof query.tag === "string" ? query.tag : "";
+  const [games, prefs, profile] = await Promise.all([repo.games(), repo.preferences(), repo.profile()]);
   return (
     <>
       <PageHeader title="Biblioteca" />
-      {profile.libraryPublic === false && <PrivacyNotice className="mb-8" />}
+      {profile.libraryPublic === false && <PrivacyNotice className="mb-10" />}
       {games.length ? (
-        <Library key={`${closest}/${tag}`} tag={tag} games={games} view={prefs.libraryView} sort={closest ? "percent_desc" : prefs.librarySort} filter={closest ? "in_progress" : "all"} />
+        <Library games={games} view={prefs.libraryView} sort={prefs.librarySort} />
       ) : (
         <Empty title="Nenhum jogo por aqui" action={<SyncButton />}>
           Toque em Atualizar para buscar seus jogos na Steam.

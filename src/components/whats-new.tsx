@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { type News, newsSince } from "@/content/novidades";
 import { cn } from "@/lib/utils";
 import { Button } from "./ui/button";
+import { useToasts } from "./use-program";
 
 const OPEN_EVENT = "platin:novidades";
 /** Abre a mesma tela de novo, a partir de Ajustes. */
@@ -31,6 +32,10 @@ export function WhatsNew() {
       removeEventListener(OPEN_EVENT, again);
     };
   }, []);
+  const [toasts, setToasts] = useToasts();
+  // Só quem está com o aviso desligado vê o convite. Depois de ligar, a resposta fica no lugar.
+  const [wasOff, setWasOff] = useState(false);
+  if (toasts === false && !wasOff) setWasOff(true);
   if (!news.length) return null;
 
   const close = () => {
@@ -46,7 +51,7 @@ export function WhatsNew() {
           Também mudou
         </h3>
       )}
-      <ul className={cn("list-disc space-y-1.5 pl-4 text-ink-2 marker:text-blue-ink", changes.length > 0 ? "text-sm" : "text-lg")}>
+      <ul className={cn("list-disc space-y-2 pl-4 text-ink-2 marker:text-blue-ink", changes.length > 0 ? "text-sm" : "text-lg")}>
         {more.map((line) => (
           <li key={line}>{line}</li>
         ))}
@@ -66,15 +71,24 @@ export function WhatsNew() {
         >
           <div className={cn("mx-auto flex min-h-full flex-col px-5 pt-[calc(var(--top)+1rem)] sm:px-10", changes.length ? "max-w-[96rem]" : "max-w-[44rem] justify-center")}>
             <D.Title className="brutal text-[clamp(2rem,3.6vw,3.25rem)]">Novidades da versão {news[0].version.replace(/\.0$/, "")}</D.Title>
+            {wasOff && (
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-lg border border-line bg-panel p-4">
+                <p className="min-w-0" role="status">
+                  <span className="block font-semibold">{toasts ? "Aviso de conquista ligado" : "O aviso de conquista está desligado neste PC"}</span>
+                  <span className="block text-sm text-ink-2">{toasts ? "Ele aparece na tela quando você faz uma." : "Hoje só a notificação da Steam aparece."}</span>
+                </p>
+                {!toasts && <Button onClick={() => setToasts(true)}>Ligar aviso</Button>}
+              </div>
+            )}
             {changes.length > 0 ? (
-              <div className="mt-6 grid flex-1 content-start gap-x-10 gap-y-7 lg:grid-cols-[minmax(17rem,22rem)_minmax(0,1fr)]">
+              <div className="mt-6 grid flex-1 content-start gap-x-10 gap-y-6 lg:grid-cols-[minmax(17rem,22rem)_minmax(0,1fr)]">
                 {/* A imagem fica em uma camada só: trocar de item não mexe no resto da tela. */}
                 <div className="relative order-first aspect-[16/10] self-start max-lg:max-h-[48dvh] overflow-hidden rounded-lg border border-line bg-panel shadow-[0_40px_90px_-40px_#000] lg:order-last">
                   {changes.map((c, i) => (
                     <Image key={c.src} src={c.src} alt={`Print do app: ${c.title}`} aria-hidden={i !== at} fill unoptimized priority={i === 0} className={cn("object-cover object-top transition-opacity duration-300", i === at ? "opacity-100" : "opacity-0")} />
                   ))}
                 </div>
-                <div className="flex flex-col gap-5">
+                <div className="flex flex-col gap-6">
                   <ul className="-mx-3 space-y-1">
                     {changes.map((c, i) => (
                       <li key={c.src}>

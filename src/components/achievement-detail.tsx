@@ -49,44 +49,51 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
 
   return (
     <article>
-      {/* No app, o botão de voltar já está em cima: aqui fica só o caminho para o jogo. */}
-      <Link href={`${base}/${appId}`} data-chrome className="inline-flex h-9 items-center gap-2 text-sm text-ink-2 hover:text-ink">
-        {dense && <ArrowLeft className="size-4" />} {game.name}
-      </Link>
-      <header className={cn("mt-3 flex items-start gap-4", !dense && "sm:gap-6")}>
+      {/* No app o Voltar já está em cima, e o nome do jogo vai embaixo do título. No overlay, este link é o Voltar. */}
+      {dense && (
+        <Link href={`${base}/${appId}`} data-chrome className="inline-flex h-9 items-center gap-2 text-sm text-ink-2 hover:text-ink">
+          <ArrowLeft className="size-4" /> {game.name}
+        </Link>
+      )}
+      <header className={cn("flex items-start gap-4", dense ? "mt-3" : "sm:gap-6")}>
         <span className={cn("shrink-0 rounded-md p-[3px]", a.unlocked && "metal")}>
           <AchievementIcon achievement={a} className={dense ? "size-14" : "size-16 sm:size-24"} />
         </span>
         <div className="min-w-0">
           <h1 className={cn("display", dense ? "text-xl" : "text-2xl sm:text-3xl")}>{a.name}</h1>
-          <p className="mt-1.5 max-w-[60ch] text-ink-2">{describe(a)}</p>
-          {a.original && a.original.name !== a.name && <p className="mt-1.5 text-sm text-ink-3">Na Steam: {a.original.name}</p>}
+          {!dense && (
+            <Link href={`${base}/${appId}`} className="mt-2 inline-block text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink">
+              {game.name}
+            </Link>
+          )}
+          <p className="mt-2 leitura text-ink-2">{describe(a)}</p>
+          {a.original && a.original.name !== a.name && <p className="mt-2 text-sm text-ink-3">Na Steam: {a.original.name}</p>}
           {a.untranslated && <TranslateNow appId={appId} />}
-          <p className={cn("mt-2 text-sm font-medium", a.unlocked ? "text-done" : "text-blue-ink")}>
+          <p className={cn("mt-2 text-sm font-medium", a.unlocked ? "text-done" : "text-ink-2")}>
             {a.unlocked ? `Desbloqueada${a.unlockedAt ? ` em ${dateTime(a.unlockedAt)}` : ""}` : "Bloqueada"}
           </p>
         </div>
       </header>
-      <div className="mt-5 flex flex-wrap gap-2" data-chrome>
+      <div className="mt-6 flex flex-wrap gap-2" data-chrome>
         {!a.unlocked && <FocusToggle appId={appId} apiName={apiName} name={a.name} active={game.activeApiName === apiName} />}
         <ClassifyDialog a={a} />
       </div>
-      {a.facts?.note && <p className="mt-5 max-w-[68ch] border-l-2 border-rose pl-3">{a.facts.note}</p>}
+      {a.facts?.note && <p className="mt-6 leitura border-l-2 border-rose pl-3">{a.facts.note}</p>}
 
-      <div className={cn("mt-8 grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10", !dense && "lg:grid-cols-[minmax(0,1fr)_20rem]")}>
+      <div className={cn("mt-10 grid grid-cols-[minmax(0,1fr)] gap-x-10 gap-y-10", !dense && "lg:grid-cols-[minmax(0,1fr)_22rem] min-[137.5rem]:grid-cols-[minmax(0,1fr)_34rem]")}>
         <section className={cn("order-2", !dense && "lg:order-1")}>
-          <h2 className="display mb-4 text-lg">Como desbloquear</h2>
+          <h2 className="display mb-4 text-xl">Como desbloquear</h2>
           {guide ? (
             <GuideView guide={guide} />
           ) : (
-            <div className="grid gap-5">
-              <p className="max-w-[64ch] text-ink-2">
+            <div className="grid gap-6">
+              <p className="leitura text-ink-2">
                 Ainda não pesquisamos esta conquista. Pesquise nos sites abaixo e anote os passos na sua lista.
               </p>
               {repo.mode === "steam" && canResearch() && <GenerateGuide appId={appId} apiName={apiName} />}
             </div>
           )}
-          <h3 className="mb-3 mt-8 font-medium">Pesquisar esta conquista</h3>
+          <h3 className="mb-3 mt-10 font-medium">Pesquisar esta conquista</h3>
           <SearchLinks game={game.name} achievement={a.original?.name ?? a.name} />
           {a.facts?.sourceUrl && (
             <p className="mt-4 text-sm text-ink-2">
@@ -101,15 +108,15 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
         <div className={cn("grid content-start gap-10", dense ? "order-1" : "max-lg:contents lg:order-2")}>
           {!a.unlocked && (
             <section className="order-1">
-              <h2 className="display mb-3 text-lg">Seus passos</h2>
+              <h2 className="display mb-4 text-xl">Seus passos</h2>
               <Checklist appId={appId} apiName={apiName} items={checklist} guideSteps={guide?.steps ?? []} />
             </section>
           )}
           <section className={dense ? "hidden" : "order-3"}>
-            <h2 className="display mb-2 text-lg">Detalhes</h2>
+            <h2 className="display mb-4 text-xl">Detalhes</h2>
             <dl>
               {details.map(([label, value, origin]) => (
-                <div key={label} className="grid grid-cols-[8.5rem_1fr] gap-3 border-b border-line py-2.5 text-sm">
+                <div key={label} className="grid grid-cols-[8.5rem_1fr] gap-3 border-b border-line py-3 text-sm">
                   <dt className="text-ink-2">{label}</dt>
                   <dd>
                     {value}

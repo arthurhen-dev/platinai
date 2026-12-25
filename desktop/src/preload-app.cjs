@@ -10,6 +10,7 @@ contextBridge.exposeInMainWorld("platifyApp", {
   check: () => ipcRenderer.invoke("app:check"),
   program: () => ipcRenderer.invoke("app:program"),
   openAtLogin: (on) => ipcRenderer.invoke("app:open-at-login", on),
+  toasts: (on) => ipcRenderer.invoke("app:toasts", on),
   windowState: () => ipcRenderer.invoke("app:window"),
   minimize: () => ipcRenderer.send("app:minimize"),
   maximize: () => ipcRenderer.send("app:maximize"),

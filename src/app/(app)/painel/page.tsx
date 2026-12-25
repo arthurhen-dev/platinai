@@ -32,7 +32,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
   const { current, closest, short } = shelves(games, wanted.map((g) => g.appId));
   const [missable, last] = await Promise.all([
     repo.missableAlerts([...new Set([...wanted.map((g) => g.appId), ...(current ? [current.appId] : [])])]),
-    current && repo.achievements(current.appId).then((a) => toPlaying(current, a)),
+    current && Promise.all([repo.achievements(current.appId), repo.platinumGuide(current.appId)]).then((r) => toPlaying(current, ...r)),
   ]);
   const o = overview(games);
   const reading = games.length > 0 && o.completable === 0 && o.count.unread > 0;
@@ -43,7 +43,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
 
   return (
     <>
-      {items.length > 0 && <ConsoleHome skin={skin} items={items} />}
+      {items.length > 0 && <ConsoleHome skin={skin} items={items} first={last?.next[0]} />}
       <div className={items.length > 0 ? "lg:hidden" : "mx-auto max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(6.5rem+var(--head)+var(--top))]"}>
       <Notice query={query} />
       <header className="flex flex-wrap items-center justify-between gap-4">
@@ -66,7 +66,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
       <NowPlaying last={last} />
 
       {games.length === 0 ? (
-        <div className="mt-8">
+        <div className="mt-10">
           <Empty title="Buscando seus jogos na Steam" action={<SyncButton />}>
             Leva só um instante. Se seu perfil estiver privado, a gente mostra como liberar.
           </Empty>
@@ -103,7 +103,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
               <Shelf games={short} />
             </Section>
           )}
-          <div className="grid gap-x-12 lg:grid-cols-2">
+          <div className="grid gap-x-10 lg:grid-cols-2">
             {missable.length > 0 && (
               <Section title="Dá para perder">
                 <div className="grid gap-2">
@@ -147,9 +147,9 @@ function consoleItems(games: Game[], current: Game | null, closest: Game[], want
 
 function Shelf({ games }: { games: Game[] }) {
   return (
-    <ul className="grid grid-cols-3 gap-x-3 gap-y-6 lg:grid-cols-6">
+    <ul className="capas">
       {games.map((g) => (
-        <li key={g.appId}>
+        <li key={g.appId} className="cartao">
           <GameCard game={g} left />
         </li>
       ))}
@@ -162,11 +162,11 @@ function UnlockList({ items }: { items: { appId: number; apiName: string; name: 
     <ul>
       {items.map((u) => (
         <li key={`${u.appId}/${u.apiName}`}>
-          <Link href={achievementHref(u.appId, u.apiName)} className="flex items-center gap-3 border-b border-line py-2.5 hover:bg-panel">
+          <Link href={achievementHref(u.appId, u.apiName)} className="flex items-center gap-3 border-b border-line py-3 hover:bg-panel">
             <AchievementIcon achievement={u} className="size-9" />
             <span className="min-w-0 flex-1">
               <span className="block truncate text-sm font-medium">{u.name}</span>
-              <span className="block truncate text-[0.8125rem] text-ink-2">{u.gameName}</span>
+              <span className="block truncate text-xs text-ink-2">{u.gameName}</span>
             </span>
             <span className="nums text-right text-xs text-ink-3">{u.unlockedAt ? dateTime(u.unlockedAt) : u.percent !== null ? `${rarity(u.percent)} têm` : ""}</span>
           </Link>

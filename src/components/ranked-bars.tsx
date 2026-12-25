@@ -4,10 +4,10 @@ import { num } from "@/lib/format";
 export function RankedBars({ rows, format = num }: { rows: { label: string; value: number; note?: string }[]; format?: (n: number) => string }) {
   const max = Math.max(1, ...rows.map((r) => r.value));
   return (
-    <ul className="grid gap-3.5">
+    <ul className="grid gap-4">
       {rows.map((r) => (
         <li key={r.label} title={`${r.label}: ${format(r.value)}`}>
-          <div className="mb-1.5 flex items-baseline justify-between gap-4 text-sm">
+          <div className="mb-2 flex items-baseline justify-between gap-4 text-sm">
             <span className="min-w-0 truncate">
               {r.label} {r.note && <span className="text-ink-3">{r.note}</span>}
             </span>

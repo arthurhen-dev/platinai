@@ -60,7 +60,7 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
             <span className="block truncate font-semibold">{me.name}</span>
             <span className="nums block text-sm text-ink-2">{me.detail}</span>
           </M.Label>
-          <M.Separator className="mx-3 mb-1.5 h-px bg-line" />
+          <M.Separator className="mx-3 mb-2 h-px bg-line" />
           <M.Item className={item} onSelect={() => router.push("/estatisticas")}>
             <ChartNoAxesColumn className="size-5 text-ink-2" /> Estatísticas
           </M.Item>

@@ -104,3 +104,43 @@ test("primeira conquista de um jogo que ainda não tinha arquivo, sem saber a co
   assert.match(seen[0].iconUrl, /^https:\/\/cdn\.cloudflare\.steamstatic\.com\/.+\/367520\/abc123\.jpg$/);
   w.stop();
 });
+
+test("sem saber qual jogo está aberto, a ronda por todos avisa, uma vez só, mesmo com o relógio do PC errado", async () => {
+  const steamDir = fs.mkdtempSync(path.join(os.tmpdir(), "steam-"));
+  const dir = path.join(steamDir, "appcache/stats");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "UserGameStatsSchema_367520.bin"), schema);
+  const user = path.join(dir, "UserGameStats_55_367520.bin");
+  const now = Math.floor(Date.now() / 1000);
+  fs.writeFileSync(user, stats(0, {}));
+  const seen = [];
+  const w = new UnlockWatcher({ onUnlock: (u) => seen.push(u), every: 20, sweep: 20 });
+  await w.startAll({ steamDir });
+  await w.start({ steamDir, accountId: 55, appId: 367520 });
+  assert.equal(seen.length, 0);
+  // O PC está quatro minutos adiantado em relação à Steam.
+  fs.writeFileSync(user, stats(1, { 0: now - 240 }));
+  await wait(() => seen.length === 1);
+  // O jogo fechou, e só então a Steam gravou a outra.
+  w.stop();
+  fs.writeFileSync(user, stats(0x80000001 | 0, { 0: now - 240, 31: now }));
+  await wait(() => seen.length === 2);
+  await new Promise((r) => setTimeout(r, 100));
+  assert.deepEqual(seen.map((u) => u.apiName), ["ACH_A", "ACH_Z"]);
+  w.stopAll();
+});
+
+test("a ronda não avisa o que veio de outro PC", async () => {
+  const steamDir = fs.mkdtempSync(path.join(os.tmpdir(), "steam-"));
+  const dir = path.join(steamDir, "appcache/stats");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "UserGameStatsSchema_367520.bin"), schema);
+  const seen = [];
+  const w = new UnlockWatcher({ onUnlock: (u) => seen.push(u), sweep: 20 });
+  await w.startAll({ steamDir });
+  const now = Math.floor(Date.now() / 1000);
+  fs.writeFileSync(path.join(dir, "UserGameStats_55_367520.bin"), stats(0x80000001 | 0, { 0: now - 90_000, 31: now - 5 }));
+  await wait(() => seen.length === 1);
+  assert.equal(seen[0].apiName, "ACH_Z");
+  w.stopAll();
+});

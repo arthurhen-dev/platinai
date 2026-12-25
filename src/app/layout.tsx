@@ -49,7 +49,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           offset="calc(1rem + var(--top) + env(safe-area-inset-top))"
           mobileOffset={{ top: "calc(4rem + env(safe-area-inset-top))" }}
           toastOptions={{
-            style: { background: "var(--color-pop)", border: "1px solid var(--color-edge)", color: "var(--color-ink)", fontFamily: "inherit", borderRadius: 7 },
+            style: { background: "var(--color-pop)", border: "1px solid var(--color-edge)", color: "var(--color-ink)", fontFamily: "inherit", fontSize: "0.875rem", borderRadius: "var(--radius-md)" },
+            actionButtonStyle: { background: "var(--color-cta)", color: "var(--color-on-cta)", height: "2rem", padding: "0 0.875rem", fontSize: "0.875rem", fontWeight: 600, borderRadius: "var(--radius-control)" },
           }}
         />
         <ServiceWorker />

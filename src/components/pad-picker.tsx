@@ -35,7 +35,7 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
   };
   return (
     <>
-      <fieldset className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+      <fieldset className="grid grid-cols-2 gap-2 @[30rem]:grid-cols-4">
         <legend className="sr-only">Botões do controle</legend>
         {[null, ...PADS.map((p) => p.id)].map((value) => {
           const on = chosen === value;
@@ -56,14 +56,14 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
           );
         })}
       </fieldset>
-      <p className="mt-3 text-sm text-ink-2">
+      <p className="mt-4 text-sm text-ink-2">
         {chosen !== null
           ? "Vale para qualquer controle ligado neste PC."
           : found
             ? `Controle ligado: ${PADS.find((p) => p.id === found)!.label}. Se não for o seu, escolha acima.`
             : "Ligue o controle e aperte um botão. O app reconhece qual é."}
       </p>
-      <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+      <ul className="mt-6 grid gap-x-10 gap-y-3 @[30rem]:grid-cols-2">
         {USES.map(([buttons, label]) => (
           <li key={label} className="flex items-start gap-3 text-sm leading-[1.375rem]">
             <span className="flex w-[4.5rem] shrink-0 justify-end gap-1">

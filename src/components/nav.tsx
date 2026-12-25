@@ -14,7 +14,7 @@ export const ITEMS = [
   { href: "/estatisticas", label: "Estatísticas", icon: ChartNoAxesColumn },
   { href: "/configuracoes", label: "Ajustes", icon: Settings },
 ];
-/** As que ficam na barra. O resto abre pela foto do perfil. */
+/** As que ficam no menu, iguais em todos os temas. Estatísticas e Ajustes abrem pela foto do perfil. */
 export const TABS = ITEMS.slice(0, 5);
 
 export interface Me {

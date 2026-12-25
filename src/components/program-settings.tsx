@@ -1,23 +1,37 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useState } from "react";
 import { SettingsRow } from "./page";
 import { showNews } from "./whats-new";
 import type { Update } from "./desktop-app";
 import { Button } from "./ui/button";
 import { Switch } from "./ui/switch";
-
-const never = () => () => {};
-/** Só a janela do programa de PC tem o que ajustar aqui. No celular, estas partes não aparecem. */
-const useInside = () => useSyncExternalStore(never, () => Boolean(window.platifyApp?.program), () => false);
+import { useInside, useToasts } from "./use-program";
 
 export function OverlaySettings() {
-  if (!useInside()) return null;
+  const inside = useInside();
+  const [toasts, setToasts] = useToasts();
+  if (!inside) return null;
   return (
-    <SettingsRow title="Configurações de overlay">
-      <Button onClick={() => window.platifyApp?.settings()}>
-        Atalhos e avisos
-      </Button>
+    <SettingsRow title="Durante o jogo">
+      <div className="group-box px-4">
+        {toasts !== undefined && (
+          <div className="flex items-center justify-between gap-6 border-b border-line py-4">
+            <label htmlFor="avisos" className="min-w-0">
+              Notificar conquistas
+              <span className="block text-sm text-ink-2">{toasts ? "Um aviso aparece na tela quando você faz uma." : "Desligado: só a Steam avisa."}</span>
+            </label>
+            <Switch id="avisos" checked={toasts} onCheckedChange={setToasts} />
+          </div>
+        )}
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
+          <span className="min-w-0">
+            Overlay
+            <span className="block text-sm text-ink-2">Atalhos, canto da tela e teste do aviso.</span>
+          </span>
+          <Button onClick={() => window.platifyApp?.settings()}>Configurações de overlay</Button>
+        </div>
+      </div>
     </SettingsRow>
   );
 }
@@ -58,7 +72,7 @@ export function ProgramSection() {
   return (
     <SettingsRow title="Programa">
       <div className="group-box px-4">
-        <div className="flex items-center justify-between gap-6 border-b border-line py-3.5">
+        <div className="flex items-center justify-between gap-6 border-b border-line py-4">
           <label htmlFor="iniciar" className="min-w-0">
             Inicializar ao ligar o Windows
           </label>
@@ -71,7 +85,7 @@ export function ProgramSection() {
             }}
           />
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
           <p className="min-w-0" role="status">
             <span className="nums">Versão {program.version}</span>
             <button type="button" onClick={() => showNews(program.version)} className="ml-3 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink hover:decoration-ink">

@@ -20,7 +20,7 @@ export default async function OverlayGame({ params, searchParams }: PageProps<"/
     return (
       <>
         <h1 className="display text-xl">Ainda não temos este jogo</h1>
-        <p className="mb-5 mt-1 max-w-[60ch] text-ink-2">Ele pode ser novo ou da biblioteca da família. Atualize seus jogos para tentar trazer.</p>
+        <p className="mb-6 mt-1 max-w-[60ch] text-ink-2">Ele pode ser novo ou da biblioteca da família. Atualize seus jogos para tentar trazer.</p>
         <SyncButton />
       </>
     );

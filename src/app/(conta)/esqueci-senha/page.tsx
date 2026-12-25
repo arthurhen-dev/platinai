@@ -12,10 +12,10 @@ export default async function ForgotPage({ searchParams }: PageProps<"/esqueci-s
   return (
     <>
       <h1 className="display text-3xl">Crie uma nova senha</h1>
-      <p className="mb-7 mt-2 text-ink-2">Enviamos um link para o e-mail da sua conta. Abra-o neste mesmo navegador.</p>
+      <p className="mb-6 mt-2 text-ink-2">Enviamos um link para o e-mail da sua conta. Abra-o neste mesmo navegador.</p>
       <Notice query={await searchParams} />
       <ResetForm />
-      <p className="mt-8 border-t border-line pt-5 text-sm">
+      <p className="mt-10 border-t border-line pt-5 text-sm">
         <Link href="/entrar" className="underline decoration-edge underline-offset-4 hover:decoration-ink">
           Voltar para entrar
         </Link>

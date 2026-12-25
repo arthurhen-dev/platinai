@@ -14,10 +14,10 @@ export default async function SignInPage({ searchParams }: PageProps<"/entrar">)
   if (await getRepo()) redirect("/painel");
   return (
     <>
-      <h1 className="display mb-7 text-3xl">Bom te ver de novo</h1>
+      <h1 className="display mb-6 text-3xl">Bom te ver de novo</h1>
       <Notice query={await searchParams} />
       <SignInForm />
-      <div className="mt-8 grid gap-5 border-t border-line pt-5 text-sm text-ink-2">
+      <div className="mt-10 grid gap-6 border-t border-line pt-5 text-sm text-ink-2">
         <div>
           <Button asChild className="w-full">
             <a href="/api/auth/steam">Entrar com a Steam</a>

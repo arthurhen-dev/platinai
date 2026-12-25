@@ -32,6 +32,23 @@
   --color-rose-deep: rgb(92 22 48 / 0.62);
   /* Em aparelho da Apple vale a letra do sistema; nos outros, a Inter, que é livre e tem o mesmo jeito. */
   --font-sans: -apple-system, "Inter Variable", system-ui, sans-serif;
+  /*
+    Sete tamanhos de letra, e só eles: 13, 14, 16, 20, 28, 34 e 60. Título de seção é sempre 20; de página, 34.
+    Distâncias entre as coisas: 4, 8, 12, 16, 24 e 40. Do título ao conteúdo, 16; de uma seção à outra, 40.
+  */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.4;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 1.2;
+  --text-3xl: 2.125rem;
+  --text-3xl--line-height: 1.12;
+  --text-4xl: 2.125rem;
+  --text-4xl--line-height: 1.12;
   --radius-sm: 7px;
   --radius-md: 12px;
   --radius-lg: 18px;
@@ -116,6 +133,8 @@
   --radius-md: 4px;
   --radius-lg: 6px;
   --radius-control: 4px;
+  --capa-a: #7a3a30;
+  --capa-b: #1f0d10;
   --glow: radial-gradient(80rem 30rem at 50% -10%, #5a2430 0%, rgb(90 36 48 / 0) 70%), linear-gradient(180deg, #2b1118 0%, #14080c 100%);
 }
 :root[data-theme="esmeralda"] {
@@ -141,6 +160,8 @@
   --radius-md: 7px;
   --radius-lg: 10px;
   --radius-control: 7px;
+  --capa-a: #1d5c46;
+  --capa-b: #14211d;
   --glow: linear-gradient(180deg, #33373b 0%, #232629 100%);
 }
 :root[data-theme="fliperama"] {
@@ -167,6 +188,10 @@
   --radius-sm: 1px;
   --radius-md: 2px;
   --radius-lg: 2px;
+  /* Letra mais estreita: cabem mais por linha. */
+  --leitura: 54ch;
+  --capa-a: #7d4a0c;
+  --capa-b: #1c0f04;
   --glow: linear-gradient(100deg, #2b1806 0%, #160c04 46%, #0c0602 100%);
 }
 :root[data-theme="light"] {
@@ -191,6 +216,19 @@
     --top: 0px;
     /* Respiro entre o topo e a linha da marca, do relógio e da foto. */
     --head: 1.5rem;
+    /* Linha de leitura: perto de 75 letras. Mais que isso, o olho se perde na volta. */
+    --leitura: 60ch;
+    /* Capa que a Steam não tem: o nome do jogo, nas cores do tema. */
+    --capa-a: #4a3580;
+    --capa-b: #140d26;
+  }
+  /* Monitor grande: a letra miúda cresce um pouco. As capas ficam do mesmo tamanho e cabem mais por linha. */
+  @media (min-width: 137.5rem) {
+    :root {
+      --text-xs: 0.875rem;
+      --text-sm: 0.9375rem;
+      --text-base: 1.0625rem;
+    }
   }
   main {
     /* Respiro do conteúdo até o topo, na tela grande. */
@@ -222,7 +260,7 @@
   body {
     color: var(--color-ink);
     font-family: var(--font-sans);
-    font-size: 1rem;
+    font-size: var(--text-base);
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
   }
@@ -316,6 +354,24 @@
   line-height: 1.02;
   letter-spacing: -0.012em;
   text-transform: uppercase;
+}
+/* Texto corrido. */
+@utility leitura {
+  max-width: var(--leitura);
+}
+/* Grade de capas: na tela grande cabem quantas couberem, sempre do mesmo tamanho. */
+@utility capas {
+  display: grid;
+  /* --n: quantas por linha no celular */
+  grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
+  gap: 1.5rem 0.75rem;
+  @media (min-width: 40rem) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  @media (min-width: 64rem) {
+    grid-template-columns: repeat(auto-fill, minmax(10.75rem, 1fr));
+    column-gap: 1rem;
+  }
 }
 @utility rounded-control {
   border-radius: var(--radius-control);
@@ -669,6 +725,100 @@ html:has([data-overlay]) body::before {
 }
 .legenda {
   display: block;
+  /* Nome de uma palavra só, maior que a capa, quebra em vez de ser cortado. */
+  overflow-wrap: anywhere;
+}
+/* Cartão de capa em grade: a linha toda divide as mesmas alturas, então um nome em duas linhas não desce só a barra dele. */
+.cartao {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  & > [data-jogo] {
+    display: grid;
+    grid-row: 1 / -1;
+    grid-template-rows: subgrid;
+    min-width: 0;
+  }
+  & .legenda {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+  }
+  & .legenda > :first-child {
+    flex: 1;
+  }
+}
+/*
+ * Prévia de uma categoria: só fileiras inteiras. No celular, duas; na tela grande, uma ou duas, conforme a largura.
+ * Capa de 10,75rem com 1rem de intervalo: a cada 11,75rem de largura cabe mais uma.
+ */
+.previa {
+  container-type: inline-size;
+}
+@media (width < 40rem) {
+  .previa .capas > :nth-child(n + 7) {
+    display: none;
+  }
+}
+@media (40rem <= width < 64rem) {
+  .previa .capas > :nth-child(n + 9) {
+    display: none;
+  }
+}
+@media (width >= 64rem) {
+  @container (width < 57.75rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 5),
+    .previa.dupla .capas > :nth-child(n + 9) {
+      display: none;
+    }
+  }
+  @container (57.75rem <= width < 69.5rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 6),
+    .previa.dupla .capas > :nth-child(n + 11) {
+      display: none;
+    }
+  }
+  @container (69.5rem <= width < 81.25rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 7),
+    .previa.dupla .capas > :nth-child(n + 13) {
+      display: none;
+    }
+  }
+  @container (81.25rem <= width < 93.0rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 8),
+    .previa.dupla .capas > :nth-child(n + 15) {
+      display: none;
+    }
+  }
+  @container (93.0rem <= width < 104.75rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 9),
+    .previa.dupla .capas > :nth-child(n + 17) {
+      display: none;
+    }
+  }
+  @container (104.75rem <= width < 116.5rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 10),
+    .previa.dupla .capas > :nth-child(n + 19) {
+      display: none;
+    }
+  }
+  @container (116.5rem <= width < 128.25rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 11),
+    .previa.dupla .capas > :nth-child(n + 21) {
+      display: none;
+    }
+  }
+  @container (width >= 128.25rem) {
+    .previa:not(.dupla) .capas > :nth-child(n + 12),
+    .previa.dupla .capas > :nth-child(n + 23) {
+      display: none;
+    }
+  }
+}
+/* Página que não existe: o recado ocupa o meio, e o Voltar do topo basta. */
+main:has([data-vazio]) [data-volta] {
+  display: none;
 }
 [data-jogo] {
   position: relative;
@@ -886,7 +1036,14 @@ html:not([data-controle]) .so-controle {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom, var(--color-bg) 0%, color-mix(in srgb, var(--color-bg) 96%, transparent) 64%, transparent 100%);
+    background: linear-gradient(
+      to bottom,
+      var(--color-bg) 58%,
+      color-mix(in srgb, var(--color-bg) 88%, transparent) 68%,
+      color-mix(in srgb, var(--color-bg) 62%, transparent) 78%,
+      color-mix(in srgb, var(--color-bg) 26%, transparent) 90%,
+      transparent 100%
+    );
     animation: veil-close linear both;
     animation-timeline: scroll(root);
     animation-range: 0 9rem;
@@ -913,11 +1070,11 @@ html:not([data-controle]) .so-controle {
     transparent 100%
   );
 }
-html:has([data-stage]) .veil-bottom {
-  display: none;
-}
-/* No Início de tela grande o véu do topo é o da própria imagem (.stage-art), atrás das capas. */
+/* No Início de tela grande os véus são os da própria imagem (.stage-art), atrás das capas. No celular o palco existe escondido. */
 @media (min-width: 64rem) {
+  html:has([data-stage]) .veil-bottom {
+    display: none;
+  }
   html:has([data-stage]) .veil-top {
     display: none;
   }
@@ -1139,7 +1296,7 @@ html:has([data-stage]) .veil-bottom {
   align-items: center;
   overflow: hidden;
   white-space: nowrap;
-  font-size: 1.125rem;
+  font-size: clamp(1.125rem, calc(var(--spine) * 0.3), 1.5rem);
   font-weight: 800;
   font-stretch: 78%;
   color: #fff8ea;
@@ -1181,28 +1338,18 @@ html:has([data-stage]) .veil-bottom {
 }
 
 /* ───── Esmeralda ───── */
-.neon-card {
-  background: var(--color-pop);
-  outline: none !important;
-  transition:
-    transform 260ms var(--ease-out),
-    box-shadow 260ms var(--ease-out);
-}
-.neon-card .caption {
-  opacity: 0;
-  background: linear-gradient(to top, rgb(8 12 11 / 0.94) 30%, transparent);
-  transition: opacity 200ms;
-}
-.neon-card:hover,
-.neon-card:focus,
 [data-theme="esmeralda"] .game-card:hover .cover,
 [data-theme="esmeralda"] .game-card:focus-visible .cover {
   z-index: 2;
-  transform: scale(1.07);
+  transform: scale(1.05);
   box-shadow:
     0 0 0 3px #1df0a0,
     0 0 22px 3px rgb(29 240 160 / 0.6),
     0 0 64px 8px rgb(29 240 160 / 0.26);
+}
+/* O nome desce o tanto que a capa cresceu. */
+[data-theme="esmeralda"]:not([data-pad]) .game-card:is(:hover, :focus-visible) .legenda {
+  translate: 0 0.5rem;
 }
 /* Com o controle, o neon faz o papel da luz da capa. */
 [data-theme="esmeralda"][data-pad] [data-jogo]:focus {
@@ -1221,24 +1368,6 @@ html:has([data-stage]) .veil-bottom {
       0 0 22px 3px rgb(29 240 160 / 0.6),
       0 0 64px 8px rgb(29 240 160 / 0.26);
   }
-}
-li:has(> .neon-card) {
-  perspective: 56rem;
-}
-li > .neon-card[data-jogo] {
-  transition:
-    transform 260ms var(--ease-out),
-    box-shadow 260ms var(--ease-out),
-    opacity 320ms ease-out;
-}
-[data-pad] li > .neon-card[data-jogo]:focus {
-  transition-duration: 460ms;
-  transition-timing-function: var(--ease-arrive);
-  animation: lean 560ms var(--ease-arrive);
-}
-.neon-card:hover .caption,
-.neon-card:focus .caption {
-  opacity: 1;
 }
 [data-theme="esmeralda"] .game-card {
   outline: none;

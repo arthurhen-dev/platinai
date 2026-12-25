@@ -5,7 +5,7 @@ type Face = "confirm" | "back" | "list" | "search";
 const LETTERS: Record<Face, string> = { confirm: "A", back: "B", list: "X", search: "Y" };
 /** Verde, vermelho, azul e amarelo, como nas letras do controle. */
 const LETTER_COLOR: Record<Face, string> = { confirm: "#83dc5f", back: "#ff7a70", list: "#69b3ff", search: "#ffd44f" };
-const GLASS_COLOR: Record<Face, string> = { confirm: "#3b8a28", back: "#c03434", list: "#2c68c4", search: "#a87900" };
+const GLASS_COLOR: Record<Face, string> = { confirm: "#3b8a28", back: "#c03434", list: "#2c68c4", search: "#8a6300" };
 const SHAPES: Record<Face, React.ReactNode> = {
   confirm: <path d="m8.2 8.2 7.6 7.6m0-7.6-7.6 7.6" />,
   back: <circle cx="12" cy="12" r="4.6" />,
@@ -19,7 +19,7 @@ const isXbox = (pad: Pad) => pad.startsWith("xbox");
 /** Um dos quatro botões da direita, com a letra ou a forma do controle da pessoa. */
 function FaceButton({ pad, button }: { pad: Pad; button: Face }) {
   const body = pad === "xbox360" ? GLASS_COLOR[button] : pad === "ps5" ? "#f5f4f9" : pad === "xboxseries" ? "#0c0b10" : "#24212c";
-  const ring = pad === "ps5" ? "rgb(20 16 34 / 0.3)" : pad === "xboxseries" ? "rgb(255 255 255 / 0.24)" : "rgb(255 255 255 / 0.3)";
+  const ring = pad === "ps5" ? "#77748a" : pad === "xboxseries" ? "rgb(255 255 255 / 0.24)" : "rgb(255 255 255 / 0.3)";
   return (
     <svg viewBox="0 0 24 24" className="size-6 shrink-0" aria-hidden="true">
       <circle cx="12" cy="12" r="11.25" fill={body} stroke={ring} strokeWidth="1" />

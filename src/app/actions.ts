@@ -79,6 +79,24 @@ export async function addToJourney(id: number) {
 export async function removeFromJourney(id: number) {
   return run(appId, id, (repo, i) => repo.removeFromJourney(i));
 }
+/** Desfaz "tirar da lista": o jogo volta com a prioridade, a data e a posição que tinha. */
+export async function restoreJourney(input: { appId: number; priority: 1 | 2 | 3; targetDate: string | null; compact: boolean; order: number[] }) {
+  return run(
+    z.object({
+      appId,
+      priority: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+      targetDate: ymd.nullable(),
+      compact: z.boolean(),
+      order: z.array(appId).max(500),
+    }),
+    input,
+    async (repo, { appId, order, ...patch }) => {
+      await repo.addToJourney(appId);
+      await repo.updateJourney(appId, patch);
+      await repo.reorderJourney(order);
+    },
+  );
+}
 export async function updateJourney(input: { appId: number; priority?: 1 | 2 | 3; targetDate?: string | null; archived?: boolean; compact?: boolean }) {
   return run(
     z.object({

@@ -62,18 +62,30 @@ function readUnlocked(buffer) {
 
 const iconUrl = (appId, file) => (file ? `https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/${appId}/${file}` : null);
 
-/** Acompanha um jogo por vez. `onUnlock` recebe cada conquista nova com o instante em que a Steam gravou o arquivo. */
+/** O horário vem do servidor da Steam e o do arquivo vem do PC. Relógio adiantado ou atrasado não pode calar o aviso. */
+const CLOCK = 10 * 60_000;
+const FILE = /^UserGameStats_\d+_(\d+)\.bin$/;
+
+/**
+ * Avisa cada conquista nova, uma vez, com o instante em que a Steam gravou o arquivo.
+ * `start` acompanha de perto o jogo aberto. `startAll` passa por todos os jogos: pega a conquista quando a Steam não diz
+ * qual jogo está aberto (jogo que troca de programa ao abrir, por exemplo) ou quando ela só grava ao fechar o jogo.
+ */
 class UnlockWatcher {
-  constructor({ onUnlock, every = 1000 }) {
+  constructor({ onUnlock, every = 1000, sweep = 3000 }) {
     this.onUnlock = onUnlock;
     this.every = every;
+    this.sweep = sweep;
     this.run = null;
+    this.all = null;
+    this.schemas = new Map();
+    this.told = new Set();
   }
 
   /** @param {{ steamDir: string, accountId: number | null, appId: number }} game */
   async start({ steamDir, accountId, appId }) {
     this.stop();
-    const run = { appId, dir: path.join(steamDir, "appcache", "stats"), accountId, since: Date.now() - 120_000, stamp: "", known: null, schema: new Map(), timer: null };
+    const run = { appId, dir: path.join(steamDir, "appcache", "stats"), accountId, since: Date.now() - 120_000, stamp: "", known: null, timer: null };
     this.run = run;
     await this.check(run);
     const loop = async () => {
@@ -84,18 +96,56 @@ class UnlockWatcher {
     run.timer = setTimeout(loop, this.every);
   }
 
+  /** Para de acompanhar o jogo que fechou. A ronda por todos continua. */
   stop() {
     if (this.run) clearTimeout(this.run.timer);
     this.run = null;
   }
 
+  async startAll({ steamDir }) {
+    this.stopAll();
+    const all = { dir: path.join(steamDir, "appcache", "stats"), files: new Map(), first: true, timer: null };
+    this.all = all;
+    const loop = async () => {
+      if (this.all !== all) return;
+      await this.pass(all).catch(() => {});
+      if (this.all === all) all.timer = setTimeout(loop, this.sweep);
+    };
+    await loop();
+  }
+
+  stopAll() {
+    if (this.all) clearTimeout(this.all.timer);
+    this.all = null;
+  }
+
+  async pass(all) {
+    for (const name of await fs.readdir(all.dir)) {
+      const appId = Number(FILE.exec(name)?.[1]);
+      if (!appId || this.all !== all) continue;
+      const before = all.files.get(name);
+      try {
+        const file = path.join(all.dir, name);
+        const { mtimeMs, size } = await fs.stat(file);
+        const stamp = `${mtimeMs}/${size}`;
+        if (before?.stamp === stamp) continue;
+        const now = readUnlocked(await fs.readFile(file));
+        all.files.set(name, { stamp, known: now });
+        // A primeira passada só marca o que já estava feito.
+        if (!all.first) await this.tell({ dir: all.dir, appId, since: Infinity }, before?.known ?? new Map(), now, mtimeMs);
+      } catch {
+        // Arquivo sendo gravado neste instante: a próxima passada lê de novo.
+      }
+    }
+    all.first = false;
+  }
+
   async find(run) {
     if (run.accountId) return path.join(run.dir, `UserGameStats_${run.accountId}_${run.appId}.bin`);
     // Sem a conta ativa, usa o arquivo mais recente deste jogo.
-    const pattern = new RegExp(`^UserGameStats_\\d+_${run.appId}\\.bin$`);
     let best = null;
     for (const name of await fs.readdir(run.dir)) {
-      if (!pattern.test(name)) continue;
+      if (Number(FILE.exec(name)?.[1]) !== run.appId) continue;
       const file = path.join(run.dir, name);
       const { mtimeMs } = await fs.stat(file);
       if (!best || mtimeMs > best.mtimeMs) best = { file, mtimeMs };
@@ -115,14 +165,7 @@ class UnlockWatcher {
       const before = run.known;
       run.known = now;
       // A primeira leitura só marca o que já estava feito.
-      if (!before) return;
-      for (const [key, seconds] of now) {
-        if (before.has(key)) continue;
-        // Conquistas antigas trazidas de outro PC não são novidade.
-        if (seconds && seconds * 1000 < run.since) continue;
-        const info = await this.describe(run, key);
-        if (info && this.run === run) this.onUnlock({ appId: run.appId, apiName: info.apiName, name: info.name, description: info.description, iconUrl: iconUrl(run.appId, info.icon), at: Math.min(mtimeMs, Date.now()) });
-      }
+      if (before && this.run === run) await this.tell(run, before, now, mtimeMs);
     } catch (error) {
       // Jogo sem conquistas ainda não tem arquivo: se ele nascer agora, tudo que vier nele é novo.
       if (error.code === "ENOENT") run.known ??= new Map();
@@ -130,11 +173,25 @@ class UnlockWatcher {
     }
   }
 
-  async describe(run, key) {
-    if (!run.schema.has(key)) {
-      run.schema = await fs.readFile(path.join(run.dir, `UserGameStatsSchema_${run.appId}.bin`)).then(readSchema, () => run.schema);
+  async tell({ dir, appId, since }, before, now, mtimeMs) {
+    for (const [key, seconds] of now) {
+      if (before.has(key)) continue;
+      // Conquistas antigas trazidas de outro PC não são novidade.
+      if (seconds && seconds * 1000 < Math.min(since, mtimeMs - CLOCK)) continue;
+      const info = await this.describe(dir, appId, key);
+      const id = `${appId}/${info?.apiName}`;
+      if (!info || this.told.has(id)) continue;
+      this.told.add(id);
+      this.onUnlock({ appId, apiName: info.apiName, name: info.name, description: info.description, iconUrl: iconUrl(appId, info.icon), at: Math.min(mtimeMs, Date.now()) });
     }
-    return run.schema.get(key) ?? null;
+  }
+
+  async describe(dir, appId, key) {
+    if (!this.schemas.get(appId)?.has(key)) {
+      const schema = await fs.readFile(path.join(dir, `UserGameStatsSchema_${appId}.bin`)).then(readSchema, () => null);
+      if (schema) this.schemas.set(appId, schema);
+    }
+    return this.schemas.get(appId)?.get(key) ?? null;
   }
 }
 

@@ -674,7 +674,14 @@ ipcMain.handle("app:check", async (e) => {
   return { update: publicUpdate(), reached: updater.reached };
 });
 
-ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin } : null));
+ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin, toasts: config.toasts } : null));
+/** A mesma chave da janela de overlay, também em Ajustes: desligada sem querer, ninguém achava. */
+ipcMain.handle("app:toasts", (e, on) => {
+  if (!isMain(e)) return null;
+  remember({ toasts: on === true });
+  settingsWindow?.webContents.send("settings:toasts", config.toasts);
+  return config.toasts;
+});
 ipcMain.handle("app:open-at-login", (e, on) => {
   if (!isMain(e)) return null;
   remember({ openAtLogin: on === true });
@@ -773,6 +780,7 @@ else {
   app.on("before-quit", () => {
     quitting = true;
     watcher.stop();
+    watcher.stopAll();
     server?.stop();
     phone?.stop();
     updater?.stop();
@@ -854,6 +862,7 @@ else {
     }
     registerShortcuts();
     void watchSteam();
+    void steamInfo().then((info) => watcher.startAll(info));
     // Aberto pelo usuário: mostra a janela. Aberto junto com o Windows: fica quieto na bandeja.
     if (!app.getLoginItemSettings().wasOpenedAtLogin) showMain();
   }

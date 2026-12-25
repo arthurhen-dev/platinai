@@ -40,7 +40,7 @@ export default async function CompletedPage() {
           {closest ? `${closest.name} é o mais perto, com ${percent(closest.unlocked, closest.total)}%.` : "Feche 100% de um jogo e ele entra aqui."}
         </Empty>
       ) : (
-        <ul className="grid grid-cols-2 gap-x-4 gap-y-9 sm:gap-x-8 lg:grid-cols-4">
+        <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">
           {done.map((g) => (
             <li key={g.appId}>
               <Link href={gameHref(g.appId)} data-jogo className="group block">

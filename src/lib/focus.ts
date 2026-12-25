@@ -14,9 +14,10 @@ export interface Focus {
 async function read(repo: Repo, appId: number) {
   const game = await repo.game(appId);
   if (!game) return null;
-  const pending = (await repo.achievements(appId)).filter((a) => !a.unlocked);
+  const [all, plan] = await Promise.all([repo.achievements(appId), repo.platinumGuide(appId)]);
+  const pending = all.filter((a) => !a.unlocked);
   const chosen = pending.find((a) => a.apiName === game.activeApiName);
-  const achievement = chosen ?? nextSteps(pending, 1)[0] ?? null;
+  const achievement = chosen ?? nextSteps(pending, 1, null, plan)[0] ?? null;
   const [items, guide] = achievement
     ? await Promise.all([repo.checklist(appId, achievement.apiName), repo.guide(appId, achievement.apiName)])
     : [[], null];

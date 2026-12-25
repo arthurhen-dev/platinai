@@ -80,7 +80,7 @@ export function WindowBar() {
               type="button"
               disabled={busy || waiting}
               onClick={install}
-              className="nums h-8 shrink-0 rounded-full bg-white px-4 text-[0.8125rem] font-semibold text-[#3a2275] transition-[scale,background-color] duration-150 hover:bg-[#efe8ff] active:scale-[0.97] disabled:opacity-70 [-webkit-app-region:no-drag]"
+              className="nums h-8 shrink-0 rounded-full bg-white px-4 text-xs font-semibold text-[#3a2275] transition-[scale,background-color] duration-150 hover:bg-[#efe8ff] active:scale-[0.97] disabled:opacity-70 [-webkit-app-region:no-drag]"
             >
               {waiting ? `Baixando ${update.percent}%` : busy || (update.asked && update.percent === null) ? "Atualizando" : "Atualizar agora"}
             </button>

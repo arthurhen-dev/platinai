@@ -150,7 +150,7 @@ const TABS = [
 
 export function OverlayTabs({ appId, current, done }: { appId: number; current: string; done: boolean }) {
   return (
-    <nav className="sticky -top-5 z-10 -mx-5 -mt-5 mb-5 flex gap-1 bar border-b border-line px-4 text-sm" aria-label="Seções do jogo">
+    <nav className="sticky -top-5 z-10 -mx-5 -mt-5 mb-6 flex gap-1 bar border-b border-line px-4 text-sm" aria-label="Seções do jogo">
       {TABS.map((t) => (
         <Link
           key={t.id}

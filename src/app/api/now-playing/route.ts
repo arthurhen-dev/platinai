@@ -33,5 +33,5 @@ export async function GET() {
   const appId = repo.mode === "demo" ? 900001 : steamId ? await playing(id, steamId) : null;
   const game = appId ? await repo.game(appId) : null;
   if (!game) return Response.json({ appId, name: null });
-  return Response.json(toPlaying(game, await repo.achievements(game.appId)));
+  return Response.json(toPlaying(game, ...(await Promise.all([repo.achievements(game.appId), repo.platinumGuide(game.appId)]))));
 }

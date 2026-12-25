@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import { Search } from "lucide-react";
 import Link from "next/link";
 import { GameCover } from "@/components/art";
+import { CategoryChips } from "@/components/category-chips";
 import { HoverLink } from "@/components/hover-link";
 import { PageHeader } from "@/components/page";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/field";
+import { StoreSearch } from "@/components/store-search";
 import { CATALOG } from "@/lib/catalog";
 import { plural } from "@/lib/format";
 import { allow } from "@/lib/limits";
@@ -18,23 +17,25 @@ import type { Game } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Explorar jogos" };
 
-/** Quantas capas cada categoria mostra antes do "Ver os…". A primeira lista, dos mais jogados, mostra o dobro. */
-const preview = (i: number) => (i === 0 ? 12 : 6);
+/** Quantas capas cada categoria leva antes do "Ver os…": o que cabe em uma fileira da tela mais larga. A primeira leva duas. O CSS corta na última fileira inteira. */
+const preview = (i: number) => (i === 0 ? 22 : 11);
 
 function Grid({ games, owned, covers }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game>; covers: Map<number, string> }) {
   return (
-    <ul className="grid grid-cols-3 gap-x-3 gap-y-5 sm:grid-cols-4 lg:grid-cols-6">
+    <ul className="capas">
       {games.map(([appId, name]) => {
         const mine = owned.get(appId);
         return (
-          <li key={appId}>
+          <li key={appId} className="cartao">
             <HoverLink href={mine ? gameHref(appId) : `/explorar/${appId}`} data-jogo className="group block">
               <span className="salta">
               <GameCover game={{ appId, name, coverUrl: mine?.coverUrl ?? covers.get(appId) ?? null, headerUrl: mine?.headerUrl ?? null }} className="transition-[filter] duration-200 group-hover:brightness-110" />
               </span>
               <span className="legenda">
-              <span className="mt-1.5 line-clamp-2 text-sm font-medium leading-snug">{name}</span>
-              {mine && <span className="nums block text-[0.8125rem] text-blue-ink">{mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca"}</span>}
+              <span className="mt-2 block">
+                <span className="line-clamp-2 text-sm font-medium leading-snug">{name}</span>
+              </span>
+              {mine && <span className="nums mt-1 block text-xs text-blue-ink">{mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca"}</span>}
               </span>
             </HoverLink>
           </li>
@@ -57,7 +58,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
     const local = [...[...owned.values()].map((g): [number, string] => [g.appId, g.name]), ...CATALOG.flatMap((s) => s.games)].filter(([, name]) => matches(name, term));
     const { id } = await repo.profile();
     const remote =
-      repo.mode === "steam" && (await allow("busca", id, 60, 600))
+      repo.mode === "steam" && (await allow("busca", id, 150, 600))
         ? await searchStore(term).then(
             (r) => r.map((g): [number, string] => [g.appId, g.name]),
             () => null,
@@ -73,27 +74,18 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
   return (
     <>
       <PageHeader title="Explorar" />
-      <form action="/explorar" role="search" className="flex max-w-xl gap-2">
-        <label className="relative min-w-0 flex-1">
-          <span className="sr-only">Buscar na Steam inteira</span>
-          <Search className="absolute left-4 top-1/2 size-4 -translate-y-1/2 text-ink-3" aria-hidden="true" />
-          <Input key={term} type="search" name="q" defaultValue={term} maxLength={80} placeholder="Buscar jogo na Steam" className="h-11 pl-11" enterKeyHint="search" />
-        </label>
-        <Button type="submit" variant="primary" className="h-11 px-6">
-          Buscar
-        </Button>
-      </form>
+      <StoreSearch term={term} />
 
       {term ? (
-        <section className="mt-8" aria-live="polite">
+        <section className="mt-10" aria-live="polite">
           <div className="mb-4 flex items-baseline justify-between gap-4">
-            <h2 className="display text-lg">{results.length ? `${plural(results.length, "jogo", "jogos")} com “${term}”` : `Nenhum jogo com “${term}”`}</h2>
+            <h2 className="display text-xl">{results.length ? `${plural(results.length, "jogo", "jogos")} com “${term}”` : `Nenhum jogo com “${term}”`}</h2>
             <Link href="/explorar" className="-my-2.5 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
               Limpar
             </Link>
           </div>
           {partial && (
-            <p className="mb-5 text-sm text-ink-2">
+            <p className="mb-6 text-sm text-ink-2">
               {repo.mode === "demo" ? "Na demonstração, a busca olha só os jogos em destaque." : "A busca da Steam não respondeu. Aqui estão só os seus jogos e os destaques."}
             </p>
           )}
@@ -101,32 +93,20 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
         </section>
       ) : (
         <>
-          <nav aria-label="Categorias" className="scroll-hide -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
-            {[{ slug: "", name: "Todos" }, ...CATALOG].map((s) => {
-              const on = (category?.slug ?? "") === s.slug;
-              return (
-                <Link
-                  key={s.slug}
-                  href={s.slug ? `/explorar?categoria=${s.slug}` : "/explorar"}
-                  aria-current={on ? "page" : undefined}
-                  className="chip"
-                >
-                  {s.name}
-                </Link>
-              );
-            })}
-          </nav>
+          <CategoryChips items={[{ slug: "", name: "Todos" }, ...CATALOG.map(({ slug, name }) => ({ slug, name }))]} active={category?.slug ?? ""} />
           {(category ? [category] : CATALOG).map((s, i) => (
             <section key={s.slug} className="mt-10">
               <div className="mb-4 flex items-baseline justify-between gap-4">
-                <h2 className="display text-lg">{s.name}</h2>
-                {!category && s.games.length > preview(i) && (
+                <h2 className="display text-xl">{s.name}</h2>
+                {!category && s.games.length > 6 && (
                   <Link href={`/explorar?categoria=${s.slug}`} className="shrink-0 -my-2.5 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
                     Ver os {s.games.length}
                   </Link>
                 )}
               </div>
-              <Grid games={lists[i]} owned={owned} covers={covers} />
+              <div className={category ? undefined : i === 0 ? "previa dupla" : "previa"}>
+                <Grid games={lists[i]} owned={owned} covers={covers} />
+              </div>
             </section>
           ))}
         </>

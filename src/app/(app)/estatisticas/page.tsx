@@ -62,14 +62,13 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
       <Figures
         items={[
           { label: "Conquistas", value: num(o.unlocked) },
-          { label: "De tudo que dá para fazer", value: `${o.achievementPercent}%` },
           { label: "Platinados", value: num(o.count.completed), complete: true },
           { label: "Jogos na Steam", value: num(o.games) },
           ...(o.minutes > 0 ? [{ label: "Horas jogadas", value: hours(o.minutes) }] : []),
         ]}
       />
 
-      <div className="mt-12">
+      <div className="mt-10">
         <ActivityPanel
           activity={buildActivity({ sessions, unlocks, now })}
           hoursNote={fortnight > 0 ? `Pela Steam, foram ${hours(fortnight)} nas últimas duas semanas.` : null}
@@ -78,7 +77,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
 
       <Section title="Todos os seus jogos">
         {average && (
-          <div className="mb-8 flex items-center gap-4">
+          <div className="mb-10 flex items-center gap-4">
             <Ring unlocked={average.percent} total={100} size={72} />
             <p className="max-w-[44ch] text-ink-2">
               Você costuma fazer <strong className="font-semibold text-ink">{average.percent}% das conquistas</strong> dos jogos que começa. É a média de{" "}
@@ -93,9 +92,9 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
         <ColumnChart rows={months} kind="achievements" label="Conquistas desbloqueadas por mês nos últimos doze meses" />
       </Section>
 
-      <div className="grid gap-x-14 lg:grid-cols-2">
+      <div className="grid gap-x-10 lg:grid-cols-2">
         <Section title="Raridade das suas conquistas">
-          <p className="-mt-2 mb-5 text-sm text-ink-2">Quantos jogadores também têm cada conquista que você fez.</p>
+          <p className="-mt-2 mb-6 text-sm text-ink-2">Quantos jogadores também têm cada conquista que você fez.</p>
           <RankedBars rows={rare} />
         </Section>
         <Section title="Mais jogados">
@@ -109,7 +108,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
 
       <Section title="Metas">
         {goals.length > 0 && (
-          <ul className="mb-6 grid gap-x-14 sm:grid-cols-2">
+          <ul className="mb-6 grid gap-x-10 sm:grid-cols-2">
             {goals.map((g) => {
               const value = g.kind === "games" ? o.count.completed : o.unlocked;
               const reached = value >= g.target;
@@ -137,7 +136,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
       </Section>
 
       <Section title="Marcos">
-        <div className="grid gap-x-14 gap-y-8 lg:grid-cols-2">
+        <div className="grid gap-x-10 gap-y-10 lg:grid-cols-2">
           <Ladder title="Conquistas desbloqueadas" {...m.achievements} unit={["conquista", "conquistas"]} />
           <Ladder title="Platinados" {...m.games} unit={["jogo", "jogos"]} />
         </div>
@@ -165,7 +164,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
         ) : (
           <p className="text-ink-2">Nada por aqui ainda.</p>
         )}
-        <div className="mt-5 flex gap-2">
+        <div className="mt-6 flex gap-2">
           {page > 1 && (
             <Button asChild>
               <Link href={`/estatisticas?pagina=${page - 1}#historico`}>Mais recentes</Link>
@@ -188,7 +187,7 @@ function Ladder({ title, reached, next, value, unit }: { title: string; reached:
     <div>
       <h3 className="font-medium">{title}</h3>
       <p className="nums mb-3 text-sm text-ink-2">{next ? `Próximo marco: ${plural(next, ...unit)}. Faltam ${num(next - value)}.` : "Você já passou por todos."}</p>
-      <ol className="flex gap-1.5">
+      <ol className="flex gap-2">
         {steps.map((s) => (
           <li key={s} className={cn("display nums flex h-12 min-w-0 flex-1 items-center justify-center rounded-sm text-base", s <= value ? "plate text-bg" : "border border-dashed border-edge text-ink-2")}>
             {num(s)}

@@ -28,7 +28,7 @@ export function PreferencesForm({ prefs }: { prefs: Preferences }) {
   return (
     <div className="group-box px-4 [&>*:last-child]:border-b-0">
       {SWITCHES.map((s) => (
-        <div key={s.key} className="flex items-center justify-between gap-6 border-b border-line py-3.5">
+        <div key={s.key} className="flex items-center justify-between gap-6 border-b border-line py-4">
           <label htmlFor={s.key} className="min-w-0">
             {s.label}
             {s.help && <span className="block text-sm text-ink-2">{s.help}</span>}
@@ -36,7 +36,7 @@ export function PreferencesForm({ prefs }: { prefs: Preferences }) {
           <Switch id={s.key} checked={values[s.key]} onCheckedChange={(v) => save({ [s.key]: v })} />
         </div>
       ))}
-      <label className="flex flex-wrap items-center justify-between gap-3 border-b border-line py-3.5">
+      <label className="flex flex-wrap items-center justify-between gap-3 border-b border-line py-4">
         Ordem da biblioteca
         <Select wrap="w-60" value={values.librarySort} onChange={(e) => save({ librarySort: e.target.value as Preferences["librarySort"] })}>
           {SORTS.map((s) => (

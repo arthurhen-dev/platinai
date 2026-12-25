@@ -20,14 +20,14 @@ export default async function OverlayGameLayout({ children, params }: LayoutProp
   if (!game) return <div className="min-h-0 flex-1 overflow-y-auto p-5">{children}</div>;
   const now = new Date();
   const since = new Date(now.getTime() - 8 * 86_400_000).toISOString();
-  const [achievements, sessions, prefs] = await Promise.all([repo.achievements(game.appId), repo.playSessions(since), repo.preferences()]);
+  const [achievements, sessions, prefs, guide] = await Promise.all([repo.achievements(game.appId), repo.playSessions(since), repo.preferences(), repo.platinumGuide(game.appId)]);
   const done = achievements.filter((a) => a.unlocked).sort((a, b) => (b.unlockedAt ?? "").localeCompare(a.unlockedAt ?? ""));
   const week = buildActivity({
     now,
     sessions: sessions.filter((s) => s.appId === game.appId),
     unlocks: done.flatMap((a) => (a.unlockedAt && a.unlockedAt > since ? [a.unlockedAt] : [])),
   }).week;
-  const missing = nextSteps(achievements, 1000, game.activeApiName);
+  const missing = nextSteps(achievements, 1000, game.activeApiName, guide);
   const party = prefs.celebrations && gameState(game) === "completed" && !game.celebratedAt;
   return (
     <>

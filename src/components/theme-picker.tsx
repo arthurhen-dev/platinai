@@ -33,7 +33,7 @@ export function ThemePicker({ initial }: { initial: Theme }) {
   const [theme, setTheme] = useState(initial);
   const router = useRouter();
   return (
-    <fieldset className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+    <fieldset className="grid grid-cols-2 gap-2 @[34rem]:grid-cols-3">
       <legend className="sr-only">Tema</legend>
       {OPTIONS.map((o) => (
         <label
@@ -69,7 +69,7 @@ export function ThemePicker({ initial }: { initial: Theme }) {
 export function MotionToggle({ initial }: { initial: boolean }) {
   const [on, setOn] = useState(initial);
   return (
-    <div className="group-box mt-4 flex items-center justify-between gap-6 px-4 py-3">
+    <div className="group-box mt-4 flex items-center justify-between gap-6 px-4 py-4">
       <label htmlFor="animacoes" className="min-w-0">
         Animações
         <span className="block text-sm text-ink-2">Desligue se o PC estiver lento.</span>

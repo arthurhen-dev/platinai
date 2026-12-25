@@ -11,7 +11,7 @@ export const parseTab = (value: unknown): GameTab | undefined => TABS.find((t) =
 /** As duas abas do jogo. No controle, LT e RT trocam entre elas. */
 export function GameTabs({ base, tab }: { base: string; tab: GameTab }) {
   return (
-    <div className="mb-7 flex items-center gap-2.5">
+    <div className="mb-6 flex items-center gap-3">
       <PadHint button="pageUp" />
       <nav data-abas className="segmented" aria-label="Seções do jogo">
         {TABS.map((t) => (

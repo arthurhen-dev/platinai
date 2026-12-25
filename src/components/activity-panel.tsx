@@ -31,7 +31,7 @@ function Totals({ title, value, onChange, format }: { title: string; value: Peri
             className={cn("flex min-w-0 flex-col items-start rounded-[calc(var(--radius-lg)-4px)] px-3 py-2.5 text-left transition-colors sm:px-4", on ? "bg-cta text-on-cta" : "hover:bg-raise")}
           >
             <span className="display nums max-w-full truncate text-2xl sm:text-3xl">{format(p.id)}</span>
-            <span className={cn("mt-0.5 text-[0.8125rem]", on ? "" : "text-ink-2")}>{p.label}</span>
+            <span className={cn("mt-0.5 text-xs", on ? "" : "text-ink-2")}>{p.label}</span>
           </button>
         );
       })}
@@ -49,7 +49,7 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
   };
   const hasTime = (["session", "month"] as const).some((p) => activity[p].bars.some((b) => b.minutes));
   return (
-    <div className="grid gap-x-12 gap-y-10 xl:grid-cols-2">
+    <div className="grid gap-x-10 gap-y-10 xl:grid-cols-2">
       <section aria-labelledby="g-conquistas">
         <h2 id="g-conquistas" className="display mb-4 text-lg">
           Conquistas

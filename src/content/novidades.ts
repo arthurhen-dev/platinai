@@ -18,6 +18,22 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.6.0": {
+    changes: [
+      { title: "A próxima conquista, sem rolar", text: "Abriu o jogo, ela já aparece ao lado do progresso, com o jeito de fazer.", image: "jogo.webp" },
+      { title: "O Início também mostra", text: "Embaixo do nome do jogo fica o que tentar agora. Clique para abrir.", image: "inicio.webp" },
+      { title: "Mais capas em tela grande", text: "Em um monitor de 2560 cabem 9 capas por linha, no lugar de 6.", image: "biblioteca.webp" },
+      { title: "Arraste para mudar a ordem", text: "Na Lista, um botão só no lugar das setas. Tirou um jogo sem querer? Toque em Desfazer.", image: "lista.webp" },
+      { title: "Ajustes em duas colunas", text: "Tudo mais perto, com a chave de notificar conquistas junto.", image: "ajustes.webp" },
+      { title: "XCaixa com os nomes", text: "O nome de cada jogo e de cada aba fica sempre escrito.", image: "xcaixa.webp" },
+    ],
+    more: [
+      "O aviso de conquista ficou mais confiável, e o app mostra quando ele está desligado",
+      "Voltar devolve a Biblioteca e as Conquistas com o filtro e a busca que você deixou",
+      "Explorar busca enquanto você digita",
+      "Letras e espaços iguais em todas as telas",
+    ],
+  },
   "1.5.3": {
     changes: [
       { title: "Nome do jogo em roxo", text: "No tema claro, o nome se destaca e dá para ler em cima de qualquer imagem.", image: "nome.webp" },
