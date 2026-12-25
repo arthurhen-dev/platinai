@@ -3,6 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { SettingsRow } from "./page";
 import { showNews } from "./whats-new";
+import type { Update } from "./desktop-app";
 import { Button } from "./ui/button";
 import { Switch } from "./ui/switch";
 
@@ -25,7 +26,7 @@ export function OverlaySettings() {
 export function ProgramSection() {
   const inside = useInside();
   const [program, setProgram] = useState<{ version: string; openAtLogin: boolean } | null>(null);
-  const [ready, setReady] = useState<string | null>(null);
+  const [update, setUpdate] = useState<Update | null>(null);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -33,25 +34,27 @@ export function ProgramSection() {
     if (!inside) return;
     const app = window.platifyApp!;
     void app.program().then(setProgram);
-    void app.update().then((u) => u && setReady(u.version));
-    return app.onUpdate((u) => setReady(u.version));
+    void app.update().then(setUpdate);
+    return app.onUpdate(setUpdate);
   }, [inside]);
 
   if (!inside || !program) return null;
   const act = async () => {
     setBusy(true);
     setMessage("");
-    if (ready) {
+    if (update) {
       const result = await window.platifyApp!.install().catch(() => null);
-      if (result && !result.error) return; // o programa fecha sozinho
-      setMessage(result?.error ?? "Não foi possível atualizar agora.");
+      if (result && !result.error && !result.waiting) return; // o programa fecha sozinho
+      if (!result?.waiting) setMessage(result?.error ?? "Não foi possível atualizar agora.");
     } else {
       const found = await window.platifyApp!.check().catch(() => null);
-      if (found?.update) setReady(found.update.version);
+      if (found?.update) setUpdate(found.update);
       else setMessage(found?.reached ? "Você já está na versão mais recente." : "Não deu para conferir agora. Veja sua internet e tente de novo.");
     }
     setBusy(false);
   };
+  const waiting = update?.asked && update.percent !== null;
+  const status = update && (update.percent === null ? `A versão ${update.version} está pronta.` : `A versão ${update.version} está baixando, ${update.percent}%.`);
   return (
     <SettingsRow title="Programa">
       <div className="group-box px-4">
@@ -74,10 +77,10 @@ export function ProgramSection() {
             <button type="button" onClick={() => showNews(program.version)} className="ml-3 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink hover:decoration-ink">
               Ver novidades
             </button>
-            {(message || ready) && <span className="nums block text-sm text-ink-2">{message || `A versão ${ready} está pronta.`}</span>}
+            {(message || status) && <span className="nums block text-sm text-ink-2">{message || status}</span>}
           </p>
-          <Button variant={ready ? "primary" : undefined} disabled={busy} onClick={act}>
-            {ready ? "Reiniciar para atualizar" : busy ? "Procurando" : "Procurar atualização"}
+          <Button variant={update ? "primary" : undefined} disabled={busy || waiting} onClick={act}>
+            {waiting ? "Atualiza ao terminar" : update ? "Atualizar agora" : busy ? "Procurando" : "Procurar atualização"}
           </Button>
         </div>
       </div>

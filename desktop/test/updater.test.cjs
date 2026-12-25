@@ -30,54 +30,228 @@ test("só aceita aviso assinado e bem formado", () => {
   assert.equal(readManifest("lixo", pub), null);
 });
 
-/** GitHub de mentira: lista de versões e arquivos com leitura por partes. */
+/** GitHub de mentira: a última versão, a lista de versões e arquivos com leitura por partes. */
 async function github(t, state) {
   const http = require("node:http");
+  state.asked ??= [];
   const server = http.createServer((req, res) => {
     const at = `http://127.0.0.1:${server.address().port}`;
     state.asked.push(`${req.url}${req.headers.range ? " parte" : ""}`);
-    if (req.url.startsWith("/api")) return res.writeHead(state.status ?? 200).end(JSON.stringify(state.releases.map(({ tag, files }) => ({ tag_name: tag, assets: Object.entries(files).map(([name, b]) => ({ name, size: b.length, browser_download_url: `${state.host ?? at}/download/${tag}/${name}` })) }))));
+    if (req.url === "/latest") {
+      if (state.latest === undefined) return res.writeHead(404).end();
+      if (typeof state.latest === "number") return res.writeHead(state.latest).end();
+      return res.writeHead(302, { location: `${state.host ?? at}/tag/${state.latest}` }).end();
+    }
+    if (req.url.startsWith("/api")) return res.writeHead(state.status ?? 200).end(JSON.stringify((state.list ?? state.releases).map(({ tag, files }) => ({ tag_name: tag, assets: Object.entries(files).map(([name, b]) => ({ name, size: b.length, browser_download_url: `${state.host ?? at}/download/${tag}/${name}` })) }))));
     const [, , tag, name] = req.url.split("/");
     const file = state.releases.find((r) => r.tag === tag)?.files[name];
     if (!file) return res.writeHead(404).end();
     const range = /bytes=(\d+)-(\d+)/.exec(req.headers.range ?? "");
-    if (range && !state.whole) return res.writeHead(206).end(file.subarray(Number(range[1]), Number(range[2]) + 1));
-    res.end(file);
+    if (!range || state.whole) return res.end(file);
+    const [from, to] = [Number(range[1]), Math.min(file.length - 1, Number(range[2]))];
+    res.writeHead(206, { "content-range": `bytes ${from}-${to}/${file.length}` });
+    const piece = file.subarray(from, to + 1);
+    // A internet cai no meio do download, tantas vezes quanto pedido.
+    if (state.drops && piece.length > 100_000) {
+      state.drops--;
+      return res.write(piece.subarray(0, 120_000), () => setTimeout(() => res.destroy(), 30));
+    }
+    res.end(piece);
   });
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
   t.after(() => server.close());
   const base = `http://127.0.0.1:${server.address().port}`;
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "rel-"));
   const seen = [];
-  const make = (current) => new Updater({ releases: base, api: `${base}/api`, store: path.join(dir, `g${Math.random()}`), current, publicKey: pub, onReady: (r) => seen.push(r.version) });
-  return { make, seen };
+  const steps = [];
+  const make = (current, options) => {
+    const u = new Updater({
+      releases: base,
+      api: `${base}/api`,
+      store: path.join(dir, `g${Math.random()}`),
+      current,
+      publicKey: pub,
+      onChange: () => {
+        steps.push(u.ready ? "pronta" : u.coming ? (u.coming.failed ? "caiu" : u.coming.percent) : "nada");
+        if (u.ready && !u.coming && seen.at(-1) !== u.ready.version) seen.push(u.ready.version);
+      },
+      ...options,
+    });
+    const look = async (now) => {
+      await u.check(now);
+      await u.settled();
+    };
+    return Object.assign(u, { olhar: look });
+  };
+  return { make, seen, steps };
 }
-const big = Buffer.alloc(300_000, 7);
+const big = crypto.randomBytes(300_000);
 const release = (version, exe = big, key) => seal(exe, sign({ version, file: `Instalar Platify ${version}.exe`, sha256: sha(exe), size: exe.length, notes: ["Novo"] }, key));
+const ASSET = "Instalar.Platify.exe";
 
-test("basta o instalador na release, com qualquer nome e qualquer tag", async (t) => {
-  const state = { asked: [], releases: [{ tag: "newrelease", files: { "leia.txt": Buffer.from("oi"), "MeuApp.exe": release("0.10.0") } }, { tag: "FirstRelease", files: { "velho.exe": big } }] };
-  const { make, seen } = await github(t, state);
+test("acha a versão nova sem gastar a lista do GitHub, avisa antes de baixar e só então fica pronta", async (t) => {
+  const state = { latest: "v0.10.0", releases: [{ tag: "v0.10.0", files: { [ASSET]: release("0.10.0") } }] };
+  const { make, seen, steps } = await github(t, state);
   const u = make("0.9.0");
   await u.check();
+  assert.equal(u.coming.version, "0.10.0"); // a conferência não espera o download
+  assert.equal(u.reached, true);
+  await u.settled();
   assert.deepEqual(seen, ["0.10.0"]);
+  assert.equal(steps[0], 0);
+  assert.equal(steps.at(-1), "pronta");
   assert.deepEqual(fs.readFileSync(u.ready.path), big); // guarda só o programa assinado, sem o aviso do fim
+  assert.deepEqual(fs.readdirSync(u.store), ["Instalar Platify 0.10.0.exe"]);
   assert.equal(await u.verified(), u.ready.path);
-  assert.deepEqual(state.asked, ["/api?per_page=5", "/download/newrelease/MeuApp.exe parte", "/download/FirstRelease/velho.exe parte", "/download/newrelease/MeuApp.exe"]);
-  await u.check();
-  assert.equal(state.asked.length, 4); // não insiste antes da hora
-  await u.check(true);
-  assert.deepEqual(seen, ["0.10.0"]);
+  const file = `/download/v0.10.0/${ASSET} parte`;
+  assert.deepEqual(state.asked, ["/latest", file, file, file]);
+  await u.olhar();
+  await u.olhar(true);
+  assert.deepEqual(state.asked.slice(4), ["/latest", "/latest"]); // nada mudou: só a pergunta curta, sem lista e sem download
   fs.writeFileSync(u.ready.path, "trocado");
   assert.equal(await u.verified(), null); // conferido outra vez logo antes de executar
+});
+
+test("em dia, cada pergunta é uma resposta vazia", async (t) => {
+  const state = { latest: "v0.9.0", releases: [{ tag: "v0.9.0", files: { [ASSET]: release("0.9.0") } }] };
+  const { make, steps } = await github(t, state);
+  const u = make("0.9.0");
+  for (let i = 0; i < 4; i++) await u.olhar();
+  assert.deepEqual(state.asked.slice(3), ["/latest", "/latest", "/latest"]);
+  assert.ok(!state.asked.some((a) => a.startsWith("/api")));
+  assert.deepEqual(steps, []);
+  // sai uma versão: a próxima pergunta já acha
+  state.releases.unshift({ tag: "v0.10.0", files: { [ASSET]: release("0.10.0") } });
+  state.latest = "v0.10.0";
+  await u.olhar();
+  assert.equal(u.ready.version, "0.10.0");
+});
+
+test("com o app aberto pergunta a cada 30 segundos, na bandeja a cada 2 minutos, e na hora quando a pessoa volta", async (t) => {
+  t.mock.timers.enable({ apis: ["Date", "setTimeout"], now: 1_000_000_000 });
+  let visible = true;
+  const u = new Updater({ releases: "http://x", api: "http://x/api", store: path.join(os.tmpdir(), "nunca"), current: "0.9.0", publicKey: pub, visible: () => visible });
+  let looks = 0;
+  u.look = async () => {
+    looks++;
+    u.looked = Date.now();
+  };
+  const rest = async () => {
+    for (let i = 0; i < 10; i++) await Promise.resolve();
+  };
+  const pass = async (ms) => {
+    t.mock.timers.tick(ms);
+    await rest();
+  };
+  u.start();
+  await rest();
+  assert.equal(looks, 1);
+  await pass(29_000);
+  assert.equal(looks, 1);
+  await pass(1_000);
+  assert.equal(looks, 2);
+  visible = false;
+  await pass(30_000);
+  assert.equal(looks, 3);
+  await pass(60_000);
+  assert.equal(looks, 3); // na bandeja espera mais
+  u.poke();
+  await rest();
+  assert.equal(looks, 4); // voltou ao app
+  u.poke();
+  await rest();
+  assert.equal(looks, 4); // acabou de perguntar
+  u.stop();
+  await pass(10 * 60_000);
+  assert.equal(looks, 4);
+});
+
+test("download que cai continua de onde parou, sem baixar tudo de novo", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: 1_000_000_000 });
+  const state = { latest: "v0.10.0", drops: 1, releases: [{ tag: "v0.10.0", files: { [ASSET]: release("0.10.0") } }] };
+  const { make, seen, steps } = await github(t, state);
+  const u = make("0.9.0");
+  await u.olhar();
+  assert.equal(steps.at(-1), "caiu");
+  assert.equal(u.coming.failed, true); // o aviso continua na tela
+  assert.deepEqual(seen, []);
+  const kept = fs.statSync(path.join(u.store, "Instalar Platify 0.10.0.exe.parte")).size;
+  assert.ok(kept > 0 && kept < big.length);
+  const before = state.asked.length;
+  await u.olhar();
+  assert.deepEqual(state.asked.slice(before), ["/latest"]); // espera um pouco antes de tentar de novo
+  t.mock.timers.tick(31_000);
+  steps.length = 0;
+  await u.olhar();
+  assert.ok(steps[1] >= Math.floor((kept / big.length) * 100)); // retomou
+  assert.deepEqual(seen, ["0.10.0"]);
+  assert.deepEqual(fs.readFileSync(u.ready.path), big);
+});
+
+test("app reaberto sem atualizar: usa o que já baixou, em vez de baixar de novo", async (t) => {
+  const state = { latest: "v0.10.0", releases: [{ tag: "v0.10.0", files: { [ASSET]: release("0.10.0") } }] };
+  const { make } = await github(t, state);
+  const first = make("0.9.0");
+  await first.olhar();
   state.asked.length = 0;
-  await make("0.10.0").check();
-  assert.ok(state.asked.every((a) => !a.startsWith("/download") || a.endsWith("parte"))); // já está em dia: não baixa o programa
+  const again = make("0.9.0", { store: first.store });
+  await again.olhar();
+  assert.equal(again.ready.version, "0.10.0");
+  assert.equal(state.asked.length, 3); // a última versão e o aviso assinado, sem o programa
+  fs.writeFileSync(first.ready.path, Buffer.alloc(big.length, 1));
+  const third = make("0.9.0", { store: first.store });
+  await third.olhar();
+  assert.deepEqual(fs.readFileSync(third.ready.path), big); // o que foi trocado não vale
+});
+
+test("a versão pronta continua valendo enquanto a mais nova baixa", async (t) => {
+  const state = { latest: "v0.10.0", releases: [{ tag: "v0.10.0", files: { [ASSET]: release("0.10.0") } }] };
+  const { make, seen } = await github(t, state);
+  const u = make("0.9.0");
+  await u.olhar();
+  const other = crypto.randomBytes(200_000);
+  state.releases.unshift({ tag: "v0.11.0", files: { [ASSET]: release("0.11.0", other) } });
+  state.latest = "v0.11.0";
+  await u.check();
+  assert.equal(u.ready.version, "0.10.0");
+  assert.ok(await u.verified());
+  await u.settled();
+  assert.deepEqual(seen, ["0.10.0", "0.11.0"]);
+  assert.deepEqual(fs.readdirSync(u.store), ["Instalar Platify 0.11.0.exe"]);
+});
+
+test("sem o caminho curto, basta o instalador na lista, com qualquer nome e qualquer tag", async (t) => {
+  const state = { releases: [{ tag: "newrelease", files: { "leia.txt": Buffer.from("oi"), "MeuApp.exe": release("0.10.0") } }, { tag: "FirstRelease", files: { "velho.exe": big } }] };
+  const { make, seen } = await github(t, state);
+  await make("0.9.0").olhar();
+  assert.deepEqual(seen, ["0.10.0"]);
+  assert.deepEqual(state.asked, ["/latest", "/api?per_page=5", "/download/newrelease/MeuApp.exe parte", "/download/FirstRelease/velho.exe parte", "/download/newrelease/MeuApp.exe parte"]);
+  state.asked.length = 0;
+  await make("0.10.0").olhar();
+  assert.ok(!state.asked.slice(4).length); // já está em dia: não baixa o programa
+});
+
+test("lista atrasada do GitHub: insiste até a release nova aparecer nela", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: 1_000_000_000 });
+  const old = { tag: "v0.9.0", files: { [ASSET]: release("0.9.0") } };
+  const fresh = { tag: "v0.10.0", files: { "Outro.Nome.exe": release("0.10.0") } };
+  const state = { latest: "v0.10.0", list: [old], releases: [fresh, old] };
+  const { make, seen } = await github(t, state);
+  const u = make("0.9.0");
+  await u.olhar();
+  assert.deepEqual(seen, []);
+  state.list = [fresh, old];
+  t.mock.timers.tick(60_000);
+  await u.olhar();
+  assert.deepEqual(seen, []); // a lista tem limite por hora: não pergunta toda vez
+  t.mock.timers.tick(61_000);
+  await u.olhar();
+  assert.deepEqual(seen, ["0.10.0"]);
 });
 
 test("escolhe a versão maior, mesmo fora de ordem", async (t) => {
-  const { make, seen } = await github(t, { asked: [], releases: [{ tag: "a", files: { "a.exe": release("0.9.9") } }, { tag: "b", files: { "b.exe": release("0.10.0") } }] });
-  await make("0.9.0").check();
+  const { make, seen } = await github(t, { releases: [{ tag: "a", files: { "a.exe": release("0.9.9") } }, { tag: "b", files: { "b.exe": release("0.10.0") } }] });
+  await make("0.9.0").olhar();
   assert.deepEqual(seen, ["0.10.0"]);
 });
 
@@ -87,33 +261,32 @@ test("recusa instalador trocado, de outra chave, sem aviso ou de outro endereço
   const other = release("0.10.0", big, crypto.generateKeyPairSync("ed25519").privateKey);
   const long = Buffer.from(release("0.10.0"));
   long.writeUInt32LE(0xffffffff, long.length - 4);
-  for (const file of [swapped, other, long, big, Buffer.from("MZ"), Buffer.alloc(0)]) {
-    const { make, seen } = await github(t, { asked: [], releases: [{ tag: "x", files: { "x.exe": file } }] });
-    await make("0.9.0").check();
-    assert.deepEqual(seen, []);
-  }
-  for (const odd of [{ host: "https://exemplo.invalid" }, { status: 403 }, { whole: true }]) {
-    const { make, seen } = await github(t, { asked: [], releases: [{ tag: "x", files: { "x.exe": release("0.10.0") } }], ...odd });
-    await make("0.9.0").check();
+  for (const file of [swapped, other, long, big, Buffer.from("MZ"), Buffer.alloc(0)])
+    for (const latest of ["x", undefined]) {
+      const { make, seen } = await github(t, { latest, releases: [{ tag: "x", files: { [ASSET]: file } }] });
+      const u = make("0.9.0");
+      await u.olhar();
+      assert.deepEqual(seen, []);
+      assert.equal(u.ready, null);
+      assert.ok(!fs.existsSync(path.join(u.store, "Instalar Platify 0.10.0.exe.parte"))); // o trocado não fica guardado
+    }
+  for (const odd of [{ host: "https://exemplo.invalid", latest: "x" }, { status: 403 }, { whole: true, latest: "x" }]) {
+    const { make, seen } = await github(t, { releases: [{ tag: "x", files: { [ASSET]: release("0.10.0") } }], ...odd });
+    await make("0.9.0").olhar();
     assert.deepEqual(seen, []);
   }
 });
 
-test("procura a cada 30 minutos e só lê de novo o instalador que mudou", async (t) => {
+test("o GitHub pediu calma: para por 10 minutos, menos se a pessoa pedir", async (t) => {
   t.mock.timers.enable({ apis: ["Date"], now: 1_000_000_000 });
-  const state = { asked: [], releases: [{ tag: "v0.9.0", files: { "Instalar.Platify.exe": release("0.9.0") } }] };
-  const { make, seen } = await github(t, state);
+  const state = { latest: 429, status: 403, releases: [] };
+  const { make } = await github(t, state);
   const u = make("0.9.0");
-  await u.check();
-  assert.deepEqual(state.asked, ["/api?per_page=5", "/download/v0.9.0/Instalar.Platify.exe parte"]);
-  t.mock.timers.tick(29 * 60_000);
-  await u.check();
-  assert.equal(state.asked.length, 2);
-  t.mock.timers.tick(2 * 60_000);
-  await u.check();
-  assert.deepEqual(state.asked.slice(2), ["/api?per_page=5"]); // nada novo: só a lista
-  state.releases.unshift({ tag: "v0.10.0", files: { "Instalar.Platify.exe": release("0.10.0") } });
-  t.mock.timers.tick(31 * 60_000);
-  await u.check();
-  assert.deepEqual(seen, ["0.10.0"]);
+  await u.olhar();
+  const first = state.asked.length;
+  t.mock.timers.tick(5 * 60_000);
+  await u.olhar();
+  assert.equal(state.asked.length, first);
+  await u.olhar(true);
+  assert.ok(state.asked.length > first);
 });

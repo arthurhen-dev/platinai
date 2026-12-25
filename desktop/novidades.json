@@ -1,4 +1,9 @@
 {
+  "1.5.1": [
+    "Versão nova aparece no app em até 30 segundos, em vez de até 30 minutos",
+    "O aviso chega na hora, e o download continua por trás. Se a internet cair, segue de onde parou",
+    "Com o app fechado perto do relógio, o Windows avisa quando sai versão nova"
+  ],
   "1.5.0": [
     "Controle: o jogo escolhido vem para a frente e se ilumina com as cores da capa",
     "Controle: a capa inclina para o lado em que você anda, e a página desliza até a escolha",

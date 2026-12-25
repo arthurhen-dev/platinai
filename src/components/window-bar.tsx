@@ -35,7 +35,14 @@ export function WindowBar() {
     if (!app?.windowState) return;
     void app.windowState().then((s) => s && setState(s));
     void app.update().then((u) => u && setUpdate(u));
-    const stop = [app.onWindow(setState), app.onUpdate(setUpdate)];
+    const stop = [
+      app.onWindow(setState),
+      app.onUpdate((u) => {
+        setUpdate(u);
+        // Baixada de novo: o erro de antes não vale mais.
+        if (u?.percent === null) setError("");
+      }),
+    ];
     return () => stop.forEach((f) => f());
   }, []);
   useEffect(() => {
@@ -50,10 +57,11 @@ export function WindowBar() {
     setBusy(true);
     setError("");
     const result = await window.platifyApp?.install().catch(() => null);
-    if (result && !result.error) return; // o programa fecha sozinho
+    if (result && !result.error && !result.waiting) return; // o programa fecha sozinho
     setBusy(false);
-    setError(result?.error ?? "Não deu para atualizar agora. Tente de novo.");
+    if (!result?.waiting) setError(result?.error ?? "Não deu para atualizar agora. Tente de novo.");
   };
+  const waiting = update?.asked && update.percent !== null;
 
   return (
     <>
@@ -61,7 +69,7 @@ export function WindowBar() {
         {update && (
           <div role="status" className="absolute inset-0 flex items-center justify-center gap-4 text-sm max-sm:justify-between max-sm:pl-4 max-sm:pr-[8.5rem] sm:px-36">
             <span className="min-w-0 truncate font-medium" title={error || undefined}>
-              {error || (
+              {error || (waiting && update.failed && "O download parou. Vou tentar de novo sozinho.") || (
                 <>
                   <span className="max-sm:hidden">{`A versão ${update.version} do Platin.ai chegou.`}</span>
                   <span className="sm:hidden">Versão {update.version}</span>
@@ -70,11 +78,11 @@ export function WindowBar() {
             </span>
             <button
               type="button"
-              disabled={busy}
+              disabled={busy || waiting}
               onClick={install}
-              className="h-8 shrink-0 rounded-full bg-white px-4 text-[0.8125rem] font-semibold text-[#3a2275] transition-[scale,background-color] duration-150 hover:bg-[#efe8ff] active:scale-[0.97] disabled:opacity-70 [-webkit-app-region:no-drag]"
+              className="nums h-8 shrink-0 rounded-full bg-white px-4 text-[0.8125rem] font-semibold text-[#3a2275] transition-[scale,background-color] duration-150 hover:bg-[#efe8ff] active:scale-[0.97] disabled:opacity-70 [-webkit-app-region:no-drag]"
             >
-              {busy ? "Atualizando" : "Atualizar agora"}
+              {waiting ? `Baixando ${update.percent}%` : busy || (update.asked && update.percent === null) ? "Atualizando" : "Atualizar agora"}
             </button>
           </div>
         )}

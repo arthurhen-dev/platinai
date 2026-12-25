@@ -1,6 +1,6 @@
 # Publicar uma versão
 
-Quem publica é o GitHub, em `.github/workflows/publicar.yml`. A cada push na `main`, ele olha a versão de `desktop/package.json`. Se ela ainda não tem release, ele roda os testes, monta o instalador, assina, cria a tag e publica. Os programas instalados recebem a atualização em até 30 minutos.
+Quem publica é o GitHub, em `.github/workflows/publicar.yml`. A cada push na `main`, ele olha a versão de `desktop/package.json`. Se ela ainda não tem release, ele roda os testes, monta o instalador, assina, cria a tag e publica. Os programas abertos avisam em até 30 segundos depois disso; os que estão só na bandeja, em até 2 minutos.
 
 ## Para lançar
 

@@ -1,7 +1,7 @@
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
-const { app, BrowserWindow, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, Notification, screen, session, shell, Tray } = require("electron");
+const { app, BrowserWindow, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, Notification, powerMonitor, screen, session, shell, Tray } = require("electron");
 const store = require("./config.cjs");
 const { oldKeys } = require("./keys.cjs");
 const { parseLibrary } = require("./library.cjs");
@@ -41,6 +41,10 @@ let phone = null;
 /** Só existe quando o servidor roda dentro do programa. */
 let server = null;
 let updater = null;
+/** Pediu para atualizar com o download no meio: instala sozinho quando terminar. */
+let wantsUpdate = false;
+/** Versão já avisada pelo Windows. O aviso fica guardado aqui para o clique nele funcionar. */
+let told = { version: null, note: null };
 let peek = null;
 /** Para onde voltar quando o painel fecha: escondido ou cartão. */
 let resting = "hidden";
@@ -108,6 +112,7 @@ function showMain(to) {
     webPreferences: { preload: path.join(__dirname, "preload-app.cjs"), partition: PARTITION, sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
   });
   main.once("ready-to-show", () => main?.show());
+  for (const back of ["show", "focus", "restore"]) main.on(back, () => updater?.poke());
   main.on("page-title-updated", (e) => e.preventDefault());
   const wc = main.webContents;
   // É assim que o servidor sabe que a página está nesta janela e precisa da barra de cima.
@@ -616,15 +621,41 @@ ipcMain.handle("app:phone-set", async (e, action) => {
 
 // ───────────── Atualização ─────────────
 
-const publicUpdate = () => (updater?.ready ? { version: updater.ready.version, notes: updater.ready.notes } : null);
+/** `percent` vai até o download terminar. Depois é null: pronta para instalar. */
+const publicUpdate = () => {
+  const { ready, coming } = updater ?? {};
+  if (ready) return { version: ready.version, notes: ready.notes, percent: null, asked: wantsUpdate, failed: false };
+  return coming ? { ...coming, asked: wantsUpdate } : null;
+};
+const watching = () => Boolean(main && !main.isDestroyed() && main.isVisible() && !main.isMinimized());
 
 /** O aviso aparece no topo da janela, no app e também nas telas de abertura e de erro, para ninguém ficar preso numa versão com defeito. */
 function announceUpdate() {
   updateTray();
   if (main && !main.isDestroyed()) main.webContents.send("app:update", publicUpdate());
+  if (!updater.ready) return;
+  if (wantsUpdate) void install().then(({ error }) => error && announceUpdate());
+  else tellUpdate();
+}
+
+/** Com o programa só na bandeja, ninguém vê a faixa: quem avisa é o Windows, uma vez por versão. No meio de um jogo, espera ele fechar. */
+function tellUpdate() {
+  const version = updater?.ready?.version;
+  if (!version || told.version === version || watching() || state.appId || !Notification.isSupported()) return;
+  const note = new Notification({ title: `A versão ${version} do Platin.ai chegou`, body: "Clique para abrir e atualizar.", icon });
+  note.on("click", () => showMain());
+  told = { version, note };
+  note.show();
 }
 
 async function install() {
+  if (updater?.coming && !updater.ready) {
+    wantsUpdate = true;
+    void updater.check(true);
+    announceUpdate();
+    return { waiting: true };
+  }
+  wantsUpdate = false;
   const error = updater ? await updater.launch() : "Nenhuma atualização pronta.";
   if (error) return { error };
   setTimeout(() => app.quit(), 300);
@@ -709,7 +740,10 @@ async function watchSteam() {
     state.since = appId ? Date.now() : null;
     publish();
     if (appId) void steamInfo().then((info) => state.appId === appId && watcher.start({ ...info, appId }));
-    else watcher.stop();
+    else {
+      watcher.stop();
+      tellUpdate();
+    }
   }
   setTimeout(watchSteam, 3000);
 }
@@ -766,9 +800,14 @@ else {
       publicKey: store.TEST.updateKey,
       releases: store.TEST.releases ?? RELEASES,
       api: store.TEST.releasesApi ?? RELEASES_API,
-      onReady: announceUpdate,
+      onChange: announceUpdate,
+      visible: watching,
     });
-    if (app.isPackaged) setTimeout(() => updater.start(), 4000);
+    if (app.isPackaged) {
+      setTimeout(() => updater.start(), 4000);
+      // A internet leva alguns segundos para voltar depois que o PC acorda.
+      powerMonitor.on("resume", () => setTimeout(() => updater.poke(), 5000));
+    }
     if (store.EMBEDDED) {
       const secret = crypto.randomBytes(32).toString("hex");
       const { steamDir } = store.TEST.steamDir ? { steamDir: store.TEST.steamDir } : await steamInfo();

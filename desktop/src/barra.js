@@ -27,16 +27,19 @@ if (app) {
     bar.append(b);
   }
   const show = (update) => {
+    notice.hidden = !update;
+    bar.classList.toggle("nova", Boolean(update));
     if (!update) return;
-    text.textContent = `A versão ${update.version} do Platin.ai chegou.`;
-    notice.hidden = false;
-    bar.classList.add("nova");
+    const waiting = update.asked && update.percent !== null;
+    text.textContent = waiting && update.failed ? "O download parou. Vou tentar de novo sozinho." : `A versão ${update.version} do Platin.ai chegou.`;
+    go.disabled = update.asked;
+    go.textContent = waiting ? `Baixando ${update.percent}%` : update.asked ? "Atualizando" : "Atualizar agora";
   };
   go.onclick = async () => {
     go.disabled = true;
     go.textContent = "Atualizando";
     const result = await app.install().catch(() => null);
-    if (result && !result.error) return;
+    if (result && !result.error) return; // fecha sozinho, ou espera o download
     go.disabled = false;
     go.textContent = "Atualizar agora";
     text.textContent = result?.error ?? "Não deu para atualizar agora. Tente de novo.";

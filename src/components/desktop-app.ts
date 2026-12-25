@@ -1,6 +1,12 @@
 export interface Update {
   version: string;
   notes: string[];
+  /** Quanto já baixou. null quando está pronta para instalar. */
+  percent: number | null;
+  /** A pessoa já mandou atualizar: instala sozinha quando o download terminar */
+  asked: boolean;
+  /** O download caiu. O programa tenta de novo sozinho. */
+  failed: boolean;
 }
 export interface WindowState {
   maximized: boolean;
@@ -22,8 +28,9 @@ declare global {
       setPhone(action: "on" | "off" | "renew"): Promise<PhoneState>;
       settings(): void;
       update(): Promise<Update | null>;
-      onUpdate(callback: (update: Update) => void): () => void;
-      install(): Promise<{ error?: string }>;
+      onUpdate(callback: (update: Update | null) => void): () => void;
+      /** `waiting`: ainda está baixando, e a instalação começa sozinha no fim. */
+      install(): Promise<{ error?: string; waiting?: boolean }>;
       /** Procura versão nova agora. `reached` é falso quando não deu para falar com o GitHub. */
       check(): Promise<{ update: Update | null; reached: boolean } | null>;
       program(): Promise<{ version: string; openAtLogin: boolean } | null>;
