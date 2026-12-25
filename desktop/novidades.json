@@ -1,8 +1,10 @@
 {
+  "1.6.1": [
+    "Início: a próxima conquista saiu da tela, que voltou a mostrar só o jogo"
+  ],
   "1.6.0": [
     "O aviso de conquista ficou mais confiável, e o app mostra quando ele está desligado",
     "Página do jogo: a próxima conquista aparece sem rolar",
-    "Início: mostra o que tentar agora em cada jogo",
     "Em tela grande cabem mais capas por linha",
     "Lista: arraste para mudar a ordem, e Desfazer para o que você tirou",
     "Voltar devolve o filtro e a busca que você deixou",

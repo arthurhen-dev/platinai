@@ -3,12 +3,12 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { hours, plural } from "@/lib/format";
-import { achievementHref, gameHref } from "@/lib/links";
+import { gameHref } from "@/lib/links";
 import { gameState, percent } from "@/lib/progress";
 import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { AchievementIcon, GameCover } from "../art";
+import { GameCover } from "../art";
 import { GameCard, stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
@@ -23,12 +23,10 @@ export interface ConsoleItem {
   why: string;
 }
 
-type Step = { apiName: string; name: string; iconUrl: string | null; iconGrayUrl: string | null };
-
 const unread = (g: Game) => g.total === 0;
 const remaining = (g: Game) => (unread(g) ? stateText(g) : gameState(g) === "completed" ? "Platinado" : `${g.total - g.unlocked === 1 ? "Falta" : "Faltam"} ${g.total - g.unlocked}`);
 
-export function ConsoleHome({ skin, items, first }: { skin: Skin; items: ConsoleItem[]; /** A próxima conquista do jogo que abre a fila: já vem pronta */ first?: Step }) {
+export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] }) {
   // A escolha é o jogo, não a posição: a fila pode mudar enquanto as conquistas chegam.
   const [chosen, setChosen] = useState<number | null>(null);
   const at = Math.max(0, items.findIndex((i) => i.game.appId === chosen));
@@ -56,7 +54,7 @@ export function ConsoleHome({ skin, items, first }: { skin: Skin; items: Console
   }
   return (
     <div ref={box} data-first data-fixed onWheel={skin === "fliperama" ? undefined : wheel} className="hidden h-dvh overflow-hidden lg:block">
-      {skin === "vidro" ? <Stage {...view} first={first} /> : skin === "locadora" ? <Rental {...view} /> : <Cabinet {...view} />}
+      {skin === "vidro" ? <Stage {...view} /> : skin === "locadora" ? <Rental {...view} /> : <Cabinet {...view} />}
     </div>
   );
 }
@@ -118,59 +116,9 @@ function Side({ to, onClick }: { to: "left" | "right"; onClick: () => void }) {
   );
 }
 
-/** Muda quando sai uma conquista ou a pessoa escolhe outra: aí o que foi guardado não vale mais. */
-const stepKey = (g: Game) => `${g.appId}/${g.unlocked}/${g.activeApiName}`;
-const hasStep = (g: Game) => g.total > 0 && gameState(g) !== "completed";
-/** Só pergunta depois de a pessoa parar em um jogo: passando rápido, ninguém lê. */
-const SETTLE = 160;
-
-/** A próxima conquista do jogo da vez. As dos vizinhos chegam em seguida, para já estarem prontas ao andar. */
-function useNextStep(games: Game[], at: number, first?: Step): Step | null {
-  const [known, setKnown] = useState<Record<string, Step | null>>(() => (first && games[0] ? { [stepKey(games[0])]: first } : {}));
-  const seen = useRef(known);
-  useEffect(() => {
-    seen.current = known;
-  });
-  useEffect(() => {
-    let alive = true;
-    const timer = setTimeout(async () => {
-      for (const step of [0, 1, -1]) {
-        const g = games[(at + step + games.length) % games.length];
-        if (!alive) return;
-        if (!hasStep(g) || stepKey(g) in seen.current) continue;
-        const next: Step | null = await fetch(`/api/proxima?jogo=${g.appId}`)
-          .then((r) => (r.ok ? r.json() : null))
-          .catch(() => null);
-        setKnown((k) => ({ ...k, [stepKey(g)]: next }));
-      }
-    }, SETTLE);
-    return () => {
-      alive = false;
-      clearTimeout(timer);
-    };
-  }, [games, at]);
-  return known[stepKey(games[at])] ?? null;
-}
-
-/** O passo seguinte, sem precisar abrir o jogo. */
-function NextPill({ a, appId }: { a: Step; appId: number }) {
-  return (
-    <Link
-      key={appId}
-      href={achievementHref(appId, a.apiName)}
-      className="fade-in flex h-10 max-w-[min(34rem,60vw)] items-center gap-3 rounded-full border border-line bg-bg/60 pl-1 pr-4 text-sm hover:bg-bg/90"
-    >
-      <AchievementIcon achievement={{ ...a, unlocked: false }} className="size-8 rounded-full" />
-      <span className="text-ink-2">Próxima</span>
-      <span className="min-w-0 truncate font-semibold">{a.name}</span>
-    </Link>
-  );
-}
-
 /** Principal: a capa escolhida de frente, as vizinhas viradas para ela, e só o essencial escrito. */
-function Stage({ items, games, at, select, go, current: { game }, first }: View & { first?: Step }) {
+function Stage({ items, games, at, select, go, current: { game } }: View) {
   const p = percent(game.unlocked, game.total);
-  const step = useNextStep(games, at, first);
   const { row, arrived } = useCarousel(items.map((i) => i.game.appId), at);
   const click = (i: number) => (e: React.MouseEvent<HTMLElement>) => {
     // Enter e o botão do controle não têm posição na tela: abrem o jogo escolhido.
@@ -235,13 +183,12 @@ function Stage({ items, games, at, select, go, current: { game }, first }: View 
           </>
         )}
       </div>
-      {/* Em janela baixa, tudo um pouco mais junto: com o controle, a barra de baixo ainda sobe para mostrar os botões. */}
-      <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center [@media(height<50rem)]:mt-[2.2dvh]" aria-live="polite">
+      <div className="relative mt-[3.2dvh] flex w-full flex-col items-center px-10 text-center" aria-live="polite">
         {/* Nome comprido diminui para caber em uma linha. */}
         <h1 className="brutal w-full truncate text-title" style={{ fontSize: `clamp(1.75rem, min(8.4dvh, ${Math.round(1420 / Math.max(12, game.name.length)) / 10}vw), 6.75rem)` }}>
           {game.name}
         </h1>
-        <div className="mt-[1.8dvh] flex items-center gap-4 text-lg [@media(height<50rem)]:mt-[1dvh]">
+        <div className="mt-[1.8dvh] flex items-center gap-4 text-lg">
           {!unread(game) && (
             <>
               <span className="nums flex items-center gap-1.5 font-semibold">
@@ -254,10 +201,6 @@ function Stage({ items, games, at, select, go, current: { game }, first }: View 
             </>
           )}
           <span className="nums text-ink-2">{remaining(game)}</span>
-        </div>
-        {/* A altura fica reservada: a pílula chega um instante depois e nada se mexe. */}
-        <div className="mt-[1.6dvh] flex h-10 max-w-full justify-center [@media(height<50rem)]:mt-[0.8dvh]">
-          {step && <NextPill a={step} appId={game.appId} />}
         </div>
       </div>
     </section>

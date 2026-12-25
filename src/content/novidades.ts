@@ -21,7 +21,6 @@ const VISUAL: Record<string, Omit<News, "version">> = {
   "1.6.0": {
     changes: [
       { title: "A próxima conquista, sem rolar", text: "Abriu o jogo, ela já aparece ao lado do progresso, com o jeito de fazer.", image: "jogo.webp" },
-      { title: "O Início também mostra", text: "Embaixo do nome do jogo fica o que tentar agora. Clique para abrir.", image: "inicio.webp" },
       { title: "Mais capas em tela grande", text: "Em um monitor de 2560 cabem 9 capas por linha, no lugar de 6.", image: "biblioteca.webp" },
       { title: "Arraste para mudar a ordem", text: "Na Lista, um botão só no lugar das setas. Tirou um jogo sem querer? Toque em Desfazer.", image: "lista.webp" },
       { title: "Ajustes em duas colunas", text: "Tudo mais perto, com a chave de notificar conquistas junto.", image: "ajustes.webp" },
