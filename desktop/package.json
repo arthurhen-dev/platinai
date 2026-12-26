@@ -1,7 +1,7 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.ai",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "description": "Conquistas da Steam, com roteiros e overlay.",
   "author": "Platify",
   "private": true,

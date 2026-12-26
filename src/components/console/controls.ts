@@ -90,16 +90,14 @@ interface Actions {
 /** O controle está em uso, e não só ligado: some o que é do mouse (globals.css). */
 const using = () => document.documentElement.dataset.controle !== undefined;
 
-/** Troca entre as abas de dentro da página, como Roteiro e Conquistas. */
+/** Troca entre as abas de dentro da página, como Roteiro e Conquistas. Da última volta para a primeira. */
 function innerTab(step: 1 | -1): boolean {
   const tabs = [...document.querySelectorAll<HTMLElement>("main [data-abas] a")];
   if (!tabs.length) return false;
-  const next = tabs[tabs.findIndex((t) => t.ariaCurrent === "page") + step];
-  if (next) {
-    document.documentElement.dataset.pad = "on";
-    next.click();
-    land(next);
-  }
+  const next = tabs[(tabs.findIndex((t) => t.ariaCurrent === "page") + step + tabs.length) % tabs.length];
+  document.documentElement.dataset.pad = "on";
+  next.click();
+  land(next);
   return true;
 }
 
@@ -217,9 +215,12 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
         const step = action === "pageUp" ? -1 : 1;
         return void (innerTab(step) || roll(step, 0.8));
       }
-      if (action === "previous") actions.current.section(-1);
-      else if (action === "next") actions.current.section(1);
-      else if (action === "home") actions.current.home();
+      if (action === "previous" || action === "next") {
+        // Na página do jogo, as abas mais próximas são Roteiro e Conquistas. Nas outras telas, as do app.
+        const step = action === "previous" ? -1 : 1;
+        return void (innerTab(step) || actions.current.section(step));
+      }
+      if (action === "home") actions.current.home();
       else if (action === "settings") actions.current.settings();
       else if (action === "search") search(actions.current.library);
       else if (action === "list") {

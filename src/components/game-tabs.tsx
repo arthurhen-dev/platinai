@@ -8,11 +8,11 @@ const TABS = [
 export type GameTab = (typeof TABS)[number]["id"];
 export const parseTab = (value: unknown): GameTab | undefined => TABS.find((t) => t.id === value)?.id;
 
-/** As duas abas do jogo. No controle, LT e RT trocam entre elas. */
+/** As duas abas do jogo. No controle, LB e RB trocam entre elas. */
 export function GameTabs({ base, tab }: { base: string; tab: GameTab }) {
   return (
     <div className="mb-6 flex items-center gap-3">
-      <PadHint button="pageUp" />
+      <PadHint button="previous" />
       <nav data-abas className="segmented" aria-label="Seções do jogo">
         {TABS.map((t) => (
           <Link key={t.id} href={`${base}?aba=${t.id}`} scroll={false} aria-current={tab === t.id ? "page" : undefined}>
@@ -20,7 +20,7 @@ export function GameTabs({ base, tab }: { base: string; tab: GameTab }) {
           </Link>
         ))}
       </nav>
-      <PadHint button="pageDown" />
+      <PadHint button="next" />
     </div>
   );
 }
