@@ -1,3 +1,4 @@
+import { Check } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ActivityPanel } from "@/components/activity-panel";
@@ -92,23 +93,21 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
         <ColumnChart rows={months} kind="achievements" label="Conquistas desbloqueadas por mês nos últimos doze meses" />
       </Section>
 
-      <div className="grid gap-x-10 lg:grid-cols-2">
-        <Section title="Raridade das suas conquistas">
-          <p className="-mt-2 mb-6 text-sm text-ink-2">Percentual de jogadores que também desbloquearam.</p>
-          <RankedBars rows={rare} />
-        </Section>
-        <Section title="Mais jogados">
-          {most.length ? (
-            <RankedBars rows={most.map((g) => ({ label: g.name, value: g.playtimeMinutes }))} format={hours} />
-          ) : (
-            <p className="text-ink-2">Horas indisponíveis. Verifique a privacidade do perfil na Steam.</p>
-          )}
-        </Section>
-      </div>
+      <Section title="Raridade das suas conquistas">
+        <p className="-mt-2 mb-6 text-sm text-ink-2">Percentual de jogadores que também desbloquearam.</p>
+        <RankedBars rows={rare} />
+      </Section>
+      <Section title="Mais jogados">
+        {most.length ? (
+          <RankedBars rows={most.map((g) => ({ label: g.name, value: g.playtimeMinutes }))} format={hours} />
+        ) : (
+          <p className="text-ink-2">Horas indisponíveis. Verifique a privacidade do perfil na Steam.</p>
+        )}
+      </Section>
 
       <Section title="Metas">
         {goals.length > 0 && (
-          <ul className="mb-6 grid gap-x-10 sm:grid-cols-2">
+          <ul className="mb-6">
             {goals.map((g) => {
               const value = g.kind === "games" ? o.count.completed : o.unlocked;
               const reached = value >= g.target;
@@ -136,7 +135,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
       </Section>
 
       <Section title="Marcos">
-        <div className="grid gap-x-10 gap-y-10 lg:grid-cols-2">
+        <div className="grid gap-10">
           <Ladder title="Conquistas desbloqueadas" {...m.achievements} unit={["conquista", "conquistas"]} />
           <Ladder title="Platinados" {...m.games} unit={["jogo", "jogos"]} />
         </div>
@@ -187,10 +186,11 @@ function Ladder({ title, reached, next, value, unit }: { title: string; reached:
     <div>
       <h3 className="font-medium">{title}</h3>
       <p className="nums mb-3 text-sm text-ink-2">{next ? `Próximo marco: ${plural(next, ...unit)}. Faltam ${num(next - value)}.` : "Todos os marcos foram alcançados."}</p>
-      <ol className="flex gap-2">
+      <ol className="border-t border-line">
         {steps.map((s) => (
-          <li key={s} className={cn("display nums flex h-12 min-w-0 flex-1 items-center justify-center rounded-sm text-base", s <= value ? "plate text-bg" : "border border-dashed border-edge text-ink-2")}>
-            {num(s)}
+          <li key={s} className={cn("nums flex h-12 items-center justify-between gap-4 border-b border-line", s > value && "text-ink-2")}>
+            <span className="font-medium">{plural(s, ...unit)}</span>
+            {s <= value ? <Check className="size-5 text-done" aria-label="Concluído" /> : <span className="text-sm">{num(value)} de {num(s)}</span>}
           </li>
         ))}
       </ol>

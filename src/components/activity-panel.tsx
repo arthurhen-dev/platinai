@@ -49,7 +49,7 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
   };
   const hasTime = (["session", "month"] as const).some((p) => activity[p].bars.some((b) => b.minutes));
   return (
-    <div className="grid gap-x-10 gap-y-10 xl:grid-cols-2">
+    <div className="grid gap-10">
       <section aria-labelledby="g-conquistas">
         <h2 id="g-conquistas" className="display mb-4 text-lg">
           Conquistas recentes

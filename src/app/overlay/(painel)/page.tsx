@@ -17,7 +17,7 @@ export default async function OverlayHome() {
       <h1 className="display text-xl">Selecione um jogo</h1>
       <p className="mb-6 mt-1 text-ink-2">Ao abrir um jogo pela Steam, o roteiro aparece aqui.</p>
       {list.length === 0 && <SyncButton />}
-      <ul className="grid gap-2 md:grid-cols-2 xl:grid-cols-3">
+      <ul className="grid gap-2">
         {list.map((g) => (
           <li key={g.appId}>
             <Link href={`/overlay/${g.appId}`} className="flex items-center gap-3 rounded-md border border-line p-2 pr-3 hover:border-edge hover:bg-panel">

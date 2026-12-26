@@ -14,7 +14,7 @@ import { Switch } from "./ui/switch";
 import { useAction } from "./use-action";
 
 const SWITCHES: { key: "autoSync" | "celebrations"; label: string; help?: string }[] = [
-  { key: "autoSync", label: "Atualizar jogos ao abrir", help: "Uma vez por dia." },
+  { key: "autoSync", label: "Atualizar jogos ao abrir", help: "Uma vez por dia" },
   { key: "celebrations", label: "Animação de platina" },
 ];
 
@@ -89,33 +89,23 @@ export function GameList() {
   const inside = useSyncExternalStore(never, () => Boolean(window.platifyApp), () => false);
   if (!inside) return null;
   return (
-    <Button asChild>
-      <a href="/api/auth/steam?lista=1">Buscar jogos ausentes</a>
-    </Button>
+    <div>
+      <Button asChild>
+        <a href="/api/auth/steam?lista=1">Buscar jogos ausentes</a>
+      </Button>
+      {/* O botão abre o login da Steam: a pessoa sabe antes de apertar. */}
+      <p className="mt-2 text-sm text-ink-2">É necessário entrar na Steam</p>
+    </div>
   );
 }
 
-/** O botão abre o login da Steam: a pessoa sabe antes de apertar. */
-export function GameListNote() {
-  const inside = useSyncExternalStore(never, () => Boolean(window.platifyApp), () => false);
-  return inside ? <p className="mt-3 text-sm text-ink-2">A busca de jogos ausentes requer login na Steam.</p> : null;
-}
-
-export function DeleteAccount({ demo, local }: { demo: boolean; local?: boolean }) {
+export function DeleteAccount({ local }: { local?: boolean }) {
   const [text, setText] = useState("");
   const [pending, run] = useAction();
   return (
-    <>
-      <p className="mb-4 text-ink-2">
-        {demo
-          ? "Remove os registros desta demonstração."
-          : local
-            ? "Remove listas, metas e histórico deste PC."
-            : "Remove a conta, as listas e o histórico. A Steam não é alterada."}
-      </p>
       <Dialog>
         <DialogTrigger asChild>
-          <Button variant="danger">Excluir meus dados</Button>
+          <Button variant="danger">Excluir dados</Button>
         </DialogTrigger>
         <DialogContent>
           <DialogTitle className="display pr-10 text-lg">{local ? "Excluir dados do Platin.ai?" : "Excluir sua conta?"}</DialogTitle>
@@ -136,11 +126,10 @@ export function DeleteAccount({ demo, local }: { demo: boolean; local?: boolean 
               <Input value={text} onChange={(e) => setText(e.target.value)} autoComplete="off" />
             </label>
             <Button type="submit" variant="danger" disabled={pending || text !== "EXCLUIR"}>
-              Excluir meus dados
+              Excluir dados
             </Button>
           </form>
         </DialogContent>
       </Dialog>
-    </>
   );
 }

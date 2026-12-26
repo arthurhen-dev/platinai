@@ -8,7 +8,7 @@ import { PrivacyNotice } from "@/components/privacy-notice";
 import { PhoneLink } from "@/components/phone-link";
 import { PushToggle } from "@/components/push-toggle";
 import { InstallApp } from "@/components/pwa";
-import { DeleteAccount, FullSync, GameList, GameListNote, LeaveButton, LeaveEverywhere, PreferencesForm } from "@/components/settings";
+import { DeleteAccount, FullSync, GameList, LeaveButton, LeaveEverywhere, PreferencesForm } from "@/components/settings";
 import { OverlaySettings, ProgramSection } from "@/components/program-settings";
 import { SteamLogo } from "@/components/steam-logo";
 import { MotionToggle, ThemePicker } from "@/components/theme-picker";
@@ -18,8 +18,12 @@ import { env, localMode } from "@/lib/env";
 import { ago } from "@/lib/format";
 import { requireRepo } from "@/lib/session";
 import { MOTION_COOKIE, parseTheme, THEME_COOKIE } from "@/lib/theme";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Ajustes" };
+
+/** Botões, um embaixo do outro. */
+const stack = "grid justify-items-start gap-3";
 
 export default async function SettingsPage() {
   const repo = await requireRepo();
@@ -30,119 +34,104 @@ export default async function SettingsPage() {
   return (
     <div>
       <PageHeader title="Ajustes" />
-      {/* No celular é uma coluna comprida: os atalhos levam direto à parte certa. Na tela grande cabe tudo lado a lado. */}
-      <nav aria-label="Partes de Ajustes" className="scroll-hide -mx-4 mb-6 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0 lg:hidden">
-        {[["aparencia", "Aparência"], ...(demo ? [] : [["steam", "Steam"]]), ["preferencias", "Preferências"], ["celular", "Celular"], ["privacidade", "Privacidade"]].map(([id, label]) => (
-          <a key={id} href={`#parte-${id}`} className="chip">
-            {label}
-          </a>
-        ))}
-      </nav>
-      <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-x-16">
-        <div className="grid gap-10">
-          <SettingsRow id="parte-aparencia" title="Aparência">
-            <ThemePicker initial={parseTheme(store.get(THEME_COOKIE)?.value)} />
-            <MotionToggle initial={store.get(MOTION_COOKIE)?.value !== "nao"} />
-          </SettingsRow>
+      {/* Pedido do usuário: tudo em uma coluna só, na vertical. Programa fica sempre no fim. */}
+      <div className="grid gap-10">
+        <SettingsRow title="Aparência">
+          <ThemePicker initial={parseTheme(store.get(THEME_COOKIE)?.value)} />
+          <MotionToggle initial={store.get(MOTION_COOKIE)?.value !== "nao"} />
+        </SettingsRow>
 
-          <SettingsRow title="Controle" className="max-lg:hidden">
-            <PadPicker initial={parsePad(store.get(PAD_COOKIE)?.value)} />
-          </SettingsRow>
+        <SettingsRow title="Preferências">
+          <PreferencesForm prefs={prefs} />
+        </SettingsRow>
 
-          <OverlaySettings />
-        </div>
-        <div className="grid gap-10">
-          {!demo && (
-            <SettingsRow id="parte-steam" title="Steam" icon={<SteamLogo className="size-7 shrink-0" />}>
-              <div className="flex items-center gap-4">
-                <Avatar name={profile.name} url={profile.avatarUrl} className="size-12 text-lg" />
-                <div className="min-w-0 flex-1">
-                  <p className="truncate font-medium">{profile.name}</p>
-                  <p className="nums text-sm text-ink-2">
-                    Última atualização: {ago(profile.achievementsSyncedAt)}
-                  </p>
-                </div>
+        {!demo && (
+          <SettingsRow title="Steam" icon={<SteamLogo className="size-7 shrink-0" />}>
+            <div className="flex items-center gap-4">
+              <Avatar name={profile.name} url={profile.avatarUrl} className="size-12 text-lg" />
+              <div className="min-w-0 flex-1">
+                <p className="truncate font-medium">{profile.name}</p>
+                <p className="nums text-sm text-ink-2">Última atualização: {ago(profile.achievementsSyncedAt)}</p>
               </div>
-              {profile.libraryPublic === false && <PrivacyNotice className="mt-6" />}
-              <div className="mt-6 flex flex-wrap gap-2">
-                <FullSync />
-                {local && <GameList />}
-              </div>
-              {local && <GameListNote />}
+            </div>
+            {profile.libraryPublic === false && <PrivacyNotice className="mt-6" />}
+            <div className={cn(stack, "mt-6")}>
+              <FullSync />
+              {local && <GameList />}
+            </div>
+          </SettingsRow>
+        )}
+
+        <OverlaySettings />
+
+        <SettingsRow title="Controle" className="max-lg:hidden">
+          <PadPicker initial={parsePad(store.get(PAD_COOKIE)?.value)} />
+        </SettingsRow>
+
+        {!local && (
+          <>
+            <SettingsRow title="Notificações">
+              {demo ? <p className="text-ink-2">A demonstração não envia notificações.</p> : <PushToggle publicKey={vapid?.publicKey ?? null} />}
             </SettingsRow>
-          )}
 
-          {!local && (
-            <>
-          <SettingsRow title="Notificações">
-            {demo ? <p className="text-ink-2">A demonstração não envia notificações.</p> : <PushToggle publicKey={vapid?.publicKey ?? null} />}
-          </SettingsRow>
-
-          <SettingsRow title="Conta">
-            {demo ? (
-              <div className="flex flex-wrap items-center justify-between gap-4">
-                <p className="max-w-[48ch] text-ink-2">Modo de demonstração. A criação de contas requer a configuração do servidor.</p>
-                <LeaveButton demo />
-              </div>
-            ) : (
-              <>
-                <p className="break-all font-medium">{profile.email}</p>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  <Button asChild>
-                    <Link href="/esqueci-senha">Alterar senha</Link>
-                  </Button>
-                  <LeaveButton demo={false} />
-                  <LeaveEverywhere />
+            <SettingsRow title="Conta">
+              {demo ? (
+                <div className={stack}>
+                  <p className="text-ink-2">Modo de demonstração. É necessário configurar o servidor para criar contas.</p>
+                  <LeaveButton demo />
                 </div>
-              </>
-            )}
-          </SettingsRow>
+              ) : (
+                <>
+                  <p className="break-all font-medium">{profile.email}</p>
+                  <div className={cn(stack, "mt-4")}>
+                    <Button asChild>
+                      <Link href="/esqueci-senha">Alterar senha</Link>
+                    </Button>
+                    <LeaveButton demo={false} />
+                    <LeaveEverywhere />
+                  </div>
+                </>
+              )}
+            </SettingsRow>
+          </>
+        )}
+
+        <SettingsRow title="Celular">
+          {local ? (
+            <PhoneLink />
+          ) : (
+            <>
+              <p className="mb-4 text-ink-2">Adicione à tela inicial</p>
+              <InstallApp />
             </>
           )}
+        </SettingsRow>
 
-          <SettingsRow id="parte-preferencias" title="Preferências">
-            <PreferencesForm prefs={prefs} />
+        {overlayUrl && (
+          <SettingsRow title="Programa de PC">
+            <Button asChild>
+              <a href={overlayUrl}>Baixar para Windows</a>
+            </Button>
           </SettingsRow>
+        )}
 
-          <SettingsRow id="parte-celular" title="Celular">
-            {local ? (
-              <PhoneLink />
-            ) : (
-              <>
-                <p className="mb-4 text-ink-2">Adicione à tela inicial.</p>
-                <InstallApp />
-              </>
-            )}
-          </SettingsRow>
-
-          {overlayUrl && (
-            <SettingsRow title="Programa de PC">
-              <Button asChild>
-                <a href={overlayUrl}>Baixar para Windows</a>
-              </Button>
-            </SettingsRow>
-          )}
-
-          <SettingsRow id="parte-privacidade" title="Privacidade">
+        <SettingsRow title="Privacidade">
+          <div className={stack}>
             {!demo && (
-              <div className="mb-6">
-                <Button asChild>
-                  <a href="/api/dados" download>
-                    Baixar meus dados
-                  </a>
-                </Button>
-                <p className="mt-2 text-sm text-ink-2">
-                  <Link href="/privacidade" className="underline decoration-edge underline-offset-4 hover:decoration-ink">
-                    Política de privacidade
-                  </Link>
-                </p>
-              </div>
+              <Button asChild>
+                <a href="/api/dados" download>
+                  Baixar dados
+                </a>
+              </Button>
             )}
-            <DeleteAccount demo={demo} local={local} />
-          </SettingsRow>
+            <DeleteAccount local={local} />
+            <Link href="/privacidade" className="mt-1 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:decoration-ink">
+              Política de privacidade
+            </Link>
+          </div>
+        </SettingsRow>
 
-          <ProgramSection />
-        </div>
+        <ProgramSection />
       </div>
     </div>
   );

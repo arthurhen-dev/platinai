@@ -107,7 +107,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
               <Shelf games={short} />
             </Section>
           )}
-          <div className="grid gap-x-10 lg:grid-cols-2">
+          <div>
             {missable.length > 0 && (
               <Section title="Perdíveis">
                 <div className="grid gap-2">

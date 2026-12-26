@@ -26,7 +26,7 @@ Na Steam, defina **Meu perfil** e **Detalhes dos jogos** como públicos em [Priv
 
 O celular acessa o Platin.ai do PC pela mesma rede Wi-Fi. O programa deve estar aberto no computador.
 
-1. No PC, abra **Ajustes > Celular** e ative **Usar no celular**. Se o Windows solicitar, permita o acesso em redes privadas.
+1. No PC, abra **Ajustes > Celular** e ative **Conectar celular**. Se o Windows solicitar, permita o acesso em redes privadas.
 2. Aponte a câmera para o código ou abra o app do Android e digite o endereço e os 8 números exibidos na tela.
 
 No iPhone, use o Safari com o mesmo código. A conexão na rede local não é criptografada; use somente em redes confiáveis.
@@ -50,7 +50,7 @@ Compatível com controles de Xbox 360, One, Series, PS3, PS4 e PS5. O app exibe 
 - Os dados ficam somente no seu PC, em `%APPDATA%\Platify`. Não há conta nem servidor do Platin.ai.
 - O login é feito na página da Steam. O programa não tem acesso à senha e encerra a sessão da Steam em seguida.
 - O programa somente lê os dados da Steam. Ele não desbloqueia conquistas.
-- Em **Ajustes**, é possível baixar uma cópia ou excluir os dados. A desinstalação não os remove.
+- Em **Ajustes > Privacidade**, é possível baixar ou excluir os dados. A desinstalação não os remove.
 - As imagens de fundo são obtidas da Steam e das lojas da Microsoft e da PlayStation. A loja da Microsoft recebe o nome do jogo para localizar a imagem.
 
 ## Roteiros

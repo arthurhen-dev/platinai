@@ -78,7 +78,7 @@ export function GuideView({ guide }: { guide: Guide }) {
 
 export function SearchLinks({ game, achievement }: { game: string; achievement?: string }) {
   return (
-    <ul className="grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-3">
+    <ul className="grid gap-px overflow-hidden rounded-md border border-line bg-line">
       {searchLinks(game, achievement).map((l) => (
         <li key={l.label} className="bg-pop">
           <a href={l.url} target="_blank" rel="noreferrer" className="flex h-12 items-center justify-between gap-3 px-4 text-sm hover:bg-raise">
@@ -140,13 +140,12 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                   {s.items.length > 0 && `${s.items.filter((a) => a.unlocked).length}/${s.items.length}`}
                 </span>
               </summary>
-              <div className="@container mt-2 grid gap-3">
+              <div className="mt-2 grid gap-3">
                 {s.warnings.map((w) => (
                   <Warning key={w}>{w}</Warning>
                 ))}
                 <p className="leitura text-ink-2">{s.body}</p>
-                {/* O texto fica em uma linha boa de ler; quem usa a largura da tela são as conquistas. */}
-                <ul className={cn("grid gap-1", s.items.length > 1 && "gap-x-10 @min-[56rem]:grid-cols-2 @min-[96rem]:grid-cols-3")}>
+                <ul className="lista grid gap-1">
                   {s.items.slice(0, LIMIT).map((a) => {
                     const row = (
                       <>

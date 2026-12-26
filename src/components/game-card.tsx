@@ -19,10 +19,10 @@ export function stateText(g: Game): string {
 }
 
 /** `left`, usado no Início, troca "13 de 16" por "Faltam 3" e põe a medalha ao lado da porcentagem. */
-export function GameCard({ game: g, left, tags, at }: { game: Game; left?: boolean; tags?: boolean; /** O que o Início em grade precisa pôr no link */ at?: Omit<React.ComponentProps<typeof Link>, "href"> & Record<`data-${string}`, unknown> }) {
+export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; tags?: boolean }) {
   const done = gameState(g) === "completed";
   return (
-    <Link href={gameHref(g.appId)} data-jogo className="game-card group block min-w-0" {...at}>
+    <Link href={gameHref(g.appId)} data-jogo className="game-card group block min-w-0">
       {/* Jogo em 100% ganha uma moldura no lugar da barra azul. */}
       <span className="salta">
         <span className={cn("cover block rounded-md p-[3px]", done && "metal shine")}>

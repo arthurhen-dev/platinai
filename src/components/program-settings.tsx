@@ -20,7 +20,7 @@ export function OverlaySettings() {
           <div className="flex items-center justify-between gap-6 border-b border-line py-4">
             <label htmlFor="avisos" className="min-w-0">
               Notificar conquistas
-              <span className="block text-sm text-ink-2">Exibe uma notificação na tela do jogo.</span>
+              <span className="block text-sm text-ink-2">Exibe uma notificação na tela do jogo</span>
             </label>
             <Switch id="avisos" checked={toasts} onCheckedChange={setToasts} />
           </div>
@@ -28,7 +28,7 @@ export function OverlaySettings() {
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
           <span className="min-w-0">
             Overlay
-            <span className="block text-sm text-ink-2">Pressione {keys.toggle} durante o jogo para abrir.</span>
+            <span className="block text-sm text-ink-2">Pressione {keys.toggle} durante o jogo para abrir</span>
           </span>
           <Button onClick={() => window.platifyApp?.settings()}>Configurações de overlay</Button>
         </div>

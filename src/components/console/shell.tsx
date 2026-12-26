@@ -93,7 +93,9 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
             className={cn(
               "mx-auto w-full px-4 pb-32 pt-[calc(6rem+var(--top))] sm:px-8",
               // Em monitor grande a página acompanha a tela, até onde ainda dá para olhar tudo sem virar a cabeça.
-              home ? "lg:max-w-none lg:p-0" : "max-w-[clamp(80rem,74vw,126rem)] lg:px-12 lg:pb-40 lg:pt-(--pad)",
+              home ? "lg:max-w-none lg:p-0" : "lg:px-12 lg:pb-40 lg:pt-(--pad)",
+              // Páginas de lista, uma coisa embaixo da outra: linha comprida demais separa o nome do que vem no fim dela.
+              !home && (path.startsWith("/configuracoes") ? "max-w-[58rem]" : /^\/(jornada|estatisticas)/.test(path) ? "max-w-[80rem]" : "max-w-[clamp(80rem,74vw,126rem)]"),
               // As placas penduradas descem mais que as outras barras.
               !home && skin === "locadora" && "lg:[--pad:calc(7rem+var(--head)+var(--top))]",
             )}
@@ -183,7 +185,7 @@ function Marquee({ me }: { me: Me }) {
   );
 }
 
-/** Esmeralda: ícone e nome de cada aba, o relógio e o perfil. */
+/** Esmeralda: só ícones, o relógio e o perfil. O nome aparece na aba aberta. */
 function Icons({ me }: { me: Me }) {
   const active = useActive();
   return (
@@ -196,11 +198,13 @@ function Icons({ me }: { me: Me }) {
             <Link
               key={item.href}
               href={item.href}
+              title={item.label}
+              aria-label={item.label}
               aria-current={on ? "page" : undefined}
-              className={cn("flex h-11 items-center gap-2 rounded-md px-3 text-sm font-medium transition-colors", on ? "bg-raise text-ink" : "text-ink-2 hover:text-ink")}
+              className={cn("flex h-11 items-center gap-2.5 rounded-md px-3 transition-colors", on ? "text-blue-ink" : "text-ink-3 hover:text-ink")}
             >
-              <item.icon className={cn("size-5", on && "text-blue-ink")} aria-hidden="true" />
-              {item.label}
+              <item.icon className="size-[1.375rem]" aria-hidden="true" />
+              {on && <span className="text-base font-medium text-ink">{item.label}</span>}
             </Link>
           );
         })}

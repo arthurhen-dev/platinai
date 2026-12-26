@@ -9,7 +9,7 @@ import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { GameCover } from "../art";
-import { GameCard, stateText } from "../game-card";
+import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { Medal } from "../medal";
@@ -306,16 +306,35 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
   );
 }
 
-/** Esmeralda: tudo em grade, com o nome sempre escrito. O foco acende a borda e aproxima o cartão. */
+/** Esmeralda: só as capas, em grade. O nome e a porcentagem aparecem na que tem o mouse ou o controle em cima, junto com o neon. */
 function Emerald({ items, at, select }: View) {
   return (
-    <section aria-label="Seus jogos" className="px-10 pb-24 pt-[calc(6.5rem+var(--top))]">
-      <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-x-4 gap-y-6 2xl:grid-cols-[repeat(auto-fill,minmax(13rem,1fr))]">
-        {items.map(({ game: g }, i) => (
-          <li key={g.appId} className="cartao">
-            <GameCard game={g} left at={{ "data-i": i, "data-on": i === at || undefined, onFocus: () => select(i), "aria-label": spoken(g) }} />
-          </li>
-        ))}
+    <section aria-label="Seus jogos" className="px-10 pb-20 pt-[calc(6.5rem+var(--top))]">
+      <ul className="grid grid-cols-[repeat(auto-fill,minmax(11.5rem,1fr))] gap-5 2xl:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">
+        {items.map(({ game: g }, i) => {
+          const p = percent(g.unlocked, g.total);
+          return (
+            <li key={g.appId} className="group">
+              <Link data-i={i} data-on={i === at || undefined} href={gameHref(g.appId)} onFocus={() => select(i)} aria-label={spoken(g)} data-jogo="neon" className={cn("neon-card relative block overflow-hidden rounded-md", p === 100 && "shine")}>
+                <GameCover game={g} className="w-full rounded-md" />
+                <span className="caption absolute inset-x-0 bottom-0 block px-3 pb-4 pt-14">
+                  <span className="flex items-end justify-between gap-3">
+                    <span className="line-clamp-2 text-sm font-semibold leading-tight">{g.name}</span>
+                    {!unread(g) && (
+                      <span className="nums flex shrink-0 items-center gap-1 text-lg font-semibold leading-none">
+                        <Medal className="size-[1em] text-blue-ink" />
+                        {p}%
+                      </span>
+                    )}
+                  </span>
+                  <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
+                    <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
+                  </span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

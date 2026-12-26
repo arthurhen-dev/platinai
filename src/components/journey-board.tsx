@@ -119,7 +119,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
         </div>
       )}
       {order.length === 0 && <p className="text-ink-2">Nenhum jogo ativo na lista.</p>}
-      <ol className={cn("grid items-start gap-4 lg:grid-cols-2 min-[112rem]:grid-cols-3", drag && "cursor-grabbing select-none")}>
+      <ol className={cn("grid items-start gap-3", drag && "cursor-grabbing select-none")}>
         {shown.map((item, index) => {
           const { entry, game, missable, unchecked, next, groups } = item;
           const held = drag?.id === game.appId;
@@ -165,7 +165,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
             );
           }
           return (
-            <li data-ordem={game.appId} key={game.appId} className={cn("grid grid-cols-[4rem_minmax(0,1fr)] gap-x-4 rounded-lg border border-line bg-panel p-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-6 lg:col-span-2 min-[112rem]:col-span-1", held && "border-blue bg-raise opacity-80")}>
+            <li data-ordem={game.appId} key={game.appId} className={cn("grid grid-cols-[4rem_minmax(0,1fr)] gap-x-4 rounded-lg border border-line bg-panel p-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-6", held && "border-blue bg-raise opacity-80")}>
               <Link href={gameHref(game.appId)} className={cn("self-start rounded-md p-0.5 sm:row-span-2", done && "metal")} tabIndex={-1} aria-hidden="true">
                 <GameCover game={game} small />
               </Link>
@@ -219,10 +219,10 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                 {next.length > 0 && (
                   <div>
                     <h3 className="mb-2 text-sm font-medium">Próximas conquistas</h3>
-                    <ul className="flex flex-wrap gap-2">
+                    <ul className="-mx-1.5">
                       {next.map((a) => (
-                        <li key={a.apiName} className="min-w-0 max-w-full">
-                          <Link href={achievementHref(game.appId, a.apiName)} className="flex h-11 items-center gap-3 rounded-md border border-line bg-panel pl-1.5 pr-3 text-sm hover:border-edge">
+                        <li key={a.apiName}>
+                          <Link href={achievementHref(game.appId, a.apiName)} className="flex h-11 items-center gap-3 rounded-md px-1.5 text-sm hover:bg-raise">
                             <AchievementIcon achievement={a} className="size-8" />
                             <span className="truncate">{a.name}</span>
                           </Link>
@@ -294,7 +294,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
       {archived.length > 0 && (
         <details className="mt-10">
           <summary className="cursor-pointer text-ink-2">Arquivados ({archived.length})</summary>
-          <ul className="mt-4 gap-x-10 lg:grid lg:grid-cols-2 min-[112rem]:grid-cols-3">
+          <ul className="mt-4">
             {archived.map(({ game }) => (
               <li key={game.appId} className="flex items-center gap-4 border-b border-line py-2">
                 <GameCover game={game} small className="w-9" />

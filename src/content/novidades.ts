@@ -18,6 +18,14 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.6.4": {
+    changes: [
+      { title: "XCaixa só com as capas", text: "A porcentagem aparece com o brilho no jogo selecionado.", image: "xcaixa.webp" },
+      { title: "Ajustes em uma coluna", text: "Opções na vertical, com textos mais diretos.", image: "ajustes.webp" },
+      { title: "Listas na vertical", text: "Lista, Conquistas, Roteiro e Estatísticas em uma única coluna.", image: "conquistas.webp" },
+    ],
+    more: [],
+  },
   "1.6.0": {
     changes: [
       { title: "Próxima conquista em destaque", text: "Exibida ao lado do progresso, com as instruções.", image: "jogo.webp" },

@@ -101,7 +101,7 @@ export function AchievementList({
   }, [achievements, filter, query]);
 
   return (
-    <div>
+    <div className={dense ? undefined : "lista"}>
       <div className={cn("flex flex-col gap-3", !dense && "xl:flex-row xl:items-center xl:justify-between")}>
         <div className={cn("scroll-hide -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0", !dense && "sm:flex-wrap")} role="group" aria-label="Filtrar conquistas">
           {FILTERS.filter((f) => f.id === filter || f.id === "all" || f.id === "missable" || counts[f.id] > 0).map((f) => (
@@ -141,7 +141,7 @@ export function AchievementList({
         </p>
       )}
       {shown.length ? (
-        <ul className={cn("mt-4 border-t border-line", !dense && "gap-x-10 lg:grid lg:grid-cols-2")}>
+        <ul className="mt-4 border-t border-line">
           {shown.map((a) => (
             <AchievementRow key={a.apiName} a={a} base={base} dense={dense} active={active} />
           ))}

@@ -21,7 +21,7 @@ export function PhoneLink() {
   if (!inside)
     return (
       <>
-        <p className="text-ink-2">Celular conectado. Requer a mesma rede Wi-Fi e o Platin.ai aberto no PC.</p>
+        <p className="text-ink-2">Celular conectado. É necessário estar na mesma rede Wi-Fi e com o app aberto no PC.</p>
         {/* No navegador do Android. Dentro do aplicativo, o endereço do navegador traz "wv". */}
         {/Android/.test(navigator.userAgent) && !/; wv\)/.test(navigator.userAgent) && <GetApp className="mt-4" />}
       </>
@@ -35,8 +35,8 @@ export function PhoneLink() {
     <>
       <div className="group-box flex items-center justify-between gap-6 px-4 py-3.5">
         <label htmlFor="celular" className="min-w-0">
-          Usar no celular
-          <span className="block text-sm text-ink-2">Requer a mesma rede Wi-Fi e o Platin.ai aberto neste PC.</span>
+          Conectar celular
+          <span className="block text-sm text-ink-2">É necessário estar na mesma rede Wi-Fi e com o app aberto</span>
         </label>
         <Switch id="celular" checked={Boolean(phone?.on)} disabled={busy || !phone} onCheckedChange={(v) => void change(v ? "on" : "off")} />
       </div>
@@ -45,7 +45,7 @@ export function PhoneLink() {
         <div className="mt-6 flex flex-wrap items-center gap-6">
           <Code text={phone.link!} />
           <div className="min-w-0 flex-1 basis-64">
-            <p>Aponte a câmera do celular para o código. O Platin.ai será aberto no navegador.</p>
+            <p>Aponte a câmera do celular para o código</p>
             <p className="mt-5 font-medium">Aplicativo para Android</p>
             <dl className="nums mt-2 grid grid-cols-[auto_1fr] items-baseline gap-x-4 gap-y-1">
               <dt className="text-sm text-ink-2">Endereço</dt>
@@ -53,8 +53,8 @@ export function PhoneLink() {
               <dt className="text-sm text-ink-2">Código</dt>
               <dd className="text-2xl font-semibold tracking-widest">{phone.code!.replace(/(\d{4})(\d{4})/, "$1 $2")}</dd>
             </dl>
-            <p className="mt-3 text-sm text-ink-2">Se o Windows solicitar, permita o acesso em redes privadas.</p>
-            <div className="mt-4 flex flex-wrap gap-2">
+            <p className="mt-3 text-sm text-ink-2">Se o Windows solicitar, permita o acesso em redes privadas</p>
+            <div className="mt-4 grid justify-items-start gap-2">
               <GetApp />
               <Button
                 disabled={busy}

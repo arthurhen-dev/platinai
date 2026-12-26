@@ -1,12 +1,11 @@
 "use client";
 
-import { Gamepad2 } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { PAD_COOKIE, type Pad, PADS, padOf } from "@/lib/controle";
-import { cn } from "@/lib/utils";
 import { FaceButtons, PadButton } from "./console/buttons";
 import { usePadId } from "./console/controls";
+import { OptionList } from "./option-list";
 import { remember } from "./theme-picker";
 
 const USES = [
@@ -35,35 +34,21 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
   };
   return (
     <>
-      <fieldset className="grid grid-cols-2 gap-2 @[30rem]:grid-cols-4">
-        <legend className="sr-only">Botões do controle</legend>
-        {[null, ...PADS.map((p) => p.id)].map((value) => {
-          const on = chosen === value;
-          const label = value === null ? "Automático" : PADS.find((p) => p.id === value)!.label;
-          return (
-            <label
-              key={label}
-              className={cn(
-                "flex cursor-pointer flex-col items-center gap-3 rounded-md border px-3 pb-3 pt-4 text-center has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-blue-ink",
-                value === null && "max-sm:col-span-2",
-                on ? "border-cta bg-cta text-on-cta" : "border-edge hover:bg-raise",
-              )}
-            >
-              <input type="radio" name="controle" className="sr-only" checked={on} onChange={() => pick(value)} />
-              <span className="grid h-[3.375rem] place-items-center">{value === null ? <Gamepad2 className="size-9" strokeWidth={1.5} aria-hidden="true" /> : <FaceButtons pad={value} />}</span>
-              <span className="text-sm font-medium">{label}</span>
-            </label>
-          );
-        })}
-      </fieldset>
+      <OptionList
+        legend="Botões do controle"
+        name="controle"
+        value={chosen ?? "auto"}
+        options={[{ id: "auto" as const, label: "Automático" }, ...PADS.map((p) => ({ id: p.id, label: p.label, detail: <FaceButtons pad={p.id} /> }))]}
+        onPick={(id) => pick(id === "auto" ? null : id)}
+      />
       <p className="mt-4 text-sm text-ink-2">
         {chosen !== null
-          ? "Aplicado a qualquer controle conectado."
+          ? "Aplicado a qualquer controle conectado"
           : found
-            ? `Controle detectado: ${PADS.find((p) => p.id === found)!.label}.`
-            : "Conecte o controle e pressione um botão para detectá-lo."}
+            ? `Controle detectado: ${PADS.find((p) => p.id === found)!.label}`
+            : "Conecte o controle e pressione um botão"}
       </p>
-      <ul className="mt-6 grid gap-x-10 gap-y-3 @[30rem]:grid-cols-2">
+      <ul className="mt-6 grid gap-y-3">
         {USES.map(([buttons, label]) => (
           <li key={label} className="flex items-start gap-3 text-sm leading-[1.375rem]">
             <span className="flex w-[4.5rem] shrink-0 justify-end gap-1">

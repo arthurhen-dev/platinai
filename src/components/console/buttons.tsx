@@ -94,14 +94,13 @@ export function PadButton({ pad, button }: { pad: Pad; button: Exclude<PadAction
   return <FaceButton pad={pad} button={button as Face} />;
 }
 
-/** Os quatro botões juntos, na posição do controle. */
+/** Os quatro botões da direita, em fila, para reconhecer o controle na lista. */
 export function FaceButtons({ pad }: { pad: Pad }) {
   return (
-    <span className="grid shrink-0 grid-cols-3 grid-rows-3 place-items-center [&_svg]:size-[1.125rem]" aria-hidden="true">
-      <span className="col-start-2 row-start-1"><FaceButton pad={pad} button="search" /></span>
-      <span className="col-start-1 row-start-2"><FaceButton pad={pad} button="list" /></span>
-      <span className="col-start-3 row-start-2"><FaceButton pad={pad} button="back" /></span>
-      <span className="col-start-2 row-start-3"><FaceButton pad={pad} button="confirm" /></span>
+    <span className="flex shrink-0 items-center gap-1" aria-hidden="true">
+      {(["confirm", "back", "list", "search"] as const).map((b) => (
+        <FaceButton key={b} pad={pad} button={b} />
+      ))}
     </span>
   );
 }
