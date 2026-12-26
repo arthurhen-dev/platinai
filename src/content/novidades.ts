@@ -18,6 +18,15 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.7.2": {
+    changes: [
+      { title: "Tema Estação refeito", text: "A imagem do jogo selecionado ocupa a tela, com as capas na parte inferior.", image: "inicio.webp" },
+      { title: "Capas horizontais grandes", text: "Na Biblioteca, em Explorar e em Platinas, com os detalhes no jogo selecionado.", image: "biblioteca.webp" },
+      { title: "Página do jogo", text: "Progresso e próxima conquista em painéis sobre a imagem.", image: "jogo.webp" },
+      { title: "Roteiro e conquistas", text: "Reunidos em um único painel, com abas.", image: "conquistas.webp" },
+    ],
+    more: ["Barra superior translúcida, com a aba aberta iluminada", "O fundo acompanha as cores do jogo selecionado"],
+  },
   "1.7.1": {
     changes: [
       { title: "Tema Vapor refeito", text: "Menu lateral, barra superior com busca e notificações, sem imagem de fundo.", image: "inicio.webp" },

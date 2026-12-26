@@ -1,4 +1,9 @@
 {
+  "1.7.2": [
+    "Tema Estação refeito, com a imagem do jogo em tela cheia",
+    "Biblioteca, Explorar e Platinas com capas horizontais grandes",
+    "Página do jogo em painéis sobre a imagem"
+  ],
   "1.7.1": [
     "Tema Vapor refeito, com menu lateral e barra superior",
     "Biblioteca em grade ou em lista, com filtros e ordenação",

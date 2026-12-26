@@ -4,6 +4,7 @@ import { AchievementList } from "@/components/achievement-list";
 import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
 import { ReplayCelebration } from "@/components/celebration";
+import { CineHeader } from "@/components/cine/game";
 import { DeskColumns, DeskGameHeader, DeskGameStats } from "@/components/desk/game";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTabs, parseTab } from "@/components/game-tabs";
@@ -118,6 +119,22 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
         ) : (
           <div className="mt-4">{content}</div>
         )}
+      </>
+    );
+  }
+
+  if (skin === "estacao") {
+    return (
+      <>
+        <CineHeader
+          game={game}
+          info={times}
+          tags={<GameTags tags={game.tags.slice(0, 5)} className="mt-4" />}
+          actions={actions}
+          note={done && game.completedAt && <p className="nums text-done">Platinado em {dateTime(game.completedAt)}</p>}
+          side={next && <NextUp a={next} active={game.activeApiName === next.apiName} />}
+        />
+        {achievements.length > 0 ? <div className="cine-painel cine-conteudo">{content}</div> : content}
       </>
     );
   }

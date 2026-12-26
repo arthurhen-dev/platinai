@@ -11,6 +11,7 @@ import { matches } from "@/lib/text";
 import type { Game, GameState, LibrarySort, LibraryView } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { GameCover } from "./art";
+import { CineGrid } from "./cine/cards";
 import { COLUMNS, DeskGrid, DeskRow } from "./desk/cards";
 import { GameCard, GameRow } from "./game-card";
 import { Medal } from "./medal";
@@ -78,7 +79,9 @@ function Platinums({ games }: { games: Game[] }) {
 /** `ver=quase-la`, vindo do Início: os começados, do mais perto do 100% ao mais longe. */
 export function Library({ games, view: initialView, sort: savedSort }: { games: Game[]; view: LibraryView; sort: LibrarySort }) {
   const [params, set] = useUrl();
-  const desk = useSkin() === "vapor";
+  const skin = useSkin();
+  const desk = skin === "vapor";
+  const cine = skin === "estacao";
   const closest = params.get("ver") === "quase-la";
   const tag = params.get("tag") ?? "";
   const filter = [...FILTERS.map((f) => f.id), "unread" as const].find((id) => id === params.get("filtro")) ?? (closest ? "in_progress" : "all");
@@ -244,12 +247,29 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
         {chips}
       </div>
 
-      {vitrine && <Platinums games={games} />}
+      {vitrine &&
+        (cine ? (
+          <section className="cine-previa dupla mt-8" aria-labelledby="platinados">
+            <div className="mb-4 flex items-baseline justify-between gap-4">
+              <h2 id="platinados" className="display text-xl">
+                Platinados
+              </h2>
+              <Link href="/concluidos" className="-my-2.5 shrink-0 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
+                Ver todos ({count("completed")})
+              </Link>
+            </div>
+            <CineGrid games={games.filter((g) => gameState(g) === "completed").sort((a, b) => (b.completedAt ?? "").localeCompare(a.completedAt ?? "")).slice(0, SHOWN)} />
+          </section>
+        ) : (
+          <Platinums games={games} />
+        ))}
 
       <div className={vitrine ? "mt-10" : "mt-6"}>
         {vitrine && list.length > 0 && <h2 className="display mb-4 text-xl">Outros jogos</h2>}
         {shown.length === 0 ? (
           nothing
+        ) : view === "grid" && cine ? (
+          <CineGrid games={list.slice(0, limit)} />
         ) : view === "grid" ? (
           <ul className="capas max-[430px]:[--n:2]">
             {list.slice(0, limit).map((g) => (
@@ -259,10 +279,10 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
             ))}
           </ul>
         ) : (
-          <ul className="border-t border-line">
+          <ul className={cine ? "cine-painel p-2" : "border-t border-line"}>
             {list.slice(0, limit).map((g) => (
               <li key={g.appId}>
-                <GameRow game={g} />
+                <GameRow game={g} wide={cine} />
               </li>
             ))}
           </ul>

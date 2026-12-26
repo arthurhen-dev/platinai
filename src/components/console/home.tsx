@@ -8,12 +8,11 @@ import { gameState, percent } from "@/lib/progress";
 import type { Skin } from "@/lib/theme";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { GameCover } from "../art";
+import { GameCover, WideCover } from "../art";
 import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { Medal } from "../medal";
-import { Ring } from "../progress-bar";
 import { offset, placeAt, slot, useCarousel } from "./carousel";
 import { center } from "./scroll";
 import { FadingArt } from "./fading-art";
@@ -413,37 +412,69 @@ function Cabinet({ items, games, at, select, current: { game, why } }: View) {
   );
 }
 
-/** Estação: os jogos são paradas de uma linha, no pé da tela. Na parada atual, a capa abre a ficha ao lado, e as outras abrem espaço. */
+/**
+ * Estação: a imagem do jogo escolhido é a tela. Embaixo, uma fila de capas 16:9 que corre por dentro de uma moldura de luz:
+ * a moldura fica parada, e o jogo escolhido é o que está nela.
+ */
 function Station({ items, games, at, select, current: { game, why } }: View) {
   const n = items.length;
-  const done = !unread(game) && game.total > 0 && game.unlocked === game.total;
+  const p = percent(game.unlocked, game.total);
   return (
-    <section className="relative flex h-full flex-col justify-end overflow-hidden" aria-label="Seus jogos">
+    <section className="cine-inicio relative flex h-full flex-col justify-end overflow-hidden" aria-label="Seus jogos">
       <FadingArt game={game} games={games} />
-      <span className="absolute inset-0 bg-linear-to-t from-bg from-8% via-bg/70 via-46% to-transparent to-82%" aria-hidden="true" />
-      <span className="absolute inset-0 bg-linear-to-r from-bg/70 to-transparent to-58%" aria-hidden="true" />
-      <div className="relative px-16" aria-live="polite">
-        <p className="text-lg text-blue-ink">{why}</p>
-        <h1 className="display mt-1 line-clamp-2 max-w-[22ch] text-[clamp(2.125rem,7.4dvh,4.75rem)] leading-[1.04] text-title">{game.name}</h1>
+      <span className="cine-veu absolute inset-0" aria-hidden="true" />
+      <div className="relative px-(--borda)" aria-live="polite">
+        <div key={game.appId} className="cine-chega">
+          <p className="text-sm font-medium text-blue-ink">{why}</p>
+          <h1 className="display mt-2 line-clamp-2 max-w-[28ch] text-3xl text-title">{game.name}</h1>
+        </div>
+        <div className="cine-vidro mt-6 flex w-fit items-center gap-7 py-3.5 pl-5 pr-3.5">
+          {unread(game) ? (
+            <span className="text-ink-2">{remaining(game)}</span>
+          ) : (
+            <>
+              <span className="nums text-xl font-semibold">{p}%</span>
+              <span className="cine-trilha relative block w-52 overflow-hidden xl:w-64">
+                <span className={cn("cine-cheio block h-full", p === 100 && "plate")} style={{ transform: `translateX(${p - 100}%)` }} />
+              </span>
+              <span className="nums text-ink-2">
+                <span className="font-medium text-ink">{remaining(game)}</span>
+                <span className="block text-xs">
+                  {game.unlocked} de {game.total}
+                </span>
+              </span>
+              {game.playtimeMinutes > 0 && (
+                <span className="nums text-ink-2">
+                  <span className="font-medium text-ink">{hours(game.playtimeMinutes)}</span>
+                  <span className="block text-xs">Tempo de jogo</span>
+                </span>
+              )}
+            </>
+          )}
+          <Button asChild variant="primary" className="ml-2">
+            <Link href={gameHref(game.appId)} tabIndex={-1}>
+              {action(game)}
+            </Link>
+          </Button>
+        </div>
       </div>
-      <div className="relative mt-[4.5dvh] h-[calc(25dvh+13dvh)] shrink-0">
-        {/* A linha: acesa até a parada atual. */}
-        <span className="absolute inset-x-0 top-[0.4375rem] h-0.5 bg-ink/22" aria-hidden="true" />
-        <ul
-          className="trilho relative"
-          style={
-            {
-              // Perto do fim da linha a fila encosta na direita, em vez de deixar um vazio depois da última parada.
-              "--sobra": `min(${at} * var(--passo), max(0px, 100vw - var(--borda) * 2 - ${n - at - 1} * var(--passo) - var(--capa) - var(--ficha)))`,
-            } as React.CSSProperties
-          }
-        >
+      <div
+        data-fila
+        className="cine-fila relative shrink-0"
+        style={
+          {
+            // Perto do fim, a fila encosta na direita em vez de deixar um vazio depois do último jogo. A moldura vai junto.
+            "--sobra": `min(${at} * var(--passo), max(0px, 100vw - var(--borda) * 2 - ${n - at - 1} * var(--passo) - var(--capa) - var(--folga)))`,
+          } as React.CSSProperties
+        }
+      >
+        <span className="cine-moldura" aria-hidden="true" />
+        <ul>
           {items.map(({ game: g }, i) => {
             const on = i === at;
-            const all = !unread(g) && g.total > 0 && g.unlocked === g.total;
+            const all = !unread(g) && g.unlocked === g.total;
             return (
-              <li key={g.appId} style={{ "--x": `calc(${i - at} * var(--passo) + var(--sobra)${i > at ? " + var(--ficha)" : ""})` } as React.CSSProperties}>
-                <span className={cn("parada mx-auto block size-4 rounded-full border-2 border-bg", on ? "scale-125 bg-blue" : i < at ? "bg-ink-2" : "bg-ink-3")} aria-hidden="true" />
+              <li key={g.appId} style={{ "--x": `calc(${i - at} * var(--passo) + var(--sobra)${i > at ? " + var(--folga)" : ""})` } as React.CSSProperties}>
                 <Link
                   data-i={i}
                   data-on={on || undefined}
@@ -453,35 +484,15 @@ function Station({ items, games, at, select, current: { game, why } }: View) {
                   onMouseDown={hold}
                   onClick={pick(on)}
                   aria-label={on ? `${spoken(g)}. ${action(g)}` : spoken(g)}
-                  className={cn("mt-[2dvh] block h-(--alto) overflow-hidden rounded-md transition-opacity duration-300", all && "shine", !on && "opacity-75 hover:opacity-100")}
+                  className="cine-quadro"
                 >
-                  <GameCover game={g} large={on} className="h-full w-full rounded-md" />
+                  <WideCover game={g} named eager={Math.abs(i - at) < 5} />
+                  {!on && !unread(g) && (
+                    <span className="cine-trilha absolute inset-x-0 bottom-0 overflow-hidden" aria-hidden="true">
+                      <span className={cn("cine-cheio block h-full", all && "plate")} style={{ transform: `translateX(${percent(g.unlocked, g.total) - 100}%)` }} />
+                    </span>
+                  )}
                 </Link>
-                {on && (
-                  <div key={g.appId} className="ficha absolute left-full top-[calc(1rem+2dvh)] flex h-(--alto) w-(--ficha) flex-col justify-center pl-7 pr-5">
-                    {unread(g) ? (
-                      <p className="text-lg text-ink-2">{remaining(g)}</p>
-                    ) : (
-                      <>
-                        <span className="flex items-center gap-5">
-                          <Ring unlocked={g.unlocked} total={g.total} size={92} />
-                          <span>
-                            <span className="block text-lg font-semibold">{done ? "Platinado" : remaining(g)}</span>
-                            <span className="nums block text-ink-2">
-                              {g.unlocked} de {g.total}
-                            </span>
-                            {g.playtimeMinutes > 0 && <span className="nums block text-ink-2">{hours(g.playtimeMinutes)}</span>}
-                          </span>
-                        </span>
-                        <Button asChild variant="primary" className="mt-5 self-start">
-                          <Link href={gameHref(g.appId)} tabIndex={-1}>
-                            {action(g)}
-                          </Link>
-                        </Button>
-                      </>
-                    )}
-                  </div>
-                )}
               </li>
             );
           })}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GameCover, WideCover } from "@/components/art";
+import { CineFrame } from "@/components/cine/cards";
 import { CategoryChips } from "@/components/category-chips";
 import { HoverLink } from "@/components/hover-link";
 import { PageHeader } from "@/components/page";
@@ -73,6 +74,33 @@ function DeskStore({ games, owned }: { games: readonly (readonly [number, string
   );
 }
 
+/** Estação: a capa da loja é o cartão, com o nome sobre ela. */
+function CineStore({ games, owned }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game> }) {
+  return (
+    <ul className="cine-grade">
+      {games.map(([appId, name]) => {
+        const mine = owned.get(appId);
+        const done = mine && gameState(mine) === "completed";
+        return (
+          <li key={appId} className="min-w-0">
+            <HoverLink href={mine ? gameHref(appId) : `/explorar/${appId}`} data-jogo="cine" data-acende className="cine-cartao block">
+              <span className="salta">
+                <CineFrame>
+                  <WideCover game={{ appId, name, headerUrl: mine?.headerUrl ?? null }} />
+                  <span className="cine-legenda">
+                    <span className="cine-nome">{name}</span>
+                    {mine && <span className={cn("nums mt-1 block truncate text-xs", done ? "text-done" : "text-blue-ink")}>{mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca"}</span>}
+                  </span>
+                </CineFrame>
+              </span>
+            </HoverLink>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 export default async function ExplorePage({ searchParams }: PageProps<"/explorar">) {
   const repo = await requireRepo();
   const query = await searchParams;
@@ -96,7 +124,9 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
     results = [...new Map([...local, ...(remote ?? [])]).entries()].slice(0, 60);
   }
 
-  const desk = (await readSkin()) === "vapor";
+  const skin = await readSkin();
+  const desk = skin === "vapor";
+  const cine = skin === "estacao";
   const lists = category ? [category.games] : CATALOG.map((s, i) => s.games.slice(0, preview(i)));
   const covers = await repo.covers([...new Set((term ? results : lists.flat()).map(([id]) => id))].filter((id) => !owned.has(id)));
 
@@ -118,7 +148,7 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
               {repo.mode === "demo" ? "Na demonstração, a busca inclui somente os destaques." : "A busca da Steam está indisponível. Exibindo seus jogos e os destaques."}
             </p>
           )}
-          {results.length > 0 ? (desk ? <DeskStore games={results} owned={owned} /> : <Grid games={results} owned={owned} covers={covers} />) : <p className="text-ink-2">Tente usar apenas parte do nome.</p>}
+          {results.length > 0 ? (desk ? <DeskStore games={results} owned={owned} /> : cine ? <CineStore games={results} owned={owned} /> : <Grid games={results} owned={owned} covers={covers} />) : <p className="text-ink-2">Tente usar apenas parte do nome.</p>}
         </section>
       ) : (
         <>
@@ -136,6 +166,10 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
               {desk ? (
                 <div className={category ? undefined : i === 0 ? "desk-previa dupla" : "desk-previa"}>
                   <DeskStore games={lists[i]} owned={owned} />
+                </div>
+              ) : cine ? (
+                <div className={category ? undefined : i === 0 ? "cine-previa dupla" : "cine-previa"}>
+                  <CineStore games={lists[i]} owned={owned} />
                 </div>
               ) : (
                 <div className={category ? undefined : i === 0 ? "previa dupla" : "previa"}>

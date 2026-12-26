@@ -4,7 +4,7 @@ import { gameHref } from "@/lib/links";
 import { gameState, percent } from "@/lib/progress";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { GameCover } from "./art";
+import { GameCover, WideCover } from "./art";
 import { Medal } from "./medal";
 import { ProgressBar } from "./progress-bar";
 
@@ -50,14 +50,19 @@ export function GameCard({ game: g, left, tags }: { game: Game; left?: boolean; 
   );
 }
 
-export function GameRow({ game: g }: { game: Game }) {
+/** `wide`: capa deitada no lugar da em pé. */
+export function GameRow({ game: g, wide }: { game: Game; wide?: boolean }) {
   const done = gameState(g) === "completed";
   return (
-    <Link href={gameHref(g.appId)} data-jogo="linha" className="grid grid-cols-[2.5rem_1fr_auto] items-center gap-x-4 border-b border-line py-2 hover:bg-panel md:grid-cols-[2.5rem_minmax(0,1fr)_7rem_6rem_12rem_3.5rem] md:px-2">
+    <Link href={gameHref(g.appId)} data-jogo="linha" data-acende={wide || undefined} className={cn("grid items-center gap-x-4 border-b border-line py-2 hover:bg-panel md:px-2", wide ? "grid-cols-[5.5rem_1fr_auto] md:grid-cols-[7rem_minmax(0,1fr)_7rem_6rem_12rem_3.5rem]" : "grid-cols-[2.5rem_1fr_auto] md:grid-cols-[2.5rem_minmax(0,1fr)_7rem_6rem_12rem_3.5rem]")}>
       <span className="salta">
-        <span className={cn("block rounded-sm", done && "shine ring-2 ring-done-2")}>
-          <GameCover game={g} small className="w-10" />
-        </span>
+        {wide ? (
+          <WideCover game={g} className="rounded-sm" />
+        ) : (
+          <span className={cn("block rounded-sm", done && "shine ring-2 ring-done-2")}>
+            <GameCover game={g} small className="w-10" />
+          </span>
+        )}
       </span>
       <span className="min-w-0">
         <span className="block truncate font-medium">{g.name}</span>

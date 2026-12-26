@@ -7,6 +7,7 @@ import { MOTION_COOKIE, parseTheme, THEME_BG, THEME_COOKIE } from "@/lib/theme";
 import { inWindow } from "@/lib/window";
 import "./globals.css";
 import "./vapor.css";
+import "./estacao.css";
 
 export const metadata: Metadata = {
   title: { default: "Platin.ai", template: "%s | Platin.ai" },

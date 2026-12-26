@@ -11,6 +11,8 @@ import { Mark } from "../logo";
 import { BackButton, BackRow, useBack } from "../back-button";
 import { Heading, type Me, TABS, useActive } from "../nav";
 import { useAction } from "../use-action";
+import { Ambient } from "../cine/ambient";
+import { CineBar } from "../cine/bar";
 import { DeskFrame, type DeskData } from "../desk/frame";
 import { SkinProvider } from "../skin";
 import { Clock, Dock, ProfileMenu, TopBar } from "./chrome";
@@ -114,12 +116,13 @@ export function Shell({ skin, me, pad: chosen, desk, children }: { skin: Skin; m
     <SkinProvider value={skin}>
     <Heading value={heading}>
       <CurrentPad value={pad}>
-        <div className="console">
+        <div className="console" data-cine={skin === "estacao" ? "" : undefined}>
+          {skin === "estacao" && <Ambient />}
           <TopBar me={me} className={glass ? undefined : "lg:hidden"} />
           {skin === "locadora" && <Signs me={me} />}
           {skin === "fliperama" && <Marquee me={me} />}
           {skin === "esmeralda" && <Icons me={me} />}
-          {skin === "estacao" && <Lines me={me} />}
+          {skin === "estacao" && <CineBar me={me} />}
           <main
             id="conteudo"
             className={cn(
@@ -127,7 +130,7 @@ export function Shell({ skin, me, pad: chosen, desk, children }: { skin: Skin; m
               // Em monitor grande a página acompanha a tela, até onde ainda dá para olhar tudo sem virar a cabeça.
               home ? "lg:max-w-none lg:p-0" : "lg:px-12 lg:pb-40 lg:pt-(--pad)",
               // Páginas de lista, uma coisa embaixo da outra: linha comprida demais separa o nome do que vem no fim dela.
-              !home && (path.startsWith("/configuracoes") ? "max-w-[58rem]" : /^\/(jornada|estatisticas)/.test(path) ? "max-w-[80rem]" : "max-w-[clamp(80rem,74vw,126rem)]"),
+              !home && (path.startsWith("/configuracoes") ? "max-w-[58rem]" : /^\/(jornada|estatisticas)/.test(path) ? "max-w-[80rem]" : skin === "estacao" && !path.startsWith("/jogo/") ? "max-w-[clamp(80rem,88vw,148rem)]" : "max-w-[clamp(80rem,74vw,126rem)]"),
               // As placas penduradas descem mais que as outras barras.
               !home && skin === "locadora" && "lg:[--pad:calc(7rem+var(--head)+var(--top))]",
             )}
@@ -244,38 +247,6 @@ function Icons({ me }: { me: Me }) {
       </nav>
       <BackButton />
       <div className="ml-auto flex items-center gap-4">
-        <Clock />
-        <ProfileMenu me={me} />
-      </div>
-    </header>
-  );
-}
-
-/** Estação: as abas são paradas de uma linha, no centro. A aberta fica acesa. */
-function Lines({ me }: { me: Me }) {
-  const active = useActive();
-  return (
-    <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-[calc(5rem+var(--top))] items-center justify-between px-10 pt-(--top) lg:flex">
-      <span className="veil-top" aria-hidden="true" />
-      <div className="flex flex-1 items-center gap-5">
-        <Link href="/painel" aria-label="Platin.ai, início">
-          <Mark className="size-7" />
-        </Link>
-        <BackButton />
-      </div>
-      <nav aria-label="Principal" className="relative flex">
-        <span className="absolute inset-x-12 bottom-[0.6875rem] h-0.5 bg-ink/22" aria-hidden="true" />
-        {TABS.map((item) => {
-          const on = active(item);
-          return (
-            <Link key={item.href} href={item.href} aria-current={on ? "page" : undefined} className={cn("relative flex w-28 flex-col items-center gap-2 rounded-md pb-1.5 pt-1 text-[0.9375rem] transition-colors", on ? "font-semibold text-ink" : "text-ink-2 hover:text-ink")}>
-              {item.label}
-              <span className={cn("size-3 rounded-full border-2 border-bg transition-[scale,background-color] duration-200", on ? "scale-150 bg-blue" : "bg-ink-3")} aria-hidden="true" />
-            </Link>
-          );
-        })}
-      </nav>
-      <div className="flex flex-1 items-center justify-end gap-4">
         <Clock />
         <ProfileMenu me={me} />
       </div>

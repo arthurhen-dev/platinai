@@ -193,5 +193,6 @@ export function move(direction: Direction): boolean {
     }
     if (vertical) return go(content, innerHeight * REACH) || roll(sign) || go(content) || go(across);
   }
-  return go(content) || go(across);
+  // Na ponta de uma fila de capas, seguir para o lado não leva ao topo da tela: a fila acaba ali.
+  return go(content) || ((vertical || !from.closest("[data-fila]")) && go(across));
 }

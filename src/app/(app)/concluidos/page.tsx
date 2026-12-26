@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GameCover } from "@/components/art";
+import { CineGrid } from "@/components/cine/cards";
 import { DeskGrid } from "@/components/desk/cards";
 import { Empty, PageHeader } from "@/components/page";
 import { Button } from "@/components/ui/button";
@@ -9,6 +10,7 @@ import { gameHref } from "@/lib/links";
 import { gameState, percent } from "@/lib/progress";
 import { requireRepo } from "@/lib/session";
 import { readSkin } from "@/lib/skin";
+import type { Game } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Platinas" };
 
@@ -16,6 +18,7 @@ export default async function CompletedPage() {
   const repo = await requireRepo();
   const [games, skin] = await Promise.all([repo.games(), readSkin()]);
   const desk = skin === "vapor";
+  const when = (g: Game) => (g.completedAt ? `Platinado em ${date(g.completedAt)}` : undefined);
   const done = games
     .filter((g) => gameState(g) === "completed")
     .sort((a, b) => (b.completedAt ?? "").localeCompare(a.completedAt ?? ""));
@@ -43,7 +46,11 @@ export default async function CompletedPage() {
           {closest ? `Mais próximo: ${closest.name}, ${percent(closest.unlocked, closest.total)}%.` : "Os jogos com todas as conquistas aparecem aqui."}
         </Empty>
       ) : desk ? (
-        <DeskGrid games={done} note={(g) => (g.completedAt ? `Platinado em ${date(g.completedAt)}` : undefined)} />
+        <DeskGrid games={done} note={when} />
+      ) : skin === "estacao" ? (
+        <div className="cine-solo">
+          <CineGrid games={done} note={when} />
+        </div>
       ) : (
         <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 sm:gap-x-6 lg:grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]">
           {done.map((g) => (

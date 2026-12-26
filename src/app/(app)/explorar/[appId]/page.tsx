@@ -5,6 +5,7 @@ import { cache } from "react";
 import { AchievementList } from "@/components/achievement-list";
 import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
+import { CineHeader } from "@/components/cine/game";
 import { Crumb } from "@/components/desk/crumb";
 import { DeskGameHeader } from "@/components/desk/game";
 import { GameRoteiro } from "@/components/game-roteiro";
@@ -98,7 +99,16 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
         )}
       </>
     );
-  if ((await readSkin()) === "vapor") {
+  const skin = await readSkin();
+  if (skin === "estacao") {
+    return (
+      <>
+        <CineHeader game={game} mine={false} info={times} tags={<GameTags tags={game.tags.slice(0, 5)} link={false} className="mt-4" />} actions={store} />
+        {achievements.length > 0 ? <div className="cine-painel cine-conteudo">{content}</div> : content}
+      </>
+    );
+  }
+  if (skin === "vapor") {
     return (
       <>
         <Crumb name={game.name} />

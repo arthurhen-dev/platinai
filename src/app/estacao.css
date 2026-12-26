@@ -1,0 +1,940 @@
+/*
+ * Tema Estação: a imagem do jogo toma a tela, e o resto flutua sobre ela em vidro escuro, com luz azul.
+ * As cores, medidas e tempos daqui foram definidos pelo dono do projeto. Só este tema usa este arquivo.
+ */
+:root[data-theme="estacao"] {
+  color-scheme: dark;
+  /* Do fundo para a frente: tela, faixa, painel, elevado, sob o cursor. */
+  --color-bg: #0b0f19;
+  --color-bar: rgb(16 23 34 / 0.86);
+  --color-panel: rgb(21 29 43 / 0.72);
+  --color-pop: #1b2636;
+  --color-raise: #253247;
+  --color-line: rgb(255 255 255 / 0.07);
+  --color-edge: rgb(255 255 255 / 0.16);
+  --color-ink: #f5f7fa;
+  --color-title: #f5f7fa;
+  --color-ink-2: #a7b2c2;
+  /* Texto miúdo sobre painel pede 4,5 para 1. O apagado de verdade, #69788d, dá 3,8 e fica para ícone e enfeite. */
+  --color-ink-3: #8391a5;
+  --apagado: #69788d;
+  --color-blue: #0070d1;
+  --color-blue-ink: #6cb8ff;
+  --color-blue-deep: rgb(0 112 209 / 0.16);
+  --claro: #1689e8;
+  --luz: rgb(0 112 209 / 0.25);
+  --color-cta: #0070d1;
+  --color-on-cta: #ffffff;
+  --color-done: #36b37e;
+  --color-done-2: #36b37e;
+  --plate: linear-gradient(#36b37e, #36b37e);
+  /* "rose" marca o que se perde: aqui é aviso, em âmbar. Erro de verdade usa o vermelho, mais abaixo. */
+  --color-rose: #e5a33d;
+  --color-rose-deep: rgb(229 163 61 / 0.12);
+  --erro: #e05252;
+  --capa-a: #1b2f4d;
+  --capa-b: #0f1624;
+  --glow: radial-gradient(ellipse at 75% 20%, rgb(0 112 209 / 0.13), transparent 45%), radial-gradient(ellipse at 8% 104%, rgb(22 137 232 / 0.07), transparent 42%), linear-gradient(180deg, #0b0f19, #0d1320 60%, #0b0f19);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-control: 8px;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  /* 12, 14, 16, 20, 24 e 34. */
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 0.875rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2.125rem;
+  --text-3xl--line-height: 1.15;
+  --text-4xl: 2.125rem;
+  --text-6xl: 2.125rem;
+  --text-6xl--line-height: 1.15;
+  --leitura: 72ch;
+  --lit: linear-gradient(to right, rgb(0 112 209 / 0.34), rgb(37 50 71 / 0.8) 70%);
+  /* Barra de cima, na tela grande. */
+  --barra: 0px;
+  /* Transição da tela: arranca na hora e assenta devagar. */
+  --cena: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (min-width: 64rem) {
+  :root[data-theme="estacao"]:has([data-cine]) {
+    --barra: 4.5rem;
+  }
+  /* Os três botões da janela entram na barra, e ela passa a arrastar a janela. Com o aviso de versão nova, a faixa dele volta a ocupar o topo. */
+  :root[data-theme="estacao"][data-janela]:has([data-cine]):not([data-aviso]) {
+    --top: 0px;
+    --botoes: 7.75rem;
+  }
+  :root[data-theme="estacao"][data-janela][data-cheia]:has([data-cine]) {
+    --botoes: 0px;
+  }
+  :root[data-theme="estacao"][data-janela]:has([data-cine]):not([data-aviso]) .window-bar {
+    left: auto;
+    height: var(--barra);
+  }
+  html:has([data-cine]) {
+    scroll-padding-top: calc(var(--top) + var(--barra) + 1.5rem);
+  }
+  [data-cine] main {
+    --pad: calc(var(--top) + var(--barra) + 2.5rem);
+  }
+}
+:root[data-theme="estacao"][data-aviso] .window-bar {
+  background: linear-gradient(90deg, #00478a, #0070d1 50%, #00478a);
+}
+
+/* ───── Luz ambiente ───── */
+/* Atrás de tudo. Só transform e opacity se movem: nada é redesenhado enquanto a luz anda. */
+.cine-ambiente {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.cine-cor {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 720ms ease-out;
+}
+/* As cores do jogo chegam pelo alto e à direita, longe do título, e o resto volta ao escuro. */
+.cine-ambiente::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgb(11 15 25 / 0.9) 4%, rgb(11 15 25 / 0.64) 62%, rgb(11 15 25 / 0.56)),
+    linear-gradient(to top, rgb(11 15 25 / 0.86), transparent 74%);
+}
+.cine-clarao {
+  position: absolute;
+  z-index: 1;
+  top: -30rem;
+  left: -28rem;
+  width: 72rem;
+  height: 52rem;
+  background: radial-gradient(closest-side, rgb(0 112 209 / 0.2), rgb(0 112 209 / 0.07) 58%, transparent);
+  transform: translateX(calc(12vw + var(--aba) * 15vw));
+  transition: transform 1100ms var(--cena);
+}
+
+/* ───── Barra de cima ───── */
+.cine-barra {
+  top: var(--top);
+  height: 4.5rem;
+  padding: 0 calc(2.5rem + var(--botoes, 0px)) 0 2.5rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.05);
+  background: rgb(11 15 25 / 0.7);
+  backdrop-filter: blur(20px) saturate(1.3);
+}
+/* Com os botões da janela, as abas continuam no meio dela. */
+:root[data-janela] .cine-barra {
+  padding-right: calc(1rem + var(--botoes, 0px));
+}
+.cine-abas > a {
+  font-weight: 500;
+  transition: color 220ms;
+  & svg {
+    color: var(--apagado);
+    transition: color 220ms;
+  }
+  &:hover svg {
+    color: var(--color-ink-2);
+  }
+  &[aria-current] svg {
+    color: var(--color-blue-ink);
+  }
+}
+/* O traço aceso e o clarão embaixo da aba aberta: uma peça só, que desliza. */
+.cine-luz {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  opacity: 0;
+  transform: translateX(var(--x, 0));
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+  }
+  &::before {
+    bottom: 0;
+    width: 11rem;
+    height: 3.75rem;
+    margin-left: -5.5rem;
+    background: radial-gradient(50% 100% at 50% 100%, rgb(22 137 232 / 0.42), rgb(0 112 209 / 0.14) 52%, transparent);
+  }
+  &::after {
+    bottom: -1px;
+    width: 2.25rem;
+    height: 3px;
+    margin-left: -1.125rem;
+    border-radius: 3px 3px 0 0;
+    background: #6cb8ff;
+    box-shadow:
+      0 0 10px #1689e8,
+      0 0 26px rgb(22 137 232 / 0.8);
+  }
+}
+.cine-abas[data-acesa] .cine-luz {
+  opacity: 1;
+  transition:
+    transform 520ms var(--cena),
+    opacity 320ms;
+}
+[data-theme="estacao"] [data-perfil] > * {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+/* Celular: a mesma luz na barra de baixo. */
+[data-theme="estacao"] .glass {
+  border-radius: 16px !important;
+  background: rgb(16 23 34 / 0.74);
+  backdrop-filter: blur(20px) saturate(1.2) !important;
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.07),
+    0 18px 44px -14px rgb(0 0 0 / 0.6);
+  &::before {
+    content: none;
+  }
+  & a {
+    border-radius: 12px;
+  }
+  & a:not([aria-current]) {
+    color: var(--color-ink-2);
+  }
+  & a[aria-current] svg {
+    color: var(--color-blue-ink);
+  }
+}
+[data-theme="estacao"] .glass-pill {
+  border-radius: 12px;
+  background: radial-gradient(60% 90% at 50% 100%, rgb(22 137 232 / 0.4), transparent);
+  box-shadow: none;
+  transition: transform 460ms var(--cena);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -6px;
+    width: 1.75rem;
+    height: 3px;
+    margin-inline: auto;
+    border-radius: 3px;
+    background: #6cb8ff;
+    box-shadow: 0 0 12px #1689e8;
+  }
+}
+
+/* ───── Início ───── */
+.cine-inicio {
+  --borda: 3.5rem;
+  --alto: clamp(8.25rem, 21dvh, 17rem);
+  --capa: calc(var(--alto) * 16 / 9);
+  --passo: calc(var(--capa) + 1.25rem);
+  /* O escolhido cresce 10% a partir do canto de baixo, e os seguintes abrem espaço para ele. */
+  --folga: calc(var(--capa) * 0.1 + 0.5rem);
+}
+/* O escuro entra pela esquerda e por baixo, onde está o texto. O alto da direita fica com a imagem limpa. */
+.cine-veu {
+  background:
+    radial-gradient(ellipse at 82% 12%, rgb(0 112 209 / 0.16), transparent 46%),
+    linear-gradient(to bottom, rgb(11 15 25 / 0.44), transparent 20%),
+    linear-gradient(to top, #0b0f19 2%, rgb(11 15 25 / 0.86) 24%, rgb(11 15 25 / 0.34) 52%, transparent 76%),
+    linear-gradient(to right, rgb(11 15 25 / 0.78), rgb(11 15 25 / 0.36) 34%, transparent 62%);
+}
+.cine-chega {
+  animation: cine-chega 520ms var(--cena);
+}
+@keyframes cine-chega {
+  from {
+    opacity: 0;
+    transform: translateX(1.25rem);
+  }
+}
+.cine-vidro {
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: rgb(21 29 43 / 0.72);
+  box-shadow: 0 24px 60px -24px rgb(0 0 0 / 0.7);
+  backdrop-filter: blur(20px);
+}
+/* Barra de progresso: 6 px */
+.cine-trilha {
+  height: 6px;
+  border-radius: 3px;
+  background: #253247;
+}
+.cine-cheio {
+  border-radius: 3px;
+  background: #0070d1;
+  transition: transform 460ms var(--cena);
+  &.plate {
+    background: #36b37e;
+  }
+}
+.cine-fila {
+  height: calc(var(--alto) * 1.1 + 6.5rem);
+  margin-top: 0.5rem;
+  & > ul > li,
+  & > .cine-moldura {
+    position: absolute;
+    left: var(--borda);
+    bottom: 3.75rem;
+    width: var(--capa);
+    height: var(--alto);
+    transition: transform 460ms var(--ease-arrive);
+  }
+  & > ul > li {
+    transform: translateX(var(--x));
+  }
+  & a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    transform-origin: 0 100%;
+    transition: transform 460ms var(--ease-arrive);
+    & > span:first-child {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: auto;
+    }
+    /* As outras esperam na penumbra. */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: #0b0f19;
+      opacity: 0.42;
+      transition: opacity 320ms;
+    }
+    &:hover::after {
+      opacity: 0.12;
+    }
+    &[data-on] {
+      transform: scale(1.1);
+    }
+    &[data-on]::after {
+      opacity: 0;
+    }
+  }
+}
+/* A moldura de luz não sai do lugar: as capas é que passam por dentro dela. Assim a luz é desenhada uma vez só. */
+.cine-moldura {
+  z-index: 2;
+  pointer-events: none;
+  transform: translateX(var(--sobra));
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 110%;
+    height: 110%;
+    border-radius: 12px;
+    box-shadow:
+      0 0 0 2px #1689e8,
+      0 0 0 6px rgb(22 137 232 / 0.18),
+      0 0 46px 4px rgb(0 112 209 / 0.6),
+      0 30px 90px 10px rgb(0 112 209 / 0.4);
+  }
+}
+
+/* ───── Capas ───── */
+.cine-quadro {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #151d2b;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.05);
+}
+.cine-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 50% - 0.375rem), 1fr));
+  gap: 0.75rem;
+}
+@media (min-width: 40rem) {
+  .cine-grade {
+    grid-template-columns: repeat(auto-fill, minmax(min(19rem, 50% - 0.75rem), 1fr));
+    gap: 1.5rem;
+  }
+}
+/* No Início do celular, uma capa por linha. */
+@media (width < 40rem) {
+  .cine-solo .cine-grade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.cine-cartao {
+  position: relative;
+  outline: none;
+  animation: fade-in 420ms ease-out;
+  & .salta {
+    transition: scale 420ms var(--cena);
+  }
+  /* A luz azul em volta: já desenhada, só aparece. */
+  & .salta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    box-shadow:
+      0 0 0 2px #1689e8,
+      0 0 0 5px rgb(22 137 232 / 0.16),
+      0 0 34px 2px rgb(0 112 209 / 0.5),
+      0 22px 60px 0 rgb(0 112 209 / 0.36);
+    opacity: 0;
+    transition: opacity 260ms ease-out;
+  }
+  & img {
+    transition: transform 700ms var(--cena);
+  }
+}
+.cine-legenda {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1rem 1rem 1.125rem;
+  background: linear-gradient(to top, rgb(11 15 25 / 0.94), rgb(11 15 25 / 0.62) 30%, rgb(11 15 25 / 0.12) 62%, transparent);
+}
+.cine-nome {
+  display: -webkit-box;
+  overflow: hidden;
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.cine-detalhe {
+  display: block;
+  overflow: hidden;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--color-ink-2);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cine-cartao .cine-trilha {
+  position: absolute;
+  inset: auto 0 0;
+  border-radius: 0;
+}
+/* Com mouse ou controle, os detalhes esperam escondidos e sobem quando a pessoa para no jogo. No toque, ficam à vista. */
+@media (hover: hover) {
+  .cine-legenda:has(> .cine-detalhe) {
+    & > span {
+      transition: transform 420ms var(--cena);
+      transform: translateY(1.375rem);
+    }
+    & .cine-detalhe {
+      opacity: 0;
+      transition:
+        transform 420ms var(--cena),
+        opacity 260ms;
+    }
+  }
+  .cine-cartao:is(:hover, :focus-visible) .cine-legenda > span,
+  [data-pad] .cine-cartao:focus .cine-legenda > span {
+    transform: none;
+  }
+  .cine-cartao:is(:hover, :focus-visible) .cine-detalhe,
+  [data-pad] .cine-cartao:focus .cine-detalhe {
+    opacity: 1;
+  }
+}
+html:not([data-pad]) .cine-cartao:is(:hover, :focus-visible),
+[data-pad] .cine-cartao:focus {
+  z-index: 2;
+  & .salta {
+    scale: 1.025;
+  }
+  & .salta::before {
+    opacity: 1;
+  }
+  & img {
+    transform: scale(1.06);
+  }
+}
+@media (width < 40rem) {
+  /* Duas capas por linha: o nome usa a largura toda, e a porcentagem desce para a linha dos detalhes. */
+  .cine-grade:not(.cine-solo *) .cine-legenda {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: end;
+    align-items: baseline;
+    column-gap: 0.5rem;
+    padding: 0.625rem 0.625rem 0.875rem;
+    & > :first-child:not(.cine-nome) {
+      display: contents;
+      & > :last-child:not(.cine-nome) {
+        font-size: 0.75rem;
+      }
+      & svg {
+        width: 0.875rem;
+        height: 0.875rem;
+      }
+    }
+    & .cine-nome {
+      grid-column: 1 / -1;
+      font-size: 0.8125rem;
+    }
+    & > .mt-1 {
+      grid-column: 1 / -1;
+    }
+  }
+  .cine-solo .cine-nome {
+    font-size: 1.0625rem;
+  }
+}
+/* Jogo do momento, no celular: a imagem abre o cartão, com o nome sobre ela. */
+.cine-agora {
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: rgb(21 29 43 / 0.72);
+  box-shadow: 0 18px 50px -28px rgb(0 0 0 / 0.8);
+  & .cine-legenda {
+    background: linear-gradient(to top, rgb(11 15 25 / 0.94), rgb(11 15 25 / 0.74) 36%, rgb(11 15 25 / 0.2) 72%, transparent);
+  }
+}
+/* Prévia: só fileiras inteiras. Capa de 19rem com 1,5rem de intervalo. */
+.cine-previa {
+  container-type: inline-size;
+}
+@media (width < 40rem) {
+  .cine-previa .cine-grade > :nth-child(n + 5) {
+    display: none;
+  }
+}
+@media (width >= 40rem) {
+  @container (width < 60.0rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 3),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 5) {
+      display: none;
+    }
+  }
+  @container (60.0rem <= width < 80.5rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 4),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 7) {
+      display: none;
+    }
+  }
+  @container (80.5rem <= width < 101.0rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 5),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 9) {
+      display: none;
+    }
+  }
+  @container (101.0rem <= width < 121.5rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 6),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 11) {
+      display: none;
+    }
+  }
+  @container (121.5rem <= width < 142.0rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 7),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 13) {
+      display: none;
+    }
+  }
+  @container (142.0rem <= width < 162.5rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 8),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 15) {
+      display: none;
+    }
+  }
+  @container (162.5rem <= width < 183.0rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 9),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 17) {
+      display: none;
+    }
+  }
+  @container (width >= 183.0rem) {
+    .cine-previa:not(.dupla) .cine-grade > :nth-child(n + 10),
+    .cine-previa.dupla .cine-grade > :nth-child(n + 19) {
+      display: none;
+    }
+  }
+}
+
+/* ───── Página do jogo ───── */
+/* A imagem fica limpa no alto e à direita. O escuro entra pela esquerda e por baixo, e fecha conforme a página rola. */
+[data-theme="estacao"] .backdrop::after {
+  background:
+    radial-gradient(ellipse at 80% 8%, rgb(0 112 209 / 0.16), transparent 48%),
+    linear-gradient(to right, rgb(11 15 25 / 0.8), rgb(11 15 25 / 0.34) 38%, transparent 66%),
+    linear-gradient(to bottom, rgb(11 15 25 / 0.44), transparent 22%, color-mix(in srgb, #0b0f19 calc(94% - var(--s) * 22%), transparent) calc(var(--nome) + 15rem)),
+    color-mix(in srgb, #0b0f19 min(84%, calc(4% + var(--s) * 110%)), transparent);
+}
+/* A imagem chega de perto e se afasta um pouco, como a abertura de uma cena. */
+[data-cine] .backdrop {
+  animation: cine-abre 900ms var(--cena);
+}
+@keyframes cine-abre {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+/* Página de uma conquista: a imagem é só ambiente. */
+[data-theme="estacao"] main:has([data-detalhe]) .backdrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to right, rgb(11 15 25 / 0.8), rgb(11 15 25 / 0.62));
+}
+/* Lista comprida: vidro sem desfoque próprio. Desfocar o fundo de novo a cada quadro da rolagem pesa, e a imagem atrás já embaça sozinha. */
+.cine-painel,
+[data-cine] :is(.group-box, .conquista-caixa) {
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: rgb(21 29 43 / 0.72);
+  box-shadow: 0 18px 50px -28px rgb(0 0 0 / 0.8);
+}
+/* Um painel dentro do outro vira só um tom, sem outra moldura. */
+[data-cine] :is(.cine-painel, .cine-vidro, [data-secao]) .group-box {
+  border-color: transparent;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.04);
+  box-shadow: none;
+}
+.cine-painel .cine-painel {
+  border: 0;
+  background: none;
+}
+.cine-conteudo {
+  padding: 0 1rem 1.25rem;
+  & .lista {
+    max-width: none;
+  }
+}
+@media (min-width: 40rem) {
+  .cine-conteudo {
+    padding: 0 1.75rem 1.75rem;
+  }
+}
+
+/* ───── O que o app inteiro usa, com a cara deste tema ───── */
+[data-theme="estacao"] .display {
+  font-weight: 600;
+  letter-spacing: -0.018em;
+  line-height: 1.2;
+}
+[data-theme="estacao"] .brutal {
+  font-family: inherit;
+  font-stretch: normal;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+/* Painéis flutuantes */
+[data-cine] :is([data-estatisticas] :is([data-secao], [data-painel]), [data-detalhe] [data-painel]) {
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: rgb(21 29 43 / 0.72);
+  box-shadow: 0 18px 50px -28px rgb(0 0 0 / 0.8);
+  padding: 1.25rem;
+}
+@media (min-width: 40rem) {
+  [data-cine] :is([data-estatisticas] :is([data-secao], [data-painel]), [data-detalhe] [data-painel]) {
+    padding: 1.75rem;
+  }
+}
+[data-cine] [data-estatisticas] {
+  display: grid;
+  gap: 1.5rem;
+  & > * {
+    margin-block: 0;
+  }
+  & [data-solta] {
+    display: grid;
+    gap: 1.5rem;
+    & > * {
+      margin-block: 0;
+    }
+    & h2 {
+      font-size: 1.25rem;
+    }
+  }
+}
+[data-cine] [data-numeros] {
+  display: grid;
+  gap: 1rem;
+  border: 0;
+  & > div {
+    border: 1px solid var(--color-line);
+    border-radius: 12px;
+    background: rgb(21 29 43 / 0.72);
+    padding: 1.125rem 1.25rem;
+  }
+  & dd {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 40rem) {
+  [data-cine] [data-numeros] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+[data-cine] main:not(:has([data-detalhe], [data-estatisticas])) [data-painel] {
+  border-color: var(--color-line);
+  border-radius: 12px;
+  background: rgb(21 29 43 / 0.72);
+  padding: 1.25rem;
+  box-shadow: 0 24px 60px -24px rgb(0 0 0 / 0.7);
+  backdrop-filter: blur(20px);
+}
+[data-cine] [data-detalhe] {
+  & > :is(.mt-6, .mt-10) {
+    margin-top: 1.5rem;
+  }
+  & :is(.gap-y-10, .gap-10) {
+    gap: 1.5rem;
+  }
+}
+/* Botões */
+[data-theme="estacao"] [data-botao] {
+  border-radius: 8px;
+  transition:
+    background-color 200ms,
+    border-color 200ms,
+    box-shadow 260ms,
+    color 200ms,
+    scale 150ms;
+}
+[data-theme="estacao"] [data-botao="primary"] {
+  background: #0070d1;
+  color: #fff;
+  &:hover:not(:disabled) {
+    background: #1689e8;
+    box-shadow: 0 0 26px rgb(0 112 209 / 0.55);
+  }
+}
+[data-theme="estacao"] [data-botao="outline"] {
+  border-color: rgb(255 255 255 / 0.1);
+  background: rgb(255 255 255 / 0.06);
+  &:hover:not(:disabled) {
+    border-color: rgb(255 255 255 / 0.16);
+    background: #253247;
+  }
+}
+[data-theme="estacao"] [data-botao="danger"] {
+  border-color: rgb(224 82 82 / 0.5);
+  color: #f29a9a;
+  &:hover:not(:disabled) {
+    background: rgb(224 82 82 / 0.18);
+  }
+}
+/* Erro */
+[data-theme="estacao"] [role="alert"] {
+  --color-rose: #f08585;
+}
+/* Campos */
+[data-theme="estacao"] [data-campo] {
+  border-color: rgb(255 255 255 / 0.1);
+  background-color: rgb(16 23 34 / 0.8);
+  transition:
+    border-color 200ms,
+    box-shadow 260ms;
+  &:hover {
+    border-color: rgb(255 255 255 / 0.2);
+  }
+  &:focus {
+    border-color: #1689e8;
+    outline: none;
+    box-shadow:
+      0 0 0 1px #1689e8,
+      0 0 24px rgb(0 112 209 / 0.35);
+  }
+  & option {
+    background: #1b2636;
+  }
+}
+[data-theme="estacao"] input[type="search"]::-webkit-search-cancel-button {
+  filter: invert(1) grayscale(1) opacity(0.6);
+}
+/* Barra de progresso: 6 px */
+[data-theme="estacao"] [role="progressbar"] {
+  height: 6px;
+  border-radius: 3px;
+  background: #253247;
+  & > * {
+    border-radius: 3px;
+    background: #0070d1;
+    transition: width 600ms var(--cena);
+  }
+  & > .plate {
+    background: #36b37e;
+  }
+}
+/* Filtros */
+[data-theme="estacao"] .chip {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.05);
+  transition:
+    background-color 200ms,
+    border-color 200ms,
+    box-shadow 260ms,
+    color 200ms;
+  &:hover {
+    background: #253247;
+  }
+  &:is([aria-pressed="true"], [aria-current="page"]) {
+    border-color: rgb(22 137 232 / 0.7);
+    background: rgb(0 112 209 / 0.24);
+    color: var(--color-ink);
+    box-shadow: 0 0 22px rgb(0 112 209 / 0.28);
+  }
+}
+/* Escolha entre poucas: a escolhida acende em azul, sem virar um bloco de cor. */
+[data-theme="estacao"] :is(.bg-cta[aria-pressed="true"], label.bg-cta:has(> input:checked), .segmented:not([data-abas]) > :is([aria-current="page"], [aria-pressed="true"])) {
+  border-color: #1689e8;
+  background: rgb(0 112 209 / 0.24);
+  box-shadow:
+    inset 0 0 0 1px rgb(22 137 232 / 0.7),
+    0 0 26px rgb(0 112 209 / 0.26);
+}
+/* Abas do jogo: a mesma luz da barra de cima. */
+.cine-conteudo > div:has(> [data-abas]) {
+  overflow-x: clip;
+  margin: 0 -1rem 1.25rem;
+  border-bottom: 1px solid var(--color-line);
+  padding-inline: 1rem;
+}
+@media (min-width: 40rem) {
+  .cine-conteudo > div:has(> [data-abas]) {
+    margin: 0 -1.75rem 1.75rem;
+    padding-inline: 1.75rem;
+  }
+}
+.cine-conteudo [data-abas] {
+  gap: 2rem;
+  padding: 0;
+  background: none;
+  & > * {
+    position: relative;
+    height: 3.5rem;
+    padding-inline: 0.125rem;
+    border-radius: 0;
+    font-size: 0.875rem;
+  }
+  & > [aria-current="page"] {
+    background: none;
+    color: var(--color-ink);
+  }
+  & > [aria-current="page"]::before,
+  & > [aria-current="page"]::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+  }
+  & > [aria-current="page"]::before {
+    width: 7rem;
+    height: 2.75rem;
+    margin-left: -3.5rem;
+    background: radial-gradient(50% 100% at 50% 100%, rgb(22 137 232 / 0.36), transparent);
+    pointer-events: none;
+  }
+  & > [aria-current="page"]::after {
+    bottom: -1px;
+    width: 2.25rem;
+    height: 3px;
+    margin-left: -1.125rem;
+    border-radius: 3px 3px 0 0;
+    background: #6cb8ff;
+    box-shadow: 0 0 12px #1689e8;
+  }
+}
+/* Janelas e menus: o vidro mais alto de todos. */
+[data-theme="estacao"] :is(.menu-in, [role="dialog"]) {
+  border-color: var(--color-line);
+  background: rgb(27 38 54 / 0.9);
+  backdrop-filter: blur(24px);
+}
+/* Enquanto carrega: uma luz atravessa devagar os lugares vazios, em vez de piscarem. */
+[data-theme="estacao"] .animate-pulse {
+  position: relative;
+  overflow: hidden;
+  background: #151d2b;
+  animation: none;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 30%, rgb(108 184 255 / 0.09) 50%, transparent 70%);
+    animation: cine-passa 1.8s ease-in-out infinite;
+  }
+}
+@keyframes cine-passa {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+/* Os cartões que faltam já no formato em que vão aparecer. */
+[data-theme="estacao"] [data-esqueleto] {
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 50% - 0.75rem), 1fr));
+  gap: 1.5rem;
+  & > * {
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    background: #151d2b;
+  }
+}
+
+/* ───── Controle ───── */
+[data-theme="estacao"][data-pad] {
+  & :focus,
+  & label:has(> input.sr-only:focus),
+  & [data-linha]:has([data-estica]:focus) {
+    outline: 2px solid #6cb8ff;
+    outline-offset: 3px;
+  }
+  & :is([data-estica], .cine-cartao, [data-i]):focus {
+    outline: none;
+  }
+  & .cine-cartao:focus .salta {
+    scale: 1.045;
+    translate: none;
+    animation: none;
+  }
+  & .cine-cartao:focus .salta::before {
+    filter: none;
+    opacity: 1;
+    animation: fade-in 320ms ease-out;
+  }
+}
+/* A luz daqui é azul, e não a da capa embaçada. */
+[data-theme="estacao"] .cine-cartao[data-luz] .salta::before {
+  inset: 0;
+  z-index: auto;
+  border-radius: 12px;
+  background: none;
+  filter: none;
+}
+@media (prefers-reduced-transparency: reduce) {
+  [data-theme="estacao"] :is(.cine-barra, .cine-vidro, .cine-painel, .glass, .menu-in, [role="dialog"], [data-painel]) {
+    background: #151d2b;
+    backdrop-filter: none !important;
+  }
+}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { AchievementIcon } from "@/components/art";
+import { CineGrid } from "@/components/cine/cards";
 import { ConsoleHome, type ConsoleItem } from "@/components/console/home";
 import { DeskHome } from "@/components/desk/home";
 import { GameCard } from "@/components/game-card";
@@ -53,6 +54,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
   }
 
   // Cada tema tem o seu Início na tela grande. No celular, e enquanto não há jogos, vale o de baixo.
+  const Shelf = skin === "estacao" ? CineShelf : CoverShelf;
   const items = consoleItems(games, current, closest, wanted, short, skin === "esmeralda" ? Infinity : 24);
 
   return (
@@ -162,7 +164,15 @@ function consoleItems(games: Game[], current: Game | null, closest: Game[], want
   ].filter(({ game }) => !seen.has(game.appId) && seen.add(game.appId));
 }
 
-function Shelf({ games }: { games: Game[] }) {
+function CineShelf({ games }: { games: Game[] }) {
+  return (
+    <div className="cine-solo">
+      <CineGrid games={games} left />
+    </div>
+  );
+}
+
+function CoverShelf({ games }: { games: Game[] }) {
   return (
     <ul className="capas">
       {games.map((g) => (

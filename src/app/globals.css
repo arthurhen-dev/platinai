@@ -194,32 +194,6 @@
   --capa-b: #1c0f04;
   --glow: linear-gradient(100deg, #2b1806 0%, #160c04 46%, #0c0602 100%);
 }
-:root[data-theme="estacao"] {
-  color-scheme: dark;
-  --color-bg: #050a20;
-  --color-pop: #0e1a45;
-  --color-bar: rgb(5 10 32 / 0.93);
-  --color-panel: rgb(150 185 255 / 0.07);
-  --color-raise: rgb(150 185 255 / 0.15);
-  --color-line: rgb(150 185 255 / 0.16);
-  --color-edge: rgb(160 192 255 / 0.36);
-  --color-ink: #f3f6ff;
-  --color-ink-2: #c2cff0;
-  --color-ink-3: #97a8d6;
-  --color-blue: #5b8cff;
-  --color-blue-ink: #9dbcff;
-  --color-blue-deep: rgb(91 140 255 / 0.16);
-  --color-cta: #f3f6ff;
-  --color-on-cta: #0b1a4d;
-  --color-done-2: #dbe6ff;
-  --plate: linear-gradient(135deg, #ffffff, #8fb2ff 52%, #eaf1ff);
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
-  --capa-a: #27459c;
-  --capa-b: #0a1335;
-  --glow: radial-gradient(76rem 48rem at 78% -14%, #2446a8 0%, rgb(36 70 168 / 0) 66%), linear-gradient(170deg, #0c1a4e 0%, #070e2c 46%, #03061a 100%);
-}
 /* Branco de verdade, com o roxo entrando pelos cantos. */
 :root[data-theme="branco"] {
   @apply light-tokens;
@@ -1492,42 +1466,4 @@ html:not([data-pad]) ul:not(:has(.neon-card:hover)) .neon-card:focus-visible,
   transition:
     transform 260ms var(--ease-out),
     box-shadow 260ms var(--ease-out);
-}
-
-/* ───── Estação ───── */
-/* Uma linha com uma parada para cada jogo. Só transform e opacity se movem: a fila inteira anda na placa de vídeo. */
-.trilho {
-  --alto: 25dvh;
-  --capa: calc(var(--alto) * 0.6667);
-  --passo: calc(var(--capa) + 1.25rem);
-  --ficha: 21rem;
-  --borda: 4rem;
-}
-.trilho > li {
-  position: absolute;
-  left: var(--borda);
-  top: 0;
-  width: var(--capa);
-  transform: translateX(var(--x));
-  transition: transform 460ms var(--ease-arrive);
-}
-.trilho .parada {
-  transition:
-    scale 300ms var(--ease-out),
-    background-color 300ms;
-}
-.trilho [data-on] {
-  box-shadow: 0 0 0 3px var(--color-ink);
-}
-.ficha {
-  animation: ficha 420ms var(--ease-arrive) both;
-}
-@keyframes ficha {
-  from {
-    opacity: 0;
-    transform: translateX(-2rem);
-  }
-}
-[data-theme="estacao"] .display {
-  font-weight: 600;
 }
