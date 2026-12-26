@@ -27,7 +27,7 @@ export function Section({ title, action, children, className }: { title: string;
 /** Parte de Ajustes. */
 export function SettingsRow({ title, icon, children, className }: { title: string; icon?: React.ReactNode; children: React.ReactNode; className?: string }) {
   return (
-    <section className={className}>
+    <section className={cn("@container", className)}>
       <h2 className={cn("display mb-4 text-xl", icon && "flex items-center gap-3")}>
         {icon}
         {title}

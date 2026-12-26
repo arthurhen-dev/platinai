@@ -137,3 +137,6 @@ export function newsSince(from: string | null, to: string): News[] {
     .sort((a, b) => (newer(a, b) ? -1 : 1))
     .map((version) => ({ version, ...(VISUAL[version] ?? { changes: [], more: all[version] }) }));
 }
+
+/** Atualização pequena não entra em desktop/novidades.json: o app abre direto no Início. */
+export const hasNews = (version: string) => version in notes;

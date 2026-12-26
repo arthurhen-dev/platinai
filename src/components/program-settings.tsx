@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { hasNews } from "@/content/novidades";
 import { SettingsRow } from "./page";
 import { showNews } from "./whats-new";
 import type { Update } from "./desktop-app";
@@ -89,9 +90,11 @@ export function ProgramSection() {
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
           <p className="min-w-0" role="status">
             <span className="nums">Versão {program.version}</span>
-            <button type="button" onClick={() => showNews(program.version)} className="ml-3 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink hover:decoration-ink">
-              Ver novidades
-            </button>
+            {hasNews(program.version) && (
+              <button type="button" onClick={() => showNews(program.version)} className="ml-3 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink hover:decoration-ink">
+                Ver novidades
+              </button>
+            )}
             {(message || status) && <span className="nums block text-sm text-ink-2">{message || status}</span>}
           </p>
           <Button variant={update ? "primary" : undefined} disabled={busy || waiting} onClick={act}>
