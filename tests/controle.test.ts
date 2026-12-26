@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { rank } from "@/components/console/focus";
-import { padOf, parsePad, readPad } from "@/lib/controle";
+import { layoutOf, nameOf, padOf, parsePad, readPad, recognized } from "@/lib/controle";
 
 const pad = (over: object = {}, on: number[] = [], total = 17) => ({ id: "Xbox 360 Controller (XInput STANDARD GAMEPAD)", mapping: "standard" as GamepadMappingType, axes: [0, 0, 0, 0], buttons: Array.from({ length: total }, (_, i) => ({ pressed: on.includes(i), value: on.includes(i) ? 1 : 0 })), ...over });
 
@@ -35,6 +35,35 @@ describe("controle", () => {
     expect([...readPad(pad({}, [17], 18)).down]).toEqual(["home"]);
     // Controle sem conversão e de marca desconhecida: a posição do botão 16 não quer dizer nada.
     expect(readPad(pad({ id: "USB Gamepad", mapping: "" }, [16])).down.size).toBe(0);
+  });
+  it("acha LB e RB nos controles de PC, que numeram os botões de outro jeito", () => {
+    const pc = (code: string, on: number[]) => [...readPad(pad({ id: `USB Gamepad  (Vendor: ${code.slice(0, 4)} Product: ${code.slice(5)})`, mapping: "", axes: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1.28] }, on, 16)).down];
+    // PS2 com adaptador: L1 e R1 são 6 e 7, e o botão de baixo é o 2.
+    expect(pc("0810:0001", [6, 7])).toEqual(["previous", "next"]);
+    expect(pc("0810:0001", [4, 5])).toEqual(["pageUp", "pageDown"]);
+    expect(pc("0810:0001", [2])).toEqual(["confirm"]);
+    expect(pc("0079:0006", [4, 5, 2])).toEqual(["confirm", "previous", "next"]);
+    // No modo de celular há dois números sem uso no meio.
+    expect(pc("2563:0526", [6, 7, 0, 3, 4])).toEqual(["confirm", "list", "search", "previous", "next"]);
+    // Fora do catálogo, a ordem mais comum, e o app avisa que não conhece.
+    expect(pc("ffff:0001", [4, 5])).toEqual(["previous", "next"]);
+    expect(recognized({ id: "USB Gamepad (Vendor: ffff Product: 0001)", mapping: "" })).toBe(false);
+    expect(recognized({ id: "USB Gamepad (Vendor: 0810 Product: 0001)", mapping: "" })).toBe(true);
+    expect(recognized({ id: "Xbox 360 Controller (XInput STANDARD GAMEPAD)", mapping: "standard" })).toBe(true);
+  });
+  it("vale o que a pessoa ensinou, em qualquer controle", () => {
+    const id = "Xbox 360 Controller (XInput STANDARD GAMEPAD)";
+    const layout = layoutOf({ id, mapping: "standard" }, { previous: 10, next: 11, confirm: 1 });
+    expect([...readPad(pad({}, [10]), layout).down]).toEqual(["previous"]);
+    expect([...readPad(pad({}, [11, 1]), layout).down]).toEqual(["confirm", "next"]);
+    // O número antigo deixa de valer, e o que não foi ensinado continua.
+    expect(readPad(pad({}, [4, 5, 0]), layout).down.size).toBe(0);
+    expect([...readPad(pad({}, [2, 13]), layout).down]).toEqual(["list", "down"]);
+  });
+  it("mostra o nome do controle que não é de Xbox nem de PlayStation", () => {
+    expect(nameOf("USB Gamepad  (Vendor: 0810 Product: 0001)")).toBe("USB Gamepad (0810:0001)");
+    expect(nameOf("Xbox 360 Controller (XInput STANDARD GAMEPAD)")).toBe("Xbox One");
+    expect(nameOf("DualSense Wireless Controller (STANDARD GAMEPAD Vendor: 054c Product: 0ce6)")).toBe("PS5");
   });
   it("entende o controle da Sony que veio sem conversão", () => {
     const raw = { id: "Wireless Controller (Vendor: 054c Product: 05c4)", mapping: "" as GamepadMappingType };

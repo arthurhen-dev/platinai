@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useSyncExternalStore } from "react";
-import { type PadAction, padOf, readPad } from "@/lib/controle";
+import { type Layout, layoutOf, type PadAction, padOf, readPad, type Setup } from "@/lib/controle";
 import { focused, land, move, roll, shown, start, unlight } from "./focus";
 import { still } from "./scroll";
 
@@ -61,6 +61,7 @@ function search(elsewhere: () => void) {
 const REPEATS = new Set<PadAction>(["up", "down", "left", "right", "pageUp", "pageDown"]);
 const FIRST_REPEAT = 380;
 const REPEAT = 130;
+const STUCK = 3000;
 
 /** Nome do último controle usado. Quem alterna entre dois vê sempre os botões do que está na mão. */
 let last: string | null = null;
@@ -76,6 +77,65 @@ const watch = (notify: () => void) => {
 };
 /** Controle em uso, ou null sem nenhum ligado. */
 export const usePadId = () => useSyncExternalStore(watch, () => last, () => null);
+
+const SETUPS = "platin_botoes";
+/** Botões ensinados pela pessoa, por controle. Ficam neste aparelho. */
+let setups: Record<string, Setup> | null = null;
+function taught() {
+  if (setups) return setups;
+  try {
+    setups = JSON.parse(localStorage.getItem(SETUPS) ?? "{}") as Record<string, Setup>;
+  } catch {
+    setups = {};
+  }
+  return setups;
+}
+const layouts = new Map<string, Layout>();
+function read(pad: Gamepad) {
+  let layout = layouts.get(pad.id);
+  if (!layout) layouts.set(pad.id, (layout = layoutOf(pad, taught()[pad.id])));
+  return readPad(pad, layout);
+}
+/** Guarda os botões deste controle, ou volta ao que o app já sabe, sem `setup`. */
+export function teach(id: string, setup: Setup | null) {
+  setups = Object.fromEntries([...Object.entries(taught()).filter(([other]) => other !== id), ...(setup ? [[id, setup]] : [])]) as Record<string, Setup>;
+  layouts.clear();
+  try {
+    localStorage.setItem(SETUPS, JSON.stringify(setups));
+  } catch {
+    // Sem espaço para guardar, vale até fechar o app.
+  }
+  for (const notify of watchers) notify();
+}
+export const useSetup = (id: string | null) => useSyncExternalStore(watch, () => (id === null ? null : (taught()[id] ?? null)), () => null);
+
+/** Enquanto a pessoa ensina os botões, o que ela aperta vai para cá, e o app não se mexe. */
+let learning: ((pad: Gamepad, button: number) => void) | null = null;
+/** O que já estava apertado. Vazio no começo: o botão que abriu a janela não conta. */
+let sunk: Set<string> | null = null;
+/** Terminou agora: o último botão ainda está apertado, e não pode valer no app. */
+let settling = false;
+export function onLearning(handler: (pad: Gamepad, button: number) => void) {
+  learning = handler;
+  sunk = null;
+  return () => {
+    if (learning !== handler) return;
+    learning = null;
+    settling = true;
+  };
+}
+function learn(pads: Gamepad[]) {
+  const before = sunk;
+  sunk = new Set();
+  for (const pad of pads) {
+    pad.buttons.forEach((b, i) => {
+      if (!b.pressed) return;
+      const key = `${pad.index}:${i}`;
+      sunk!.add(key);
+      if (before && !before.has(key)) learning?.(pad, i);
+    });
+  }
+}
 
 interface Actions {
   back: () => void;
@@ -118,7 +178,9 @@ let leaning = -Infinity;
 function echo(e: Event) {
   if (!e.isTrusted || last === null) return false;
   const now = performance.now();
-  const down = new Set(navigator.getGamepads().flatMap((p) => (p ? [...readPad(p).down] : [])));
+  const pads = navigator.getGamepads().filter((p) => p !== null);
+  if (learning) return pads.some((p) => p.buttons.some((b) => b.pressed));
+  const down = new Set(pads.flatMap((p) => [...read(p).down]));
   for (const [action, at] of pressed) if (now - at < ECHO) down.add(action);
   // Setas: só a mesma direção. O resto: qualquer botão apertado agora, porque a Steam pode mandar qualquer tecla por ele.
   const action = e instanceof KeyboardEvent ? KEYS[e.key] : undefined;
@@ -193,6 +255,9 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
     /** Pontos por passo do relógio. Acelera e freia, em vez de a página arrancar e parar seca. */
     let pace = 0;
     const held = new Map<PadAction, number>();
+    /** Desde quando cada botão de cada controle está apertado. */
+    const since = new Map<string, number>();
+    const centered = new Set<number>();
     const run = (action: PadAction) => {
       pressed.set(action, performance.now());
       document.documentElement.dataset.controle = "";
@@ -233,15 +298,36 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
     // Relógio próprio, e não o dos quadros da tela: com a imagem pesada, um toque rápido não se perde.
     const tick = () => {
       const now = performance.now();
+      const pads = navigator.getGamepads().filter((p) => p !== null);
       const down = new Set<PadAction>();
       let scroll = 0;
-      for (const pad of navigator.getGamepads()) {
-        if (!pad) continue;
-        const read = readPad(pad);
-        for (const action of read.down) down.add(action);
-        if (read.scroll) scroll = read.scroll;
-        if (Math.abs(read.scroll) > LEANING) leaning = now;
-        if (read.down.size || read.scroll) hold(pad.id);
+      for (const pad of pads) {
+        const { down: all, scroll: lean } = read(pad);
+        let used = false;
+        for (const action of all) {
+          const key = `${pad.index}:${action}`;
+          if (!since.has(key)) since.set(key, now);
+          // Aparelho com um botão preso, que o Windows também chama de controle: não pode calar o que está na mão.
+          if (!REPEATS.has(action) && now - since.get(key)! > STUCK) continue;
+          down.add(action);
+          used = true;
+        }
+        for (const key of since.keys()) if (key.startsWith(`${pad.index}:`) && !all.has(key.slice(key.indexOf(":") + 1) as PadAction)) since.delete(key);
+        // Em alguns controles este eixo é um gatilho, que parado já marca o máximo. Só vale depois de passar pelo meio.
+        if (!lean) centered.add(pad.index);
+        else if (centered.has(pad.index)) {
+          scroll = lean;
+          if (Math.abs(lean) > LEANING) leaning = now;
+          used = true;
+        }
+        if (used) hold(pad.id);
+      }
+      if (learning || settling) {
+        for (const action of down) held.set(action, Infinity);
+        for (const action of held.keys()) if (!down.has(action)) held.delete(action);
+        if (!learning) settling = down.size > 0;
+        else if (document.hasFocus()) learn(pads);
+        return;
       }
       if (!document.hasFocus()) {
         // O botão apertado no jogo não pode valer aqui quando a janela voltar.

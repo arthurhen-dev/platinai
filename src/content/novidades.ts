@@ -18,6 +18,10 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.6.7": {
+    changes: [{ title: "Controles de PC", text: "Mais modelos reconhecidos. Nos demais, configure os botões em Ajustes.", image: "controle.webp" }],
+    more: ["LB e RB (L1 e R1) corrigidos nesses controles"],
+  },
   "1.6.4": {
     changes: [
       { title: "XCaixa só com as capas", text: "A porcentagem aparece com o brilho no jogo selecionado.", image: "xcaixa.webp" },

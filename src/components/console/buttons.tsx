@@ -104,3 +104,17 @@ export function FaceButtons({ pad }: { pad: Pad }) {
     </span>
   );
 }
+
+const PLACE: Record<Face, string> = { search: "col-start-2 row-start-1", list: "col-start-1 row-start-2", back: "col-start-3 row-start-2", confirm: "col-start-2 row-start-3" };
+/** Os quatro botões como ficam no controle, com um aceso. */
+export function FaceDiamond({ pad, lit }: { pad: Pad; lit: Face }) {
+  return (
+    <span className="grid grid-cols-3 gap-1 [&_svg]:size-10" aria-hidden="true">
+      {(["search", "list", "back", "confirm"] as const).map((b) => (
+        <span key={b} className={cn("grid rounded-full", PLACE[b], b === lit ? "outline-2 outline-offset-2 outline-blue-ink" : "opacity-30")}>
+          <FaceButton pad={pad} button={b} />
+        </span>
+      ))}
+    </span>
+  );
+}

@@ -2,11 +2,13 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { PAD_COOKIE, type Pad, PADS, padOf } from "@/lib/controle";
+import { nameOf, PAD_COOKIE, type Pad, PADS, padOf } from "@/lib/controle";
 import { FaceButtons, PadButton } from "./console/buttons";
-import { usePadId } from "./console/controls";
+import { teach, usePadId, useSetup } from "./console/controls";
+import { openPadSetup } from "./console/pad-setup";
 import { OptionList } from "./option-list";
 import { remember } from "./theme-picker";
+import { Button } from "./ui/button";
 
 const USES = [
   [["confirm"], "Abrir ou confirmar"],
@@ -25,6 +27,7 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
   const [chosen, setChosen] = useState(initial);
   const router = useRouter();
   const id = usePadId();
+  const setup = useSetup(id);
   const found = id === null ? null : padOf(id);
   const pad = chosen ?? found ?? "xboxone";
   const pick = (value: Pad | null) => {
@@ -41,13 +44,11 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
         options={[{ id: "auto" as const, label: "Automático" }, ...PADS.map((p) => ({ id: p.id, label: p.label, detail: <FaceButtons pad={p.id} /> }))]}
         onPick={(id) => pick(id === "auto" ? null : id)}
       />
-      <p className="mt-4 text-sm text-ink-2">
-        {chosen !== null
-          ? "Aplicado a qualquer controle conectado"
-          : found
-            ? `Controle detectado: ${PADS.find((p) => p.id === found)!.label}`
-            : "Conecte o controle e pressione um botão"}
-      </p>
+      <p className="mt-4 text-sm text-ink-2">{id !== null ? `Controle detectado: ${nameOf(id)}` : chosen !== null ? "Aplicado a qualquer controle conectado" : "Conecte o controle e pressione um botão"}</p>
+      <div className="mt-4 grid justify-items-start gap-3">
+        <Button onClick={openPadSetup}>Configurar botões</Button>
+        {id !== null && setup && <Button onClick={() => teach(id, null)}>Restaurar padrão</Button>}
+      </div>
       <ul className="mt-6 grid gap-y-3">
         {USES.map(([buttons, label]) => (
           <li key={label} className="flex items-start gap-3 text-sm leading-[1.375rem]">

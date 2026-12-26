@@ -16,6 +16,7 @@ import { PadButton } from "./buttons";
 import { CurrentPad } from "./pad-hint";
 import { useControls } from "./controls";
 import { PadKeyboard } from "./pad-keyboard";
+import { PadSetup } from "./pad-setup";
 
 /** O que cada botão faz, com o desenho do controle da pessoa. */
 function Hints({ pad, className }: { pad: Pad; className?: string }) {
@@ -110,6 +111,7 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
             </footer>
           )}
           <PadKeyboard pad={pad ?? "xboxone"} />
+          <PadSetup pad={pad ?? chosen ?? "xboxone"} />
         </div>
       </CurrentPad>
     </Heading>

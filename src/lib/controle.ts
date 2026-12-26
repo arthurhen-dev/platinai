@@ -1,3 +1,5 @@
+import { buttonsOf } from "./controles";
+
 export const PADS = [
   { id: "xbox360", label: "Xbox 360" },
   { id: "xboxone", label: "Xbox One" },
@@ -51,47 +53,78 @@ export function padOf(id: string): Pad {
 export type Direction = "up" | "down" | "left" | "right";
 export type PadAction = "confirm" | "back" | "list" | "search" | "previous" | "next" | "pageUp" | "pageDown" | "home" | "settings" | "menu" | Direction;
 
+/** Os que a pessoa ensina ao app, na ordem em que ele pergunta. As setas vêm sozinhas. */
+export const SETUP = ["confirm", "back", "list", "search", "previous", "next", "pageUp", "pageDown", "settings", "menu"] as const;
+/** Número de cada botão no controle da pessoa. */
+export type Setup = Partial<Record<(typeof SETUP)[number], number>>;
+
+export interface Layout {
+  buttons: Record<number, PadAction>;
+  /** Eixo da alavanca direita, para cima e para baixo */
+  stick: number;
+}
+
 /** Posições do padrão da web: 0 é sempre o botão de baixo, 3 o de cima, em qualquer marca. */
-const BUTTONS: Record<number, PadAction> = {
-  0: "confirm",
-  1: "back",
-  2: "list",
-  3: "search",
-  4: "previous",
-  5: "next",
-  6: "pageUp",
-  7: "pageDown",
-  8: "settings",
-  9: "menu",
-  12: "up",
-  13: "down",
-  14: "left",
-  15: "right",
-  // O botão do meio, com a marca, e o de tocar dos controles de PlayStation.
-  16: "home",
-  17: "home",
+const COMMON: Record<number, PadAction> = { 0: "confirm", 1: "back", 2: "list", 3: "search", 4: "previous", 5: "next", 6: "pageUp", 7: "pageDown", 8: "settings", 9: "menu" };
+const STANDARD: Layout = {
+  // 16 e 17: o botão do meio, com a marca, e o de tocar dos controles de PlayStation.
+  buttons: { ...COMMON, 12: "up", 13: "down", 14: "left", 15: "right", 16: "home", 17: "home" },
+  stick: 3,
 };
 /** Controle da Sony que o PC não converteu: quadrado, xis, bola e triângulo vêm nesta ordem. */
-const SONY_RAW: Record<number, number> = { 0: 2, 1: 0, 2: 1, 3: 3, 12: 16, 13: 17 };
+const SONY: Layout = { buttons: { ...COMMON, 0: "list", 1: "confirm", 2: "back", 12: "home", 13: "home" }, stick: 5 };
+/** Fora do catálogo, a ordem mais comum. A pessoa corrige em Ajustes. */
+const UNKNOWN: Layout = { buttons: COMMON, stick: 5 };
 const HAT: Direction[][] = [["up"], ["up", "right"], ["right"], ["right", "down"], ["down"], ["down", "left"], ["left"], ["left", "up"]];
 
 type Raw = Pick<Gamepad, "id" | "mapping"> & { buttons: readonly { pressed: boolean; value?: number }[]; axes: readonly number[] };
 
+/** Ordem das letras de cada linha do catálogo. */
+const LISTED: PadAction[] = [...SETUP, "home", "up", "down", "left", "right"];
+function listed(id: string): Layout | undefined {
+  const code = codes(id);
+  const line = code && buttonsOf(code.vendor, code.product);
+  if (!line) return;
+  const buttons: Layout["buttons"] = {};
+  LISTED.forEach((action, i) => line[i] !== "-" && (buttons[parseInt(line[i], 36)] = action));
+  const stick = line[LISTED.length];
+  return { buttons, stick: stick === "-" ? UNKNOWN.stick : Number(stick) };
+}
+
+/**
+ * O que cada botão deste controle faz. O navegador só põe na ordem padrão os controles de Xbox, de PlayStation e poucos
+ * outros. Nos demais, cada fabricante numera do seu jeito: vale o que a pessoa ensinou e, depois, o catálogo.
+ */
+export function layoutOf(pad: Pick<Gamepad, "id" | "mapping">, setup?: Setup | null): Layout {
+  const base = pad.mapping === "standard" ? STANDARD : codes(pad.id)?.vendor === "054c" ? SONY : (listed(pad.id) ?? UNKNOWN);
+  if (!setup) return base;
+  const taught = Object.entries(setup) as [PadAction, number][];
+  const buttons = Object.fromEntries(Object.entries(base.buttons).filter(([, action]) => !(action in setup))) as Layout["buttons"];
+  for (const [action, at] of taught) buttons[at] = action;
+  return { ...base, buttons };
+}
+/** O app sabe a ordem dos botões deste controle. */
+export const recognized = (pad: Pick<Gamepad, "id" | "mapping">) => layoutOf(pad) !== UNKNOWN;
+
+/** Nome para mostrar em Ajustes. Com o código do modelo quando não é de Xbox nem de PlayStation. */
+export function nameOf(id: string): string {
+  const code = codes(id);
+  if (/standard gamepad/i.test(id) || !code || code.vendor === "054c") return PADS.find((p) => p.id === padOf(id))!.label;
+  return `${id.replace(/\s*\(.*$/, "").trim() || "Controle"} (${code.vendor}:${code.product})`;
+}
+
 /** O que está apertado agora. `scroll` vem da alavanca direita. */
-export function readPad(pad: Raw): { down: Set<PadAction>; scroll: number } {
-  const raw = pad.mapping !== "standard";
-  const sony = raw && codes(pad.id)?.vendor === "054c";
+export function readPad(pad: Raw, { buttons, stick } = layoutOf(pad)): { down: Set<PadAction>; scroll: number } {
   const down = new Set<PadAction>();
   pad.buttons.forEach((b, i) => {
-    const at = sony ? (SONY_RAW[i] ?? i) : i;
-    // Sem conversão, só os doze primeiros têm posição conhecida: as setas vêm em um eixo à parte.
-    const action = raw && at > 11 && !(sony && at > 15) ? undefined : BUTTONS[at];
+    const action = buttons[i];
     // Os gatilhos são analógicos: um toque leve de quem só apoia o dedo não conta.
-    if (action && (at === 6 || at === 7 ? b.pressed && (b.value ?? 1) > 0.4 : b.pressed)) down.add(action);
+    if (action && b.pressed && (!(action === "pageUp" || action === "pageDown") || (b.value ?? 1) > 0.4)) down.add(action);
   });
-  if (raw && pad.axes.length > 9 && Math.abs(pad.axes[9]) <= 1.01) for (const d of HAT[Math.round(((pad.axes[9] + 1) * 7) / 2)] ?? []) down.add(d);
+  // Sem conversão, as setas costumam vir em um eixo à parte.
+  if (pad.mapping !== "standard" && pad.axes.length > 9 && Math.abs(pad.axes[9]) <= 1.01) for (const d of HAT[Math.round(((pad.axes[9] + 1) * 7) / 2)] ?? []) down.add(d);
   const [x = 0, y = 0] = pad.axes;
   if (Math.abs(x) > 0.6 || Math.abs(y) > 0.6) down.add(Math.abs(x) > Math.abs(y) ? (x > 0 ? "right" : "left") : y > 0 ? "down" : "up");
-  const right = (raw ? pad.axes[5] : pad.axes[3]) ?? 0;
+  const right = pad.axes[stick] ?? 0;
   return { down, scroll: Math.abs(right) > 0.2 && Math.abs(right) <= 1 ? right : 0 };
 }
