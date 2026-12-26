@@ -2,13 +2,13 @@
   "appId": 1088850,
   "name": "Marvel's Guardians of the Galaxy",
   "updatedAt": "2026-12-24",
-  "summary": "A platina leva cerca de 20 horas e cabe em uma partida, sem conquistas de dificuldade. O que mais pega são as seis que se perdem: colecionáveis, trajes, compêndio e a multa do capítulo 9.",
+  "summary": "A platina leva cerca de 20 horas em uma única campanha, sem conquistas de dificuldade. Seis podem ser perdidas: colecionáveis, trajes, compêndio e a multa do capítulo 9.",
   "playthroughs": 1,
   "estHours": 20,
   "stages": [
     {
       "title": "Capítulos 1 a 6",
-      "body": "Vasculhe tudo desde o começo, porque os colecionáveis não se recuperam pela seleção de capítulo. Ganhe a aposta do Rocky e economize para a multa.",
+      "body": "Explore todas as áreas desde o início, porque a seleção de capítulo não recupera os colecionáveis. Vença a aposta do Rocky e economize para a multa.",
       "achievements": [
         "NEW_ACHIEVEMENT_1",
         "NEW_ACHIEVEMENT_2",
@@ -29,12 +29,12 @@
       ],
       "warnings": [
         "Explore cada área antes de avançar.",
-        "Não gaste demais no capítulo 6."
+        "Economize no capítulo 6."
       ]
     },
     {
       "title": "Capítulos 7 a 12",
-      "body": "Pague a multa no capítulo 9 e aproveite os Chamados à Ação que aparecem no 7 e no 10.",
+      "body": "Pague a multa no capítulo 9 e responda aos Chamados à Ação dos capítulos 7 e 10.",
       "achievements": [
         "NEW_ACHIEVEMENT_7",
         "NEW_ACHIEVEMENT_8",
@@ -52,12 +52,12 @@
         "NEW_ACHIEVEMENT_57"
       ],
       "warnings": [
-        "A multa só aparece no capítulo 9."
+        "A multa está disponível somente no capítulo 9."
       ]
     },
     {
       "title": "Capítulos 13 a 16 e final",
-      "body": "Feche os compêndios, trajes e habilidades que faltam e termine a história.",
+      "body": "Complete os compêndios, trajes e habilidades restantes e conclua a história.",
       "achievements": [
         "NEW_ACHIEVEMENT_13",
         "NEW_ACHIEVEMENT_14",
@@ -74,12 +74,12 @@
         "NEW_ACHIEVEMENT_56"
       ],
       "warnings": [
-        "Coletável perdido só volta no Novo Jogo+."
+        "Coletáveis perdidos retornam somente no Novo Jogo+."
       ]
     },
     {
       "title": "Façanhas de combate",
-      "body": "Vá fazendo durante a campanha. O que sobrar dá para fechar pela seleção de capítulo, sabendo que a coleta volta atrás.",
+      "body": "Complete durante a campanha. As restantes podem ser concluídas pela seleção de capítulo, que reverte o progresso dos coletáveis.",
       "achievements": [
         "NEW_ACHIEVEMENT_33",
         "NEW_ACHIEVEMENT_34",
@@ -98,12 +98,12 @@
         "NEW_ACHIEVEMENT_51"
       ],
       "warnings": [
-        "Proteja o save antes de usar a seleção de capítulo."
+        "Faça uma cópia do save antes de usar a seleção de capítulo."
       ]
     },
     {
       "title": "Platina",
-      "body": "Confira a lista.",
+      "body": "Desbloqueada ao concluir as demais conquistas.",
       "achievements": [
         "NEW_ACHIEVEMENT_0"
       ],
@@ -112,92 +112,92 @@
   ],
   "achievements": {
     "NEW_ACHIEVEMENT_0": {
-      "how": "Vem sozinha quando todas as outras estiverem feitas.",
+      "how": "Desbloqueada ao concluir as demais conquistas.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1": {
-      "how": "Vem pela história ao fechar o capítulo 1.",
+      "how": "Desbloqueada ao concluir o capítulo 1.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_2": {
-      "how": "Vem pela história ao fechar o capítulo 2.",
+      "how": "Desbloqueada ao concluir o capítulo 2.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_3": {
-      "how": "Vem pela história ao fechar o capítulo 3.",
+      "how": "Desbloqueada ao concluir o capítulo 3.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_4": {
-      "how": "Vem pela história ao fechar o capítulo 4.",
+      "how": "Desbloqueada ao concluir o capítulo 4.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_5": {
-      "how": "Vem pela história ao fechar o capítulo 5.",
+      "how": "Desbloqueada ao concluir o capítulo 5.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_6": {
-      "how": "Vem pela história ao fechar o capítulo 6.",
+      "how": "Desbloqueada ao concluir o capítulo 6.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_7": {
-      "how": "Vem pela história ao fechar o capítulo 7.",
+      "how": "Desbloqueada ao concluir o capítulo 7.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_8": {
-      "how": "Vem pela história ao fechar o capítulo 8.",
+      "how": "Desbloqueada ao concluir o capítulo 8.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_9": {
-      "how": "Vem pela história ao fechar o capítulo 9.",
+      "how": "Desbloqueada ao concluir o capítulo 9.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_10": {
-      "how": "Vem pela história ao fechar o capítulo 10.",
+      "how": "Desbloqueada ao concluir o capítulo 10.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_11": {
-      "how": "Vem pela história ao fechar o capítulo 11.",
+      "how": "Desbloqueada ao concluir o capítulo 11.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_12": {
-      "how": "Vem pela história ao fechar o capítulo 12.",
+      "how": "Desbloqueada ao concluir o capítulo 12.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_13": {
-      "how": "Vem pela história ao fechar o capítulo 13.",
+      "how": "Desbloqueada ao concluir o capítulo 13.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_14": {
-      "how": "Vem pela história ao fechar o capítulo 14.",
+      "how": "Desbloqueada ao concluir o capítulo 14.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_15": {
-      "how": "Vem pela história ao fechar o capítulo 15.",
+      "how": "Desbloqueada ao concluir o capítulo 15.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_16": {
-      "how": "Vem pela história ao fechar o capítulo 16.",
+      "how": "Desbloqueada ao concluir o capítulo 16.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_17": {
-      "how": "Termine a história. Não precisa de 100% e as escolhas não mudam o final.",
+      "how": "Conclua a história. Não precisa de 100% e as escolhas não mudam o final.",
       "missable": false,
       "online": false
     },
@@ -217,7 +217,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_21": {
-      "how": "No capítulo 8, atire na ilusão de Meredith quando ela tentar te abraçar. A história só anda assim.",
+      "how": "No capítulo 8, atire na ilusão de Meredith quando ela tentar abraçar você. A história só anda assim.",
       "missable": false,
       "online": false
     },
@@ -257,22 +257,22 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_29": {
-      "how": "Libera pela história no capítulo 3.",
+      "how": "Desbloqueada na história, no capítulo 3.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_30": {
-      "how": "Libera pela história no capítulo 7.",
+      "how": "Desbloqueada na história, no capítulo 7.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_31": {
-      "how": "Libera pela história no capítulo 10.",
+      "how": "Desbloqueada na história, no capítulo 10.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_32": {
-      "how": "Libera pela história no capítulo 13.",
+      "how": "Desbloqueada na história, no capítulo 13.",
       "missable": false,
       "online": false
     },
@@ -307,7 +307,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_39": {
-      "how": "Consiga a nota máxima de Rompante em 10 confrontos. Vem jogando normalmente.",
+      "how": "Obtenha a nota máxima de Rompante em 10 confrontos. Desbloqueada com o jogo normal.",
       "missable": false,
       "online": false
     },
@@ -362,7 +362,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_50": {
-      "how": "Combo corpo a corpo perto do Rocky. É o mais chato de sair.",
+      "how": "Execute o combo corpo a corpo perto do Rocky. É o mais difícil de acionar.",
       "missable": false,
       "online": false
     },
@@ -372,40 +372,40 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_52": {
-      "how": "Ache metade dos colecionáveis dos Guardiões.",
+      "how": "Encontre metade dos colecionáveis dos Guardiões.",
       "missable": true,
       "online": false,
-      "when": "Na seleção de capítulo o progresso de coleta volta atrás: o que ficar para trás só sai no Novo Jogo+."
+      "when": "A seleção de capítulo reverte o progresso de coleta. Itens perdidos exigem o Novo Jogo+."
     },
     "NEW_ACHIEVEMENT_53": {
-      "how": "Ache todos os colecionáveis de um Guardião. Na versão migrada do PS4 há relatos de bug.",
+      "how": "Encontre todos os colecionáveis de um Guardião. Na versão migrada do PS4 há relatos de bug.",
       "missable": true,
       "online": false,
-      "when": "Na seleção de capítulo o progresso de coleta volta atrás: o que ficar para trás só sai no Novo Jogo+."
+      "when": "A seleção de capítulo reverte o progresso de coleta. Itens perdidos exigem o Novo Jogo+."
     },
     "NEW_ACHIEVEMENT_54": {
-      "how": "Ache um traje e equipe.",
+      "how": "Encontre um traje e equipe.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: pegue na primeira campanha; o que faltar, busque no Novo Jogo+."
+      "when": "Classificada como perdível pelos guias. Obtenha na primeira campanha ou, se faltar algo, no Novo Jogo+."
     },
     "NEW_ACHIEVEMENT_55": {
-      "how": "Ache e equipe todos os trajes, seguindo um guia de locais.",
+      "how": "Encontre e equipe todos os trajes, seguindo um guia de locais.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: pegue na primeira campanha; o que faltar, busque no Novo Jogo+."
+      "when": "Classificada como perdível pelos guias. Obtenha na primeira campanha ou, se faltar algo, no Novo Jogo+."
     },
     "NEW_ACHIEVEMENT_56": {
       "how": "Junte 65% das entradas do Compêndio em cada categoria. Confira cada uma ao pegar, pois algumas não registram.",
       "missable": true,
       "online": false,
-      "when": "Na seleção de capítulo o progresso de coleta volta atrás: o que ficar para trás só sai no Novo Jogo+."
+      "when": "A seleção de capítulo reverte o progresso de coleta. Itens perdidos exigem o Novo Jogo+."
     },
     "NEW_ACHIEVEMENT_57": {
       "how": "No capítulo 9, pague a multa da Tropa Nova. Guarde de 7 a 9 mil (varia com escolhas) e não gaste demais no capítulo 6.",
       "missable": true,
       "online": false,
-      "when": "Guarde créditos no capítulo 6: se não der para pagar a multa no capítulo 9, perde."
+      "when": "Guarde créditos no capítulo 6. Fica indisponível se não for possível pagar a multa no capítulo 9."
     },
     "NEW_ACHIEVEMENT_58": {
       "how": "No capítulo 1, faça mais pontos que o Rocky na disputa dos ninhos de parasita. Fácil de repetir pela seleção de capítulo.",

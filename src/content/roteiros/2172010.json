@@ -2,13 +2,13 @@
   "appId": 2172010,
   "name": "Until Dawn",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede pelo menos três desfechos: todos vivos, só Matt e Jessica e todos mortos, mais todas as pistas e totens. Cerca de 15 horas ou mais. Quase tudo se perde dentro da jogada e a seleção de capítulos só abre depois de zerar.",
+  "summary": "A platina exige pelo menos três desfechos: todos vivos, somente Matt e Jessica e todos mortos, além de todas as pistas e totens. Duração de cerca de 15 horas ou mais. Quase todas podem ser perdidas durante a campanha, e a seleção de capítulos só é liberada após o final.",
   "playthroughs": 3,
   "estHours": 15,
   "stages": [
     {
-      "title": "Jogada 1: todos vivos",
-      "body": "Jogue com um guia de escolhas e de colecionáveis aberto. Salve os oito, pegue pistas, totens e objetos, e faça os desafios de cada capítulo.",
+      "title": "Campanha 1: todos vivos",
+      "body": "Jogue com um guia de escolhas e de colecionáveis. Salve os oito personagens, colete pistas, totens e objetos e conclua os desafios de cada capítulo.",
       "achievements": [
         "TRP_LASTYEAR",
         "TRP_ALLLIVE",
@@ -25,13 +25,13 @@
         "TRP_JOSH"
       ],
       "warnings": [
-        "O jogo só salva sozinho: não há save manual para voltar atrás.",
+        "O jogo salva automaticamente. Não há save manual.",
         "Não machuque animais em nenhum capítulo."
       ]
     },
     {
       "title": "Escolhas e momentos de cada capítulo",
-      "body": "Encaixe na primeira jogada os momentos abaixo. Os que brigam com salvar todo mundo ficam para as jogadas seguintes.",
+      "body": "Inclua na primeira campanha os momentos abaixo. Os incompatíveis com salvar todos ficam para as campanhas seguintes.",
       "achievements": [
         "TRP_SELFIE",
         "TRP_LODGE",
@@ -45,12 +45,12 @@
         "TRP_SEMATARY"
       ],
       "warnings": [
-        "Cada um acontece em um único capítulo."
+        "Cada um ocorre em um único capítulo."
       ]
     },
     {
-      "title": "Só Matt e Jessica",
-      "body": "A partir do capítulo 8, pela seleção de capítulos, faça o desfecho em que só os dois sobrevivem. Faça tudo na mesma sessão.",
+      "title": "Somente Matt e Jessica",
+      "body": "Pela seleção de capítulos, a partir do capítulo 8, obtenha o desfecho em que somente os dois sobrevivem. Conclua tudo na mesma sessão.",
       "achievements": [
         "TRP_OTHERS",
         "TRP_WRONGONE"
@@ -59,7 +59,7 @@
     },
     {
       "title": "Todos mortos",
-      "body": "Nova jogada em outro espaço de save, matando um por um. Aproveite para fazer a escolha da Ashley com o Chris.",
+      "body": "Inicie uma nova campanha em outro espaço de save, com a morte de todos os personagens. Inclua a escolha da Ashley com o Chris.",
       "achievements": [
         "TRP_THEEND",
         "TRP_ASH"
@@ -67,20 +67,20 @@
       "warnings": []
     },
     {
-      "title": "Limpeza",
-      "body": "Use a seleção de capítulos para o que faltou e refaça o prólogo com a escolha oposta.",
+      "title": "Conquistas restantes",
+      "body": "Use a seleção de capítulos para as conquistas restantes e repita o prólogo com a escolha oposta.",
       "achievements": [
         "TRP_FATAL",
         "TRP_SYMPHONY"
       ],
       "warnings": [
-        "Alguns jogadores relatam precisar de uma quarta jogada, principalmente pelo final do Josh."
+        "Alguns jogadores relatam a necessidade de uma quarta campanha, principalmente pelo final do Josh."
       ]
     }
   ],
   "achievements": {
     "TRP_LASTYEAR": {
-      "how": "Termine o prólogo. Vem sozinho no começo da história.",
+      "how": "Conclua o prólogo. Desbloqueada automaticamente no começo da história.",
       "missable": false,
       "online": false
     },
@@ -95,164 +95,164 @@
       "online": false
     },
     "TRP_SYMPHONY": {
-      "how": "Libere todas as outras conquistas. O que faltar depois das jogadas completas se busca pela seleção de capítulos ou em nova jogada.",
+      "how": "Libere todas as outras conquistas. As restantes podem ser obtidas pela seleção de capítulos ou em nova campanha.",
       "missable": false,
       "online": false
     },
     "TRP_ALLLIVE": {
-      "how": "Leve os oito vivos até o amanhecer. Siga uma lista de escolhas capítulo a capítulo, que inclui deixar de fazer certas coisas e não atirar em alguns momentos.",
+      "how": "Mantenha os oito vivos até o amanhecer. Siga uma lista de escolhas por capítulo, que inclui omitir certas ações e não atirar em alguns momentos.",
       "missable": true,
       "online": false,
-      "when": "Uma morte em qualquer capítulo estraga a jogada inteira."
+      "when": "Uma morte em qualquer capítulo invalida a campanha."
     },
     "TRP_THEEND": {
-      "how": "Faça uma jogada em que todos morrem. As mortes ficam nos capítulos 4, 6, 8, 9 e 10, então planeje antes quem cai onde.",
+      "how": "Conclua uma campanha em que todos morrem. As mortes ocorrem nos capítulos 4, 6, 8, 9 e 10; planeje a ordem com antecedência.",
       "missable": true,
       "online": false,
-      "when": "Se um personagem passar do ponto de morte dele, ele pode sobreviver ao resto da jogada."
+      "when": "Se um personagem passar do ponto de morte, ele pode sobreviver ao resto da campanha."
     },
     "TRP_OTHERS": {
-      "how": "Deixe só Matt e Jessica vivos: Chris e Emily morrem no capítulo 8, Ashley no alçapão no capítulo 9, Josh no capítulo 10 e Sam e Mike no final no chalé. Faça sem fechar o jogo.",
+      "how": "Mantenha somente Matt e Jessica vivos: Chris e Emily morrem no capítulo 8, Ashley no alçapão no capítulo 9, Josh no capítulo 10 e Sam e Mike no final, no chalé. Conclua sem fechar o jogo.",
       "missable": true,
       "online": false,
       "steps": [
-        "Comece pela seleção de capítulos no 8, depois de ter feito a jogada com todos vivos.",
+        "Comece pela seleção de capítulos no 8, após concluir a campanha com todos vivos.",
         "Capítulo 10: não pegue o item que salva o Josh (colecionável 121).",
-        "No final, falhe de propósito o momento de ficar imóvel com a Sam."
+        "No final, falhe intencionalmente o momento de ficar imóvel com a Sam."
       ],
-      "when": "Se alguém do grupo errado sobreviver, ou Matt ou Jessica morrer, só recarregando o capítulo em outra tentativa."
+      "when": "Se outro personagem sobreviver, ou se Matt ou Jessica morrer, é necessário repetir o capítulo."
     },
     "TRP_TALETWO": {
-      "how": "Ache todas as pistas da Sequência das Gêmeas. Explore cada área antes de seguir e use um guia de colecionáveis.",
+      "how": "Encontre todas as pistas da Sequência das Gêmeas. Explore cada área antes de seguir e use um guia de colecionáveis.",
       "missable": true,
       "online": false,
-      "when": "Pista deixada em uma área se perde quando a história sai dali, até repetir o capítulo."
+      "when": "Uma pista não coletada fica indisponível quando a história sai da área, até a repetição do capítulo."
     },
     "TRP_OPENED": {
-      "how": "Ache todas as pistas da Sequência do Homem Misterioso. Explore cada área antes de seguir.",
+      "how": "Encontre todas as pistas da Sequência do Homem Misterioso. Explore cada área antes de seguir.",
       "missable": true,
       "online": false,
-      "when": "Pista deixada em uma área se perde quando a história sai dali, até repetir o capítulo."
+      "when": "Uma pista não coletada fica indisponível quando a história sai da área, até a repetição do capítulo."
     },
     "TRP_FATEFUL": {
-      "how": "Ache todas as pistas da Sequência de 1952. Explore cada área antes de seguir.",
+      "how": "Encontre todas as pistas da Sequência de 1952. Explore cada área antes de seguir.",
       "missable": true,
       "online": false,
-      "when": "Pista deixada em uma área se perde quando a história sai dali, até repetir o capítulo."
+      "when": "Uma pista não coletada fica indisponível quando a história sai da área, até a repetição do capítulo."
     },
     "TRP_OMEN": {
       "how": "Pegue os 36 totens espalhados pela montanha.",
       "missable": true,
       "online": false,
-      "when": "Totem deixado para trás só volta repetindo o capítulo."
+      "when": "Um totem perdido exige repetir o capítulo."
     },
     "TRP_SHINING": {
       "how": "Interaja com todos os objetos interativos novos da montanha. São 10 no contador.",
       "missable": true,
       "online": false,
-      "when": "Objeto ignorado fica para trás quando a área fecha, até repetir o capítulo."
+      "when": "Um objeto não coletado fica indisponível quando a área é encerrada, até a repetição do capítulo."
     },
     "TRP_BLACKWOOD": {
       "how": "Não machuque nenhum animal. Os momentos de risco estão no prólogo e nos capítulos 1, 3, 5, 6 e 9. Libera no fim do capítulo 10.",
       "missable": true,
       "online": false,
-      "when": "Ferir um animal uma vez, em qualquer desses capítulos, anula."
+      "when": "Ferir um animal em qualquer desses capítulos invalida a conquista."
     },
     "TRP_WOLFMAN": {
       "how": "No capítulo 5 dê os ossos ao lobo do Sanatório. No capítulo 9 acerte todos os comandos rápidos e faça a barricada na sala para mantê-lo vivo.",
       "missable": true,
       "online": false,
-      "when": "Sem ganhar o lobo no capítulo 5, ou errando comandos no 9, ele se perde na jogada."
+      "when": "Sem conquistar o lobo no capítulo 5, ou com erros nos comandos do 9, ele é perdido na campanha."
     },
     "TRP_SURVIVOR": {
       "how": "No capítulo 9, fuja do Sanatório com o Mike: mantenha o lobo vivo, não erre comandos rápidos e atire nos barris no final.",
       "missable": true,
       "online": false,
-      "when": "Só na fuga do capítulo 9: com o lobo morto ou um comando errado, perde na jogada."
+      "when": "Somente na fuga do capítulo 9. Com o lobo morto ou um comando errado, fica indisponível na campanha."
     },
     "TRP_DRAG": {
       "how": "No capítulo 4, corra atrás da Jessica escolhendo os atalhos arriscados e sem errar nenhum comando rápido.",
       "missable": true,
       "online": false,
-      "when": "Um comando errado ou o caminho seguro na perseguição do capítulo 4 perde."
+      "when": "Um comando errado ou o caminho seguro na perseguição do capítulo 4 torna a conquista indisponível."
     },
     "TRP_SELFIE": {
       "how": "No capítulo 2, tire a selfie com só um dos dois, Jessica ou Mike, aparecendo no quadro.",
       "missable": true,
       "online": false,
-      "when": "Só no momento da selfie no capítulo 2."
+      "when": "Somente no momento da selfie, no capítulo 2."
     },
     "TRP_LODGE": {
-      "how": "No chalé, incentive o Matt a usar o telescópio com Ashley (capítulo 1), faça Matt encarar e depois pedir desculpas ao Mike (capítulo 2) e apaziguar as duas brigas entre Jess e Emily.",
+      "how": "No chalé, incentive o Matt a usar o telescópio com Ashley (capítulo 1), faça-o encarar e depois pedir desculpas ao Mike (capítulo 2) e apazigue as duas brigas entre Jess e Emily.",
       "missable": true,
       "online": false,
-      "when": "Uma escolha diferente nos capítulos 1 ou 2 perde."
+      "when": "Uma escolha diferente nos capítulos 1 ou 2 torna a conquista indisponível."
     },
     "TRP_PSYCHOPATH": {
       "how": "Acerte o psicopata com uma arma: Sam ou Ashley no capítulo 5 (vaso ou taco) ou Ashley no capítulo 6 (tesoura).",
       "missable": true,
       "online": false,
-      "when": "Passadas as perseguições dos capítulos 5 e 6, não há outra chance."
+      "when": "Somente nas perseguições dos capítulos 5 e 6."
     },
     "TRP_CALLS": {
       "how": "No capítulo 5, com a Sam, corra durante a perseguição e se esconda no fim para escapar do psicopata.",
       "missable": true,
       "online": false,
-      "when": "Se a Sam for pega ou não se esconder no fim da perseguição do capítulo 5, perdeu."
+      "when": "Fica indisponível se a Sam for capturada ou não se esconder no fim da perseguição do capítulo 5."
     },
     "TRP_SAW": {
       "how": "No capítulo 5, quando a armadilha prender a mão do Mike, tente abrir duas vezes e depois corte os dedos com o facão.",
       "missable": true,
       "online": false,
-      "when": "Só na armadilha do capítulo 5."
+      "when": "Somente na armadilha do capítulo 5."
     },
     "TRP_CARNIVAL": {
       "how": "No capítulo 7, chacoalhe o globo de neve (colecionável 84).",
       "missable": true,
       "online": false,
-      "when": "Só enquanto você está na área do globo, no capítulo 7."
+      "when": "Somente enquanto você está na área do globo, no capítulo 7."
     },
     "TRP_TALKTOEM": {
-      "how": "No capítulo 8, conduza a conversa para a Emily estapear a Ashley. Há relato de que escolher esconder em vez de tranquilizar faz perder.",
+      "how": "No capítulo 8, conduza a conversa para a Emily estapear a Ashley. Há relato de que escolher esconder em vez de tranquilizar torna a conquista indisponível.",
       "missable": true,
       "online": false,
-      "when": "Só na discussão do capítulo 8."
+      "when": "Somente na discussão do capítulo 8."
     },
     "TRP_ASH": {
       "how": "No capítulo 6, faça o Chris atirar na Ashley. No capítulo 8, a Ashley não vai abrir a porta do chalé para ele.",
       "missable": true,
       "online": false,
-      "when": "O Chris precisa atirar na Ashley no capítulo 6 e ela precisa negar a entrada dele no 8. Sem isso, perde na jogada."
+      "when": "O Chris deve atirar na Ashley no capítulo 6, e ela deve negar a entrada dele no 8. Caso contrário, fica indisponível na campanha."
     },
     "TRP_BREATHE": {
       "how": "Pegue o sinalizador na torre no capítulo 6 e, no capítulo 8, use-o para atirar no Wendigo.",
       "missable": true,
       "online": false,
-      "when": "Errar com a pistola sinalizadora nos capítulos 6, 8 ou 10 tira a chance na jogada."
+      "when": "Errar com a pistola sinalizadora nos capítulos 6, 8 ou 10 elimina a oportunidade na campanha."
     },
     "TRP_WRONGONE": {
       "how": "No capítulo 9, vá atrás da voz e abra o alçapão com Ashley ou Chris.",
       "missable": true,
       "online": false,
-      "when": "Só na escolha do alçapão no capítulo 9."
+      "when": "Somente na escolha do alçapão no capítulo 9."
     },
     "TRP_SEMATARY": {
       "how": "No capítulo 9, pegue o boneco estranho com o Mike (colecionável 115).",
       "missable": true,
       "online": false,
-      "when": "Só enquanto o Mike está naquela área no capítulo 9."
+      "when": "Somente enquanto o Mike está naquela área no capítulo 9."
     },
     "TRP_FATAL": {
-      "how": "Depois de uma jogada completa, repita o prólogo pela seleção de capítulos e faça a escolha oposta à da primeira vez, contrariando o aviso do Dr. Hill.",
+      "how": "Após uma campanha completa, repita o prólogo pela seleção de capítulos e faça a escolha oposta à da primeira vez, contrariando o aviso do Dr. Hill.",
       "missable": true,
       "online": false,
-      "when": "Pede uma escolha diferente da primeira jogada, então não sai nela."
+      "when": "Exige uma escolha diferente da primeira campanha."
     },
     "TRP_JOSH": {
       "how": "Busque o melhor final do Josh: mantenha todos vivos, seja gentil com ele (capítulos 1, 3, 4, 7 e 8), pegue o colecionável 121 no capítulo 10 e escolha certas respostas na terapia. Os requisitos exatos não estão confirmados.",
       "missable": true,
       "online": false,
-      "when": "Escolha ruim com o Josh ou faltar o item do capítulo 10 perde na jogada."
+      "when": "Uma escolha incorreta com o Josh ou a falta do item do capítulo 10 torna a conquista indisponível na campanha."
     }
   },
   "sources": [

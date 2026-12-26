@@ -2,13 +2,13 @@
   "appId": 2483190,
   "name": "Forza Horizon 6",
   "updatedAt": "2026-12-22",
-  "summary": "São 57 conquistas, nenhuma se perde e a dificuldade não atrapalha. Entre 40 e 60 horas você fecha a parte offline; o 100% fica na faixa de 100 a 150 horas. O que mais pega é o nível 100 no Horizon Play, as 81 estrelas de Histórias e umas 12 semanas de Lista de Reprodução.",
+  "summary": "São 57 conquistas. Nenhuma pode ser perdida e a dificuldade não interfere. A parte offline leva de 40 a 60 horas; os 100%, de 100 a 150 horas. As mais demoradas são o nível 100 no Horizon Play, as 81 estrelas de Histórias e cerca de 12 semanas de Lista de Reprodução.",
   "playthroughs": 1,
   "estHours": 125,
   "stages": [
     {
       "title": "Primeiras horas no Japão",
-      "body": "Faça o Primeiro Ato e a primeira Qualificatória, e siga até a Pulseira Azul. No caminho, compre um carro barato na Concessionária, a casa Yashiki e um carro de segunda mão. Dê uma volta na Tomada de Tempo, corra um Encontro de Arrancada e faça uma entrega. Tudo aqui sai jogando normal.",
+      "body": "Conclua o Primeiro Ato, a primeira Qualificatória e avance até a Pulseira Azul. Compre um carro na Concessionária, a casa Yashiki e um carro de segunda mão. Complete uma volta na Tomada de Tempo, um Encontro de Arrancada e uma entrega.",
       "achievements": [
         "ACHIEVEMENT_56",
         "ACHIEVEMENT_57",
@@ -35,7 +35,7 @@
     },
     {
       "title": "Campanha do Festival até a Dourada",
-      "body": "Siga os eventos principais do Festival e vá pegando as pulseiras. Jogue no Turista se quiser só avançar. Continue vencendo corridas até somar 57. O fim da campanha abre a Legend Island, que falta para as 10 regiões.",
+      "body": "Avance pelos eventos principais do Festival e obtenha as pulseiras. A dificuldade Turista facilita o avanço. Vença corridas até somar 57. O fim da campanha libera a Legend Island, exigida para as 10 regiões.",
       "achievements": [
         "ACHIEVEMENT_22",
         "ACHIEVEMENT_23",
@@ -47,12 +47,12 @@
         "ACHIEVEMENT_26"
       ],
       "warnings": [
-        "Não venda carros por enquanto: você vai precisar de 100 modelos diferentes."
+        "Não venda carros: são exigidos 100 modelos diferentes."
       ]
     },
     {
       "title": "Histórias, Touge e trabalho",
-      "body": "Separe umas sessões só para as Histórias: 3 estrelas nos 27 capítulos. É o que mais rende no Diário de Coleção. Feche os 5 Touge e vá subindo um trabalho até o nível 9 nos intervalos.",
+      "body": "Reserve sessões para as Histórias: 3 estrelas nos 27 capítulos, a maior fonte de progresso do Diário de Coleção. Conclua os 5 Touge e leve um trabalho até o nível 9.",
       "achievements": [
         "ACHIEVEMENT_16",
         "ACHIEVEMENT_55",
@@ -65,7 +65,7 @@
     },
     {
       "title": "Garagem e carros",
-      "body": "Compre os carros que resolvem conquista sozinhos: um Classe R, um Brinquedo de Pista e o GR GT Prototype. Passe nos três Encontros de Carros. Depois junte 3.000.000 CR para a casa de Tóquio e complete os 100 modelos.",
+      "body": "Compre os carros que cumprem conquistas: um Classe R, um Brinquedo de Pista e o GR GT Prototype. Visite os três Encontros de Carros. Em seguida, acumule 3.000.000 CR para a casa de Tóquio e complete os 100 modelos.",
       "achievements": [
         "ACHIEVEMENT_9",
         "ACHIEVEMENT_35",
@@ -78,8 +78,8 @@
       "warnings": []
     },
     {
-      "title": "Limpeza do mapa",
-      "body": "Vá região por região quebrando mascotes e placas, pegando os Carros-tesouro e fazendo as proezas. Com isso o Diário de Coleção chega no Dourado. Deixe Ohtani e o Lançamento de Irokawa para depois da Pulseira Roxa.",
+      "title": "Conclusão do mapa",
+      "body": "Em cada região, quebre mascotes e placas, obtenha os Carros-tesouro e conclua as proezas. O Diário de Coleção chega ao nível Dourado. Reserve Ohtani e o Lançamento de Irokawa para depois da Pulseira Roxa.",
       "achievements": [
         "ACHIEVEMENT_27",
         "ACHIEVEMENT_37",
@@ -95,7 +95,7 @@
     },
     {
       "title": "Online e Lista de Reprodução",
-      "body": "Não deixe para o fim: a recompensa do Histórico da Série leva umas 12 semanas de calendário, então faça a Lista de Reprodução toda semana desde o começo. As rápidas são a Habilidade de LINK, a visita à Propriedade e a Corrida Restrita. O resto do tempo é subir o Horizon Play até 100.",
+      "body": "Comece cedo: a recompensa do Histórico da Série leva cerca de 12 semanas; conclua a Lista de Reprodução semanalmente. As mais rápidas são a Habilidade de LINK, a visita à Propriedade e a Corrida Restrita. Em seguida, eleve o Horizon Play até 100.",
       "achievements": [
         "ACHIEVEMENT_13",
         "ACHIEVEMENT_30",
@@ -106,18 +106,18 @@
         "ACHIEVEMENT_50"
       ],
       "warnings": [
-        "A Lista de Reprodução tem prazo: perdeu a semana, só na próxima estação. A conquista continua possível."
+        "A Lista de Reprodução tem prazo. Uma semana perdida só pode ser compensada na próxima estação."
       ]
     }
   ],
   "achievements": {
     "ACHIEVEMENT_1": {
-      "how": "Vença o evento Horizon Invitational, logo no começo da campanha. A Pulseira Amarela vem junto e a conquista cai sozinha.",
+      "how": "Vença o evento Horizon Invitational, no início da campanha. Desbloqueada em conjunto com a Pulseira Amarela.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_2": {
-      "how": "O Carimbo Amarelo é o primeiro nível do Diário de Coleção. Sai cedo, só de fazer as primeiras atividades de exploração, sem precisar focar nisso.",
+      "how": "O Carimbo Amarelo é o primeiro nível do Diário de Coleção. Desbloqueada cedo, só de fazer as primeiras atividades de exploração, sem precisar focar nisso.",
       "missable": false,
       "online": false
     },
@@ -137,7 +137,7 @@
       "online": false
     },
     "ACHIEVEMENT_6": {
-      "how": "A Pulseira Azul vem na sequência da Verde, ao fechar a terceira etapa do Festival. Não dá para pular nem perder.",
+      "how": "A Pulseira Azul é obtida após a Verde, ao concluir a terceira etapa do Festival. Não pode ser perdida.",
       "missable": false,
       "online": false
     },
@@ -152,7 +152,7 @@
       "online": false
     },
     "ACHIEVEMENT_9": {
-      "how": "Ache um Carro-tesouro no mapa e reivindique. Um só já libera, e ele conta para a conquista dos 9.",
+      "how": "Encontre um Carro-tesouro no mapa e reivindique. Um só já libera, e ele conta para a conquista dos 9.",
       "missable": false,
       "online": false
     },
@@ -162,7 +162,7 @@
       "online": false
     },
     "ACHIEVEMENT_11": {
-      "how": "Entre em um Circuito de Tomada de Tempo e feche uma volta. Qualquer tempo vale. Se já tiver um Brinquedo de Pista, use nele e mate a conquista Dia de Pista na mesma volta.",
+      "how": "Entre em um Circuito de Tomada de Tempo e complete uma volta em qualquer tempo. Se houver um Brinquedo de Pista disponível, use-o para obter também Dia de Pista.",
       "missable": false,
       "online": false
     },
@@ -172,12 +172,12 @@
       "online": false
     },
     "ACHIEVEMENT_13": {
-      "how": "Você e outro jogador de verdade precisam fazer a mesma manobra pontuada ao mesmo tempo, no online. As Horizon Stunt Parties são o lugar mais fácil, porque todo mundo está fazendo manobra no mesmo ponto.",
+      "how": "Você e outro jogador de verdade precisam fazer a mesma manobra pontuada ao mesmo tempo, no online. As Horizon Stunt Parties são o lugar mais fácil, porque todos estão fazendo manobra no mesmo ponto.",
       "missable": false,
       "online": true
     },
     "ACHIEVEMENT_14": {
-      "how": "O primeiro Corre-Corre Horizon abre depois da Pulseira Verde e faz parte da campanha. Termine o percurso e pronto.",
+      "how": "O primeiro Corre-Corre Horizon é liberado após a Pulseira Verde e faz parte da campanha. Conclua o percurso.",
       "missable": false,
       "online": false
     },
@@ -187,7 +187,7 @@
       "online": false
     },
     "ACHIEVEMENT_16": {
-      "how": "Tire 3 estrelas em qualquer capítulo de um Rolezinho. Quem vai atrás das 81 estrelas de Histórias pega essa no caminho.",
+      "how": "Obtenha 3 estrelas em qualquer capítulo de um Rolezinho. Também conta para as 81 estrelas de Histórias.",
       "missable": false,
       "online": false
     },
@@ -197,7 +197,7 @@
       "online": false
     },
     "ACHIEVEMENT_18": {
-      "how": "Evento de Exibição da campanha, liberado depois da Pulseira Azul. Conclua e a conquista sai na hora.",
+      "how": "Evento de Exibição da campanha, liberado após a Pulseira Azul. Desbloqueada ao concluí-lo.",
       "missable": false,
       "online": false
     },
@@ -207,17 +207,17 @@
       "online": true
     },
     "ACHIEVEMENT_20": {
-      "how": "Atropele qualquer Mascote Regional que aparecer pelo caminho. São 200 para a conquista grande, então já vá batendo em todas.",
+      "how": "Atropele qualquer Mascote Regional do caminho. São 200 para a conquista principal; atropele todos os que encontrar.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_21": {
-      "how": "Depois do Primeiro Ato, vença uma corrida do Festival Horizon. Se estiver difícil, coloque os Drivatars no nível Turista.",
+      "how": "Após o Primeiro Ato, vença uma corrida do Festival Horizon. Se estiver difícil, coloque os Drivatars no nível Turista.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_22": {
-      "how": "Quarta pulseira do Festival. Continue pelos eventos principais e ela vem sozinha.",
+      "how": "Quarta pulseira do Festival. Desbloqueada com o avanço dos eventos principais.",
       "missable": false,
       "online": false
     },
@@ -227,7 +227,7 @@
       "online": false
     },
     "ACHIEVEMENT_24": {
-      "how": "Quarto carimbo do Diário de Coleção. Vá intercalando Histórias, corridas de rua e mascotes com as corridas do Festival.",
+      "how": "Quarto carimbo do Diário de Coleção. Alterne Histórias, corridas de rua e mascotes com as corridas do Festival.",
       "missable": false,
       "online": false
     },
@@ -237,7 +237,7 @@
       "online": false
     },
     "ACHIEVEMENT_26": {
-      "how": "Pise em todas as regiões do mapa. Nove dá para visitar cedo; a última, a Legend Island, só abre no fim da campanha do Festival.",
+      "how": "Pise em todas as regiões do mapa. Nove é possível visitar cedo; a última, a Legend Island, só abre no fim da campanha do Festival.",
       "missable": false,
       "online": false
     },
@@ -269,7 +269,7 @@
       "online": true
     },
     "ACHIEVEMENT_31": {
-      "how": "Você precisa da casa de Tóquio, que tem a garagem com vagas de exposição. Ela custa 3.000.000 CR (vem de graça na edição Premium). Coloque 3 carros diferentes à mostra.",
+      "how": "Exige a casa de Tóquio, que tem a garagem com vagas de exposição. Ela custa 3.000.000 CR (incluída na edição Premium). Exponha 3 carros diferentes.",
       "missable": false,
       "online": false
     },
@@ -331,7 +331,7 @@
       "online": true
     },
     "ACHIEVEMENT_41": {
-      "how": "Passe dirigindo perto dos Pontos Turísticos. Com 10 descobertos ela sai, normalmente sem você perceber.",
+      "how": "Passe dirigindo perto dos Pontos Turísticos. Desbloqueada com 10 descobertos.",
       "missable": false,
       "online": false
     },
@@ -356,7 +356,7 @@
       "online": false
     },
     "ACHIEVEMENT_46": {
-      "how": "Escolha um trabalho e fique nele até o nível 9 de promoção. O nível sobe com o dinheiro que as entregas rendem, então são muitas. Dá para dividir em sessões curtas.",
+      "how": "Escolha um trabalho e mantenha-o até o nível 9 de promoção. O nível aumenta com o dinheiro das entregas, que são muitas. É possível dividir em sessões curtas.",
       "missable": false,
       "online": false
     },
@@ -371,17 +371,17 @@
       "online": false
     },
     "ACHIEVEMENT_49": {
-      "how": "Os três eventos Corre-Corre Horizon vão abrindo com as pulseiras do Festival. Termine cada um.",
+      "how": "Os três eventos Corre-Corre Horizon vão abrindo com as pulseiras do Festival. Conclua cada um.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_50": {
-      "how": "Chegue ao nível 100 do Horizon Play. Só corridas desse modo online dão a experiência certa. A atualização de 15 de junho de 2026 cortou muito a exigência entre os níveis 26 e 100, então ignore as estimativas antigas de mil horas.",
+      "how": "Atinja o nível 100 do Horizon Play. Somente corridas desse modo online concedem a experiência. A atualização de 15 de junho de 2026 reduziu bastante a exigência entre os níveis 26 e 100; desconsidere as estimativas antigas de mil horas.",
       "missable": false,
       "online": true
     },
     "ACHIEVEMENT_51": {
-      "how": "Junte pontos na Lista de Reprodução do Festival até liberar uma recompensa do Histórico da Série. A primeira custa 500 pontos e cada semana dá uns 45, o que significa cerca de 12 semanas reais. Comece já na primeira semana de jogo.",
+      "how": "Junte pontos na Lista de Reprodução do Festival até liberar uma recompensa do Histórico da Série. A primeira custa 500 pontos e cada semana dá cerca de 45, o que significa cerca de 12 semanas reais. Comece já na primeira semana de jogo.",
       "missable": false,
       "online": true
     },
@@ -396,22 +396,22 @@
       "online": false
     },
     "ACHIEVEMENT_54": {
-      "how": "Vença 57 corridas do Festival. Correr não basta, tem que chegar em primeiro. Dificuldade Turista vale normalmente, e a direção automática também ajuda.",
+      "how": "Vença 57 corridas do Festival em primeiro lugar. A dificuldade Turista é válida, e a direção automática ajuda.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_55": {
-      "how": "São 27 capítulos de Histórias e você precisa de 3 estrelas em todos. Dá para repetir quantas vezes quiser, e o rebobinar costuma ser permitido. Nos capítulos de tempo a direção automática resolve; nos de radar e de pontos de habilidade é você no volante.",
+      "how": "São 27 capítulos de Histórias, com 3 estrelas em todos. É possível repeti-los sem limite, e o rebobinar costuma ser permitido. Nos capítulos de tempo, a direção automática é suficiente; os de radar e de pontos de habilidade exigem direção manual.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_56": {
-      "how": "Jogue a abertura até o fim. Leva uns 20 minutos e não tem como perder.",
+      "how": "Jogue a abertura até o fim. Leva cerca de 20 minutos e não pode ser perdida.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_57": {
-      "how": "Logo depois do Primeiro Ato o jogo manda você para a primeira Qualificatória. Termine a corrida e ela cai.",
+      "how": "Logo depois do Primeiro Ato o jogo manda você para a primeira Qualificatória. Conclua a corrida e ela cai.",
       "missable": false,
       "online": false
     }

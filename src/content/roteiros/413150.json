@@ -2,13 +2,13 @@
   "appId": 413150,
   "name": "Stardew Valley",
   "updatedAt": "2026-12-24",
-  "summary": "É uma platina de paciência: a maior parte vem de completar tudo em uma fazenda só, até os 100% de Perfeição. Você vai precisar de um segundo save, porque Centro Comunitário e Joja não cabem no mesmo. O que mais pega é o arcade Jornada do Rei da Pradaria sem morrer, que só 1,3% dos jogadores fez.",
+  "summary": "Platina de longa duração: a maior parte vem de uma única fazenda, até os 100% de Perfeição. É necessário um segundo save, porque Centro Comunitário e Joja se excluem. A mais difícil é concluir o arcade Jornada do Rei da Pradaria sem morrer, obtida por 1,3% dos jogadores.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
       "title": "Primeiro ano: fazenda e rotina",
-      "body": "Plante o máximo que conseguir regar e crie hábitos: olhar o quadro de pedidos, falar com os moradores e mandar uma unidade de cada item novo pela caixa. Em dias de chuva, desça nas minas ou pesque.",
+      "body": "Plante o máximo que puder regar e mantenha uma rotina: verifique o quadro de pedidos, converse com os moradores e envie uma unidade de cada novo item pela caixa. Em dias de chuva, explore as minas ou pesque.",
       "achievements": [
         "a0",
         "1",
@@ -25,12 +25,12 @@
         "15"
       ],
       "warnings": [
-        "Decida logo entre Centro Comunitário e Joja. No mesmo save só dá para fazer um deles."
+        "Escolha entre Centro Comunitário e Joja. Cada save permite somente um deles."
       ]
     },
     {
       "title": "Centro Comunitário e vida na vila",
-      "body": "Feche os conjuntos do Centro Comunitário, sempre guardando um item de cada estação. Use os festivais para a feira e a sopa do Governador. O dinheiro e as amizades sobem junto.",
+      "body": "Complete os conjuntos do Centro Comunitário e guarde um item de cada estação. Use os festivais para a feira e a sopa do Governador. Dinheiro e amizades avançam em paralelo.",
       "achievements": [
         "Achievement_LocalLegend",
         "2",
@@ -47,13 +47,13 @@
         "36"
       ],
       "warnings": [
-        "Virar membro da Joja neste save faz perder Lenda Local.",
-        "Feira e Luau acontecem uma vez por ano. Se errar, é só no ano seguinte."
+        "Tornar-se membro da Joja neste save impede Lenda Local.",
+        "Feira e Luau ocorrem uma vez por ano. Em caso de erro, é necessário aguardar o ano seguinte."
       ]
     },
     {
       "title": "Ilha Gengibre e desafios",
-      "body": "Conserte o barco e vá para a ilha. Com equipamento melhor, encare as minas perigosas, as metas da guilda e a arma infinita. Vá comprando os livros que aparecerem.",
+      "body": "Conserte o barco e viaje para a ilha. Com equipamento melhor, conclua as minas perigosas, as metas da guilda e a arma infinita. Compre os livros disponíveis.",
       "achievements": [
         "40",
         "Achievement_MasterOfTheFiveWays",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Rumo à Perfeição",
-      "body": "Agora é lista. Abra a aba de coleções e feche o que falta por estação: peixes, remessas, receitas e criações. Mantenha as amizades e deixe a fazenda produzindo para os 10 milhões.",
+      "body": "Na aba de coleções, complete o que falta por estação: peixes, remessas, receitas e criações. Mantenha as amizades e a produção da fazenda até os 10 milhões.",
       "achievements": [
         "13",
         "9",
@@ -87,7 +87,7 @@
     },
     {
       "title": "Arcade e segunda fazenda",
-      "body": "O arcade depende de treino, então jogue umas partidas por sessão. Depois abra um save novo só para a Joja, ignorando tudo que não dá dinheiro.",
+      "body": "O arcade exige treino; faça algumas partidas por sessão. Em seguida, crie um novo save para a Joja, com foco em dinheiro.",
       "achievements": [
         "Achievement_PrairieKing",
         "Achievement_FectorsChallenge",
@@ -98,12 +98,12 @@
   ],
   "achievements": {
     "a0": {
-      "how": "Some 15.000 ouros ganhos na fazenda. O que conta é o total que entrou, então pode gastar à vontade. Sai no primeiro ano sem esforço.",
+      "how": "Acumule 15.000 ouros ganhos na fazenda. O total recebido é contabilizado, mesmo após os gastos. Desbloqueada no primeiro ano.",
       "missable": false,
       "online": false
     },
     "1": {
-      "how": "Some 50.000 ouros ganhos. Continue vendendo as colheitas e o que pescar.",
+      "how": "Acumule 50.000 ouros ganhos. Continue vendendo as colheitas e o que pescar.",
       "missable": false,
       "online": false
     },
@@ -163,18 +163,18 @@
       "online": false
     },
     "Achievement_LocalLegend": {
-      "how": "Complete os conjuntos do Centro Comunitário até restaurar o prédio. Neste save, não compre a carteirinha da Joja: isso fecha o caminho.",
+      "how": "Complete os conjuntos do Centro Comunitário até restaurar o prédio. Neste save, não compre o título de membro da Joja, que bloqueia esta conquista.",
       "missable": true,
       "online": false,
-      "when": "Perde de vez se você comprar o cartão de membro da Joja antes de restaurar o Centro Comunitário."
+      "when": "Fica indisponível se você comprar o título de membro da Joja antes de restaurar o Centro Comunitário."
     },
     "2": {
-      "how": "Some 250.000 ouros ganhos. Plantações maiores e produtos processados, em vez de itens crus, aceleram bastante.",
+      "how": "Acumule 250.000 ouros ganhos. Plantações maiores e produtos processados, em vez de itens crus, aceleram bastante.",
       "missable": false,
       "online": false
     },
     "3": {
-      "how": "Some 1.000.000 de ouros ganhos. Vem com o tempo, jogando para completar o resto.",
+      "how": "Acumule 1.000.000 de ouros ganhos. Desbloqueada com o tempo, jogando para completar o resto.",
       "missable": false,
       "online": false
     },
@@ -219,7 +219,7 @@
       "online": false
     },
     "Achievement_SingularTalent": {
-      "how": "Leve uma habilidade ao nível 10. Costuma sair sozinha com cultivo.",
+      "how": "Leve uma habilidade ao nível 10. Desbloqueada naturalmente com o cultivo.",
       "missable": false,
       "online": false
     },
@@ -244,7 +244,7 @@
       "online": false
     },
     "42": {
-      "how": "Consiga uma arma infinita. Você precisa de 3 Galaxy Souls e 60 Cinder Shards para melhorar uma arma da galáxia.",
+      "how": "Obtenha uma arma infinita. Você precisa de 3 Galaxy Souls e 60 Cinder Shards para melhorar uma arma da galáxia.",
       "missable": false,
       "online": false
     },
@@ -254,7 +254,7 @@
       "online": false
     },
     "35": {
-      "how": "Leia todos os livros. Segundo a wiki, só contam os que dão um poder permanente. O vendedor de livros que visita a vila é a principal fonte.",
+      "how": "Leia todos os livros. Segundo a wiki, somente os que concedem um poder permanente contam. O vendedor de livros que visita a vila é a principal fonte.",
       "missable": false,
       "online": false
     },
@@ -309,22 +309,22 @@
       "online": false
     },
     "5": {
-      "how": "Doe ao museu todos os itens da coleção. Os últimos artefatos dependem de sorte, então nunca venda um item antes de conferir se o museu já tem.",
+      "how": "Doe ao museu todos os itens da coleção. Os últimos artefatos dependem de sorte; antes de vender um item, verifique se o museu já o possui.",
       "missable": false,
       "online": false
     },
     "Achievement_Stardrop": {
-      "how": "Ache todas as Frutas-estrela, que aumentam sua energia máxima. Cada uma vem de um lugar ou objetivo diferente, então siga uma lista e marque as que já comeu.",
+      "how": "Encontre todas as Frutas-estrela, que aumentam a energia máxima. Cada uma é obtida em um local ou objetivo diferente; siga uma lista e registre as consumidas.",
       "missable": false,
       "online": false
     },
     "4": {
-      "how": "Some 10.000.000 de ouros ganhos. É conquista de fim de jogo: monte uma produção grande e deixe rodar enquanto cuida da Perfeição.",
+      "how": "Acumule 10.000.000 de ouros ganhos. É conquista de fim de jogo: monte uma produção grande e deixe rodar enquanto cuida da Perfeição.",
       "missable": false,
       "online": false
     },
     "44": {
-      "how": "Chegue ao pico, o que pede completar praticamente 100% do jogo. As conquistas de remessas, peixes, receitas e amizades já adiantam boa parte, então deixe esta para fechar tudo.",
+      "how": "Chegue ao pico, o que exige praticamente 100% do jogo. As conquistas de remessas, peixes, receitas e amizades cobrem boa parte. Deixe por último.",
       "missable": false,
       "online": false
     },
@@ -334,15 +334,15 @@
       "online": false
     },
     "Achievement_FectorsChallenge": {
-      "how": "Termine o mesmo arcade sem perder nenhuma vida. Se conseguir de primeira, leva também Rei da Pradaria. É a mais difícil do jogo na mão, com 1,3% dos jogadores.",
+      "how": "Conclua o mesmo arcade sem perder nenhuma vida, o que também concede Rei da Pradaria. É a que exige mais habilidade no jogo, obtida por 1,3% dos jogadores.",
       "missable": false,
       "online": false
     },
     "Achievement_Joja": {
-      "how": "Vire membro da Joja e compre todas as obras da comunidade. Não dá para ter esta e Lenda Local no mesmo save, então abra uma segunda fazenda só para isso e jogue pensando em dinheiro.",
+      "how": "Vire membro da Joja e compre todas as obras da comunidade. Não é possível ter esta e Lenda Local no mesmo save, então abra uma segunda fazenda só para isso e jogue pensando em dinheiro.",
       "missable": true,
       "online": false,
-      "when": "Perde ao concluir qualquer pacote do Centro Comunitário sem antes ter virado membro da Joja."
+      "when": "Fica indisponível ao concluir qualquer pacote do Centro Comunitário antes de se tornar membro da Joja."
     }
   },
   "sources": [

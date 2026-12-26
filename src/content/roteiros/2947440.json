@@ -2,13 +2,13 @@
   "appId": 2947440,
   "name": "SILENT HILL f",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede pelo menos três voltas completas e uma parcial, de 30 a 40 horas. Há cinco finais, dificuldades altas e muitas façanhas em momentos únicos. O que mais pega são as voltas sem cápsula vermelha e a Perdida na Névoa.",
+  "summary": "A platina exige pelo menos três campanhas completas e uma parcial, de 30 a 40 horas. Há cinco finais, dificuldades altas e muitas conquistas em momentos únicos. As mais difíceis são as campanhas sem cápsula vermelha e a Perdida na Névoa.",
   "playthroughs": 3,
   "estHours": 35,
   "stages": [
     {
-      "title": "Volta 1: história e final 1",
-      "body": "Jogo novo com ação e quebra-cabeça em Narrativa. Faça os coletáveis, as façanhas das primeiras visitas e deixe um save limpo.",
+      "title": "Campanha 1: história e final 1",
+      "body": "Inicie um novo jogo com ação e quebra-cabeça em Narrativa. Obtenha os coletáveis e as conquistas das primeiras visitas. Mantenha um save limpo.",
       "achievements": [
         "0001",
         "0002",
@@ -42,12 +42,12 @@
         "0038"
       ],
       "warnings": [
-        "Na primeira partida só o final 1 é possível."
+        "Na primeira partida, somente o final 1 está disponível."
       ]
     },
     {
-      "title": "Volta 2: espada e finais 2 e 3",
-      "body": "Novo Jogo+ com quebra-cabeça em Difícil e sem tocar nas cápsulas vermelhas. Faça as oferendas às estátuas em cada visita e use save manual para tirar os dois finais.",
+      "title": "Campanha 2: espada e finais 2 e 3",
+      "body": "Use o Novo Jogo+ com quebra-cabeça em Difícil, sem cápsulas vermelhas. Faça as oferendas às estátuas em cada visita e use saves manuais para obter os dois finais.",
       "achievements": [
         "0015",
         "0016",
@@ -59,21 +59,21 @@
         "0044"
       ],
       "warnings": [
-        "Nenhuma cápsula vermelha na volta inteira.",
-        "Faça a oferenda em todas as cinco visitas."
+        "Não use nenhuma cápsula vermelha durante toda a campanha.",
+        "Faça a oferenda nas cinco visitas."
       ]
     },
     {
       "title": "Final 5: OVNI",
-      "body": "Pode ser numa volta parcial do Novo Jogo+, seguindo os passos do rádio, cartazes e crítica.",
+      "body": "Disponível em uma campanha parcial do Novo Jogo+, com as etapas do rádio, dos cartazes e da crítica.",
       "achievements": [
         "0018"
       ],
       "warnings": []
     },
     {
-      "title": "Volta 3: final 4 e Perdida na Névoa",
-      "body": "Parta de um save com dois finais completos, com ação e quebra-cabeça em Perdida na Névoa. Purifique a espada e leve o broche ao Jizo antigo.",
+      "title": "Campanha 3: final 4 e Perdida na Névoa",
+      "body": "Use um save com dois finais completos, com ação e quebra-cabeça em Perdida na Névoa. Purifique a espada e leve o broche ao Jizo antigo.",
       "achievements": [
         "0017",
         "0020",
@@ -84,13 +84,13 @@
         "0046"
       ],
       "warnings": [
-        "Sem cápsulas vermelhas.",
+        "Não use cápsulas vermelhas.",
         "O final 5 não conta entre os dois finais exigidos."
       ]
     },
     {
-      "title": "Limpeza de coletáveis",
-      "body": "Carregue um save limpo do fim da terceira volta e busque documentos, omamori, inventário e melhorias que faltarem.",
+      "title": "Coletáveis restantes",
+      "body": "Carregue um save limpo do fim da terceira campanha e complete documentos, omamori, inventário e melhorias.",
       "achievements": [
         "0047",
         "0048",
@@ -108,72 +108,72 @@
   ],
   "achievements": {
     "0001": {
-      "how": "Vem pela história, logo no começo.",
+      "how": "Desbloqueada durante a história, no início.",
       "missable": false,
       "online": false
     },
     "0002": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0003": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0004": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0005": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0006": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0007": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0008": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0009": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0010": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0011": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0012": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0013": {
-      "how": "Sai sozinha conforme você avança na história.",
+      "how": "Desbloqueada com o avanço na história.",
       "missable": false,
       "online": false
     },
     "0014": {
-      "how": "É o final 1, o único possível na primeira partida. Termine o jogo.",
+      "how": "É o final 1, o único possível na primeira partida. Conclua o jogo.",
       "missable": false,
       "online": false
     },
@@ -181,28 +181,28 @@
       "how": "Final 2, no Novo Jogo+: não use nenhuma cápsula vermelha, purifique a espada sagrada ou nem a pegue, e recolha o Agura no Hotei-sama.",
       "missable": true,
       "online": false,
-      "when": "Uma cápsula vermelha na volta, ou faltar o Agura no Hotei-sama, leva a outro final."
+      "when": "Usar uma cápsula vermelha na campanha, ou não incluir o Agura no Hotei-sama, leva a outro final."
     },
     "0016": {
       "how": "Final 3, no Novo Jogo+: nenhuma cápsula vermelha, pegue a espada sagrada e não a purifique.",
       "missable": true,
       "online": false,
-      "when": "Perde na volta se usar cápsula vermelha ou purificar a espada."
+      "when": "Fica indisponível na campanha se você usar uma cápsula vermelha ou purificar a espada."
     },
     "0017": {
       "how": "Final 4, a partir de um save com 2 finais completos entre 1, 2 e 3: sem cápsulas vermelhas, purifique a espada e ofereça o broche à estátua antiga de Jizo.",
       "missable": true,
       "online": false,
-      "when": "Perde na volta se usar cápsula vermelha, não purificar a espada ou não oferecer o broche."
+      "when": "Fica indisponível na campanha se você usar uma cápsula vermelha, não purificar a espada ou não oferecer o broche."
     },
     "0018": {
       "how": "Final 5 (OVNI), no Novo Jogo+: ouça a transmissão de rádio sobre o OVNI, leia os três cartazes de filme na ordem e a crítica do filme.",
       "missable": true,
       "online": false,
-      "when": "Precisa dos passos na mesma volta; é um final à parte dos outros."
+      "when": "Exige todas as etapas na mesma campanha. É um final separado dos demais."
     },
     "0019": {
-      "how": "Termine em qualquer dificuldade de ação. As de ação acumulam: zerar numa maior libera as menores.",
+      "how": "Conclua em qualquer dificuldade de ação. Elas acumulam: concluir em uma maior libera as menores.",
       "missable": false,
       "online": false
     },
@@ -212,7 +212,7 @@
       "online": false
     },
     "0021": {
-      "how": "Termine com a ação em Perdida na Névoa. Escolha o final mais tranquilo para você.",
+      "how": "Conclua com a ação em Perdida na Névoa. Escolha o final mais acessível.",
       "missable": false,
       "online": false
     },
@@ -235,193 +235,193 @@
       "how": "Na primeira visita a Ebisugaoka, fuja do Monstro da Névoa sem levar um golpe.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0026": {
-      "how": "Na Trilha do Santuário, vença o inimigo cego e resolva o cofre sem ser atingida. No Novo Jogo+ dá para digitar o código direto.",
+      "how": "Na Trilha do Santuário, vença o inimigo cego e resolva o cofre sem ser atingida. No Novo Jogo+ é possível digitar o código direto.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0027": {
-      "how": "Na segunda visita, escolha o espantalho certo nas cinco áreas. Errou, volte ao checkpoint do começo da área.",
+      "how": "Na segunda visita, escolha o espantalho certo nas cinco áreas. Em caso de erro, retorne ao checkpoint do início da área.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0028": {
       "how": "Na segunda visita, pegue a chave em frente ao santuário Sennensugi, volte ao armazém, siga o beco a noroeste até a casa da Sakuko e abra a caixa de correio.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0029": {
-      "how": "Nos Corredores, vença Sakuko sem levar o ataque do sino. São seis investidas para interromper apunhalando na hora certa.",
+      "how": "Nos Corredores, derrote Sakuko sem receber o ataque do sino. São seis investidas que devem ser interrompidas com golpes no momento certo.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0030": {
       "how": "Na terceira visita, mate primeiro os inimigos menores e depois o monstro gigante diante do Armazém Chizuruya.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0031": {
       "how": "No Salão de Culto, parte leste, mate 8 inimigos enquanto estão sob a luz azul das lanternas.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0032": {
       "how": "Fuja do Monstro da Névoa em Sugisato sem ser atingida.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0033": {
-      "how": "No Salão Principal, vença Rinko sem as bonecas te acertarem. Mate-as enquanto estão lentas e evite as que pegaram fogo.",
+      "how": "No Salão Principal, derrote Rinko sem ser atingida pelas bonecas. Mate-as enquanto estão lentas e evite as que estão em chamas.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0034": {
       "how": "Na quarta ou quinta visita, depois da segunda perseguição do Monstro da Névoa, suba as escadas após o santuário até o Cedro Milenar.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0035": {
       "how": "Na residência Shimizu, concentre-se no chefe da lâmina grande (o pai) e derrube-o antes da mãe.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0036": {
-      "how": "Na Sala do Tesouro, ache os três emblemas sem abrir porta errada: a certa tem a estátua de raposa com ponta de flecha. As respostas se repetem em toda partida.",
+      "how": "Na Sala do Tesouro, encontre os três emblemas sem abrir uma porta errada: a correta tem a estátua de raposa com ponta de flecha. As respostas são iguais em todas as partidas.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0037": {
-      "how": "Na sexta visita, corra até o Monstro da Névoa sempre que ele aparecer, três vezes, antes que suma na neblina.",
+      "how": "Na sexta visita, corra até o Monstro da Névoa em cada uma das três aparições, antes que ele desapareça.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0038": {
       "how": "No Santuário Sombrio do final 1, derrote o Shiromuku sem morrer.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0039": {
       "how": "Na luta contra o Shichibi, mate todos os monstros invocados nas três fases de fraqueza antes de finalizar. Os guias divergem se é no final 2 ou 3.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0040": {
       "how": "No final 2, passe a fase das flechas do Tsukumogami sem levar nenhuma. Os omamori Suzuran e Javali ajudam.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0041": {
       "how": "No final 4, derrote Kyubi e Tsukumogami em até 10 minutos. Há checkpoint a cada duas fases e morrer não soma tempo.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0042": {
       "how": "Na quarta visita, chegue à casa do Shu sem tomar cápsula vermelha; na oficina não pegue as cápsulas, só a carta da mesa.",
       "missable": true,
       "online": false,
-      "when": "Uma cápsula tomada antes da casa do Shu estraga a volta."
+      "when": "Usar uma cápsula antes da casa do Shu invalida a campanha."
     },
     "0043": {
       "how": "No Novo Jogo+, ofereça o item-chave a uma estátua de Jizo em cada uma das cinco visitas a Ebisugaoka e pegue a espada no Cedro Milenar.",
       "missable": true,
       "online": false,
-      "when": "Perder uma oferenda em qualquer visita deixa a espada para outra volta."
+      "when": "Perder uma oferenda em qualquer visita exige outra campanha para obter a espada."
     },
     "0044": {
       "how": "No Novo Jogo+, rota do final 2, abra a porta de Inari no andar de cima do Salão Principal e pegue o frasco no altar do templo externo.",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0045": {
       "how": "Com a espada sagrada em mãos, purifique-a no santuário de Inari, na rota que pede isso (final 2 ou 4).",
       "missable": true,
       "online": false,
-      "when": "Perde nesta volta se passar do trecho; só volta em outra partida (Novo Jogo+)."
+      "when": "Fica indisponível após o trecho e exige outra partida (Novo Jogo+)."
     },
     "0046": {
       "how": "Na quinta visita, na volta do final 4, depois do encontro no parque siga o caminho novo à direita das escadas e segure o botão diante da estátua antiga de Jizo.",
       "missable": true,
       "online": false,
-      "when": "Só na volta do final 4, na quinta visita."
+      "when": "Somente na campanha do final 4, na quinta visita."
     },
     "0047": {
       "how": "Melhore vida, sanidade e vigor até o máximo usando Fé e 18 ema. O progresso passa para o Novo Jogo+.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0048": {
       "how": "Pegue os 6 itens que aumentam o inventário, espalhados pelas voltas.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0049": {
       "how": "Junte os 23 omamori vendidos nas hokora (cerca de 20 mil de Fé).",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0050": {
-      "how": "Ache todos os omamori escondidos (os guias falam em 16 ou 17; os espelhos abençoados não contam).",
+      "how": "Encontre todos os omamori escondidos (os guias falam em 16 ou 17; os espelhos abençoados não contam).",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0051": {
       "how": "No Novo Jogo+, com o broche da Máscara de Raposa, abra as 7 caixas e 4 portas com o selo de Inari.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0052": {
       "how": "Junte 4 bilhetes da criada, 5 registros do médico e 5 cartas da mãe rígida.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0053": {
       "how": "Junte os 6 documentos do Diário da Vingança.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0054": {
       "how": "Junte os 8 documentos do Diário da Sakuko. Há relatos de que páginas perdidas nem sempre reaparecem.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0055": {
       "how": "Junte os 5 documentos do Diário da Rinko.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     },
     "0056": {
       "how": "Junte os 3 documentos do ensaio clínico.",
       "missable": true,
       "online": false,
-      "when": "Item de coleta: o que ficar para trás numa volta só dá para buscar em outra partida."
+      "when": "Um item perdido na campanha exige outra partida."
     }
   },
   "sources": [

@@ -1,4 +1,10 @@
 {
+  "1.6.3": [
+    "Política de privacidade reescrita",
+    "Roteiros com textos mais claros e diretos",
+    "Histórico de versões revisado",
+    "Exclusão de dados: a lista de jogos importada da Steam também é removida"
+  ],
   "1.6.2": [
     "Textos revisados em todo o app",
     "Atalho do overlay exibido em Ajustes",
@@ -10,22 +16,21 @@
     "Início: próxima conquista removida da tela"
   ],
   "1.6.0": [
-    "O aviso de conquista ficou mais confiável, e o app mostra quando ele está desligado",
-    "Página do jogo: a próxima conquista aparece sem rolar",
-    "Em tela grande cabem mais capas por linha",
-    "Lista: arraste para mudar a ordem, e Desfazer para o que você tirou",
-    "Voltar devolve o filtro e a busca que você deixou",
-    "Explorar busca enquanto você digita"
+    "Notificações de conquistas mais confiáveis",
+    "Próxima conquista em destaque na página do jogo",
+    "Mais capas por linha em telas grandes",
+    "Lista: reordenação por arraste e opção de desfazer",
+    "Filtro e busca mantidos ao voltar",
+    "Explorar: busca em tempo real"
   ],
   "1.5.3": [
-    "Tema claro: o nome do jogo agora é roxo e dá para ler em cima de qualquer imagem",
-    "Início: o fundo não fica mais forte demais depois de passar por vários jogos",
-    "Início: o topo da tela não tem mais uma faixa atrás do relógio"
+    "Tema claro: nome do jogo em roxo, com melhor leitura",
+    "Início: intensidade do fundo corrigida",
+    "Início: faixa atrás do relógio removida"
   ],
   "1.5.2": [
-    "Início: a imagem de fundo muda junto com a capa, sem atraso",
-    "Passando rápido pelos jogos, o fundo acompanha cada um",
-    "Logo da Steam em Ajustes"
+    "Início: imagem de fundo sincronizada com a capa",
+    "Ajustes: logo da Steam"
   ],
   "1.5.1": [
     "Verificação de novas versões a cada 30 segundos",
@@ -33,151 +38,143 @@
     "Notificação de nova versão com o app minimizado"
   ],
   "1.5.0": [
-    "Controle: o jogo escolhido vem para a frente e se ilumina com as cores da capa",
-    "Controle: a capa inclina para o lado em que você anda, e a página desliza até a escolha",
-    "O brilho passa em todo jogo platinado, com o mouse ou com o controle"
+    "Controle: destaque e iluminação do jogo selecionado",
+    "Controle: rolagem suave até o item selecionado",
+    "Brilho nos platinados com mouse e controle"
   ],
   "1.4.0": [
-    "Botão Jogar na página do jogo: abre o jogo pela Steam",
-    "Controle: o foco desce a página inteira, sem travar em etapa fechada nem pular opções",
-    "Controle: LB e RB trocam as abas do app, LT e RT trocam Roteiro e Conquistas",
-    "Controle: o botão do meio volta ao Início, e o Back abre os Ajustes",
-    "Setas do Início mais limpas, e elas somem quando você usa o controle",
-    "F11 põe o app em tela cheia"
+    "Página do jogo: botão Jogar, que abre o jogo pela Steam",
+    "Controle: navegação por toda a página e pelas etapas do roteiro",
+    "Controle: LB e RB alternam as abas do app; LT e RT alternam Roteiro e Conquistas",
+    "Controle: botão central abre o Início; Back abre Ajustes",
+    "Início: novas setas de navegação, ocultas durante o uso do controle",
+    "Tela cheia com F11"
   ],
   "1.3.3": [
     "Animação das capas mais fluida no Início",
     "Botões de jogo anterior e próximo nas laterais da tela"
   ],
   "1.3.2": [
-    "Início: clicar rápido nos jogos não corta mais a animação nem abre um jogo sem querer",
-    "Botões de anterior e próximo ao lado da capa",
-    "Botão Voltar no meio da imagem, junto do nome do jogo"
+    "Início: animação das capas corrigida em cliques rápidos",
+    "Início: botões de jogo anterior e próximo",
+    "Página do jogo: botão Voltar junto ao nome do jogo"
   ],
   "1.3.1": [
-    "Página do jogo: botões e abas aparecem inteiros assim que ela abre",
-    "Botões, filtros e campos com o mesmo tamanho e formato no app todo",
-    "Ajustes com o nome de cada parte à esquerda e as opções ao lado",
-    "O texto não passa mais atrás da barra de baixo nem do botão Voltar",
-    "Na Lista minimizada, a linha inteira abre o jogo",
-    "No celular, botões maiores para o dedo"
+    "Página do jogo: botões e abas visíveis ao abrir",
+    "Botões, filtros e campos padronizados",
+    "Ajustes reorganizados em seções",
+    "Sobreposição de texto na barra inferior e no botão Voltar corrigida",
+    "Lista minimizada: linha inteira clicável",
+    "Botões maiores no celular"
   ],
   "1.3.0": [
-    "30 jogos novos com roteiro pesquisado, como Icarus, God of War Ragnarök, The Last of Us, Far Cry 5 e a demo de The Joy of Creation",
-    "Perdíveis: nos 70 jogos pesquisados, cada uma diz até quando fazer",
-    "Janela nova, sem borda em cima, com botões mais limpos",
-    "Versão nova aparece em uma faixa no topo do app, e as novidades aparecem depois de atualizar",
-    "Platinados em destaque na Biblioteca",
-    "Tema claro em lilás, com menos branco",
-    "Botões do seu controle na tela: Xbox 360, One, Series, PS3, PS4 e PS5",
-    "Teclado na tela para buscar com o controle",
+    "30 novos roteiros, incluindo Icarus, God of War Ragnarök, The Last of Us e Far Cry 5",
+    "Perdíveis: prazo de cada conquista em 70 jogos",
+    "Nova janela, sem borda superior",
+    "Aviso de nova versão no topo do app e tela de novidades",
+    "Biblioteca: platinados em destaque",
+    "Tema claro em lilás",
+    "Botões do controle na tela: Xbox 360, One, Series, PS3, PS4 e PS5",
+    "Teclado virtual para busca com o controle",
     "Lista minimizada em duas colunas",
-    "Mais 819 jogos no Explorar e capa oficial nos que apareciam sem pôster",
-    "Botão Voltar alinhado em todas as telas, e perfil à direita no tema XCaixa"
+    "Explorar: 819 novos jogos e capas oficiais adicionadas"
   ],
   "1.2.2": [
-    "Nome novo: Platin.ai"
+    "Novo nome: Platin.ai"
   ],
   "1.2.1": [
-    "Atualizações chegam mais rápido: o app procura a cada 30 minutos"
+    "Verificação de novas versões a cada 30 minutos"
   ],
   "1.2.0": [
-    "Fundo dos jogos só com arte oficial de divulgação, em 4K sempre que ela existe",
-    "Todas as capas aparecem no Explorar e na biblioteca",
-    "Botão Voltar em todas as telas de dentro",
-    "Lista: minimize um jogo ou todos de uma vez",
-    "Perdíveis em mais 5 jogos, e um aviso claro quando o jogo ainda não foi pesquisado",
-    "Animações funcionam mesmo com os efeitos do Windows desligados"
+    "Imagens de fundo oficiais, em até 4K",
+    "Capas ausentes corrigidas no Explorar e na Biblioteca",
+    "Botão Voltar em todas as telas internas",
+    "Lista: opção de minimizar jogos",
+    "Perdíveis em mais 5 jogos, com aviso nos jogos sem informações",
+    "Animações compatíveis com os efeitos do Windows desativados"
   ],
   "1.1.0": [
-    "Resident Evil 4, Terraria, Raft e mais 11 jogos com cada conquista traduzida e explicada",
-    "Em qualquer outro jogo em inglês, a descrição das conquistas sai em português sozinha, sem internet",
-    "O aviso de conquista também sai em português"
+    "Conquistas traduzidas e explicadas em 14 jogos, incluindo Resident Evil 4, Terraria e Raft",
+    "Tradução automática das descrições em inglês, sem conexão com a internet",
+    "Notificações de conquistas em português"
   ],
   "1.0.1": [
-    "Roteiro de platina em todos os jogos, da conquista mais comum à mais rara",
-    "Mais 16 jogos com roteiro pesquisado passo a passo, como ELDEN RING, Grounded e GTA V",
-    "Mais de 1.700 jogos no Explorar, com os mais jogados e os mais vendidos da Steam",
-    "Medalha ao lado da porcentagem no Início",
-    "Ajustes mais simples, e aviso quando você sai sem salvar"
+    "Roteiro de platina em todos os jogos",
+    "16 novos roteiros, incluindo ELDEN RING, Grounded e GTA V",
+    "Explorar: mais de 1.700 jogos",
+    "Início: medalha ao lado da porcentagem",
+    "Ajustes simplificados, com aviso de alterações não salvas"
   ],
   "0.9.4": [
-    "As versões novas agora chegam sozinhas pelo GitHub"
+    "Atualização automática pelo GitHub"
   ],
   "0.9.3": [
-    "O app abre com seus jogos e o progresso na hora, sem ler um por um",
-    "O que falta chega sozinho, sem travar a tela",
-    "Jogo que você abre passa na frente",
-    "Corrigida a tela preta depois de conectar a Steam"
+    "Biblioteca e progresso carregados ao abrir o app",
+    "Atualização das conquistas em segundo plano",
+    "Prioridade para o jogo aberto",
+    "Tela preta após conectar a Steam corrigida"
   ],
   "0.9.2": [
-    "Corrigida a tela preta depois de conectar a Steam",
-    "Se uma tela falhar, ela volta sozinha",
-    "Os jogos aparecem bem mais rápido no primeiro uso",
-    "Se o login na Steam falhar, o app diz o motivo"
+    "Tela preta após conectar a Steam corrigida",
+    "Recuperação automática de telas com falha",
+    "Primeiro carregamento mais rápido",
+    "Motivo da falha exibido no login da Steam"
   ],
   "0.9.1": [
-    "Ícone novo em roxo, no PC e no celular",
-    "Sem chaves e sem criar conta: é só conectar a Steam",
-    "Tudo fica guardado no seu PC. Seus dados antigos vêm junto",
-    "Use no celular pelo Wi-Fi: Ajustes, Celular",
-    "Atualizações também pelo GitHub",
-    "Nome do jogo mais alto e fácil de ler",
-    "Fundo do Início troca bem mais rápido"
+    "Novo ícone no PC e no celular"
   ],
   "0.9.0": [
-    "Sem chaves e sem criar conta: é só conectar a Steam",
-    "Tudo fica guardado no seu PC. Seus dados antigos vêm junto",
-    "Use no celular pelo Wi-Fi: Ajustes, Celular",
-    "Atualizações também pelo GitHub",
-    "Nome do jogo mais alto e fácil de ler",
-    "Fundo do Início troca bem mais rápido"
+    "Conexão direta com a Steam, sem conta nem chaves",
+    "Dados armazenados no PC, com importação dos anteriores",
+    "Acesso pelo celular na rede Wi-Fi",
+    "Atualizações pelo GitHub",
+    "Nomes dos jogos com melhor leitura",
+    "Início: troca de fundo mais rápida"
   ],
   "0.8.3": [
-    "Início: a imagem de fundo de um jogo derrete suavemente na do outro"
+    "Início: transição suave entre as imagens de fundo"
   ],
   "0.8.2": [
-    "Página dos jogos mais limpa: saíram o aviso do roteiro e a lista de fontes",
-    "Texto e imagem não ficam mais selecionados ao clicar e arrastar"
+    "Página do jogo simplificada",
+    "Seleção acidental de textos e imagens desativada"
   ],
   "0.8.1": [
-    "Fundo dos jogos com imagens no formato da sua tela, em até 4K",
-    "Borrão mais leve e na tela inteira ao rolar a página",
-    "Melhor leitura das conquistas por cima da imagem"
+    "Imagens de fundo adaptadas à tela, em até 4K",
+    "Desfoque mais leve ao rolar a página",
+    "Melhor leitura das conquistas sobre a imagem"
   ],
   "0.8.0": [
-    "Início novo, com as capas em destaque e a imagem do jogo ao fundo",
-    "Barra de navegação em vidro líquido",
-    "Fonte nova, foto de perfil redonda e bem menos texto na tela",
-    "Tema Locadora: seus jogos na prateleira, com ficha de aluguel",
-    "Tema Esmeralda: jogos em grade, fundo cinza-chumbo e foco em verde neon",
-    "O controle agora funciona em todos os temas"
+    "Novo Início, com capas em destaque",
+    "Nova barra de navegação",
+    "Nova fonte e foto de perfil redonda",
+    "Novos temas: Locadora e Esmeralda",
+    "Controle compatível com todos os temas"
   ],
   "0.7.0": [
-    "Fundo roxo suave no lugar do azul forte",
-    "Roteiros completos de 10 jogos da sua biblioteca, com fontes",
-    "Imagem do jogo em 4K atrás da página, que embaça ao rolar",
-    "Conquistas ocultas com descrição, e data e hora em cada uma",
-    "Explorar por categoria, tags em cada jogo e botão de comprar na Steam",
-    "Dois temas de console, Palco e Fliperama, que funcionam com controle",
-    "Dá para desligar as animações"
+    "Novas cores: roxo e preto",
+    "Roteiros completos para 10 jogos",
+    "Imagem do jogo em 4K no fundo da página",
+    "Descrição das conquistas ocultas, com data e hora",
+    "Explorar por categoria, com tags e link para a loja da Steam",
+    "Novos temas com suporte a controle: Palco e Fliperama",
+    "Opção de desativar as animações"
   ],
   "0.6.0": [
-    "Início novo: o jogo do momento e os que estão quase no 100%",
-    "Jogos sem guia abrem direto no que falta, da conquista mais comum para a mais rara",
-    "A busca acha nomes mesmo sem acento",
-    "Só dois botões: Quero platinar e Mostrar no jogo",
-    "Por cima do jogo: links abrem na frente e o 100% é comemorado ali",
-    "Os gráficos foram para Estatísticas"
+    "Novo Início, com o jogo atual e os próximos da platina",
+    "Jogos sem roteiro abertos nas conquistas pendentes",
+    "Busca sem distinção de acentos",
+    "Ações simplificadas: Quero platinar e Mostrar no jogo",
+    "Overlay: comemoração da platina",
+    "Gráficos reunidos em Estatísticas"
   ],
   "0.5.0": [
-    "Nome novo: Platin.ai",
-    "Tema escuro com degradê azul elétrico e tema claro mais suave",
-    "Fonte nova no app todo",
-    "Textos mais simples",
-    "A assistente de IA saiu"
+    "Novo nome: Platin.ai",
+    "Novas cores nos temas escuro e claro",
+    "Nova fonte",
+    "Textos simplificados",
+    "Assistente de IA removida"
   ],
   "0.4.0": [
-    "O app agora avisa quando há versão nova e atualiza com um clique."
+    "Aviso de nova versão e atualização pelo app"
   ]
 }

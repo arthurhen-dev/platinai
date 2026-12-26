@@ -2,13 +2,13 @@
   "appId": 870780,
   "name": "Control Ultimate Edition",
   "updatedAt": "2026-12-24",
-  "summary": "O jogo base leva umas 25 horas e os dois DLCs somam mais 11 a 14. Os guias não apontam conquistas perdíveis, porque dá para voltar a tudo depois da história. O que mais pega é o grind de abates, contramedidas e colecionáveis.",
+  "summary": "O jogo base leva cerca de 25 horas, e os dois DLCs, de 11 a 14. Os guias não apontam conquistas perdíveis, porque todas as áreas permanecem acessíveis após a história. As mais demoradas são as contagens de abates, contramedidas e colecionáveis.",
   "playthroughs": 1,
   "estHours": 37,
   "stages": [
     {
       "title": "História principal",
-      "body": "Siga as missões, pegando colecionáveis e purificando Pontos de Controle. Aceite Contramedidas e faça os Alertas quando surgirem.",
+      "body": "Avance pelas missões, colete os colecionáveis e purifique Pontos de Controle. Aceite Contramedidas e conclua os Alertas quando surgirem.",
       "achievements": [
         "HILT_OF_CALIBURN_ACHIEVEMENT",
         "ITS_A_SHIFTING_PLACE_ACHIEVEMENT",
@@ -30,7 +30,7 @@
     },
     {
       "title": "Secundárias, habilidades e chefes",
-      "body": "Faça as secundárias que liberam Escudo, Evasão e Tomada e os chefes opcionais. Tudo continua aberto depois do fim.",
+      "body": "Conclua as missões secundárias que liberam Escudo, Evasão e Tomada e os chefes opcionais. Tudo permanece disponível após o final.",
       "achievements": [
         "INSULAR_TELEKINESIS_ACHIEVEMENT",
         "SHIFTING_POSITIONS_ACHIEVEMENT",
@@ -45,12 +45,12 @@
         "PILLAR_OF_THE_COMMUNITY_ACHIEVEMENT"
       ],
       "warnings": [
-        "Alertas do Departamento têm relógio de 20 minutos (dá para pegar outro depois)."
+        "Alertas do Departamento têm limite de 20 minutos. Se um expirar, outro surge depois."
       ]
     },
     {
-      "title": "Limpeza do jogo base",
-      "body": "Feche contramedidas, abates, colecionáveis, melhorias e Fonte.",
+      "title": "Conclusão do jogo base",
+      "body": "Complete contramedidas, abates, colecionáveis, melhorias e Fonte.",
       "achievements": [
         "THREEFOLD_ACHIEVEMENT",
         "TRINARY_ACHIEVEMENT",
@@ -77,7 +77,7 @@
     },
     {
       "title": "DLC: The Foundation",
-      "body": "Faça a história e as três secundárias da Fundação, cuidando de rádios, maneki-nekos e colecionáveis.",
+      "body": "Conclua a história e as três missões secundárias da Fundação, com atenção a rádios, maneki-nekos e colecionáveis.",
       "achievements": [
         "URBAN_SPELUNKER_ACHIEVEMENT",
         "FEELING_LUCKY_ACHIEVEMENT",
@@ -94,7 +94,7 @@
     },
     {
       "title": "DLC: AWE",
-      "body": "Faça o Setor de Investigações e monte a forma Explosão cedo para os abates dela.",
+      "body": "Conclua o Setor de Investigações e obtenha cedo a forma Explosão para os abates exigidos.",
       "achievements": [
         "TAKING_THE_HISS_ACHIEVEMENT",
         "URBAN_SPELUNKER_AGAIN_ACHIEVEMENT",
@@ -113,7 +113,7 @@
   ],
   "achievements": {
     "HILT_OF_CALIBURN_ACHIEVEMENT": {
-      "how": "Pegue a Arma de Serviço na sala do Diretor, bem no começo.",
+      "how": "Colete a Arma de Serviço na sala do Diretor, no início.",
       "missable": false,
       "online": false
     },
@@ -128,7 +128,7 @@
       "online": false
     },
     "SILENCE_IS_GOLDEN_ACHIEVEMENT": {
-      "how": "Depois da missão 7, pegue a secundária com Emily Pope e vença Tommasi na área Sterling: enfraqueça com a arma e acerte com Arremessar.",
+      "how": "Após a missão 7, pegue a secundária com Emily Pope e vença Tommasi na área Sterling: enfraqueça com a arma e acerte com Arremessar.",
       "missable": false,
       "online": false
     },
@@ -143,52 +143,52 @@
       "online": false
     },
     "ITS_A_SHIFTING_PLACE_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 1.",
+      "how": "Desbloqueada durante a história ao concluir a missão 1.",
       "missable": false,
       "online": false
     },
     "HOTLINE_RING_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 2.",
+      "how": "Desbloqueada durante a história ao concluir a missão 2.",
       "missable": false,
       "online": false
     },
     "LOCK_DOWN_WITH_YOUR_SOCKS_ON_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 3.",
+      "how": "Desbloqueada durante a história ao concluir a missão 3.",
       "missable": false,
       "online": false
     },
     "MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 4.",
+      "how": "Desbloqueada durante a história ao concluir a missão 4.",
       "missable": false,
       "online": false
     },
     "ROCK_OUT_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 5.",
+      "how": "Desbloqueada durante a história ao concluir a missão 5.",
       "missable": false,
       "online": false
     },
     "BROTHERS_KEEPER_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 6.",
+      "how": "Desbloqueada durante a história ao concluir a missão 6.",
       "missable": false,
       "online": false
     },
     "ORDINARY_WORLD_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 7.",
+      "how": "Desbloqueada durante a história ao concluir a missão 7.",
       "missable": false,
       "online": false
     },
     "THE_FISHER_KING_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 8.",
+      "how": "Desbloqueada durante a história ao concluir a missão 8.",
       "missable": false,
       "online": false
     },
     "LARGE_HEDRON_COLLIDER_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 9.",
+      "how": "Desbloqueada durante a história ao concluir a missão 9.",
       "missable": false,
       "online": false
     },
     "WAKE_ACHIEVEMENT": {
-      "how": "Vem pela história ao concluir a missão 10.",
+      "how": "Desbloqueada durante a história ao concluir a missão 10.",
       "missable": false,
       "online": false
     },
@@ -218,7 +218,7 @@
       "online": false
     },
     "URBAN_SPELUNKER_ACHIEVEMENT": {
-      "how": "Ache os 10 locais escondidos da Fundação. Fica mais fácil depois da missão do Prego.",
+      "how": "Encontre os 10 locais escondidos da Fundação. Fica mais fácil depois da missão do Prego.",
       "missable": false,
       "online": false
     },
@@ -233,7 +233,7 @@
       "online": false
     },
     "PHANTOM_POOP_ACHIEVEMENT": {
-      "how": "No Departamento Desmoronado, ache o banheiro masculino no corredor antes do Firebreak.",
+      "how": "No Departamento Desmoronado, encontre o banheiro masculino no corredor antes do Firebreak.",
       "missable": false,
       "online": false
     },
@@ -243,7 +243,7 @@
       "online": false
     },
     "URBAN_SPELUNKER_AGAIN_ACHIEVEMENT": {
-      "how": "Ache 80% dos locais escondidos no Setor de Investigações.",
+      "how": "Encontre 80% dos locais escondidos no Setor de Investigações.",
       "missable": false,
       "online": false
     },
@@ -263,7 +263,7 @@
       "online": false
     },
     "WERE_GOING_SHOPPING_ACHIEVEMENT": {
-      "how": "Construa uma forma de arma ou um mod num Ponto de Controle, gastando Fonte e materiais.",
+      "how": "Construa uma forma de arma ou um mod em um Ponto de Controle, gastando Fonte e materiais.",
       "missable": false,
       "online": false
     },
@@ -288,12 +288,12 @@
       "online": false
     },
     "PILLAR_OF_THE_COMMUNITY_ACHIEVEMENT": {
-      "how": "Complete 15 secundárias. Dá para voltar e fazer depois da história.",
+      "how": "Complete 15 secundárias. É possível voltar e fazer depois da história.",
       "missable": false,
       "online": false
     },
     "PERSONAL_WEALTH_ACHIEVEMENT": {
-      "how": "Some 100.000 de Fonte no total; desmontar mods também rende.",
+      "how": "Acumule 100.000 de Fonte no total; desmontar mods também conta.",
       "missable": false,
       "online": false
     },
@@ -308,7 +308,7 @@
       "online": false
     },
     "UNRIVALED_ACHIEVEMENT": {
-      "how": "Gaste 50 pontos de habilidade. Eles vêm de missões e locais escondidos.",
+      "how": "Gaste 50 pontos de habilidade, obtidos em missões e locais escondidos.",
       "missable": false,
       "online": false
     },
@@ -428,22 +428,22 @@
       "online": false
     },
     "MULTI_LAUNCH_ACHIEVEMENT": {
-      "how": "Com o Arremesso Múltiplo (8 pontos e as habilidades anteriores), atinja 3 alvos de uma vez.",
+      "how": "Com o Arremesso Múltiplo (8 pontos e as habilidades anteriores), atinja 3 alvos ao mesmo tempo.",
       "missable": false,
       "online": false
     },
     "DLC2_LORE_ACHIEVEMENT": {
-      "how": "Ache 80% dos colecionáveis do Setor de Investigações.",
+      "how": "Encontre 80% dos colecionáveis do Setor de Investigações.",
       "missable": false,
       "online": false
     },
     "SPECIAL_DELIVERY_ACHIEVEMENT": {
-      "how": "Grude uma granada da Explosão num objeto e arremesse-o em um inimigo.",
+      "how": "Grude uma granada da Explosão em um objeto e arremesse-o em um inimigo.",
       "missable": false,
       "online": false
     },
     "CUSTOM_BUILT_ACHIEVEMENT": {
-      "how": "Construa a forma Explosão num Ponto de Controle e melhore até o nível 3.",
+      "how": "Construa a forma Explosão em um Ponto de Controle e melhore até o nível 3.",
       "missable": false,
       "online": false
     }

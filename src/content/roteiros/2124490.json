@@ -2,13 +2,13 @@
   "appId": 2124490,
   "name": "SILENT HILL 2",
   "updatedAt": "2026-12-24",
-  "summary": "São pelo menos duas campanhas e de 20 a 30 horas. A primeira é para pegar todos os colecionáveis e os três finais normais; a segunda, em Novo Jogo+, junta os finais secretos com os desafios de tempo, rádio e sem tiro. Nenhuma conquista depende da dificuldade, então jogue no fácil. O que mais pega são os colecionáveis perdidos.",
+  "summary": "São pelo menos duas campanhas, de 20 a 30 horas. A primeira reúne todos os colecionáveis e os três finais normais; a segunda, em Novo Jogo+, os finais secretos e os desafios de tempo, rádio e sem tiros. Nenhuma conquista depende da dificuldade. A maior dificuldade são os colecionáveis perdíveis.",
   "playthroughs": 2,
   "estHours": 30,
   "stages": [
     {
       "title": "Campanha 1: da chegada até o hospital",
-      "body": "Desligue o rádio assim que receber e siga um guia de colecionáveis desde o primeiro minuto: memorandos, fotos e vislumbres precisam sair todos na mesma campanha. Mate alguém com a tábua, teste portas e quebre janelas. Trate bem a Maria, porque o primeiro final será o dela.",
+      "body": "Desligue o rádio ao recebê-lo e siga um guia de colecionáveis desde o início: memorandos, fotos e vislumbres devem ser obtidos na mesma campanha. Mate um inimigo com a tábua, tente abrir portas e quebre janelas. Trate bem a Maria, porque o primeiro final será o dela.",
       "achievements": [
         "TryToLeaveObservationDeck",
         "ReachSilentHill",
@@ -23,13 +23,13 @@
         "SurvivePyramidHeadChase"
       ],
       "warnings": [
-        "Não existe seleção de capítulos. O que ficar para trás só volta em outra campanha.",
-        "A tentativa de ir embora só vale no comecinho, antes de descer para a cidade."
+        "Não há seleção de capítulos. Um item perdido exige outra campanha.",
+        "A tentativa de ir embora só é válida no início, antes de descer para a cidade."
       ]
     },
     {
       "title": "Campanha 1: do quarto 106 ao hotel",
-      "body": "Depois do hospital, passe na Jack's Inn. No Labirinto, visite a Maria e não examine carta, foto nem faca. Fique os 10 minutos parado no lago e não esqueça os pães do hotel.",
+      "body": "Após o hospital, visite a Jack's Inn. No Labirinto, visite a Maria e não examine a carta, a foto nem a faca. Permaneça 10 minutos parado no lago e colete os pães do hotel.",
       "achievements": [
         "SH3Reference",
         "ReachLongStaircaseEnd",
@@ -47,13 +47,13 @@
         "FindAllPastLocations"
       ],
       "warnings": [
-        "Atracar no hotel encerra a chance dos 10 minutos no lago.",
-        "Fotos, memorandos e vislumbres só contam se saírem todos na mesma campanha."
+        "Atracar no hotel encerra a oportunidade dos 10 minutos no lago.",
+        "Fotos, memorandos e vislumbres só são contabilizados se obtidos na mesma campanha."
       ]
     },
     {
       "title": "Os três finais normais",
-      "body": "Faça um save manual no último ponto antes dos dois Cabeças de Pirâmide; é o que tem nove quadrados vermelhos. Termine com o final da Maria, recarregue para fazer Partida e recarregue de novo para Na Água.",
+      "body": "Faça um save manual no último ponto antes dos dois Cabeças de Pirâmide, identificado por nove quadrados vermelhos. Conclua o final da Maria, recarregue para Partida e novamente para Na Água.",
       "achievements": [
         "DefeatBossMary",
         "EndingMaria",
@@ -61,13 +61,13 @@
         "EndingInWater"
       ],
       "warnings": [
-        "Não sobrescreva o save dos nove quadrados até ter os três finais.",
-        "O resultado varia entre jogadores. Exagere nas ações de cada final e confira qual veio."
+        "Não sobrescreva o save dos nove quadrados até concluir os três finais.",
+        "O resultado varia entre jogadores. Reforce as ações de cada final e verifique o resultado."
       ]
     },
     {
       "title": "Novo Jogo+: motosserra e finais secretos",
-      "body": "Pegue a motosserra logo no começo e jogue com o rádio desligado, sem matar a tiro e de olho no relógio. No caminho, junte os itens de Renascimento, Cachorro e OVNI. Salve antes do quarto 312, veja OVNI e Cachorro, recarregue e termine com Renascimento.",
+      "body": "Colete a motosserra no início e jogue com o rádio desligado, sem matar com tiros e com atenção ao tempo. Reúna os itens de Renascimento, Cachorro e OVNI. Salve antes do quarto 312, veja OVNI e Cachorro, recarregue e conclua com Renascimento.",
       "achievements": [
         "FindChainsaw",
         "EndingUFO",
@@ -80,13 +80,13 @@
         "FastAsFog"
       ],
       "warnings": [
-        "Uma única morte a tiro tira a conquista Contato Próximo dessa campanha.",
-        "Pegar o último item de Renascimento bloqueia os finais normais. Salve antes, se ainda faltar algum."
+        "Uma única morte por tiro invalida Contato Próximo nesta campanha.",
+        "O último item de Renascimento bloqueia os finais normais. Se faltar algum, salve antes de coletá-lo."
       ]
     },
     {
-      "title": "Contadores que sobraram",
-      "body": "Tudo isto soma entre campanhas, então só limpe o que faltar. Os pisões são os que mais demoram: repita uma área com inimigos fracos, recarregando o save.",
+      "title": "Contadores restantes",
+      "body": "O progresso é somado entre campanhas; complete somente o que falta. Os pisões são os mais demorados: repita uma área com inimigos fracos, recarregando o save.",
       "achievements": [
         "KillEnemiesRanged",
         "KillEnemiesMelee",
@@ -99,29 +99,29 @@
   ],
   "achievements": {
     "TryToLeaveObservationDeck": {
-      "how": "Logo no começo, na Plataforma de Observação, não desça para a cidade ainda. Siga a estrada da esquerda até o fim, como quem vai embora, e a conquista sai.",
+      "how": "No início, na Plataforma de Observação, não desça para a cidade. Siga a estrada da esquerda até o fim, como quem vai embora.",
       "missable": true,
-      "when": "Só logo no começo, na Plataforma de Observação, antes de seguir para a cidade.",
+      "when": "Somente no início, na Plataforma de Observação, antes de seguir para a cidade.",
       "online": false
     },
     "ReachSilentHill": {
-      "how": "Vem na história, na cena em que James chega às ruas da cidade.",
+      "how": "Desbloqueada na história, na cena em que James chega às ruas da cidade.",
       "missable": false,
       "online": false
     },
     "ReachWoodsideApartments": {
-      "how": "Vem na história, ao entrar no Edifício Wood Side.",
+      "how": "Desbloqueada na história, ao entrar no Edifício Wood Side.",
       "missable": false,
       "online": false
     },
     "ShootBalloonsWoodsideApart": {
-      "how": "No apartamento 207 do Wood Side, estoure os 11 balões a tiro. Salve antes, para não gastar munição à toa. O 2º andar e a sala de save da recepção têm balas.",
+      "how": "No apartamento 207 do Wood Side, estoure os 11 balões com tiros. Salve antes para economizar munição. O 2º andar e a sala de save da recepção têm balas.",
       "missable": true,
-      "when": "Só no apartamento 207 do Wood Side: saiu da área ou ficou sem munição, perde.",
+      "when": "Somente no apartamento 207 do Wood Side. Fica indisponível se você sair da área ou ficar sem munição.",
       "online": false
     },
     "ReachBlueCreekApartments": {
-      "how": "Vem na história, ao mexer na porta vermelha do apartamento 201.",
+      "how": "Desbloqueada na história, ao interagir com a porta vermelha do apartamento 201.",
       "missable": false,
       "online": false
     },
@@ -131,18 +131,18 @@
       "online": false
     },
     "MeetMaria": {
-      "how": "Vem na história, no encontro com a Maria no parque Rosewater.",
+      "how": "Desbloqueada na história, no encontro com a Maria no parque Rosewater.",
       "missable": false,
       "online": false
     },
     "PizzaInBowling": {
-      "how": "No Boliche do Pete, em South Vale Oeste, examine a caixa de pizza em cima de uma mesa. Ela também conta como vislumbre do passado. Se esquecer, dá para pegar na segunda passagem pela área.",
+      "how": "No Boliche do Pete, em South Vale Oeste, examine a caixa de pizza em cima de uma mesa. Ela também conta como vislumbre do passado. Se esquecer, é possível pegar na segunda passagem pela área.",
       "missable": true,
-      "when": "Pegue na primeira passagem por South Vale Oeste, antes de sair da área.",
+      "when": "Colete na primeira passagem por South Vale Oeste, antes de sair da área.",
       "online": false
     },
     "ReachBrookhavenHospital": {
-      "how": "Vem na história, ao entrar no Hospital Brookhaven.",
+      "how": "Desbloqueada na história, ao entrar no Hospital Brookhaven.",
       "missable": false,
       "online": false
     },
@@ -152,14 +152,14 @@
       "online": false
     },
     "SurvivePyramidHeadChase": {
-      "how": "Na versão do Outro Mundo do hospital, corra do Cabeça de Pirâmide até a perseguição acabar.",
+      "how": "Na versão do Outro Mundo do hospital, corra do Cabeça de Pirâmide até o fim da perseguição.",
       "missable": false,
       "online": false
     },
     "SH3Reference": {
       "how": "Depois de sair do Hospital Brookhaven, volte à Jack's Inn, em South Vale Oeste, e entre no quarto 106. Examine a parede quebrada atrás da cama. Na primeira visita não adianta, porque a parede ainda está inteira.",
       "missable": true,
-      "when": "Volte ao quarto 106 da Jack's Inn enquanto a área está aberta: saindo de lá, não dá para voltar.",
+      "when": "Retorne ao quarto 106 da Jack's Inn enquanto a área estiver aberta. Não há retorno após a saída.",
       "online": false
     },
     "ReachLongStaircaseEnd": {
@@ -183,9 +183,9 @@
       "online": false
     },
     "LongSwimInTolucaLake": {
-      "how": "Depois da luta com o Eddie você pega o barco. Em vez de remar até o hotel, fique parado na água por 10 minutos. Faça antes de atracar.",
+      "how": "Após a luta com o Eddie você pega o barco. Em vez de remar até o hotel, fique parado na água por 10 minutos. Faça antes de atracar.",
       "missable": true,
-      "when": "Só no passeio de barco depois do Eddie: chegou ao hotel, perde.",
+      "when": "Somente no passeio de barco após o Eddie. Fica indisponível ao chegar ao hotel.",
       "online": false
     },
     "ReachLakeViewHotel": {
@@ -196,11 +196,11 @@
     "InteractWithBread": {
       "how": "No Hotel Lakeview, desça pelo elevador de funcionários e vá até a cozinha. A bandeja de pães está à esquerda: interaja com ela.",
       "missable": true,
-      "when": "Só na cozinha do Hotel Lakeview: saindo da área, não dá para voltar.",
+      "when": "Somente na cozinha do Hotel Lakeview. Não há retorno após a saída.",
       "online": false
     },
     "ReachRoom312": {
-      "how": "Vem na história, ao entrar no quarto 312 do Hotel Lakeview.",
+      "how": "Desbloqueada na história, ao entrar no quarto 312 do Hotel Lakeview.",
       "missable": false,
       "online": false
     },
@@ -219,48 +219,48 @@
         "Rifle: Prisão Toluca"
       ],
       "missable": true,
-      "when": "A tábua só existe no começo e o cano a substitui: mate com ela antes de trocar.",
+      "when": "A tábua está disponível somente no início e é substituída pelo cano. Use-a antes da troca.",
       "online": false
     },
     "FindPhotos": {
-      "how": "São 26 Fotos Estranhas na mesma campanha. Siga um guia de colecionáveis área por área; a conquista sai na última.",
+      "how": "São 26 Fotos Estranhas na mesma campanha. Siga um guia de colecionáveis área por área; a conquista é desbloqueada na última.",
       "missable": true,
-      "when": "Não há seleção de capítulo: uma foto deixada para trás só volta em outra campanha.",
+      "when": "Não há seleção de capítulo. Uma foto perdida exige outra campanha.",
       "online": false
     },
     "Archivist": {
-      "how": "São 68 memorandos na mesma campanha. O Novo Jogo+ tem um exclusivo dele, mas a primeira campanha já basta se você pegar todos os dela. Sai no último.",
+      "how": "São 68 memorandos na mesma campanha. O Novo Jogo+ tem um exclusivo dele, mas a primeira campanha já basta se você pegar todos os dela. Desbloqueada no último.",
       "missable": true,
-      "when": "Não há seleção de capítulo: um memorando deixado para trás só volta em outra campanha.",
+      "when": "Não há seleção de capítulo. Um memorando perdido exige outra campanha.",
       "online": false
     },
     "FindAllPastLocations": {
-      "how": "São 26 vislumbres do passado na mesma campanha, e o jogo não mostra contador. Siga a lista de um guia e marque cada um. Sai no último.",
+      "how": "São 26 vislumbres do passado na mesma campanha, e o jogo não mostra contador. Siga a lista de um guia e marque cada um. Desbloqueada no último.",
       "missable": true,
-      "when": "Cada área que fecha leva os vislumbres junto: perdeu um, só em outra campanha.",
+      "when": "Os vislumbres ficam indisponíveis quando a área é encerrada. Um item perdido exige outra campanha.",
       "online": false
     },
     "DefeatBossMary": {
-      "how": "Vença a chefe final. Sai em qualquer um dos finais normais.",
+      "how": "Vença a chefe final. Desbloqueada em qualquer um dos finais normais.",
       "missable": false,
       "online": false
     },
     "EndingMaria": {
-      "how": "Converse bastante com a Maria e proteja ela dos inimigos. Não examine a carta, a foto nem a faca.",
+      "how": "Converse com frequência com a Maria e proteja-a dos inimigos. Não examine a carta, a foto nem a faca.",
       "steps": [
         "Visite a Maria no quarto dela em Brookhaven e no Labirinto",
         "Coloque a Maçã Madura no enigma do espelho do hotel",
         "Entre pela porta do Ovo Escarlate",
-        "Passe pelo corredor final sem esperar a conversa acabar"
+        "Passe pelo corredor final sem esperar o fim da conversa"
       ],
       "missable": true,
-      "when": "Suas atitudes na campanha decidem um final só: para outro, carregue save ou jogue de novo.",
+      "when": "As ações na campanha definem um único final. Para outro, carregue um save ou inicie uma nova campanha.",
       "online": false
     },
     "EndingLeave": {
       "how": "Mantenha a vida alta e examine várias vezes a carta e a foto da Mary. Não examine a faca da Angela. No corredor antes da chefe final, espere a conversa inteira.",
       "missable": true,
-      "when": "Suas atitudes na campanha decidem um final só: para outro, carregue save ou jogue de novo.",
+      "when": "As ações na campanha definem um único final. Para outro, carregue um save ou inicie uma nova campanha.",
       "online": false
     },
     "EndingInWater": {
@@ -272,13 +272,13 @@
         "Ouça a conversa do corredor inteira"
       ],
       "missable": true,
-      "when": "Suas atitudes na campanha decidem um final só: para outro, carregue save ou jogue de novo.",
+      "when": "As ações na campanha definem um único final. Para outro, carregue um save ou inicie uma nova campanha.",
       "online": false
     },
     "FindChainsaw": {
       "how": "Só aparece no Novo Jogo+. Logo depois do cemitério, no Silent Hill Ranch, olhe a pilha de toras em frente à placa do rancho e pegue a motosserra.",
       "missable": true,
-      "when": "Só no Novo Jogo+, no Silent Hill Ranch: passou sem pegar, fica para outra campanha.",
+      "when": "Somente no Novo Jogo+, no Silent Hill Ranch. Se não for coletado, exige outra campanha.",
       "online": false
     },
     "EndingUFO": {
@@ -290,11 +290,11 @@
         "Quarto 312 do Hotel Lakeview"
       ],
       "missable": true,
-      "when": "Só no Novo Jogo+: sem usar a gema nos pontos certos nessa campanha, fica para a próxima.",
+      "when": "Somente no Novo Jogo+. Exige usar a gema nos pontos corretos na mesma campanha.",
       "online": false
     },
     "EndingDog": {
-      "how": "Só no Novo Jogo+. Monte a chave do cachorro com as duas partes e abra a Sala de Observação, perto do quarto 312. O final toca na hora, então salve antes.",
+      "how": "Somente no Novo Jogo+. Monte a chave do cachorro com as duas partes e abra a Sala de Observação, perto do quarto 312. O final começa imediatamente; salve antes.",
       "steps": [
         "Parte 1: sala dos fundos do Pet Center, na Neely St.",
         "Parte 2: casinha de cachorro na Katz Street, na primeira casa depois da Mansão Baldwin",
@@ -302,7 +302,7 @@
         "Use a chave na Sala de Observação do hotel"
       ],
       "missable": true,
-      "when": "Só no Novo Jogo+: sem montar a chave nessa campanha, fica para a próxima.",
+      "when": "Somente no Novo Jogo+. Exige montar a chave na mesma campanha.",
       "online": false
     },
     "EndingRebirth": {
@@ -314,7 +314,7 @@
         "Livro Lost Memories: achados e perdidos do Hotel Lakeview"
       ],
       "missable": true,
-      "when": "Só no Novo Jogo+: sem juntar os itens nessa campanha, fica para a próxima.",
+      "when": "Somente no Novo Jogo+. Exige reunir os itens na mesma campanha.",
       "online": false
     },
     "SeeAllCanonEndings": {
@@ -323,26 +323,26 @@
       "online": false
     },
     "CompleteNewGamePlus": {
-      "how": "Termine uma campanha iniciada em Novo Jogo+, com qualquer final e em qualquer dificuldade.",
+      "how": "Conclua uma campanha iniciada em Novo Jogo+, com qualquer final e em qualquer dificuldade.",
       "missable": false,
       "online": false
     },
     "RadioSilence": {
-      "how": "Desligue o rádio no inventário assim que ele aparecer, na cena do primeiro inimigo, e não ligue mais. O chiado que toca sozinho em cenas da história não atrapalha.",
+      "how": "Desligue o rádio no inventário ao recebê-lo, na cena do primeiro inimigo, e não o ligue novamente. O chiado automático em cenas da história não interfere.",
       "missable": true,
-      "when": "Desligue o rádio assim que ele aparecer: se ficar ligado, só em outra campanha.",
+      "when": "Desligue o rádio ao recebê-lo. Se ele permanecer ligado, é necessária outra campanha.",
       "online": false
     },
     "FinishGameNoRangeWeapon": {
-      "how": "Termine uma campanha sem matar ninguém com arma de fogo. Faça no Novo Jogo+ com a motosserra, que conta como arma branca.",
+      "how": "Conclua uma campanha sem matar ninguém com arma de fogo. Faça no Novo Jogo+ com a motosserra, que conta como arma branca.",
       "missable": true,
-      "when": "Uma única morte com arma de fogo na campanha já perde.",
+      "when": "Uma única morte com arma de fogo na campanha invalida a conquista.",
       "online": false
     },
     "FastAsFog": {
-      "how": "Termine uma campanha em menos de 10 horas. Cenas contam no tempo, pausa não. Deixe para o Novo Jogo+, quando você já conhece os enigmas.",
+      "how": "Conclua uma campanha em menos de 10 horas. Cenas contam no tempo, pausa não. Deixe para o Novo Jogo+, quando você já conhece os enigmas.",
       "missable": true,
-      "when": "Se a campanha passar de 10 horas, só terminando outra.",
+      "when": "Acima de 10 horas, é necessário concluir outra campanha.",
       "online": false
     },
     "KillEnemiesRanged": {
@@ -356,17 +356,17 @@
       "online": false
     },
     "TryToOpenClosedDoors": {
-      "how": "Tente abrir 50 portas trancadas. Vá testando todas desde South Vale Leste. O total soma entre campanhas.",
+      "how": "Tente abrir 50 portas trancadas, a partir de South Vale Leste. O total é somado entre campanhas.",
       "missable": false,
       "online": false
     },
     "SelfLoathing": {
-      "how": "Quebre 50 janelas. Dá para começar em South Vale Leste, e o total soma entre campanhas.",
+      "how": "Quebre 50 janelas. É possível começar em South Vale Leste, e o total soma entre campanhas.",
       "missable": false,
       "online": false
     },
     "FinishEnemiesWithStomp": {
-      "how": "Finalize 50 inimigos caídos com o pisão. Derrube com golpes, espere ele parar no chão e pise. A contagem falha às vezes, então faça mais do que 50. O total soma entre campanhas, e com a motosserra na mão o pisão não sai.",
+      "how": "Finalize 50 inimigos caídos com o pisão. Derrube com golpes, espere o inimigo parar no chão e pise. A contagem pode falhar; faça mais de 50. O total é somado entre campanhas, e o pisão não funciona com a motosserra equipada.",
       "missable": false,
       "online": false
     }

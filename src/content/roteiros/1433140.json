@@ -2,13 +2,13 @@
   "appId": 1433140,
   "name": "The Texas Chain Saw Massacre",
   "updatedAt": "2026-12-23",
-  "summary": "Jogo de partidas online, com vítimas de um lado e a família do outro. Não é difícil, mas é longo: de 90 a 120 horas. O que mais pega são as contagens grandes, como 100 fugas e 100 execuções, e subir todos os personagens. Nada dá para perder.",
+  "summary": "Jogo de partidas online entre vítimas e a família. A platina não é difícil, mas leva de 90 a 120 horas. As mais demoradas são as contagens altas, como 100 fugas e 100 execuções, e o nível máximo dos personagens. Nenhuma pode ser perdida.",
   "playthroughs": null,
   "estHours": 120,
   "stages": [
     {
       "title": "Primeiras partidas",
-      "body": "Jogue dos dois lados para aprender os mapas e as regras. Gaste os pontos que for ganhando e deixe as conquistas simples virem.",
+      "body": "Jogue dos dois lados para aprender os mapas e as regras. Gaste os pontos obtidos; as conquistas simples ocorrem naturalmente.",
       "achievements": [
         "BBQ_TOTALMATCHES",
         "BBQ_UNLOCKTREE_SPEND",
@@ -24,7 +24,7 @@
     },
     {
       "title": "Vítimas: habilidades de cada uma",
-      "body": "Alterne entre as vítimas. Cada uma tem uma conquista ligada à própria habilidade, e alternar já ajuda no nível 5 de todas.",
+      "body": "Alterne entre as vítimas. Cada uma tem uma conquista ligada à própria habilidade, e a alternância ajuda no nível 5 de todas.",
       "achievements": [
         "BBQ_ANA_01",
         "BBQ_CONNIE_01",
@@ -36,7 +36,7 @@
     },
     {
       "title": "Vítimas: fugas",
-      "body": "São 100 fugas no total, por qualquer saída e em qualquer mapa. Use uma saída diferente por partida para completar as listas dos mapas enquanto soma.",
+      "body": "São 100 fugas, por qualquer saída e em qualquer mapa. Use uma saída diferente por partida para completar também as listas dos mapas.",
       "achievements": [
         "BBQ_ESCAPETOTAL",
         "BBQ_HOUSEROUTE",
@@ -54,7 +54,7 @@
     },
     {
       "title": "Família: habilidades de cada um",
-      "body": "Passe por todos os membros da família. As contagens deles saem jogando normalmente.",
+      "body": "Jogue com todos os membros da família. As contagens avançam com o jogo normal.",
       "achievements": [
         "BBQ_COOK_01",
         "BBQ_COOK_02",
@@ -70,7 +70,7 @@
     },
     {
       "title": "Família: execuções",
-      "body": "Execute 100 vítimas no total. No caminho, use cada execução pedida, mate vítimas perto da saída e alimente o Vovô sempre que der.",
+      "body": "Execute 100 vítimas. Inclua cada execução exigida, mate vítimas perto da saída e alimente o Vovô sempre que possível.",
       "achievements": [
         "BBQ_FIRSTEXECUTION",
         "BBQ_MATCHFIRSTKILL",
@@ -89,7 +89,7 @@
     },
     {
       "title": "Níveis no máximo",
-      "body": "É a parte longa. Escolha sempre um personagem que ainda não chegou ao nível 5 e deixe a conta subir.",
+      "body": "Etapa mais longa. Priorize personagens abaixo do nível 5.",
       "achievements": [
         "BBQ_SINGLECHARACTERLEVEL",
         "BBQ_CHARACTERRESPEC",
@@ -152,7 +152,7 @@
       "online": true
     },
     "BBQ_CONNIE_01": {
-      "how": "Com a Connie, use a habilidade dela nas portas trancadas para abrir na hora. São 10 no total.",
+      "how": "Com a Connie, use a habilidade dela para abrir portas trancadas instantaneamente. São 10 no total.",
       "missable": false,
       "online": true
     },
@@ -197,22 +197,22 @@
       "online": true
     },
     "BBQ_TEAMEXIT": {
-      "how": "Faça você mesmo as três coisas na mesma partida: gerador, caixa de fusíveis e válvula de pressão. Combine com o time para ninguém fazer antes.",
+      "how": "Conclua você mesmo as três tarefas na mesma partida: gerador, caixa de fusíveis e válvula de pressão. Combine com a equipe.",
       "missable": false,
       "online": true
     },
     "BBQ_LASTVICTIM": {
-      "how": "Quando só sobrar você, aguente 3 minutos vivo e depois fuja. Tudo na mesma partida.",
+      "how": "Quando só sobrar você, sobreviva 3 minutos e depois fuja. Tudo na mesma partida.",
       "missable": false,
       "online": true
     },
     "BBQ_SILENT": {
-      "how": "Não faça nenhum barulho, do começo até a fuga. Desvie das galinhas, que entregam a sua posição.",
+      "how": "Não faça nenhum barulho, do início à fuga. Desvie das galinhas, que revelam a sua posição.",
       "missable": false,
       "online": true
     },
     "BBQ_GRANDPANODETECT": {
-      "how": "Passe a partida inteira, do começo à fuga, sem o Vovô detectar você nenhuma vez. No lançamento houve relato de que ela falhava, então tente de novo se não sair.",
+      "how": "Conclua a partida, do início à fuga, sem ser detectado pelo Vovô. Há relatos de falha no lançamento; tente novamente se a conquista não for desbloqueada.",
       "missable": false,
       "online": true
     },
@@ -262,7 +262,7 @@
       "online": true
     },
     "BBQ_SISSY_02": {
-      "how": "Com a Sissy, espere duas vítimas juntas e sopre o pó nas duas de uma vez.",
+      "how": "Com a Sissy, espere duas vítimas próximas e sopre o pó em ambas ao mesmo tempo.",
       "missable": false,
       "online": true
     },
@@ -282,7 +282,7 @@
       "online": true
     },
     "BBQ_TOTALKILLS": {
-      "how": "Some 100 execuções com qualquer membro da família.",
+      "how": "Acumule 100 execuções com qualquer membro da família.",
       "missable": false,
       "online": true
     },
@@ -319,7 +319,7 @@
       "online": true
     },
     "BBQ_QUICKKILL": {
-      "how": "Vá direto atrás de uma vítima assim que a partida começar e mate antes de dar 30 segundos.",
+      "how": "Vá direto até uma vítima no início da partida e mate-a antes de 30 segundos.",
       "missable": false,
       "online": true
     },
@@ -354,12 +354,12 @@
       "online": true
     },
     "BBQ_PLAYERLEVEL": {
-      "how": "Chegue ao nível de jogador 50. Vem com o tempo, somando partidas dos dois lados.",
+      "how": "Atinja o nível de jogador 50. Desbloqueada com o tempo, somando partidas dos dois lados.",
       "missable": false,
       "online": true
     },
     "BBQ_ALLCHARACTERLEVELS": {
-      "how": "Leve todos os personagens ao nível 5, das vítimas e da família. Reveze desde o começo para não cansar.",
+      "how": "Leve todos os personagens ao nível 5, das vítimas e da família. Alterne os personagens desde o início.",
       "missable": false,
       "online": true
     }

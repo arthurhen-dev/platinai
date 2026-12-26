@@ -2,13 +2,13 @@
   "appId": 2651280,
   "name": "Marvel's Spider-Man 2",
   "updatedAt": "2026-12-22",
-  "summary": "A dificuldade não conta e nada se perde: é zerar, limpar os 14 distritos e comprar tudo, coisa de 25 a 35 horas. No PC entra também a conquista de terminar a história de novo no Novo Jogo+, o que leva o total para perto de 50 horas. O que mais toma tempo é o 100% da cidade.",
+  "summary": "A dificuldade não interfere e nenhuma conquista pode ser perdida. A história, os 14 distritos e todas as compras levam de 25 a 35 horas. No PC, há também a conquista de concluir a história no Novo Jogo+, com total próximo de 50 horas. A mais demorada é a de 100% da cidade.",
   "playthroughs": 2,
   "estHours": 50,
   "stages": [
     {
       "title": "História principal",
-      "body": "Vá pela campanha primeiro, porque trajes, poderes e coletáveis vão abrindo com ela. A dificuldade é livre. Aproveite as lutas grandes para puxar 6 inimigos com o Fluxo Reverso.",
+      "body": "Comece pela campanha, que libera trajes, poderes e coletáveis. A dificuldade é livre. Use as lutas grandes para puxar 6 inimigos com o Fluxo Reverso.",
       "achievements": [
         "DefeatSandman",
         "EquipSuitVariant",
@@ -25,8 +25,8 @@
       "warnings": []
     },
     {
-      "title": "Passeio pela cidade",
-      "body": "São conquistas de poucos minutos cada. Caia de propósito, faça a sequência de acrobacias, visite o túmulo e a igreja, dê a volta no estádio e faça o voo até Astoria com as asas já melhoradas.",
+      "title": "Conquistas de exploração",
+      "body": "Conquistas de poucos minutos. Caia de propósito, faça a sequência de acrobacias, visite o túmulo e a igreja, contorne o estádio e voe até Astoria com as asas melhoradas.",
       "achievements": [
         "FailAirTrick",
         "AirTricksInARow",
@@ -39,7 +39,7 @@
     },
     {
       "title": "Linhas de missões secundárias",
-      "body": "Termine cada linha até a última missão, porque é sempre ela que dá a conquista. O último Experimento da FEM depende de ter zerado a história.",
+      "body": "Conclua cada linha até a última missão, que concede a conquista. O último Experimento da FEM exige a história concluída.",
       "achievements": [
         "HarlemArc",
         "BrooklynVisions",
@@ -54,7 +54,7 @@
     },
     {
       "title": "Distritos em 100%",
-      "body": "Limpe um distrito por vez, olhando o contador no mapa a cada item. É umas 10 horas de coleta e já deixa você no nível 60 com material de sobra. Deixe os Ninhos de Simbionte para o fim, quando todos tiverem aparecido.",
+      "body": "Complete um distrito por vez, verificando o contador no mapa. São cerca de 10 horas, suficientes para o nível 60 e os materiais. Reserve os Ninhos de Simbionte para o final, quando todos estiverem disponíveis.",
       "achievements": [
         "SandmanCollectibles",
         "ProwlerTechStashes",
@@ -67,12 +67,12 @@
         "CollectTechParts"
       ],
       "warnings": [
-        "Faça um save manual de vez em quando: em casos raros um coletável não é contado e trava o 100% do distrito."
+        "Faça saves manuais periódicos: em casos raros, um coletável não é contabilizado e impede os 100% do distrito."
       ]
     },
     {
       "title": "Compras e combate",
-      "body": "Gaste os recursos em dispositivos, tecnologia e trajes. Depois feche as contagens de combate nos crimes da cidade: abates na Linha de Teia, Spider-Braços, Venom evoluído e Onda Simbionte.",
+      "body": "Use os recursos em dispositivos, tecnologia e trajes. Em seguida, complete as contagens de combate nos crimes da cidade: abates na Linha de Teia, Spider-Braços, Venom evoluído e Onda Simbionte.",
       "achievements": [
         "UpgradeAllGadgets",
         "AllSuitTech",
@@ -86,7 +86,7 @@
     },
     {
       "title": "Novo Jogo+",
-      "body": "Comece o Novo Jogo+ com o save terminado e jogue só a história, sem parar em secundária. Com tudo liberado, essa volta é bem mais tranquila.",
+      "body": "Inicie o Novo Jogo+ com o save concluído e jogue somente a história.",
       "achievements": [
         "NewGamePlusComplete",
         "PlatinumTrophy"
@@ -101,7 +101,7 @@
       "online": false
     },
     "CompleteAct1": {
-      "how": "Vem na história, quando o Peter ganha o Traje Preto no fim da missão \"Good Men\".",
+      "how": "Desbloqueada na história, quando o Peter ganha o Traje Preto no fim da missão \"Good Men\".",
       "missable": false,
       "online": false
     },
@@ -131,17 +131,17 @@
       "online": false
     },
     "AntiVenomSymbioteKill": {
-      "how": "Derrote um simbionte que esteja sob efeito Anti-Venom. Na reta final da história o jogo obriga você a usar esse poder, então sai sozinha.",
+      "how": "Derrote um simbionte sob efeito Anti-Venom. O uso desse poder é obrigatório no fim da história.",
       "missable": false,
       "online": false
     },
     "GoldenPath": {
-      "how": "Termine a história principal. A dificuldade não muda nada nas conquistas, então jogue no nível que quiser. São umas 20 horas.",
+      "how": "Conclua a história principal. A dificuldade não muda nada nas conquistas, então jogue no nível que quiser. São cerca de 20 horas.",
       "missable": false,
       "online": false
     },
     "EquipSuitVariant": {
-      "how": "No menu de trajes, troque o estilo (a variação de cor) de qualquer traje. A história já leva você até esse menu, então costuma sair cedo.",
+      "how": "No menu de trajes, troque o estilo (a variação de cor) de qualquer traje. A história conduz a esse menu no início.",
       "missable": false,
       "online": false
     },
@@ -162,7 +162,7 @@
       "online": false
     },
     "WingsuitConeyIslandToQueens": {
-      "how": "Vá do Financial District até Astoria só com as Asas de Teia, em um voo só e sem balançar. O texto em português fala em exceção dos túneis de vento, mas os guias confirmam que dá para usar os túneis. Melhore as asas antes para perder menos altura.",
+      "how": "Vá do Financial District até Astoria só com as Asas de Teia, em um voo só e sem balançar. O texto em português fala em exceção dos túneis de vento, mas os guias confirmam que é possível usar os túneis. Melhore as asas antes para perder menos altura.",
       "steps": [
         "Comece na parte sul do Financial District, perto da água",
         "Dê um salto carregado e abra as asas",
@@ -178,7 +178,7 @@
       "online": false
     },
     "FindMilesAndPhinTrophy": {
-      "how": "Com o Miles, vá à igreja Trinity, no sul do Financial District. O troféu de ciência está no alto da torre, com cara de cubo azul. Chegue perto e interaja.",
+      "how": "Com o Miles, vá à igreja Trinity, no sul do Financial District. O troféu de ciência, em forma de cubo azul, está no alto da torre. Aproxime-se e interaja.",
       "missable": false,
       "online": false
     },
@@ -188,17 +188,17 @@
       "online": false
     },
     "WebLineTakedowns": {
-      "how": "Estique uma Linha de Teia entre dois pontos acima dos inimigos e faça 25 abates furtivos a partir dela. O recurso aparece na missão \"Bad Guys on the Block\". Se faltar no fim, dá para completar em crimes pela cidade com o Miles, que fica invisível.",
+      "how": "Estique uma Linha de Teia entre dois pontos acima dos inimigos e faça 25 abates furtivos a partir dela. O recurso aparece na missão \"Bad Guys on the Block\". Se faltar no fim, é possível completar em crimes pela cidade com o Miles, que fica invisível.",
       "missable": false,
       "online": false
     },
     "ReverseFluxTargetCount": {
-      "how": "Jogando com o Miles, deixe juntar gente e use Fluxo Reverso para puxar 6 ou mais de uma vez. Lutas cheias da história servem bem; crimes grandes na cidade também.",
+      "how": "Com o Miles, espere os inimigos se agruparem e use Fluxo Reverso para puxar 6 ou mais ao mesmo tempo. As lutas grandes da história e os crimes maiores da cidade são os mais indicados.",
       "missable": false,
       "online": false
     },
     "SymbiotePowersDuringRageMode": {
-      "how": "Com o Peter, depois do Traje Preto, encha a barra de Onda Simbionte lutando, ative e gaste Habilidades de Simbionte durante o efeito. O total é 25 e vai somando de uma luta para outra. Dá para terminar em crimes depois da história.",
+      "how": "Com o Peter, após o Traje Preto, encha a barra de Onda Simbionte em combate, ative-a e use Habilidades de Simbionte durante o efeito. São 25 no total, acumuladas entre lutas. É possível concluir em crimes após a história.",
       "missable": false,
       "online": false
     },
@@ -208,7 +208,7 @@
       "online": false
     },
     "IronArmKills": {
-      "how": "Dê o golpe final em 100 inimigos com as quatro habilidades dos Spider-Braços do Peter. Se terminar a história sem fechar, complete em crimes pela cidade.",
+      "how": "Dê o golpe final em 100 inimigos com as quatro habilidades dos Spider-Braços do Peter. Se faltar após a história, complete em crimes da cidade.",
       "missable": false,
       "online": false
     },
@@ -233,12 +233,12 @@
       "online": false
     },
     "ProwlerTechStashes": {
-      "how": "Ache e abra os 10 Esconderijos de Tecnologia do Prowler espalhados pela cidade.",
+      "how": "Encontre e abra os 10 Esconderijos de Tecnologia do Prowler espalhados pela cidade.",
       "missable": false,
       "online": false
     },
     "SandmanCollectibles": {
-      "how": "Colete as 14 memórias do Marko. Elas liberam logo no começo do jogo, então vá pegando no caminho.",
+      "how": "Colete as 14 memórias do Marko, liberadas no início do jogo.",
       "missable": false,
       "online": false
     },
@@ -278,17 +278,17 @@
       "online": false
     },
     "CompleteAllSpiderBots": {
-      "how": "Pegue os 42 Spider-Bots. Eles não ficam marcados no mapa de cara: procure o sinal colorido em paredes, telhados e embaixo de estruturas. Com todos na mão, vá ao ponto indicado e termine a missão que explica de onde eles vieram.",
+      "how": "Colete os 42 Spider-Bots. Eles não são marcados no mapa inicialmente: procure o sinal colorido em paredes, telhados e sob estruturas. Com todos, vá ao ponto indicado e conclua a missão que explica a origem deles.",
       "missable": false,
       "online": false
     },
     "CollectTechParts": {
-      "how": "Junte 10.000 Peças Avançadas no total ao longo do jogo. Pode gastar à vontade, o que conta é o acumulado. Quem faz 100% dos distritos passa disso.",
+      "how": "Acumule 10.000 Peças Avançadas ao longo do jogo. O gasto não reduz o total. A conclusão de 100% dos distritos supera esse valor.",
       "missable": false,
       "online": false
     },
     "MaxLevel": {
-      "how": "Chegue ao nível 60. Limpar todos os distritos dá experiência suficiente.",
+      "how": "Atinja o nível 60. Limpar todos os distritos dá experiência suficiente.",
       "missable": false,
       "online": false
     },
@@ -303,7 +303,7 @@
       "online": false
     },
     "AllSuits": {
-      "how": "Compre todos os trajes; a Steam conta 62. Os estilos de cor não entram na conta. Alguns só liberam depois da história e do último Experimento da FEM.",
+      "how": "Compre todos os trajes; a Steam conta 62. Os estilos de cor não contam. Alguns são liberados somente após a história e o último Experimento da FEM.",
       "missable": false,
       "online": false
     },
@@ -313,12 +313,12 @@
       "online": false
     },
     "PlatinumTrophy": {
-      "how": "Cai quando as outras conquistas estiverem completas. Se ela não vier depois do 100%, o que falta é o Novo Jogo+.",
+      "how": "Desbloqueada ao concluir as demais conquistas. Se não aparecer com os 100%, falta o Novo Jogo+.",
       "missable": false,
       "online": false
     },
     "NewGamePlusComplete": {
-      "how": "Depois dos créditos, volte ao menu principal, escolha o save terminado e comece um Novo Jogo+. Trajes e habilidades voltam depois do prólogo. Só a história principal conta, então pule as secundárias, e a dificuldade não importa.",
+      "how": "Após os créditos, volte ao menu principal, escolha o save terminado e comece um Novo Jogo+. Trajes e habilidades voltam depois do prólogo. Só a história principal conta, então pule as secundárias, e a dificuldade não importa.",
       "missable": false,
       "online": false
     }

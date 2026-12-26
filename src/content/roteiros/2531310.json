@@ -2,13 +2,13 @@
   "appId": 2531310,
   "name": "The Last of Us Part II Remastered",
   "updatedAt": "2026-12-24",
-  "summary": "A lista toda pede umas três campanhas: a normal, o Novo Jogo+ e uma em ordem cronológica. A história normal leva de 25 a 35 horas, e o modo Sem Volta soma pelo menos mais 10. Só a Morte Permanente exige cuidado antes de começar a partida. O que mais pega é vencer uma Sessão Diária no Punitivo, com uma tentativa por dia.",
+  "summary": "A lista exige cerca de três campanhas: a normal, o Novo Jogo+ e uma em ordem cronológica. A história normal leva de 25 a 35 horas, e o modo Sem Volta, pelo menos 10. Somente a Morte Permanente exige configuração antes da partida. A mais difícil é vencer uma Sessão Diária no Punitivo, com uma tentativa por dia.",
   "playthroughs": 3,
   "estHours": null,
   "stages": [
     {
       "title": "Primeira campanha",
-      "body": "Jogue no Muito Leve se quiser, porque nada aqui depende da dificuldade. Reviste tudo atrás de suplementos e peças, e foque uma linha de habilidades e uma arma por vez. Fabrique cada item novo assim que abrir. Perto do final, faça um save manual e não grave mais por cima dele.",
+      "body": "Jogue em qualquer dificuldade, inclusive no Muito Leve. Colete suplementos e peças e concentre-se em uma linha de habilidades e uma arma por vez. Fabrique cada novo item ao liberá-lo. Perto do final, faça um save manual e não o sobrescreva.",
       "achievements": [
         "e14d12d8927fbd2c",
         "204e4c1ee51b6a07",
@@ -24,8 +24,8 @@
       "warnings": []
     },
     {
-      "title": "Momentos e lugares certos",
-      "body": "Cada uma acontece em um ponto específico da história, e a lista abaixo segue a ordem do jogo. Dá para pegar todas na primeira campanha. O que escapar, repita pela seleção de capítulo.",
+      "title": "Conquistas de momento específico",
+      "body": "Cada uma ocorre em um ponto específico da história, na ordem abaixo. Todas podem ser obtidas na primeira campanha. As restantes ficam disponíveis pela seleção de capítulo.",
       "achievements": [
         "b2a79af5f233bb5b",
         "f8918ec19b87ee8b",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Coleção completa",
-      "body": "Terminada a história, abra a seleção de capítulo e veja os contadores de cada um. Volte só onde falta algo: o que você pega fica guardado no perfil. Carregar um capítulo antigo esconde os seguintes, e é aí que aquele save manual do final salva o dia.",
+      "body": "Após a história, verifique os contadores na seleção de capítulo e retorne somente aos incompletos: os itens coletados ficam salvos no perfil. Carregar um capítulo anterior oculta os seguintes; use o save manual do final para restaurá-los.",
       "achievements": [
         "a099b15586491172",
         "8ffc8f4d799425ea",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Novo Jogo+",
-      "body": "As melhorias completas não cabem em uma campanha só, então comece o Novo Jogo+ com tudo que já tem. Para as duas conquistas de desafio, dá para ligar Punitivo e Morte Permanente por capítulo nessa mesma volta. Se preferir ir com calma, faça a Morte Permanente à parte, no Muito Leve.",
+      "body": "As melhorias completas exigem mais de uma campanha. Inicie o Novo Jogo+ com o progresso atual. As duas conquistas de desafio podem ser feitas na mesma campanha, com Punitivo e Morte Permanente por capítulo. Como alternativa, faça a Morte Permanente separadamente, no Muito Leve.",
       "achievements": [
         "2f682b37a2b25139",
         "5277dc4b24372152",
@@ -61,12 +61,12 @@
         "e8bc687bba578315"
       ],
       "warnings": [
-        "A Morte Permanente só pode ser ligada na hora de começar a partida. Confira a opção antes de confirmar."
+        "A Morte Permanente só pode ser ativada ao iniciar a partida. Verifique a opção antes de confirmar."
       ]
     },
     {
       "title": "Sem Volta",
-      "body": "É o modo de sobrevivência em sessões de seis confrontos, com chefe no último. Tudo desta etapa sai no Muito Leve, e a sessão personalizada deixa escolher modo, inimigos e chefe. Vá trocando de personagem para somar vitórias, chefes e trilhas ao mesmo tempo. Anote quem já venceu e quais modificadores já fez.",
+      "body": "Modo de sobrevivência em sessões de seis confrontos, com chefe no último. Todas as conquistas desta etapa podem ser obtidas no Muito Leve, e a sessão personalizada permite escolher modo, inimigos e chefe. Alterne os personagens para acumular vitórias, chefes e trilhas. Registre os personagens e modificadores concluídos.",
       "achievements": [
         "2d739b55e48b842b",
         "4b5ae3618151cff6",
@@ -84,7 +84,7 @@
     },
     {
       "title": "Marlene, Bill e as Sessões Diárias",
-      "body": "Com o modo já dominado, libere os dois personagens da Parte I e faça as três conquistas deles. Depois encare a Sessão Diária, primeiro na dificuldade mais baixa e por fim no Punitivo. Morrer no Sem Volta encerra a sessão, mas nada fica perdido: é só começar outra.",
+      "body": "Libere os dois personagens da Parte I e conclua as três conquistas deles. Em seguida, jogue a Sessão Diária na dificuldade mais baixa e, por último, no Punitivo. No Sem Volta, a morte encerra a sessão, sem perda permanente.",
       "achievements": [
         "ba6f10c110fb474c",
         "bf716ef3df16eb2b",
@@ -96,7 +96,7 @@
     },
     {
       "title": "A história em ordem cronológica",
-      "body": "Fica para o final porque é uma campanha inteira de novo, agora com os fatos na ordem em que aconteceram. Jogue no Muito Leve e aproveite para rever a história com calma.",
+      "body": "Exige uma nova campanha completa, com os fatos na ordem em que ocorreram. Recomenda-se o Muito Leve.",
       "achievements": [
         "d4401d9ef9c06ed7"
       ],
@@ -105,7 +105,7 @@
   ],
   "achievements": {
     "e14d12d8927fbd2c": {
-      "how": "Compre uma melhoria de arma em qualquer bancada. Dá para fazer logo no começo.",
+      "how": "Compre uma melhoria de arma em qualquer bancada. Disponível desde o início.",
       "missable": false,
       "online": false
     },
@@ -120,7 +120,7 @@
       "online": false
     },
     "45bba2c391f00d12": {
-      "how": "Interaja com 12 bancadas. Sai no meio do caminho para a conquista de todas elas.",
+      "how": "Interaja com 12 bancadas. Desbloqueada no meio do caminho para a conquista de todas elas.",
       "missable": false,
       "online": false
     },
@@ -135,7 +135,7 @@
       "online": false
     },
     "fc83fac37f883617": {
-      "how": "Compre 25 habilidades no mesmo save. Vem naturalmente na primeira campanha se você vasculhar atrás de suplementos.",
+      "how": "Compre 25 habilidades no mesmo save. Desbloqueada naturalmente na primeira campanha com a coleta de suplementos.",
       "missable": false,
       "online": false
     },
@@ -178,7 +178,7 @@
       "online": false
     },
     "8891ee926ae1b565": {
-      "how": "No começo da parte da Abby, no estádio, aceite o desafio do Manny no estande de tiro e passe de 85 pontos. A mira assistida ajuda. Se perder, reinicie o ponto de controle antes de sair pela porta.",
+      "how": "No início da parte da Abby, no estádio, aceite o desafio do Manny no estande de tiro e supere 85 pontos. A mira assistida ajuda. Em caso de derrota, reinicie o ponto de controle antes de sair pela porta.",
       "missable": false,
       "online": false
     },
@@ -194,12 +194,12 @@
       "online": false
     },
     "18d9354036db6ce9": {
-      "how": "No capítulo \"Winter Visit\", use o arco de brinquedo no aquário e acerte pelo menos 11 alvos antes do tempo acabar. Não deu, reinicie ali mesmo.",
+      "how": "No capítulo \"Winter Visit\", use o arco de brinquedo no aquário e acerte pelo menos 11 alvos antes do fim do tempo. Se necessário, reinicie no local.",
       "missable": false,
       "online": false
     },
     "a099b15586491172": {
-      "how": "São 8 para achar, 4 com a Ellie e 4 com a Abby. Cada um abre uma linha nova de habilidades, então valem a parada.",
+      "how": "São 8 no total, 4 com a Ellie e 4 com a Abby. Cada um libera uma nova linha de habilidades.",
       "missable": false,
       "online": false
     },
@@ -234,12 +234,12 @@
       "online": false
     },
     "184195e5ee9a6256": {
-      "how": "São 127 artefatos e 20 registros do diário da Ellie. Cuidado com os registros: são ações da Ellie em certos lugares, não itens para pegar, e por isso passam batido.",
+      "how": "São 127 artefatos e 20 registros do diário da Ellie. Os registros são ações da Ellie em certos locais, não itens, e podem passar despercebidos.",
       "missable": false,
       "online": false
     },
     "2f682b37a2b25139": {
-      "how": "Compre todas as habilidades das 10 linhas, com a Ellie e com a Abby, no mesmo save. São 1.900 suplementos e uma campanha rende uns 80%. O resto vem no Novo Jogo+, e a seleção de capítulo não ajuda nisso.",
+      "how": "Compre todas as habilidades das 10 linhas, com a Ellie e com a Abby, no mesmo save. São 1.900 suplementos, e uma campanha fornece cerca de 80%. O restante exige o Novo Jogo+; a seleção de capítulo não conta.",
       "missable": false,
       "online": false
     },
@@ -249,18 +249,18 @@
       "online": false
     },
     "a737812719505877": {
-      "how": "Sai com as outras 25 conquistas da história normal. Punitivo, Morte Permanente, Sem Volta e a ordem cronológica ficam fora da conta.",
+      "how": "Desbloqueada com as outras 25 conquistas da história normal. Punitivo, Morte Permanente, Sem Volta e a ordem cronológica ficam fora da conta.",
       "missable": false,
       "online": false
     },
     "93fdd2aa441b3810": {
-      "how": "Comece uma história ou um Novo Jogo+ com a Morte Permanente ligada e vá até o fim. A opção \"por capítulo\" já vale e é a mais leve: morreu, volta só ao começo daquele capítulo. Pode ser no Muito Leve, ou junto com o Punitivo. Não dá para fazer save manual nesse modo.",
+      "how": "Inicie uma história ou um Novo Jogo+ com a Morte Permanente ativada e siga até o fim. A opção \"por capítulo\" é válida e a mais acessível: a morte retorna somente ao começo do capítulo. Pode ser feita no Muito Leve ou com o Punitivo. Não é possível fazer save manual nesse modo.",
       "missable": true,
-      "when": "Só dá para ligar a Morte Permanente ao começar a partida. Se já começou sem ela, fica para outra campanha.",
+      "when": "A Morte Permanente só pode ser ativada ao iniciar a partida. Sem ela, é necessária outra campanha.",
       "online": false
     },
     "e8bc687bba578315": {
-      "how": "Termine a história no Punitivo, que já aparece liberado ao começar. Vá de Novo Jogo+ para levar suas melhorias, e use a acessibilidade à vontade: ficar invisível enquanto está deitada é a maior ajuda. Escolha a dificuldade no início e, por garantia, não mexa nela até os créditos.",
+      "how": "Conclua a história no Punitivo, disponível desde o início. Use o Novo Jogo+ para manter as melhorias e as opções de acessibilidade, como ficar invisível ao deitar. Escolha a dificuldade no início e não a altere até os créditos.",
       "missable": null,
       "online": false
     },
@@ -275,7 +275,7 @@
       "online": false
     },
     "da06055935f48b2d": {
-      "how": "Tire nota S em um confronto qualquer. Não levar dano e matar todo mundo é o que mais pesa. Assalto contra humanos, no Muito Leve, é um bom lugar.",
+      "how": "Obtenha nota S em um confronto qualquer. Não levar dano e matar todos é o que mais pesa. Assalto contra humanos, no Muito Leve, é um bom lugar.",
       "missable": false,
       "online": false
     },
@@ -285,7 +285,7 @@
       "online": false
     },
     "12cfb1c7fbbbb9f6": {
-      "how": "Na Captura, chegue ao cofre e abra sem matar ninguém, antes do tempo acabar. Passe escondido, distraia quem estiver no caminho e só lute depois que a conquista cair.",
+      "how": "Na Captura, chegue ao cofre e abra-o sem matar ninguém, antes do fim do tempo. Avance escondido, distraia os inimigos do caminho e lute somente após a conquista.",
       "missable": false,
       "online": false
     },
@@ -319,12 +319,12 @@
       "online": false
     },
     "5d0f395078b72f79": {
-      "how": "Vença um confronto com cada um dos 26 modificadores. Só vitória conta. Vá marcando em uma lista sua os que já fez. Há relatos de travar em 25 de 26: vencer um confronto misterioso com vários modificadores costuma resolver.",
+      "how": "Vença um confronto com cada um dos 26 modificadores. Somente vitórias contam. Registre os concluídos em uma lista. Há relatos de travamento em 25 de 26: vencer um confronto misterioso com vários modificadores costuma resolver.",
       "missable": false,
       "online": false
     },
     "a88b004b212d9783": {
-      "how": "Feche as trilhas de desafio de Ellie, Dina, Jesse, Tommy e Joel. Tem coisa como matar com molotov e comprar as seis armas de fogo em uma sessão. Em geral, dá para cumprir com qualquer personagem.",
+      "how": "Complete as trilhas de desafio de Ellie, Dina, Jesse, Tommy e Joel. Elas incluem matar com molotov e comprar as seis armas de fogo em uma sessão. Em geral, qualquer personagem é válido.",
       "missable": false,
       "online": false
     },
@@ -336,7 +336,7 @@
     "ba6f10c110fb474c": {
       "how": "A trilha da Parte I gira em torno da Marlene e do Bill, e também é ela que libera os dois. As entregas são caixas de correio azuis que pedem itens fabricados e aparecem em Assalto, Caçada e Resistência. Os guias divergem na ordem, então siga o que o menu de desafios mostrar.",
       "steps": [
-        "Com qualquer personagem, some 5 apostas e 3 entregas",
+        "Com qualquer personagem, acumule 5 apostas e 3 entregas",
         "Com a Marlene, cumpra 5 apostas em uma sessão só",
         "Com o Bill, faça 3 entregas, guardando material para fabricar o que pedirem"
       ],
@@ -344,17 +344,17 @@
       "online": false
     },
     "bf716ef3df16eb2b": {
-      "how": "Libere a Marlene e use o rifle de assalto que já vem com ela. Junte munição antes e procure uma Caçada ou um Assalto com bastante gente. São 15 abates no mesmo confronto, todos com o rifle, sem finalizar no soco.",
+      "how": "Libere a Marlene e use o rifle de assalto inicial dela. Reúna munição antes e procure uma Caçada ou um Assalto com muitos inimigos. São 15 abates no mesmo confronto, todos com o rifle, sem finalizações corpo a corpo.",
       "missable": false,
       "online": false
     },
     "a354908d55bee4da": {
-      "how": "Libere o Bill e faça entregas nas caixas azuis até a escopeta dele aparecer no esconderijo, o que depende de sorte. Monte uma sessão personalizada que termine no Baiacu do fliperama. O último tiro precisa ser dessa escopeta: fogo ou outra arma no golpe final não conta.",
+      "how": "Libere o Bill e faça entregas nas caixas azuis até a escopeta dele aparecer no esconderijo, o que depende de sorte. Crie uma sessão personalizada que termine no Baiacu do fliperama. O último tiro deve ser dessa escopeta: fogo ou outra arma no golpe final não conta.",
       "missable": false,
       "online": false
     },
     "17dd99fd1f7cef57": {
-      "how": "Vença a Sessão Diária do começo ao fim, chefe incluso, em qualquer dificuldade. Você joga sozinho, mas ela pede internet. Abre depois de 9 sessões e dá uma tentativa por dia: perdeu, espere a de amanhã.",
+      "how": "Vença a Sessão Diária completa, com o chefe, em qualquer dificuldade. É individual, mas exige internet. Liberada após 9 sessões, com uma tentativa por dia.",
       "missable": false,
       "online": false
     },
@@ -364,7 +364,7 @@
       "online": false
     },
     "d4401d9ef9c06ed7": {
-      "how": "No menu principal, escolha o modo cronológico, comece do zero e vá até o fim, em qualquer dificuldade. É uma campanha à parte: seleção de capítulo não serve. De brinde, libera visuais de Uncharted para Joel e Tommy no Sem Volta.",
+      "how": "No menu principal, escolha o modo cronológico, comece do zero e siga até o fim, em qualquer dificuldade. É uma campanha separada; a seleção de capítulo não conta. Também libera visuais de Uncharted para Joel e Tommy no Sem Volta.",
       "missable": false,
       "online": false
     }

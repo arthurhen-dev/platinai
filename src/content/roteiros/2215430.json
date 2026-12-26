@@ -2,13 +2,13 @@
   "appId": 2215430,
   "name": "Ghost of Tsushima DIRECTOR'S CUT",
   "updatedAt": "2026-12-24",
-  "summary": "Nada se perde e a dificuldade não importa. O jogo base leva de 40 a 60 horas e a Ilha Iki mais 8 a 10, mas na Steam os 100% também pedem terminar a história de novo no Novo Jogo+ e jogar o modo Lendas, que é multiplayer. O que mais pega é o Lendas: Incursão e ranque 20 em todas as funções.",
+  "summary": "Nenhuma conquista pode ser perdida e a dificuldade não interfere. O jogo base leva de 40 a 60 horas e a Ilha Iki, de 8 a 10. Na Steam, os 100% exigem também concluir a história no Novo Jogo+ e jogar o modo Lendas, que é multiplayer. As mais difíceis são a Incursão e o ranque 20 em todas as funções do Lendas.",
   "playthroughs": 2,
   "estHours": 70,
   "stages": [
     {
       "title": "História de Tsushima",
-      "body": "Siga os contos dourados e pare no que aparecer pelo caminho. Nada se perde, então jogue no ritmo que quiser. Salve à mão de vez em quando, porque o guia relata bugs que travam o progresso.",
+      "body": "Siga os contos dourados e explore o caminho no seu ritmo. Faça saves manuais periódicos: o guia relata falhas que impedem o progresso.",
       "achievements": [
         "_autoGenTrophy_0001",
         "_autoGenTrophy_0002",
@@ -28,7 +28,7 @@
     },
     {
       "title": "Combate e melhorias",
-      "body": "Tudo isto anda junto com a história. Compre cedo o Aparo Perfeito e as habilidades de confronto, melhore a Armadura do Clã Sakai e use o começo do jogo, com inimigos fracos, para as conquistas de morte específica.",
+      "body": "Avança em paralelo com a história. Compre cedo o Aparo Perfeito e as habilidades de confronto, melhore a Armadura do Clã Sakai e aproveite os inimigos fracos do início para as conquistas de morte específica.",
       "achievements": [
         "_autoGenTrophy_0027",
         "_autoGenTrophy_0019",
@@ -46,7 +46,7 @@
     },
     {
       "title": "Contos de Tsushima",
-      "body": "Feche os aliados primeiro, depois os Contos Míticos e por último os contos soltos. Com eles, quase todos os duelos e a lenda no máximo saem de graça.",
+      "body": "Conclua primeiro os contos dos aliados, depois os Contos Míticos e, por último, os contos avulsos. Eles cobrem quase todos os duelos e a lenda no nível máximo.",
       "achievements": [
         "_autoGenTrophy_0013",
         "_autoGenTrophy_0014",
@@ -62,7 +62,7 @@
     },
     {
       "title": "Libertação e colecionáveis do mapa",
-      "body": "Limpe uma região por vez. Libertar os territórios tira a névoa e revela fontes, haikus, bambus e raposas. Com o mapa aberto, vá riscando os pontos e pegue os segredos que não têm marcação.",
+      "body": "Complete uma região por vez. A libertação dos territórios remove a névoa e revela fontes, haikus, bambus e raposas. Com o mapa aberto, conclua os pontos marcados e localize os segredos sem marcação.",
       "achievements": [
         "_autoGenTrophy_0045",
         "_autoGenTrophy_0046",
@@ -88,7 +88,7 @@
     },
     {
       "title": "Ilha Iki",
-      "body": "Dá para entrar a partir da segunda região, Toyotama. Leva de 8 a 10 horas. Faça a história, limpe os 4 acampamentos e depois siga os ventos guia para arquearia, santuários e memórias.",
+      "body": "Disponível a partir da segunda região, Toyotama. Duração de 8 a 10 horas. Conclua a história, os 4 acampamentos e, com os ventos guia, a arquearia, os santuários e as memórias.",
       "achievements": [
         "_autoGenTrophy_0060",
         "_autoGenTrophy_0063",
@@ -108,18 +108,18 @@
     },
     {
       "title": "Novo Jogo+",
-      "body": "Com tudo do primeiro mapa feito, comece o Novo Jogo+. Compre algo do Baku e corra pela história principal, já com as armaduras e habilidades da primeira vez.",
+      "body": "Com o primeiro mapa concluído, inicie o Novo Jogo+. Compre um item do Baku e siga pela história principal com as armaduras e habilidades já obtidas.",
       "achievements": [
         "_autoGenTrophy_0058",
         "_autoGenTrophy_0059"
       ],
       "warnings": [
-        "Só comece depois de limpar o que faltava no save principal, para não misturar as contas."
+        "Conclua antes as pendências do save principal, para não misturar os contadores."
       ]
     },
     {
       "title": "Modo Lendas (multiplayer)",
-      "body": "Comece pelas histórias na dificuldade mais baixa e fique em uma classe até o ranque 20. Rivais e equipamento vêm no meio. Deixe a Sobrevivência Ouro, a Incursão e as outras classes para o final, já com um grupo fixo.",
+      "body": "Comece pelas histórias na dificuldade mais baixa e mantenha uma classe até o ranque 20. Rivais e equipamento avançam em paralelo. Reserve a Sobrevivência Ouro, a Incursão e as outras classes para o final, com um grupo fixo.",
       "achievements": [
         "_autoGenTrophy_0055",
         "_autoGenTrophy_0056",
@@ -137,72 +137,72 @@
   ],
   "achievements": {
     "_autoGenTrophy_0001": {
-      "how": "Sai no prólogo, logo depois de escolher o cavalo.",
+      "how": "Desbloqueada no prólogo, logo depois de escolher o cavalo.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0002": {
-      "how": "Vem na história do Ato 1, na missão The Warrior's Code.",
+      "how": "Desbloqueada na história do Ato 1, na missão The Warrior's Code.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0003": {
-      "how": "Vem na história do Ato 1, em The Tale of Ryuzo.",
+      "how": "Desbloqueada na história do Ato 1, em The Tale of Ryuzo.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0004": {
-      "how": "Vem na história do Ato 1, em The Broken Blacksmith, com o resgate do Taka.",
+      "how": "Desbloqueada na história do Ato 1, em The Broken Blacksmith, com o resgate do Taka.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0005": {
-      "how": "Vem na história, em Shadow of the Samurai, com a libertação do lorde Shimura.",
+      "how": "Desbloqueada na história, em Shadow of the Samurai, com a libertação do lorde Shimura.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0034": {
-      "how": "Sai ao chegar à Baía de Umugi. Quem segue a história encontra ao começar A Message in Fire.",
+      "how": "Desbloqueada ao chegar à Baía de Umugi. Quem segue a história encontra ao começar A Message in Fire.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0006": {
-      "how": "Vem na história do Ato 2, em The Ghost of Yarikawa.",
+      "how": "Desbloqueada na história do Ato 2, em The Ghost of Yarikawa.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0007": {
-      "how": "Vem na história do Ato 2, em Ghosts from the Past. Você sai dela com a armadura do pai.",
+      "how": "Desbloqueada na história do Ato 2, em Ghosts from the Past, junto com a armadura do pai.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0008": {
-      "how": "Vem na história do Ato 2, em A Reckoning in Blood.",
+      "how": "Desbloqueada na história do Ato 2, em A Reckoning in Blood.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0009": {
-      "how": "Vem na história, em From the Darkness.",
+      "how": "Desbloqueada na história, em From the Darkness.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0010": {
-      "how": "Vem na história do Ato 3, em Wolves at the Gates.",
+      "how": "Desbloqueada na história do Ato 3, em Wolves at the Gates.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0011": {
-      "how": "Vem na história do Ato 3, em Eternal Blue Sky, o confronto com o Khan.",
+      "how": "Desbloqueada na história do Ato 3, em Eternal Blue Sky, o confronto com o Khan.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0012": {
-      "how": "Termine a história principal. O mapa continua aberto depois.",
+      "how": "Conclua a história principal. O mapa continua aberto depois.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0027": {
-      "how": "Aprenda as quatro posturas. Elas são liberadas ao derrotar líderes mongóis, então vêm naturalmente com a limpeza dos acampamentos.",
+      "how": "Aprenda as quatro posturas. Elas são liberadas ao derrotar líderes mongóis nos acampamentos.",
       "missable": false,
       "online": false
     },
@@ -227,7 +227,7 @@
       "online": false
     },
     "_autoGenTrophy_0024": {
-      "how": "Empurre um inimigo de uma altura de pelo menos 5 metros. Use a investida com o ombro ou o chute da Postura do Vento melhorado, perto de um barranco. Em postos inimigos logo no começo é mais simples.",
+      "how": "Empurre um inimigo de uma altura de pelo menos 5 metros. Use a investida com o ombro ou o chute da Postura do Vento melhorado, perto de um barranco. Os postos inimigos do início são os mais indicados.",
       "missable": false,
       "online": false
     },
@@ -237,7 +237,7 @@
       "online": false
     },
     "_autoGenTrophy_0025": {
-      "how": "Na Postura Fantasma, mate 20 inimigos. Cada ativação rende até 3. Ela carrega com 7 mortes sem levar golpe ou ao matar um líder furtivamente.",
+      "how": "Na Postura Fantasma, mate 20 inimigos. Cada ativação permite até 3. Ela carrega com 7 mortes sem receber golpes ou ao matar um líder furtivamente.",
       "missable": false,
       "online": false
     },
@@ -282,22 +282,22 @@
       "online": false
     },
     "_autoGenTrophy_0017": {
-      "how": "Complete os 7 Contos Míticos. Eles também dão armaduras e golpes muito bons, então vale fazer cedo.",
+      "how": "Complete os 7 Contos Míticos. Eles também concedem armaduras e golpes fortes; conclua cedo.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0018": {
-      "how": "Complete os 61 Contos de Tsushima. Nenhum se perde; o menu de contos mostra o que falta.",
+      "how": "Conclua os 61 Contos de Tsushima. Nenhum pode ser perdido; o menu de contos mostra o que falta.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0023": {
-      "how": "Vença os 25 duelos. A maioria vem de contos, então confira o que falta quando terminar as histórias paralelas.",
+      "how": "Vença os 25 duelos. A maioria faz parte de contos; verifique o que falta ao concluir as histórias paralelas.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0026": {
-      "how": "Suba a lenda do Jin até o último título. Missões, contos e territórios libertados enchem a barra, então ela fecha sozinha.",
+      "how": "Eleve a lenda do Jin até o último título. Missões, contos e territórios libertados preenchem a barra.",
       "missable": false,
       "online": false
     },
@@ -305,7 +305,7 @@
       "how": "Toque o Lamento da Tempestade na flauta, em frente ao túmulo do Taka, na prefeitura de Yarikawa, na segunda região.",
       "steps": [
         "Pegue 5 grilos cantores em cemitérios para aprender a música",
-        "Termine a missão A Reckoning in Blood",
+        "Conclua a missão A Reckoning in Blood",
         "Vá ao túmulo e toque a música"
       ],
       "missable": false,
@@ -347,7 +347,7 @@
       "online": false
     },
     "_autoGenTrophy_0042": {
-      "how": "Junte 20 registros, de 40 no total. Metade basta, então pegue os que estiverem no caminho.",
+      "how": "Reúna 20 registros, de 40 no total.",
       "missable": false,
       "online": false
     },
@@ -362,12 +362,12 @@
       "online": false
     },
     "_autoGenTrophy_0037": {
-      "how": "Ache um único Pilar da Honra e pegue o kit de espadas dele. São 23 na ilha.",
+      "how": "Encontre um único Pilar da Honra e pegue o kit de espadas dele. São 23 na ilha.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0032": {
-      "how": "Junte 30 itens de Equipamento Cosmético, de 59 possíveis. Haikus e Pilares da Honra são os que rendem mais rápido.",
+      "how": "Reúna 30 itens de Equipamento Cosmético, de 59 possíveis. Haikus e Pilares da Honra são os mais rápidos.",
       "missable": false,
       "online": false
     },
@@ -392,17 +392,17 @@
       "online": false
     },
     "_autoGenTrophy_0038": {
-      "how": "Existem dois mercadores especiais, um de tinta preta e um de tinta branca. Compre qualquer item desse par. A lista oficial fala dos dois, então passe em ambos se a conquista não sair no primeiro.",
+      "how": "Existem dois mercadores especiais, um de tinta preta e um de tinta branca. Compre qualquer item desse par. A lista oficial cita os dois; visite ambos se a conquista não for desbloqueada no primeiro.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0039": {
-      "how": "É uma homenagem ao Sly Cooper. Ache no mundo as três peças do visual de ladrão lendário e use todas ao mesmo tempo. Siga um guia com os locais, porque o jogo não dá pistas.",
+      "how": "É uma homenagem ao Sly Cooper. Encontre no mundo as três peças do visual de ladrão lendário e use todas ao mesmo tempo. Siga um guia com os locais, porque o jogo não dá pistas.",
       "missable": false,
       "online": false
     },
     "livinglegend": {
-      "how": "Sai sozinha quando todas as outras conquistas do jogo base estiverem feitas. O conteúdo de Iki, Novo Jogo+ e Lendas não deve entrar, porque a descrição fala só do jogo base.",
+      "how": "Desbloqueada automaticamente quando todas as outras conquistas do jogo base estiverem feitas. O conteúdo de Iki, Novo Jogo+ e Lendas não deve entrar, porque a descrição fala só do jogo base.",
       "missable": false,
       "online": false
     },
@@ -412,7 +412,7 @@
       "online": false
     },
     "_autoGenTrophy_0063": {
-      "how": "Termine a história de Iki e limpe os 4 acampamentos inimigos.",
+      "how": "Conclua a história de Iki e limpe os 4 acampamentos inimigos.",
       "missable": false,
       "online": false
     },
@@ -442,12 +442,12 @@
       "online": false
     },
     "_autoGenTrophy_0068": {
-      "how": "Consiga pelo menos bronze nos 8 Desafios de Arquearia de Iki. Existe um vento guia próprio para achar todos.",
+      "how": "Obtenha pelo menos bronze nos 8 Desafios de Arquearia de Iki. Há um vento guia específico para localizá-los.",
       "missable": false,
       "online": false
     },
     "_autoGenTrophy_0069": {
-      "how": "Complete os 9 Santuários de Animais de Iki. Existe um vento guia próprio para achar todos.",
+      "how": "Complete os 9 Santuários de Animais de Iki. Há um vento guia específico para localizá-los.",
       "missable": false,
       "online": false
     },
@@ -463,7 +463,7 @@
       "online": false
     },
     "_autoGenTrophy_0072": {
-      "how": "São duas compras diferentes, e a conquista só sai com as duas feitas.",
+      "how": "São duas compras diferentes, e a conquista só é desbloqueada com as duas feitas.",
       "steps": [
         "Vença o torneio da Baía Oculta",
         "Compre um item do Mercador de Tinta Escarlate, a sudeste do Forte Sakai",
@@ -484,7 +484,7 @@
       "online": false
     },
     "_autoGenTrophy_0058": {
-      "how": "No Novo Jogo+, ache o mercador Baku, o Silencioso, e compre qualquer coisa dele.",
+      "how": "No Novo Jogo+, encontre o mercador Baku, o Silencioso, e compre qualquer item dele.",
       "missable": false,
       "online": false
     },

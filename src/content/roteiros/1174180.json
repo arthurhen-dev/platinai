@@ -2,13 +2,13 @@
   "appId": 1174180,
   "name": "Red Dead Redemption 2",
   "updatedAt": "2026-12-24",
-  "summary": "É uma das platinas mais longas: cerca de 200 horas no Modo História e mais umas 100 no Red Dead Online. Uma campanha basta, mas cinco conquistas se perdem se você avançar sem cuidado, quase todas até o Capítulo 4. O que mais pega são os 70 ouros, o 100% e o nível 50 online.",
+  "summary": "Uma das platinas mais longas: cerca de 200 horas no Modo História e 100 no Red Dead Online. Uma campanha é suficiente, mas cinco conquistas podem ser perdidas, quase todas até o Capítulo 4. As mais difíceis são as 70 medalhas de ouro, os 100% e o nível 50 online.",
   "playthroughs": 1,
   "estHours": 300,
   "stages": [
     {
-      "title": "Capítulos 1 a 4: tudo o que se perde",
-      "body": "Jogue honrado: cumprimente gente e solte os peixes que pescar. Faça as missões opcionais de Honra, uma atividade com companheiro em cada acampamento, a doação de $250, os 5 pedidos e as 4 propriedades. Tente os ouros já na primeira vez. Escolha um cavalo e fique com ele.",
+      "title": "Capítulos 1 a 4: conquistas perdíveis",
+      "body": "Mantenha a honra alta: cumprimente pessoas e solte os peixes. Conclua as missões opcionais de Honra, uma atividade com companheiro em cada acampamento, a doação de $250, os 5 pedidos e as 4 propriedades. Busque as medalhas de ouro na primeira tentativa. Mantenha o mesmo cavalo.",
       "achievements": [
         "Achievement2",
         "Achievement1",
@@ -24,14 +24,14 @@
         "Achievement5"
       ],
       "warnings": [
-        "Doação, pedidos e atividades com companheiros acabam junto com o Capítulo 4. Salve à parte no início de cada capítulo.",
-        "Uma missão opcional de Honra perdida em qualquer capítulo pode custar a conquista Dando uma Mãozinha.",
+        "Doação, pedidos e atividades com companheiros terminam com o Capítulo 4. Mantenha um save separado no início de cada capítulo.",
+        "Perder uma missão opcional de Honra em qualquer capítulo pode impedir Dando uma Mãozinha.",
         "Usar códigos de trapaça desativa as conquistas."
       ]
     },
     {
       "title": "Capítulos 5 e 6",
-      "body": "Feche as últimas missões opcionais de Honra no Capítulo 6. Antes do final, resolva a recompensa nos cinco estados. Passe em Saint Denis para a história do Marko Dragic, que abre no Capítulo 4.",
+      "body": "Conclua as últimas missões opcionais de Honra no Capítulo 6. Antes do final, quite a recompensa nos cinco estados. Em Saint Denis, conclua a história do Marko Dragic, disponível a partir do Capítulo 4.",
       "achievements": [
         "Achievement6",
         "Achievement17",
@@ -42,12 +42,12 @@
         "Achievement8"
       ],
       "warnings": [
-        "As missões de Honra do Capítulo 6 somem quando a história do Arthur termina."
+        "As missões de Honra do Capítulo 6 ficam indisponíveis ao fim da história do Arthur."
       ]
     },
     {
       "title": "Epílogo e medalhas",
-      "body": "Termine o Epílogo e aproveite os ouros fáceis dele. Depois repita missões curtas até somar 70 medalhas. Já dá para visitar os túmulos e fechar a história do esquilo.",
+      "body": "Conclua o Epílogo e obtenha as medalhas de ouro mais fáceis. Em seguida, repita missões curtas até somar 70. Visite os túmulos e conclua a história do esquilo.",
       "achievements": [
         "Achievement9",
         "Achievement10",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Dinheiro, minijogos e estranhos",
-      "body": "Agora com o mapa livre, faça as linhas de desconhecidos, sente nos quatro minijogos e complete as gravuras rupestres. Salve, gaste $5.000 e volte o save.",
+      "body": "Com o mapa livre, conclua as missões de desconhecidos, jogue os quatro minijogos e complete as gravuras rupestres. Salve, gaste $5.000 e recarregue o save.",
       "achievements": [
         "Achievement15",
         "Achievement20",
@@ -71,7 +71,7 @@
     },
     {
       "title": "Animais e 100%",
-      "body": "Estude e esfole cada espécie, com o compêndio aberto para saber o que falta. Pegue um peixe lendário e enfrente os 18 ursos. Com isso, sobra pouco para os 100%.",
+      "body": "Estude e esfole cada espécie, com o compêndio como referência. Capture um peixe lendário e enfrente os 18 ursos. Em seguida, complete os 100%.",
       "achievements": [
         "Achievement31",
         "Achievement33",
@@ -83,7 +83,7 @@
     },
     {
       "title": "Red Dead Online",
-      "body": "São 17 conquistas e umas 100 horas, quase tudo por causa do nível 50. Comece pela introdução e pelas compras. Depois jogue missões e eventos com um Bando, e as contagens pequenas caem no caminho.",
+      "body": "São 17 conquistas e cerca de 100 horas, principalmente pelo nível 50. Comece pela introdução e pelas compras. Depois, jogue missões e eventos com um Bando.",
       "achievements": [
         "Achievement35",
         "Achievement36",
@@ -108,7 +108,7 @@
   ],
   "achievements": {
     "Achievement1": {
-      "how": "Termine o Capítulo 1, a parte da neve. É tudo missão obrigatória.",
+      "how": "Conclua o Capítulo 1, a parte da neve. É tudo missão obrigatória.",
       "missable": false,
       "online": false
     },
@@ -118,22 +118,22 @@
       "online": false
     },
     "Achievement3": {
-      "how": "Termine o Capítulo 2. Antes de fechar, confira se já fez uma atividade com companheiro neste acampamento.",
+      "how": "Conclua o Capítulo 2. Antes disso, verifique se já fez uma atividade com companheiro neste acampamento.",
       "missable": false,
       "online": false
     },
     "Achievement4": {
-      "how": "Termine o Capítulo 3. De novo, faça antes uma atividade com alguém do acampamento.",
+      "how": "Conclua o Capítulo 3. De novo, faça antes uma atividade com alguém do acampamento.",
       "missable": false,
       "online": false
     },
     "Achievement5": {
-      "how": "Termine o Capítulo 4. É o ponto sem volta das conquistas de acampamento, então só avance com doação, pedidos e atividades em dia.",
+      "how": "Conclua o Capítulo 4. É o ponto sem volta das conquistas de acampamento, então só avance com doação, pedidos e atividades em dia.",
       "missable": false,
       "online": false
     },
     "Achievement6": {
-      "how": "Termine o Capítulo 5. É curto e bem linear.",
+      "how": "Conclua o Capítulo 5. É curto e bem linear.",
       "missable": false,
       "online": false
     },
@@ -143,7 +143,7 @@
       "online": false
     },
     "Achievement8": {
-      "how": "Conclua Sangue, Morte e Redenção, a missão que fecha o Capítulo 6 e leva ao Epílogo.",
+      "how": "Conclua Sangue, Morte e Redenção, a missão que encerra o Capítulo 6 e leva ao Epílogo.",
       "missable": false,
       "online": false
     },
@@ -153,12 +153,12 @@
       "online": false
     },
     "Achievement10": {
-      "how": "Termine as duas partes do Epílogo. Os créditos marcam o fim da história.",
+      "how": "Conclua as duas partes do Epílogo. Os créditos marcam o fim da história.",
       "missable": false,
       "online": false
     },
     "Achievement11": {
-      "how": "Faça todas as missões opcionais de Honra na mesma campanha. Elas somem conforme a história anda, e a \"Do Not Seek Absolution\", no Capítulo 6, só aparece com honra boa. Jogue honrado desde o início e confira a lista antes de fechar cada capítulo.",
+      "how": "Conclua todas as missões opcionais de Honra na mesma campanha. Elas ficam indisponíveis com o avanço da história, e a \"Do Not Seek Absolution\", no Capítulo 6, exige honra alta. Mantenha a honra desde o início e verifique a lista antes de concluir cada capítulo.",
       "steps": [
         "Cap. 2: Money Lending and Other Sins I, II e III; Good, Honest, Snake Oil; We Loved Once and True; Pouring Forth Oil",
         "Cap. 3: The Course of True Love I, II e III; Money Lending and Other Sins IV",
@@ -168,15 +168,15 @@
       ],
       "missable": true,
       "online": false,
-      "when": "Somem conforme a história anda, até o Capítulo 6. Uma delas só aparece com honra boa."
+      "when": "Ficam indisponíveis com o avanço da história, até o Capítulo 6. Uma delas exige honra alta."
     },
     "Achievement12": {
-      "how": "Chegue a 100% no total de conclusão, que só fecha depois da história. Abra o menu de progresso e vá riscando o que falta: missões, estranhos, colecionáveis, desafios e afins. As outras conquistas já cobrem boa parte.",
+      "how": "Atinja 100% de conclusão, possível somente após a história. No menu de progresso, complete o que falta: missões, estranhos, colecionáveis e desafios. As outras conquistas cobrem boa parte.",
       "missable": false,
       "online": false
     },
     "Achievement13": {
-      "how": "São 70 ouros entre as 104 missões que dão medalha, então pode pular as chatas. Para valer, os objetivos precisam sair todos na mesma tentativa. Olhe a lista antes de cada missão e tente na primeira vez, porque na repetição você joga com cavalo e armas piores. O Epílogo tem ouros fáceis.",
+      "how": "São 70 medalhas de ouro entre as 104 missões que concedem medalha. Todos os objetivos devem ser cumpridos na mesma tentativa. Consulte a lista antes de cada missão e tente na primeira vez, porque a repetição usa cavalo e armas inferiores. O Epílogo tem medalhas fáceis.",
       "missable": false,
       "online": false
     },
@@ -189,7 +189,7 @@
       ],
       "missable": true,
       "online": false,
-      "when": "Só conta nos acampamentos dos Capítulos 2, 3 e 4: faça antes de a história mudar de acampamento."
+      "when": "Somente nos acampamentos dos Capítulos 2, 3 e 4. Conclua antes da mudança de acampamento."
     },
     "Achievement15": {
       "how": "Jogue os quatro minijogos. Só sentar e começar a partida já conta.",
@@ -206,26 +206,26 @@
       "how": "Pegue o esconderijo de dinheiro de 4 propriedades. São 7 possíveis, entre elas Chez Porter, a Aberdeen Pig Farm, a cabana Watson's Cabin e a Catfish Jacksons. Resolva nos Capítulos 2 e 3 e não mate os donos antes de descobrir onde está a reserva. Leve tudo, porque às vezes o item não conta.",
       "missable": true,
       "online": false,
-      "when": "Faça nos Capítulos 2 e 3. Perde se matar o dono antes de achar a reserva ou deixar a chance passar."
+      "when": "Conclua nos Capítulos 2 e 3. Fica indisponível se você matar o dono antes de encontrar a reserva ou perder a oportunidade."
     },
     "Achievement17": {
-      "how": "Faça a missão de desconhecido \"A Bright Bouncing Boy\", do professor Marko Dragic, em Saint Denis, a partir do Capítulo 4. A primeira parte é de dia e a segunda de noite. Espere uns 2 dias no jogo e volte ao laboratório para ver o que aconteceu.",
+      "how": "Faça a missão de desconhecido \"A Bright Bouncing Boy\", do professor Marko Dragic, em Saint Denis, a partir do Capítulo 4. A primeira parte é de dia e a segunda de noite. Espere cerca de 2 dias no jogo e volte ao laboratório para ver o que aconteceu.",
       "missable": false,
       "online": false
     },
     "Achievement18": {
-      "how": "Some $250 em roubos e saques. Reviste todo corpo depois dos tiroteios e isso vem sozinho.",
+      "how": "Acumule $250 em roubos e saques. Reviste os corpos após os tiroteios.",
       "missable": false,
       "online": false
     },
     "Achievement19": {
-      "how": "Coloque $250 na caixa de doações do acampamento, de uma vez ou aos poucos. A caixa só existe do Capítulo 2 ao 4. Uma barra de ouro da missão \"All That Glitters\" vale $500 na caixa e resolve de uma vez.",
+      "how": "Coloque $250 na caixa de doações do acampamento, de uma vez ou aos poucos. A caixa só existe do Capítulo 2 ao 4. Uma barra de ouro da missão \"All That Glitters\" vale $500 na caixa.",
       "missable": true,
       "online": false,
       "when": "A caixa de doações só existe no acampamento do Capítulo 2 ao 4."
     },
     "Achievement20": {
-      "how": "Gaste $5.000 em lojas; o valor vai somando. Dica: junte dinheiro, faça um save manual, gaste tudo no armeiro e no estábulo e, depois que a conquista cair, carregue o save para ter o dinheiro de volta.",
+      "how": "Gaste $5.000 em lojas; o valor é cumulativo. Acumule o dinheiro, faça um save manual, gaste no armeiro e no estábulo e, após a conquista, recarregue o save.",
       "missable": false,
       "online": false
     },
@@ -235,15 +235,15 @@
       "online": false
     },
     "Achievement22": {
-      "how": "Termine 10 linhas inteiras de missões de desconhecidos, os pontos de interrogação brancos no mapa. Nem todas contam, então pode cair só lá pela 12ª.",
+      "how": "Conclua 10 linhas inteiras de missões de desconhecidos, os pontos de interrogação brancos no mapa. Nem todas contam, então pode cair só lá pela 12ª.",
       "missable": false,
       "online": false
     },
     "Achievement23": {
-      "how": "Tenha $250 de recompensa em todos os cinco estados ao mesmo tempo e aguente 3 dias. Um dos guias recomenda fazer antes do fim do Capítulo 6, porque em New Austin o Arthur já é procurado desde o começo. Ambarino é o estado mais chato.",
+      "how": "Mantenha $250 de recompensa nos cinco estados ao mesmo tempo e sobreviva por 3 dias. Um dos guias recomenda fazer antes do fim do Capítulo 6, porque o Arthur já é procurado em New Austin desde o início. Ambarino é o estado mais trabalhoso.",
       "steps": [
         "Faça um save manual",
-        "Cometa crimes com testemunha em cada estado até dar $250",
+        "Cometa crimes com testemunha em cada estado até atingir $250",
         "Em Ambarino, ande pela estrada com um corpo no cavalo até a lei aparecer",
         "Durma até passarem 72 horas no jogo",
         "Pague tudo no correio ou volte ao save"
@@ -252,7 +252,7 @@
       "online": false
     },
     "Achievement24": {
-      "how": "Complete uma única coleção. A mais rápida é a das gravuras rupestres: são 10, disponíveis desde o Capítulo 2. Cartões de cigarro, ossos de dinossauro e itens exóticos também servem, mas dão mais trabalho.",
+      "how": "Complete uma única coleção. A mais rápida é a das gravuras rupestres: são 10, disponíveis desde o Capítulo 2. Cartões de cigarro, ossos de dinossauro e itens exóticos também são válidos, mas mais demorados.",
       "missable": false,
       "online": false
     },
@@ -262,7 +262,7 @@
       "online": false
     },
     "Achievement26": {
-      "how": "Entregue 5 itens pedidos por gente do acampamento, entre os Capítulos 2 e 4. Os pedidos surgem ao conversar, em geral de dia. Comece pelos fáceis e pegue cada pedido assim que aparecer.",
+      "how": "Entregue 5 itens pedidos no acampamento, entre os Capítulos 2 e 4. Os pedidos surgem em conversas, em geral de dia. Comece pelos mais fáceis e aceite cada um assim que aparecer.",
       "steps": [
         "Sean: um bourbon da loja geral",
         "Bill: pomada de cabelo da loja geral",
@@ -272,10 +272,10 @@
       ],
       "missable": true,
       "online": false,
-      "when": "Os pedidos do acampamento acabam no fim do Capítulo 4."
+      "when": "Os pedidos do acampamento terminam com o Capítulo 4."
     },
     "Achievement27": {
-      "how": "Só dá para fechar no Epílogo. Conclua os 5 pedidos de caça da Sra. Hobbs, que ficam em cartazes perto dos correios, mandando os animais em estado perfeito. Ela convida você e entrega a estátua do esquilo. Coloque na lareira de Beecher's Hope; a estátua some e reaparece em outros lugares, e a conquista sai na sexta vez que você a encontrar.",
+      "how": "Disponível somente no Epílogo. Conclua os 5 pedidos de caça da Sra. Hobbs, publicados em cartazes perto dos correios, com animais em estado perfeito. Ela entrega a estátua do esquilo. Coloque-a na lareira de Beecher's Hope; a estátua desaparece e reaparece em outros locais. Desbloqueada na sexta vez que você a encontrar.",
       "missable": false,
       "online": false
     },
@@ -285,31 +285,31 @@
       "online": false
     },
     "Achievement29": {
-      "how": "Esfole um exemplar de cada espécie que dá para esfolar. Animais lendários e os bichos de Guarma, no Capítulo 5, não são necessários. Já vá esfolando tudo o que caçar durante a história e use o compêndio para ver o que falta.",
+      "how": "Esfole um exemplar de cada espécie que pode ser esfolada. Animais lendários e os de Guarma, no Capítulo 5, não são necessários. Esfole os animais caçados durante a história e use o compêndio para verificar o que falta.",
       "missable": false,
       "online": false
     },
     "Achievement30": {
-      "how": "Estude cada animal com o binóculo ou mirando e apertando o botão de estudar, antes de atirar. Faça junto com a conquista de esfolar. Os lendários ficam de fora e você não precisa dos animais de Guarma.",
+      "how": "Estude cada animal com o binóculo ou mirando e pressionando o botão de estudar, antes de atirar. Combine com a conquista de esfolar. Os lendários e os animais de Guarma não são necessários.",
       "missable": false,
       "online": false
     },
     "Achievement31": {
-      "how": "A pesca abre no Capítulo 2, com a missão \"A Fisher of Men\". O caminho garantido é um peixe lendário, ligado à missão de desconhecido \"A Fisher of Fish\".",
+      "how": "A pesca é liberada no Capítulo 2, com a missão \"A Fisher of Men\". A opção garantida é um peixe lendário, ligado à missão de desconhecido \"A Fisher of Fish\".",
       "missable": false,
       "online": false
     },
     "Achievement32": {
-      "how": "Escolha uma arma no armeiro e compre todos os componentes: cabo, cano, raiamento e mira. Pistolas e revólveres saem mais baratos. Dá para salvar antes e recarregar depois.",
+      "how": "Escolha uma arma no armeiro e compre todos os componentes: cabo, cano, raiamento e mira. Pistolas e revólveres são mais baratos. É possível salvar antes e recarregar depois.",
       "missable": false,
       "online": false
     },
     "Achievement33": {
-      "how": "Deixe o urso atacar você, escape do agarrão e mate ele, 18 vezes. A região entre Wallace Station e a Watson's Cabin tem bastante urso. Reserve algumas horas.",
+      "how": "Deixe o urso atacar você, escape do agarrão e mate-o, 18 vezes. A região entre Wallace Station e a Watson's Cabin tem muitos ursos. Reserve algumas horas.",
       "steps": [
         "Acampe perto de Wallace Station e salve",
         "Procure um urso e atire para provocar",
-        "Quando ele agarrar, aperte o botão indicado para se soltar",
+        "Quando ele agarrar, pressione o botão indicado para se soltar",
         "Mate com uma arma forte e recarregue ou durma para outro aparecer"
       ],
       "missable": false,
@@ -326,12 +326,12 @@
       "online": true
     },
     "Achievement36": {
-      "how": "Entre em qualquer Série, como confronto ou corrida, e jogue até a partida acabar.",
+      "how": "Entre em qualquer Série, como confronto ou corrida, e jogue até o fim da partida.",
       "missable": false,
       "online": true
     },
     "Achievement37": {
-      "how": "Aceite 10 missões de personagens no modo livre. Vá variando de personagem para garantir a contagem.",
+      "how": "Aceite 10 missões de personagens no modo livre. Varie os personagens para garantir a contagem.",
       "missable": false,
       "online": true
     },
@@ -341,7 +341,7 @@
       "online": true
     },
     "Achievement39": {
-      "how": "Consiga 5 fivelas de ouro nos prêmios do online. Os de pontaria, combate e caça são os mais simples.",
+      "how": "Obtenha 5 fivelas de ouro nos prêmios do online. Os de pontaria, combate e caça são os mais simples.",
       "missable": false,
       "online": true
     },
@@ -351,17 +351,17 @@
       "online": true
     },
     "Achievement41": {
-      "how": "Compre vagas no estábulo até ter 5 e encha todas com cavalos. Sai por volta de $1.700 no total, então guarde dinheiro.",
+      "how": "Compre vagas no estábulo até ter 5 e preencha todas com cavalos. O custo total é de cerca de $1.700.",
       "missable": false,
       "online": true
     },
     "Achievement42": {
-      "how": "Suba até o nível 10. Vem naturalmente enquanto você faz as outras do online.",
+      "how": "Atinja o nível 10. Desbloqueada naturalmente durante as outras conquistas online.",
       "missable": false,
       "online": true
     },
     "Achievement43": {
-      "how": "Suba até o nível 50. É a conquista mais longa do online: 175.300 XP. Intercale missões, eventos e prêmios para não enjoar.",
+      "how": "Atinja o nível 50. É a conquista mais longa do online: 175.300 XP. Alterne missões, eventos e prêmios.",
       "missable": false,
       "online": true
     },
@@ -381,12 +381,12 @@
       "online": true
     },
     "Achievement47": {
-      "how": "Crie um Bando Permanente. Custa $200 e a conquista sai na criação, sem precisar de mais ninguém.",
+      "how": "Crie um Bando Permanente. Custa $200 e a conquista é desbloqueada na criação, sem precisar de mais ninguém.",
       "missable": false,
       "online": true
     },
     "Achievement48": {
-      "how": "Crie 20 itens que não sejam munição. Cozinhar carne na fogueira do acampamento é o jeito mais simples.",
+      "how": "Crie 20 itens que não sejam munição. Cozinhar carne na fogueira do acampamento é a opção mais simples.",
       "missable": false,
       "online": true
     },
@@ -396,7 +396,7 @@
       "online": true
     },
     "Achievement50": {
-      "how": "Colha 25 plantas pelo mapa. Vá pegando enquanto viaja de uma missão para outra.",
+      "how": "Colha 25 plantas pelo mapa. Colete durante os deslocamentos entre missões.",
       "missable": false,
       "online": true
     },

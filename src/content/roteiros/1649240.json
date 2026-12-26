@@ -2,13 +2,13 @@
   "appId": 1649240,
   "name": "Returnal",
   "updatedAt": "2026-12-24",
-  "summary": "Uma partida só, de 50 a mais de 100 horas, e nada se perde: os biomas podem ser repetidos quantas vezes quiser. O jogo é difícil e não tem opção de dificuldade. O que mais pega é a sorte nas seis Sondagens e, para o 100%, a Torre de Sísifo até a fase 3.",
+  "summary": "Uma única partida, de 50 a mais de 100 horas. Nenhuma conquista pode ser perdida, porque os biomas podem ser repetidos. O jogo é difícil e não tem opção de dificuldade. As mais demoradas são as seis Sondagens, que dependem de sorte, e, para os 100%, a Torre de Sísifo até a fase 3.",
   "playthroughs": 1,
   "estHours": 75,
   "stages": [
     {
-      "title": "1.º Ato: aprender a morrer",
-      "body": "Vá até Nemesis, o terceiro chefe, sem pressa: o jogo não tem escolha de dificuldade e morrer faz parte. Abra as portas laterais, pegue diários e analise tudo que for vermelho na parede, porque isso não se perde. Entre na casa sempre que ela estiver acesa.",
+      "title": "1.º Ato: Nemesis",
+      "body": "Avance até Nemesis, o terceiro chefe. O jogo não tem opção de dificuldade, e morrer faz parte da progressão. Abra as portas laterais, colete diários e analise os símbolos vermelhos nas paredes: esse progresso é permanente. Entre na casa sempre que estiver iluminada.",
       "achievements": [
         "OnboardingComplete",
         "FirstDeath",
@@ -28,7 +28,7 @@
     },
     {
       "title": "2.º Ato e exploração",
-      "body": "Passe pelos biomas 4 a 6 até vencer Ofíon e ver os créditos. No caminho, aceite itens malignos e Parasitas quando o ciclo estiver tranquilo, e faça um desafio diário na nave.",
+      "body": "Avance pelos biomas 4 a 6 até derrotar Ofíon e ver os créditos. Aceite itens malignos e Parasitas em ciclos favoráveis e conclua um desafio diário na nave.",
       "achievements": [
         "DailyChallenge",
         "CurseActivity",
@@ -42,7 +42,7 @@
     },
     {
       "title": "3.º Ato: o final verdadeiro",
-      "body": "Com as cinco primeiras sequências da Casa vistas e Ofíon vencido, aparece um Sunface Fragment em cada bioma. O lugar muda de jogador para jogador, então explore sala por sala. Junte os seis, volte à casa e enfrente Ofíon de novo.",
+      "body": "Com as cinco primeiras sequências da Casa vistas e Ofíon derrotado, surge um Sunface Fragment em cada bioma. A localização varia por jogador; explore cada sala. Reúna os seis, retorne à casa e enfrente Ofíon novamente.",
       "achievements": [
         "FinishAllHouses",
         "Act3Complete"
@@ -51,7 +51,7 @@
     },
     {
       "title": "Sondagem dos seis biomas",
-      "body": "É a parte mais longa, porque as salas são sorteadas e algumas demoram a aparecer. Repita um bioma de cada vez, conferindo o que falta, e pule os que já terminou. Aproveite as corridas longas para a Integridade de 200% e a Proficiência 30.",
+      "body": "Etapa mais longa: as salas são sorteadas e algumas demoram a aparecer. Repita um bioma por vez, verifique o que falta e ignore os concluídos. Use os ciclos longos para a Integridade de 200% e a Proficiência 30.",
       "achievements": [
         "MaxHP",
         "MaxProficiency",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Torre de Sísifo",
-      "body": "Modo separado, só para um jogador, com fases de 20 salas e Algos no fim de cada uma. Deixe por último: a cena final exige todas as sequências da Casa. Pegue uma papoula por subida, abra a porta do hospital e só então busque a vitória na fase 3.",
+      "body": "Modo separado, para um jogador, com fases de 20 salas e Algos ao fim de cada uma. Deixe por último: a cena final exige todas as sequências da Casa. Colete uma papoula por subida, abra a porta do hospital e, em seguida, conclua a fase 3.",
       "achievements": [
         "FirstDeathInTower",
         "FinishHospital",
@@ -82,7 +82,7 @@
   ],
   "achievements": {
     "OnboardingComplete": {
-      "how": "Jogue o começo nas Ruínas Abandonadas até achar a Lâmina Atropiana (Atropian Blade). Cai sozinha, faz parte do tutorial.",
+      "how": "Avance nas Ruínas Abandonadas até encontrar a Lâmina Atropiana (Atropian Blade). Desbloqueada no tutorial.",
       "missable": false,
       "online": false
     },
@@ -97,17 +97,17 @@
       "online": false
     },
     "ReloadCombo": {
-      "how": "Acerte 5 Sobrecargas seguidas: durante a recarga, aperte o tiro de novo no ponto certo da barra. Vale com qualquer arma e nem precisa ter inimigo por perto.",
+      "how": "Acerte 5 Sobrecargas seguidas: durante a recarga, pressione o botão de tiro novamente no ponto correto da barra. Válido com qualquer arma, mesmo sem inimigos.",
       "missable": false,
       "online": false
     },
     "MaxAdrenaline": {
-      "how": "Chegue ao nível 5 de Adrenalina: são 3 inimigos por nível, 15 no total, sem levar dano. Um golpe zera tudo, então faça em salas fáceis do começo.",
+      "how": "Atinja o nível 5 de Adrenalina: são 3 inimigos por nível, 15 no total, sem receber dano. Um único golpe reinicia a contagem; use as salas fáceis do início.",
       "missable": false,
       "online": false
     },
     "FinishHouse": {
-      "how": "Ache a casa nas Ruínas Abandonadas e entre nela. A chave fica em uma sala lateral do mesmo bioma e continua com você depois de morrer.",
+      "how": "Encontre a casa nas Ruínas Abandonadas e entre nela. A chave fica em uma sala lateral do mesmo bioma e continua com você depois de morrer.",
       "steps": [
         "Procure no mapa uma sala lateral de porta triangular e pegue a chave da casa",
         "Volte à porta da frente e abra",
@@ -127,7 +127,7 @@
       "online": false
     },
     "FinishedXenoglyph": {
-      "how": "Vá analisando as cifras vermelhas nas paredes até um Xenoglifo ficar todo traduzido, depois analise a placa de novo. As cifras não se perdem quando você morre.",
+      "how": "Analise as cifras vermelhas nas paredes até traduzir um Xenoglifo por completo e analise a placa novamente. As cifras são mantidas após a morte.",
       "missable": false,
       "online": false
     },
@@ -157,7 +157,7 @@
       "online": false
     },
     "CurseActivity": {
-      "how": "Cumpra a lista do Risco Calculado, que fica na aba de progresso do menu de pausa. Ela pede abrir e pegar itens malignos e resinas estragadas, em geral 3 de cada, e soma entre os ciclos. É só não fugir de todo item roxo.",
+      "how": "Conclua a lista do Risco Calculado, na aba de progresso do menu de pausa. Ela exige abrir e coletar itens malignos e resinas estragadas, em geral 3 de cada, e acumula entre os ciclos.",
       "missable": false,
       "online": false
     },
@@ -202,7 +202,7 @@
       "steps": [
         "Confira se já viu as cinco primeiras sequências da Casa",
         "Vença Ofíon uma vez para os Sunface Fragments aparecerem",
-        "Ache um em cada bioma: são triângulos turquesa no mapa e ficam com você mesmo se morrer",
+        "Encontre um em cada bioma: são triângulos turquesa no mapa e ficam com você mesmo se morrer",
         "Use o aparelho dentro da Helios para trocar entre os biomas 1 a 3 e 4 a 6",
         "Complete a sexta sequência da Casa e pegue a chave",
         "Vença Ofíon outra vez e use a chave no carro"
@@ -216,12 +216,12 @@
       "online": false
     },
     "MaxProficiency": {
-      "how": "Suba a Proficiência de Arma até 30 em um único ciclo. Deixe para depois do 2.º Ato, quando você já começa com um nível mínimo mais alto. Matar inimigos e pegar itens que dão proficiência aceleram.",
+      "how": "Aumente a Proficiência de Arma até 30 em um único ciclo. Reserve para depois do 2.º Ato, que oferece um nível mínimo inicial mais alto. Matar inimigos e coletar itens de proficiência acelera o avanço.",
       "missable": false,
       "online": false
     },
     "AF_Mastery": {
-      "how": "Ache todos os colecionáveis das Ruínas Abandonadas: cifras (10), xenoarquivos (4), todos os Diários de Patrulha, a área de contenção e o segredo das esferas amarelas. Volte já com o gancho, porque há itens no alto.",
+      "how": "Encontre todos os colecionáveis das Ruínas Abandonadas: cifras (10), xenoarquivos (4), todos os Diários de Patrulha, a área de contenção e o segredo das esferas amarelas. Volte já com o gancho, porque há itens no alto.",
       "missable": false,
       "online": false
     },
@@ -251,17 +251,17 @@
       "online": false
     },
     "AllTrophies": {
-      "how": "Sai sozinha quando você tiver as outras 30 conquistas do jogo principal. As 7 da Torre de Sísifo não contam para ela.",
+      "how": "Desbloqueada automaticamente quando você tiver as outras 30 conquistas do jogo principal. As 7 da Torre de Sísifo não contam para ela.",
       "missable": false,
       "online": false
     },
     "FirstDeathInTower": {
-      "how": "Entre na Torre de Sísifo e morra lá dentro. A conquista cai quando você volta. Para chegar na Torre, use o gancho (Icarian Grapnel) na plataforma alta perto da nave.",
+      "how": "Entre na Torre de Sísifo e morra lá dentro. A conquista é desbloqueada quando você volta. Para chegar na Torre, use o gancho (Icarian Grapnel) na plataforma alta perto da nave.",
       "missable": false,
       "online": false
     },
     "FinishHospital": {
-      "how": "Depois da primeira morte na Torre, você acorda em uma sala com uma cama de hospital. Interaja com ela e jogue a sequência até o fim.",
+      "how": "Após a primeira morte na Torre, você acorda em uma sala com uma cama de hospital. Interaja com ela e jogue a sequência até o fim.",
       "missable": false,
       "online": false
     },
@@ -276,11 +276,11 @@
       "online": false
     },
     "DLCEnding": {
-      "how": "Junte seis papoulas brancas na Torre e leve à cama do hospital até a porta trancada abrir. Vem no máximo uma por subida, sempre em sala segura, sem combate.",
+      "how": "Junte seis papoulas brancas na Torre e leve à cama do hospital até a porta trancada abrir. Desbloqueada no máximo uma por subida, sempre em sala segura, sem combate.",
       "steps": [
         "Morra uma vez na Torre, porque antes disso elas não aparecem",
-        "Suba até achar uma papoula em sala segura",
-        "Termine a subida e use a cama do hospital ao voltar",
+        "Suba até encontrar uma papoula em sala segura",
+        "Conclua a subida e use a cama do hospital ao voltar",
         "Repita até ter as seis",
         "Passe pela porta trancada e veja a cena"
       ],
@@ -295,7 +295,7 @@
     "SecretEnding": {
       "how": "É a última cena do hospital. Precisa de todas as sequências da Casa no jogo principal, da porta trancada já aberta e de vencer a forma final de Algos. Depois volte e use a cama.",
       "steps": [
-        "Termine as seis sequências da Casa",
+        "Conclua as seis sequências da Casa",
         "Junte as seis papoulas e abra a porta trancada",
         "Vença Algos na sala 20 da fase 3 depois disso: vitória anterior pode não contar",
         "De volta ao hospital, passe pela porta e interaja com a cama"

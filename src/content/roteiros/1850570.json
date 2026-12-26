@@ -2,13 +2,13 @@
   "appId": 1850570,
   "name": "DEATH STRANDING DIRECTOR'S CUT",
   "updatedAt": "2026-12-24",
-  "summary": "A platina leva de 70 a 130 horas em uma jogada e nenhuma conquista é perdível. A maior parte do tempo vai em levar todas as instalações ao nível máximo e fazer entregas com nota alta. Algumas pedem jogar online.",
+  "summary": "A platina leva de 70 a 130 horas em uma única campanha, sem conquistas perdíveis. A maior parte do tempo vai para elevar todas as instalações ao nível máximo e fazer entregas com nota alta. Algumas exigem conexão online.",
   "playthroughs": 1,
   "estHours": 100,
   "stages": [
     {
       "title": "História principal",
-      "body": "Siga os pedidos até o Episódio 14. No caminho, saia experimentando as ações de cada sistema.",
+      "body": "Conclua os pedidos até o Episódio 14. Durante a campanha, experimente as ações de cada sistema.",
       "achievements": [
         "001",
         "002",
@@ -34,8 +34,8 @@
       "warnings": []
     },
     {
-      "title": "Ações de uma vez só",
-      "body": "Faça no meio da campanha as interações rápidas do quarto, do BB e do mundo.",
+      "title": "Ações únicas",
+      "body": "Conclua durante a campanha as interações rápidas do quarto, do BB e do mundo.",
       "achievements": [
         "016",
         "021",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Recursos online",
-      "body": "Deixe o jogo conectado para curtidas, doações, pedidos de suprimento e cargas de outros jogadores.",
+      "body": "Mantenha o jogo conectado para receber curtidas, doações, pedidos de suprimento e cargas de outros jogadores.",
       "achievements": [
         "020",
         "031",
@@ -69,12 +69,12 @@
         "029"
       ],
       "warnings": [
-        "Essas conquistas dependem do servidor do jogo. Jogue conectado."
+        "Estas conquistas dependem do servidor do jogo e exigem conexão."
       ]
     },
     {
       "title": "Entregas e conexões",
-      "body": "Depois do final, suba todas as instalações fazendo entregas premium no Difícil, usando tirolesas. Várias conquistas de contagem saem juntas.",
+      "body": "Após o final, eleve todas as instalações com entregas premium no Difícil, usando tirolesas. Várias conquistas de contagem avançam em conjunto.",
       "achievements": [
         "017",
         "018",
@@ -96,7 +96,7 @@
     },
     {
       "title": "Coletáveis e construção",
-      "body": "Feche chips de memória, fabricação e estruturas, depois a platina.",
+      "body": "Complete os chips de memória, a fabricação e as estruturas. A platina é desbloqueada em seguida.",
       "achievements": [
         "023",
         "035",
@@ -109,82 +109,82 @@
   ],
   "achievements": {
     "000": {
-      "how": "Sai sozinha depois de todas as outras.",
+      "how": "Desbloqueada automaticamente depois de todas as outras.",
       "missable": false,
       "online": false
     },
     "001": {
-      "how": "Vem com a história: termine o Prólogo: Portador.",
+      "how": "Desbloqueada durante a história: conclua o Prólogo: Portador.",
       "missable": false,
       "online": false
     },
     "002": {
-      "how": "Vem com a história: termine o Episódio 1: Bridget.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 1: Bridget.",
       "missable": false,
       "online": false
     },
     "003": {
-      "how": "Vem com a história: termine o Episódio 2: Amelie.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 2: Amelie.",
       "missable": false,
       "online": false
     },
     "004": {
-      "how": "Vem com a história: termine o Episódio 3: Fragile.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 3: Fragile.",
       "missable": false,
       "online": false
     },
     "005": {
-      "how": "Vem com a história: termine o Episódio 4: Unger.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 4: Unger.",
       "missable": false,
       "online": false
     },
     "006": {
-      "how": "Vem com a história: termine o Episódio 5: Mama.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 5: Mama.",
       "missable": false,
       "online": false
     },
     "007": {
-      "how": "Vem com a história: termine o Episódio 6: Deadman.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 6: Deadman.",
       "missable": false,
       "online": false
     },
     "008": {
-      "how": "Vem com a história: termine o Episódio 7: Clifford.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 7: Clifford.",
       "missable": false,
       "online": false
     },
     "009": {
-      "how": "Vem com a história: termine o Episódio 8: Heartman.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 8: Heartman.",
       "missable": false,
       "online": false
     },
     "010": {
-      "how": "Vem com a história: termine o Episódio 9: Higgs.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 9: Higgs.",
       "missable": false,
       "online": false
     },
     "011": {
-      "how": "Vem com a história: termine o Episódio 10: Die-Hardman.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 10: Die-Hardman.",
       "missable": false,
       "online": false
     },
     "012": {
-      "how": "Vem com a história: termine o Episódio 11: Clifford Unger.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 11: Clifford Unger.",
       "missable": false,
       "online": false
     },
     "013": {
-      "how": "Vem com a história: termine o Episódio 12: Bridges.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 12: Bridges.",
       "missable": false,
       "online": false
     },
     "014": {
-      "how": "Vem com a história: termine o Episódio 13: Sam Strand.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 13: Sam Strand.",
       "missable": false,
       "online": false
     },
     "015": {
-      "how": "Vem com a história: termine o Episódio 14: Lou.",
+      "how": "Desbloqueada durante a história: conclua o Episódio 14: Lou.",
       "missable": false,
       "online": false
     },
@@ -199,7 +199,7 @@
       "online": false
     },
     "018": {
-      "how": "Faça 10 entregas especiais (premium) com nota Legend ou maior em cada categoria, na dificuldade Difícil. Sai junto no caminho para a próxima. Entregas da história não contam.",
+      "how": "Faça 10 entregas especiais (premium) com nota Legend ou maior em cada categoria, na dificuldade Difícil. Desbloqueada em conjunto no caminho para a próxima. Entregas da história não contam.",
       "missable": false,
       "online": false
     },
@@ -214,7 +214,7 @@
       "online": true
     },
     "021": {
-      "how": "A partir do Pedido 24, escolha num terminal um pedido padrão para robô. Leva cerca de uma hora e conclui quando você volta a usar um terminal ou entrega algo.",
+      "how": "A partir do Pedido 24, escolha em um terminal um pedido padrão para robô. Leva cerca de uma hora e conclui quando você volta a usar um terminal ou entrega algo.",
       "missable": false,
       "online": false
     },
@@ -229,7 +229,7 @@
       "online": false
     },
     "024": {
-      "how": "Vem com a história, no Pedido 4 do Episódio 2.",
+      "how": "Desbloqueada durante a história, no Pedido 4 do Episódio 2.",
       "missable": false,
       "online": false
     },
@@ -239,7 +239,7 @@
       "online": false
     },
     "026": {
-      "how": "Suba uma instalação ao nível 3 de conexão fazendo entregas para ela. Sai cedo.",
+      "how": "Suba uma instalação ao nível 3 de conexão fazendo entregas para ela. Desbloqueada cedo.",
       "missable": false,
       "online": false
     },
@@ -249,32 +249,32 @@
       "online": false
     },
     "028": {
-      "how": "Dê uma curtida num personagem ou numa estrutura ou placa de outro jogador.",
+      "how": "Dê uma curtida em um personagem ou em uma estrutura ou placa de outro jogador.",
       "missable": false,
       "online": false
     },
     "029": {
-      "how": "Some 2.400 curtidas na tela de resultado. Sai jogando.",
+      "how": "Acumule 2.400 curtidas na tela de resultado. Desbloqueada com o jogo normal.",
       "missable": false,
       "online": false
     },
     "030": {
-      "how": "Some 50.000 curtidas na tela de resultado. Costuma sair enquanto você maximiza as instalações.",
+      "how": "Acumule 50.000 curtidas na tela de resultado. Desbloqueada naturalmente ao maximizar as instalações.",
       "missable": false,
       "online": false
     },
     "031": {
-      "how": "Ache uma carga perdida com o escâner e entregue no destino indicado no item.",
+      "how": "Encontre uma carga perdida com o escâner e entregue no destino indicado no item.",
       "missable": false,
       "online": true
     },
     "032": {
-      "how": "Num terminal, abra o armário compartilhado e doe uma arma ou equipamento. Precisa estar online e libera depois do Pedido 4.",
+      "how": "Em um terminal, abra o armário compartilhado e doe uma arma ou equipamento. Precisa estar online e libera depois do Pedido 4.",
       "missable": false,
       "online": true
     },
     "033": {
-      "how": "Vem com a história, no Pedido 8, quando você recicla cristais quirais.",
+      "how": "Desbloqueada durante a história, no Pedido 8, quando você recicla cristais quirais.",
       "missable": false,
       "online": false
     },
@@ -289,12 +289,12 @@
       "online": false
     },
     "036": {
-      "how": "Vem ao subir a conexão das instalações, que entregam fichas de personalização. O Centro de Distribuição a oeste de Capital Knot no nível 3 é um exemplo.",
+      "how": "Aumente a conexão das instalações, que concedem fichas de personalização. O Centro de Distribuição a oeste de Capital Knot, no nível 3, é um exemplo.",
       "missable": false,
       "online": false
     },
     "037": {
-      "how": "Entre numa fonte termal e sente para tomar banho. Há 7 no jogo original, uma delas a sudoeste do Diretor de Cinema, na Região Central.",
+      "how": "Entre em uma fonte termal e sente para tomar banho. Há 7 no jogo original, uma delas a sudoeste do Diretor de Cinema, na Região Central.",
       "missable": false,
       "online": false
     },
@@ -304,7 +304,7 @@
       "online": false
     },
     "039": {
-      "how": "Leia 100 entrevistas no menu de dados. Elas vêm da história, das instalações e de chips de memória.",
+      "how": "Leia 100 entrevistas no menu de dados. Elas são obtidas na história, nas instalações e em chips de memória.",
       "missable": false,
       "online": false
     },
@@ -324,12 +324,12 @@
       "online": false
     },
     "043": {
-      "how": "Chegue ao nível 10 em qualquer categoria de avaliação. Sai jogando.",
+      "how": "Atinja o nível 10 em qualquer categoria de avaliação. Desbloqueada com o jogo normal.",
       "missable": false,
       "online": false
     },
     "044": {
-      "how": "Chegue ao nível 60 em todas as categorias. A categoria de conexão depende de curtidas de outros jogadores, então jogue online.",
+      "how": "Atinja o nível 60 em todas as categorias. A categoria de conexão depende de curtidas de outros jogadores, então jogue online.",
       "missable": false,
       "online": true
     },
@@ -339,32 +339,32 @@
       "online": false
     },
     "046": {
-      "how": "Tire a carga, sente e segure o botão de dormir até cochilar, num lugar seguro.",
+      "how": "Tire a carga, sente e segure o botão de dormir até cochilar, em um lugar seguro.",
       "missable": false,
       "online": false
     },
     "047": {
-      "how": "Fabrique botas num terminal e calce pelo menu de carga.",
+      "how": "Fabrique botas em um terminal e calce pelo menu de carga.",
       "missable": false,
       "online": false
     },
     "048": {
-      "how": "Entregue 700 itens. Vem naturalmente enquanto maximiza as instalações.",
+      "how": "Entregue 700 itens. Desbloqueada naturalmente ao maximizar as instalações.",
       "missable": false,
       "online": false
     },
     "049": {
-      "how": "Entregue 3.000 kg no total. Vem naturalmente.",
+      "how": "Entregue 3.000 kg no total. Desbloqueada naturalmente.",
       "missable": false,
       "online": false
     },
     "050": {
-      "how": "Percorra 80 km e depois conclua um pedido. Sai durante a história.",
+      "how": "Percorra 80 km e depois conclua um pedido. Desbloqueada durante a história.",
       "missable": false,
       "online": false
     },
     "051": {
-      "how": "Depois do Episódio 9, vá à instalação de Peter Englert, a oeste de Lake Knot City, e ache a casa do Higgs.",
+      "how": "Após o Episódio 9, vá à instalação de Peter Englert, a oeste de Lake Knot City, e encontre a casa do Higgs.",
       "missable": false,
       "online": false
     },
@@ -374,12 +374,12 @@
       "online": false
     },
     "053": {
-      "how": "Ache um portador na metade leste da Região Central, dê curtidas, coloque carga na frente dele e aceite o item que ele oferecer.",
+      "how": "Encontre um portador na metade leste da Região Central, dê curtidas, coloque carga na frente dele e aceite o item que ele oferecer.",
       "missable": false,
       "online": false
     },
     "054": {
-      "how": "Quando o BB chorar, por exemplo depois de um tombo, segure para pegar ele e embale até parar.",
+      "how": "Quando o BB chorar, por exemplo após uma queda, segure-o e embale-o até ele parar.",
       "missable": false,
       "online": false
     },
@@ -414,12 +414,12 @@
       "online": false
     },
     "061": {
-      "how": "Chegue ao nível 1 de elo social (Bridge Link). É online e libera depois do Pedido 9.",
+      "how": "Atinja o nível 1 de elo social (Bridge Link). É online e libera depois do Pedido 9.",
       "missable": false,
       "online": true
     },
     "062": {
-      "how": "Fabrique todas as armas e equipamentos, leve cada um na mochila e dirija cada veículo uma vez. Um projeto de triciclo vem do chip de memória nº 31.",
+      "how": "Fabrique todas as armas e equipamentos, leve cada um na mochila e dirija cada veículo uma vez. Um projeto de triciclo é obtido no chip de memória nº 31.",
       "missable": false,
       "online": false
     }

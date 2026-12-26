@@ -2,13 +2,13 @@
   "appId": 3107070,
   "name": "THE JOY OF CREATION Demo",
   "updatedAt": "2026-12-24",
-  "summary": "São 8 conquistas em uma única noite, a do escritório. Várias saem errando de propósito; o que mais pega é vencer a noite e trocar 100 fusíveis.",
+  "summary": "São 8 conquistas em uma única noite, a do escritório. Várias dependem de erros intencionais. As mais difíceis são vencer a noite e trocar 100 fusíveis.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
-      "title": "Aprenda errando",
-      "body": "Nas primeiras tentativas, faça de propósito as conquistas de erro: use a lanterna vazia, ilumine o lado errado do Freddy, deixe a energia acabar, provoque o Bonnie e aperte Esc num susto.",
+      "title": "Erros intencionais",
+      "body": "Nas primeiras tentativas, obtenha as conquistas de erro: use a lanterna vazia, ilumine o lado errado do Freddy, esgote a energia, provoque o Bonnie e pressione Esc durante um susto.",
       "achievements": [
         "D_OF_EmptyFlashlight",
         "D_OF_FlashWrongSide",
@@ -19,16 +19,16 @@
       "warnings": []
     },
     {
-      "title": "Vença a noite",
-      "body": "Agora jogue a sério. Cuide primeiro do Foxy e da Chica, que matam, e depois ilumine o Freddy, que precisa levar luz 12 vezes. Ande sempre com um fusível reserva.",
+      "title": "Conclusão da noite",
+      "body": "Priorize o Foxy e a Chica, que matam, e depois ilumine o Freddy, que deve receber luz 12 vezes. Mantenha sempre um fusível reserva.",
       "achievements": [
         "D_OF_FinishOffice"
       ],
       "warnings": []
     },
     {
-      "title": "Limpeza das contagens",
-      "body": "Complete o que faltar das contagens: 10 mortes e 100 fusíveis. Os dois vão subindo naturalmente enquanto você tenta vencer.",
+      "title": "Contadores restantes",
+      "body": "Complete as contagens: 10 mortes e 100 fusíveis. Ambas avançam durante as tentativas.",
       "achievements": [
         "D_OF_10Deaths",
         "D_OF_100Fuses"
@@ -38,22 +38,22 @@
   ],
   "achievements": {
     "D_OF_EmptyFlashlight": {
-      "how": "Gaste a lanterna até zerar a carga (ela aguenta uns 6 usos) e tente acendê-la mais uma vez.",
+      "how": "Use a lanterna até esgotar a carga (cerca de 6 usos) e tente acendê-la mais uma vez.",
       "missable": false,
       "online": false
     },
     "D_OF_FlashWrongSide": {
-      "how": "Quando achar o Freddy na câmera, jogue a luz para o lado oposto ao que ele está.",
+      "how": "Ao localizar o Freddy na câmera, ilumine o lado oposto ao dele.",
       "missable": false,
       "online": false
     },
     "D_OF_NoPower": {
-      "how": "Deixe a energia principal da sala acabar, sem trocar o fusível dela. Isso encerra a noite.",
+      "how": "Deixe a energia principal da sala esgotar, sem trocar o fusível. Isso encerra a noite.",
       "missable": false,
       "online": false
     },
     "D_OF_BonniePunch": {
-      "how": "Ache o Bonnie nas câmeras, vá até o ponto correspondente na sala e jogue a luz nele. O soco atordoa você e drena a lanterna.",
+      "how": "Encontre o Bonnie nas câmeras, vá até o ponto correspondente na sala e jogue a luz nele. O soco atordoa você e drena a lanterna.",
       "missable": false,
       "online": false,
       "steps": [
@@ -63,12 +63,12 @@
       ]
     },
     "D_GEN_TryPause": {
-      "how": "Aperte Esc logo depois que um jumpscare começar, como se fosse fugir do susto.",
+      "how": "Pressione Esc logo depois que um jumpscare começar, como se fosse fugir do susto.",
       "missable": false,
       "online": false
     },
     "D_OF_10Deaths": {
-      "how": "Morra 10 vezes. As mortes das tentativas de vencer a noite já ajudam; se faltar, deixe a energia acabar de propósito.",
+      "how": "Morra 10 vezes. As mortes das tentativas de vencer a noite contam; se faltar, deixe a energia esgotar intencionalmente.",
       "missable": false,
       "online": false
     },
@@ -77,10 +77,10 @@
       "missable": false,
       "online": false,
       "steps": [
-        "Tenha sempre um fusível reserva na mão e troque o da energia principal quando a luz piscar.",
-        "Foxy: nas câmeras, mantenha o cursor nos olhos dele até sumir.",
-        "Chica: ache os cupcakes nas gavetas e armários e ilumine um por um.",
-        "Bonnie: não encare o rosto dele nem jogue luz nele.",
+        "Mantenha sempre um fusível reserva e troque o da energia principal quando a luz piscar.",
+        "Foxy: nas câmeras, mantenha o cursor nos olhos dele até que desapareça.",
+        "Chica: encontre os cupcakes nas gavetas e armários e ilumine um por um.",
+        "Bonnie: não olhe para o rosto dele nem o ilumine.",
         "Freddy: procure nos cantos das câmeras e ilumine o lado certo; na câmera de fora o lado é invertido."
       ]
     },

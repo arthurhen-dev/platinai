@@ -2,13 +2,13 @@
   "appId": 1771300,
   "name": "Kingdom Come: Deliverance II",
   "updatedAt": "2026-12-24",
-  "summary": "A platina do jogo base leva umas 200 horas e cabe numa história bem planejada. Os DLCs somam mais conquistas e o Hardcore pede uma segunda partida. O que mais pega são as 90% das missões, a Quaresma e os pontos sem volta.",
+  "summary": "A platina do jogo base leva cerca de 200 horas em uma campanha planejada. Os DLCs acrescentam conquistas e o Hardcore exige uma segunda partida. Os pontos críticos são as 90% das missões, a Quaresma e os pontos sem volta.",
   "playthroughs": 2,
   "estHours": 200,
   "stages": [
     {
       "title": "Região de Trosky",
-      "body": "Siga a história fazendo secundárias e tarefas antes do fim da missão 8, pensando na Quaresma desde o começo. Faça save manual antes de cada escolha.",
+      "body": "Conclua as missões secundárias e tarefas antes do fim da missão 8, respeitando a Quaresma desde o início. Faça um save manual antes de cada escolha.",
       "achievements": [
         "1",
         "41",
@@ -23,13 +23,13 @@
         "52"
       ],
       "warnings": [
-        "Depois da missão 8 o conteúdo de Trosky fica para trás.",
-        "Para a Quaresma, nada de carne nem de matar animais."
+        "Após a missão 8, o conteúdo de Trosky fica indisponível.",
+        "Para a Quaresma, não coma carne nem mate animais."
       ]
     },
     {
       "title": "Kuttenberg até o ponto sem volta",
-      "body": "Limpe secundárias e tarefas da região antes da missão 24, incluindo The Spark e Lost Honour.",
+      "body": "Conclua as missões secundárias e tarefas da região antes da missão 24, incluindo The Spark e Lost Honour.",
       "achievements": [
         "3",
         "4",
@@ -51,7 +51,7 @@
     },
     {
       "title": "Reta final",
-      "body": "Faça as últimas missões de olho no concílio e na taverna. Termine a história e confira se chegou a quase todas as missões.",
+      "body": "Nas últimas missões, atenção ao concílio e à taverna. Conclua a história e verifique o total de missões realizadas.",
       "achievements": [
         "44",
         "18",
@@ -60,12 +60,12 @@
         "23"
       ],
       "warnings": [
-        "O concílio e o encontro com Markvart só acontecem uma vez."
+        "O concílio e o encontro com Markvart ocorrem uma única vez."
       ]
     },
     {
-      "title": "Limpeza do jogo base",
-      "body": "Depois do fim, faça combate, economia, minijogos e as aleatórias. Aqui já pode caçar o coelho.",
+      "title": "Conclusão do jogo base",
+      "body": "Após o final, complete as conquistas de combate, economia, minijogos e as avulsas. O coelho já está disponível.",
       "achievements": [
         "5",
         "6",
@@ -93,7 +93,7 @@
     },
     {
       "title": "DLC Brushes with Death",
-      "body": "Faça um save manual antes de começar e antes de cada diálogo com o pintor. Os escudos ficam para o fim.",
+      "body": "Faça um save manual antes de iniciar e antes de cada diálogo com o pintor. Reserve os escudos para o final.",
       "achievements": [
         "54",
         "55",
@@ -108,12 +108,12 @@
         "64"
       ],
       "warnings": [
-        "O DLC não guarda save permanente a cada missão."
+        "O DLC não mantém um save permanente a cada missão."
       ]
     },
     {
       "title": "DLCs da Forja e do Mosteiro",
-      "body": "Na forja, não falhe as atividades únicas da guilda. No mosteiro, não cometa crimes e faça todos os opcionais, porque não dá para sair e voltar à vontade.",
+      "body": "Na forja, não falhe nas atividades únicas da guilda. No mosteiro, não cometa crimes e conclua todos os objetivos opcionais, porque a saída é restrita.",
       "achievements": [
         "65",
         "66",
@@ -137,18 +137,18 @@
         "84"
       ],
       "warnings": [
-        "Crime sério no mosteiro expulsa você e falha o DLC."
+        "Um crime grave no mosteiro causa expulsão e falha do DLC."
       ]
     },
     {
       "title": "Partida Hardcore",
-      "body": "Jogo novo no Hardcore com as 10 desvantagens. Salve com frequência e aprenda o golpe mestre cedo.",
+      "body": "Inicie um novo jogo no Hardcore com as 10 desvantagens. Salve com frequência e aprenda o golpe mestre no início.",
       "achievements": [
         "50",
         "51"
       ],
       "warnings": [
-        "Ative todas as desvantagens já no começo."
+        "Ative todas as desvantagens ao criar a partida."
       ]
     }
   ],
@@ -157,21 +157,21 @@
       "how": "Na missão principal 2, Easy Riders, vença Capon no treino de espada.",
       "missable": true,
       "online": false,
-      "when": "Só no treino da missão 2 (Easy Riders)."
+      "when": "Somente no treino da missão 2 (Easy Riders)."
     },
     "2": {
       "how": "Na missão 8, Necessary Evil, torture o prisioneiro e não revele a von Bergow o papel de Semine.",
       "missable": true,
       "online": false,
-      "when": "Só na missão 8, antes do ponto sem volta de Trosky."
+      "when": "Somente na missão 8, antes do ponto sem volta de Trosky."
     },
     "3": {
-      "how": "Vem pela história: mate Istvan Toth na missão 12, Storm.",
+      "how": "Desbloqueada durante a história: mate Istvan Toth na missão 12, Storm.",
       "missable": false,
       "online": false
     },
     "4": {
-      "how": "Vem pela história, ao chegar a Kuttenberg depois da missão 12.",
+      "how": "Desbloqueada durante a história, ao chegar a Kuttenberg depois da missão 12.",
       "missable": false,
       "online": false
     },
@@ -181,12 +181,12 @@
       "online": false
     },
     "6": {
-      "how": "Acerte um bandido na cabeça com balestra de uns 25 a 30 m. A missão do cobrador, à noite, é um bom momento.",
+      "how": "Acerte um bandido na cabeça com balestra de cerca de 25 a 30 m. A missão do cobrador, à noite, é um bom momento.",
       "missable": false,
       "online": false
     },
     "7": {
-      "how": "Atire num coelho com bombarda usando carga de dispersão. Estraga a Quaresma, então deixe para depois da história.",
+      "how": "Atire em um coelho com bombarda usando carga de dispersão. Estraga a Quaresma, então deixe para depois da história.",
       "missable": false,
       "online": false
     },
@@ -196,7 +196,7 @@
       "online": false
     },
     "9": {
-      "how": "Mate furtivamente um guarda que esteja te procurando.",
+      "how": "Mate furtivamente um guarda que esteja procurando você.",
       "missable": false,
       "online": false
     },
@@ -211,7 +211,7 @@
       "online": false
     },
     "12": {
-      "how": "Termine a secundária do Vira-lata (Mutt).",
+      "how": "Conclua a secundária do Vira-lata (Mutt).",
       "missable": false,
       "online": false
     },
@@ -234,22 +234,22 @@
       "how": "Na missão 19, The Feast, controlando Godwin, derrube os inimigos rápido e salve o irmão dele.",
       "missable": true,
       "online": false,
-      "when": "Só no banquete de The Feast: se o irmão de Godwin morrer e a missão seguir, perde."
+      "when": "Somente no banquete de The Feast. Fica indisponível se o irmão de Godwin morrer e a missão seguir."
     },
     "17": {
       "how": "Durante a missão 17, ajude Rosa a terminar o livro.",
       "missable": true,
       "online": false,
-      "when": "Só durante a missão Taking French Leave: ajude Rosa a terminar o livro ali."
+      "when": "Somente durante a missão Taking French Leave. Ajude Rosa a concluir o livro."
     },
     "18": {
       "how": "Na missão 25, The Italian Job, passe pelo concílio escolhendo as falas certas e sem acrescentar diálogo a mais.",
       "missable": true,
       "online": false,
-      "when": "Só no concílio da missão 25: uma fala errada estraga."
+      "when": "Somente no concílio da missão 25. Uma fala incorreta invalida a conquista."
     },
     "19": {
-      "how": "Faça a tarefa da peregrinação e reze num santuário. Basta uma vez.",
+      "how": "Faça a tarefa da peregrinação e reze em um santuário. Basta uma vez.",
       "missable": false,
       "online": false
     },
@@ -264,7 +264,7 @@
       "online": false
     },
     "22": {
-      "how": "Termine a missão 32, Judgement Day.",
+      "how": "Conclua a missão 32, Judgement Day.",
       "missable": false,
       "online": false
     },
@@ -272,7 +272,7 @@
       "how": "Conclua cerca de 90% das missões (o guia cita 112: 32 principais, 38 secundárias e 42 tarefas). Não mate aldeões pacíficos.",
       "missable": true,
       "online": false,
-      "when": "Secundárias somem depois das missões principais 8 e 24, e as falhadas não voltam."
+      "when": "As missões secundárias ficam indisponíveis após as missões principais 8 e 24, e as que falham não retornam."
     },
     "24": {
       "how": "Perca dinheiro pagando multas (o guia indica que 1.000 groschen já bastam). Depois recarregue o save.",
@@ -285,7 +285,7 @@
       "online": false
     },
     "26": {
-      "how": "Desmaie bêbado e torça para furtarem seus sapatos. É aleatório, repita.",
+      "how": "Desmaie bêbado até que furtem seus sapatos. É aleatório; repita se necessário.",
       "missable": false,
       "online": false
     },
@@ -293,28 +293,28 @@
       "how": "Na missão 7, encontre o verdadeiro lorde de Nebakov na cadeia.",
       "missable": true,
       "online": false,
-      "when": "Só durante a missão 7."
+      "when": "Somente durante a missão 7."
     },
     "28": {
-      "how": "Zere a história sem comer carne e sem matar animais. Confira os contadores em Player > Statistics. Sopa de panela das casas pode; lobos dá para nocautear.",
+      "how": "Conclua a história sem comer carne e sem matar animais. Confira os contadores em Player > Statistics. Sopa de panela das casas pode; lobos é possível nocautear.",
       "missable": true,
       "online": false,
-      "when": "Uma carne comida ou um animal morto antes do fim estraga a partida."
+      "when": "Comer carne ou matar um animal antes do fim invalida a partida."
     },
     "29": {
       "how": "Na missão 11, derrube uma pedra das ameias sobre um inimigo. Há outra chance na missão 27.",
       "missable": true,
       "online": false,
-      "when": "Só nas missões 11 e 27."
+      "when": "Somente nas missões 11 e 27."
     },
     "30": {
       "how": "Na missão 23, vença o duelo contra o Diabo Seco e abra o portão sem ser visto.",
       "missable": true,
       "online": false,
-      "when": "Só na missão 23: se for descoberto, perde."
+      "when": "Somente na missão 23. Fica indisponível se você for descoberto."
     },
     "31": {
-      "how": "Depois da missão 5, recupere a Pedroca em Semine, pagando ou conversando.",
+      "how": "Após a missão 5, recupere a Pedroca em Semine, pagando ou conversando.",
       "missable": false,
       "online": false
     },
@@ -322,19 +322,19 @@
       "how": "Na missão 22, mate os três comandantes e resolva o paiol.",
       "missable": true,
       "online": false,
-      "when": "Só na missão 22."
+      "when": "Somente na missão 22."
     },
     "33": {
       "how": "Na secundária da briga entre os vilarejos, convença o bailio Thrush a encerrar a disputa.",
       "missable": true,
       "online": false,
-      "when": "Só na secundária: se resolver de outro jeito ou passar do ponto sem volta, perde."
+      "when": "Somente na missão secundária. Fica indisponível se você resolvê-la de outra forma ou passar do ponto sem volta."
     },
     "34": {
       "how": "Na missão Lost Honour, vença Zavish nas três disciplinas.",
       "missable": true,
       "online": false,
-      "when": "Só durante a missão Lost Honour."
+      "when": "Somente durante a missão Lost Honour."
     },
     "35": {
       "how": "Quebre o escudo de um inimigo batendo com machado. Emboscadas de estrada servem.",
@@ -345,19 +345,19 @@
       "how": "Na missão do amado de Victoria, pegue Black no colo e leve até a floresta.",
       "missable": true,
       "online": false,
-      "when": "Só nessa missão: se não carregar Black, perde."
+      "when": "Somente nessa missão. Fica indisponível se você não carregar Black."
     },
     "37": {
       "how": "Na missão 30, encontre Markvart von Aulitz na taverna.",
       "missable": true,
       "online": false,
-      "when": "Só na missão 30."
+      "when": "Somente na missão 30."
     },
     "38": {
       "how": "Na tarefa das Striped Tonies, pendure roupa íntima na taverna.",
       "missable": true,
       "online": false,
-      "when": "Só durante essa tarefa; some nos pontos sem volta."
+      "when": "Somente durante essa tarefa. Fica indisponível nos pontos sem volta."
     },
     "39": {
       "how": "Vença o torneio de tiro dos mineradores acertando os 11 alvos, na dificuldade mais alta, com balestra.",
@@ -365,27 +365,27 @@
       "online": false
     },
     "40": {
-      "how": "Vença três confrontos enquanto sangra. Dá para forçar puxando briga na cidade.",
+      "how": "Vença três confrontos enquanto sangra. É possível provocar brigas na cidade.",
       "missable": false,
       "online": false
     },
     "41": {
-      "how": "Vem pela história, depois da missão 4.",
+      "how": "Desbloqueada durante a história, depois da missão 4.",
       "missable": false,
       "online": false
     },
     "42": {
-      "how": "Vem pela história, depois da missão 6.",
+      "how": "Desbloqueada durante a história, depois da missão 6.",
       "missable": false,
       "online": false
     },
     "43": {
-      "how": "Vem pela história, depois da missão 15.",
+      "how": "Desbloqueada durante a história, depois da missão 15.",
       "missable": false,
       "online": false
     },
     "44": {
-      "how": "Vem pela história na missão 24.",
+      "how": "Desbloqueada na missão 24.",
       "missable": false,
       "online": false
     },
@@ -403,26 +403,26 @@
       "how": "Na missão 7, pague 150 groschen à herbolária Bozhena antes que Hans pague por você.",
       "missable": true,
       "online": false,
-      "when": "Só na missão 7, antes de Hans pagar."
+      "when": "Somente na missão 7, antes de Hans pagar."
     },
     "48": {
       "how": "Na secundária The Spark, mate Goliath para falhar a missão, volte à panela da guilda e ponha o barril de pólvora no fogo. Depois recarregue o save.",
       "missable": true,
       "online": false,
-      "when": "Só em The Spark (linha Feast for the Poor e The Thieves' Code); perde se Goliath morrer antes."
+      "when": "Somente em The Spark (linha Feast for the Poor e The Thieves' Code). Fica indisponível se Goliath morrer antes."
     },
     "50": {
-      "how": "Zere a história numa partida no modo Difícil (Hardcore), com as 10 desvantagens ativas para já levar a outra.",
+      "how": "Conclua a história em uma partida no modo Difícil (Hardcore), com as 10 desvantagens ativas para já levar a outra.",
       "missable": false,
       "online": false
     },
     "51": {
-      "how": "Zere a história no Hardcore com todas as 10 desvantagens ligadas desde o começo.",
+      "how": "Conclua a história no Hardcore com as 10 desvantagens ativas desde o início.",
       "missable": false,
       "online": false
     },
     "52": {
-      "how": "Faça Horses for Courses com Bibrek, no acampamento dos nômades em Trosky, e some 150 pontos no tiro montado. Os pontos acumulam entre corridas.",
+      "how": "Conclua Horses for Courses com Bibrek, no acampamento dos nômades em Trosky, e acumule 150 pontos no tiro montado. Os pontos são somados entre corridas.",
       "missable": false,
       "online": false
     },
@@ -435,7 +435,7 @@
       "how": "Na missão Root of Evil, prepare a decocção de mandrágora do Henry na melhor qualidade (Alquimia 16, Secret of Secrets e sálvia fresca). Só a Forte não serve.",
       "missable": true,
       "online": false,
-      "when": "Só no objetivo do remédio em Root of Evil."
+      "when": "Somente no objetivo do remédio em Root of Evil."
     },
     "55": {
       "how": "Em Unveiling, passe na checagem de Oratória para pegar o crânio do pintor e enterre-o no túmulo de Voyta, a sudoeste de Kuttenberg.",
@@ -447,19 +447,19 @@
       "how": "Em Unveiling, solte Chrudosh sem matar os bandidos e depois diga a Stihlau que o encontrou.",
       "missable": true,
       "online": false,
-      "when": "Só em Unveiling: matar os bandidos ou errar a ordem faz perder."
+      "when": "Somente em Unveiling. Matar os bandidos ou errar a ordem torna a conquista indisponível."
     },
     "57": {
-      "how": "Em Man Proposes, reforje a espada do louco, devolva, passe umas 24 horas longe do abrigo e investigue o enforcado.",
+      "how": "Em Man Proposes, reforje a espada do louco, devolva, passe cerca de 24 horas longe do abrigo e investigue o enforcado.",
       "missable": true,
       "online": false,
-      "when": "Só em Man Proposes e sob essas condições."
+      "when": "Somente em Man Proposes, nessas condições."
     },
     "58": {
       "how": "Em Stained Honour, cumpra o objetivo opcional e pinte por cima do quadro do bailio em Pschitoky.",
       "missable": true,
       "online": false,
-      "when": "É opcional em Stained Honour: se fechar a missão sem fazer, perde."
+      "when": "Opcional em Stained Honour. Fica indisponível ao concluir a missão sem cumpri-la."
     },
     "59": {
       "how": "Em Man Proposes e God Disposes, escolha as falas certas com o pintor e esgote as opções na segunda.",
@@ -471,21 +471,21 @@
       "how": "Em Source of Inspiration, passe em quatro checagens seguidas com a velha do lago Vidlak (cerca de Erudição 20 e Carisma 19). Salve antes.",
       "missable": true,
       "online": false,
-      "when": "Uma checagem falhada nessa conversa perde."
+      "when": "Falhar em uma checagem nessa conversa torna a conquista indisponível."
     },
     "61": {
       "how": "Em Portrait in Red, roube o elmo de Burkhard à noite sem matá-lo e minta ao pintor que ele morreu.",
       "missable": true,
       "online": false,
-      "when": "Só em Portrait in Red: se matar Burkhard, perde."
+      "when": "Somente em Portrait in Red. Fica indisponível se você matar Burkhard."
     },
     "62": {
-      "how": "Termine a história do DLC Brushes with Death.",
+      "how": "Conclua a história do DLC Brushes with Death.",
       "missable": false,
       "online": false
     },
     "63": {
-      "how": "Repinte um escudo de cada tipo: pavês, cavaleiro, heater e redondo (os redondos vêm de bandidos cumanos).",
+      "how": "Repinte um escudo de cada tipo: pavês, cavaleiro, heater e redondo (os redondos são obtidos de bandidos cumanos).",
       "missable": false,
       "online": false
     },
@@ -495,7 +495,7 @@
       "online": false
     },
     "65": {
-      "how": "Termine a linha do DLC Legacy of the Forge consertando o relógio de Kuttenberg.",
+      "how": "Conclua a linha do DLC Legacy of the Forge consertando o relógio de Kuttenberg.",
       "missable": false,
       "online": false
     },
@@ -523,45 +523,45 @@
       "how": "Em Martin's Dream, escolha a aposta no diálogo e vença o guarda Sanguessuga a cavalo.",
       "missable": true,
       "online": false,
-      "when": "Se resolver a situação de outro jeito, a corrida não acontece."
+      "when": "Se a situação for resolvida de outra forma, a corrida não acontece."
     },
     "71": {
       "how": "No torneio de arco Two Brothers, visite o bailio depois de falar com Raven e acalme Koniash sem luta.",
       "missable": true,
       "online": false,
-      "when": "Atividade única da guilda: se falhar, não repete."
+      "when": "Atividade única da guilda. Não se repete em caso de falha."
     },
     "72": {
       "how": "No contrato de furto Ragman's Dream, devolva os documentos ao Trapeiro.",
       "missable": true,
       "online": false,
-      "when": "Atividade única da guilda: se falhar, não repete."
+      "when": "Atividade única da guilda. Não se repete em caso de falha."
     },
     "73": {
       "how": "Na investigação Silent Partner, pegue as provas no subterrâneo sem matar nenhum dos quatro (nocautear pode).",
       "missable": true,
       "online": false,
-      "when": "Se alguém morrer, perde; a atividade não repete."
+      "when": "Fica indisponível se alguém morrer; a atividade não se repete."
     },
     "74": {
       "how": "Doe 2.000 groschen para o sino de Stará Kutná, espere três dias e olhe o sino entre 11h30 e 12h30. Pede a secundária The Mouth of Hell feita.",
       "missable": true,
       "online": false,
-      "when": "Depende de a doação aparecer e da janela de horário ao meio-dia."
+      "when": "Depende do surgimento da doação e do horário do meio-dia."
     },
     "75": {
       "how": "Na investigação Warlock's Riddle, entregue o item de Bushek ao alquimista e receba o pagamento.",
       "missable": true,
       "online": false,
-      "when": "Atividade única da guilda: se falhar, não repete."
+      "when": "Atividade única da guilda. Não se repete em caso de falha."
     },
     "76": {
-      "how": "Termine a história de Mysteria Ecclesiae em The Time has Come.",
+      "how": "Conclua a história de Mysteria Ecclesiae em The Time has Come.",
       "missable": false,
       "online": false
     },
     "77": {
-      "how": "Sai sozinha em Seek and you Shall Find, ao examinar o túmulo de Boleslav.",
+      "how": "Desbloqueada automaticamente em Seek and you Shall Find, ao examinar o túmulo de Boleslav.",
       "missable": false,
       "online": false
     },
@@ -569,43 +569,43 @@
       "how": "Em Prevention, faça o objetivo opcional e monte a máscara da peste.",
       "missable": true,
       "online": false,
-      "when": "Se ignorar a missão, ela some."
+      "when": "Fica indisponível se a missão for ignorada."
     },
     "79": {
       "how": "Dê o anti-inflamatório a Maddie, em Our Old Bread leve o livro e oito lagostins a Denes e os ninhos ao despenseiro, depois dê uma poção ao irmão Vincent e passe nas checagens.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça cada etapa assim que ela aparecer."
+      "when": "Classificada como perdível pelos guias. Conclua cada etapa assim que surgir."
     },
     "80": {
       "how": "Interaja várias vezes com o gato da biblioteca, olhando o canto depois de cada missão.",
       "missable": true,
       "online": false,
-      "when": "O gato só aparece às vezes; depois do DLC, voltar custa 300 groschen."
+      "when": "O gato aparece ocasionalmente. Após o DLC, o retorno custa 300 groschen."
     },
     "81": {
-      "how": "Em Anamnesis, ache o irmão Voyta atrás da porta trancada da adega e peça piadas até acabarem.",
+      "how": "Em Anamnesis, encontre o irmão Voyta atrás da porta trancada da adega e peça piadas até esgotá-las.",
       "missable": true,
       "online": false,
-      "when": "Só durante esse objetivo de Anamnesis."
+      "when": "Somente durante esse objetivo de Anamnesis."
     },
     "82": {
       "how": "Em To Dust you Shan't Return, examine o cabelo do corpo mais novo e escolha provar o pó.",
       "missable": true,
       "online": false,
-      "when": "Se escolher voltar, perde."
+      "when": "Fica indisponível se você escolher voltar."
     },
     "83": {
-      "how": "Em Our Old Bread, deixe um lagostim te beliscar com a vida quase no fim.",
+      "how": "Em Our Old Bread, deixe um lagostim beliscar você com a vida quase no fim.",
       "missable": true,
       "online": false,
-      "when": "Os lagostins só aparecem num objetivo opcional de Our Old Bread."
+      "when": "Os lagostins aparecem somente em um objetivo opcional de Our Old Bread."
     },
     "84": {
       "how": "Não seja pego por guardas em todo o DLC. Ser perseguido pode, e a escolta forçada de Seek and you Shall Find não conta.",
       "missable": true,
       "online": false,
-      "when": "Se um guarda te parar até o fim do DLC, perde."
+      "when": "Fica indisponível se um guarda parar você até o fim do DLC."
     }
   },
   "sources": [

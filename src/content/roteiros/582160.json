@@ -2,13 +2,13 @@
   "appId": 582160,
   "name": "Assassin's Creed Origins",
   "updatedAt": "2026-12-24",
-  "summary": "A platina do jogo base leva de 50 a 70 horas em uma jogada, e o 100% da Steam ainda pede as duas DLCs de história e o Discovery Tour. Nenhuma conquista é perdível segundo os guias. O mais demorado é concluir todos os locais.",
+  "summary": "A platina do jogo base leva de 50 a 70 horas em uma campanha. Os 100% da Steam exigem também as duas DLCs de história e o Discovery Tour. Segundo os guias, nenhuma conquista pode ser perdida. A mais demorada é concluir todos os locais.",
   "playthroughs": 1,
   "estHours": 75,
   "stages": [
     {
       "title": "História principal e habilidades",
-      "body": "Siga a campanha e compre cedo Alvorecer e Anoitecer, os dardos, Domar Animais, o Arco de Predador aprimorado e uma habilidade de mestre. Vá guardando bugigangas sem vender.",
+      "body": "Avance pela campanha e compre cedo Alvorecer e Anoitecer, os dardos, Domar Animais, o Arco de Predador aprimorado e uma habilidade de mestre. Guarde as bugigangas sem vendê-las.",
       "achievements": [
         "001",
         "002",
@@ -33,12 +33,12 @@
         "048"
       ],
       "warnings": [
-        "Só venda as bugigangas quando tiver mais de 100 de uma vez, para não precisar juntar tudo de novo."
+        "Venda as bugigangas somente com mais de 100 acumuladas, para evitar repetir a coleta."
       ]
     },
     {
       "title": "Combate, arena e corridas",
-      "body": "Depois de subir de nível, limpe os desafios de luta, a arena, o Hipódromo, os elefantes e os navios.",
+      "body": "Após subir de nível, conclua os desafios de luta, a arena, o Hipódromo, os elefantes e os navios.",
       "achievements": [
         "015",
         "016",
@@ -57,8 +57,8 @@
       "warnings": []
     },
     {
-      "title": "Mundo aberto e limpeza",
-      "body": "Revele o mapa e feche os objetivos soltos. Deixe o Velhos Hábitos para depois da história.",
+      "title": "Conclusão do mundo aberto",
+      "body": "Revele o mapa e conclua os objetivos avulsos. Reserve Velhos Hábitos para depois da história.",
       "achievements": [
         "012",
         "014",
@@ -78,12 +78,12 @@
         "040"
       ],
       "warnings": [
-        "Jogadores relatam que antes do patch 1.0.5 concluir locais como Aya travava Velhos Hábitos. Com o jogo atualizado isso foi corrigido."
+        "Jogadores relatam que, antes do patch 1.0.5, concluir locais como Aya bloqueava Velhos Hábitos. A versão atualizada corrige o problema."
       ]
     },
     {
       "title": "DLC Os Ocultos",
-      "body": "Cerca de 6 horas. Faça a história da expansão e aproveite os guardas das fortalezas para os objetivos soltos.",
+      "body": "Duração aproximada: 6 horas. Conclua a história da expansão e use os guardas das fortalezas para os objetivos avulsos.",
       "achievements": [
         "051",
         "052",
@@ -95,12 +95,12 @@
         "058"
       ],
       "warnings": [
-        "Há relatos de Golpes Cirúrgicos e Novos Recrutas não destravarem. Mantenha o jogo atualizado e confira ao concluir."
+        "Há relatos de falha no desbloqueio de Golpes Cirúrgicos e Novos Recrutas. Mantenha o jogo atualizado e verifique ao concluir."
       ]
     },
     {
       "title": "DLC A Maldição dos Faraós",
-      "body": "Cerca de 8 horas. Termine a história da DLC, suba até o 55 e feche os locais de Serket.",
+      "body": "Duração aproximada: 8 horas. Conclua a história da DLC, atinja o nível 55 e complete os locais de Serket.",
       "achievements": [
         "062",
         "063",
@@ -113,7 +113,7 @@
     },
     {
       "title": "Discovery Tour",
-      "body": "É um modo separado, sem combate, aberto pelo menu principal. Faça os 20 passeios de Daily Life trocando de personagem.",
+      "body": "Modo separado, sem combate, acessado pelo menu principal. Conclua os 20 passeios de Daily Life, alternando o personagem.",
       "achievements": [
         "059",
         "060",
@@ -124,57 +124,57 @@
   ],
   "achievements": {
     "001": {
-      "how": "Vem com a história: termine o Prólogo.",
+      "how": "Desbloqueada durante a história: conclua o Prólogo.",
       "missable": false,
       "online": false
     },
     "002": {
-      "how": "Vem com a história: termine a missão \"Aya\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"Aya\".",
       "missable": false,
       "online": false
     },
     "003": {
-      "how": "Vem com a história: termine a missão \"Pompeu Magno\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"Pompeu Magno\".",
       "missable": false,
       "online": false
     },
     "004": {
-      "how": "Vem com a história: termine a missão \"As Mentiras do Escaravelho\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"As Mentiras do Escaravelho\".",
       "missable": false,
       "online": false
     },
     "005": {
-      "how": "Vem com a história: termine a missão \"A Hiena\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"A Hiena\".",
       "missable": false,
       "online": false
     },
     "006": {
-      "how": "Vem com a história: termine a missão \"As Mandíbulas do Crocodilo\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"As Mandíbulas do Crocodilo\".",
       "missable": false,
       "online": false
     },
     "007": {
-      "how": "Vem com a história: termine a missão \"A Face do Lagarto\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"A Face do Lagarto\".",
       "missable": false,
       "online": false
     },
     "008": {
-      "how": "Vem com a história: termine a missão \"Consequências\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"Consequências\".",
       "missable": false,
       "online": false
     },
     "009": {
-      "how": "Vem com a história: termine a missão \"Sequência de Sonhos\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"Sequência de Sonhos\".",
       "missable": false,
       "online": false
     },
     "010": {
-      "how": "Vem com a história: termine a missão \"A Pesagem Final\".",
+      "how": "Desbloqueada durante a história: conclua a missão \"A Pesagem Final\".",
       "missable": false,
       "online": false
     },
     "011": {
-      "how": "Vem com a última missão principal.",
+      "how": "Desbloqueada com a última missão principal.",
       "missable": false,
       "online": false
     },
@@ -199,17 +199,17 @@
       "online": false
     },
     "016": {
-      "how": "Numa luta contra chefe da arena, deixe pouca vida nele, encha a adrenalina e finalize com o Avassalamento.",
+      "how": "Em uma luta contra chefe da arena, deixe pouca vida nele, encha a adrenalina e finalize com o Avassalamento.",
       "missable": false,
       "online": false
     },
     "017": {
-      "how": "Fique em primeiro no total de um torneio do Hipódromo, como o \"Vitória Alada de Nice\", de três corridas. A corrida do tutorial não vale.",
+      "how": "Fique em primeiro no total de um torneio do Hipódromo, como o \"Vitória Alada de Nice\", de três corridas. A corrida do tutorial não conta.",
       "missable": false,
       "online": false
     },
     "018": {
-      "how": "Num torneio do Hipódromo, escolha um rival e jogue o carro contra ele várias vezes, principalmente nas curvas, até destruir.",
+      "how": "Em um torneio do Hipódromo, escolha um rival e jogue o carro contra ele várias vezes, principalmente nas curvas, até destruir.",
       "missable": false,
       "online": false
     },
@@ -229,7 +229,7 @@
       "online": false
     },
     "022": {
-      "how": "Visite os 5 locais de eremitas. Eles também contam como locais do mapa e dão ponto de habilidade.",
+      "how": "Visite os 5 locais de eremitas. Eles também contam como locais do mapa e concedem ponto de habilidade.",
       "missable": false,
       "online": false
     },
@@ -244,17 +244,17 @@
       "online": false
     },
     "025": {
-      "how": "Faça a secundária \"Dama do Massacre\", no Lago Mareótis, depois de \"Emboscada no Templo\" e da missão seguinte da linha. Termina numa luta de arena.",
+      "how": "Faça a secundária \"Dama do Massacre\", no Lago Mareótis, depois de \"Emboscada no Templo\" e da missão seguinte da linha. Termina em uma luta de arena.",
       "missable": false,
       "online": false
     },
     "026": {
-      "how": "Mate 10 inimigos seguidos sem ser visto. Ache um acampamento com a Senu e, à noite, elimine os que estão dormindo.",
+      "how": "Mate 10 inimigos seguidos sem ser visto. Encontre um acampamento com a Senu e, à noite, elimine os que estão dormindo.",
       "missable": false,
       "online": false
     },
     "027": {
-      "how": "Quebre 100 objetos, como vasos em tumbas e cidades e jarros em acampamentos. Sai sozinho.",
+      "how": "Quebre 100 objetos, como vasos em tumbas e cidades e jarros em acampamentos. Desbloqueada automaticamente.",
       "missable": false,
       "online": false
     },
@@ -274,7 +274,7 @@
       "online": false
     },
     "031": {
-      "how": "Acerte um dardo do sono num leão, dome e leve até um crocodilo.",
+      "how": "Acerte um dardo do sono em um leão, dome e leve até um crocodilo.",
       "missable": false,
       "online": false
     },
@@ -284,7 +284,7 @@
       "online": false
     },
     "033": {
-      "how": "Tire uma foto no modo foto em 5 territórios diferentes. Dá para fotografar controlando a Senu.",
+      "how": "Tire uma foto no modo foto em 5 territórios diferentes. É possível fotografar controlando a Senu.",
       "missable": false,
       "online": false
     },
@@ -294,12 +294,12 @@
       "online": false
     },
     "035": {
-      "how": "Some 30 minutos usando a Senu. Costuma sair naturalmente.",
+      "how": "Acumule 30 minutos usando a Senu. Costuma ocorrer naturalmente.",
       "missable": false,
       "online": false
     },
     "036": {
-      "how": "Nade 1,5 km, cavalgue 40 km e corra 10 km. Nadar e correr saem jogando; para o resto, use a montaria.",
+      "how": "Nade 1,5 km, cavalgue 40 km e corra 10 km. Nadar e correr avançam com o jogo normal; para o restante, use a montaria.",
       "missable": false,
       "online": false
     },
@@ -309,7 +309,7 @@
       "online": false
     },
     "038": {
-      "how": "Acenda a flecha numa fogueira e atire em jarros de óleo perto de inimigos. São 30 mortes, somadas ao longo do jogo.",
+      "how": "Acenda a flecha em uma fogueira e atire em jarros de óleo perto de inimigos. São 30 mortes, somadas ao longo do jogo.",
       "missable": false,
       "online": false
     },
@@ -319,7 +319,7 @@
       "online": false
     },
     "040": {
-      "how": "Conclua todos os locais do jogo base (394 no guia do PowerPyx). Termine a história antes. A Esfinge pede 50 sílicas das tumbas. O filtro do mapa mostra o que falta.",
+      "how": "Conclua todos os locais do jogo base (394 no guia do PowerPyx). Conclua a história antes. A Esfinge pede 50 sílicas das tumbas. O filtro do mapa mostra o que falta.",
       "missable": false,
       "online": false
     },
@@ -329,12 +329,12 @@
       "online": false
     },
     "042": {
-      "how": "Resolva um mistério de papiro, do começo ao tesouro.",
+      "how": "Resolva um mistério de papiro, do início ao tesouro.",
       "missable": false,
       "online": false
     },
     "043": {
-      "how": "Junte mais de 100 bugigangas (repetidas contam) e venda todas de uma vez. Não venda antes disso e faça um backup do save.",
+      "how": "Reúna mais de 100 bugigangas (repetidas contam) e venda todas ao mesmo tempo. Não venda antes disso e faça uma cópia do save.",
       "missable": false,
       "online": false
     },
@@ -344,7 +344,7 @@
       "online": false
     },
     "045": {
-      "how": "Chegue ao nível 20. Sai com a história e as secundárias.",
+      "how": "Atinja o nível 20. Desbloqueada com a história e as secundárias.",
       "missable": false,
       "online": false
     },
@@ -354,7 +354,7 @@
       "online": false
     },
     "047": {
-      "how": "Conclua 15 locais submersos. Sincronize mirantes perto do mar e dos rios, como o Lago Mareótis, para achar.",
+      "how": "Conclua 15 locais submersos. Para localizá-los, sincronize mirantes perto do mar e dos rios, como o Lago Mareótis.",
       "missable": false,
       "online": false
     },
@@ -379,7 +379,7 @@
       "online": false
     },
     "052": {
-      "how": "DLC Os Ocultos: faça 3 assassinatos saindo de tirolesas. Use a Senu para achar guardas embaixo dos cabos.",
+      "how": "DLC Os Ocultos: faça 3 assassinatos saindo de tirolesas. Use a Senu para localizar guardas sob os cabos.",
       "missable": false,
       "online": false
     },
@@ -409,7 +409,7 @@
       "online": false
     },
     "058": {
-      "how": "DLC Os Ocultos: termine a missão principal \"O Bem Maior\".",
+      "how": "DLC Os Ocultos: conclua a missão principal \"O Bem Maior\".",
       "missable": false,
       "online": false
     },
@@ -419,7 +419,7 @@
       "online": false
     },
     "060": {
-      "how": "No Discovery Tour, conclua os 20 passeios de Daily Life. Dá para escolher pelo passaporte no menu de pausa ou pelo mapa.",
+      "how": "No Discovery Tour, conclua os 20 passeios de Daily Life. É possível escolher pelo passaporte no menu de pausa ou pelo mapa.",
       "missable": false,
       "online": false
     },
@@ -449,12 +449,12 @@
       "online": false
     },
     "066": {
-      "how": "DLC Maldição dos Faraós: faça qualquer melhoria com Fragmentos de Estrela, que caem dos escorpiões grandes em Aaru, dois por vez. A aljava é a mais barata (20 fragmentos).",
+      "how": "DLC Maldição dos Faraós: faça qualquer melhoria com Fragmentos de Estrela, obtidos dos escorpiões grandes em Aaru, dois por vez. A aljava é a mais barata (20 fragmentos).",
       "missable": false,
       "online": false
     },
     "067": {
-      "how": "DLC Maldição dos Faraós: mate uma múmia com fogo. Os guardas com cara de cachorro nos trechos do Pós-vida perto do Vale dos Reis servem.",
+      "how": "DLC Maldição dos Faraós: mate uma múmia com fogo. Os guardas com cabeça de cachorro nos trechos do Pós-vida perto do Vale dos Reis são válidos.",
       "missable": false,
       "online": false
     }

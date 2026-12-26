@@ -3,24 +3,24 @@ import type { Achievement, PlatinumGuide, PlatinumStage } from "./types";
 
 /** Nome de cada fase, da mais comum para a mais rara, conforme quantas fases o jogo tem. */
 const PHASES = [
-  ["Do começo ao fim"],
-  ["Primeiros passos", "As mais raras"],
-  ["Primeiros passos", "Meio do caminho", "As mais raras"],
-  ["Primeiros passos", "Pegando o ritmo", "Reta avançada", "As mais raras"],
-  ["Primeiros passos", "Pegando o ritmo", "Meio do caminho", "Reta avançada", "As mais raras"],
-  ["Primeiros passos", "Pegando o ritmo", "Meio do caminho", "Mais fundo no jogo", "Reta avançada", "As mais raras"],
+  ["Todas as conquistas"],
+  ["Etapa inicial", "Mais raras"],
+  ["Etapa inicial", "Etapa intermediária", "Mais raras"],
+  ["Etapa inicial", "Etapa intermediária", "Etapa avançada", "Mais raras"],
+  ["Etapa inicial", "Etapa básica", "Etapa intermediária", "Etapa avançada", "Mais raras"],
+  ["Etapa inicial", "Etapa básica", "Etapa intermediária", "Etapa avançada", "Etapa final", "Mais raras"],
 ];
 /** Tamanho que dá para encarar de uma vez */
 const STEP = 8;
 
 const byEase = (a: Achievement, b: Achievement) => (b.percent ?? -1) - (a.percent ?? -1) || a.position - b.position;
 
-/** "Entre 12,0% e 40,5% dos jogadores têm estas." Só o que a Steam publica. */
+/** "Desbloqueadas por 12,0% a 40,5% dos jogadores." Só o que a Steam publica. */
 function share(list: Achievement[]): string {
   const known = list.flatMap((a) => (a.percent === null ? [] : [a.percent]));
-  if (!known.length) return "A Steam ainda não diz quantos jogadores têm estas.";
+  if (!known.length) return "Raridade não informada pela Steam.";
   const [low, high] = [rarity(Math.min(...known)), rarity(Math.max(...known))];
-  return low === high ? `${high} dos jogadores têm estas.` : `Entre ${low} e ${high} dos jogadores têm estas.`;
+  return low === high ? `${list.length === 1 ? "Desbloqueada" : "Desbloqueadas"} por ${high} dos jogadores.` : `Desbloqueadas por ${low} a ${high} dos jogadores.`;
 }
 
 /**
@@ -49,22 +49,22 @@ export function autoRoteiro(achievements: Achievement[]): PlatinumGuide {
   const stage = (title: string, body: string, list: Achievement[]): PlatinumStage[] => {
     if (!list.length) return [];
     const lose = list.filter((a) => a.missable && !a.unlocked).map((a) => a.name);
-    return [{ title, body, achievements: list.map((a) => a.apiName), warnings: lose.length ? [`Dá para perder: ${lose.join(", ")}. Faça antes de avançar na história.`] : [] }];
+    return [{ title, body, achievements: list.map((a) => a.apiName), warnings: lose.length ? [`${lose.length === 1 ? "Pode ser perdida" : "Podem ser perdidas"}: ${lose.join(", ")}. Conclua antes de avançar na história.`] : [] }];
   };
-  const steps = phases.map((p, i) => stage(p.title, count > 1 && i === 0 ? `São as mais comuns, então comece por aqui. ${share(p.list)}` : share(p.list), p.list));
+  const steps = phases.map((p, i) => stage(p.title, count > 1 && i === 0 ? `Conquistas mais comuns. ${share(p.list)}` : share(p.list), p.list));
   const last = steps.length > 1 ? steps.splice(-1) : [];
   return {
     status: "auto",
-    summary: "Montado com os dados da Steam: começa pelo que mais gente já fez e termina no mais raro.",
+    summary: "Roteiro gerado com dados da Steam, da conquista mais comum à mais rara.",
     playthroughs: null,
     estHours: null,
     stages: [
       ...steps.flat(),
-      ...stage("Colecionáveis", "Vá juntando enquanto joga, para não ter que voltar depois.", collectible),
-      ...stage("Online e com amigos", "Precisam de internet ou de outras pessoas. Combine com alguém.", online),
-      ...stage("Desafios", "Pedem habilidade ou uma regra especial. Deixe para quando dominar o jogo.", challenge),
+      ...stage("Colecionáveis", "Colete durante a campanha para evitar retornos.", collectible),
+      ...stage("Online ou cooperativas", "Exigem conexão com a internet ou outros jogadores.", online),
+      ...stage("Desafios", "Exigem habilidade ou condições específicas.", challenge),
       ...last.flat(),
-      ...stage("Para fechar", "Saem quando o resto estiver pronto.", final),
+      ...stage("Conclusão", "Desbloqueadas ao concluir as demais.", final),
     ],
     sources: [],
     updatedAt: "",

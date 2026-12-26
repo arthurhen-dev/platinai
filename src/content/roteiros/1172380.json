@@ -2,13 +2,13 @@
   "appId": 1172380,
   "name": "STAR WARS Jedi: Fallen Order",
   "updatedAt": "2026-12-24",
-  "summary": "Basta uma campanha, em qualquer dificuldade, mais a limpeza dos planetas, e a platina leva de 30 a 40 horas. Nenhuma conquista é perdível, porque dá para voltar a tudo depois do fim. O que mais pega é achar todos os coletáveis.",
+  "summary": "Uma campanha em qualquer dificuldade, mais a exploração dos planetas, com duração de 30 a 40 horas. Nenhuma conquista pode ser perdida, porque todas as áreas continuam acessíveis após o final. A maior dificuldade é encontrar todos os coletáveis.",
   "playthroughs": 1,
   "estHours": 35,
   "stages": [
     {
       "title": "História: começo e Bogano",
-      "body": "Siga a campanha até entrar na tripulação e achar a Câmara. Escaneie tudo que for novo e vá plantando as sementes que encontrar.",
+      "body": "Avance até entrar na tripulação e encontrar a Câmara. Escaneie todos os itens novos e plante as sementes encontradas.",
       "achievements": [
         "Achievement_GOSCC_7",
         "Achievement_GOSCC_8",
@@ -19,7 +19,7 @@
     },
     {
       "title": "História: Zeffo, Kashyyyk e Dathomir",
-      "body": "Avance pelos capítulos ganhando os poderes da Força. Os troféus desta etapa são quase todos da própria campanha.",
+      "body": "Avance pelos capítulos e obtenha os poderes da Força. Quase todas as conquistas desta etapa pertencem à campanha.",
       "achievements": [
         "Achievement_GOSCC_9",
         "Achievement_GOSCC_12",
@@ -35,7 +35,7 @@
     },
     {
       "title": "Habilidades de combate",
-      "body": "Com Empurrão, Puxão e os sabres novos, faça os objetivos de luta. Descansar num ponto de meditação traz os inimigos de volta.",
+      "body": "Conclua os objetivos de combate com Empurrão, Puxão e os novos sabres. Descansar em um ponto de meditação restaura os inimigos.",
       "achievements": [
         "Achievement_GOSCC_1",
         "Achievement_GOSCC_20",
@@ -51,12 +51,12 @@
         "Achievement_GOSCC_30"
       ],
       "warnings": [
-        "Há relatos de Não tão rápido travar para alguns jogadores. Vá conferindo se o progresso aparece."
+        "Há relatos de falha no progresso de Não tão rápido. Verifique o contador."
       ]
     },
     {
       "title": "Limpeza dos planetas",
-      "body": "Depois do fim, volte aos planetas com todos os poderes para baús, segredos, ecos, sementes e holomapas. Aproveite para pegar as criaturas lendárias.",
+      "body": "Após o final, retorne aos planetas com todos os poderes para obter baús, segredos, ecos, sementes e holomapas. Derrote também as criaturas lendárias.",
       "achievements": [
         "Achievement_GOSCC_2",
         "Achievement_GOSCC_3",
@@ -68,12 +68,12 @@
         "Achievement_GOSCC_33"
       ],
       "warnings": [
-        "Alguns jogadores relatam coletáveis que não contam para Colecionador. Vá conferindo o mapa planeta por planeta."
+        "Há relatos de coletáveis não contabilizados em Colecionador. Verifique o mapa de cada planeta."
       ]
     },
     {
       "title": "Personalização, varreduras e XP",
-      "body": "Feche o que sobrar: visuais, terrário, caçadores de recompensa, varredura dos inimigos e a árvore de habilidades.",
+      "body": "Complete os visuais, o terrário, os caçadores de recompensa, a varredura dos inimigos e a árvore de habilidades.",
       "achievements": [
         "Achievement_GOSCC_35",
         "Achievement_GOSCC_36",
@@ -83,13 +83,13 @@
         "Achievement_GOSCC_4"
       ],
       "warnings": [
-        "Há relatos de bug no terrário e nos caçadores de recompensa. Confira o contador antes de dar o jogo por encerrado."
+        "Há relatos de falha no terrário e nos caçadores de recompensa. Verifique os contadores."
       ]
     }
   ],
   "achievements": {
     "Achievement_GOSCC_1": {
-      "how": "Aprenda a Esquiva com Chute, espere o Phillak chutar você e devolva o chute. O bicho fica tonto quando bate numa parede, o que ajuda a acertar.",
+      "how": "Aprenda a Esquiva com Chute, espere o Phillak chutar você e devolva o chute. O animal fica tonto quando bate em uma parede, o que ajuda a acertar.",
       "missable": false,
       "online": false
     },
@@ -104,7 +104,7 @@
       "online": false
     },
     "Achievement_GOSCC_4": {
-      "how": "Compre todas as habilidades nos pontos de meditação. São 33 habilidades e pedem uns 50 pontos, então sobra um pouco de XP para farmar no fim.",
+      "how": "Compre todas as habilidades nos pontos de meditação. São 33 habilidades e cerca de 50 pontos; é necessário acumular um pouco de XP no final.",
       "missable": false,
       "online": false
     },
@@ -114,42 +114,42 @@
       "online": false
     },
     "Achievement_GOSCC_6": {
-      "how": "Termine a campanha, seis capítulos. Pode ser em qualquer dificuldade, inclusive Modo História.",
+      "how": "Conclua a campanha, seis capítulos. Pode ser em qualquer dificuldade, inclusive Modo História.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_7": {
-      "how": "Vem com a história, no começo, depois do primeiro encontro com a Segunda Irmã.",
+      "how": "Desbloqueada durante a história, após o primeiro encontro com a Segunda Irmã.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_8": {
-      "how": "Vem com a história: chegue à Câmara de Bogano e escaneie o círculo de pedras.",
+      "how": "Desbloqueada durante a história: chegue à Câmara de Bogano e escaneie o círculo de pedras.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_9": {
-      "how": "Vem com a história: resolva a Tumba de Eilram, em Zeffo.",
+      "how": "Desbloqueada durante a história: resolva a Tumba de Eilram, em Zeffo.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_10": {
-      "how": "Vem com a história: resolva o quebra-cabeça das esferas na Tumba de Miktrull.",
+      "how": "Desbloqueada durante a história: resolva o quebra-cabeça das esferas na Tumba de Miktrull.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_11": {
-      "how": "Vem com a história: leve o Astrium ao círculo de pedras da Câmara em Bogano.",
+      "how": "Desbloqueada durante a história: leve o Astrium ao círculo de pedras da Câmara em Bogano.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_12": {
-      "how": "Vem com a história em Kashyyyk, depois da luta contra stormtroopers e o AT-ST.",
+      "how": "Desbloqueada durante a história em Kashyyyk, depois da luta contra stormtroopers e o AT-ST.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_13": {
-      "how": "Vem com a história: vença a Nona Irmã na Árvore da Origem, em Kashyyyk.",
+      "how": "Desbloqueada durante a história: vença a Nona Irmã na Árvore da Origem, em Kashyyyk.",
       "missable": false,
       "online": false
     },
@@ -159,17 +159,17 @@
       "online": false
     },
     "Achievement_GOSCC_15": {
-      "how": "Vem com a história: vença o Gorgara em Dathomir.",
+      "how": "Desbloqueada durante a história: vença o Gorgara em Dathomir.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_16": {
-      "how": "Vem com a história: resolva o enigma dos cristais em Ilum e monte seu sabre.",
+      "how": "Desbloqueada durante a história: resolva o enigma dos cristais em Ilum e monte seu sabre.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_17": {
-      "how": "Vem com a história: vença o antigo Mestre Jedi na Tumba de Kujet.",
+      "how": "Desbloqueada durante a história: vença o antigo Mestre Jedi na Tumba de Kujet.",
       "missable": false,
       "online": false
     },
@@ -179,7 +179,7 @@
       "online": false
     },
     "Achievement_GOSCC_19": {
-      "how": "Apare 100 golpes ou tiros. Sai naturalmente jogando.",
+      "how": "Apare 100 golpes ou tiros. Desbloqueada com o jogo normal.",
       "missable": false,
       "online": false
     },
@@ -194,17 +194,17 @@
       "online": false
     },
     "Achievement_GOSCC_22": {
-      "how": "Com a Lentidão e o Puxão da Força (capítulo 3), faça o disparo do próprio inimigo acertar e matar ele. Só rebater com o sabre não conta.",
+      "how": "Com a Lentidão e o Puxão da Força (capítulo 3), faça o disparo do inimigo acertá-lo e matá-lo. Somente rebater com o sabre não conta.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_23": {
-      "how": "Faça 20 mortes com explosões usando o Empurrão nos foguetes e granadas. Os inimigos com lança-foguetes das Cavernas de Gelo de Zeffo rendem rápido.",
+      "how": "Mate 20 inimigos com explosões, usando o Empurrão em foguetes e granadas. Os inimigos com lança-foguetes das Cavernas de Gelo de Zeffo são os mais indicados.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_24": {
-      "how": "Invada um droide sonda e deixe ele matar um inimigo. A melhoria para invadir sondas aparece no capítulo 3, no Quartel Imperial.",
+      "how": "Invada um droide sonda e deixe-o matar um inimigo. A melhoria para invadir sondas aparece no capítulo 3, no Quartel Imperial.",
       "missable": false,
       "online": false
     },
@@ -239,12 +239,12 @@
       "online": false
     },
     "Achievement_GOSCC_31": {
-      "how": "Ache os 8 recipientes de estimulante do BD-1 espalhados pelos planetas.",
+      "how": "Encontre os 8 recipientes de estimulante do BD-1 espalhados pelos planetas.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_32": {
-      "how": "Ache as 10 sementes para o terrário da Mantis e espere as plantas crescerem. O crescimento leva tempo, então plante cedo.",
+      "how": "Encontre as 10 sementes para o terrário da Mantis e espere as plantas crescerem. O crescimento leva tempo, então plante cedo.",
       "missable": false,
       "online": false
     },
@@ -254,17 +254,17 @@
       "online": false
     },
     "Achievement_GOSCC_34": {
-      "how": "Ache os 19 registros criptografados de Cordova.",
+      "how": "Encontre os 19 registros criptografados de Cordova.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_35": {
-      "how": "Numa bancada, troque o padrão das cinco categorias de peças do sabre.",
+      "how": "Em uma bancada, troque o padrão das cinco categorias de peças do sabre.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_36": {
-      "how": "Troque o visual do traje e do poncho do Cal, do BD-1 e da Mantis. As aparências saem dos baús.",
+      "how": "Troque o visual do traje e do poncho do Cal, do BD-1 e da Mantis. As aparências são obtidas em baús.",
       "missable": false,
       "online": false
     },

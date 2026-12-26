@@ -2,13 +2,13 @@
   "appId": 1144200,
   "name": "Ready or Not",
   "updatedAt": "2026-12-24",
-  "summary": "São 76 conquistas entre o jogo base e os pacotes de missões, então para fechar tudo você precisa dos DLCs. Quase todas dizem na descrição o que fazer; a dificuldade é executar. O que mais pega é tirar S em todas as missões, terminar no Difícil e fechar o Ironman sem perder ninguém.",
+  "summary": "São 76 conquistas entre o jogo base e os pacotes de missões; a lista completa exige os DLCs. Quase todas indicam o objetivo na descrição. As mais difíceis são a nota S em todas as missões, a campanha no Difícil e o Ironman sem perdas.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Quartel e primeiras missões",
-      "body": "Faça o treinamento, tome café demais e olhe o armário de provas. Depois use Thank You, Come Again, que é curta, para as conquistas de regra: só ordens, sem armas e sem colete.",
+      "body": "Conclua o treinamento, beba café em excesso e examine o armário de provas. Em seguida, use Thank You, Come Again, uma missão curta, para as conquistas com restrições: somente ordens, sem armas e sem colete.",
       "achievements": [
         "ACHIEVEMENT_A37",
         "ACHIEVEMENT_A39",
@@ -22,7 +22,7 @@
     },
     {
       "title": "Campanha com C+",
-      "body": "Jogue as 18 missões do jogo base na dificuldade Padrão, algemando todo mundo e recolhendo provas. As bombas e as fitas de áudio já podem sair no caminho.",
+      "body": "Conclua as 18 missões do jogo base na dificuldade Padrão, algemando todos e recolhendo provas. Colete também as bombas e as fitas de áudio.",
       "achievements": [
         "ACHIEVEMENT_A1",
         "ACHIEVEMENT_A2",
@@ -39,7 +39,7 @@
     },
     {
       "title": "Desafios e contadores",
-      "body": "Repita missões curtas trocando o equipamento: aríete, Lockpick Gun, Mirrorgun, M320 e C2. Dê à equipe a ordem de arrombar tudo e misture com os desafios de uma arma só.",
+      "body": "Repita missões curtas com equipamentos diferentes: aríete, Lockpick Gun, Mirrorgun, M320 e C2. Ordene que a equipe arrombe todas as portas e combine com os desafios de arma única.",
       "achievements": [
         "ACHIEVEMENT_A9",
         "ACHIEVEMENT_A10",
@@ -60,12 +60,12 @@
         "ACHIEVEMENT_A11"
       ],
       "warnings": [
-        "O Diabo pede matar um civil e mandar a equipe matar você. Faça em uma partida descartável, nunca no Ironman."
+        "O Diabo exige matar um civil e ordenar que a equipe mate você. Use uma partida separada, nunca o Ironman."
       ]
     },
     {
       "title": "Nota S, Difícil e Ironman",
-      "body": "A parte séria. Com os mapas decorados, busque S em tudo, depois Difícil sem se preocupar com nota. Deixe o Ironman por último e tente já sem perder ninguém, para levar duas de uma vez.",
+      "body": "Com os mapas memorizados, obtenha S em todas as missões e conclua a campanha no Difícil, sem exigência de nota. Deixe o Ironman por último e jogue sem perdas para desbloquear duas conquistas de uma vez.",
       "achievements": [
         "ACHIEVEMENT_A6",
         "ACHIEVEMENT_A35",
@@ -73,12 +73,12 @@
         "ACHIEVEMENT_A8"
       ],
       "warnings": [
-        "No Ironman a morte encerra a campanha. Perder um policial já tira O Eremita daquela tentativa."
+        "No Ironman, a morte encerra a campanha. A perda de um policial elimina O Eremita daquela tentativa."
       ]
     },
     {
       "title": "Home Invasion e Dark Waters",
-      "body": "Os dois DLCs têm três missões cada. Em cada um: termine com C+, faça os desafios de cada mapa e volte para o S.",
+      "body": "Cada DLC tem três missões. Em cada um, conclua com C+, complete os desafios do mapa e retorne para a nota S.",
       "achievements": [
         "ACHIEVEMENT_A15",
         "ACHIEVEMENT_A16",
@@ -103,7 +103,7 @@
     },
     {
       "title": "Boiling Point e The Fifth Gate",
-      "body": "Mesmo esquema: C+ primeiro, desafios depois, S no fim. As escoltas pedem partidas diferentes, porque uma exige não tocar em ninguém e a outra exige neutralizar quatro.",
+      "body": "Siga a mesma ordem: C+, desafios e nota S. As escoltas exigem partidas separadas: uma proíbe contato e a outra exige neutralizar quatro pessoas.",
       "achievements": [
         "ACHIEVEMENT_A58",
         "ACHIEVEMENT_A59",
@@ -131,7 +131,7 @@
   ],
   "achievements": {
     "ACHIEVEMENT_A37": {
-      "how": "Termine o treinamento. É a melhor primeira coisa a fazer.",
+      "how": "Conclua o treinamento. É o primeiro passo recomendado.",
       "missable": false,
       "online": null
     },
@@ -151,47 +151,47 @@
       "online": null
     },
     "ACHIEVEMENT_A57": {
-      "how": "Termine uma missão só dando ordens. Não use nada do seu equipamento e nem abra portas você mesmo. Thank You, Come Again é a mais fácil para isso.",
+      "how": "Conclua uma missão somente com ordens. Não use nenhum equipamento nem abra portas. Thank You, Come Again é a mais fácil.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A56": {
-      "how": "Termine uma missão sem disparar nenhuma arma, só com equipamento tático e pancada. Thank You, Come Again é a mais indicada.",
+      "how": "Conclua uma missão sem disparar nenhuma arma, só com equipamento tático e pancada. Thank You, Come Again é a mais indicada.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A41": {
-      "how": "Em Thank You, Come Again, tire o colete e o capacete e termine a missão. Ela é curta, então é repetir até dar.",
+      "how": "Em Thank You, Come Again, retire o colete e o capacete e conclua a missão. Ela é curta e pode ser repetida.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A1": {
-      "how": "Termine as três missões com nota C+ ou melhor, na dificuldade Padrão ou acima. Prender em vez de matar ajuda bastante na nota.",
+      "how": "Conclua as três missões com nota C+ ou melhor, na dificuldade Padrão ou acima. Prender em vez de matar ajuda bastante na nota.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A2": {
-      "how": "Termine as três missões com C+ ou melhor. Elephant e Relapse têm bombas, então aproveite para tentar as conquistas de desarme.",
+      "how": "Conclua as três missões com C+ ou melhor. Elephant e Relapse têm bombas, então aproveite para tentar as conquistas de desarme.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A3": {
-      "how": "Termine as quatro missões com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua as quatro missões com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A4": {
-      "how": "Termine as quatro missões com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua as quatro missões com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A5": {
-      "how": "Termine as quatro missões com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua as quatro missões com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A43": {
-      "how": "Em Elephant, desarme a segunda bomba em até 2 minutos depois da primeira. Ache as duas e limpe o caminho entre elas antes de mexer na primeira.",
+      "how": "Em Elephant, desarme a segunda bomba em até 2 minutos após a primeira. Localize as duas e libere o caminho entre elas antes de desarmar a primeira.",
       "missable": false,
       "online": null
     },
@@ -201,7 +201,7 @@
       "online": null
     },
     "ACHIEVEMENT_A42": {
-      "how": "Em A Lethal Obsession, ache e toque as 7 fitas de áudio. Estão espalhadas por todos os andares e algumas ficam bem escondidas.",
+      "how": "Em A Lethal Obsession, localize e toque as 7 fitas de áudio, distribuídas por todos os andares. Algumas ficam bem escondidas.",
       "missable": false,
       "online": null
     },
@@ -246,7 +246,7 @@
       "online": null
     },
     "ACHIEVEMENT_A52": {
-      "how": "Leve a Mirrorgun e olhe por baixo de 30 portas. É um bom hábito de qualquer jeito.",
+      "how": "Leve a Mirrorgun e olhe por baixo de 30 portas. É um bom hábito de qualquer forma.",
       "missable": false,
       "online": null
     },
@@ -261,7 +261,7 @@
       "online": null
     },
     "ACHIEVEMENT_A45": {
-      "how": "Dê à equipe a ordem de arrombar porta 20 vezes. Mande arrombar até as que você poderia abrir na mão.",
+      "how": "Ordene que a equipe arrombe uma porta 20 vezes, inclusive as que poderiam ser abertas normalmente.",
       "missable": false,
       "online": null
     },
@@ -271,12 +271,12 @@
       "online": null
     },
     "ACHIEVEMENT_A47": {
-      "how": "Prenda 50 pessoas no total. Civil conta, então algeme todo mundo.",
+      "how": "Prenda 50 pessoas no total. Civil conta, então algeme todos.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A48": {
-      "how": "Prenda 100 pessoas no total. Vem naturalmente se você algemar todo mundo em cada missão.",
+      "how": "Prenda 100 pessoas no total. Desbloqueada naturalmente ao algemar todos em cada missão.",
       "missable": false,
       "online": null
     },
@@ -286,7 +286,7 @@
       "online": null
     },
     "ACHIEVEMENT_A36": {
-      "how": "Libere cada uma das 12 características de policial. Vá demitindo e contratando gente no quartel até aparecerem todas.",
+      "how": "Libere cada uma das 12 características de policial. Demita e contrate policiais no quartel até todas aparecerem.",
       "missable": false,
       "online": null
     },
@@ -301,23 +301,23 @@
       "online": null
     },
     "ACHIEVEMENT_A6": {
-      "how": "Tire S em todas as missões do jogo base. Cumpra todos os objetivos, recolha as provas, não perca nenhum policial e prenda os suspeitos em vez de matar.",
+      "how": "Obtenha S em todas as missões do jogo base. Cumpra todos os objetivos, recolha as provas, não perca nenhum policial e prenda os suspeitos em vez de matar.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A35": {
-      "how": "Termine todas as missões do jogo base no Difícil. A nota não importa, basta sobreviver e concluir.",
+      "how": "Conclua todas as missões do jogo base no Difícil. A nota não importa, basta sobreviver e concluir.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A7": {
-      "how": "Termine o modo comandante com o Ironman ligado. Morreu, a campanha acaba, então jogue devagar, com escudo, granadas de luz e armas não letais.",
+      "how": "Conclua o modo comandante com o Ironman ativado. A morte encerra a campanha; avance com cautela, com escudo, granadas de luz e armas não letais.",
       "missable": true,
-      "when": "No Ironman a morte encerra a campanha: para tentar de novo, só começando outra.",
+      "when": "No Ironman, a morte encerra a campanha e exige outra.",
       "online": null
     },
     "ACHIEVEMENT_A8": {
-      "how": "Termine o Ironman sem perder um único policial. O truque do guia é deixar a equipe parada no ponto de entrada e fazer a missão sozinho. Sai junto com O Mundo.",
+      "how": "Conclua o Ironman sem perder nenhum policial. O guia recomenda deixar a equipe parada no ponto de entrada e fazer a missão sozinho. Desbloqueada em conjunto com O Mundo.",
       "steps": [
         "Escolha escudo, granadas de luz e armas não letais.",
         "Deixe a equipe parada no ponto de entrada.",
@@ -325,31 +325,31 @@
         "Avance sozinho e prenda um por vez."
       ],
       "missable": true,
-      "when": "Um único policial morto na campanha Ironman já perde: só começando outra.",
+      "when": "A morte de um único policial na campanha Ironman invalida a conquista e exige outra campanha.",
       "online": null
     },
     "ACHIEVEMENT_A15": {
-      "how": "Termine Dorms com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Home Invasion.",
+      "how": "Conclua Dorms com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Home Invasion.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A16": {
-      "how": "Termine Lawmaker com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Home Invasion.",
+      "how": "Conclua Lawmaker com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Home Invasion.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A17": {
-      "how": "Termine Narcos com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Home Invasion.",
+      "how": "Conclua Narcos com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Home Invasion.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A19": {
-      "how": "Em Narcos, use só pistolas letais. Não leve granada nem lançador.",
+      "how": "Em Narcos, use somente pistolas letais. Não leve granada nem lançador.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A20": {
-      "how": "Em Lawmaker, algeme todos os civis antes de neutralizar qualquer suspeito. Vá quieto e evite briga.",
+      "how": "Em Lawmaker, algeme todos os civis antes de neutralizar qualquer suspeito. Avance em silêncio e evite confrontos.",
       "missable": false,
       "online": null
     },
@@ -359,32 +359,32 @@
       "online": null
     },
     "ACHIEVEMENT_A23": {
-      "how": "Tire S nas três missões de Home Invasion: Dorms, Lawmaker e Narcos.",
+      "how": "Obtenha S nas três missões de Home Invasion: Dorms, Lawmaker e Narcos.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A24": {
-      "how": "Feche todas as outras conquistas de Home Invasion. Cai sozinha com a última.",
+      "how": "Conclua todas as outras conquistas de Home Invasion. Desbloqueada com a última.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A25": {
-      "how": "Termine Mirage at Sea com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Dark Waters.",
+      "how": "Conclua Mirage at Sea com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Dark Waters.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A26": {
-      "how": "Termine Leviathan com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Dark Waters.",
+      "how": "Conclua Leviathan com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Dark Waters.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A27": {
-      "how": "Termine 3 Letter Triad com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Dark Waters.",
+      "how": "Conclua 3 Letter Triad com C+ ou melhor, na dificuldade Padrão ou acima. É do DLC Dark Waters.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A29": {
-      "how": "Em Mirage at Sea, chegue ao Sah'id e prenda ele antes de sair a ordem para matar os civis. Nenhum civil pode morrer, então vá direto ao alvo.",
+      "how": "Em Mirage at Sea, alcance o Sah'id e prenda-o antes da ordem para matar os civis. Nenhum civil pode morrer; siga direto para o alvo.",
       "missable": false,
       "online": null
     },
@@ -404,37 +404,37 @@
       "online": null
     },
     "ACHIEVEMENT_A33": {
-      "how": "Ache a sala de reunião escondida da MLO em 3 Letter Triad. Vasculhe o mapa com calma depois de limpar os suspeitos.",
+      "how": "Encontre a sala de reunião escondida da MLO em 3 Letter Triad. Vasculhe o mapa com calma depois de limpar os suspeitos.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A28": {
-      "how": "Tire S nas três missões de Dark Waters: Mirage at Sea, Leviathan e 3 Letter Triad.",
+      "how": "Obtenha S nas três missões de Dark Waters: Mirage at Sea, Leviathan e 3 Letter Triad.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A34": {
-      "how": "Feche todas as outras conquistas de Dark Waters. Cai sozinha com a última.",
+      "how": "Conclua todas as outras conquistas de Dark Waters. Desbloqueada com a última.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A58": {
-      "how": "Termine No Good Deed com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua No Good Deed com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A59": {
-      "how": "Termine All Gods Burn com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua All Gods Burn com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A60": {
-      "how": "Termine A New America com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua A New America com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A65": {
-      "how": "Ache o telefone dentro do cofre do banco e atenda a ligação. Pela ordem da lista, deve ser em Boiling Point.",
+      "how": "Encontre o telefone dentro do cofre do banco e atenda a ligação. Pela ordem da lista, deve ser em Boiling Point.",
       "missable": false,
       "online": null
     },
@@ -444,12 +444,12 @@
       "online": null
     },
     "ACHIEVEMENT_A67": {
-      "how": "Nas três missões de Boiling Point, ache e use todos os objetos principais com que dá para interagir. Limpe a missão primeiro e explore depois.",
+      "how": "Nas três missões de Boiling Point, localize e use todos os objetos principais interativos. Conclua a missão primeiro e explore depois.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A62": {
-      "how": "Em uma missão de Boiling Point, entre no gás tóxico e, enquanto leva dano, incapacite três suspeitos ativos com até 5 segundos entre um e outro. O dano precisa estar acontecendo na hora, então leve gente para cobrir você.",
+      "how": "Em uma missão de Boiling Point, entre no gás tóxico e, enquanto recebe dano, incapacite três suspeitos ativos com até 5 segundos entre cada um. O dano deve estar ativo no momento; leve companheiros para dar cobertura.",
       "missable": false,
       "online": null
     },
@@ -464,32 +464,32 @@
       "online": null
     },
     "ACHIEVEMENT_A61": {
-      "how": "Tire S nas três missões de Boiling Point: No Good Deed, All Gods Burn e A New America.",
+      "how": "Obtenha S nas três missões de Boiling Point: No Good Deed, All Gods Burn e A New America.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A68": {
-      "how": "Termine Overdrive com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua Overdrive com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A69": {
-      "how": "Termine No Reservations com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua No Reservations com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A70": {
-      "how": "Termine Exodus com C+ ou melhor, na dificuldade Padrão ou acima.",
+      "how": "Conclua Exodus com C+ ou melhor, na dificuldade Padrão ou acima.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A72": {
-      "how": "Faça uma escolta de VIP e leve ele vivo até a saída.",
+      "how": "Escolte um VIP e leve-o vivo até a saída.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A75": {
-      "how": "Faça a escolta do VIP sem prender, incapacitar nem matar mais ninguém. Avise a equipe da IA também: mande ela segurar o fogo.",
+      "how": "Conclua a escolta do VIP sem prender, incapacitar ou matar mais ninguém. Ordene que a equipe da IA também não atire.",
       "missable": false,
       "online": null
     },
@@ -509,12 +509,12 @@
       "online": null
     },
     "ACHIEVEMENT_A71": {
-      "how": "Tire S nas missões de The Fifth Gate: Overdrive, No Reservations e Exodus.",
+      "how": "Obtenha S nas missões de The Fifth Gate: Overdrive, No Reservations e Exodus.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_A77": {
-      "how": "Feche todas as outras conquistas de The Fifth Gate. Cai sozinha com a última.",
+      "how": "Conclua todas as outras conquistas de The Fifth Gate. Desbloqueada com a última.",
       "missable": false,
       "online": null
     }

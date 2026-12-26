@@ -2,25 +2,25 @@
   "appId": 2369390,
   "name": "Far Cry 6",
   "updatedAt": "2026-12-24",
-  "summary": "A lista tem o jogo base, as três DLCs dos vilões e Lost Between Worlds, em umas 60 a 80 horas. Só o final secreto de Miami é perdível. O que mais pega são as Operações Especiais em Mestria 3 e a espera semanal dos líderes insurgentes.",
+  "summary": "A lista inclui o jogo base, as três DLCs dos vilões e Lost Between Worlds, de 60 a 80 horas. Somente o final secreto de Miami pode ser perdido. As mais demoradas são as Operações Especiais em Mestria 3 e os líderes insurgentes, liberados semanalmente.",
   "playthroughs": 1,
   "estHours": 70,
   "stages": [
     {
       "title": "Começo: final de Miami e Isla Santuario",
-      "body": "Antes de avançar muito, resolva o final secreto: é o único perdível do jogo. Aproveite a primeira ilha para capturar uma base sem ser visto.",
+      "body": "Conclua o final secreto no início: é a única conquista perdível. Use a primeira ilha para capturar uma base sem ser visto.",
       "achievements": [
         "FC6_Ach_1",
         "FC6_Ach_2",
         "FC6_Ach_7"
       ],
       "warnings": [
-        "Depois que você zera a história, a saída do mapa vira zona proibida e o final de Miami não sai mais."
+        "Após o fim da história, a saída do mapa vira zona proibida e o final de Miami fica indisponível."
       ]
     },
     {
       "title": "História e bases da FND",
-      "body": "Siga as três frentes da história na ordem que quiser e vá tomando bases, pontos de controle e antiaéreas. O urânio das antiaéreas compra os Supremos.",
+      "body": "Avance pelas três frentes da história em qualquer ordem e capture bases, pontos de controle e antiaéreas. O urânio das antiaéreas compra os Supremos.",
       "achievements": [
         "FC6_Ach_3",
         "FC6_Ach_4",
@@ -36,12 +36,12 @@
         "FC6_Ach_50"
       ],
       "warnings": [
-        "Depois da história as bases voltam só uma por semana. Deixe para o pós-jogo apenas se tiver paciência."
+        "Após a história, as bases retornam somente uma por semana. Conclua antes do final."
       ]
     },
     {
       "title": "Ilha aberta: amigos, coleções e passatempos",
-      "body": "Feita a base da história, limpe o mapa. Melhore os acampamentos, junte os coletáveis e passe pelos minijogos. Nada aqui tem prazo.",
+      "body": "Com a base da história concluída, complete o mapa. Melhore os acampamentos, reúna os coletáveis e jogue os minijogos. Não há prazo nesta etapa.",
       "achievements": [
         "FC6_Ach_48",
         "FC6_Ach_22",
@@ -70,7 +70,7 @@
     },
     {
       "title": "Desafios de combate",
-      "body": "Truques para fazer de propósito em postos e estradas. Vários pedem um Supremo ou item específico.",
+      "body": "Objetivos específicos em postos e estradas. Vários exigem um Supremo ou item determinado.",
       "achievements": [
         "FC6_Ach_20",
         "FC6_Ach_32",
@@ -88,7 +88,7 @@
     },
     {
       "title": "Operações Especiais e Insurgência (online)",
-      "body": "Pedem conexão. As Operações podem ser feitas sozinho, mas o Mestria 3 é bem mais fácil em co-op. A Insurgência libera um líder por semana, então comece assim que zerar.",
+      "body": "Exigem conexão. As Operações podem ser feitas sozinho, mas o Mestria 3 é mais acessível no modo cooperativo. A Insurgência libera um líder por semana; comece logo após a história.",
       "achievements": [
         "FC6_Ach_18",
         "FC6_Ach_37",
@@ -102,12 +102,12 @@
         "FC6_Ach_58"
       ],
       "warnings": [
-        "Sem atalhos, os 3 líderes insurgentes levam três semanas reais."
+        "Os 3 líderes insurgentes exigem três semanas reais."
       ]
     },
     {
       "title": "DLCs dos vilões: Vaas, Pagan e Joseph",
-      "body": "São pagas e abrem pela TV dos acampamentos. Todas são roguelite: melhorias ficam, dinheiro some ao morrer. Baixe a dificuldade nas opções, pegue os coletáveis no Nível Mental 1 e feche no 5 sem gastar dinheiro antes de guardar os 8.000.",
+      "body": "DLCs pagas, acessadas pela TV dos acampamentos. Todas são roguelite: as melhorias são mantidas e o dinheiro é perdido ao morrer. Reduza a dificuldade nas opções, reúna os coletáveis no Nível Mental 1 e conclua no 5, guardando 8.000 antes de gastar.",
       "achievements": [
         "FC6_Ach_59",
         "FC6_Ach_60",
@@ -144,7 +144,7 @@
     },
     {
       "title": "DLC Lost Between Worlds",
-      "body": "Expansão paga, sem nada perdível porque as Fendas se repetem. Junte os 5 fragmentos para pegar o equipamento e depois faça os desafios. A dificuldade Explorador ajuda.",
+      "body": "Expansão paga, sem conquistas perdíveis, porque as Fendas se repetem. Reúna os 5 fragmentos para obter o equipamento e conclua os desafios. A dificuldade Explorador é a mais acessível.",
       "achievements": [
         "FC6_Ach_89",
         "FC6_Ach_90",
@@ -168,10 +168,10 @@
       "online": false
     },
     "FC6_Ach_2": {
-      "how": "Depois que Clara te der o barco, ainda em Isla Santuario, navegue para mar aberto até sair do mapa e ver o final secreto em Miami. Barco ou avião servem.",
+      "how": "Depois que Clara der você o barco, ainda em Isla Santuario, navegue para mar aberto até sair do mapa e ver o final secreto em Miami. Barco ou avião servem.",
       "missable": true,
       "online": false,
-      "when": "Só antes de zerar a história: depois do final, a saída para Miami vira zona proibida."
+      "when": "Somente antes de concluir a história. Após o final, a saída para Miami vira zona proibida."
     },
     "FC6_Ach_7": {
       "how": "Capture uma base da FND sozinho sem ser detectado. Desligue os alarmes no centro de controle quando houver e faça cedo.",
@@ -194,7 +194,7 @@
       "online": false
     },
     "FC6_Ach_6": {
-      "how": "Termine a história principal e reconquiste Yara.",
+      "how": "Conclua a história principal e reconquiste Yara.",
       "missable": false,
       "online": false
     },
@@ -219,7 +219,7 @@
       "online": false
     },
     "FC6_Ach_43": {
-      "how": "Numa base da FND, vá ao centro de controle de segurança e desative câmeras e alarmes pelo botão de usar, sem atirar nele. Faça na primeira chance.",
+      "how": "Em uma base da FND, vá ao centro de controle de segurança e desative câmeras e alarmes pelo botão de usar, sem atirar nele. Faça na primeira chance.",
       "missable": false,
       "online": false
     },
@@ -234,7 +234,7 @@
       "online": false
     },
     "FC6_Ach_50": {
-      "how": "Chegue ao ranque de Comandante (nível 14). Vem com a história e as atividades.",
+      "how": "Chegue ao ranque de Comandante (nível 14). Desbloqueada durante a história e as atividades.",
       "missable": false,
       "online": false
     },
@@ -254,7 +254,7 @@
       "online": false
     },
     "FC6_Ach_30": {
-      "how": "Guapo vem na missão Juan of a Kind. Chegue perto e faça carinho.",
+      "how": "Guapo é liberado na missão Juan of a Kind. Aproxime-se e faça carinho.",
       "missable": false,
       "online": false
     },
@@ -314,7 +314,7 @@
       "online": false
     },
     "FC6_Ach_27": {
-      "how": "Consiga os 4 veículos.",
+      "how": "Obtenha os 4 veículos.",
       "missable": false,
       "online": false
     },
@@ -354,7 +354,7 @@
       "online": false
     },
     "FC6_Ach_32": {
-      "how": "Recrute Chorizo pelas histórias de Montero Farm e deixe ele distrair 10 inimigos.",
+      "how": "Recrute Chorizo pelas histórias de Montero Farm e deixe-o distrair 10 inimigos.",
       "missable": false,
       "online": false
     },
@@ -384,7 +384,7 @@
       "online": false
     },
     "FC6_Ach_41": {
-      "how": "Deslize 200 m de uma vez numa trilha de lama morro abaixo, segurando o botão de agachar.",
+      "how": "Deslize 200 m sem interrupção em uma trilha de lama em declive, segurando o botão de agachar.",
       "missable": false,
       "online": false
     },
@@ -409,22 +409,22 @@
       "online": true
     },
     "FC6_Ach_37": {
-      "how": "Depois da história, conecte-se e derrote 3 líderes insurgentes, um a cada semana.",
+      "how": "Após a história, conecte-se e derrote 3 líderes insurgentes, um a cada semana.",
       "missable": false,
       "online": true
     },
     "FC6_Ach_51": {
-      "how": "Termine uma Operação sem a PG-240X passar de 50% de temperatura. O mapa Maceo é o indicado.",
+      "how": "Conclua uma Operação sem a PG-240X passar de 50% de temperatura. O mapa Maceo é o indicado.",
       "missable": false,
       "online": true
     },
     "FC6_Ach_52": {
-      "how": "Ache o baú de Moneda escondido, e a chave dele, em qualquer Operação.",
+      "how": "Encontre o baú de Moneda escondido, e a chave dele, em qualquer Operação.",
       "missable": false,
       "online": true
     },
     "FC6_Ach_53": {
-      "how": "Nos eventos dos Informantes da Lola, liberte 30 reféns. Dá para somar em Mestria 1.",
+      "how": "Nos eventos dos Informantes da Lola, liberte 30 reféns. É possível somar em Mestria 1.",
       "missable": false,
       "online": true
     },
@@ -459,7 +459,7 @@
       "online": false
     },
     "FC6_Ach_60": {
-      "how": "Vaas: faça 25.000 pontos numa volta no nível 5. Os três objetivos principais já bastam.",
+      "how": "Vaas: faça 25.000 pontos em uma volta no nível 5. Os três objetivos principais já bastam.",
       "missable": false,
       "online": false
     },
@@ -489,7 +489,7 @@
       "online": false
     },
     "FC6_Ach_66": {
-      "how": "Vaas: assista às 18 visões até o fim. Algumas somem se você passar correndo, e voltam numa nova partida.",
+      "how": "Vaas: assista às 18 visões até o fim. Algumas desaparecem se você passar correndo, mas retornam em uma nova partida.",
       "missable": false,
       "online": false
     },
@@ -509,7 +509,7 @@
       "online": false
     },
     "FC6_Ach_70": {
-      "how": "Pagan: faça 25.000 pontos numa volta no nível 5.",
+      "how": "Pagan: faça 25.000 pontos em uma volta no nível 5.",
       "missable": false,
       "online": false
     },
@@ -549,7 +549,7 @@
       "online": false
     },
     "FC6_Ach_78": {
-      "how": "Pagan: fuja no Nível Mental 5. Dá para pular os níveis 2 a 4.",
+      "how": "Pagan: fuja no Nível Mental 5. É possível pular os níveis 2 a 4.",
       "missable": false,
       "online": false
     },
@@ -559,12 +559,12 @@
       "online": false
     },
     "FC6_Ach_80": {
-      "how": "Joseph: faça 25.000 pontos numa volta, de preferência no nível 5.",
+      "how": "Joseph: faça 25.000 pontos em uma volta, de preferência no nível 5.",
       "missable": false,
       "online": false
     },
     "FC6_Ach_81": {
-      "how": "Joseph: tenha 8.000 de Penitência de uma vez.",
+      "how": "Joseph: acumule 8.000 de Penitência ao mesmo tempo.",
       "missable": false,
       "online": false
     },
@@ -614,7 +614,7 @@
       "online": false
     },
     "FC6_Ach_91": {
-      "how": "Entre no portal e conclua Fortaleza Fraturada. Sai na primeira vez.",
+      "how": "Entre no portal e conclua Fortaleza Fraturada. Desbloqueada na primeira vez.",
       "missable": false,
       "online": false
     },
@@ -624,7 +624,7 @@
       "online": false
     },
     "FC6_Ach_93": {
-      "how": "Termine uma tentativa em 15 minutos, já com o gancho e os sapatos dos fragmentos.",
+      "how": "Conclua uma tentativa em 15 minutos, já com o gancho e os sapatos dos fragmentos.",
       "missable": false,
       "online": false
     },
@@ -634,17 +634,17 @@
       "online": false
     },
     "FC6_Ach_95": {
-      "how": "Elimine 10 unidades no corpo a corpo numa tentativa do Labirinto.",
+      "how": "Elimine 10 unidades no corpo a corpo em uma tentativa do Labirinto.",
       "missable": false,
       "online": false
     },
     "FC6_Ach_96": {
-      "how": "Em Esperanza Submersa, ache o segundo ponto de mergulho, numa sala com inimigos, passe pela igreja submersa e desça até 185 m.",
+      "how": "Em Esperanza Submersa, encontre o segundo ponto de mergulho, em uma sala com inimigos, passe pela igreja submersa e desça até 185 m.",
       "missable": false,
       "online": false
     },
     "FC6_Ach_97": {
-      "how": "Elimine 20 unidades numa tentativa de Morte por Escuridão, sem parar de matar para o sol continuar no alto.",
+      "how": "Elimine 20 unidades em uma tentativa de Morte por Escuridão, sem parar de matar para o sol continuar no alto.",
       "missable": false,
       "online": false
     },
@@ -654,7 +654,7 @@
       "online": false
     },
     "FC6_Ach_99": {
-      "how": "Termine Combate Colorido sem Dani ficar em estado crítico. Combine a cor do escudo com a munição do inimigo.",
+      "how": "Conclua Combate Colorido sem Dani ficar em estado crítico. Combine a cor do escudo com a munição do inimigo.",
       "missable": false,
       "online": false
     }

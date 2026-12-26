@@ -2,13 +2,13 @@
   "appId": 753640,
   "name": "Outer Wilds",
   "updatedAt": "2026-12-24",
-  "summary": "São 31 conquistas, 14 delas da DLC Echoes of the Eye, quase todas desafios escondidos. O jogo base leva por volta de 20 a 25 horas, e como o loop reinicia tudo pode ser tentado de novo. A exceção é Sorte de Principiante, que pede um jogo novo.",
+  "summary": "São 31 conquistas, 14 delas da DLC Echoes of the Eye, quase todas desafios escondidos. O jogo base leva de 20 a 25 horas, e o ciclo permite repetir as tentativas. A exceção é Sorte de Principiante, que exige um jogo novo.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
-      "title": "Primeiros loops: conquistas fáceis",
-      "body": "Antes e depois de pegar os códigos de lançamento, faça as brincadeiras da vila e da nave enquanto começa a explorar.",
+      "title": "Primeiros ciclos: conquistas fáceis",
+      "body": "Antes e depois de obter os códigos de lançamento, conclua os objetivos da vila e da nave durante o início da exploração.",
       "achievements": [
         "HEARTH_TO_MOON",
         "MICAS_WRATH",
@@ -19,12 +19,12 @@
         "PCHOOOOOOO"
       ],
       "warnings": [
-        "Se quiser viver o mistério sem spoiler, termine o jogo antes de ler o resto."
+        "O roteiro contém spoilers. Se preferir, conclua o jogo antes de continuar a leitura."
       ]
     },
     {
-      "title": "Explorando o sistema solar",
-      "body": "Explore os planetas, preencha o diário da nave e vá fechando os desafios ligados a cada lugar.",
+      "title": "Exploração do sistema solar",
+      "body": "Explore os planetas, preencha o diário da nave e conclua os desafios de cada local.",
       "achievements": [
         "STUDIOUS",
         "MUSEUM",
@@ -36,8 +36,8 @@
       "warnings": []
     },
     {
-      "title": "Desafios difíceis e fins alternativos",
-      "body": "Com o sistema decorado, tente a Estação Solar, a fuga e o fim sem loop.",
+      "title": "Desafios difíceis e finais alternativos",
+      "body": "Com o sistema memorizado, conclua a Estação Solar, a fuga e o final sem ciclo.",
       "achievements": [
         "ALPHA_PILOT",
         "YOU_TRIED",
@@ -47,7 +47,7 @@
     },
     {
       "title": "DLC Echoes of the Eye: exploração",
-      "body": "Explore o Estranho e faça os desafios que dependem da represa e do reservatório.",
+      "body": "Explore o Estranho e conclua os desafios que dependem da represa e do reservatório.",
       "achievements": [
         "ACHIEVEMENT_2",
         "ACHIEVEMENT_3",
@@ -61,7 +61,7 @@
     },
     {
       "title": "DLC Echoes of the Eye: mundo dos sonhos",
-      "body": "Com o artefato, faça os desafios do mundo dos sonhos e os arquivos proibidos.",
+      "body": "Com o artefato, conclua os desafios do mundo dos sonhos e os arquivos proibidos.",
       "achievements": [
         "ACHIEVEMENT_10",
         "ACHIEVEMENT_4",
@@ -74,39 +74,39 @@
       "warnings": []
     },
     {
-      "title": "Um loop só, do zero",
-      "body": "Por último, comece uma expedição nova e vá direto ao final no primeiro loop.",
+      "title": "Um único ciclo, do zero",
+      "body": "Por último, inicie uma nova expedição e siga até o final no primeiro ciclo.",
       "achievements": [
         "BEGINNERS_LUCK"
       ],
       "warnings": [
-        "Começar uma expedição nova mexe no seu save. Guarde uma cópia antes se quiser manter o progresso."
+        "Iniciar uma nova expedição altera o save. Faça uma cópia antes para manter o progresso."
       ]
     }
   ],
   "achievements": {
     "HEARTH_TO_MOON": {
-      "how": "Use o foguete de brinquedo do Recanto Lenhoso e pouse na Pedra de Lia. Um jeito citado é segurar o impulso vertical perto de 1:18 do loop. Pode levar várias tentativas.",
+      "how": "Use o foguete de brinquedo do Recanto Lenhoso e pouse na Pedra de Lia. Um método citado é manter o impulso vertical até cerca de 1:18 do ciclo. Pode exigir várias tentativas.",
       "missable": false,
       "online": false
     },
     "WHATS_THIS_BUTTON": {
-      "how": "Na cabine da nave, aperte o botão de ejetar, do lado direito.",
+      "how": "Na cabine da nave, pressione o botão de ejetar, do lado direito.",
       "missable": false,
       "online": false
     },
     "TERRIBLE_FATE": {
-      "how": "Tire o núcleo de dobra avançado do Projeto Gêmeo Cinzento, o que desliga o loop, e morra. O jogo acaba e você volta ao menu.",
+      "how": "Retire o núcleo de dobra avançado do Projeto Gêmeo Cinzento, o que desativa o ciclo, e morra. O jogo termina e retorna ao menu.",
       "missable": false,
       "online": false
     },
     "MUSEUM": {
-      "how": "Pegue um núcleo de dobra (do Laboratório de Alta Energia, na Gêmea Brasa, ou do Projeto Gêmeo Cinzento) e leve até o museu no Recanto Lenhoso. Sai ao entrar com ele na mão.",
+      "how": "Obtenha um núcleo de dobra (do Laboratório de Alta Energia, na Gêmea Brasa, ou do Projeto Gêmeo Cinzento) e leve-o até o museu no Recanto Lenhoso. Desbloqueada ao entrar com ele na mão.",
       "missable": false,
       "online": false
     },
     "PCHOOOOOOO": {
-      "how": "Coloque a nave num canhão gravitacional, na Gêmea Brasa ou no Vale Incerto, e lance pelo painel de controle.",
+      "how": "Coloque a nave em um canhão gravitacional, na Gêmea Brasa ou no Vale Incerto, e lance pelo painel de controle.",
       "missable": false,
       "online": false
     },
@@ -116,17 +116,17 @@
       "online": false
     },
     "CARCINOGENS": {
-      "how": "Queime e coma 10 marshmallows numa fogueira.",
+      "how": "Queime e coma 10 marshmallows em uma fogueira.",
       "missable": false,
       "online": false
     },
     "CUTTING_IT_CLOSE": {
-      "how": "Gaste todo o combustível do propulsor e tente usar o jato mesmo assim, o que passa a consumir o oxigênio.",
+      "how": "Use todo o combustível do propulsor e tente usar o jato novamente, o que passa a consumir o oxigênio.",
       "missable": false,
       "online": false
     },
     "DIEHARD": {
-      "how": "Tome mais de 1.000 de dano, se curando, e termine o loop vivo. Vale se ferir e se curar repetidas vezes numa fogueira, ou bater várias vezes na corrente de Profundezas do Gigante.",
+      "how": "Tome mais de 1.000 de dano, se curando, e termine o loop vivo. Vale se ferir e se curar repetidas vezes em uma fogueira, ou bater várias vezes na corrente de Profundezas do Gigante.",
       "missable": false,
       "online": false
     },
@@ -136,7 +136,7 @@
       "online": false
     },
     "ALPHA_PILOT": {
-      "how": "Voe na mão até a Estação Solar, sem usar o teletransporte. Entre na mesma órbita em volta do sol, saia da nave e alcance a estação. Só dá no começo do loop, antes de ela cair no sol.",
+      "how": "Voe manualmente até a Estação Solar, sem o teletransporte. Entre na mesma órbita em volta do sol, saia da nave e alcance a estação. Possível somente no início do ciclo, antes de ela cair no sol.",
       "missable": false,
       "online": false
     },
@@ -146,7 +146,7 @@
       "online": false
     },
     "RIGIDBODY": {
-      "how": "Ache a órbita do satélite do Recanto Lenhoso e coloque a nave no caminho para derrubar ele.",
+      "how": "Localize a órbita do satélite do Recanto Lenhoso e posicione a nave no caminho para derrubá-lo.",
       "missable": false,
       "online": false
     },
@@ -166,10 +166,10 @@
       "online": false
     },
     "BEGINNERS_LUCK": {
-      "how": "Comece uma expedição nova e chegue ao Olho do universo sem morrer nem deixar o loop acabar. Saiba o caminho e os códigos antes. Se falhar, saia e comece outra expedição.",
+      "how": "Inicie uma nova expedição e chegue ao Olho do universo sem morrer nem deixar o ciclo terminar. Memorize o caminho e os códigos antes. Em caso de falha, saia e inicie outra expedição.",
       "missable": true,
       "online": false,
-      "when": "Só no primeiro loop de um jogo novo. Morreu ou o loop acabou, precisa começar outra expedição."
+      "when": "Somente no primeiro ciclo de um jogo novo. A morte ou o fim do ciclo exige outra expedição."
     },
     "ACHIEVEMENT_1": {
       "how": "DLC: depois que a represa do Estranho romper, dê a volta de jangada pelo caminho com menos curvas. Fique atrás e ilumine mais de uma haste de controle para ir mais rápido.",
@@ -177,7 +177,7 @@
       "online": false
     },
     "ACHIEVEMENT_2": {
-      "how": "DLC: ache o satélite de espaço profundo mirando a torre de transmissão do Recanto Lenhoso e bata nele a toda velocidade.",
+      "how": "DLC: localize o satélite de espaço profundo apontado para a torre de transmissão do Recanto Lenhoso e colida com ele em velocidade máxima.",
       "missable": false,
       "online": false
     },
@@ -187,7 +187,7 @@
       "online": false
     },
     "ACHIEVEMENT_4": {
-      "how": "DLC: na entrada do hangar, passe pelo buraco no casco no alto à esquerda, pegue o artefato inacabado na sala escondida e durma numa sala de ritual de fogo verde.",
+      "how": "DLC: na entrada do hangar, passe pelo buraco no casco no alto à esquerda, pegue o artefato inacabado na sala escondida e durma em uma sala de ritual de fogo verde.",
       "missable": false,
       "online": false
     },
@@ -202,22 +202,22 @@
       "online": false
     },
     "ACHIEVEMENT_7": {
-      "how": "DLC: queime um rolo de slides num fogo verde da sala de ritual, que se abre tirando as lanternas do mural do planeta com anéis.",
+      "how": "DLC: queime um rolo de slides em um fogo verde da sala de ritual, que se abre tirando as lanternas do mural do planeta com anéis.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_8": {
-      "how": "DLC: visite os 3 Arquivos Proibidos num loop sem ser pego. A ordem sugerida é Cânion Sem Fim, Enseada Estrelada e Bosques Sombrios, este depois da represa romper. O modo com menos sustos ajuda.",
+      "how": "DLC: visite os 3 Arquivos Proibidos em um loop sem ser pego. A ordem sugerida é Cânion Sem Fim, Enseada Estrelada e Bosques Sombrios, este depois da represa romper. O modo com menos sustos ajuda.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_9": {
-      "how": "DLC: num mesmo loop, seja acordado do mundo dos sonhos de cinco jeitos, como água, queda alta, fogo, sentinela, perseguidor ou elevador de corrente.",
+      "how": "DLC: em um mesmo loop, seja acordado do mundo dos sonhos de cinco jeitos, como água, queda alta, fogo, sentinela, perseguidor ou elevador de corrente.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_10": {
-      "how": "DLC: pegue o artefato na casa com matéria fantasma das terras baixas do rio e tente cochilar segurando ele numa fogueira comum, como as do Recanto Lenhoso.",
+      "how": "DLC: colete o artefato na casa com matéria fantasma das terras baixas do rio e tente cochilar com ele em uma fogueira comum, como as do Recanto Lenhoso.",
       "missable": false,
       "online": false
     },
@@ -237,7 +237,7 @@
       "online": false
     },
     "ACHIEVEMENT_14": {
-      "how": "DLC: numa área de perseguidores, como os Bosques Sombrios, largue o artefato, saia do alcance dele e deixe um perseguidor agarrar você.",
+      "how": "DLC: em uma área de perseguidores, como os Bosques Sombrios, solte o artefato, saia do alcance dele e deixe um perseguidor capturar você.",
       "missable": false,
       "online": false
     }

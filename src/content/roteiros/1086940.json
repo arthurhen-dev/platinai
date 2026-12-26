@@ -2,13 +2,13 @@
   "appId": 1086940,
   "name": "Baldur's Gate 3",
   "updatedAt": "2026-12-24",
-  "summary": "Uma campanha não basta: há finais que se excluem, duas conquistas só da origem The Dark Urge e outras de terminar no Estrategista e no modo Honra. Salvar antes das decisões finais economiza muito tempo. O que mais pega são o modo Honra e salvar todos os tieflings sem perder nenhum grupo.",
+  "summary": "É necessária mais de uma campanha: há finais que se excluem, duas conquistas exclusivas da origem The Dark Urge e outras dos modos Estrategista e Honra. Salve antes das decisões finais para economizar tempo. As mais difíceis são o modo Honra e salvar todos os tieflings.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Prólogo e Ato I",
-      "body": "Derrote o Zhalk antes de puxar a alavanca. Depois recrute todo mundo, junte Coçada e o filhote de Urso-Coruja no acampamento e descanse com frequência para não perder cenas. Explore creche, forja e covil das aranhas antes de seguir.",
+      "body": "Derrote o Zhalk antes de puxar a alavanca. Recrute todos os companheiros, leve Coçada e o filhote de Urso-Coruja ao acampamento e descanse com frequência para não perder cenas. Explore a creche, a forja e o covil das aranhas antes de avançar.",
       "achievements": [
         "BG3_Quest01",
         "BG3_Quest31",
@@ -31,14 +31,14 @@
         "BG3_Quest02"
       ],
       "warnings": [
-        "O Zhalk só existe no prólogo.",
-        "Salve todos os tieflings e tire a Sazza da prisão já aqui, ou duas conquistas do fim ficam impossíveis nesta campanha.",
-        "Jogar com mods bloqueia as conquistas."
+        "O Zhalk aparece somente no prólogo.",
+        "Salve todos os tieflings e liberte a Sazza neste ato. Caso contrário, duas conquistas finais ficam impossíveis nesta campanha.",
+        "O uso de mods bloqueia as conquistas."
       ]
     },
     {
       "title": "Ato II",
-      "body": "Vá primeiro aos prisioneiros de Torres do Luar, incluindo a Sazza. Os chefes desta parte têm conquistas com condição, então salve antes de cada conversa com eles.",
+      "body": "Resgate primeiro os prisioneiros das Torres do Luar, incluindo a Sazza. Os chefes desta etapa têm conquistas com condições específicas. Salve antes de cada conversa com eles.",
       "achievements": [
         "BG3_Quest21",
         "BG3_Quest22",
@@ -50,13 +50,13 @@
         "BG3_Quest03"
       ],
       "warnings": [
-        "Prisioneiros abandonados na torre não têm segunda chance.",
-        "Se o Apóstolo de Myrkul consumir um servo, recarregue."
+        "Os prisioneiros não podem ser resgatados depois de abandonados na torre.",
+        "Se o Apóstolo de Myrkul consumir um servo, recarregue o save."
       ]
     },
     {
       "title": "Ato III e contadores",
-      "body": "Agora é a cidade. Feche os romances e o pacto do Wyll, desça ao porão da taverna para os ratos e ataque os chefes com um save antes de cada um. Aproveite para terminar livros, gorjetas e Inspiração, que valem por campanha.",
+      "body": "Conclua os romances e o pacto do Wyll, visite o porão da taverna para os ratos e salve antes de cada chefe. Complete também livros, gorjetas e Inspiração, contabilizados por campanha.",
       "achievements": [
         "BG3_Quest49",
         "BG3_Quest51",
@@ -77,12 +77,12 @@
         "BG3_Quest16"
       ],
       "warnings": [
-        "Vários truques, como jogar o chefe no abismo, fazem perder o saque. Pegue a conquista e recarregue."
+        "Alguns métodos, como lançar o chefe no abismo, eliminam o saque. Desbloqueie a conquista e recarregue o save."
       ]
     },
     {
       "title": "Batalha final e finais",
-      "body": "Faça um save antes das últimas decisões. Mate o dragão vermelho no caminho, veja um final, recarregue e veja os outros. Deixe o heroico por último, para fechar a história dos tieflings.",
+      "body": "Salve antes das últimas decisões. Derrote o dragão vermelho no caminho, veja um final, recarregue e veja os demais. Deixe o final heroico por último, para concluir a história dos tieflings.",
       "achievements": [
         "BG3_Quest39",
         "BG3_Quest05",
@@ -92,61 +92,61 @@
         "BG3_Quest24"
       ],
       "warnings": [
-        "Os finais se excluem. Sem um save antes da escolha, cada um custa refazer a batalha."
+        "Os finais se excluem. Sem um save anterior à escolha, é necessário refazer a batalha."
       ]
     },
     {
       "title": "Campanha com The Dark Urge",
-      "body": "Precisa ser um personagem novo com essa origem. Aceite o lado sombrio: a Isobel no Ato II e o trono de Bhaal no final. Para poupar tempo, faça já no modo Estrategista.",
+      "body": "Exige um novo personagem com essa origem. Aceite o lado sombrio: a Isobel no Ato II e o trono de Bhaal no final. Para economizar tempo, jogue no modo Estrategista.",
       "achievements": [
         "BG3_Quest52",
         "BG3_Quest07",
         "BG3_Quest53"
       ],
       "warnings": [
-        "Seguir Bhaal atrapalha as conquistas de salvar gente. Não misture com a campanha heroica."
+        "Seguir Bhaal impede as conquistas de resgate. Use uma campanha separada da heroica."
       ]
     },
     {
       "title": "Modo Honra",
-      "body": "Fique para o final. Use tudo que aprendeu, monte um grupo forte cedo e fuja de lutas que não precisa fazer.",
+      "body": "Reserve para o final. Monte um grupo forte desde o início e evite combates desnecessários.",
       "achievements": [
         "BG3_Quest54"
       ],
       "warnings": [
-        "É um único save. Não conte com recarregar."
+        "Este modo usa um único save, sem opção de recarregar."
       ]
     }
   ],
   "achievements": {
     "BG3_Quest01": {
-      "how": "Sai no prólogo: alcance o leme do nautiloide, puxe a alavanca e acorde na praia.",
+      "how": "Desbloqueada no prólogo: alcance o leme do nautiloide, puxe a alavanca e acorde na praia.",
       "missable": false,
       "online": false
     },
     "BG3_Quest31": {
-      "how": "No prólogo, derrote o Comandante Zhalk com o seu grupo antes de fugir. Se o devorador de mentes der o golpe final, não conta. É a primeira conquista que se perde.",
+      "how": "No prólogo, derrote o Comandante Zhalk com o seu grupo antes de fugir. O golpe final do devorador de mentes não conta. É a primeira conquista perdível do jogo.",
       "missable": true,
       "online": false,
-      "when": "Só no prólogo, a bordo do nautiloide. Depois de escapar não dá para voltar."
+      "when": "Somente no prólogo, a bordo do nautiloide. Não há retorno após a fuga."
     },
     "BG3_Quest50": {
-      "how": "Na primeira noite depois de recrutar o Astarion, deixe ele morder você quando a cena acontecer.",
+      "how": "Na primeira noite após recrutar o Astarion, permita que ele morda você quando a cena ocorrer.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "BG3_Quest45": {
       "how": "Convide o Coçada para o acampamento. Na noite seguinte ele traz a bola: pegue e jogue para ele.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "BG3_Quest18": {
       "how": "Tenha o Coçada e o filhote de Urso-Coruja no acampamento. Na noite em que os dois se conhecem, faça carinho nos dois.",
       "missable": true,
       "online": false,
-      "when": "Perde se o filhote de Urso-Coruja morrer na caverna do Ato I, ou se ele ou o Coçada não forem para o acampamento."
+      "when": "Fica indisponível se o filhote de Urso-Coruja morrer na caverna do Ato I, ou se ele ou o Coçada não forem para o acampamento."
     },
     "BG3_Quest10": {
       "how": "Faça 4 descansos longos completos no acampamento, na mesma campanha. Descansar bastante também abre as cenas dos companheiros.",
@@ -187,40 +187,40 @@
       "how": "Na Forja de Adamantina, no Ato I, fabrique um item qualquer.",
       "missable": true,
       "online": false,
-      "when": "Fabrique o item antes de sair do Ato I, porque depois a Forja de Adamantina fica para trás."
+      "when": "Fabrique o item antes de sair do Ato I. A Forja de Adamantina fica indisponível depois."
     },
     "BG3_Quest33": {
       "how": "Vença o guardião da Forja de Adamantina sem usar o martelo. Mantenha a lava correndo para ele ficar vulnerável e ataque de longe.",
       "missable": true,
       "online": false,
-      "when": "Perde se o golem morrer pelo martelo da forja. É uma luta do Ato I."
+      "when": "Fica indisponível se o golem morrer pelo martelo da forja. É uma luta do Ato I."
     },
     "BG3_Quest32": {
-      "how": "Mate a aranha matriarca antes que os ovos da caverna se abram. Empurrar ela no abismo ou deixar atordoada são os atalhos do guia.",
+      "how": "Mate a aranha matriarca antes que os ovos da caverna se abram. O guia sugere empurrá-la no abismo ou atordoá-la.",
       "missable": true,
       "online": false,
-      "when": "Perde se os ovos chocarem antes da morte da matriarca."
+      "when": "Fica indisponível se os ovos chocarem antes da morte da matriarca."
     },
     "BG3_Quest19": {
-      "how": "Ache o pergaminho raro que invoca a quasit Pá, que aparece entre os Atos I e II, e use.",
+      "how": "Encontre o pergaminho raro que invoca a quasit Pá, que aparece entre os Atos I e II, e use.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "BG3_Quest23": {
       "how": "Pegue o Sangue de Lathander na masmorra escondida sob o Mosteiro Rosamanhã, na área da creche githyanki.",
       "missable": true,
       "online": false,
-      "when": "Pegue o Sangue de Lathander antes de deixar o Mosteiro Rosamanhã para trás."
+      "when": "Obtenha o Sangue de Lathander antes de sair do Mosteiro Rosamanhã."
     },
     "BG3_Quest47": {
-      "how": "Depois da missão da creche githyanki, descanse uma noite no acampamento. O Voss aparece: aceite a oferta dele.",
+      "how": "Após a missão da creche githyanki, descanse uma noite no acampamento. O Voss aparece: aceite a oferta dele.",
       "missable": true,
       "online": false,
-      "when": "O Voss aparece no acampamento depois da missão da creche: aceite a oferta quando ela surgir."
+      "when": "O Voss aparece no acampamento após a missão da creche. Aceite a oferta quando ela surgir."
     },
     "BG3_Quest02": {
-      "how": "Vem ao concluir o Ato I e entrar na região seguinte. Antes disso, revise os aliados e pendências, porque é aqui que muita coisa fica para trás.",
+      "how": "Desbloqueada ao concluir o Ato I e entrar na região seguinte. Antes disso, revise aliados e pendências, porque parte do conteúdo fica indisponível.",
       "missable": false,
       "online": false
     },
@@ -228,33 +228,33 @@
       "how": "Solte todos os prisioneiros da masmorra de Torres do Luar, no Ato II, e garanta que saiam vivos. Resolva antes de avançar na história da torre.",
       "missable": true,
       "online": false,
-      "when": "Resolva no Ato II, antes de avançar na história de Torres do Luar. Prisioneiro morto ou deixado para trás conta."
+      "when": "Conclua no Ato II, antes de avançar na história de Torres do Luar. A morte ou o abandono de um prisioneiro conta."
     },
     "BG3_Quest22": {
       "how": "Mantenha a goblin Sazza viva nos três lugares, na mesma campanha. É fácil esquecer dela, então salve antes de cada encontro.",
       "steps": [
         "Ato I: tire Sazza da prisão no santuário dos druidas",
-        "Ato I: ajude ela de novo no acampamento goblin",
+        "Ato I: ajude-a novamente no acampamento goblin",
         "Ato II: poupe e tire Sazza de Torres do Luar"
       ],
       "missable": true,
       "online": false,
-      "when": "Perde se Sazza morrer em qualquer um dos três lugares, ou se você passar de um deles sem resgatá-la."
+      "when": "Fica indisponível se Sazza morrer em qualquer um dos três lugares, ou se você passar de um deles sem resgatá-la."
     },
     "BG3_Quest34": {
-      "how": "No Ato II, vença o cirurgião Malus Thorm em combate, antes que ele opere você. Convencer ele na conversa a se cortar sozinho não dá a conquista.",
+      "how": "No Ato II, derrote o cirurgião Malus Thorm em combate, antes que ele opere você. Convencê-lo na conversa a se cortar não concede a conquista.",
       "missable": true,
       "online": false,
-      "when": "Só conta matando o cirurgião em combate, sem ele operar você. Resolver pela conversa não vale."
+      "when": "Somente ao matar o cirurgião em combate, sem que ele opere você. Resolver pela conversa não conta."
     },
     "BG3_Quest35": {
       "how": "Mate a exatora em um único turno, ou use a conversa até ela explodir, sem luta.",
       "missable": true,
       "online": false,
-      "when": "Na luta com a exatora, no Ato II: perde se ela usar ouro contra o grupo."
+      "when": "Na luta com a exatora, no Ato II. Fica indisponível se ela usar ouro contra o grupo."
     },
     "BG3_Quest48": {
-      "how": "Ache uma orquídea noturna, fale com a Umbralma e dê a flor de presente.",
+      "how": "Encontre uma orquídea noturna, fale com a Umbralma e dê a flor de presente.",
       "missable": true,
       "online": false,
       "when": "Entregue a orquídea antes de entrar no Shadowfell, no Ato II, e enquanto a Umbralma está no grupo."
@@ -263,16 +263,16 @@
       "how": "Acompanhe a história do Gale até o Ato II e aceite a proposta que estabiliza a esfera no peito dele.",
       "missable": true,
       "online": false,
-      "when": "Faça com o Gale no grupo, nas primeiras cenas dele, para não perder a chance."
+      "when": "Conclua com o Gale no grupo, nas primeiras cenas dele."
     },
     "BG3_Quest36": {
       "how": "Na luta contra o Apóstolo de Myrkul, no fim do Ato II, não deixe que ele consuma nenhum servo. Posicione o grupo e solte a Nightsong furtivamente antes de começar.",
       "missable": true,
       "online": false,
-      "when": "Na luta do fim do Ato II: perde se o apóstolo consumir um necromita."
+      "when": "Na luta do fim do Ato II. Fica indisponível se o apóstolo consumir um necromita."
     },
     "BG3_Quest03": {
-      "how": "Vem ao concluir o Ato II e seguir para Baldur's Gate.",
+      "how": "Desbloqueada ao concluir o Ato II e seguir para Baldur's Gate.",
       "missable": false,
       "online": false
     },
@@ -280,28 +280,28 @@
       "how": "Comece um romance com a Karlach e mantenha até o Ato III. O encontro pode só acontecer depois de chegar à Cidade Baixa.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "BG3_Quest51": {
       "how": "No Ato III, depois de encontrar o Gortash, fale com a Mizora e descanse. Ela aparece à noite para tratar do pacto: escolha romper. Salve antes de dormir.",
       "missable": true,
       "online": false,
-      "when": "No Ato III, quando Mizora tratar do pacto, escolha romper. Outra escolha perde."
+      "when": "No Ato III, quando Mizora tratar do pacto, escolha romper. Outra escolha torna a conquista indisponível."
     },
     "BG3_Quest26": {
       "how": "No Ato III, trate bem o Imperador e fique do lado dele contra os githyanki. Aceite os gestos de carinho, descanse de 3 a 4 noites e diga sim ao beijo na cena em que ele aparece sem camisa.",
       "missable": true,
       "online": false,
-      "when": "Só no Ato III: perde se ficar contra o Imperador ou recusar o romance na cena dele."
+      "when": "Somente no Ato III. Fica indisponível se você ficar contra o Imperador ou recusar o romance na cena dele."
     },
     "BG3_Quest25": {
-      "how": "No Ato III, investigue as tentativas de assassinato até chegar ao Tribunal do Assassinato e aceite matar a Valeria. Sai depois da cena. Salve antes, se não quiser seguir por esse lado.",
+      "how": "No Ato III, investigue as tentativas de assassinato até chegar ao Tribunal do Assassinato e aceite matar a Valeria. Desbloqueada depois da cena. Salve antes, se não quiser seguir por esse lado.",
       "missable": true,
       "online": false,
-      "when": "No Ato III: perde se recusar matar a Valeria no Tribunal do Assassinato."
+      "when": "No Ato III. Fica indisponível se você recusar matar a Valeria no Tribunal do Assassinato."
     },
     "BG3_Quest44": {
-      "how": "Com alguém do grupo bêbado, derrote 20 inimigos. Os ratos embaixo da Elfsong Tavern, no Ato III, contam e são o jeito mais rápido.",
+      "how": "Com um membro do grupo bêbado, derrote 20 inimigos. Os ratos sob a Elfsong Tavern, no Ato III, contam e são a opção mais rápida.",
       "missable": false,
       "online": false
     },
@@ -311,25 +311,25 @@
       "online": false
     },
     "BG3_Quest40": {
-      "how": "No covil do Ansur, na Via do Draco, espere o dragão levantar voo e derrube com uma força que o jogue no abismo, como Telecinese. O saque do chefe se perde, então recarregue depois.",
+      "how": "No covil do Ansur, na Via do Draco, espere o dragão levantar voo e derrube-o no abismo com uma força, como Telecinese. O saque do chefe é perdido; recarregue o save em seguida.",
       "missable": true,
       "online": false,
-      "when": "Na luta com o dragão, no Ato III: perde se matar sem derrubá-lo no meio do voo."
+      "when": "Na luta com o dragão, no Ato III. Fica indisponível se você matar sem derrubá-lo no meio do voo."
     },
     "BG3_Quest38": {
-      "how": "Mate a Orin enquanto os seguidores ainda fazem o cântico, no comecinho da luta. Empurrar no abismo em um turno funciona, mas você fica sem o saque. Pegue a conquista e recarregue.",
+      "how": "Mate a Orin enquanto os seguidores ainda fazem o cântico, no início da luta. Empurrar no abismo em um turno funciona, mas você fica sem o saque. Pegue a conquista e recarregue.",
       "missable": true,
       "online": false,
-      "when": "Na luta com Orin, no Ato III: perde se ela morrer depois que os seguidores pararem o cântico."
+      "when": "Na luta com Orin, no Ato III. Fica indisponível se ela morrer depois que os seguidores pararem o cântico."
     },
     "BG3_Quest37": {
-      "how": "Derrote o Gortash sem disparar nenhuma armadilha da sala. O guia sugere barris de pólvora, para acabar em pouquíssimo tempo.",
+      "how": "Derrote o Gortash sem acionar nenhuma armadilha da sala. O guia sugere barris de pólvora, para encurtar a luta.",
       "missable": true,
       "online": false,
-      "when": "Na luta com Gortash, no Ato III: perde se qualquer armadilha da sala for acionada."
+      "when": "Na luta com Gortash, no Ato III. Fica indisponível se qualquer armadilha da sala for acionada."
     },
     "BG3_Quest14": {
-      "how": "Roube algo na frente de todo mundo, aceite ser preso quando os guardas falarem com você e fuja da cela, só ou com ajuda do grupo. Salve antes.",
+      "how": "Roube algo na frente de todos, aceite ser preso quando os guardas falarem com você e fuja da cela, só ou com ajuda do grupo. Salve antes.",
       "missable": false,
       "online": false
     },
@@ -349,12 +349,12 @@
       "online": false
     },
     "BG3_Quest28": {
-      "how": "Aprenda um instrumento, toque perto de gente e junte 100 de ouro na mesma campanha. O contador é pequeno por vez, então toque sempre que passar por um lugar cheio.",
+      "how": "Aprenda um instrumento, toque perto de pessoas e acumule 100 de ouro na mesma campanha. Cada apresentação rende pouco; toque sempre que passar por locais movimentados.",
       "missable": false,
       "online": false
     },
     "BG3_Quest09": {
-      "how": "Ganhe 10 pontos de Inspiração na mesma campanha. Eles vêm de ações que combinam com o antecedente de cada personagem, então varie o grupo e escolha falas no estilo de cada um.",
+      "how": "Ganhe 10 pontos de Inspiração na mesma campanha. Eles são obtidos em ações compatíveis com o antecedente de cada personagem. Varie o grupo e escolha as falas correspondentes.",
       "missable": false,
       "online": false
     },
@@ -372,36 +372,36 @@
       "how": "Na batalha final, na Cidade Alta, derrote o dragão vermelho antes de ir até o cérebro. Não passe direto por ele.",
       "missable": true,
       "online": false,
-      "when": "Só na batalha final: perde se passar pelo dragão vermelho sem matá-lo."
+      "when": "Somente na batalha final. Fica indisponível se você passar pelo dragão vermelho sem matá-lo."
     },
     "BG3_Quest05": {
       "how": "Na batalha final, escolha dominar o Cérebro de Netheril em vez de destruir. Faça um save antes da decisão e recarregue depois.",
       "missable": true,
       "online": false,
-      "when": "Só na batalha final. É um dos finais: salve antes da decisão, senão os outros se perdem."
+      "when": "Somente na batalha final. É um dos finais: salve antes da decisão."
     },
     "BG3_Quest08": {
       "how": "Nas decisões finais, aceite virar devorador de mentes, vença o Cérebro de Netheril e, no fim, faça o sacrifício. Salve antes da escolha de transformação, porque ela muda o seu personagem de vez.",
       "missable": true,
       "online": false,
-      "when": "Só na batalha final. É um dos finais: salve antes da decisão, senão os outros se perdem."
+      "when": "Somente na batalha final. É um dos finais: salve antes da decisão."
     },
     "BG3_Quest06": {
       "how": "Na batalha final, mande o cérebro destruir as larvas e a si mesmo. É o final heroico.",
       "missable": true,
       "online": false,
-      "when": "Só na batalha final. É um dos finais: salve antes da decisão, senão os outros se perdem."
+      "when": "Somente na batalha final. É um dos finais: salve antes da decisão."
     },
     "BG3_Quest04": {
-      "how": "Termine o Ato III. Serve qualquer desfecho, matando o Cérebro de Netheril ou dominando ele.",
+      "how": "Conclua o Ato III com qualquer desfecho, matando ou dominando o Cérebro de Netheril.",
       "missable": false,
       "online": false
     },
     "BG3_Quest24": {
-      "how": "Salve todos os tieflings que der, nos três atos. A conquista só cai depois do fim do jogo, então não estranhe a demora. Um grupo perdido no caminho já estraga a campanha para ela.",
+      "how": "Salve o máximo de tieflings nos três atos. Desbloqueada somente após o fim do jogo. A perda de um grupo invalida a campanha.",
       "missable": true,
       "online": false,
-      "when": "Perde se um grupo de refugiados tieflings morrer ou for abandonado em qualquer ato."
+      "when": "Fica indisponível se um grupo de refugiados tieflings morrer ou for abandonado em qualquer ato."
     },
     "BG3_Quest52": {
       "how": "Só com a origem The Dark Urge. No Ato II, siga a ordem do mordomo e mate a Isobel, no segundo andar da Last Light Inn. Depois sobreviva à luta que começa.",
@@ -413,25 +413,25 @@
       ],
       "missable": true,
       "online": false,
-      "when": "Só com o Dark Urge: perde se não matar a Isobel a pedido do mordomo, no Ato II."
+      "when": "Somente com o Dark Urge. Fica indisponível se você não matar a Isobel a pedido do mordomo, no Ato II."
     },
     "BG3_Quest07": {
       "how": "Só com a origem The Dark Urge. Aceite o presente de Bhaal durante a história e, no fim, domine o cérebro em nome dele.",
       "missable": true,
       "online": false,
-      "when": "Só com o Dark Urge: perde se rejeitar Bhaal ou escolher outro final."
+      "when": "Somente com o Dark Urge. Fica indisponível se você rejeitar Bhaal ou escolher outro final."
     },
     "BG3_Quest53": {
-      "how": "Termine a campanha no modo Estrategista, sem baixar a dificuldade.",
+      "how": "Conclua a campanha no modo Estrategista, sem baixar a dificuldade.",
       "missable": true,
       "online": false,
-      "when": "Perde se baixar a dificuldade abaixo de Estrategista ou mudar para o modo Personalizado em qualquer momento."
+      "when": "Fica indisponível se você baixar a dificuldade abaixo de Estrategista ou mudar para o modo Personalizado em qualquer momento."
     },
     "BG3_Quest54": {
-      "how": "Termine a campanha no modo Honra. É um save só, sem recarregar para tentar de novo, então deixe por último, com o jogo já conhecido.",
+      "how": "Conclua a campanha no modo Honra. É um save só, sem recarregar para tentar de novo, então deixe por último, com o jogo já conhecido.",
       "missable": true,
       "online": false,
-      "when": "O modo Honra tem um save só: se o grupo inteiro cair, aquela campanha perde a chance."
+      "when": "O modo Honra tem um único save: a derrota do grupo encerra a tentativa."
     }
   },
   "sources": [

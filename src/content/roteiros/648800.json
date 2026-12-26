@@ -2,13 +2,13 @@
   "appId": 648800,
   "name": "Raft",
   "updatedAt": "2026-12-24",
-  "summary": "São 104 conquistas, mas a maioria sai jogando a história com calma e olhando cada canto dos lugares. O que segura a platina são os contadores: 1.000 fundações, 5.000 itens no gancho, 50 de cada criatura e 365 dias vivo. No Xbox, onde a lista tem só 42 conquistas, a estimativa é de 40 a 50 horas; na Steam conte com mais.",
+  "summary": "São 104 conquistas, a maioria obtida com a história e a exploração completa dos locais. As mais demoradas são os contadores: 1.000 fundações, 5.000 itens no gancho, 50 de cada criatura e 365 dias vivo. No Xbox, com uma lista de 42 conquistas, a estimativa é de 40 a 50 horas; na Steam, a duração é maior.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Primeiros dias na jangada",
-      "body": "Puxe tudo que passar boiando, faça purificador e grelha e aumente a jangada. Pesquise cada item novo na mesa. Resolva aqui as fáceis: mortes, mergulho fundo e quebrar blocos, de preferência em um mundo separado.",
+      "body": "Recolha os itens que flutuam, construa purificador e grelha e amplie a jangada. Pesquise cada novo item na mesa. Conclua as mais fáceis: mortes, mergulho profundo e quebrar blocos, de preferência em um mundo separado.",
       "achievements": [
         "ach_build_foundation_10",
         "ach_gatherer_100",
@@ -29,12 +29,12 @@
         "ach_build_foundation_100"
       ],
       "warnings": [
-        "Mergulhar a 100 metros costuma terminar em morte. Não faça isso no mundo principal sem se preparar."
+        "Mergulhar a 100 metros costuma causar a morte. Prepare-se antes de tentar no mundo principal."
       ]
     },
     {
       "title": "Ilhas do caminho",
-      "body": "Pare nas ilhas pequenas e grandes entre um ponto da história e outro. Procure a dupla do avião e do barco, capture animais, visite os postos comerciais e passe o detector de metais em todo lugar.",
+      "body": "Visite as ilhas pequenas e grandes entre os pontos da história. Localize a dupla do avião e do barco, capture animais, visite os postos comerciais e use o detector de metais em todos os locais.",
       "achievements": [
         "ach_reach_bigIsland",
         "ach_reach_pilotIsland",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Radio Tower e Vasagatan",
-      "body": "Monte o receptor e três antenas para achar a Radio Tower e siga dali para o Vasagatan. Nos dois lugares, só vá embora depois de recolher todas as anotações.",
+      "body": "Construa o receptor e três antenas para localizar a Radio Tower e siga para o Vasagatan. Nos dois locais, saia somente após recolher todas as anotações.",
       "achievements": [
         "ach_radiotower",
         "ach_allNotes_RadioTower",
@@ -65,7 +65,7 @@
     },
     {
       "title": "Balboa",
-      "body": "A ilha dos ursos tem muita coisa escondida. Faça na ordem: acampamento das bonecas, bicicleta, Errol e só depois a Ranger Station. As 12 anotações ficam no caminho das estações.",
+      "body": "A ilha dos ursos tem muitos segredos. Siga a ordem: acampamento das bonecas, bicicleta, Errol e, por último, a Ranger Station. As 12 anotações ficam no caminho das estações.",
       "achievements": [
         "ach_bearKiller_1",
         "ach_tinyLittleMurderer",
@@ -77,12 +77,12 @@
         "ach_beeCaptures_1"
       ],
       "warnings": [
-        "Guarde a lâmpada da boneca no inventário até chegar ao Errol e coloque nele antes de entrar na Ranger Station."
+        "Mantenha a lâmpada da boneca no inventário e coloque-a no Errol antes de entrar na Ranger Station."
       ]
     },
     {
       "title": "Caravan Town e Tangaroa",
-      "body": "Aqui entram as tirolesas, os robôs e as fichas. Explore Tangaroa sem pressa: os dois lugares secretos, as anotações e o vendedor ficam na mesma cidade.",
+      "body": "Esta etapa inclui as tirolesas, os robôs e as fichas. Explore Tangaroa por completo: os dois locais secretos, as anotações e o vendedor ficam na mesma cidade.",
       "achievements": [
         "ach_allNotes_Caravan",
         "ach_zip_OneGo",
@@ -104,7 +104,7 @@
     },
     {
       "title": "Varuna Point, Temperance e o final",
-      "body": "Vença o chefe de Varuna Point, ache os esconderijos dos Grabbers e siga para Temperance. Acorde o Shogo antes de partir para o final da história.",
+      "body": "Derrote o chefe de Varuna Point, localize os esconderijos dos Grabbers e siga para Temperance. Acorde o Shogo antes de avançar para o final da história.",
       "achievements": [
         "ach_anglerFishKiller_1",
         "ach_varunaBossKill",
@@ -119,7 +119,7 @@
     },
     {
       "title": "Contadores e coleções",
-      "body": "Com a história pronta, sobra a repetição. Caçadas, tesouros, pintura e fundações podem andar juntos enquanto os 365 dias passam.",
+      "body": "Após a história, combine caçadas, tesouros, pintura e fundações enquanto os 365 dias avançam.",
       "achievements": [
         "ach_researcher",
         "ach_hoarder",
@@ -166,22 +166,22 @@
   ],
   "achievements": {
     "ach_build_foundation_10": {
-      "how": "Construa 10 fundações para aumentar a jangada. Sai nos primeiros minutos.",
+      "how": "Construa 10 fundações para aumentar a jangada. Desbloqueada nos primeiros minutos.",
       "missable": false,
       "online": null
     },
     "ach_gatherer_100": {
-      "how": "Puxe 100 itens com o gancho. Sai sozinha no começo.",
+      "how": "Puxe 100 itens com o gancho. Desbloqueada automaticamente no começo.",
       "missable": false,
       "online": null
     },
     "ach_build_purifierOne": {
-      "how": "Fabrique o purificador simples e coloque na jangada. É ele que dá água boa para beber no começo.",
+      "how": "Fabrique o purificador simples e coloque-o na jangada. Ele fornece água potável no início.",
       "missable": false,
       "online": null
     },
     "ach_build_cookingstandOne": {
-      "how": "Fabrique a grelha simples e coloque na jangada. Você vai precisar dela para comer de qualquer jeito.",
+      "how": "Fabrique a grelha simples e coloque na jangada. Você vai precisar dela para comer de qualquer forma.",
       "missable": false,
       "online": null
     },
@@ -216,7 +216,7 @@
       "online": null
     },
     "ach_build_reorganizer": {
-      "how": "Quebre ou recolha 100 blocos. O jeito mais rápido é remover um objeto, colocar de novo pelo inventário e repetir.",
+      "how": "Quebre ou recolha 100 blocos. A forma mais rápida é remover um objeto, recolocá-lo pelo inventário e repetir.",
       "missable": false,
       "online": null
     },
@@ -246,7 +246,7 @@
       "online": null
     },
     "ach_build_foundation_100": {
-      "how": "Chegue a 100 fundações construídas. Vem com o crescimento normal da jangada.",
+      "how": "Chegue a 100 fundações construídas. Desbloqueada com o crescimento normal da jangada.",
       "missable": false,
       "online": null
     },
@@ -256,12 +256,12 @@
       "online": null
     },
     "ach_reach_pilotIsland": {
-      "how": "Ache a ilha pequena que tem um avião caído. Depende de sorte: vá de ilha em ilha e repare na vegetação, que é diferente nessa.",
+      "how": "Encontre a ilha pequena com um avião caído. Depende de sorte: visite várias ilhas e observe a vegetação, diferente nessa.",
       "missable": false,
       "online": null
     },
     "ach_reach_captainIsland": {
-      "how": "Ache a ilha pequena que tem um barco. Ela fica perto da ilha do avião caído, então, se você já achou uma, procure a outra ali em volta.",
+      "how": "Encontre a ilha pequena que tem um barco. Ela fica perto da ilha do avião caído, então, se você já achou uma, procure a outra ali em volta.",
       "missable": false,
       "online": null
     },
@@ -286,7 +286,7 @@
       "online": null
     },
     "ach_captureRareAnimal": {
-      "how": "Capture um animal raro. Fique de olho nos que têm aparência diferente dos comuns.",
+      "how": "Capture um animal raro. Observe os que têm aparência diferente dos comuns.",
       "missable": false,
       "online": null
     },
@@ -296,25 +296,25 @@
       "online": null
     },
     "ach_firstPurchaseAtTrader": {
-      "how": "Pare em um posto comercial e compre qualquer coisa.",
+      "how": "Pare em um posto comercial e compre qualquer item.",
       "missable": false,
       "online": null
     },
     "ach_tier2Trader": {
-      "how": "Chegue ao nível 2 no posto comercial.",
+      "how": "Atinja o nível 2 no posto comercial.",
       "missable": false,
       "online": null
     },
     "ach_tier3Trader": {
-      "how": "Chegue ao nível 3 no posto comercial. Pare em todos os que encontrar pelo caminho.",
+      "how": "Atinja o nível 3 no posto comercial. Pare em todos os que encontrar pelo caminho.",
       "missable": false,
       "online": null
     },
     "ach_radiotower": {
-      "how": "Chegue à Radio Tower, primeiro lugar da história, e ache o quadro branco lá dentro.",
+      "how": "Chegue à Radio Tower, primeiro local da história, e encontre o quadro branco no interior.",
       "steps": [
         "Fabrique o receptor, três antenas e uma bateria.",
-        "Coloque as antenas afastadas umas das outras e em um ponto alto, com escadas e piso.",
+        "Posicione as antenas afastadas umas das outras e em um ponto alto, com escadas e piso.",
         "Ajuste até o receptor aceitar as antenas.",
         "Siga o ponto verde do radar até a torre.",
         "Entre e procure o quadro branco."
@@ -328,7 +328,7 @@
       "online": null
     },
     "ach_vasagatan_Bomb": {
-      "how": "Abra à força a cabine de comando do Vasagatan. O nome é a dica: a porta sai na base da explosão.",
+      "how": "Abra à força a cabine de comando do Vasagatan, com uma explosão. O nome da conquista é a dica.",
       "missable": false,
       "online": null
     },
@@ -363,7 +363,7 @@
       "online": null
     },
     "ach_brunosToolboard": {
-      "how": "Ache as três ferramentas do Bruno em Balboa e coloque no painel da Ranger Station. Ele revela o que está escondido atrás.",
+      "how": "Encontre as três ferramentas do Bruno em Balboa e coloque no painel da Ranger Station. Ele revela o que está escondido atrás.",
       "steps": [
         "Serra: armário com o aviso Shhh! Bear Stash!, perto da Relay Station 4.",
         "Martelo: prateleira à direita da bancada, na Relay Station 4.",
@@ -391,7 +391,7 @@
         "Leve cinco Wild Berries; há arbustos em frente à caverna.",
         "Coloque as frutas no recipiente azul do lado de fora para distrair a ursa.",
         "Pegue o facão na caixa dentro da caverna.",
-        "Lute de longe, sem deixar ela encostar."
+        "Lute à distância, sem contato."
       ],
       "missable": false,
       "online": null
@@ -407,7 +407,7 @@
       "online": null
     },
     "ach_zip_OneGo": {
-      "how": "Percorra 50 metros de tirolesa de uma vez só, sem se soltar no caminho.",
+      "how": "Percorra 50 metros de tirolesa sem interrupção.",
       "missable": false,
       "online": null
     },
@@ -437,7 +437,7 @@
       "online": null
     },
     "ach_token_tangaroa_10": {
-      "how": "Gaste 10 fichas de Tangaroa. O piano, que custa 8, já adianta quase tudo.",
+      "how": "Gaste 10 fichas de Tangaroa. O piano custa 8.",
       "missable": false,
       "online": null
     },
@@ -447,7 +447,7 @@
       "online": null
     },
     "ach_token_tangaroa_30": {
-      "how": "Gaste 30 fichas de Tangaroa no total. Junte todas as que achar pela cidade antes de sair.",
+      "how": "Gaste 30 fichas de Tangaroa no total. Reúna todas as encontradas na cidade antes de sair.",
       "missable": false,
       "online": null
     },
@@ -462,7 +462,7 @@
       "online": null
     },
     "ach_hidden_tangaroa_room": {
-      "how": "No elevador da plantação de Tangaroa, aperte o botãozinho redondo no canto de cima, à esquerda, da moldura da porta. Ele leva ao andar escondido.",
+      "how": "No elevador da plantação de Tangaroa, pressione o botãozinho redondo no canto de cima, à esquerda, da moldura da porta. Ele leva ao andar escondido.",
       "missable": false,
       "online": null
     },
@@ -487,7 +487,7 @@
       "online": null
     },
     "ach_grabbersNest": {
-      "how": "Ache todos os esconderijos dos Grabbers em Varuna Point. Procure com calma antes de seguir viagem.",
+      "how": "Encontre todos os esconderijos dos Grabbers em Varuna Point. Procure com calma antes de seguir viagem.",
       "missable": false,
       "online": null
     },
@@ -507,7 +507,7 @@
       "online": null
     },
     "ach_allCharactersUnlocked": {
-      "how": "Maya e Rouhi já vêm liberados. Ache os outros quatro pela história e converse com cada um até o fim.",
+      "how": "Maya e Rouhi já estão liberados. Encontre os outros quatro na história e converse com cada um até o fim.",
       "steps": [
         "Tala: no topo da Radio Tower.",
         "Johnny: na Relay Station 6, em Balboa.",
@@ -518,7 +518,7 @@
       "online": null
     },
     "ach_finalCutscene": {
-      "how": "Termine a história. Ela segue as coordenadas de um lugar para o outro, da Radio Tower até o final.",
+      "how": "Conclua a história. Ela segue as coordenadas de um lugar para o outro, da Radio Tower até o final.",
       "missable": false,
       "online": null
     },
@@ -528,7 +528,7 @@
       "online": null
     },
     "ach_hoarder": {
-      "how": "Coloque 20 baús na mesma jangada. Dá para juntar aos poucos, conforme falta espaço.",
+      "how": "Coloque 20 baús na mesma jangada. É possível juntar aos poucos, conforme falta espaço.",
       "missable": false,
       "online": null
     },
@@ -558,7 +558,7 @@
       "online": null
     },
     "ach_allFoodBuffs": {
-      "how": "Prepare antes todas as refeições e bebidas que dão bônus e consuma uma atrás da outra, para que todos fiquem ativos juntos.",
+      "how": "Prepare antes todas as refeições e bebidas que concedem bônus e consuma-as em sequência, para que fiquem ativas ao mesmo tempo.",
       "missable": false,
       "online": null
     },
@@ -573,7 +573,7 @@
       "online": null
     },
     "ach_sharkKiller_50": {
-      "how": "Mate 50 tubarões no total. Em vez de só espantar o bicho, acostume-se a terminar a luta.",
+      "how": "Mate 50 tubarões no total. Em vez de só espantar o animal, acostume-se a terminar a luta.",
       "missable": false,
       "online": null
     },
@@ -628,7 +628,7 @@
       "online": null
     },
     "ach_bearKiller_10": {
-      "how": "Mate 10 ursos no total. Se a coisa apertar de noite, recue para a jangada.",
+      "how": "Mate 10 ursos no total. À noite, recue para a jangada se necessário.",
       "missable": false,
       "online": null
     },
@@ -653,7 +653,7 @@
       "online": null
     },
     "ach_captureAnimal_50": {
-      "how": "Capture 50 animais no total. Leve munição para o Net Launcher em toda ilha com bichos.",
+      "how": "Capture 50 animais no total. Leve munição para o Net Launcher em toda ilha com animais.",
       "missable": false,
       "online": null
     },
@@ -668,27 +668,27 @@
       "online": null
     },
     "ach_excevator_50": {
-      "how": "Desenterre 50 tesouros no total. Passe o detector em toda ilha onde parar; é daí que vêm também os quadros e as peças do tiki.",
+      "how": "Desenterre 50 tesouros no total. Use o detector em todas as ilhas visitadas; os quadros e as peças do tiki também são obtidos dessa forma.",
       "missable": false,
       "online": null
     },
     "ach_allRBPaintings": {
-      "how": "Ache todos os quadros dos desenvolvedores e pendure na jangada. Eles saem das malas desenterradas com o detector de metais.",
+      "how": "Encontre todos os quadros dos desenvolvedores e pendure-os na jangada. Eles são obtidos em malas desenterradas com o detector de metais.",
       "steps": [
-        "Ache uma mala com o detector de metais.",
-        "Salve antes de abrir: o conteúdo é sorteado na hora.",
+        "Encontre uma mala com o detector de metais.",
+        "Salve antes de abrir: o conteúdo é sorteado no momento.",
         "Se não vier quadro novo, recarregue e abra de novo."
       ],
       "missable": false,
       "online": null
     },
     "ach_tiki_completed": {
-      "how": "Ache as quatro peças de tiki caçando tesouros, monte o totem e pegue a máscara que fica atrás dele. Aqui recarregar o save não ajuda.",
+      "how": "Encontre as quatro peças de tiki caçando tesouros, monte o totem e pegue a máscara que fica atrás dele. Aqui recarregar o save não ajuda.",
       "missable": false,
       "online": null
     },
     "ach_allMysteryLootUnlocked": {
-      "how": "Aprenda as 66 receitas dos pacotes de decoração. Fisgue os barris que passam boiando: cada um rende um pacote. É lento, então não deixe barril passar.",
+      "how": "Aprenda as 66 receitas dos pacotes de decoração. Recolha os barris que flutuam: cada um fornece um pacote.",
       "missable": false,
       "online": null
     },
@@ -708,12 +708,12 @@
       "online": null
     },
     "ach_build_foundation_1000": {
-      "how": "Chegue a 1.000 fundações construídas. É material para muito tempo, então vá construindo um pouco a cada sessão.",
+      "how": "Construa 1.000 fundações. Exige muito material; construa algumas a cada sessão.",
       "missable": false,
       "online": null
     },
     "ach_survivor_month": {
-      "how": "Sobreviva 30 dias. Vem enquanto você faz a história.",
+      "how": "Sobreviva 30 dias. Desbloqueada durante a história.",
       "missable": false,
       "online": null
     },

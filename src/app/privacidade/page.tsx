@@ -6,68 +6,101 @@ import { env } from "@/lib/env";
 
 export const metadata: Metadata = { title: "Política de privacidade" };
 
-const PARTS: { title: string; items: string[] }[] = [
+interface Part {
+  title: string;
+  /** Frase antes dos itens */
+  lead?: string;
+  items: string[];
+}
+
+/** Modo servidor: conta própria e banco de dados na internet. */
+const SERVER: Part[] = [
   {
-    title: "Dados armazenados",
+    title: "Dados coletados",
     items: [
-      "E-mail e senha. A senha é armazenada de forma criptografada.",
-      "Dados da Steam: identificador, nome, foto, jogos, horas jogadas e conquistas com data.",
-      "Dados de uso: jogo aberto, início e término de cada sessão.",
-      "Registros do app: lista de jogos, conquista fixada, passos e metas.",
-      "Endereço de entrega das notificações, quando ativadas.",
+      "Conta: e-mail e senha. A senha é armazenada de forma protegida e não pode ser lida.",
+      "Perfil da Steam: identificador, nome e foto.",
+      "Jogos: biblioteca, horas jogadas, sessões e conquistas.",
+      "Registros feitos no app: lista, passos, metas e preferências.",
+      "Notificações: endereço de entrega deste aparelho, quando ativadas.",
+      "A senha da Steam não é coletada. O login é feito no site da Steam.",
     ],
   },
   {
     title: "Finalidade",
     items: [
-      "Exibir progresso e roteiros, sincronizar aparelhos e enviar notificações de conquistas.",
+      "Exibir progresso, roteiros e estatísticas, sincronizar aparelhos e enviar notificações de conquistas.",
       "Os dados não são vendidos nem usados para anúncios ou perfis públicos.",
     ],
   },
   {
-    title: "Compartilhamento",
+    title: "Serviços externos",
+    lead: "Os serviços abaixo recebem seu endereço de IP ou os dados indicados.",
     items: [
-      "Supabase (banco de dados e contas) e a empresa que hospeda este servidor.",
-      "Steam (jogos, conquistas e imagens), que recebe seu endereço de IP.",
-      "Lojas da Microsoft e da PlayStation (imagens de fundo), que recebem seu endereço de IP.",
-      "Serviço de notificação do navegador (Google, Apple, Mozilla ou Microsoft), quando as notificações estão ativadas.",
+      "Supabase e provedor de hospedagem: contas e banco de dados.",
+      "Steam: login, perfil público, jogos, conquistas e imagens.",
+      "Microsoft e PlayStation: imagens de fundo.",
+      "Google, Apple, Mozilla ou Microsoft: entrega de notificações, quando ativadas.",
     ],
   },
   {
-    title: "Prazo de armazenamento",
+    title: "Retenção e exclusão",
     items: [
-      "Enquanto a conta existir. A exclusão remove os dados imediatamente; cópias de segurança expiram em algumas semanas.",
+      "Os dados são mantidos enquanto a conta existir.",
+      "A exclusão da conta é imediata. Cópias de segurança expiram em algumas semanas.",
       "Contagens de uso anônimas são apagadas em até dois meses.",
-    ],
-  },
-  {
-    title: "Seus direitos",
-    items: [
-      "Baixar uma cópia dos dados ou excluir a conta em Ajustes, a qualquer momento.",
-      "Revogar o acesso definindo o perfil da Steam como privado.",
+      "Para baixar uma cópia ou excluir a conta, acesse Ajustes.",
     ],
   },
 ];
 
-const LOCAL: { title: string; items: string[] }[] = [
+/** Programa de PC: tudo fica no computador da pessoa. */
+const LOCAL: Part[] = [
+  {
+    title: "Dados utilizados",
+    items: [
+      "Perfil da Steam: identificador, nome e foto.",
+      "Jogos: biblioteca, horas jogadas, sessões e conquistas.",
+      "Registros feitos no app: lista, passos, metas e preferências.",
+      "A senha da Steam não é coletada. O login é feito no site da Steam, e a sessão é removida do programa após a conexão.",
+    ],
+  },
+  {
+    title: "Finalidade",
+    items: [
+      "Exibir progresso, roteiros, estatísticas e notificações de conquistas.",
+      "Nenhum dado é enviado ao desenvolvedor, vendido ou usado para anúncios.",
+    ],
+  },
   {
     title: "Armazenamento",
+    items: ["Somente neste PC, na pasta %APPDATA%\\Platify.", "Não há conta nem cópia na internet."],
+  },
+  {
+    title: "Serviços externos",
+    lead: "Os serviços abaixo recebem seu endereço de IP.",
     items: [
-      "Somente neste PC, na pasta do programa. Não há conta nem cópia na internet.",
-      "São armazenados: identificador, nome e foto da Steam, jogos, horas, conquistas e os registros feitos no app.",
-      "O login é feito na página da Steam. O programa não tem acesso à senha e encerra a sessão da Steam após a conexão.",
+      "Steam: login, perfil público, jogos, conquistas e imagens.",
+      "Microsoft: imagens de fundo. Recebe também o nome do jogo.",
+      "PlayStation: imagens de fundo.",
+      "GitHub: verificação e download de novas versões.",
     ],
   },
   {
-    title: "Serviços acessados",
+    title: "Acesso pelo celular",
     items: [
-      "Steam: perfil público, conquistas e imagens. Recebe seu endereço de IP.",
-      "Lojas da Microsoft e da PlayStation: imagens de fundo. A da Microsoft recebe o nome do jogo; ambas recebem seu endereço de IP.",
-      "GitHub: verificação de novas versões.",
-      "Seu celular: somente pela rede Wi-Fi local, quando ativado em Ajustes.",
+      "Opcional e desativado por padrão. Usa somente a rede Wi-Fi local.",
+      "A conexão não é criptografada. Use somente em redes confiáveis.",
     ],
   },
-  { title: "Seus direitos", items: ["Baixar uma cópia ou excluir os dados em Ajustes, a qualquer momento."] },
+  {
+    title: "Retenção e exclusão",
+    items: [
+      "Os dados permanecem no PC até a exclusão.",
+      "Para baixar uma cópia ou excluir os dados, acesse Ajustes > Privacidade.",
+      "A desinstalação não remove os dados. Exclua-os em Ajustes antes de desinstalar.",
+    ],
+  },
 ];
 
 export default function PrivacyPage() {
@@ -81,10 +114,12 @@ export default function PrivacyPage() {
         <BackFace />
       </div>
       <h1 className="display mt-6 text-3xl">Política de privacidade</h1>
-      <p className="mt-2 text-ink-2">Atualizada em 25 de dezembro de 2026. O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>
-      {(local ? LOCAL : PARTS).map((p) => (
+      <p className="mt-2 text-ink-2">Última atualização: 25 de dezembro de 2026</p>
+      <p className="mt-4">O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>
+      {(local ? LOCAL : SERVER).map((p) => (
         <section key={p.title} className="mt-10">
           <h2 className="display mb-4 text-xl">{p.title}</h2>
+          {p.lead && <p className="mb-3">{p.lead}</p>}
           <ul className="grid list-disc gap-2 pl-5 marker:text-ink-3">
             {p.items.map((i) => (
               <li key={i}>{i}</li>
@@ -94,7 +129,7 @@ export default function PrivacyPage() {
       ))}
       {!local && (
       <section className="mt-10">
-        <h2 className="display mb-4 text-xl">Falar com o responsável</h2>
+        <h2 className="display mb-4 text-xl">Contato</h2>
         <p>
           {contactEmail ? (
             <a className="underline decoration-edge underline-offset-4" href={`mailto:${contactEmail}`}>

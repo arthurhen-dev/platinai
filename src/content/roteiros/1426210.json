@@ -2,13 +2,13 @@
   "appId": 1426210,
   "name": "It Takes Two",
   "updatedAt": "2026-12-23",
-  "summary": "Platina leve e toda em dupla, de 11 a 15 horas. Nada se perde, porque dá para voltar em qualquer trecho pela seleção de capítulos. O que mais pega é a escalada da torre infernal no Relógio Cuco. Várias conquistas são individuais, então cada um precisa fazer a sua.",
+  "summary": "Platina em dupla, de 11 a 15 horas. Nenhuma conquista pode ser perdida, porque a seleção de capítulos dá acesso a todos os trechos. A mais difícil é a escalada da torre infernal, no Relógio Cuco. Várias são individuais: cada jogador deve cumprir a sua.",
   "playthroughs": 1,
   "estHours": 13,
   "stages": [
     {
       "title": "A Árvore",
-      "body": "Chame a mesma pessoa para o jogo todo, no sofá ou online por convite. Olhe sempre os cantos antes de seguir, porque os minijogos têm um pandeiro roxo flutuando em cima. Aqui saem duas conquistas rápidas.",
+      "body": "Jogue com a mesma pessoa do início ao fim, localmente ou online por convite. Verifique os cantos antes de avançar: os minijogos são indicados por um pandeiro roxo. Esta etapa tem duas conquistas rápidas.",
       "achievements": [
         "Achievement_GOSCC_3",
         "Achievement_GOSCC_4"
@@ -17,7 +17,7 @@
     },
     {
       "title": "Quarto da Rose",
-      "body": "É o capítulo com mais conquistas, oito no total. Vá devagar em cada brinquedo grande e só avance quando os dois tiverem recebido o aviso. Se alguém ficou sem, recarregue o último checkpoint.",
+      "body": "O capítulo com mais conquistas, oito no total. Explore cada brinquedo grande e avance somente quando os dois jogadores receberem a notificação. Se faltar para um deles, recarregue o último checkpoint.",
       "achievements": [
         "Achievement_GOSCC_5",
         "Achievement_GOSCC_6",
@@ -32,7 +32,7 @@
     },
     {
       "title": "Relógio Cuco e Globo de Neve",
-      "body": "As duas primeiras ficam em \"Gates of Time\", e as outras quatro na neve e debaixo d'água. Reserve paciência para a torre. O resto é passeio.",
+      "body": "As duas primeiras ficam em \"Gates of Time\", e as outras quatro na neve e debaixo d'água. A torre pode exigir várias tentativas.",
       "achievements": [
         "Achievement_GOSCC_13",
         "Achievement_GOSCC_14",
@@ -45,7 +45,7 @@
     },
     {
       "title": "Jardim, Sótão e final",
-      "body": "Faltam só duas pequenas e o fim da história. Não pulem a banheira nem o pandeiro grande.",
+      "body": "Restam duas conquistas curtas e o fim da história. Não ignore a banheira nem o pandeiro grande.",
       "achievements": [
         "Achievement_GOSCC_19",
         "Achievement_GOSCC_20",
@@ -55,7 +55,7 @@
     },
     {
       "title": "Limpeza dos minijogos",
-      "body": "Abra a seleção de capítulos e veja quais minijogos ainda faltam. Entre na seção certa, ache o pandeiro roxo e pronto. Quem jogou com outra pessoa antes deve conferir os dois perfis.",
+      "body": "Na seleção de capítulos, verifique os minijogos ausentes, entre na seção correspondente e localize o pandeiro roxo. Se você jogou com pessoas diferentes, confira os dois perfis.",
       "achievements": [
         "Achievement_GOSCC_2"
       ],
@@ -64,7 +64,7 @@
   ],
   "achievements": {
     "Achievement_GOSCC_3": {
-      "how": "Na seção \"Captured\", não quebre logo as 8 travas vermelhas da plataforma redonda. Entre no caminho lateral e aperte o botão vermelho de ligar, aquele que avisam para não apertar. Vale para os dois.",
+      "how": "Na seção \"Captured\", não quebre imediatamente as 8 travas vermelhas da plataforma redonda. Entre no caminho lateral e pressione o botão vermelho sinalizado como proibido. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
@@ -74,17 +74,17 @@
       "online": false
     },
     "Achievement_GOSCC_5": {
-      "how": "Em \"Pillow Fort\", pule pelas almofadas à direita da lanterna até a prisão de plástico. Batam no chão e apertem os dois botões juntos. Vale para os dois.",
+      "how": "Em \"Pillow Fort\", pule pelas almofadas à direita da lanterna até a prisão de plástico. Batam no chão e pressionem os dois botões juntos. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_6": {
-      "how": "Em \"Spaced Out\", entre no portal amarelo, suba a torre de almofadas pela primeira plataforma de pulo e gire a antena até captar as 4 frequências. Vale para os dois.",
+      "how": "Em \"Spaced Out\", entre no portal amarelo, suba a torre de almofadas pela primeira plataforma de pulo e gire a antena até captar as 4 frequências. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_7": {
-      "how": "No mesmo portal amarelo de \"Spaced Out\", quem muda de tamanho encolhe e fica na ponta de baixo da rampa. O outro pula e bate com força na parte de cima, lançando o parceiro. Vale para os dois.",
+      "how": "No mesmo portal amarelo de \"Spaced Out\", quem muda de tamanho encolhe e fica na ponta de baixo da rampa. O outro pula e bate com força na parte de cima, lançando o parceiro. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
@@ -99,7 +99,7 @@
       "online": false
     },
     "Achievement_GOSCC_10": {
-      "how": "Em \"Dino Land\", um monta no dinossauro de brinquedo e levanta o outro em uma plataforma. Alinhe a cabeça com o parceiro e morda. Vale para os dois.",
+      "how": "Em \"Dino Land\", um monta no dinossauro de brinquedo e levanta o outro em uma plataforma. Alinhe a cabeça com o parceiro e morda. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
@@ -114,12 +114,12 @@
       "online": false
     },
     "Achievement_GOSCC_13": {
-      "how": "A mais difícil da lista. Em \"Gates of Time\", apertem juntos os dois botões ao lado da placa HELLTOWER do parque para erguer a torre e subam até o topo. Cada um precisa chegar.",
+      "how": "A mais difícil da lista. Em \"Gates of Time\", pressionem juntos os dois botões ao lado da placa HELLTOWER do parque para erguer a torre e subam até o topo. Cada um precisa chegar.",
       "steps": [
         "Aprenda o ritmo das plataformas antes de pular",
         "Suba com pulos de parede no tempo certo e sem pressa",
         "Se cair, recomece do início da escalada",
-        "Se travar, jogadores contam que dá para trocar de personagem e tentar com os poderes do outro"
+        "Se travar, jogadores contam que é possível trocar de personagem e tentar com os poderes do outro"
       ],
       "missable": false,
       "online": false
@@ -130,12 +130,12 @@
       "online": false
     },
     "Achievement_GOSCC_15": {
-      "how": "Em \"Winter Village\", ligue as torres e use os ímãs para empurrar as 4 tartaruguinhas, 2 vermelhas e 2 azuis, até a mãe. Vale para os dois.",
+      "how": "Em \"Winter Village\", ative as torres e use os ímãs para empurrar as 4 tartarugas pequenas, 2 vermelhas e 2 azuis, até a mãe. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_16": {
-      "how": "Em \"Winter Village\", toque o sino da torre da esquerda. Depois use o ímã no balanço vermelho, na beira do penhasco, até girar quem está nele. Vale para os dois.",
+      "how": "Em \"Winter Village\", toque o sino da torre da esquerda. Depois use o ímã no balanço vermelho, na beira do penhasco, até girar quem está nele. Válido para os dois jogadores.",
       "missable": false,
       "online": false
     },
@@ -160,12 +160,12 @@
       "online": false
     },
     "Achievement_GOSCC_1": {
-      "how": "Terminem a história juntos. Não tem como perder.",
+      "how": "Terminem a história juntos. Não pode ser perdida.",
       "missable": false,
       "online": false
     },
     "Achievement_GOSCC_2": {
-      "how": "Encontre os 25 minijogos da campanha. Basta descobrir, não precisa jogar nem ganhar.",
+      "how": "Encontre os 25 minijogos da campanha. Não é necessário jogar nem vencer.",
       "steps": [
         "Procure o pandeiro roxo flutuando em cada área",
         "Olhe na seleção de capítulos quais ainda estão apagados",

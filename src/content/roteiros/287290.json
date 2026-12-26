@@ -2,13 +2,13 @@
   "appId": 287290,
   "name": "Resident Evil Revelations 2",
   "updatedAt": "2026-12-24",
-  "summary": "São quatro episódios, cada um com a parte da Claire e a do Barry, que você vai jogar várias vezes: normal, na contagem regressiva, no modo invisível e atrás das medalhas. O que mais pega é pegar todas as medalhas dos quatro episódios e terminar o primeiro só na faca.",
+  "summary": "São quatro episódios, cada um com uma parte da Claire e uma do Barry, repetidos em quatro condições: normal, contagem regressiva, modo invisível e medalhas. As mais difíceis são todas as medalhas dos quatro episódios e o primeiro episódio somente com a faca.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Episódio 1",
-      "body": "Jogue o episódio com a Claire e depois com o Barry. Na fuga do centro de detenção, não encoste na válvula do busto lança-chamas. Aproveite as salas com muitos inimigos juntos para as conquistas de abate múltiplo.",
+      "body": "Jogue o episódio com a Claire e, depois, com o Barry. Na fuga do centro de detenção, não toque na válvula do busto lança-chamas. Use as salas com muitos inimigos para as conquistas de abate múltiplo.",
       "achievements": [
         "ACH_ALL_EP1_CLEAR",
         "ACH_FLAME_NOT_USED",
@@ -19,12 +19,12 @@
         "ACH_STONE_KILL"
       ],
       "warnings": [
-        "Encostar na válvula do busto lança-chamas já anula Quem Precisa de Fogo?. Se errar, recomece o trecho."
+        "Tocar na válvula do busto lança-chamas invalida Quem Precisa de Fogo?. Em caso de erro, reinicie o trecho."
       ]
     },
     {
       "title": "Episódios 2 e 3",
-      "body": "No fim do episódio 3 da Claire, faça a Moira pegar a arma: isso dá a conquista e abre o final bom. Nos esgotos, prepare o caixote com a Claire, porque o Barry vai precisar dele.",
+      "body": "No fim do episódio 3 da Claire, faça a Moira pegar a arma, o que concede a conquista e libera o final bom. Nos esgotos, posicione o caixote com a Claire para uso posterior do Barry.",
       "achievements": [
         "ACH_ALL_EP2_CLEAR",
         "ACH_PEDRO_PAST_KILL",
@@ -34,25 +34,25 @@
         "ACH_FLOOD_GATE_ITEM_GET"
       ],
       "warnings": [
-        "A escolha da Moira na cena com o Neil decide a conquista e o final do jogo.",
+        "A escolha da Moira na cena com o Neil define a conquista e o final do jogo.",
         "Sem derrubar o caixote com a Claire no episódio 3, o Barry não alcança o item dos esgotos."
       ]
     },
     {
       "title": "Episódio 4",
-      "body": "No monumento, com a Claire, não fuja das garretéreas: mate seis. Com o Barry, o aterro de lixo tem dois caminhos, e a conquista pede os dois.",
+      "body": "No monumento, com a Claire, elimine seis garretéreas em vez de fugir. Com o Barry, o aterro de lixo tem dois caminhos, e a conquista exige ambos.",
       "achievements": [
         "ACH_ALL_EP4_CLEAR",
         "ACH_PAST_GHOST_KILL",
         "ACH_FLOOD_GATE_USED"
       ],
       "warnings": [
-        "As garretéreas do monumento só contam no Normal ou acima."
+        "As garretéreas do monumento contam somente no Normal ou superior."
       ]
     },
     {
       "title": "Contagens da campanha",
-      "body": "Quase tudo aqui soma enquanto você repete os episódios. Use a lanterna e o pé de cabra da Moira, a faca e os golpes corpo a corpo sempre que der, e no fim complete o que faltar.",
+      "body": "A maior parte avança com a repetição dos episódios. Use a lanterna e o pé de cabra da Moira, a faca e os golpes corpo a corpo com frequência. Ao final, complete o restante.",
       "achievements": [
         "ACH_CAMPAINF_PT_MEDIUM",
         "ACH_PROGRESSOR_KILL",
@@ -69,8 +69,8 @@
       "warnings": []
     },
     {
-      "title": "Só na faca, contagem regressiva e modo invisível",
-      "body": "Repita os quatro episódios nos dois modos especiais. Na contagem regressiva você joga contra o relógio, e no invisível não dá para ver os inimigos. Terminar os quatro na contagem libera a Bubble Gun da Natalia, e os quatro no invisível, a katana da Moira.",
+      "title": "Somente faca, contagem regressiva e modo invisível",
+      "body": "Repita os quatro episódios nos dois modos especiais: um com limite de tempo, outro com inimigos invisíveis. Os quatro na contagem regressiva liberam a Bubble Gun da Natalia; os quatro no modo invisível, a katana da Moira.",
       "achievements": [
         "ACH_KNIFE_CLEAR",
         "ACH_SURVIVAL_ALL_EP1_CLEAR",
@@ -83,12 +83,12 @@
         "ACH_INVISIBLE_ALL_EP4_CLEAR"
       ],
       "warnings": [
-        "No episódio só na faca, usar outra arma uma vez já perde a conquista."
+        "No episódio somente com a faca, usar outra arma uma única vez invalida a conquista."
       ]
     },
     {
       "title": "Medalhas",
-      "body": "Cada episódio tem a sua lista de medalhas. Antes de repetir um episódio, olhe quais faltam e jogue pensando nelas.",
+      "body": "Cada episódio tem uma lista de medalhas. Antes de repeti-lo, verifique as que faltam.",
       "achievements": [
         "ACH_CHALLENGE_MEDAL_EP1_COMP",
         "ACH_CHALLENGE_MEDAL_EP2_COMP",
@@ -99,7 +99,7 @@
     },
     {
       "title": "Modo raide",
-      "body": "São só três conquistas neste modo, todas simples. Uma boa dupla de armas é uma de perto e uma de longe, como escopeta e pistola.",
+      "body": "São três conquistas simples. Recomenda-se uma arma de curto e outra de longo alcance, como escopeta e pistola.",
       "achievements": [
         "ACH_SYS_RAID_MISSION_CLEAR",
         "ACH_SYS_RAID_USE_JUDGMENT",
@@ -110,7 +110,7 @@
   ],
   "achievements": {
     "ACH_ALL_EP1_CLEAR": {
-      "how": "Termine o episódio 1 com a Claire e com o Barry.",
+      "how": "Conclua o episódio 1 com a Claire e com o Barry.",
       "missable": false,
       "online": null
     },
@@ -140,7 +140,7 @@
       "online": null
     },
     "ACH_HOMU_WEAPON_DEST": {
-      "how": "Atire nos braços de lâmina grande das aparições. Os de espinho ou espada pequenos não contam. Repita o fim do episódio 1 do Barry, perto do portão amarelo trancado, com o fuzil de assalto. Leva uns 15 minutos.",
+      "how": "Atire nos braços de lâmina grande das aparições. Os de espinho ou espada pequenos não contam. Repita o fim do episódio 1 do Barry, perto do portão amarelo trancado, com o fuzil de assalto. Leva cerca de 15 minutos.",
       "missable": false,
       "online": null
     },
@@ -150,7 +150,7 @@
       "online": null
     },
     "ACH_ALL_EP2_CLEAR": {
-      "how": "Termine o episódio 2 com a Claire e com o Barry.",
+      "how": "Conclua o episódio 2 com a Claire e com o Barry.",
       "missable": false,
       "online": null
     },
@@ -165,12 +165,12 @@
       "online": null
     },
     "ACH_ALL_EP3_CLEAR": {
-      "how": "Termine o episódio 3 com a Claire e com o Barry.",
+      "how": "Conclua o episódio 3 com a Claire e com o Barry.",
       "missable": false,
       "online": null
     },
     "ACH_MOIRA_NEIL_KILLED": {
-      "how": "No fim do episódio 3 da Claire, depois da luta com o Neil, há uma cena interativa. Faça a Moira pegar a arma caída no chão. É só essa escolha que conta.",
+      "how": "No fim do episódio 3 da Claire, após a luta com o Neil, há uma cena interativa. Faça a Moira pegar a arma caída no chão. Somente essa escolha conta.",
       "missable": false,
       "online": null
     },
@@ -186,7 +186,7 @@
       "online": null
     },
     "ACH_ALL_EP4_CLEAR": {
-      "how": "Termine o episódio 4 com a Claire e com o Barry.",
+      "how": "Conclua o episódio 4 com a Claire e com o Barry.",
       "missable": false,
       "online": null
     },
@@ -216,7 +216,7 @@
       "online": null
     },
     "ACH_KNIFE_WEAPON_KILL": {
-      "how": "Mate 100 inimigos com a faca. O episódio 1 só na faca já adianta bastante.",
+      "how": "Mate 100 inimigos com a faca. O episódio 1 somente com a faca cobre boa parte.",
       "missable": false,
       "online": null
     },
@@ -251,52 +251,52 @@
       "online": null
     },
     "ACH_ASSIST_HOLD_HELP": {
-      "how": "Quando um inimigo agarrar o parceiro, solte ele. Faça isso dez vezes.",
+      "how": "Quando um inimigo agarrar o parceiro, solte-o. Repita dez vezes.",
       "missable": false,
       "online": null
     },
     "ACH_KNIFE_CLEAR": {
-      "how": "Termine o episódio 1 inteiro usando só a faca. No Casual deve ficar mais fácil.",
+      "how": "Conclua o episódio 1 inteiro usando só a faca. No Casual deve ficar mais fácil.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP1_CLEAR": {
-      "how": "Termine o episódio 1 na contagem regressiva. Vá direto ao objetivo.",
+      "how": "Conclua o episódio 1 na contagem regressiva. Vá direto ao objetivo.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP2_CLEAR": {
-      "how": "Termine o episódio 2 na contagem regressiva.",
+      "how": "Conclua o episódio 2 na contagem regressiva.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP3_CLEAR": {
-      "how": "Termine o episódio 3 na contagem regressiva.",
+      "how": "Conclua o episódio 3 na contagem regressiva.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVAL_ALL_EP4_CLEAR": {
-      "how": "Termine o episódio 4 na contagem regressiva.",
+      "how": "Conclua o episódio 4 na contagem regressiva.",
       "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP1_CLEAR": {
-      "how": "Termine o episódio 1 no modo invisível.",
+      "how": "Conclua o episódio 1 no modo invisível.",
       "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP2_CLEAR": {
-      "how": "Termine o episódio 2 no modo invisível.",
+      "how": "Conclua o episódio 2 no modo invisível.",
       "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP3_CLEAR": {
-      "how": "Termine o episódio 3 no modo invisível.",
+      "how": "Conclua o episódio 3 no modo invisível.",
       "missable": false,
       "online": null
     },
     "ACH_INVISIBLE_ALL_EP4_CLEAR": {
-      "how": "Termine o episódio 4 no modo invisível.",
+      "how": "Conclua o episódio 4 no modo invisível.",
       "missable": false,
       "online": null
     },
@@ -326,7 +326,7 @@
       "online": null
     },
     "ACH_SYS_RAID_USE_JUDGMENT": {
-      "how": "No modo de raide, mande avaliar um item que você pegou.",
+      "how": "No modo de raide, solicite a avaliação de um item coletado.",
       "missable": false,
       "online": null
     },

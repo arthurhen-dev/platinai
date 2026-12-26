@@ -2,13 +2,13 @@
   "appId": 1817070,
   "name": "Marvel's Spider-Man Remastered",
   "updatedAt": "2026-12-24",
-  "summary": "É um 100% tranquilo: cerca de 25 horas no jogo base, umas 3 horas em cada um dos três DLCs e mais uma campanha rápida em Novo Jogo+ na dificuldade Suprema. O jogo base e os DLCs não têm nada perdível. O que mais cansa são os desafios da Screwball e a segunda campanha.",
+  "summary": "São cerca de 25 horas no jogo base, 3 horas em cada um dos três DLCs e uma campanha rápida em Novo Jogo+ na dificuldade Suprema. O jogo base e os DLCs não têm conquistas perdíveis. As partes mais trabalhosas são os desafios da Screwball e a segunda campanha.",
   "playthroughs": 2,
   "estHours": 42,
   "stages": [
     {
       "title": "História principal",
-      "body": "Jogue na dificuldade que quiser, porque nada do jogo base depende dela. Ative torres e pegue mochilas pelo caminho, mas segure as fichas de base e de desafio para gastar depois com calma.",
+      "body": "Jogue em qualquer dificuldade, porque nenhuma conquista do jogo base depende dela. Ative as torres e colete as mochilas do caminho. Guarde as fichas de base e de desafio para usar depois.",
       "achievements": [
         "knockingdownkingpin",
         "shockandawe",
@@ -31,7 +31,7 @@
     },
     {
       "title": "Secundárias e limpeza de Manhattan",
-      "body": "Comece pelas missões secundárias e depois vá distrito por distrito até 100%. As fichas dessa etapa pagam trajes e melhorias.",
+      "body": "Conclua as missões secundárias e, em seguida, complete cada distrito até 100%. As fichas obtidas pagam trajes e melhorias.",
       "achievements": [
         "friendlyneighbourhoodspiderman",
         "tombstonetakedown",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Desafios do Taskmaster",
-      "body": "Faça os 16 desafios uma vez, buscando Espetacular em um de cada tipo e Suprema em pelo menos um. Depois disso o próprio Taskmaster aparece.",
+      "body": "Conclua os 16 desafios, com Espetacular em um de cada tipo e Suprema em pelo menos um. Em seguida, o Taskmaster aparece.",
       "achievements": [
         "shortfuse",
         "fistsoffury",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Conquistas avulsas",
-      "body": "Sobram pedidos pequenos que você faz de propósito. As bases repetíveis ajudam no combo de 100, na base sem dano e na Mina a Laser.",
+      "body": "Objetivos curtos e específicos. As bases repetíveis são indicadas para o combo de 100, a base sem dano e a Mina a Laser.",
       "achievements": [
         "abitofafixerupper",
         "withgreatpower",
@@ -91,7 +91,7 @@
     },
     {
       "title": "DLC O Assalto",
-      "body": "Siga a história até o fim e pegue as obras de arte no caminho. Feche com os desafios da Screwball e os crimes. São cerca de 3 horas.",
+      "body": "Conclua a história e colete as obras de arte no caminho. Em seguida, complete os desafios da Screwball e os crimes. Duração aproximada: 3 horas.",
       "achievements": [
         "thecatcameback",
         "herekittykitty",
@@ -105,7 +105,7 @@
     },
     {
       "title": "DLCs Guerras Territoriais e Comando Silver",
-      "body": "Cada um leva umas 3 horas. Em ambos, termine a história e só então limpe esconderijos, desafios da Screwball e crimes, que surgem ao acaso.",
+      "body": "Cada um leva cerca de 3 horas. Conclua a história e, em seguida, complete esconderijos, desafios da Screwball e crimes, que surgem de forma aleatória.",
       "achievements": [
         "pullingthetrigger",
         "crossingthethinblueline",
@@ -126,19 +126,19 @@
     },
     {
       "title": "Novo Jogo+ na dificuldade Suprema",
-      "body": "Crie o Novo Jogo+ já em Suprema e siga direto pela história, com todo o seu arsenal. Assim uma campanha só atende às duas condições. Não precisa limpar a cidade de novo.",
+      "body": "Crie o Novo Jogo+ já em Suprema e siga pela história com todo o arsenal. Uma única campanha atende às duas condições. Não é necessário completar a cidade novamente.",
       "achievements": [
         "onemoretime",
         "powerandresponsibility"
       ],
       "warnings": [
-        "Evite mudar a dificuldade no meio da campanha: nenhuma fonte confirma que a conquista da Suprema continua valendo."
+        "Evite alterar a dificuldade durante a campanha: nenhuma fonte confirma que a conquista da Suprema permanece válida."
       ]
     }
   ],
   "achievements": {
     "knockingdownkingpin": {
-      "how": "Vença Fisk na luta da história. Destrua as torretas primeiro, depois prenda ele com teia e encaixe os combos.",
+      "how": "Derrote o Fisk na luta da história. Destrua as torretas primeiro, prenda-o com teia e execute os combos.",
       "missable": false,
       "online": false
     },
@@ -148,12 +148,12 @@
       "online": false
     },
     "demonsemerge": {
-      "how": "Vem automaticamente quando você termina o Ato 1 da história.",
+      "how": "Desbloqueada automaticamente quando você termina o Ato 1 da história.",
       "missable": false,
       "online": false
     },
     "thesixassemble": {
-      "how": "Vem automaticamente quando você termina o Ato 2 da história.",
+      "how": "Desbloqueada automaticamente quando você termina o Ato 2 da história.",
       "missable": false,
       "online": false
     },
@@ -173,7 +173,7 @@
       "online": false
     },
     "endgame": {
-      "how": "Termine o Ato 3, ou seja, a história principal.",
+      "how": "Conclua o Ato 3, ou seja, a história principal.",
       "missable": false,
       "online": false
     },
@@ -213,22 +213,22 @@
       "online": false
     },
     "andstaydown!": {
-      "how": "Complete o primeiro nível de qualquer Marco de Combate. Sai nas primeiras brigas.",
+      "how": "Complete o primeiro nível de qualquer Marco de Combate. Desbloqueada nos primeiros confrontos.",
       "missable": false,
       "online": false
     },
     "wingit": {
-      "how": "Atravesse a cidade pelos terraços. Continue se deslocando por cima dos prédios que ela vem.",
+      "how": "Atravesse a cidade pelos terraços, deslocando-se por cima dos prédios.",
       "missable": false,
       "online": false
     },
     "arachnophobia": {
-      "how": "Some 75 abates furtivos. As bases e trechos furtivos cobrem quase tudo; se faltar, refaça desafios de furtividade.",
+      "how": "Acumule 75 abates furtivos. As bases e trechos furtivos cobrem quase tudo; se faltar, refaça desafios de furtividade.",
       "missable": false,
       "online": false
     },
     "superiorspiderman": {
-      "how": "Chegue ao nível 50 e compre todas as habilidades. O XP das missões e atividades da cidade basta.",
+      "how": "Atinja o nível 50 e compre todas as habilidades. O XP das missões e atividades da cidade basta.",
       "missable": false,
       "online": false
     },
@@ -298,7 +298,7 @@
       "online": false
     },
     "acethebase": {
-      "how": "Em uma base qualquer, cumpra também os objetivos extras. Dá para repetir a base se falhar.",
+      "how": "Em uma base qualquer, cumpra também os objetivos extras. É possível repetir a base se falhar.",
       "missable": false,
       "online": false
     },
@@ -308,27 +308,27 @@
       "online": false
     },
     "overdrive": {
-      "how": "Pare 10 veículos nas perseguições de carro que surgem como crimes. Vem junto enquanto você limpa os distritos.",
+      "how": "Pare 10 veículos nas perseguições de carro que surgem como crimes. Desbloqueada naturalmente durante a conclusão dos distritos.",
       "missable": false,
       "online": false
     },
     "shortfuse": {
-      "how": "Consiga Espetacular ou melhor em um Desafio de Bomba. Os desafios do Taskmaster abrem depois da missão Streets of Poison.",
+      "how": "Obtenha Espetacular ou melhor em um Desafio de Bomba. Os desafios do Taskmaster abrem depois da missão Streets of Poison.",
       "missable": false,
       "online": false
     },
     "fistsoffury": {
-      "how": "Consiga Espetacular ou melhor em um Desafio de Combate do Taskmaster.",
+      "how": "Obtenha Espetacular ou melhor em um Desafio de Combate do Taskmaster.",
       "missable": false,
       "online": false
     },
     "ninja": {
-      "how": "Consiga Espetacular ou melhor em um Desafio de Furtividade do Taskmaster.",
+      "how": "Obtenha Espetacular ou melhor em um Desafio de Furtividade do Taskmaster.",
       "missable": false,
       "online": false
     },
     "spyhunter": {
-      "how": "Consiga Espetacular ou melhor em um Desafio de Drone do Taskmaster.",
+      "how": "Obtenha Espetacular ou melhor em um Desafio de Drone do Taskmaster.",
       "missable": false,
       "online": false
     },
@@ -338,12 +338,12 @@
       "online": false
     },
     "masterofmasters": {
-      "how": "Depois dos 16 desafios, o Taskmaster aparece para lutar. Se perder, refaça um desafio para ganhar a revanche.",
+      "how": "Após os 16 desafios, o Taskmaster aparece para lutar. Se perder, refaça um desafio para ganhar a revanche.",
       "missable": false,
       "online": false
     },
     "asuitforallseasons": {
-      "how": "Compre todos os trajes. Eles custam fichas de atividades diferentes, então só dá para fechar com boa parte da cidade limpa.",
+      "how": "Compre todos os trajes. Eles custam fichas de atividades diferentes e exigem boa parte da cidade concluída.",
       "missable": false,
       "online": false
     },
@@ -398,17 +398,17 @@
       "online": false
     },
     "master_seducation": {
-      "how": "Tire a classificação Suprema em um desafio qualquer do Taskmaster. Só um já serve, então insista no tipo em que você vai melhor.",
+      "how": "Obtenha a classificação Suprema em um desafio qualquer do Taskmaster. Só um já serve, então insista no tipo em que você vai melhor.",
       "missable": false,
       "online": false
     },
     "somanyhits": {
-      "how": "Chegue a 100 acertos em um único combo, sem deixar a contagem zerar.",
+      "how": "Atinja 100 acertos em um único combo, sem interromper a contagem.",
       "missable": false,
       "online": false
     },
     "theuntouchablespiderman": {
-      "how": "Termine qualquer Base Inimiga sem levar nenhum dano. Como as bases podem ser repetidas, escolha uma que você já conhece.",
+      "how": "Conclua qualquer Base Inimiga sem levar nenhum dano. Como as bases podem ser repetidas, escolha uma que você já conhece.",
       "missable": false,
       "online": false
     },
@@ -428,12 +428,12 @@
       "online": false
     },
     "thelongcon": {
-      "how": "Conclua a missão secundária Como um Pato. Ela só abre depois que você junta as obras de arte roubadas dos Hardy: uma vem na missão Long Lost Loot e as outras nove ficam pelo mapa.",
+      "how": "Conclua a missão secundária Como um Pato, liberada após reunir as obras de arte roubadas dos Hardy: uma é obtida na missão Long Lost Loot e as outras nove ficam no mapa.",
       "missable": false,
       "online": false
     },
     "screwy": {
-      "how": "Vale para os desafios da Screwball de O Assalto, liberados na missão Something is Screwy. Tire Espetacular ou melhor em todos.",
+      "how": "Vale para os desafios da Screwball de O Assalto, liberados na missão Something is Screwy. Obtenha Espetacular ou melhor em todos.",
       "missable": false,
       "online": false
     },
@@ -473,7 +473,7 @@
       "online": false
     },
     "turningthescrew": {
-      "how": "A Screwball dá uma missão lá pela metade da história e libera cinco desafios. Tire Espetacular ou melhor nos cinco; o mapa mostra sua nota atual em cada um.",
+      "how": "A Screwball dá uma missão lá pela metade da história e libera cinco desafios. Obtenha Espetacular ou melhor nos cinco; o mapa mostra sua nota atual em cada um.",
       "missable": false,
       "online": false
     },
@@ -493,7 +493,7 @@
       "online": false
     },
     "screwballed": {
-      "how": "Depois da primeira missão do DLC, a missão da Screwball libera cinco desafios. Tire Espetacular ou melhor em todos.",
+      "how": "Após a primeira missão do DLC, a missão da Screwball libera cinco desafios. Obtenha Espetacular ou melhor em todos.",
       "missable": false,
       "online": false
     },
@@ -523,7 +523,7 @@
       "online": false
     },
     "powerandresponsibility": {
-      "how": "Termine a história na dificuldade Suprema, que abre depois da primeira conclusão. Escolha Suprema ao criar o Novo Jogo+ para tentar juntar com a outra conquista.",
+      "how": "Conclua a história na dificuldade Suprema, que abre depois da primeira conclusão. Escolha Suprema ao criar o Novo Jogo+ para tentar juntar com a outra conquista.",
       "missable": false,
       "online": false
     }

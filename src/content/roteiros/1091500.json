@@ -2,13 +2,13 @@
   "appId": 1091500,
   "name": "Cyberpunk 2077",
   "updatedAt": "2026-12-24",
-  "summary": "Dá para fazer tudo com um personagem só, em qualquer dificuldade, repetindo a missão final para ver os outros desfechos. Conte de 70 a 100 horas no jogo base e mais 15 a 20 no Phantom Liberty. O que mais pega são as escolhas nas histórias da Judy, Panam, River, Kerry e Rogue, que somem se você responder errado.",
+  "summary": "Todas as conquistas podem ser obtidas com um único personagem, em qualquer dificuldade, repetindo a missão final para ver os outros desfechos. Reserve de 70 a 100 horas para o jogo base e de 15 a 20 para Phantom Liberty. Atenção às histórias da Judy, Panam, River, Kerry e Rogue, que podem ser encerradas por uma escolha.",
   "playthroughs": 1,
   "estHours": 100,
   "stages": [
     {
       "title": "História até o ponto sem volta",
-      "body": "Siga a missão principal no seu ritmo e salve à mão com frequência. Use sempre as falas do seu rumo de vida quando aparecerem. Guarde um save fixo no começo de \"Search and Destroy\" e pare antes da última missão para limpar o resto.",
+      "body": "Avance pela missão principal e faça saves manuais com frequência. Use as falas da sua trajetória quando disponíveis. Mantenha um save no início de \"Search and Destroy\" e pare antes da última missão para concluir o restante.",
       "achievements": [
         "TheFool",
         "TheLovers",
@@ -19,12 +19,12 @@
         "MasterRunner"
       ],
       "warnings": [
-        "Em \"Search and Destroy\", volte e salve o Takemura antes de sair. Sem ele vivo, o final O Diabo não aparece."
+        "Em \"Search and Destroy\", salve o Takemura antes de sair. Sem ele, o final O Diabo não fica disponível."
       ]
     },
     {
       "title": "Histórias dos companheiros",
-      "body": "Faça todas as missões da Judy, Panam, River, Kerry e Rogue antes do final. Salve antes de cada conversa importante, porque uma resposta ruim encerra a linha inteira. Romance é opcional em todas.",
+      "body": "Conclua todas as missões da Judy, Panam, River, Kerry e Rogue antes do final. Salve antes de cada conversa importante, porque uma resposta incorreta encerra a história. O romance é opcional em todas.",
       "achievements": [
         "UnderPressure",
         "QueenOfTheHighway",
@@ -34,13 +34,13 @@
         "NeverFadeAway"
       ],
       "warnings": [
-        "Estas cinco histórias podem travar por escolha sua. Mantenha um save manual antes de cada missão delas.",
-        "No serviço \"Psychofan\", em Heywood, pegue a calça do Johnny antes de sair. O lugar não abre de novo."
+        "Estas cinco histórias podem ser interrompidas pelas suas escolhas. Faça um save manual antes de cada missão.",
+        "No serviço \"Psychofan\", em Heywood, colete a calça do Johnny antes de sair. O local não reabre."
       ]
     },
     {
       "title": "Combate e habilidades",
-      "body": "Vá testando estas em grupos de inimigos fracos, com um save antes. Junte 17 pontos de atributo sem gastar, salve, coloque tudo em um atributo só, faça a conquista e recarregue. Assim você não precisa estragar seu personagem.",
+      "body": "Conclua estas conquistas em grupos de inimigos fracos, com um save anterior. Acumule 17 pontos de atributo, salve, aplique todos em um único atributo, desbloqueie a conquista e recarregue. O personagem não é prejudicado.",
       "achievements": [
         "Cyberjunkie",
         "GunKata",
@@ -58,12 +58,12 @@
         "TrueWarrior"
       ],
       "warnings": [
-        "Quem gasta os pontos sem planejar pode ficar sem os atributos de Artesão, V de vingança e Dez, nota dez!. Guarde um save com 17 pontos livres."
+        "Distribuir os pontos sem planejamento pode impedir Artesão, V de vingança e Dez, nota dez!. Mantenha um save com 17 pontos disponíveis."
       ]
     },
     {
       "title": "Night City distrito por distrito",
-      "body": "Feche um distrito por vez, com serviços e delitos da polícia. Alguns serviços só aparecem com credibilidade alta, até 50. O dinheiro que entra aqui vai para os carros.",
+      "body": "Complete um distrito por vez, com serviços e delitos da polícia. Alguns serviços exigem credibilidade alta, de até 50. Use o dinheiro obtido para comprar os carros.",
       "achievements": [
         "YouKnowWhoIAm",
         "YipMan",
@@ -82,7 +82,7 @@
     },
     {
       "title": "Phantom Liberty",
-      "body": "Entre no DLC pelo mesmo personagem. Salve à mão ao chegar em \"Firestarter\" e nunca sobrescreva, porque é dali que saem os cinco finais. O mapa de Dogtown você limpa depois da história.",
+      "body": "Acesse o DLC com o mesmo personagem. Faça um save manual no início de \"Firestarter\" e não o sobrescreva: os cinco finais partem dele. Complete o mapa de Dogtown após a história.",
       "achievements": [
         "AllThePresidentsMen",
         "IHateSpider",
@@ -99,13 +99,13 @@
         "DogtownLaw"
       ],
       "warnings": [
-        "Crie um save manual antes da escolha no laboratório em \"Firestarter\". Os finais do DLC se anulam.",
-        "Responda a mensagem do Viktor sobre software de implante antes de \"Who Wants to Live Forever\", senão a porta da clínica pode travar."
+        "Faça um save manual antes da escolha no laboratório, em \"Firestarter\". Os finais do DLC se excluem.",
+        "Responda à mensagem do Viktor sobre software de implante antes de \"Who Wants to Live Forever\". Caso contrário, a porta da clínica pode não abrir."
       ]
     },
     {
       "title": "Todos os finais",
-      "body": "Termine o jogo e, depois dos créditos, escolha voltar para antes do ponto sem volta. Na missão \"Nocturne Op55N1\", a conversa com o Johnny na sacada define o final. Repita só essa parte para cada um.",
+      "body": "Conclua o jogo e, após os créditos, retorne ao momento anterior ao ponto sem volta. Em \"Nocturne Op55N1\", a conversa com o Johnny na sacada define o final. Repita somente esse trecho para cada desfecho.",
       "achievements": [
         "TheWorld",
         "TheDevil",
@@ -114,13 +114,13 @@
         "Temperance"
       ],
       "warnings": [
-        "Sem o Takemura vivo, a história da Panam completa e a amizade com o Johnny, faltam opções nesta etapa."
+        "Esta etapa exige o Takemura vivo, a história da Panam concluída e a amizade com o Johnny."
       ]
     }
   ],
   "achievements": {
     "TheFool": {
-      "how": "Vem com a história, no começo da vida de mercenário do V. Não tem como perder.",
+      "how": "Desbloqueada durante a história, no início da carreira de mercenário do V. Não pode ser perdida.",
       "missable": false,
       "online": false
     },
@@ -145,7 +145,7 @@
       "online": false
     },
     "Roleplayer": {
-      "how": "Escolha 10 vezes a fala ligada ao seu rumo de vida. Clique em toda opção com o símbolo da sua origem, mesmo em conversa curta.",
+      "how": "Escolha 10 vezes a fala ligada à sua trajetória. Selecione todas as opções com o símbolo da sua origem, inclusive em conversas curtas.",
       "missable": false,
       "online": false
     },
@@ -158,37 +158,37 @@
       "how": "Faça as 5 missões da Judy. Em \"Pisces\", na cobertura, recuse o plano e o dinheiro da Maiko e mate os chefes da gangue, senão a linha termina ali.",
       "missable": true,
       "online": false,
-      "when": "Perde se aceitar o plano e o pagamento da Maiko na cobertura, em \"Pisces\"."
+      "when": "Fica indisponível se você aceitar o plano e o pagamento da Maiko na cobertura, em \"Pisces\"."
     },
     "QueenOfTheHighway": {
       "how": "Faça as 3 missões secundárias da Panam. Depois de pegar o SuperJet com o Mitch, vá junto com ela direto até o marcador, sem desviar. Essa linha também libera o final A Estrela.",
       "missable": true,
       "online": false,
-      "when": "Perde se falhar na linha da Panam, por exemplo indo para outro lado quando ela chama você."
+      "when": "Fica indisponível se você falhar na linha da Panam, por exemplo ao recusar um chamado dela."
     },
     "FollowingTheRiver": {
       "how": "Faça as 3 missões do River Ward. Aceite ajudar a Joss na cozinha e salve o Randy na fazenda Edgewood.",
       "missable": true,
       "online": false,
-      "when": "Perde se recusar ajudar a Joss na cozinha ou não salvar o Randy em \"The Hunt\"."
+      "when": "Fica indisponível se você recusar ajudar a Joss na cozinha ou não salvar o Randy em \"The Hunt\"."
     },
     "BornToBeWild": {
-      "how": "Faça as 7 missões do Kerry Eurodyne, que vêm depois das duas da Rogue. Na lanchonete, entre atrás dele. Se você for embora de carro, perde.",
+      "how": "Conclua as 7 missões do Kerry Eurodyne, liberadas após as duas da Rogue. Na lanchonete, siga-o para dentro. Ir embora de carro torna a conquista indisponível.",
       "missable": true,
       "online": false,
-      "when": "Perde se falhar na linha do Kerry, como ir embora antes de entrar na lanchonete em \"Rebel! Rebel!\"."
+      "when": "Fica indisponível se você falhar na linha do Kerry, como ir embora antes de entrar na lanchonete em \"Rebel! Rebel!\"."
     },
     "BushidoAndChill": {
       "how": "Faça as duas missões da Rogue. Depois de \"Chippin' In\", seja amigo do Johnny na conversa no túmulo dele, porque sem isso não rola o encontro no cinema.",
       "missable": true,
       "online": false,
-      "when": "Perde se falhar nas missões da Rogue ou não ficar amigo do Johnny no fim de \"Chippin' In\"."
+      "when": "Fica indisponível se você falhar nas missões da Rogue ou não ficar amigo do Johnny no fim de \"Chippin' In\"."
     },
     "NeverFadeAway": {
-      "how": "Junte tudo que foi do Johnny Silverhand: roupas, arma e o que mais aparecer. Quase tudo vem de recompensa de missão. A calça só existe no serviço \"Psychofan\", em Heywood. Não desmonte nem venda a pistola dele.",
+      "how": "Reúna todos os itens do Johnny Silverhand, como roupas e arma. Quase todos são recompensa de missão. A calça só existe no serviço \"Psychofan\", em Heywood. Não desmonte nem venda a pistola dele.",
       "missable": true,
       "online": false,
-      "when": "Perde se não pegar a calça do Johnny no serviço \"Psychofan\", em Heywood, que não dá para revisitar."
+      "when": "Fica indisponível se você não coletar a calça do Johnny no serviço \"Psychofan\", em Heywood. O local não reabre."
     },
     "Cyberjunkie": {
       "how": "Instale pelo menos um implante em cada parte do corpo, em um medicânico. Pode ser o mais barato de cada tipo.",
@@ -211,7 +211,7 @@
       "online": false
     },
     "ThatIsSoHardForTheKnees": {
-      "how": "Ative o implante Frenesi e, com ele ligado, caia de um lugar alto fazendo a aterrissagem de super-herói em cima de 2 inimigos fracos.",
+      "how": "Ative o implante Frenesi e, com ele ativo, caia de um local alto com a aterrissagem de super-herói sobre 2 inimigos fracos.",
       "missable": false,
       "online": false
     },
@@ -236,7 +236,7 @@
       "online": false
     },
     "VForVendetta": {
-      "how": "Pegue a vantagem Segundo fôlego, deixe um inimigo fraco te derrubar e, ao reviver, mate esse inimigo em até 5 segundos. Lute contra um só, para saber em quem atirar.",
+      "how": "Pegue a vantagem Segundo fôlego, deixe um inimigo fraco derrubar você e, ao reviver, mate esse inimigo em até 5 segundos. Lute contra um só, para saber em quem atirar.",
       "missable": true,
       "online": false,
       "when": "Os pontos de atributo só podem ser redistribuídos uma vez por jogo: planeje antes de gastar."
@@ -254,7 +254,7 @@
       "when": "Os pontos de atributo só podem ser redistribuídos uma vez por jogo: planeje antes de gastar."
     },
     "TrueSoldier": {
-      "how": "Derrube 300 inimigos com armas de longo alcance. Sai sozinha jogando.",
+      "how": "Derrube 300 inimigos com armas de longo alcance. Desbloqueada automaticamente jogando.",
       "missable": false,
       "online": false
     },
@@ -264,7 +264,7 @@
       "online": false
     },
     "YouKnowWhoIAm": {
-      "how": "Chegue à credibilidade 50. Vem com serviços e delitos, e é ela que libera os últimos serviços do mapa.",
+      "how": "Atinja credibilidade 50 com serviços e delitos. Ela libera os últimos serviços do mapa.",
       "missable": false,
       "online": false
     },
@@ -314,12 +314,12 @@
       "online": false
     },
     "GetMeThereScottie": {
-      "how": "Descubra todos os dataterms de viagem rápida. Passe a pé ou de carro por cada um e use o mapa para achar bairros sem nenhum ponto.",
+      "how": "Descubra todos os dataterms de viagem rápida. Passe a pé ou de carro por cada um e use o mapa para localizar bairros sem pontos.",
       "missable": false,
       "online": false
     },
     "Gearhead": {
-      "how": "Compre todos os veículos à venda. O PowerPyx lista 26, somando perto de 1,8 milhão de eurodólares, mas a conta pode ter mudado com atualizações. Carros ganhos de graça ou secretos não contam.",
+      "how": "Compre todos os veículos à venda. O PowerPyx lista 26, cerca de 1,8 milhão de eurodólares, mas atualizações podem ter alterado o valor. Carros gratuitos ou secretos não contam.",
       "missable": false,
       "online": false
     },
@@ -334,42 +334,42 @@
       "online": false
     },
     "Kingmaker": {
-      "how": "Conclua \"O último julgamento\" (Run This Town), no caminho em que você ajuda a Songbird. O Mr. Hands liga durante \"The Killing Moon\"; se demorar, avance o tempo e dirija por aí. Aceite a proposta dele.",
+      "how": "Conclua \"O último julgamento\" (Run This Town), no caminho em que você ajuda a Songbird. O Mr. Hands liga durante \"The Killing Moon\"; se a ligação demorar, avance o tempo e dirija pela cidade. Aceite a proposta.",
       "missable": false,
       "online": false
     },
     "KingOfTheWands": {
-      "how": "Em \"Firestarter\", ajude a Songbird a fugir. No trem, salve, coloque ela no chão, diga que não vai deixar levarem e atire no Reed.",
+      "how": "Em \"Firestarter\", ajude a Songbird a fugir. No trem, salve, coloque-a no chão, diga que não vai entregá-la e atire no Reed.",
       "missable": true,
       "online": false,
-      "when": "Sai de uma escolha em \"Firestarter\". Sem um save dessa decisão, o outro caminho se perde."
+      "when": "Depende de uma escolha em \"Firestarter\". Sem um save dessa decisão, o outro caminho fica indisponível."
     },
     "KingOfTheSwords": {
       "how": "Recarregue o save do trem do Rei de paus. Desta vez ligue para o Reed, aceite o acordo e entregue a Songbird viva.",
       "missable": true,
       "online": false,
-      "when": "Sai de uma escolha em \"Firestarter\". Sem um save dessa decisão, o outro caminho se perde."
+      "when": "Depende de uma escolha em \"Firestarter\". Sem um save dessa decisão, o outro caminho fica indisponível."
     },
     "TheTower": {
-      "how": "Depois do Rei de espadas, espere a ligação do Reed e faça as três missões seguintes até \"Epitáfio\". Se ele não ligar, pule 24 horas algumas vezes.",
+      "how": "Após o Rei de espadas, aguarde a ligação do Reed e conclua as três missões seguintes até \"Epitáfio\". Se ele não ligar, avance 24 horas algumas vezes.",
       "missable": true,
       "online": false,
-      "when": "É um final ligado a entregar a Songbird: perde se fizer outra escolha em Phantom Liberty."
+      "when": "É um final ligado a entregar a Songbird. Fica indisponível se você fizer outra escolha em Phantom Liberty."
     },
     "KingOfTheCups": {
-      "how": "Volte ao save de \"Firestarter\" e ajude o Reed a capturar a Songbird. Salve de novo ao chegar no núcleo, atenda o pedido dela e mate. A conquista vem depois de \"Leave in Silence\".",
+      "how": "Retorne ao save de \"Firestarter\" e ajude o Reed a capturar a Songbird. Salve novamente ao chegar ao núcleo, atenda ao pedido dela e mate-a. Desbloqueada após \"Leave in Silence\".",
       "missable": true,
       "online": false,
-      "when": "Depende das escolhas sobre a Songbird. Sem um save da decisão, o outro caminho se perde."
+      "when": "Depende das escolhas sobre a Songbird. Sem um save da decisão, o outro caminho fica indisponível."
     },
     "KingOfThePentacles": {
-      "how": "Recarregue o save do núcleo e, desta vez, poupe a Songbird. Também sai depois de \"Leave in Silence\".",
+      "how": "Recarregue o save do núcleo e poupe a Songbird. Também é desbloqueada após \"Leave in Silence\".",
       "missable": true,
       "online": false,
-      "when": "Depende das escolhas sobre a Songbird. Sem um save da decisão, o outro caminho se perde."
+      "when": "Depende das escolhas sobre a Songbird. Sem um save da decisão, o outro caminho fica indisponível."
     },
     "DirtyWork": {
-      "how": "Complete os serviços do Mr. Hands em Dogtown. São 9 e nenhum se perde. A conquista vem quando ele liga agradecendo.",
+      "how": "Conclua os 9 serviços do Mr. Hands em Dogtown. Nenhum pode ser perdido. Desbloqueada quando ele liga para agradecer.",
       "missable": false,
       "online": false
     },
@@ -384,7 +384,7 @@
       "online": false
     },
     "EasyComeEasyGo": {
-      "how": "Roube carros dos Sinais Misteriosos e entregue ao El Capitan. Depois de umas 8 entregas ele chama para \"Baby Let Me Take You\", que inclui o caminhão da Arasaka e resolve mais rápido que as 10.",
+      "how": "Roube carros dos Sinais Misteriosos e entregue ao El Capitan. Depois de cerca de 8 entregas ele chama para \"Baby Let Me Take You\", que inclui o caminhão da Arasaka e resolve mais rápido que as 10.",
       "missable": false,
       "online": false
     },
@@ -408,19 +408,19 @@
       "how": "Na sacada, escolha pedir ajuda à Panam e depois vá embora com os Aldecaldos. Precisa ter terminado a história dela.",
       "missable": true,
       "online": false,
-      "when": "É um dos finais: perde se falhar nas missões da Panam."
+      "when": "É um dos finais. Fica indisponível se você falhar nas missões da Panam."
     },
     "TheSun": {
       "how": "Na sacada, deixe o Johnny e a Rogue atacarem e fique com o corpo no fim. Precisa ter ficado amigo do Johnny em \"Chippin' In\".",
       "missable": true,
       "online": false,
-      "when": "Perde se falhar nas missões da Rogue ou não ficar amigo do Johnny no fim de \"Chippin' In\"."
+      "when": "Fica indisponível se você falhar nas missões da Rogue ou não ficar amigo do Johnny no fim de \"Chippin' In\"."
     },
     "Temperance": {
-      "how": "Entregue seu corpo ao Johnny no final. Não tem requisito extra, é só a escolha no diálogo.",
+      "how": "Entregue seu corpo ao Johnny no final. Não há requisito extra, somente a escolha no diálogo.",
       "missable": true,
       "online": false,
-      "when": "É um dos finais: perde se falhar nas linhas da Panam ou da Rogue."
+      "when": "É um dos finais. Fica indisponível se você falhar nas linhas da Panam ou da Rogue."
     }
   },
   "sources": [

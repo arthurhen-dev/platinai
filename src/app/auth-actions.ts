@@ -31,7 +31,7 @@ function readCredentials(form: FormData): { email: string; password: string } | 
   const e = email.safeParse(typed);
   if (!e.success) return { error: "Digite um e-mail válido, como nome@exemplo.com.", field: "email", email: typed };
   const p = password.safeParse(form.get("password"));
-  if (!p.success) return { error: "A senha precisa ter de 8 a 72 caracteres.", field: "password", email: typed };
+  if (!p.success) return { error: "A senha deve ter de 8 a 72 caracteres.", field: "password", email: typed };
   return { email: e.data, password: p.data };
 }
 
@@ -103,7 +103,7 @@ export async function requestReset(_: AuthState, form: FormData): Promise<AuthSt
 /** Só vale logo depois de abrir o link do e-mail: uma sessão antiga esquecida aberta não troca a senha. */
 export async function setPassword(_: AuthState, form: FormData): Promise<AuthState> {
   const parsed = password.safeParse(form.get("password"));
-  if (!parsed.success) return { error: "A senha precisa ter de 8 a 72 caracteres.", field: "password" };
+  if (!parsed.success) return { error: "A senha deve ter de 8 a 72 caracteres.", field: "password" };
   const db = await userClient();
   const { data } = await db.auth.getClaims();
   const amr = (data?.claims?.amr ?? []) as { method: string; timestamp: number }[];

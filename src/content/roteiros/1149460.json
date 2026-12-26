@@ -2,13 +2,13 @@
   "appId": 1149460,
   "name": "Icarus",
   "updatedAt": "2026-12-24",
-  "summary": "São 171 conquistas espalhadas pelo jogo base e pelas expansões, então a platina pede os mapas pagos e muitas ações repetidas, como 10.000 abates com cada tipo de arma. O que mais pega são o Bestiário, as campanhas Great Hunts feitas mais de uma vez e três conquistas que precisam de outro jogador.",
+  "summary": "São 171 conquistas entre o jogo base e as expansões. A platina exige os mapas pagos e muitas ações repetidas, como 10.000 abates com cada tipo de arma. As mais difíceis são o Bestiário, as campanhas Great Hunts repetidas e três conquistas que exigem outro jogador.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Primeiros passos, base e sobrevivência",
-      "body": "Comece em Olympus pelo tutorial e vá liberando diagramas e talentos enquanto monta a base. Muita coisa sai em poucos minutos: armadura, pesca com arco, granada, raio e cozinha. Conforto, colmeia e bolo pedem uma base mais montada, então deixe para quando tiver eletricidade e fazenda.",
+      "body": "Comece pelo tutorial em Olympus e libere diagramas e talentos durante a construção da base. Armadura, pesca com arco, granada, raio e cozinha são rápidos. Conforto, colmeia e bolo exigem eletricidade e fazenda.",
       "achievements": [
         "ACH_TUTORIAL",
         "ACH_SURVIVE",
@@ -49,7 +49,7 @@
     },
     {
       "title": "Missões, coleções e viagens por Olympus e Styx",
-      "body": "Vá limpando as missões do painel da estação e aproveite cada ida para pescar, caçar e explorar. As missões do painel podem ser repetidas. Deixe o Bestiário rodando no fundo, porque ele cresce com a caça normal.",
+      "body": "Conclua as missões do painel da estação e use cada viagem para pescar, caçar e explorar. As missões do painel podem ser repetidas. O Bestiário avança com a caça normal.",
       "achievements": [
         "ACH_COMPLETE_OLYMPUS",
         "ACH_COMPLETE_STYX",
@@ -81,7 +81,7 @@
     },
     {
       "title": "Criaturas, pets e montarias",
-      "body": "Comece a domar cedo, porque nível de pet e de montaria sobe com o uso. Os animais comprados na Oficina orbital já chegam mansos e não contam para as conquistas de domar. Parte do conteúdo de bichos vem de DLC.",
+      "body": "Comece a domar cedo: o nível de pets e montarias aumenta com o uso. Animais comprados na Oficina orbital já vêm domados e não contam para as conquistas. Parte das criaturas pertence a DLCs.",
       "achievements": [
         "ACH_TAME_HOSTILE",
         "ACH_TAME_NUMBER",
@@ -101,7 +101,7 @@
     },
     {
       "title": "Campanhas Great Hunts",
-      "body": "São três campanhas com chefe no fim: Quarrite em Olympus, Rimetusk em Prometheus e Garganutan em Styx. Elas têm bifurcações, e completar tudo exige refazer cada campanha escolhendo o outro caminho. Depois de vencer, o covil fica no mapa para lutar de novo.",
+      "body": "São três campanhas com chefe final: Quarrite em Olympus, Rimetusk em Prometheus e Garganutan em Styx. As bifurcações exigem repetir cada campanha pelo outro caminho. Após a vitória, o covil permanece no mapa para novas lutas.",
       "achievements": [
         "ACH_COMPLETE_ROCKGOLEM_CAMPAIGN",
         "ACH_COMPLETE_ICEMAMMOTH_CAMPAIGN",
@@ -121,12 +121,12 @@
         "ACH_KILL_SLUG_BOSS_HARD"
       ],
       "warnings": [
-        "Em cada bifurcação, escolher um caminho trava o outro naquele mundo aberto. Para pegar o outro, refaça a campanha em um mundo novo."
+        "Em cada bifurcação, a escolha bloqueia o outro caminho naquele mundo aberto. Para acessá-lo, refaça a campanha em um novo mundo."
       ]
     },
     {
       "title": "Prometheus: história e Setor Nulo",
-      "body": "Precisa da expansão New Frontiers. Siga as seis missões da história em ordem, que liberam as secretas uma a uma, e depois explore o Setor Nulo das Terras Cinzentas até a geleira. Faça as conquistas de morte e de ressurgimento enquanto estiver lá.",
+      "body": "Exige a expansão New Frontiers. Conclua as seis missões da história em ordem, que liberam as secretas, e explore o Setor Nulo das Terras Cinzentas até a geleira. Complete também as conquistas de morte e de ressurgimento.",
       "achievements": [
         "ACH_PROMETHEUS_1",
         "ACH_DAISY",
@@ -155,12 +155,12 @@
         "ACH_DESTROY_DRONE"
       ],
       "warnings": [
-        "Operação concluída em um mundo aberto não repete naquele mundo. Se ficou algo para trás, refaça em um mundo novo."
+        "Operações concluídas em um mundo aberto não podem ser repetidas nele. Se faltar algo, use um novo mundo."
       ]
     },
     {
       "title": "Elysium (Dangerous Horizons)",
-      "body": "Precisa da expansão Dangerous Horizons. A história são seis missões em ordem: Lost, Relics, Nexus, Fallout, Rift e Reckoning. Aproveite o mapa para domar as criaturas novas, mexer com radiação, óleo e urânio e caçar os geradores de drones.",
+      "body": "Exige a expansão Dangerous Horizons. A história tem seis missões em ordem: Lost, Relics, Nexus, Fallout, Rift e Reckoning. Aproveite para domar as novas criaturas, usar radiação, óleo e urânio e localizar os geradores de drones.",
       "achievements": [
         "ACH_GRACEFUL_LANDING",
         "ACH_HOME_SWEET_HOME",
@@ -215,12 +215,12 @@
         "ACH_PEAK_TECH"
       ],
       "warnings": [
-        "A wiki marca Reinicialização Total como perdível e não sabe em quais missões há Gerador de Drones. Leve uma marreta; se faltar, repita em outra missão ou mundo."
+        "A wiki classifica Reinicialização Total como perdível e não informa em quais missões há Gerador de Drones. Leve uma marreta. Se faltar, repita em outra missão ou mundo."
       ]
     },
     {
-      "title": "Marcas de longo prazo",
-      "body": "Essas acumulam ao longo de muitas horas e não pedem atenção especial. Varie entre arco, arma e corpo a corpo desde o começo para os três contadores andarem juntos.",
+      "title": "Conquistas de longo prazo",
+      "body": "O progresso acumula ao longo de muitas horas. Alterne arco, arma de fogo e corpo a corpo desde o início para avançar os três contadores.",
       "achievements": [
         "ACH_LEVEL_CAP",
         "ACH_CREDITS",
@@ -235,22 +235,22 @@
   ],
   "achievements": {
     "ACH_TUTORIAL": {
-      "how": "Termine a missão tutorial, Beachhead: Recon. É a primeira do jogo.",
+      "how": "Conclua a missão tutorial, Beachhead: Recon. É a primeira do jogo.",
       "missable": false,
       "online": false
     },
     "ACH_SURVIVE": {
-      "how": "Pegue um graveto, uma pedra ou oxita no chão. Sai no primeiro minuto.",
+      "how": "Pegue um graveto, uma pedra ou oxita no chão. Desbloqueada no primeiro minuto.",
       "missable": false,
       "online": false
     },
     "ACH_FIRST_DEATH": {
-      "how": "Morra pela primeira vez, de qualquer jeito.",
+      "how": "Morra pela primeira vez, de qualquer forma.",
       "missable": false,
       "online": false
     },
     "ACH_KILLED_BY_BEAR": {
-      "how": "Morra para um urso. Eles aparecem nas florestas de Olympus, é só deixar um te atacar até cair.",
+      "how": "Seja morto por um urso. Eles aparecem nas florestas de Olympus.",
       "missable": false,
       "online": false
     },
@@ -295,12 +295,12 @@
       "online": true
     },
     "ACH_STRUCK_BY_LIGHTNING": {
-      "how": "Durante uma tempestade, fique em campo aberto com uma ferramenta de metal na mão até tomar um raio.",
+      "how": "Durante uma tempestade, permaneça em campo aberto com uma ferramenta de metal na mão até ser atingido por um raio.",
       "missable": false,
       "online": false
     },
     "ACH_STRUCK_BY_LIGHTNING_AGAIN": {
-      "how": "É só tomar um segundo raio. Repita o esquema do campo aberto e tenha paciência, porque é sorte.",
+      "how": "Seja atingido por um segundo raio. Repita o método do campo aberto; depende de sorte.",
       "missable": false,
       "online": false
     },
@@ -360,7 +360,7 @@
       "online": false
     },
     "ACH_THUMPER": {
-      "how": "Fabrique um Batedor (nível 4, precisa de energia), coloque sobre um depósito subterrâneo e ligue. Prepare-se para luta.",
+      "how": "Fabrique um Batedor (nível 4, exige energia), coloque-o sobre um depósito subterrâneo e ative-o. Prepare-se para o combate.",
       "missable": false,
       "online": false
     },
@@ -395,22 +395,22 @@
       "online": false
     },
     "ACH_HOTANDCOLD": {
-      "how": "Fique na divisa entre um bioma gelado e o deserto e mexa na roupa até pegar Congelamento e Exaustão pelo Calor juntos.",
+      "how": "Permaneça na divisa entre um bioma gelado e o deserto e altere a roupa até obter Congelamento e Exaustão pelo Calor ao mesmo tempo.",
       "missable": false,
       "online": false
     },
     "ACH_SWIM_IN_LAVA": {
-      "how": "Entre na lava, saia na hora e sobreviva uns segundos, apagando o fogo com cantil ou cura. Leve resistência a fogo. Há lava nos mapas das expansões.",
+      "how": "Entre na lava, saia imediatamente e sobreviva por alguns segundos, apagando o fogo com cantil ou cura. Use resistência a fogo. Há lava nos mapas das expansões.",
       "missable": false,
       "online": false
     },
     "ACH_COMPLETE_OLYMPUS": {
-      "how": "Termine todas as missões de Olympus. Um guia contou 56, então confira o contador no menu de progressão.",
+      "how": "Conclua todas as missões de Olympus. Um guia contou 56, então confira o contador no menu de progressão.",
       "missable": false,
       "online": false
     },
     "ACH_COMPLETE_STYX": {
-      "how": "Termine todas as missões de Styx (precisa do mapa). Se não desbloquear no fim, repita alguma: há missões secundárias com bug.",
+      "how": "Conclua todas as missões de Styx (precisa do mapa). Se não desbloquear no fim, repita alguma: há missões secundárias com bug.",
       "missable": false,
       "online": false
     },
@@ -475,7 +475,7 @@
       "online": false
     },
     "ACH_KILL_LANDSHARK_BOSS": {
-      "how": "Mate o Tubarão Terrestre no Difícil. Ele surge ao ligar um Batedor. Mire na boca quando ele se preparar para cuspir.",
+      "how": "Mate o Tubarão Terrestre no Difícil. Ele surge ao ativar um Batedor. Mire na boca quando ele se preparar para cuspir.",
       "missable": false,
       "online": false
     },
@@ -495,12 +495,12 @@
       "online": false
     },
     "ACH_OUTPOST_BUILDER": {
-      "how": "Construa uma base com pelo menos 50 peças em um Posto Avançado. O Posto Arcwood vem no jogo base.",
+      "how": "Construa uma base com pelo menos 50 peças em um Posto Avançado. O Posto Arcwood está incluído no jogo base.",
       "missable": false,
       "online": false
     },
     "ACH_OUTPOST_TIME": {
-      "how": "Acumule 10 horas em um Posto Avançado. Dá para deixar o jogo aberto lá.",
+      "how": "Acumule 10 horas em um Posto Avançado. É possível deixar o jogo aberto lá.",
       "missable": false,
       "online": false
     },
@@ -510,7 +510,7 @@
       "online": false
     },
     "ACH_EXTRACT_BIOMASS": {
-      "how": "Some 1.000 de biomassa. Ela sai da limpeza de materiais dos chefes de mundo ou do próprio chefe.",
+      "how": "Acumule 1.000 de biomassa, obtida dos materiais dos chefes de mundo ou do próprio chefe.",
       "missable": false,
       "online": false
     },
@@ -535,7 +535,7 @@
       "online": false
     },
     "ACH_TAME_NUMBER": {
-      "how": "Dome 10 criaturas. Bicho comprado já manso na Oficina não conta.",
+      "how": "Dome 10 criaturas. Animais comprados já domados na Oficina não contam.",
       "missable": false,
       "online": false
     },
@@ -545,7 +545,7 @@
       "online": false
     },
     "ACH_TAME_KILL": {
-      "how": "Leve um pet domado para a briga e deixe ele finalizar um inimigo.",
+      "how": "Leve um pet domado para o combate e deixe-o finalizar um inimigo.",
       "missable": false,
       "online": false
     },
@@ -595,17 +595,17 @@
       "online": false
     },
     "ACH_COMPLETE_ROCKGOLEM_CAMPAIGN": {
-      "how": "Termine a campanha do Quarrite, em Olympus, até matar o chefe.",
+      "how": "Conclua a campanha do Quarrite, em Olympus, até matar o chefe.",
       "missable": false,
       "online": false
     },
     "ACH_COMPLETE_ICEMAMMOTH_CAMPAIGN": {
-      "how": "Termine a campanha do Rimetusk, em Prometheus, até matar o chefe.",
+      "how": "Conclua a campanha do Rimetusk, em Prometheus, até matar o chefe.",
       "missable": false,
       "online": false
     },
     "ACH_COMPLETE_APE_CAMPAIGN": {
-      "how": "Termine a campanha do Garganutan, em Styx, até matar o chefe.",
+      "how": "Conclua a campanha do Garganutan, em Styx, até matar o chefe.",
       "missable": false,
       "online": false
     },
@@ -680,7 +680,7 @@
       "online": false
     },
     "ACH_DAISY": {
-      "how": "Na primeira missão de Prometheus, escolte Margarida (Daisy) até o local seguro sem deixar ela morrer. Ela não se defende, e Dracs aparecem enquanto está viva.",
+      "how": "Na primeira missão de Prometheus, escolte Margarida (Daisy) viva até o local seguro. Ela não se defende, e Dracs surgem durante o trajeto.",
       "missable": false,
       "online": false
     },
@@ -695,7 +695,7 @@
       "online": false
     },
     "ACH_PROMETHEUS_4": {
-      "how": "Faça o favor pedido por Sol. Sai seguindo a história de Prometheus.",
+      "how": "Conclua o favor pedido por Sol. Desbloqueada na história de Prometheus.",
       "missable": false,
       "online": false
     },
@@ -715,7 +715,7 @@
       "online": false
     },
     "ACH_PROMETHEUS_7": {
-      "how": "Descubra a caverna escondida. Há relatos de que fica atrás de onde o Lava Hunter sai da lava.",
+      "how": "Descubra a caverna escondida. Há relatos de que fica atrás do ponto da lava em que o Lava Hunter surge.",
       "missable": false,
       "online": false
     },
@@ -755,7 +755,7 @@
       "online": false
     },
     "ACH_KILLED_LAVA_FLIER": {
-      "how": "Morra para um Lava Flyer. Em Elysium eles saem de bolsas laranja nas regiões vulcânicas.",
+      "how": "Seja morto por um Lava Flyer. Em Elysium, eles surgem de bolsas laranja nas regiões vulcânicas.",
       "missable": false,
       "online": false
     },
@@ -765,7 +765,7 @@
       "online": false
     },
     "ACH_NULLSEC_STORY": {
-      "how": "Termine a missão final da história do Setor Nulo. Leia os registros que citam Hans pelo caminho.",
+      "how": "Conclua a missão final da história do Setor Nulo. Leia os registros que citam Hans pelo caminho.",
       "missable": false,
       "online": false
     },
@@ -775,7 +775,7 @@
       "online": false
     },
     "ACH_NULLSEC_TIME": {
-      "how": "Some 5 horas vivo no Setor Nulo. Pode ser em várias sessões.",
+      "how": "Acumule 5 horas vivo no Setor Nulo. Pode ser em várias sessões.",
       "missable": false,
       "online": false
     },
@@ -785,7 +785,7 @@
       "online": false
     },
     "ACH_NULLSEC_REVIVED": {
-      "how": "Caia no Setor Nulo e peça para um colega te reviver. Precisa de outro jogador.",
+      "how": "Caia no Setor Nulo e peça para um colega reviver você. Precisa de outro jogador.",
       "missable": false,
       "online": true
     },
@@ -875,7 +875,7 @@
       "online": false
     },
     "ACH_MUSHROOMS": {
-      "how": "Ache o pântano de cogumelos.",
+      "how": "Encontre o pântano de cogumelos.",
       "missable": false,
       "online": false
     },
@@ -955,7 +955,7 @@
       "online": false
     },
     "ACH_OFF_THE_CHARTS": {
-      "how": "Colete e processe 5.000 Exóticas Radioativas. A wiki estima uns 25.000 de urânio bruto.",
+      "how": "Colete e processe 5.000 Exóticas Radioativas. A wiki estima cerca de 25.000 de urânio bruto.",
       "missable": false,
       "online": false
     },
@@ -985,7 +985,7 @@
       "online": false
     },
     "ACH_PEW_PEW_PEW": {
-      "how": "Consiga uma arma laser secundária.",
+      "how": "Obtenha uma arma laser secundária.",
       "missable": false,
       "online": false
     },
@@ -1055,7 +1055,7 @@
       "online": false
     },
     "ACH_LEVEL_CAP": {
-      "how": "Chegue ao nível 60. É só questão de tempo jogando.",
+      "how": "Atinja o nível 60. Depende somente do tempo de jogo.",
       "missable": false,
       "online": false
     },
@@ -1065,22 +1065,22 @@
       "online": false
     },
     "ACH_EXOTICS": {
-      "how": "Some 10.000 Exóticas roxas com missões, extração no mundo aberto, chefes e eventos de enzimas. Só conta o que chega à órbita.",
+      "how": "Acumule 10.000 Exóticas roxas com missões, extração no mundo aberto, chefes e eventos de enzimas. Só conta o que chega à órbita.",
       "missable": false,
       "online": false
     },
     "ACH_MELEE_KILLS": {
-      "how": "Some 10.000 abates no corpo a corpo.",
+      "how": "Acumule 10.000 abates no corpo a corpo.",
       "missable": false,
       "online": false
     },
     "ACH_BOW_KILLS": {
-      "how": "Some 10.000 abates com arco e flecha.",
+      "how": "Acumule 10.000 abates com arco e flecha.",
       "missable": false,
       "online": false
     },
     "ACH_GUN_KILLS": {
-      "how": "Some 10.000 abates com armas de fogo.",
+      "how": "Acumule 10.000 abates com armas de fogo.",
       "missable": false,
       "online": false
     },

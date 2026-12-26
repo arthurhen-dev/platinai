@@ -2,13 +2,13 @@
   "appId": 962130,
   "name": "Grounded",
   "updatedAt": "2026-12-24",
-  "summary": "São dois finais: um normal e outro depois de ligar o REMIX.R, o Novo Jogo+ de Grounded. O guia do PSNProfiles estima umas 60 horas. O que mais pega é o Boletim com 100%, que cobra cartas, marcos, molares, cores, itens de dados, chefes e a defesa de todos os MIX.Rs no mesmo mundo.",
+  "summary": "São dois finais: um normal e outro com o REMIX.R, o Novo Jogo+ de Grounded. O guia do PSNProfiles estima cerca de 60 horas. A mais demorada é a do Boletim com 100%, que exige cartas, marcos, molares, cores, itens de dados, chefes e a defesa de todos os MIX.Rs no mesmo mundo.",
   "playthroughs": 2,
   "estHours": 60,
   "stages": [
     {
       "title": "Primeiros dias no quintal",
-      "body": "Analise tudo que pegar, salve o BURG.L e gaste a Ciência na Estação ASL. Monte uma base simples com espeto, cadeira e cesta, porque várias conquistas pequenas saem dela. Adote um bichinho cedo e já vá marcando locais novos no mapa.",
+      "body": "Analise todos os itens coletados, salve o BURG.L e gaste a Ciência na Estação ASL. Construa uma base simples com espeto, cadeira e cesta, exigidos em várias conquistas. Adote um animal cedo e marque novos locais no mapa.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_0",
         "NEW_ACHIEVEMENT_1_3",
@@ -26,7 +26,7 @@
     },
     {
       "title": "Equipamento e treino de combate",
-      "body": "Suba para armas e armaduras melhores antes de encarar laboratório difícil. Treine o bloqueio perfeito com ácaros, que batem fraco, porque os chefes cobram isso. Leve arco sempre que sair.",
+      "body": "Obtenha armas e armaduras melhores antes dos laboratórios difíceis. Treine o bloqueio perfeito, exigido nos chefes, com ácaros, que causam pouco dano. Leve sempre um arco.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_10",
         "NEW_ACHIEVEMENT_1_14",
@@ -45,7 +45,7 @@
     },
     {
       "title": "Laboratórios e história",
-      "body": "Feche os laboratórios da Sebe, da Lagoa e do Formigueiro Negro, encontre o Dr. Tully e prepare o coquetel. Antes de crescer, decida se já quer buscar o Boletim de 100% nesse mesmo mundo.",
+      "body": "Conclua os laboratórios da Sebe, da Lagoa e do Formigueiro Negro, encontre o Dr. Tully e prepare o coquetel. Antes de crescer, decida se o Boletim de 100% será feito neste mundo.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_1",
         "NEW_ACHIEVEMENT_1_2",
@@ -58,8 +58,8 @@
       "warnings": []
     },
     {
-      "title": "Chefes e coisas opcionais",
-      "body": "Cada chefe opcional também conta para o Boletim. Faça um de cada vez, com a arma do elemento certo. No caminho, resolva as formigas-rainhas, a lata da Fumaça e o conforto da base.",
+      "title": "Chefes e conteúdo opcional",
+      "body": "Cada chefe opcional também conta para o Boletim. Enfrente um por vez, com a arma do elemento correto. No processo, conclua as formigas-rainhas, a lata da Fumaça e o conforto da base.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_19",
         "NEW_ACHIEVEMENT_1_30",
@@ -75,7 +75,7 @@
     },
     {
       "title": "Boletim com 100%",
-      "body": "Agora é limpar o que falta: cartas, marcos, cores, molares, itens de dados, loja do BURG.L e MIX.Rs. Só depois faça o final de novo. Não ligue o REMIX.R antes disso, porque ele acrescenta mais molares ao mapa.",
+      "body": "Complete cartas, marcos, cores, molares, itens de dados, loja do BURG.L e MIX.Rs. Somente então repita o final. Não ative o REMIX.R antes, porque ele acrescenta molares ao mapa.",
       "achievements": [
         "NEW_ACHIEVEMENT_2_0",
         "NEW_ACHIEVEMENT_2_2",
@@ -83,24 +83,24 @@
         "NEW_ACHIEVEMENT_2_4"
       ],
       "warnings": [
-        "Feche o Boletim de 100% antes de ligar o REMIX.R: no Novo Jogo+ aparecem 66 molares a mais, segundo jogadores no Reddit."
+        "Complete o Boletim de 100% antes de ativar o REMIX.R: no Novo Jogo+ há 66 molares a mais, segundo jogadores no Reddit."
       ]
     },
     {
       "title": "Novo Jogo+",
-      "body": "Ligue o REMIX.R e faça a história mais uma vez. Suas construções ficam, então com base e tirolesas prontas a segunda volta anda bem rápido.",
+      "body": "Ative o REMIX.R e conclua a história novamente. As construções são mantidas, o que torna a segunda campanha mais rápida.",
       "achievements": [
         "NEW_ACHIEVEMENT_2_11",
         "NEW_ACHIEVEMENT_2_12"
       ],
       "warnings": [
-        "Ligar o REMIX.R começa o Novo Jogo+. Só faça quando não quiser mais nada do mundo atual."
+        "Ativar o REMIX.R inicia o Novo Jogo+. Conclua antes as pendências do mundo atual."
       ]
     }
   ],
   "achievements": {
     "NEW_ACHIEVEMENT_1_0": {
-      "how": "Resolva o mistério do Laboratório do Carvalho e resgate o BURG.L depois da explosão. Faz parte do começo da história.",
+      "how": "Resolva o mistério do Laboratório do Carvalho e resgate o BURG.L após a explosão. Faz parte do início da história.",
       "missable": false,
       "online": false
     },
@@ -115,7 +115,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_4": {
-      "how": "Ganhe a primeira mutação. Ela vem cedo, só de jogar normalmente.",
+      "how": "Obtenha a primeira mutação. Desbloqueada cedo, com o jogo normal.",
       "missable": false,
       "online": false
     },
@@ -130,17 +130,17 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_18": {
-      "how": "Ofereça a comida certa a um pulgão, um gorgulho ou um mosquito gordinho (Meaty Gnat) para virar seu bicho de estimação. Você precisa da papa que ele come (slurry) e de uma casinha de pet na base.",
+      "how": "Ofereça a comida certa a um pulgão, um gorgulho ou um mosquito gordinho (Meaty Gnat) para virar seu animal de estimação. Você precisa da papa que ele come (slurry) e de uma casinha de pet na base.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1_26": {
-      "how": "Abra o Modo Foto pelo jogo e tire uma foto. Dá para fazer em um minuto.",
+      "how": "Abra o Modo Foto pelo jogo e tire uma foto. É possível fazer em um minuto.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1_15": {
-      "how": "Descubra 20 locais do mapa. Existem mais de 100, então sai sozinho explorando. Continue anotando os que faltam, porque o Boletim final cobra todos.",
+      "how": "Descubra 20 locais do mapa. Existem mais de 100. Continue registrando os que faltam, porque o Boletim final exige todos.",
       "missable": false,
       "online": false
     },
@@ -170,7 +170,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_9": {
-      "how": "Bloqueie no tempo exato 10 vezes seguidas. Os ácaros são o alvo mais tranquilo para treinar. Errou um, a contagem recomeça.",
+      "how": "Bloqueie no tempo exato 10 vezes seguidas. Os ácaros são o alvo mais indicado para o treino. Um erro reinicia a contagem.",
       "missable": false,
       "online": false
     },
@@ -180,12 +180,12 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_25": {
-      "how": "Acerte e mate um inseto voador com flecha a mais de 30 cm. Os mosquitos (gnats) são os mais fáceis, porque caem com pouco dano.",
+      "how": "Mate um inseto voador com flecha a mais de 30 cm. Os mosquitos (gnats) são os mais fáceis, porque têm pouca vida.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1_17": {
-      "how": "Ache uma tirolesa montada pelos adolescentes, com mais de 100 cm, e desça por ela. Tirolesa construída por você não conta.",
+      "how": "Encontre uma tirolesa montada pelos adolescentes, com mais de 100 cm, e desça por ela. Tirolesa construída por você não conta.",
       "missable": false,
       "online": false
     },
@@ -235,7 +235,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_28": {
-      "how": "Encontre o Dr. Wendell Tully no Undershed Lab. Vem com a história, na mesma região do Homiga.",
+      "how": "Encontre o Dr. Wendell Tully no Undershed Lab. Desbloqueada durante a história, na mesma região do Homiga.",
       "missable": false,
       "online": false
     },
@@ -245,7 +245,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_3": {
-      "how": "Termine a história e volte ao tamanho normal. Não precisa de 100% no Boletim para esta.",
+      "how": "Conclua a história e volte ao tamanho normal. Não precisa de 100% no Boletim para esta.",
       "missable": false,
       "online": false
     },
@@ -295,12 +295,12 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_0": {
-      "how": "Desbloqueie todas as cartas de criatura, espiando cada bicho com o PEEP.R. As dos chefes entram sozinhas na luta. Confira a lista e procure os insetos de cada região que faltam.",
+      "how": "Desbloqueie todas as cartas de criatura, espiando cada animal com o PEEP.R. As dos chefes entram sozinhas na luta. Confira a lista e procure os insetos de cada região que faltam.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_2_2": {
-      "how": "Defenda todos os MIX.Rs, contando os Super. O guia fala em 5 comuns e 3 Super. Leve reparo e cura, e cerque o aparelho antes de ligar.",
+      "how": "Defenda todos os MIX.Rs, contando os Super. O guia cita 5 comuns e 3 Super. Leve reparo e cura, e proteja o aparelho antes de ativá-lo.",
       "missable": false,
       "online": false
     },
@@ -310,17 +310,17 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_4": {
-      "how": "Termine o jogo com 100% no Boletim. Molares extras do Novo Jogo+ não são exigidos.",
+      "how": "Conclua o jogo com 100% no Boletim. Molares extras do Novo Jogo+ não são exigidos.",
       "steps": [
         "Compre tudo na loja de ciência do BURG.L e chegue ao Poder Cerebral máximo",
         "Pegue todos os Molares de Leite e Megamolares: 78 comuns e 45 Mega, segundo o Reddit",
-        "Ache todos os marcos, as 51 cores do SCA.B e todas as cartas (formiga bebê, douradas e anomalias ficam de fora)",
+        "Encontre todos os marcos, as 51 cores do SCA.B e todas as cartas (formiga bebê, douradas e anomalias não contam)",
         "Junte os itens de dados. Um jogador garante que os 3 Duper Disks e as estatuetas também contam",
         "Defenda todos os MIX.Rs e Super MIX.Rs",
         "Derrote Schmector, Aranha-mãe, Louva-a-deus, Rainha Vespa e Aranha-mãe Infectada"
       ],
       "missable": true,
-      "when": "O Boletim é fechado quando o jogo acaba: sem 100% e sem um save de antes do final, perde.",
+      "when": "O Boletim é encerrado com o fim do jogo. Fica indisponível sem os 100% e sem um save anterior ao final.",
       "online": false
     },
     "NEW_ACHIEVEMENT_2_11": {
@@ -329,7 +329,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_12": {
-      "how": "Com o REMIX.R ligado, termine a história e cresça de novo. Não precisa de 100% desta vez.",
+      "how": "Com o REMIX.R ativado, conclua a história e cresça novamente. Os 100% não são exigidos desta vez.",
       "missable": false,
       "online": false
     }

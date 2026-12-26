@@ -2,13 +2,13 @@
   "appId": 3159330,
   "name": "Assassin's Creed Shadows",
   "updatedAt": "2026-12-24",
-  "summary": "A platina do jogo base leva de 50 a 75 horas, sem conquistas perdíveis segundo os guias. O 100% da Steam ainda pede Garras de Awaji, o conteúdo das atualizações e um Novo Jogo+ para as katanas douradas. O que mais pega são as maestrias, os colecionáveis por estação e os Domínios.",
+  "summary": "A platina do jogo base leva de 50 a 75 horas, sem conquistas perdíveis segundo os guias. Os 100% da Steam exigem também Garras de Awaji, o conteúdo das atualizações e um Novo Jogo+ para as katanas douradas. As mais demoradas são as maestrias, os colecionáveis por estação e os Domínios.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
       "title": "História e aliados",
-      "body": "Siga a história com a exploração guiada desligada, conheça os aliados e monte a Liga.",
+      "body": "Avance pela história com a exploração guiada desativada, conheça os aliados e forme a Liga.",
       "achievements": [
         "ACShadows_Ach_1",
         "ACShadows_Ach_2",
@@ -30,12 +30,12 @@
         "ACShadows_Ach_5"
       ],
       "warnings": [
-        "Como o guia cita troféus de história que falham sem conexão com a Ubisoft, faça saves manuais ao longo do jogo."
+        "O guia relata conquistas de história que falham sem conexão com a Ubisoft. Faça saves manuais durante o jogo."
       ]
     },
     {
       "title": "Combate, furtividade e movimento",
-      "body": "Faça os truques assim que liberar cada habilidade, com Naoe e Yasuke.",
+      "body": "Conclua os objetivos ao liberar cada habilidade, com Naoe e Yasuke.",
       "achievements": [
         "ACShadows_Ach_22",
         "ACShadows_Ach_23",
@@ -56,7 +56,7 @@
     },
     {
       "title": "Esconderijo e mundo aberto",
-      "body": "Construa o Esconderijo e feche atividades. Comece cedo os sumi-ê lendários por causa das estações.",
+      "body": "Construa o Esconderijo e conclua as atividades. Comece cedo os sumi-ê lendários, que dependem das estações.",
       "achievements": [
         "ACShadows_Ach_46",
         "ACShadows_Ach_17",
@@ -78,12 +78,12 @@
         "ACShadows_Ach_45"
       ],
       "warnings": [
-        "A exploração guiada ligada trava Missão de Reconhecimento. Dá para desligar a qualquer momento."
+        "A exploração guiada ativada bloqueia Missão de Reconhecimento. É possível desativá-la a qualquer momento."
       ]
     },
     {
       "title": "Fortalecimento e equipamento",
-      "body": "Complete os caminhos de maestria e junte lendários.",
+      "body": "Complete os caminhos de maestria e reúna os itens lendários.",
       "achievements": [
         "ACShadows_Ach_15",
         "ACShadows_Ach_16",
@@ -97,7 +97,7 @@
     },
     {
       "title": "Garras de Awaji",
-      "body": "Faça a expansão: história, alvos, truques do bo e sumi-ê da ilha.",
+      "body": "Conclua a expansão: história, alvos, golpes do bo e sumi-ê da ilha.",
       "achievements": [
         "ACShadows_Ach_59",
         "ACShadows_Ach_60",
@@ -115,7 +115,7 @@
     },
     {
       "title": "Conteúdo das atualizações",
-      "body": "Kinu e Kane, Templários, Castelos Corrompidos, Domínios e o nível final do Esconderijo.",
+      "body": "Inclui Kinu e Kane, Templários, Castelos Corrompidos, Domínios e o nível final do Esconderijo.",
       "achievements": [
         "ACShadows_Ach_71",
         "ACShadows_Ach_73",
@@ -128,7 +128,7 @@
     },
     {
       "title": "Novo Jogo+",
-      "body": "Termine tudo e refaça \"Out of the Shadows\" no Novo Jogo+ para as katanas douradas.",
+      "body": "Após concluir todo o restante, repita \"Out of the Shadows\" no Novo Jogo+ para obter as katanas douradas.",
       "achievements": [
         "ACShadows_Ach_58"
       ],
@@ -137,27 +137,27 @@
   ],
   "achievements": {
     "ACShadows_Ach_1": {
-      "how": "Vem com a história: termine o prólogo.",
+      "how": "Desbloqueada durante a história: conclua o prólogo.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_2": {
-      "how": "Vem com a história: termine o Ato 1.",
+      "how": "Desbloqueada durante a história: conclua o Ato 1.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_3": {
-      "how": "Vem com a história: termine o Ato 2.",
+      "how": "Desbloqueada durante a história: conclua o Ato 2.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_4": {
-      "how": "Vem com a história: termine o Ato 3.",
+      "how": "Desbloqueada durante a história: conclua o Ato 3.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_5": {
-      "how": "Vem com a história: termine o epílogo.",
+      "how": "Desbloqueada durante a história: conclua o epílogo.",
       "missable": false,
       "online": false
     },
@@ -207,7 +207,7 @@
       "online": false
     },
     "ACShadows_Ach_15": {
-      "how": "Com Naoe, chegue ao nível 6 de maestria do caminho Shinobi e invista em todas as habilidades, passivas e melhorias dele. Algumas pedem avanço na história. Dá para redistribuir os pontos de graça.",
+      "how": "Com Naoe, atinja o nível 6 de maestria do caminho Shinobi e invista em todas as habilidades, passivas e melhorias dele. Algumas exigem avanço na história. A redistribuição de pontos é gratuita.",
       "missable": false,
       "online": false
     },
@@ -222,12 +222,12 @@
       "online": false
     },
     "ACShadows_Ach_18": {
-      "how": "Num mesmo personagem, equipe lendários em todos os espaços: 2 armas, capacete, armadura e amuleto.",
+      "how": "Em um mesmo personagem, equipe lendários em todos os espaços: 2 armas, capacete, armadura e amuleto.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_19": {
-      "how": "Consiga pelo menos um item lendário de cada tipo. Castelos e vendedores ajudam.",
+      "how": "Obtenha pelo menos um item lendário de cada tipo. Castelos e vendedores ajudam.",
       "missable": false,
       "online": false
     },
@@ -237,12 +237,12 @@
       "online": false
     },
     "ACShadows_Ach_21": {
-      "how": "Construa o Zashiki e a sala de chá e conclua \"Feast for Thought\" para fechar as melhorias de alimentos.",
+      "how": "Construa o Zashiki e a sala de chá e conclua \"Feast for Thought\" para completar as melhorias de alimentos.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_22": {
-      "how": "Com Naoe, compre o rolamento Igan, salte de um prédio e aperte o botão de rolar ao cair.",
+      "how": "Com Naoe, compre o rolamento Igan, salte de um prédio e pressione o botão de rolar ao cair.",
       "missable": false,
       "online": false
     },
@@ -267,7 +267,7 @@
       "online": false
     },
     "ACShadows_Ach_27": {
-      "how": "Faça um Salto de Fé com Yasuke. Sai no primeiro tombo dele.",
+      "how": "Faça um Salto de Fé com Yasuke. Desbloqueada no primeiro tombo dele.",
       "missable": false,
       "online": false
     },
@@ -287,12 +287,12 @@
       "online": false
     },
     "ACShadows_Ach_31": {
-      "how": "Assassine um guardião com um golpe só. No Castelo de Katano, toque o alarme, suba o muro e ataque de cima. Vale ligar o assassinato garantido.",
+      "how": "Assassine um guardião com um único golpe. No Castelo de Katano, acione o alarme, suba o muro e ataque de cima. O assassinato garantido pode ficar ativado.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_32": {
-      "how": "Faça um finalizador com Yasuke. Sai cedo.",
+      "how": "Faça um finalizador com Yasuke. Desbloqueada cedo.",
       "missable": false,
       "online": false
     },
@@ -317,7 +317,7 @@
       "online": false
     },
     "ACShadows_Ach_37": {
-      "how": "Com uma arma de sangramento, dê o golpe final e embainhe na hora, sem deixar entrar animação de finalizador.",
+      "how": "Com uma arma de sangramento, dê o golpe final e embainhe imediatamente, sem acionar a animação de finalização.",
       "missable": false,
       "online": false
     },
@@ -337,7 +337,7 @@
       "online": false
     },
     "ACShadows_Ach_41": {
-      "how": "Termine o kofun antigo da costa de Izumi e abra o baú.",
+      "how": "Conclua o kofun antigo da costa de Izumi e abra o baú.",
       "missable": false,
       "online": false
     },
@@ -377,7 +377,7 @@
       "online": false
     },
     "ACShadows_Ach_49": {
-      "how": "Pinte um sumi-ê de animal ou faça carinho num bicho, depois coloque-o no Esconderijo pela aba de animais.",
+      "how": "Pinte um sumi-ê de animal ou faça carinho em um animal, depois coloque-o no Esconderijo pela aba de animais.",
       "missable": false,
       "online": false
     },
@@ -412,12 +412,12 @@
       "online": false
     },
     "ACShadows_Ach_56": {
-      "how": "Chegue ao nível 80 com missões, contratos e castelos.",
+      "how": "Atinja o nível 80 com missões, contratos e castelos.",
       "missable": false,
       "online": false
     },
     "ACShadows_Ach_57": {
-      "how": "Chegue ao nível 10 de Conhecimento fazendo as atividades que dão pontos de conhecimento.",
+      "how": "Atinja o nível 10 de Conhecimento com as atividades que concedem pontos de conhecimento.",
       "missable": false,
       "online": false
     },
@@ -457,7 +457,7 @@
       "online": false
     },
     "ACShadows_Ach_65": {
-      "how": "Garras de Awaji: num castelo apertado, desgaste os atiradores e pegue 5 de uma vez com o Golpe de Vento.",
+      "how": "Garras de Awaji: em um castelo com pouco espaço, enfraqueça os atiradores e acerte 5 ao mesmo tempo com o Golpe de Vento.",
       "missable": null,
       "online": false
     },
@@ -467,7 +467,7 @@
       "online": false
     },
     "ACShadows_Ach_67": {
-      "how": "Garras de Awaji: melhore a duração do Passo do Vento, tire armadura e metade da vida dos inimigos e mate 7 num só uso. O estaleiro de Yura é indicado.",
+      "how": "Garras de Awaji: melhore a duração do Passo do Vento, tire armadura e metade da vida dos inimigos e mate 7 em um só uso. O estaleiro de Yura é indicado.",
       "missable": null,
       "online": false
     },
@@ -477,7 +477,7 @@
       "online": false
     },
     "ACShadows_Ach_69": {
-      "how": "Garras de Awaji: ache os três sumi-ê de paisagem, pinte e mostre a Junjiro para concluir \"Painting Memories\".",
+      "how": "Garras de Awaji: encontre os três sumi-ê de paisagem, pinte-os e mostre-os a Junjiro para concluir \"Painting Memories\".",
       "missable": null,
       "online": false
     },
@@ -497,7 +497,7 @@
       "online": false
     },
     "ACShadows_Ach_73": {
-      "how": "Faça a linha dos Templários até o fim. Só dá para fazer com Yasuke.",
+      "how": "Faça a linha dos Templários até o fim. Só é possível fazer com Yasuke.",
       "missable": false,
       "online": false
     },

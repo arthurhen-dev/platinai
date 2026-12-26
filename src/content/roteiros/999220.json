@@ -2,13 +2,13 @@
   "appId": 999220,
   "name": "Amnesia: Rebirth",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede coletáveis, várias ações opcionais, os três finais e terminar correndo. O normal são duas jogadas, de 9 a 20 horas ao todo. O que mais pega são as ações que ficam para trás quando a área fecha.",
+  "summary": "A platina exige coletáveis, várias ações opcionais, os três finais e uma campanha rápida. O padrão são duas campanhas, de 9 a 20 horas no total. Atenção às ações que ficam indisponíveis ao sair de cada área.",
   "playthroughs": 2,
   "estHours": 15,
   "stages": [
     {
       "title": "Começo: cavernas e deserto",
-      "body": "Jogue primeiro no Modo Original. Saia do jogo no momento do Salim e comece a juntar anotações.",
+      "body": "Jogue primeiro no Modo Original. Saia do jogo no momento do Salim e comece a reunir anotações.",
       "achievements": [
         "Amnesiac",
         "NopeMerci",
@@ -21,12 +21,12 @@
         "Curator"
       ],
       "warnings": [
-        "O jogo não deixa voltar a áreas anteriores."
+        "O jogo não permite retornar a áreas anteriores."
       ]
     },
     {
       "title": "Fortaleza e cisterna",
-      "body": "Olhe a água, pegue a carta, fique parado diante do ghoul, quebre vasos e abra a lata antes de sair.",
+      "body": "Observe a água, colete a carta, permaneça parado diante do ghoul, quebre vasos e abra a lata antes de sair.",
       "achievements": [
         "Communicator",
         "Narcissist",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Oásis, alquimista e fábrica",
-      "body": "Fale com a criança, pegue o tesouro, mande objetos extras pelo portal e faça as duas escolhas da câmara, recarregando entre elas.",
+      "body": "Converse com a criança, obtenha o tesouro, envie objetos extras pelo portal e faça as duas escolhas da câmara, recarregando entre elas.",
       "achievements": [
         "Nomad",
         "Caregiver",
@@ -78,8 +78,8 @@
       "warnings": []
     },
     {
-      "title": "Corrida e fechamento",
-      "body": "Na segunda jogada, no Aventura, ignore tudo que não for necessário e corra.",
+      "title": "Campanha rápida",
+      "body": "Na segunda campanha, no Aventura, siga somente os objetivos necessários.",
       "achievements": [
         "Speedster",
         "Reborn"
@@ -189,7 +189,7 @@
       "online": false
     },
     "Speedster": {
-      "how": "Termine mais rápido que os desenvolvedores. Um guia aponta menos de 2h20 no modo Aventura; o jogo não mostra relógio, então conte desde a primeira cena.",
+      "how": "Conclua mais rápido que os desenvolvedores. Um guia aponta menos de 2h20 no modo Aventura; o jogo não mostra relógio, então conte desde a primeira cena.",
       "missable": false,
       "online": false
     },
@@ -197,121 +197,121 @@
       "how": "Nas cavernas, quando chamarem pelo Salim e a situação esquentar, saia do jogo (salvar e sair).",
       "missable": true,
       "online": false,
-      "when": "O momento é logo no começo, nas cavernas; passou, só em outra jogada."
+      "when": "Ocorre no início, nas cavernas. Se perdido, exige outra campanha."
     },
     "Narcissist": {
       "how": "Olhe seu reflexo na água: na fonte da entrada do pátio da fortaleza ou, depois, na Torre.",
       "missable": true,
       "online": false,
-      "when": "Há duas chances, na fortaleza e na torre. Passando das duas sem olhar a água, perdeu."
+      "when": "Há duas oportunidades, na fortaleza e na torre. Fica indisponível se você passar pelas duas sem olhar a água."
     },
     "Historian": {
       "how": "Na fortaleza, pegue a carta inacabada do arqueólogo (perto de barricadas, depois do elevador).",
       "missable": true,
       "online": false,
-      "when": "Saindo da fortaleza sem a carta, ela fica para trás."
+      "when": "Fica indisponível se você sair da fortaleza sem a carta."
     },
     "Archivist": {
       "how": "Pegue anotações suficientes para encher o diário. Vasculhe cada sala.",
       "missable": true,
       "online": false,
-      "when": "Anotações em áreas já fechadas não voltam na mesma jogada."
+      "when": "Anotações em áreas encerradas não retornam na mesma campanha."
     },
     "Curator": {
       "how": "Encontre todas as memórias registradas por outras pessoas. Use um guia de coletáveis.",
       "missable": true,
       "online": false,
-      "when": "Memória deixada numa área já fechada não volta na mesma jogada."
+      "when": "Uma memória não coletada em área encerrada não retorna na mesma campanha."
     },
     "Crewmember": {
       "how": "Junte as 14 anotações do Hank sobre a tripulação do Cassandra. As primeiras já ficam no avião e nas cavernas iniciais.",
       "missable": true,
       "online": false,
-      "when": "Anotação deixada numa área já fechada não volta na mesma jogada."
+      "when": "Uma anotação não coletada em área encerrada não retorna na mesma campanha."
     },
     "EscapeArtist": {
       "how": "No arsenal, saia da jaula e chegue ao outro lado sem disparar a armadilha de granada.",
       "missable": true,
       "online": false,
-      "when": "Se a granada disparar, só recarregando um save anterior."
+      "when": "Se a granada for disparada, recarregue um save anterior."
     },
     "Vandal": {
-      "how": "Quebre uns 20 objetos, como vasos, a partir da fortaleza. Quebre tudo o que aparecer.",
+      "how": "Quebre cerca de 20 objetos, como vasos, a partir da fortaleza. Quebre tudo o que aparecer.",
       "missable": true,
       "online": false,
-      "when": "A contagem vale na jogada: deixando muitos vasos para trás, pode faltar."
+      "when": "A contagem vale para a campanha. Quebre todos os vasos encontrados."
     },
     "Overlooked": {
       "how": "No Modo Original, no segundo encontro com um ghoul na fortaleza, agache e fique parado enquanto ele olha na sua direção.",
       "missable": true,
       "online": false,
-      "when": "Só no Modo Original, durante os encontros com o ghoul; no Aventura não sai."
+      "when": "Somente no Modo Original, durante os encontros com o ghoul. Indisponível no Aventura."
     },
     "Canopener": {
-      "how": "Na cisterna, antes de sair do trecho da fortaleza, gire a válvula e abra a porta para achar a carne guardada.",
+      "how": "Na cisterna, antes de sair do trecho da fortaleza, gire a válvula e abra a porta para encontrar a carne guardada.",
       "missable": true,
       "online": false,
-      "when": "Passada a cisterna, não dá para voltar."
+      "when": "Não há retorno após a cisterna."
     },
     "Caregiver": {
-      "how": "No começo do oásis, interaja várias vezes (de 3 a 5) com a figura azul brilhante para conversar com a criança.",
+      "how": "No início do oásis, interaja várias vezes (de 3 a 5) com a figura azul brilhante para conversar com a criança.",
       "missable": true,
       "online": false,
-      "when": "Só no trecho do oásis; seguindo viagem sem falar, perdeu."
+      "when": "Somente no trecho do oásis. Fica indisponível se você seguir viagem sem falar."
     },
     "Trawler": {
       "how": "No oásis, mergulhe até o tesouro submerso e pegue a lamparina a óleo.",
       "missable": true,
       "online": false,
-      "when": "Só no oásis; depois não dá para voltar."
+      "when": "Somente no oásis. Não há retorno."
     },
     "Translocator": {
       "how": "Nos aposentos do alquimista, mande pelo portal pelo menos 6 objetos extras, como os cubos de pedra da prateleira, além da peça do enigma.",
       "missable": true,
       "online": false,
-      "when": "Só antes de deixar os aposentos do alquimista."
+      "when": "Somente antes de deixar os aposentos do alquimista."
     },
     "Lightbringer": {
-      "how": "Gaste muitos fósforos (um guia sugere uns 120) acendendo tochas, velas e lampiões nos lugares escuros.",
+      "how": "Gaste muitos fósforos (um guia sugere cerca de 120) acendendo tochas, velas e lampiões nos lugares escuros.",
       "missable": true,
       "online": false,
-      "when": "A contagem vale na jogada: economizando demais, o jogo pode acabar antes."
+      "when": "A contagem vale para a campanha. Economizar demais pode impedir a conclusão antes do fim do jogo."
     },
     "Torturer": {
       "how": "Na fábrica/laboratório, monte o aparelho e puxe a alavanca até os gritos pararem.",
       "missable": true,
       "online": false,
-      "when": "Exclui a escolha de poupar: faça um save antes, ou fica para outra jogada."
+      "when": "Incompatível com a escolha de poupar. Faça um save antes ou use outra campanha."
     },
     "Altruist": {
       "how": "No mesmo ponto, vá embora sem torturar a pessoa presa na câmara.",
       "missable": true,
       "online": false,
-      "when": "Exclui a escolha de torturar: recarregue o save de antes, ou fica para outra jogada."
+      "when": "Incompatível com a escolha de torturar. Recarregue o save anterior ou use outra campanha."
     },
     "Harvester": {
       "how": "Um dos finais: deixe a filha aos cuidados da deusa.",
       "missable": true,
       "online": false,
-      "when": "É um final excludente: salve antes da escolha e recarregue para os outros."
+      "when": "Incompatível com os outros finais. Salve antes da escolha e recarregue para os demais."
     },
     "Provider": {
       "how": "Um dos finais: fuja para Paris com a filha.",
       "missable": true,
       "online": false,
-      "when": "É um final excludente: salve antes da escolha e recarregue para os outros."
+      "when": "Incompatível com os outros finais. Salve antes da escolha e recarregue para os demais."
     },
     "Iconoclast": {
       "how": "Um dos finais: sacrifique tudo para derrubar a divindade.",
       "missable": true,
       "online": false,
-      "when": "É um final excludente: salve antes da escolha e recarregue para os outros."
+      "when": "Incompatível com os outros finais. Salve antes da escolha e recarregue para os demais."
     },
     "Stoic": {
       "how": "No Modo Original, chegue ao fim resistindo ao medo e à raiva na sala do trono. Um guia avisa para não morrer mais de 4 vezes.",
       "missable": true,
       "online": false,
-      "when": "Só no Modo Original; cedendo ao medo ou morrendo demais, só em outra jogada."
+      "when": "Somente no Modo Original. Ceder ao medo ou morrer com frequência exige outra campanha."
     }
   },
   "sources": [

@@ -2,13 +2,13 @@
   "appId": 21690,
   "name": "Resident Evil 5",
   "updatedAt": "2026-12-24",
-  "summary": "São a campanha nas quatro dificuldades, todos os colecionáveis e nota S em todos os capítulos, mais as duas histórias extras. O que mais pega é o modo Versus: são 10 conquistas, e quatro delas pedem 30 vitórias cada em partidas contra outras pessoas.",
+  "summary": "Campanha nas quatro dificuldades, todos os colecionáveis, nota S em todos os capítulos e duas histórias extras. A maior dificuldade é o modo Versus: são 10 conquistas, quatro delas com 30 vitórias em partidas contra outros jogadores.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Campanha 1: a história",
-      "body": "Jogue no Amador ou no Normal até o fim. Agradeça o parceiro sempre que ele curar você, salve ele quando pedir ajuda e vá pegando o que encontrar de emblema e tesouro.",
+      "body": "Conclua a campanha no Amador ou no Normal. Agradeça ao parceiro sempre que ele curar você, ajude-o quando solicitado e colete os emblemas e tesouros encontrados.",
       "achievements": [
         "ACH_CHAPTER11_CLEAR",
         "ACH_CHAPTER12_CLEAR",
@@ -36,12 +36,12 @@
         "ACH_STAND_PLAY"
       ],
       "warnings": [
-        "Mestres da Remoção só sai em cooperação, com outra pessoa no lugar do parceiro."
+        "Mestres da Remoção exige modo cooperativo, com outra pessoa no lugar do parceiro."
       ]
     },
     {
-      "title": "Combate: repita os capítulos fáceis",
-      "body": "Volte aos capítulos e junte as mortes que faltam. O Capítulo 1-1 serve para quase tudo, porque os inimigos chegam em bando. Troque de personagem quando a arma pedir.",
+      "title": "Combate: repetição de capítulos fáceis",
+      "body": "Repita capítulos para completar as mortes restantes. O Capítulo 1-1 é o mais indicado, porque os inimigos surgem em grupos. Troque de personagem conforme a arma exigida.",
       "achievements": [
         "ACH_KNIFE_MANIA",
         "ACH_THUNDERBOLT",
@@ -64,7 +64,7 @@
     },
     {
       "title": "Colecionáveis, armas e nota S",
-      "body": "Procure os 30 emblemas e os tesouros com um guia por capítulo. Depois repita cada capítulo no Amador atrás da nota S. Use o dinheiro para comprar e melhorar as armas.",
+      "body": "Localize os 30 emblemas e os tesouros com um guia por capítulo. Em seguida, repita cada capítulo no Amador para obter a nota S. Use o dinheiro para comprar e melhorar as armas.",
       "achievements": [
         "ACH_COIN_COMPLETE",
         "ACH_TREASURE_COMPLETE",
@@ -77,7 +77,7 @@
     },
     {
       "title": "Dificuldades",
-      "body": "Suba aos poucos, já com as armas melhoradas. Deixe o Profissional por último.",
+      "body": "Avance uma dificuldade por vez, com as armas melhoradas. Deixe o Profissional por último.",
       "achievements": [
         "ACH_AMATEUR_PLAYER",
         "ACH_NORMAL_PLAYER",
@@ -88,7 +88,7 @@
     },
     {
       "title": "Histórias extras: Lost in Nightmares e Desperate Escape",
-      "body": "São duas histórias à parte. Em cada uma, termine primeiro como quiser, depois atrás da nota S e por fim no Profissional.",
+      "body": "Duas histórias separadas. Em cada uma, conclua primeiro em qualquer condição, depois com nota S e, por último, no Profissional.",
       "achievements": [
         "ACH_LN_CLEAR",
         "ACH_SCORE_HANTER",
@@ -105,7 +105,7 @@
     },
     {
       "title": "Versus",
-      "body": "Tudo aqui é no modo Versus, contra outras pessoas. São 30 vitórias em cada um dos quatro modos, então é a parte mais demorada. Combine com amigos para achar partida.",
+      "body": "Todas as conquistas exigem o modo Versus, contra outros jogadores. São 30 vitórias em cada um dos quatro modos, a etapa mais demorada. Combine com amigos para encontrar partidas.",
       "achievements": [
         "ACH_CHARACTER_COMPLETE",
         "ACH_SLAYERS",
@@ -123,82 +123,82 @@
   ],
   "achievements": {
     "ACH_CHAPTER11_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 1-1. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 1-1. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER12_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 1-2. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 1-2. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER21_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 2-1. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 2-1. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER22_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 2-2. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 2-2. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER23_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 2-3. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 2-3. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER31_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 3-1. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 3-1. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER32_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 3-2. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 3-2. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER33_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 3-3. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 3-3. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER41_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 4-1. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 4-1. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER42_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 4-2. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 4-2. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER51_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 5-1. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 5-1. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER52_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 5-2. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 5-2. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER53_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 5-3. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 5-3. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER61_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 6-1. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 6-1. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER62_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 6-2. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 6-2. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
     "ACH_CHAPTER63_CLEAR": {
-      "how": "Vem na história, ao terminar o Capítulo 6-3. Qualquer dificuldade vale.",
+      "how": "Desbloqueada na história, ao terminar o Capítulo 6-3. Qualquer dificuldade vale.",
       "missable": false,
       "online": null
     },
@@ -208,7 +208,7 @@
       "online": null
     },
     "ACH_HELPER": {
-      "how": "Salve o parceiro 10 vezes quando aparecer HELP, ou seja, quando um inimigo estiver agarrando ele.",
+      "how": "Salve o parceiro 10 vezes quando aparecer HELP, ou seja, quando um inimigo o agarrar.",
       "missable": false,
       "online": null
     },
@@ -228,12 +228,12 @@
       "online": null
     },
     "ACH_HEART_ATTACK": {
-      "how": "Atire em um Licker β até ele virar de barriga para cima, chegue perto e aperte o botão de ação quando aparecer.",
+      "how": "Atire em um Licker β até ele virar de barriga para cima, chegue perto e pressione o botão de ação quando aparecer.",
       "missable": false,
       "online": null
     },
     "ACH_FATE": {
-      "how": "Na primeira luta com o Wesker, no Capítulo 5-3, pegue ele pelas costas com uma magnum. Dê três tiros, se esconda e repita.",
+      "how": "Na primeira luta com o Wesker, no Capítulo 5-3, ataque-o pelas costas com uma magnum. Dispare três tiros, esconda-se e repita.",
       "missable": false,
       "online": null
     },
@@ -243,7 +243,7 @@
       "online": null
     },
     "ACH_KNIFE_MANIA": {
-      "how": "Mate 5 inimigos com a faca. O Capítulo 1-1 é o mais tranquilo.",
+      "how": "Mate 5 inimigos com a faca. O Capítulo 1-1 é o mais indicado.",
       "missable": false,
       "online": null
     },
@@ -308,12 +308,12 @@
       "online": null
     },
     "ACH_HOTSHOT": {
-      "how": "Quando um inimigo for jogar molotov, dinamite ou granada, atire no que ele tem na mão.",
+      "how": "Quando um inimigo for lançar molotov, dinamite ou granada, atire no objeto na mão dele.",
       "missable": false,
       "online": null
     },
     "ACH_INSIGHT": {
-      "how": "Quando um inimigo atirar com a besta, dê um golpe de faca na hora em que a flecha chegar.",
+      "how": "Quando um inimigo atirar com a besta, use a faca no momento em que a flecha chegar.",
       "missable": false,
       "online": null
     },
@@ -328,7 +328,7 @@
       "online": null
     },
     "ACH_KILLER_SMELL": {
-      "how": "Guarde um ovo podre, que cai de Majini do Capítulo 5-1 em diante. Enfraqueça um Majini, por exemplo congelando com munição de nitrogênio, e acabe com ele jogando o ovo.",
+      "how": "Guarde um ovo podre, deixado por Majini a partir do Capítulo 5-1. Enfraqueça um Majini, por exemplo congelando-o com munição de nitrogênio, e finalize com o ovo.",
       "missable": false,
       "online": null
     },
@@ -338,12 +338,12 @@
       "online": null
     },
     "ACH_TREASURE_COMPLETE": {
-      "how": "Pegue todos os tesouros. Muitos têm lugar fixo, alguns caem de inimigos, e as pedras preciosas (pera, quadrada, oval, trilliant, brilhante e marquise) estão espalhadas por vários capítulos. O Heart of Africa você ganha no Capítulo 5-3, ao causar dano suficiente para o Wesker ir embora.",
+      "how": "Colete todos os tesouros. Muitos têm local fixo, alguns são deixados por inimigos, e as pedras preciosas (pera, quadrada, oval, trilliant, brilhante e marquise) estão distribuídas por vários capítulos. O Heart of Africa é obtido no Capítulo 5-3, ao causar dano suficiente para o Wesker fugir.",
       "missable": false,
       "online": null
     },
     "ACH_WEAPON_COMPLETE": {
-      "how": "Algumas armas você acha nos capítulos, outras aparecem na loja depois de certos capítulos, e as últimas só abrem quando você melhora por completo uma arma base.",
+      "how": "Algumas armas ficam nos capítulos, outras surgem na loja após certos capítulos, e as últimas exigem melhorar por completo uma arma base.",
       "missable": false,
       "online": null
     },
@@ -353,14 +353,14 @@
       "online": null
     },
     "ACH_FIGURE_COMPLETE": {
-      "how": "Para abrir todas, termine o jogo uma vez, junte os 30 emblemas da BSAA e tire S em todos os capítulos. No Amador a nota sai mais fácil.",
+      "how": "Para liberar todas, conclua o jogo uma vez, reúna os 30 emblemas da BSAA e obtenha S em todos os capítulos. A nota é mais fácil no Amador.",
       "missable": false,
       "online": null
     },
     "ACH_COSTUME_COMPLETE": {
       "how": "São seis trajes, três para cada um, comprados em Bonus Features.",
       "steps": [
-        "Dois já vêm liberados",
+        "Dois já estão liberados",
         "Um abre ao terminar o jogo",
         "O terceiro do Chris abre com 26 emblemas da BSAA",
         "O terceiro da Sheva abre com os 30 emblemas"
@@ -369,32 +369,32 @@
       "online": null
     },
     "ACH_AMATEUR_PLAYER": {
-      "how": "Termine todos os capítulos no Amador. Aproveite a busca pela nota S.",
+      "how": "Conclua todos os capítulos no Amador. Aproveite a busca pela nota S.",
       "missable": false,
       "online": null
     },
     "ACH_NORMAL_PLAYER": {
-      "how": "Termine todos os capítulos no Normal.",
+      "how": "Conclua todos os capítulos no Normal.",
       "missable": false,
       "online": null
     },
     "ACH_PROFESSIONAL_PLAYER": {
-      "how": "Termine todos os capítulos no Veterano.",
+      "how": "Conclua todos os capítulos no Veterano.",
       "missable": false,
       "online": null
     },
     "ACH_AGENT_PLAYER": {
-      "how": "Termine todos os capítulos no Profissional, a dificuldade mais alta.",
+      "how": "Conclua todos os capítulos no Profissional, a dificuldade mais alta.",
       "missable": false,
       "online": null
     },
     "ACH_LN_CLEAR": {
-      "how": "Termine Lost in Nightmares em qualquer dificuldade.",
+      "how": "Conclua Lost in Nightmares em qualquer dificuldade.",
       "missable": false,
       "online": null
     },
     "ACH_SCORE_HANTER": {
-      "how": "Ache e destrua as 18 estrelas de pontuação de Lost in Nightmares.",
+      "how": "Encontre e destrua as 18 estrelas de pontuação de Lost in Nightmares.",
       "missable": false,
       "online": null
     },
@@ -404,17 +404,17 @@
       "online": null
     },
     "ACH_LN_CLEAR_S": {
-      "how": "Termine Lost in Nightmares com nota S. A descrição não exige dificuldade.",
+      "how": "Conclua Lost in Nightmares com nota S. A descrição não exige dificuldade.",
       "missable": false,
       "online": null
     },
     "ACH_LN_CLEAR_PRO": {
-      "how": "Termine Lost in Nightmares no Profissional.",
+      "how": "Conclua Lost in Nightmares no Profissional.",
       "missable": false,
       "online": null
     },
     "ACH_DE_CLEAR": {
-      "how": "Termine Desperate Escape em qualquer dificuldade.",
+      "how": "Conclua Desperate Escape em qualquer dificuldade.",
       "missable": false,
       "online": null
     },
@@ -429,17 +429,17 @@
       "online": null
     },
     "ACH_DE_CLEAR_S": {
-      "how": "Termine Desperate Escape com nota S.",
+      "how": "Conclua Desperate Escape com nota S.",
       "missable": false,
       "online": null
     },
     "ACH_DE_CLEAR_PRO": {
-      "how": "Termine Desperate Escape no Profissional.",
+      "how": "Conclua Desperate Escape no Profissional.",
       "missable": false,
       "online": null
     },
     "ACH_CHARACTER_COMPLETE": {
-      "how": "Libere todos os personagens que dá para escolher no Versus.",
+      "how": "Libere todos os personagens que é possível escolher no Versus.",
       "missable": false,
       "online": null
     },
@@ -469,7 +469,7 @@
       "online": true
     },
     "ACH_COMBO_MASTER_DUO": {
-      "how": "Em Team Slayers, some um combo de 40 mortes com a sua equipe.",
+      "how": "Em Team Slayers, acumule um combo de 40 mortes com a sua equipe.",
       "missable": false,
       "online": true
     },

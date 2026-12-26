@@ -2,13 +2,13 @@
   "appId": 105600,
   "name": "Terraria",
   "updatedAt": "2026-12-24",
-  "summary": "São 137 conquistas, da primeira árvore a chefes em mundos secretos. A história normal rende mais da metade; o resto pede mundos com seeds especiais, criadas só para isso. O que mais demora são as 200 missões do Pescador, o bestiário completo e a pesquisa de metade dos itens no Modo Jornada.",
+  "summary": "São 137 conquistas. A campanha normal cobre mais da metade; as demais exigem mundos com seeds especiais. As mais demoradas são as 200 missões do Pescador, o bestiário completo e a pesquisa de metade dos itens no Modo Jornada.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Primeiros dias",
-      "body": "Comece um mundo normal: madeira, bancada, casa e uma noite viva. Explore o subterrâneo atrás de minério, corações e baús. Quase tudo daqui sai sem procurar.",
+      "body": "Crie um mundo normal, construa uma bancada e uma casa e sobreviva à primeira noite. Explore o subterrâneo em busca de minério, corações e baús. A maioria das conquistas desta etapa ocorre naturalmente.",
       "achievements": [
         "TIMBER",
         "BENCHED",
@@ -36,12 +36,12 @@
         "FOUND_GRAVEYARD"
       ],
       "warnings": [
-        "Lápides juntas viram cemitério e mudam o lugar. Se não quiser isso perto da base, recolha."
+        "Lápides próximas formam um cemitério e alteram o ambiente. Remova-as se estiverem perto da base."
       ]
     },
     {
       "title": "Chefes antes do Hardmode",
-      "body": "Vença os chefes na ordem que conseguir e desça até o Submundo. Só derrube a Muralha de Carne quando a base estiver pronta, porque ela transforma o mundo.",
+      "body": "Derrote os chefes em qualquer ordem e chegue ao Submundo. Enfrente a Muralha de Carne somente com a base pronta, porque a vitória transforma o mundo.",
       "achievements": [
         "LIKE_A_BOSS",
         "EYE_ON_YOU",
@@ -70,12 +70,12 @@
         "ITS_HARD"
       ],
       "warnings": [
-        "Derrotar a Muralha de Carne coloca o mundo no Hardmode e não tem volta."
+        "Derrotar a Muralha de Carne ativa o Hardmode de forma permanente."
       ]
     },
     {
       "title": "Hardmode até a Plantera",
-      "body": "Quebre altares, pegue os minérios novos e consiga asas. Depois dos três chefes mecânicos, a selva abre: clorofita, Frutas da Vida e a Plantera.",
+      "body": "Destrua altares, colete os novos minérios e obtenha asas. Após os três chefes mecânicos, a selva libera a clorofita, as Frutas da Vida e a Plantera.",
       "achievements": [
         "BEGONE_EVIL",
         "EXTRA_SHINY",
@@ -101,7 +101,7 @@
     },
     {
       "title": "Da masmorra ao Senhor da Lua",
-      "body": "Volte à masmorra pelos itens raros, abra o templo e siga até as torres. Entre um chefe e outro, faça os eventos de onda. No final, junte as espadas para a Zenith.",
+      "body": "Retorne à masmorra para obter os itens raros, abra o templo e avance até as torres. Entre os chefes, conclua os eventos de onda. Ao final, combine as espadas para criar a Zenith.",
       "achievements": [
         "ROBBING_THE_GRAVE",
         "BIG_BOOTY",
@@ -127,7 +127,7 @@
     },
     {
       "title": "Vila, pesca e colecionáveis",
-      "body": "Coisas para fazer em paralelo. Pegue a missão do Pescador todo dia, cuide da felicidade dos moradores e guarde acessórios para o Cell Phone, o Ankh Shield e as botas.",
+      "body": "Atividades paralelas à campanha. Conclua a missão diária do Pescador, mantenha a felicidade dos moradores e guarde acessórios para o Cell Phone, o Ankh Shield e as botas.",
       "achievements": [
         "SERVANT_IN_TRAINING",
         "GOOD_LITTLE_SLAVE",
@@ -163,7 +163,7 @@
     },
     {
       "title": "Seeds especiais e novidades da 1.4.5",
-      "body": "Aqui você cria mundos só para as conquistas. Um mundo Zenith resolve várias de uma vez, mas é bem mais difícil. As outras são rápidas quando você sabe a combinação.",
+      "body": "Crie mundos específicos para estas conquistas. Um mundo Zenith cobre várias de uma vez, com dificuldade bem maior. As demais são rápidas com a combinação correta de seeds.",
       "achievements": [
         "PLAY_ON_A_SPECIAL_SEED",
         "ON_FLEEK",
@@ -184,12 +184,12 @@
         "BOULDER_LORD"
       ],
       "warnings": [
-        "Em Vida Extra, use um personagem hardcore novo. Fora da combinação certa de seeds, a morte é definitiva."
+        "Em Vida Extra, use um novo personagem hardcore. Fora da combinação correta de seeds, a morte é definitiva."
       ]
     },
     {
-      "title": "As longas",
-      "body": "O que sobra é paciência. Limpe o mundo inteiro, feche o bestiário e use um personagem do Modo Jornada só para a pesquisa.",
+      "title": "Conquistas longas",
+      "body": "Limpe o mundo inteiro, complete o bestiário e use um personagem do Modo Jornada para a pesquisa.",
       "achievements": [
         "GELATIN_WORLD_TOUR",
         "PURIFY_ENTIRE_WORLD",
@@ -211,7 +211,7 @@
       "online": null
     },
     "OBTAIN_HAMMER": {
-      "how": "Consiga um martelo qualquer, fabricado ou encontrado.",
+      "how": "Obtenha um martelo qualquer, fabricado ou encontrado.",
       "missable": false,
       "online": null
     },
@@ -231,7 +231,7 @@
       "online": null
     },
     "HEAVY_METAL": {
-      "how": "Consiga uma bigorna de ferro ou de chumbo.",
+      "how": "Obtenha uma bigorna de ferro ou de chumbo.",
       "missable": false,
       "online": null
     },
@@ -246,7 +246,7 @@
       "online": null
     },
     "I_AM_LOOT": {
-      "how": "Abra um baú de ouro. Segundo a wiki, nem precisa ser um que nasceu no subterrâneo.",
+      "how": "Abra um baú de ouro. Segundo a wiki, não precisa ser do subterrâneo.",
       "missable": false,
       "online": null
     },
@@ -261,7 +261,7 @@
       "online": null
     },
     "THROWING_LINES": {
-      "how": "Consiga um ioiô qualquer e use.",
+      "how": "Obtenha um ioiô qualquer e use.",
       "missable": false,
       "online": null
     },
@@ -281,12 +281,12 @@
       "online": null
     },
     "DRINK_BOTTLED_WATER_WHILE_DROWNING": {
-      "how": "Fique debaixo d'água até o fôlego zerar por completo e só então beba uma Bottled Water.",
+      "how": "Permaneça debaixo d'água até o fôlego acabar por completo e, em seguida, beba uma Bottled Water.",
       "missable": false,
       "online": null
     },
     "VEHICULAR_MANSLAUGHTER": {
-      "how": "Mate um inimigo atropelando com o carrinho de mina. Morte pelo laser do carrinho melhorado não vale.",
+      "how": "Mate um inimigo atropelando com o carrinho de mina. Morte pelo laser do carrinho melhorado não conta.",
       "missable": false,
       "online": null
     },
@@ -316,12 +316,12 @@
       "online": null
     },
     "FOUND_GRAVEYARD": {
-      "how": "Entre em um cemitério. Dá para criar o seu juntando pelo menos 7 lápides no mesmo lugar.",
+      "how": "Entre em um cemitério. É possível criar o seu juntando pelo menos 7 lápides no mesmo lugar.",
       "missable": false,
       "online": null
     },
     "LIKE_A_BOSS": {
-      "how": "Consiga qualquer item que invoca chefe, como a Slime Crown.",
+      "how": "Obtenha qualquer item que invoca chefe, como a Slime Crown.",
       "missable": false,
       "online": null
     },
@@ -361,7 +361,7 @@
       "online": null
     },
     "STICKY_SITUATION": {
-      "how": "Durante uma chuva de slimes, mate os que caem até o Rei Slime aparecer e vença ele. É a derrota do Rei Slime que conta.",
+      "how": "Durante uma chuva de slimes, derrote os que surgem até o Rei Slime aparecer e derrote-o. Somente a derrota do Rei Slime conta.",
       "missable": false,
       "online": null
     },
@@ -376,7 +376,7 @@
       "online": null
     },
     "NOT_THE_BEES": {
-      "how": "Vista as três peças da Bee Armor e dispare a Bee Gun. O conjunto de roupa Bee, que é só enfeite, não vale.",
+      "how": "Vista as três peças da Bee Armor e dispare a Bee Gun. O conjunto decorativo Bee não é válido.",
       "missable": false,
       "online": null
     },
@@ -396,7 +396,7 @@
       "online": null
     },
     "COMPLETELY_AWESOME": {
-      "how": "Consiga o Minishark.",
+      "how": "Obtenha o Minishark.",
       "missable": false,
       "online": null
     },
@@ -426,7 +426,7 @@
       "online": null
     },
     "TRANSMUTE_ITEM": {
-      "how": "Jogue um item no Shimmer e veja virar outra coisa. Desmontar um item fabricado também conta.",
+      "how": "Jogue um item no Shimmer e veja virar outro item. Desmontar um item fabricado também conta.",
       "missable": false,
       "online": null
     },
@@ -461,7 +461,7 @@
       "online": null
     },
     "PRISMANCER": {
-      "how": "Consiga o Rainbow Rod.",
+      "how": "Obtenha o Rainbow Rod.",
       "missable": false,
       "online": null
     },
@@ -496,7 +496,7 @@
       "online": null
     },
     "DRAX_ATTAX": {
-      "how": "Depois dos três chefes mecânicos, junte as almas deles com barras sagradas e fabrique a Drax ou a Pickaxe Axe.",
+      "how": "Após os três chefes mecânicos, junte as almas deles com barras sagradas e fabrique a Drax ou a Pickaxe Axe.",
       "missable": false,
       "online": null
     },
@@ -511,7 +511,7 @@
       "online": null
     },
     "GET_A_LIFE": {
-      "how": "Ache uma Fruta da Vida na selva subterrânea e consuma. Precisa ser a primeira desse personagem.",
+      "how": "Encontre uma Fruta da Vida na selva subterrânea e consuma. Precisa ser a primeira desse personagem.",
       "missable": false,
       "online": null
     },
@@ -521,7 +521,7 @@
       "online": null
     },
     "FUNKYTOWN": {
-      "how": "Tenha na superfície um bioma de cogumelos brilhantes com pelo menos 100 blocos. Se não achar, plante o seu.",
+      "how": "Tenha na superfície um bioma de cogumelos brilhantes com pelo menos 100 blocos. Se não houver um, plante.",
       "missable": false,
       "online": null
     },
@@ -536,12 +536,12 @@
       "online": null
     },
     "ORGANIZED_CHAOS": {
-      "how": "Mate Chaos Elementals até cair o Rod of Discord. É pura sorte, então faça uma arena e insista.",
+      "how": "Mate Chaos Elementals até obter o Rod of Discord. Depende de sorte; construa uma arena e repita.",
       "missable": false,
       "online": null
     },
     "ROBBING_THE_GRAVE": {
-      "how": "Depois da Plantera, volte à masmorra e mate os inimigos novos até cair um item raro, como Paladin's Hammer, Sniper Rifle, Spectre Staff ou Keybrand.",
+      "how": "Após a Plantera, volte à masmorra e mate os inimigos novos até cair um item raro, como Paladin's Hammer, Sniper Rifle, Spectre Staff ou Keybrand.",
       "missable": false,
       "online": null
     },
@@ -566,12 +566,12 @@
       "online": null
     },
     "BALEFUL_HARVEST": {
-      "how": "Comece uma Pumpkin Moon e chegue à onda 15. Prepare o lugar da luta antes, porque o tempo é só o da noite.",
+      "how": "Inicie uma Pumpkin Moon e chegue à onda 15. Prepare a arena antes, porque o tempo se limita à noite.",
       "missable": false,
       "online": null
     },
     "ICE_SCREAM": {
-      "how": "Comece uma Frost Moon e chegue à onda 15 antes de a noite acabar.",
+      "how": "Inicie uma Frost Moon e chegue à onda 15 antes do fim da noite.",
       "missable": false,
       "online": null
     },
@@ -586,12 +586,12 @@
       "online": null
     },
     "SWORD_OF_THE_HERO": {
-      "how": "Consiga a Terra Blade, feita juntando espadas de luz e de escuridão.",
+      "how": "Obtenha a Terra Blade, feita juntando espadas de luz e de escuridão.",
       "missable": false,
       "online": null
     },
     "DEFEAT_OLD_ONES_ARMY_TIER3": {
-      "how": "Vença o Old One's Army no nível mais alto. A conquista sai quando a Betsy cai.",
+      "how": "Vença o Old One's Army no nível mais alto. A conquista é desbloqueada quando a Betsy cai.",
       "missable": false,
       "online": null
     },
@@ -616,22 +616,22 @@
       "online": null
     },
     "CHAMPION_OF_TERRARIA": {
-      "how": "Vença o Senhor da Lua. Ele vem logo depois das quatro torres.",
+      "how": "Derrote o Senhor da Lua, que surge após as quatro torres.",
       "missable": false,
       "online": null
     },
     "SICK_THROW": {
-      "how": "Consiga o Terrarian, um ioiô do fim do jogo.",
+      "how": "Obtenha o Terrarian, um ioiô do fim do jogo.",
       "missable": false,
       "online": null
     },
     "GET_ZENITH": {
-      "how": "Consiga a Zenith, a espada final do jogo. Ela junta várias espadas do caminho, então não venda nem jogue fora as especiais.",
+      "how": "Obtenha a Zenith, a espada final do jogo. Ela combina várias espadas; não venda nem descarte as especiais.",
       "missable": false,
       "online": null
     },
     "SLAYER_OF_WORLDS": {
-      "how": "Vença todos os chefes do jogo. Vai precisar de mundos com Corrupção e com Crimson, já que cada um tem o seu.",
+      "how": "Vença todos os chefes do jogo. São exigidos mundos com Corrupção e com Crimson, já que cada um tem o seu.",
       "missable": false,
       "online": null
     },
@@ -666,7 +666,7 @@
       "online": null
     },
     "GO_LAVA_FISHING": {
-      "how": "Pesque alguma coisa na lava. Você precisa de um anzol que aguente lava ou de uma isca encontrada nela.",
+      "how": "Pesque algum item na lava. Você precisa de um anzol que aguente lava ou de uma isca encontrada nela.",
       "missable": false,
       "online": null
     },
@@ -686,7 +686,7 @@
       "online": null
     },
     "TALK_TO_NPC_AT_MAX_HAPPINESS": {
-      "how": "Fale com um morador no máximo da felicidade, com casa no bioma e perto dos vizinhos de que ele gosta. O preço dele tem que cair para 82% ou menos.",
+      "how": "Fale com um morador no máximo da felicidade, com casa no bioma e perto dos vizinhos de que ele gosta. O preço dele deve cair para 82% ou menos.",
       "missable": false,
       "online": null
     },
@@ -696,7 +696,7 @@
       "online": null
     },
     "ALL_TOWN_SLIMES": {
-      "how": "Ache todos os slimes de estimação da vila e dê casa a cada um.",
+      "how": "Encontre todos os slimes de estimação da vila e dê casa a cada um.",
       "missable": false,
       "online": null
     },
@@ -711,7 +711,7 @@
       "online": null
     },
     "DECEIVER_OF_FOOLS": {
-      "how": "Chegue perto da Lost Girl, espere ela virar ninfa e só então mate. Se morrer antes da transformação, não conta.",
+      "how": "Aproxime-se da Lost Girl, espere a transformação em ninfa e mate-a. Antes da transformação, não conta.",
       "missable": false,
       "online": null
     },
@@ -736,12 +736,12 @@
       "online": null
     },
     "GET_TERRASPARK_BOOTS": {
-      "how": "Consiga as Terraspark Boots, combinando as botas de fogo e de gelo.",
+      "how": "Obtenha as Terraspark Boots, combinando as botas de fogo e de gelo.",
       "missable": false,
       "online": null
     },
     "GET_CELL_PHONE": {
-      "how": "Consiga todos os acessórios de informação, monte o P.D.A. e junte com um Magic Mirror para virar o Cell Phone.",
+      "how": "Obtenha todos os acessórios de informação, monte o P.D.A. e junte com um Magic Mirror para virar o Cell Phone.",
       "missable": false,
       "online": null
     },
@@ -749,7 +749,7 @@
       "how": "Junte o Cell Phone com a Magic Conch e a Demon Conch para fazer o Shellphone. Só conta na versão de voltar para casa: se estiver em outra, troque e pegue o item de novo.",
       "steps": [
         "Faça o Cell Phone.",
-        "Consiga a Magic Conch no deserto, pescando ou no subterrâneo.",
+        "Obtenha a Magic Conch no deserto, pescando ou no subterrâneo.",
         "Pesque a Demon Conch na lava.",
         "Combine tudo e deixe no modo de voltar para casa."
       ],
@@ -757,12 +757,12 @@
       "online": null
     },
     "GET_ANKH_SHIELD": {
-      "how": "Consiga o Ankh Shield. Ele reúne vários acessórios que protegem contra efeitos ruins, então guarde todos que caírem.",
+      "how": "Obtenha o Ankh Shield. Ele reúne vários acessórios que protegem contra efeitos ruins, então guarde todos que caírem.",
       "missable": false,
       "online": null
     },
     "GET_GOLDEN_DELIGHT": {
-      "how": "Consiga o Golden Delight, a comida feita com ingrediente dourado.",
+      "how": "Obtenha o Golden Delight, a comida feita com ingrediente dourado.",
       "missable": false,
       "online": null
     },
@@ -772,7 +772,7 @@
       "online": null
     },
     "MARATHON_MEDALIST": {
-      "how": "Ande a pé o equivalente a uma maratona, umas 69 mil casas do mapa. Montaria não conta.",
+      "how": "Ande a pé o equivalente a uma maratona, cerca de 69 mil casas do mapa. Montaria não conta.",
       "missable": false,
       "online": null
     },
@@ -804,7 +804,7 @@
     "NEW_DIGS": {
       "how": "Molhe um morador no Shimmer para ele mudar de aparência.",
       "steps": [
-        "Ache o Shimmer, normalmente bem fundo, entre a selva e a praia.",
+        "Encontre o Shimmer, normalmente bem fundo, entre a selva e a praia.",
         "Construa uma casa em cima dele e espere um morador se mudar.",
         "Tire o chão para ele cair, ou use uma Shimmer Gun em qualquer morador."
       ],
@@ -812,12 +812,12 @@
       "online": null
     },
     "INTERDIMENSIONAL_RECYCLING": {
-      "how": "Pesque uma Joja Cola em um laguinho pequeno, segure na mão, fale com a Dríade e escolha purificar.",
+      "how": "Pesque uma Joja Cola em um lago pequeno, segure-a, converse com a Dríade e escolha purificar.",
       "missable": false,
       "online": null
     },
     "FORTUNE_FAVORS_THE_BOULD": {
-      "how": "Ache ou fabrique um Rainbow Boulder, coloque no chão e quebre.",
+      "how": "Encontre ou fabrique um Rainbow Boulder, coloque no chão e quebre.",
       "steps": [
         "Junte um Boulder e 50 estrelas caídas em uma Crystal Ball.",
         "Coloque o Rainbow Boulder no chão.",
@@ -829,7 +829,7 @@
     "ROLLIN_IN_YOUR_GRAVE": {
       "how": "Fabrique o carrinho de mina em forma de caixão e ande com ele nos trilhos.",
       "steps": [
-        "Monte ou ache um cemitério.",
+        "Construa ou encontre um cemitério.",
         "Em uma bigorna dentro dele, junte 5 barras de ferro ou chumbo, 10 madeiras e 10 Vertebrae ou Rotten Chunks.",
         "Fabrique o Coffin Minecart, suba e ande nos trilhos."
       ],
@@ -840,7 +840,7 @@
       "how": "Fabrique a espada Flymeal e acerte um morador com ela uma vez. Não precisa matar.",
       "steps": [
         "Pegue 5 Stinkbugs de dia, na superfície, sem chuva e com pouco vento.",
-        "Junte com uma espada larga de ouro ou platina para fazer a Flymeal; a fabricação é no mel.",
+        "Combine com uma espada larga de ouro ou platina para criar a Flymeal; a fabricação é no mel.",
         "Acerte um morador uma vez."
       ],
       "missable": false,
@@ -860,14 +860,14 @@
       "how": "No mundo de vampiro, vista o conjunto Vampire sem nada por cima e saia no sol até queimar.",
       "steps": [
         "Crie um mundo com a seed \"what a horrible night to have a curse\".",
-        "Consiga as peças do conjunto Vampire em baús ou Goodie Bags.",
+        "Obtenha as peças do conjunto Vampire em baús ou Goodie Bags.",
         "Vista tudo sem roupa por cima e saia no sol."
       ],
       "missable": false,
       "online": null
     },
     "EXTRA_LIFE": {
-      "how": "Com um personagem hardcore, entre em um mundo que junta Celebration Mk. 10 e The Constant e morra tendo mais de 60 de vida máxima. Em vez de acabar, você perde vida máxima.",
+      "how": "Com um personagem hardcore, entre em um mundo que combina Celebration Mk. 10 e The Constant e morra com mais de 60 de vida máxima. Em vez de encerrar o personagem, a morte reduz a vida máxima.",
       "missable": false,
       "online": null
     },
@@ -877,7 +877,7 @@
       "online": null
     },
     "GRAVE_MISTAKE": {
-      "how": "Em um mundo For the Worthy ou Zenith, morra ao lado de um morador, ou de um colega, para a sua lápide matar ele. Morador serve, então dá para fazer sozinho.",
+      "how": "Em um mundo For the Worthy ou Zenith, morra ao lado de um morador, ou de um colega, para que a sua lápide o mate. Com um morador, é possível fazer sozinho.",
       "missable": false,
       "online": false
     },
@@ -919,17 +919,17 @@
       "online": null
     },
     "PURIFY_ENTIRE_WORLD": {
-      "how": "Limpe todo bloco de Corrupção, Crimson e Hallow e peça à Dríade o estado do mundo. Segundo a wiki, dá para fazer antes do Hardmode.",
+      "how": "Limpe todo bloco de Corrupção, Crimson e Hallow e peça à Dríade o estado do mundo. Segundo a wiki, é possível fazer antes do Hardmode.",
       "missable": false,
       "online": null
     },
     "BOOK_WORM": {
-      "how": "Complete o bestiário. Inimigos e chefes entram quando você mata, bichinhos quando você chega perto e moradores quando você conversa.",
+      "how": "Complete o bestiário. Inimigos e chefes são registrados ao matar; criaturas pacíficas, ao se aproximar; moradores, ao conversar.",
       "missable": false,
       "online": null
     },
     "TRASH_COMPACTOR": {
-      "how": "No Modo Jornada, pesquise por completo metade dos itens do jogo, mais de 3 mil. Monte uma sala com todas as estações e vá fabricando e pesquisando.",
+      "how": "No Modo Jornada, pesquise por completo metade dos itens do jogo, mais de 3 mil. Monte uma sala com todas as estações e alterne fabricação e pesquisa.",
       "missable": false,
       "online": null
     }

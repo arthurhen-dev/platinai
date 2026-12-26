@@ -2,13 +2,13 @@
   "appId": 552520,
   "name": "Far Cry 5",
   "updatedAt": "2026-12-24",
-  "summary": "O jogo base leva umas 20 horas e não tem nada perdível, mas a lista completa inclui o Novo Jogo+ na dificuldade Infame, o Arcade online e três DLCs. Com as DLCs são cerca de 40 horas. O que mais pega é o final sem volta da DLC de Marte e os prisioneiros da DLC do Vietnã.",
+  "summary": "O jogo base leva cerca de 20 horas, sem conquistas perdíveis. A lista completa inclui o Novo Jogo+ na dificuldade Infame, o Arcade online e três DLCs, com total de cerca de 40 horas. Os pontos críticos são o final sem retorno da DLC de Marte e os prisioneiros da DLC do Vietnã.",
   "playthroughs": 2,
   "estHours": 40,
   "stages": [
     {
       "title": "História e regiões de Hope County",
-      "body": "Faça o prólogo e libere as três regiões subindo a resistência, resolvendo no caminho as missões que têm conquista própria. No fim, escolha Resistir. Depois dos créditos o mundo continua aberto, então o resto pode ser limpo com calma.",
+      "body": "Conclua o prólogo e libere as três regiões aumentando a resistência, com as missões que têm conquista própria. No final, escolha Resistir. Após os créditos, o mundo permanece aberto para o restante.",
       "achievements": [
         "FC5_Ach_1",
         "FC5_Ach_2",
@@ -27,12 +27,12 @@
         "FC5_Ach_6"
       ],
       "warnings": [
-        "Em co-op, conquistas de história só contam para quem hospeda."
+        "No modo cooperativo, as conquistas de história contam somente para o anfitrião."
       ]
     },
     {
-      "title": "Limpeza do mapa: atividades e coleções",
-      "body": "Com o mundo liberado, faça caça, pesca, esconderijos e coletáveis. O cachorro Boomer ajuda a achar animais. Vá comprando vantagens conforme ganha pontos.",
+      "title": "Conclusão do mapa: atividades e coleções",
+      "body": "Com o mundo liberado, conclua caça, pesca, esconderijos e coletáveis. O cachorro Boomer ajuda a localizar animais. Compre vantagens conforme obtiver pontos.",
       "achievements": [
         "FC5_Ach_12",
         "FC5_Ach_13",
@@ -54,7 +54,7 @@
     },
     {
       "title": "Combate, veículos e compras",
-      "body": "São metas soltas que dá para fazer em postos e hangares. Guarde o dinheiro para veículos, porque o gasto de $50.000 é o mais caro.",
+      "body": "Objetivos avulsos em postos e hangares. Reserve dinheiro para os veículos: o gasto de $50.000 é o mais alto.",
       "achievements": [
         "FC5_Ach_31",
         "FC5_Ach_32",
@@ -76,7 +76,7 @@
     },
     {
       "title": "Arcade e Novo Jogo+",
-      "body": "O Arcade depende de servidores online. O Novo Jogo+ libera a dificuldade Infame depois que você zera escolhendo Resistir.",
+      "body": "O Arcade depende de servidores online. O Novo Jogo+ libera a dificuldade Infame após o final Resistir.",
       "achievements": [
         "FC5_Ach_24",
         "FC5_Ach_25",
@@ -86,12 +86,12 @@
         "FC5_Ach_72"
       ],
       "warnings": [
-        "A dificuldade Infame só existe no Novo Jogo+ e não dá para baixar depois de escolhida naquele save."
+        "A dificuldade Infame só existe no Novo Jogo+ e não pode ser reduzida naquele save."
       ]
     },
     {
       "title": "DLC Hours of Darkness (Vietnã)",
-      "body": "Termine primeiro no Normal, salvando os três companheiros. Isso libera o modo Sobrevivente e o Filme de Ação para as outras voltas.",
+      "body": "Conclua primeiro no Normal, salvando os três companheiros. Isso libera o modo Sobrevivente e o Filme de Ação para as partidas seguintes.",
       "achievements": [
         "FC5_Ach_57",
         "FC5_Ach_55",
@@ -102,12 +102,12 @@
         "FC5_Ach_52"
       ],
       "warnings": [
-        "Se Joker, Moses ou Yokel morrer antes de ser libertado, só em outra partida."
+        "Se Joker, Moses ou Yokel morrer antes de ser libertado, é necessária outra partida."
       ]
     },
     {
       "title": "DLC Perdidos em Marte",
-      "body": "Ative as antenas e mate as rainhas, faça os nocautes, os piolhormônios, as armas e os bilhetes, e só então termine a história.",
+      "body": "Ative as antenas, elimine as rainhas e conclua os nocautes, os piolhormônios, as armas e os bilhetes. Somente então conclua a história.",
       "achievements": [
         "FC5_Ach_64",
         "FC5_Ach_58",
@@ -118,13 +118,13 @@
         "FC5_Ach_61"
       ],
       "warnings": [
-        "O final da DLC não tem mundo aberto e apaga o save. Faça tudo antes de ativar a IA no Centro de Controle.",
-        "Não pegue a última parte do corpo do Hurk antes de terminar o resto."
+        "O final da DLC encerra o mundo aberto e apaga o save. Conclua o restante antes de ativar a IA no Centro de Controle.",
+        "Não colete a última parte do corpo do Hurk antes de concluir o restante."
       ]
     },
     {
       "title": "DLC Terror Zumbi",
-      "body": "São sete apresentações de filme. Jogue cada uma no normal para liberar o Score Attack e depois busque o ouro. Há coisas específicas em quatro fases.",
+      "body": "São sete fases. Jogue cada uma no normal para liberar o Score Attack e, em seguida, obtenha o ouro. Quatro fases têm objetivos específicos.",
       "achievements": [
         "FC5_Ach_65",
         "FC5_Ach_66",
@@ -139,12 +139,12 @@
   ],
   "achievements": {
     "FC5_Ach_1": {
-      "how": "Termine o prólogo libertando a ilha do Dutch, jogando a campanha.",
+      "how": "Conclua o prólogo libertando a ilha do Dutch, jogando a campanha.",
       "missable": false,
       "online": false
     },
     "FC5_Ach_2": {
-      "how": "Suba a resistência na região do John até o nível 3, durante a missão da Confissão. Sai pela história.",
+      "how": "Suba a resistência na região do John até o nível 3, durante a missão da Confissão. Desbloqueada pela história.",
       "missable": false,
       "online": false
     },
@@ -164,7 +164,7 @@
       "online": false
     },
     "FC5_Ach_4": {
-      "how": "Termine a missão The World is Weak, na região do Jacob.",
+      "how": "Conclua a missão The World is Weak, na região do Jacob.",
       "missable": false,
       "online": false
     },
@@ -174,12 +174,12 @@
       "online": false
     },
     "FC5_Ach_5": {
-      "how": "Termine a missão The Bliss, na região da Faith.",
+      "how": "Conclua a missão The Bliss, na região da Faith.",
       "missable": false,
       "online": false
     },
     "FC5_Ach_8": {
-      "how": "Termine a missão Ignorance is Bliss, na região da Faith.",
+      "how": "Conclua a missão Ignorance is Bliss, na região da Faith.",
       "missable": false,
       "online": false
     },
@@ -199,7 +199,7 @@
       "online": false
     },
     "FC5_Ach_23": {
-      "how": "Chegue ao nível de resistência 4 em qualquer região.",
+      "how": "Atinja o nível de resistência 4 em qualquer região.",
       "missable": false,
       "online": false
     },
@@ -209,7 +209,7 @@
       "online": false
     },
     "FC5_Ach_6": {
-      "how": "No final, escolha Resistir. Ir embora não conta, mas dá para refazer a última missão.",
+      "how": "No final, escolha Resistir. Ir embora não conta, mas é possível refazer a última missão.",
       "missable": false,
       "online": false
     },
@@ -224,7 +224,7 @@
       "online": false
     },
     "FC5_Ach_30": {
-      "how": "Consiga as 4 varas de pesca. A quarta pede recordes nos pontos difíceis, e a vantagem Fisher King ajuda com as iscas.",
+      "how": "Obtenha as 4 varas de pesca. A quarta pede recordes nos pontos difíceis, e a vantagem Fisher King ajuda com as iscas.",
       "missable": false,
       "online": false
     },
@@ -274,7 +274,7 @@
       "online": false
     },
     "FC5_Ach_47": {
-      "how": "Some 5.000 m voando de wingsuit, depois de comprar a vantagem.",
+      "how": "Acumule 5.000 m voando de wingsuit, depois de comprar a vantagem.",
       "missable": false,
       "online": false
     },
@@ -289,7 +289,7 @@
       "online": true
     },
     "FC5_Ach_31": {
-      "how": "Personalize uma arma por completo. Um jeito barato é comprar as duas miras do arco, cerca de $1.695.",
+      "how": "Personalize uma arma por completo. Uma opção barata é comprar as duas miras do arco, por cerca de $1.695.",
       "missable": false,
       "online": false
     },
@@ -364,7 +364,7 @@
       "online": false
     },
     "FC5_Ach_24": {
-      "how": "Chegue ao nível 20 do Arcade. Um guia estima cerca de 90 minutos.",
+      "how": "Atinja o nível 20 do Arcade. Um guia estima cerca de 90 minutos.",
       "missable": false,
       "online": true
     },
@@ -374,7 +374,7 @@
       "online": true
     },
     "FC5_Ach_26": {
-      "how": "Some 100 abates no multijogador do Arcade.",
+      "how": "Acumule 100 abates no multijogador do Arcade.",
       "missable": false,
       "online": true
     },
@@ -384,7 +384,7 @@
       "online": true
     },
     "FC5_Ach_28": {
-      "how": "Vença 10 mapas em destaque no multijogador. Mata-mata em equipe costuma ser o mais tranquilo.",
+      "how": "Vença 10 mapas em destaque no multijogador. O mata-mata em equipe costuma ser o mais acessível.",
       "missable": false,
       "online": true
     },
@@ -399,33 +399,33 @@
       "online": false
     },
     "FC5_Ach_55": {
-      "how": "Ache os três companheiros presos em acampamentos ao longo do caminho e liberte todos vivos. Vá em furtividade.",
+      "how": "Encontre os três companheiros presos em acampamentos ao longo do caminho e liberte todos vivos. Vá em furtividade.",
       "missable": true,
       "online": false,
-      "when": "Perde se Joker, Moses ou Yokel morrer antes de ser libertado; só em outra partida da DLC."
+      "when": "Fica indisponível se Joker, Moses ou Yokel morrer antes de ser libertado. Exige outra partida da DLC."
     },
     "FC5_Ach_56": {
-      "how": "Some 25 abates com ataques aéreos, marcando com o binóculo. Destruir antiaéreas devolve cargas, e a defesa final dá ataques sem limite.",
+      "how": "Acumule 25 abates com ataques aéreos, marcando com o binóculo. Destruir antiaéreas devolve cargas, e a defesa final dá ataques sem limite.",
       "missable": false,
       "online": false
     },
     "FC5_Ach_51": {
-      "how": "Consiga os 4 emblemas de instinto de sobrevivência matando sem ser visto e faça 25 abates furtivos com eles ativos. Os 25 acumulam.",
+      "how": "Obtenha os 4 emblemas de instinto de sobrevivência matando sem ser visto e faça 25 abates furtivos com eles ativos. Os 25 acumulam.",
       "missable": false,
       "online": false
     },
     "FC5_Ach_53": {
-      "how": "Termine a DLC. Há relatos de não desbloquear no Sobrevivente, então faça no Normal.",
+      "how": "Conclua a DLC. Há relatos de não desbloquear no Sobrevivente, então faça no Normal.",
       "missable": false,
       "online": false
     },
     "FC5_Ach_54": {
-      "how": "Depois de zerar uma vez, termine no modo Sobrevivente, com uma arma só.",
+      "how": "Após concluir o jogo uma vez, termine no modo Sobrevivente, com uma arma só.",
       "missable": false,
       "online": false
     },
     "FC5_Ach_52": {
-      "how": "Depois de zerar uma vez, termine no modo Filme de Ação, com quatro armas e ataques aéreos sem precisar destruir antiaéreas.",
+      "how": "Após concluir o jogo uma vez, termine no modo Filme de Ação, com quatro armas e ataques aéreos sem precisar destruir antiaéreas.",
       "missable": false,
       "online": false
     },
@@ -435,37 +435,37 @@
       "online": false
     },
     "FC5_Ach_58": {
-      "how": "Pegue a Power Glove na antena do Observatório Solar, no nordeste, e faça 10 nocautes em aracnídeos. Correr na areia atrai os bichos.",
+      "how": "Pegue a Power Glove na antena do Observatório Solar, no nordeste, e faça 10 nocautes em aracnídeos. Correr na areia atrai os animais.",
       "missable": true,
       "online": false,
-      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+      "when": "Conclua antes de ativar a IA no Centro de Controle. O final da DLC encerra o mundo aberto e apaga o save."
     },
     "FC5_Ach_59": {
-      "how": "Compre as 12 armas na impressora 3D das antenas. Matar rainhas e ativar antenas rende o dinheiro.",
+      "how": "Compre as 12 armas na impressora 3D das antenas. Matar rainhas e ativar antenas fornece o dinheiro.",
       "missable": true,
       "online": false,
-      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+      "when": "Conclua antes de ativar a IA no Centro de Controle. O final da DLC encerra o mundo aberto e apaga o save."
     },
     "FC5_Ach_62": {
       "how": "Jogue piolhormônios em 10 aracnídeos diferentes. Os ovos ficam em ninhos, geralmente perto das rainhas.",
       "missable": true,
       "online": false,
-      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+      "when": "Conclua antes de ativar a IA no Centro de Controle. O final da DLC encerra o mundo aberto e apaga o save."
     },
     "FC5_Ach_63": {
       "how": "Mate as 15 rainhas, marcadas como localizações de Núcleo de Energia. Só o anfitrião recebe.",
       "missable": true,
       "online": false,
-      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+      "when": "Conclua antes de ativar a IA no Centro de Controle. O final da DLC encerra o mundo aberto e apaga o save."
     },
     "FC5_Ach_60": {
-      "how": "Colete os 28 bilhetes do Larry. Eles não aparecem no mapa, então ligue os ícones no mundo e use um guia. Só o anfitrião recebe.",
+      "how": "Colete os 28 bilhetes do Larry. Eles não aparecem no mapa; ative os ícones no mundo e use um guia. Somente o anfitrião recebe.",
       "missable": true,
       "online": false,
-      "when": "Até ativar a IA no Centro de Controle: o final da DLC não tem mundo aberto e apaga o save."
+      "when": "Conclua antes de ativar a IA no Centro de Controle. O final da DLC encerra o mundo aberto e apaga o save."
     },
     "FC5_Ach_61": {
-      "how": "Termine a história da DLC em qualquer dificuldade, como anfitrião.",
+      "how": "Conclua a história da DLC em qualquer dificuldade, como anfitrião.",
       "missable": false,
       "online": false
     },
@@ -495,7 +495,7 @@
       "online": false
     },
     "FC5_Ach_70": {
-      "how": "Some 5.000 Arrancadores, Cucas-quentes ou Beemotes. Não há contador, e as fases 1, 2 e 7 são boas para farmar.",
+      "how": "Acumule 5.000 Arrancadores, Cucas-quentes ou Beemotes. Não há contador. As fases 1, 2 e 7 são as mais indicadas.",
       "missable": false,
       "online": false
     },

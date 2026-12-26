@@ -69,10 +69,10 @@ export function InstallApp() {
     <p className="text-sm text-ink-2">
       {platform === "ios" ? (
         <>
-          No Safari, toque em Compartilhar <Share className="inline size-4 align-text-bottom" aria-hidden="true" /> e depois em “Adicionar à Tela de Início”.
+          No Safari, selecione Compartilhar <Share className="inline size-4 align-text-bottom" aria-hidden="true" /> e, em seguida, “Adicionar à Tela de Início”.
         </>
       ) : (
-        "No Chrome do celular, abra o menu do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”."
+        "No Chrome do celular, abra o menu do navegador e selecione “Instalar app” ou “Adicionar à tela inicial”."
       )}
     </p>
   );

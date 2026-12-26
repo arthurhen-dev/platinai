@@ -2,13 +2,13 @@
   "appId": 2208920,
   "name": "Assassin's Creed Valhalla",
   "updatedAt": "2026-12-24",
-  "summary": "É uma das platinas mais longas da série: só o jogo base passa de 120 horas, e o 100% da Steam ainda pede as DLCs e um Novo Jogo+. Os guias não apontam nenhuma conquista perdível no jogo atualizado. O que mais pega é o 100% dos territórios.",
+  "summary": "Uma das platinas mais longas da série: o jogo base passa de 120 horas, e os 100% da Steam exigem também as DLCs e um Novo Jogo+. Os guias não apontam conquistas perdíveis na versão atualizada. A mais demorada é a de 100% dos territórios.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
       "title": "Começo: Noruega e assentamento",
-      "body": "Faça o prólogo, vá para a Inglaterra e comece a erguer Ravensthorpe. Pegue cedo a investida correndo.",
+      "body": "Conclua o prólogo, viaje para a Inglaterra e inicie a construção de Ravensthorpe. Obtenha cedo a investida em corrida.",
       "achievements": [
         "ACValhalla_Ach_1",
         "ACValhalla_Ach_2",
@@ -25,12 +25,12 @@
         "ACValhalla_Ach_19"
       ],
       "warnings": [
-        "Salve à mão em vários momentos: relatos de coletável bugado podem travar o 100% de um território."
+        "Faça saves manuais com frequência. Há relatos de coletáveis com falha que impedem os 100% de um território."
       ]
     },
     {
       "title": "Arcos da Inglaterra e exploração",
-      "body": "Feche cada região antes de ir para a próxima, matando os membros da Ordem pelo caminho.",
+      "body": "Complete cada região antes de seguir para a próxima e elimine os membros da Ordem encontrados.",
       "achievements": [
         "ACValhalla_Ach_3",
         "ACValhalla_Ach_4",
@@ -54,7 +54,7 @@
       "warnings": []
     },
     {
-      "title": "Fim da limpeza do jogo base",
+      "title": "Conclusão do jogo base",
       "body": "Complete os territórios, o assentamento e as coleções.",
       "achievements": [
         "ACValhalla_Ach_17",
@@ -81,7 +81,7 @@
     },
     {
       "title": "Desafios de Maestria e Tumbas",
-      "body": "Conteúdo das atualizações gratuitas. Pode ser feito a qualquer momento depois de chegar à Inglaterra.",
+      "body": "Conteúdo das atualizações gratuitas, disponível a qualquer momento após a chegada à Inglaterra.",
       "achievements": [
         "ACValhalla_Ach_60",
         "ACValhalla_Ach_61",
@@ -94,7 +94,7 @@
     },
     {
       "title": "DLCs Ira dos Druidas e Cerco de Paris",
-      "body": "Cada campanha pede também o 100% da região para as conquistas maiores.",
+      "body": "As conquistas principais de cada campanha exigem também os 100% da região.",
       "achievements": [
         "ACValhalla_Ach_51",
         "ACValhalla_Ach_52",
@@ -116,12 +116,12 @@
         "ACValhalla_Ach_70"
       ],
       "warnings": [
-        "Há relatos de bug em alguns itens do Cerco de Paris, como os gatos e o Auroque. Mantenha o jogo atualizado."
+        "Há relatos de falha em alguns itens do Cerco de Paris, como os gatos e o Auroque. Mantenha o jogo atualizado."
       ]
     },
     {
       "title": "DLCs Dawn of Ragnarök e A Saga Esquecida",
-      "body": "Ragnarök é uma campanha com região própria. A Saga Esquecida é um modo de tentativas repetidas, então o que faltar fica para a próxima rodada.",
+      "body": "Ragnarök é uma campanha com região própria. A Saga Esquecida é um modo de tentativas repetidas: o que faltar pode ser concluído em outra rodada.",
       "achievements": [
         "ACValhalla_Ach_73",
         "ACValhalla_Ach_74",
@@ -146,7 +146,7 @@
     },
     {
       "title": "Novo Jogo+",
-      "body": "Por último, comece o Novo Jogo+, melhore o Equipamento Divino e termine a história de novo.",
+      "body": "Por último, inicie o Novo Jogo+, melhore o Equipamento Divino e conclua a história novamente.",
       "achievements": [
         "ACValhalla_Ach_94",
         "ACValhalla_Ach_93"
@@ -156,42 +156,42 @@
   ],
   "achievements": {
     "ACValhalla_Ach_1": {
-      "how": "Vem com a história: termine o Prólogo.",
+      "how": "Desbloqueada durante a história: conclua o Prólogo.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_2": {
-      "how": "Vem com a história: saia da Noruega para a Inglaterra.",
+      "how": "Desbloqueada durante a história: saia da Noruega para a Inglaterra.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_3": {
-      "how": "Vem com a história: termine o arco de Cambridge.",
+      "how": "Desbloqueada durante a história: conclua o arco de Cambridge.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_4": {
-      "how": "Vem com a história: termine o arco de Lunden.",
+      "how": "Desbloqueada durante a história: conclua o arco de Lunden.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_5": {
-      "how": "Vem com a história: termine o arco da Ânglia Oriental.",
+      "how": "Desbloqueada durante a história: conclua o arco da Ânglia Oriental.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_6": {
-      "how": "Vem com a história: termine o arco de Kent.",
+      "how": "Desbloqueada durante a história: conclua o arco de Kent.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_7": {
-      "how": "Vem com a história: termine o arco de Sussex.",
+      "how": "Desbloqueada durante a história: conclua o arco de Sussex.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_8": {
-      "how": "Vem com a história: termine o arco de Winchester.",
+      "how": "Desbloqueada durante a história: conclua o arco de Winchester.",
       "missable": false,
       "online": false
     },
@@ -206,7 +206,7 @@
       "online": false
     },
     "ACValhalla_Ach_11": {
-      "how": "Vem com a história: termine o arco de Hampshire.",
+      "how": "Desbloqueada durante a história: conclua o arco de Hampshire.",
       "missable": false,
       "online": false
     },
@@ -216,7 +216,7 @@
       "online": false
     },
     "ACValhalla_Ach_13": {
-      "how": "Sai na primeira incursão na Inglaterra: pegue todos os baús marcados em amarelo na área.",
+      "how": "Desbloqueada na primeira incursão na Inglaterra: pegue todos os baús marcados em amarelo na área.",
       "missable": false,
       "online": false
     },
@@ -241,7 +241,7 @@
       "online": false
     },
     "ACValhalla_Ach_18": {
-      "how": "Deslize 150 m numa descida de neve em Rygjafylke, na Noruega.",
+      "how": "Deslize 150 m em uma descida de neve em Rygjafylke, na Noruega.",
       "missable": false,
       "online": false
     },
@@ -271,7 +271,7 @@
       "online": false
     },
     "ACValhalla_Ach_24": {
-      "how": "Feche 100% dos territórios: todas as Riquezas, Mistérios e Artefatos. Termine cada região antes de seguir e salve à mão com frequência.",
+      "how": "Feche 100% dos territórios: todas as Riquezas, Mistérios e Artefatos. Conclua cada região antes de seguir e salve à mão com frequência.",
       "missable": false,
       "online": false
     },
@@ -281,7 +281,7 @@
       "online": false
     },
     "ACValhalla_Ach_26": {
-      "how": "Chegue a 280 de Poder gastando pontos de habilidade. A história dá cerca de 180, o resto vem de Mistérios e XP.",
+      "how": "Atinja 280 de Poder com pontos de habilidade. A história concede cerca de 180; o restante é obtido com Mistérios e XP.",
       "missable": false,
       "online": false
     },
@@ -291,7 +291,7 @@
       "online": false
     },
     "ACValhalla_Ach_28": {
-      "how": "Suba o assentamento ao nível 3. Sai na história, depois da Ânglia Oriental.",
+      "how": "Suba o assentamento ao nível 3. Desbloqueada na história, depois da Ânglia Oriental.",
       "missable": false,
       "online": false
     },
@@ -316,7 +316,7 @@
       "online": false
     },
     "ACValhalla_Ach_33": {
-      "how": "Equipe 8 aptidões, que você acha como Riquezas.",
+      "how": "Equipe 8 aptidões, encontradas como Riquezas.",
       "missable": false,
       "online": false
     },
@@ -326,7 +326,7 @@
       "online": false
     },
     "ACValhalla_Ach_35": {
-      "how": "Em Venonis (Ledecestrescire), suba no pilar do artefato romano com um destruidor no topo, atire no cadeado da segunda escada e deixe ele arremessar você. Salve antes.",
+      "how": "Em Venonis (Ledecestrescire), suba no pilar do artefato romano com um destruidor no topo, atire no cadeado da segunda escada e deixe que ele arremesse você. Salve antes.",
       "missable": false,
       "online": false
     },
@@ -351,7 +351,7 @@
       "online": false
     },
     "ACValhalla_Ach_40": {
-      "how": "Chegue ao nível 400 e gaste o primeiro ponto de Maestria.",
+      "how": "Atinja o nível 400 e gaste o primeiro ponto de Maestria.",
       "missable": false,
       "online": false
     },
@@ -406,17 +406,17 @@
       "online": false
     },
     "ACValhalla_Ach_51": {
-      "how": "Ira dos Druidas: feche 100% da Irlanda (Riquezas, Mistérios e Artefatos).",
+      "how": "Ira dos Druidas: complete 100% da Irlanda (Riquezas, Mistérios e Artefatos).",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_52": {
-      "how": "Ira dos Druidas: termine a campanha. Sai depois da missão \"The Cost of Betrayal\".",
+      "how": "Ira dos Druidas: conclua a campanha. Desbloqueada depois da missão \"The Cost of Betrayal\".",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_53": {
-      "how": "Ira dos Druidas: derrote os 10 Filhos de Danu. Os fragmentos de âmbar vêm junto.",
+      "how": "Ira dos Druidas: derrote os 10 Filhos de Danu. Os fragmentos de âmbar são obtidos no processo.",
       "missable": false,
       "online": false
     },
@@ -431,17 +431,17 @@
       "online": false
     },
     "ACValhalla_Ach_56": {
-      "how": "Ira dos Druidas: mate a única cobra da Irlanda, dentro de um vaso vermelho numa igreja abandonada nos pântanos de Meath.",
+      "how": "Ira dos Druidas: mate a única cobra da Irlanda, dentro de um vaso vermelho em uma igreja abandonada nos pântanos de Meath.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_57": {
-      "how": "Ira dos Druidas: complete 10 Ordens Reais. Seis vêm na história e as outras quatro você pega nos postos comerciais.",
+      "how": "Ira dos Druidas: complete 10 Ordens Reais. Seis fazem parte da história e as outras quatro são obtidas nos postos comerciais.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_58": {
-      "how": "Ira dos Druidas: equipe uma foice em cada mão. Uma vem de um baú no sul de Connacht e outra de um Mistério no nordeste de Connacht.",
+      "how": "Ira dos Druidas: equipe uma foice em cada mão. Uma é obtida em um baú no sul de Connacht e outra em um Mistério no nordeste de Connacht.",
       "missable": false,
       "online": false
     },
@@ -461,12 +461,12 @@
       "online": false
     },
     "ACValhalla_Ach_62": {
-      "how": "O Cerco de Paris: termine a campanha, de 5 capítulos.",
+      "how": "O Cerco de Paris: conclua a campanha, de 5 capítulos.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_63": {
-      "how": "O Cerco de Paris: feche 100% da Frância (40 Riquezas, 20 Mistérios e 9 Artefatos).",
+      "how": "O Cerco de Paris: complete 100% da Frância (40 Riquezas, 20 Mistérios e 9 Artefatos).",
       "missable": false,
       "online": false
     },
@@ -481,7 +481,7 @@
       "online": false
     },
     "ACValhalla_Ach_66": {
-      "how": "O Cerco de Paris: ache as três chaves nos Mistérios de escavação e entre na sede dos Assassinos.",
+      "how": "O Cerco de Paris: encontre as três chaves nos Mistérios de escavação e entre na sede dos Assassinos.",
       "missable": false,
       "online": false
     },
@@ -501,7 +501,7 @@
       "online": false
     },
     "ACValhalla_Ach_70": {
-      "how": "O Cerco de Paris: conclua 10 Missões Rebeldes. Sai no caminho da Infâmia máxima.",
+      "how": "O Cerco de Paris: conclua 10 Missões Rebeldes. Desbloqueada no caminho da Infâmia máxima.",
       "missable": false,
       "online": false
     },
@@ -516,12 +516,12 @@
       "online": false
     },
     "ACValhalla_Ach_73": {
-      "how": "Dawn of Ragnarök: feche Riquezas, Mistérios e Artefatos das quatro regiões de Svartalfheim.",
+      "how": "Dawn of Ragnarök: complete Riquezas, Mistérios e Artefatos das quatro regiões de Svartalfheim.",
       "missable": false,
       "online": false
     },
     "ACValhalla_Ach_74": {
-      "how": "Dawn of Ragnarök: termine a campanha.",
+      "how": "Dawn of Ragnarök: conclua a campanha.",
       "missable": false,
       "online": false
     },
@@ -606,7 +606,7 @@
       "online": false
     },
     "ACValhalla_Ach_91": {
-      "how": "A Saga Esquecida: sai na primeira morte, quando você volta ao Acampamento de Odin.",
+      "how": "A Saga Esquecida: desbloqueada na primeira morte, ao retornar ao Acampamento de Odin.",
       "missable": false,
       "online": false
     },

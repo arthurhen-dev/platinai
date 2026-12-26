@@ -2,13 +2,13 @@
   "appId": 2223840,
   "name": "The Casting of Frank Stone",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede todos os coletáveis, vários desfechos e as 224 ramificações da Sala de Montagem. Nada fica perdido de vez: a Sala de Montagem deixa repetir escolhas. São em geral duas jogadas mais a limpeza.",
+  "summary": "A platina exige todos os coletáveis, vários desfechos e as 224 ramificações da Sala de Montagem. Nenhuma conquista é perdida em definitivo, porque a Sala de Montagem permite repetir escolhas. Em geral, são duas campanhas e a conclusão das ramificações.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
-      "title": "Jogada 1: todos vivos",
-      "body": "Mantenha todos vivos e a relação entre Jaime e Chris alta. Pegue bugigangas, relíquias e artefatos, toque o piano e jogue o fliperama.",
+      "title": "Campanha 1: todos vivos",
+      "body": "Mantenha todos vivos e a relação entre Jaime e Chris alta. Colete bugigangas, relíquias e artefatos, toque o piano e jogue o fliperama.",
       "achievements": [
         "0001",
         "0003",
@@ -35,8 +35,8 @@
       "warnings": []
     },
     {
-      "title": "Jogada 2: todos mortos",
-      "body": "Agora escolha o contrário e deixe o grupo morrer. Aproveite os caminhos de dinheiro e de tempo.",
+      "title": "Campanha 2: todos mortos",
+      "body": "Faça as escolhas opostas e permita a morte do grupo. Inclua os caminhos de dinheiro e de tempo.",
       "achievements": [
         "0006",
         "0015",
@@ -48,7 +48,7 @@
     },
     {
       "title": "Desfechos alternativos na Sala de Montagem",
-      "body": "Volte aos capítulos certos para o suborno, a volta errada ao passado e as três variações do capítulo 14.",
+      "body": "Retorne aos capítulos correspondentes para o suborno, o retorno incorreto ao passado e as três variações do capítulo 14.",
       "achievements": [
         "0002",
         "0012",
@@ -60,7 +60,7 @@
     },
     {
       "title": "Todas as ramificações",
-      "body": "Use o fluxograma para fechar os galhos que faltam e coletáveis perdidos. Se o contador não atualizar, carregue um capítulo.",
+      "body": "Use o fluxograma para completar as ramificações e os coletáveis restantes. Se o contador não atualizar, carregue um capítulo.",
       "achievements": [
         "0032"
       ],
@@ -74,7 +74,7 @@
       "online": false
     },
     "0002": {
-      "how": "No capítulo 1, apanhe do Stone. No capítulo 3, na siderúrgica, aja com relutância e obediência e aceite o suborno do Sam. Não sai na mesma linha do dinheiro da Bonnie.",
+      "how": "No capítulo 1, seja agredido pelo Stone. No capítulo 3, na siderúrgica, aja com relutância e obediência e aceite o suborno do Sam. Incompatível com a linha do dinheiro da Bonnie.",
       "missable": false,
       "online": false
     },
@@ -99,7 +99,7 @@
       "online": false
     },
     "0007": {
-      "how": "Ajude o Tom no capítulo 1 como Sam. No capítulo 5, ache a fita cassete entre os jornais e toque no rádio. Há quem relate que não disparou.",
+      "how": "Ajude o Tom no capítulo 1 como Sam. No capítulo 5, encontre a fita cassete entre os jornais e toque-a no rádio. Há relatos de falha no desbloqueio.",
       "missable": false,
       "online": false
     },
@@ -109,7 +109,7 @@
       "online": false
     },
     "0009": {
-      "how": "No capítulo 6, ache a peça redonda que falta e resolva o portão na ordem casa, árvore, trevo.",
+      "how": "No capítulo 6, encontre a peça redonda ausente e resolva o portão na ordem casa, árvore, trevo.",
       "missable": false,
       "online": false
     },
@@ -164,7 +164,7 @@
       "online": false
     },
     "0020": {
-      "how": "Pegue as 12 bugigangas, que ficam em caixas de madeira. Depois de zerar, a vantagem Instinto do Saqueador ajuda a achar.",
+      "how": "Colete as 12 bugigangas, em caixas de madeira. Após concluir o jogo, a vantagem Instinto do Saqueador ajuda a localizá-las.",
       "missable": false,
       "online": false
     },
@@ -179,12 +179,12 @@
       "online": false
     },
     "0023": {
-      "how": "Faça Madison, Jaime, Chris, Sam e Linda morrerem. Dá para montar pelas linhas do tempo na Sala de Montagem.",
+      "how": "Faça Madison, Jaime, Chris, Sam e Linda morrerem. É possível montar pelas linhas do tempo na Sala de Montagem.",
       "missable": false,
       "online": false
     },
     "0024": {
-      "how": "Termine a história uma vez.",
+      "how": "Conclua a história uma vez.",
       "missable": false,
       "online": false
     },
@@ -214,7 +214,7 @@
       "online": false
     },
     "0030": {
-      "how": "Consiga 10 testes de perícia com resultado Ótimo.",
+      "how": "Obtenha 10 testes de perícia com resultado Ótimo.",
       "missable": false,
       "online": false
     },

@@ -1,8 +1,8 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.ai",
-  "version": "1.6.2",
-  "description": "Suas conquistas da Steam, com guias em uma janela normal e por cima do jogo.",
+  "version": "1.6.3",
+  "description": "Conquistas da Steam, com roteiros e overlay.",
   "author": "Platify",
   "private": true,
   "platifyServer": "http://localhost:3000",

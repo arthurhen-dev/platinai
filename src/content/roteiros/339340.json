@@ -2,13 +2,13 @@
   "appId": 339340,
   "name": "Resident Evil 0 HD Remaster",
   "updatedAt": "2026-12-24",
-  "summary": "São no mínimo quatro campanhas, mais o modo extra Leech Hunter, que abre depois de terminar a história. O que mais pega são as campanhas com restrição: sem salvar, sem itens de cura, só a Rebecca contra os chefes e nota S em menos de 3 horas e meia. Não tem nada online.",
+  "summary": "São no mínimo quatro campanhas e o modo extra Leech Hunter, liberado após a história. As mais difíceis são as campanhas com restrição: sem salvar, sem itens de cura, somente a Rebecca contra os chefes e nota S em menos de 3 horas e meia. Não há conquistas online.",
   "playthroughs": 4,
   "estHours": null,
   "stages": [
     {
-      "title": "Campanha 1: conhecer o jogo",
-      "body": "Jogue no Normal ou no Fácil para aprender o mapa e os chefes. As conquistas da história vêm sozinhas. No caminho, tire as de combate e de itens, que são rápidas.",
+      "title": "Campanha 1: história",
+      "body": "Jogue no Normal ou no Fácil para aprender o mapa e os chefes. As conquistas da história são automáticas. No processo, obtenha as de combate e de itens, que são rápidas.",
       "achievements": [
         "ACHIEVEMENT_All_Started",
         "ACHIEVEMENT_In_The_Sky",
@@ -43,13 +43,13 @@
         "ACHIEVEMENT_Apprentice"
       ],
       "warnings": [
-        "Só duas coisas pesadas podem ser empurradas pela Rebecca: a estante da biblioteca do centro de treinamento e o baú prateado do enigma da estação de tratamento.",
-        "Os 16 morcegos pequenos só contam na luta com o Infected Bat, dentro da igreja."
+        "Somente dois objetos pesados podem ser empurrados pela Rebecca: a estante da biblioteca do centro de treinamento e o baú prateado do enigma da estação de tratamento.",
+        "Os 16 morcegos pequenos contam somente na luta com o Infected Bat, dentro da igreja."
       ]
     },
     {
       "title": "Leech Hunter",
-      "body": "O modo abre depois da primeira campanha. Você entra no centro de treinamento para juntar amuletos de sanguessuga verdes e azuis. São pelo menos duas partidas: uma cheia, com os 100 amuletos, e uma pegando uma cor só.",
+      "body": "Modo liberado após a primeira campanha. O objetivo é reunir amuletos de sanguessuga verdes e azuis no centro de treinamento. São pelo menos duas partidas: uma com os 100 amuletos e outra com uma única cor.",
       "achievements": [
         "ACHIEVEMENT_New_Hell",
         "ACHIEVEMENT_Continuation",
@@ -58,12 +58,12 @@
         "ACHIEVEMENT_Bell_Fight_Back"
       ],
       "warnings": [
-        "Se você pegar um amuleto da outra cor, a conquista de uma cor só fica para a próxima partida."
+        "Coletar um amuleto da outra cor invalida a conquista de cor única naquela partida."
       ]
     },
     {
       "title": "Campanha rápida: nota S e todas as armas",
-      "body": "No Normal ou acima, termine em até 3 horas e meia. A nota S libera o lança-foguetes da Rebecca, que falta para completar as armas.",
+      "body": "No Normal ou superior, conclua em até 3 horas e meia. A nota S libera o lança-foguetes da Rebecca, que completa as armas.",
       "achievements": [
         "ACHIEVEMENT_Rank_S",
         "ACHIEVEMENT_With"
@@ -72,7 +72,7 @@
     },
     {
       "title": "Campanha no Difícil",
-      "body": "Tem menos munição e menos cura, então evite as lutas que não são obrigatórias. Leve as armas de bônus que você já liberou.",
+      "body": "Há menos munição e menos cura; evite os confrontos opcionais. Use as armas de bônus já liberadas.",
       "achievements": [
         "ACHIEVEMENT_STARS"
       ],
@@ -80,7 +80,7 @@
     },
     {
       "title": "Campanhas no Fácil com restrição",
-      "body": "No Fácil você leva menos dano. A campanha sem nenhum item de cura já garante a sem spray e a sem combinar ervas. Use as armas mais fortes nos chefes e deixe a Rebecca lutar sozinha contra eles.",
+      "body": "O Fácil reduz o dano recebido. A campanha sem itens de cura também cumpre a sem spray e a sem combinar ervas. Use as armas mais fortes nos chefes, somente com a Rebecca.",
       "achievements": [
         "ACHIEVEMENT_Weak",
         "ACHIEVEMENT_Material",
@@ -89,84 +89,84 @@
         "ACHIEVEMENT_Whiz"
       ],
       "warnings": [
-        "Um único item de cura, um spray ou uma mistura de ervas já perde a conquista. Salve bastante para poder voltar.",
-        "Contra os chefes, deixe o Billy em outra sala para ele não ajudar a Rebecca."
+        "Um único item de cura, spray ou mistura de ervas invalida a conquista. Salve com frequência.",
+        "Contra os chefes, deixe o Billy em outra sala."
       ]
     },
     {
       "title": "Modo Wesker",
-      "body": "Terminar a história abre o Wesker Mode, com o Wesker no lugar do Billy. O olhar dele mata quase tudo, então é a melhor campanha para terminar sem salvar.",
+      "body": "A história concluída libera o Wesker Mode, com o Wesker no lugar do Billy. O ataque com o olhar elimina quase todos os inimigos, o que torna esta a melhor campanha para concluir sem salvar.",
       "achievements": [
         "ACHIEVEMENT_Dress",
         "ACHIEVEMENT_God",
         "ACHIEVEMENT_Hand_To_Mouth"
       ],
       "warnings": [
-        "Um único save já perde a conquista de terminar sem salvar."
+        "Um único save invalida a conquista de concluir sem salvar."
       ]
     }
   ],
   "achievements": {
     "ACHIEVEMENT_All_Started": {
-      "how": "Vem na história, ao terminar a parte do trem.",
+      "how": "Desbloqueada na história, ao terminar a parte do trem.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_In_The_Sky": {
-      "how": "Vem na história, ao terminar o centro de treinamento.",
+      "how": "Desbloqueada na história, ao terminar o centro de treinamento.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Crazy": {
-      "how": "Vem na história, ao terminar o laboratório.",
+      "how": "Desbloqueada na história, ao terminar o laboratório.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Abyss": {
-      "how": "Vem na história, ao terminar a fábrica.",
+      "how": "Desbloqueada na história, ao terminar a fábrica.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Monster": {
-      "how": "Vem na história, ao terminar a estação de tratamento.",
+      "how": "Desbloqueada na história, ao terminar a estação de tratamento.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Illegal_Ride": {
-      "how": "Vem na história, ao derrotar o Stinger, o escorpião gigante.",
+      "how": "Desbloqueada na história, ao derrotar o Stinger, o escorpião gigante.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Cul_De_Sac": {
-      "how": "Vem na história, ao derrotar o Centurion, a centopeia gigante.",
+      "how": "Desbloqueada na história, ao derrotar o Centurion, a centopeia gigante.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Unbecoming": {
-      "how": "Vem na história, ao derrotar o Infected Bat, o morcego gigante.",
+      "how": "Desbloqueada na história, ao derrotar o Infected Bat, o morcego gigante.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Crazy_Wandering": {
-      "how": "Vem na história, no primeiro encontro com o Proto Tyrant.",
+      "how": "Desbloqueada na história, no primeiro encontro com o Proto Tyrant.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_The_Ends_Of_Crazy": {
-      "how": "Vem na história, no segundo encontro com o Proto Tyrant.",
+      "how": "Desbloqueada na história, no segundo encontro com o Proto Tyrant.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Revenge": {
-      "how": "Vem na história, ao derrotar a Queen Leech, a rainha das sanguessugas.",
+      "how": "Desbloqueada na história, ao derrotar a Queen Leech, a rainha das sanguessugas.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Not_Play": {
-      "how": "Deixe um Cerberus agarrar você e aperte o botão de ação sem parar para se soltar. Dá para fazer cedo, quando os cães pulam pelas janelas do trem.",
+      "how": "Deixe um Cerberus agarrar você e pressione o botão de ação sem parar para se soltar. É possível fazer cedo, quando os cães pulam pelas janelas do trem.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "ACHIEVEMENT_Joker": {
       "how": "Mate um inimigo com a faca. O Billy já começa com uma.",
@@ -184,7 +184,7 @@
       "online": false
     },
     "ACHIEVEMENT_Do_Not_Touch": {
-      "how": "Chegue perto de um zumbi caído ou rastejando, deixe ele morder a sua perna e aperte o botão de ação para pisar.",
+      "how": "Aproxime-se de um zumbi caído ou rastejando, deixe que ele morda a sua perna e pressione o botão de ação para pisar.",
       "missable": false,
       "online": false
     },
@@ -222,15 +222,15 @@
       "how": "Com a Rebecca, toque o piano do bar do centro de treinamento.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "ACHIEVEMENT_Afficacy": {
-      "how": "Com a Rebecca, pegue o químico em um tanque verde e use o kit de mistura (Mixing Set) dela. Depois é só usar o Green Chemical.",
+      "how": "Com a Rebecca, colete o químico em um tanque verde, use o kit de mistura (Mixing Set) dela e, em seguida, o Green Chemical.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Body_Capital": {
-      "how": "Com a Rebecca, faça todas as misturas de ervas. Não dá para juntar com a campanha sem combinar ervas.",
+      "how": "Com a Rebecca, faça todas as misturas de ervas. Não é possível juntar com a campanha sem combinar ervas.",
       "steps": [
         "Verde + verde",
         "Verde + verde + verde",
@@ -241,25 +241,25 @@
       ],
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "ACHIEVEMENT_Hellfire": {
       "how": "Use molotov ou granada de napalm no Mimicry Marcus, o inimigo feito de sanguessugas. A maioria deles fica no centro de treinamento.",
       "missable": true,
       "online": false,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "ACHIEVEMENT_Heaven": {
-      "how": "Na luta com o Infected Bat, fique parado e deixe ele completar o ataque até levantar o personagem.",
+      "how": "Na luta com o Infected Bat, permaneça parado e deixe que ele complete o ataque até levantar o personagem.",
       "missable": true,
       "online": false,
-      "when": "Só na luta com o Infected Bat, na igreja."
+      "when": "Somente na luta com o Infected Bat, na igreja."
     },
     "ACHIEVEMENT_Henchmen": {
       "how": "Na luta com o Infected Bat, ignore o chefe e mate só os morcegos pequenos com a pistola até chegar a 16.",
       "missable": true,
       "online": false,
-      "when": "Só na luta com o Infected Bat, na igreja: mate os 16 morcegos antes de derrubar o chefe."
+      "when": "Somente na luta com o Infected Bat, na igreja: mate os 16 morcegos antes de derrubar o chefe."
     },
     "ACHIEVEMENT_Force": {
       "how": "Pegue as peças de pistola (Handgun Parts) e combine com a pistola do Billy ou da Rebecca. As peças estão na maleta do armário da sala de controle superior, na área de testes.",
@@ -270,13 +270,13 @@
       "how": "Leia todos os arquivos do jogo. Siga uma lista por área e não pule nenhum.",
       "missable": true,
       "online": false,
-      "when": "Áreas fecham conforme a história avança: perde se deixar um arquivo para trás."
+      "when": "As áreas ficam indisponíveis com o avanço da história. Reúna todos os arquivos antes de sair."
     },
     "ACHIEVEMENT_Apprentice": {
       "how": "Pegue e use todas as chaves. A que mais escapa é a Locker Key, no porão do centro de treinamento, porque é opcional e só dá peças de pistola.",
       "missable": true,
       "online": false,
-      "when": "Áreas antigas ficam inacessíveis: use cada chave antes de seguir adiante."
+      "when": "Áreas anteriores ficam inacessíveis. Use cada chave antes de avançar."
     },
     "ACHIEVEMENT_New_Hell": {
       "how": "Entre no modo Leech Hunter, liberado ao terminar a história. Vale mesmo se você morrer.",
@@ -284,7 +284,7 @@
       "online": false
     },
     "ACHIEVEMENT_Continuation": {
-      "how": "Qualquer nota serve. Saia do prédio logo no começo e escolha Yes na mensagem de fuga.",
+      "how": "Qualquer nota é válida. Saia do prédio logo no início e escolha Yes na mensagem de fuga.",
       "missable": false,
       "online": false
     },
@@ -304,10 +304,10 @@
       "online": false
     },
     "ACHIEVEMENT_Rank_S": {
-      "how": "Termine em até 3 horas e meia, no Normal ou no Difícil. No Fácil o jogo não dá nota. Só tente quando já souber o caminho.",
+      "how": "Conclua em até 3 horas e meia, no Normal ou no Difícil. No Fácil o jogo não dá nota. Só tente quando já souber o caminho.",
       "missable": true,
       "online": false,
-      "when": "A nota depende da partida inteira: perde se passar de 3 horas e meia ou jogar no Fácil."
+      "when": "A nota depende de toda a partida. Fica indisponível acima de 3 horas e meia ou no Fácil."
     },
     "ACHIEVEMENT_With": {
       "how": "Pegue as armas do mapa e as de bônus. No lança-granadas, use os três tipos de granada (comum, napalm e ácida). Crie também um molotov e as pistolas personalizadas dos dois personagens.",
@@ -321,42 +321,42 @@
       ],
       "missable": true,
       "online": false,
-      "when": "Perde se uma área fechar com arma para trás. As de bônus dependem de Leech Hunter e da nota S."
+      "when": "Fica indisponível se uma área for encerrada com uma arma não coletada. As de bônus dependem de Leech Hunter e da nota S."
     },
     "ACHIEVEMENT_STARS": {
-      "how": "Termine o jogo no Difícil. Fuja do que der, guarde munição para os chefes e economize nos saves.",
+      "how": "Conclua o jogo no Difícil. Fuja do que der, guarde munição para os chefes e economize nos saves.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_Weak": {
-      "how": "Termine sem usar nenhum First-Aid Spray. No Fácil aparecem mais ervas verdes.",
+      "how": "Conclua sem usar nenhum First-Aid Spray. No Fácil aparecem mais ervas verdes.",
       "missable": true,
       "online": false,
-      "when": "Perde na partida se usar um First-Aid Spray."
+      "when": "Fica indisponível na partida se você usar um First-Aid Spray."
     },
     "ACHIEVEMENT_Material": {
-      "how": "Não misture ervas nem use o kit de mistura da Rebecca. Usar uma erva sozinha pode.",
+      "how": "Não misture ervas nem use o kit de mistura da Rebecca. Usar uma erva isolada é permitido.",
       "missable": true,
       "online": false,
-      "when": "Perde na partida se misturar qualquer erva."
+      "when": "Fica indisponível na partida se você misturar qualquer erva."
     },
     "ACHIEVEMENT_To_Walk": {
-      "how": "Termine sem usar nenhum item de cura, nem Green Chemical. Jogue no Fácil, salve bastante, mantenha distância e use as melhores armas nos chefes.",
+      "how": "Conclua sem usar nenhum item de cura, inclusive Green Chemical. Jogue no Fácil, salve com frequência, mantenha distância e use as melhores armas nos chefes.",
       "missable": true,
       "online": false,
-      "when": "Perde na partida se usar qualquer item de cura, até Green Chemical."
+      "when": "Fica indisponível na partida se você usar qualquer item de cura, inclusive Green Chemical."
     },
     "ACHIEVEMENT_Miss": {
       "how": "Só a Rebecca pode lutar contra os chefes. Antes de cada luta, separe o Billy em outra sala. O Centurion não conta. Jogue no Fácil.",
       "missable": true,
       "online": false,
-      "when": "Perde na partida se o Billy lutar contra qualquer chefe, fora o Centurion."
+      "when": "Fica indisponível na partida se o Billy lutar contra qualquer chefe, exceto o Centurion."
     },
     "ACHIEVEMENT_Whiz": {
-      "how": "No primeiro encontro com o Mimicry Marcus, mate ele só na faca. Jogue no Fácil, com o Billy, e leve itens de cura. Por isso, não junte com a campanha sem cura.",
+      "how": "No primeiro encontro com o Mimicry Marcus, mate-o somente com a faca. Jogue no Fácil, com o Billy, e leve itens de cura. Não combine com a campanha sem cura.",
       "missable": true,
       "online": false,
-      "when": "Só na primeira luta com o Mimicry Marcus: perde se usar outra arma."
+      "when": "Somente na primeira luta com o Mimicry Marcus. Fica indisponível se você usar outra arma."
     },
     "ACHIEVEMENT_Dress": {
       "how": "No Wesker Mode, abra a maleta da Rebecca e vista a roupa Team Wesker.",
@@ -369,10 +369,10 @@
       "online": false
     },
     "ACHIEVEMENT_Hand_To_Mouth": {
-      "how": "Termine sem salvar nenhuma vez. O Wesker Mode é uma boa escolha. Na estação de tratamento, cuidado com os sapos, que engolem o personagem inteiro.",
+      "how": "Conclua sem salvar nenhuma vez. O Wesker Mode é uma boa escolha. Na estação de tratamento, cuidado com os sapos, que engolem o personagem inteiro.",
       "missable": true,
       "online": false,
-      "when": "Perde na partida se salvar uma única vez."
+      "when": "Um único save na partida invalida a conquista."
     }
   },
   "sources": [

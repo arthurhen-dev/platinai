@@ -128,15 +128,15 @@ describe("roteiro", () => {
     const { stages, status } = autoRoteiro(list);
     expect(status).toBe("auto");
     expect(stages.flatMap((s) => s.achievements).sort()).toEqual(list.map((a) => a.apiName).sort());
-    expect(stages.map((s) => s.title)).toEqual(["Primeiros passos", "Pegando o ritmo", "Reta avançada", "Colecionáveis", "Online e com amigos", "As mais raras", "Para fechar"]);
+    expect(stages.map((s) => s.title)).toEqual(["Etapa inicial", "Etapa intermediária", "Etapa avançada", "Colecionáveis", "Online ou cooperativas", "Mais raras", "Conclusão"]);
     expect(stages[0].achievements[0]).toBe("c0");
-    expect(stages[0].body).toContain("dos jogadores têm estas");
+    expect(stages[0].body).toContain("dos jogadores.");
   });
   it("roteiro aguenta jogo minúsculo, sem porcentagem e gigante", () => {
     expect(autoRoteiro([]).stages).toEqual([]);
     const one = autoRoteiro([ach("só")]);
     expect(one.stages).toHaveLength(1);
-    expect(one.stages[0].body).toBe("A Steam ainda não diz quantos jogadores têm estas.");
+    expect(one.stages[0].body).toBe("Raridade não informada pela Steam.");
     const big = autoRoteiro(Array.from({ length: 5000 }, (_, i) => ach(`a${i}`, { percent: i % 100, position: i })));
     expect(big.stages).toHaveLength(6);
     expect(new Set(big.stages.flatMap((s) => s.achievements)).size).toBe(5000);
@@ -146,7 +146,7 @@ describe("roteiro", () => {
     expect(autoRoteiro(list(0)).stages).toEqual(autoRoteiro(list(15)).stages);
   });
   it("perdível marcada vira aviso na etapa dela", () => {
-    expect(autoRoteiro([ach("a", { percent: 50, missable: true })]).stages[0].warnings[0]).toContain("Dá para perder: a.");
+    expect(autoRoteiro([ach("a", { percent: 50, missable: true })]).stages[0].warnings[0]).toContain("Pode ser perdida: a.");
   });
   it("catálogo: sem repetição dentro da categoria e com os jogos pedidos", () => {
     for (const c of CATALOG) expect(new Set(c.games.map(([id]) => id)).size, c.slug).toBe(c.games.length);

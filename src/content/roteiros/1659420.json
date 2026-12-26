@@ -2,13 +2,13 @@
   "appId": 1659420,
   "name": "UNCHARTED: Legacy of Thieves Collection",
   "updatedAt": "2026-12-24",
-  "summary": "São 101 conquistas em dois jogos, de 30 a 40 horas: duas jogadas do Uncharted 4, uma de The Lost Legacy e mais um pedaço dela sem usar armas. Só três se perdem na partida, e o resto volta pela seleção de capítulo ou de encontro. O que mais pega é o Demolidor e os desafios de tempo.",
+  "summary": "São 101 conquistas em dois jogos, de 30 a 40 horas: duas campanhas de Uncharted 4, uma de The Lost Legacy e parte de outra sem armas. Apenas três podem ser perdidas na partida; as demais ficam disponíveis pela seleção de capítulo ou de encontro. As mais difíceis são o Demolidor e os desafios de tempo.",
   "playthroughs": 2,
   "estHours": 35,
   "stages": [
     {
       "title": "Uncharted 4: história e coletáveis",
-      "body": "Jogue a campanha no Demolidor, que já libera as dificuldades de baixo, e vá pegando tesouros, notas, registros e conversas. O que ficar para trás volta pela seleção de capítulo. Se o Demolidor pesar, faça antes a jogada rápida da terceira etapa: ela libera os bônus do jogo, que não bloqueiam conquista.",
+      "body": "Jogue a campanha no Demolidor, que também libera as dificuldades inferiores, e colete tesouros, notas, registros e conversas. Os itens ausentes ficam disponíveis pela seleção de capítulo. Se preferir, conclua antes a campanha rápida da terceira etapa: ela libera os bônus do jogo, que não bloqueiam conquistas.",
       "achievements": [
         "TROPHY_NAME_TREASURE_1",
         "TROPHY_NAME_JOURNAL_ENTRY_1",
@@ -28,8 +28,8 @@
       "warnings": []
     },
     {
-      "title": "Uncharted 4: na hora e no lugar certos",
-      "body": "São conquistas presas a um ponto da campanha, aqui na ordem dos capítulos. Dá para fazer durante a história ou voltar pela seleção de capítulo no Explorador, que deixa as partes furtivas bem mais mansas.",
+      "title": "Uncharted 4: conquistas de momento específico",
+      "body": "Conquistas ligadas a um ponto da campanha, na ordem dos capítulos. Conclua durante a história ou pela seleção de capítulo no Explorador, que facilita os trechos furtivos.",
       "achievements": [
         "TROPHY_NAME_TOY_GUN_TARGETS",
         "TROPHY_NAME_COMBAT_NO_KILL",
@@ -49,20 +49,20 @@
       "warnings": []
     },
     {
-      "title": "Uncharted 4: jogada rápida e precisa",
-      "body": "Comece um novo jogo no Explorador, com mira automática, pulando todas as cenas. As duas conquistas saem juntas: menos de 6 horas e 70% de precisão no fim. Logo no começo, confira nas estatísticas se a precisão começou do zero.",
+      "title": "Uncharted 4: campanha rápida e precisa",
+      "body": "Inicie um novo jogo no Explorador, com mira automática, e pule todas as cenas. As duas conquistas podem ser obtidas juntas: menos de 6 horas e 70% de precisão no final. No início, verifique nas estatísticas se a precisão começou em zero.",
       "achievements": [
         "TROPHY_NAME_FINISH_SPEEDRUN",
         "TROPHY_NAME_SHARPSHOOTER"
       ],
       "warnings": [
-        "O tempo não volta quando você morre ou recarrega: passou de 6 horas, só em outra partida.",
-        "A precisão que vale é a do fim do jogo. Abaixo de 70%, só em outra partida."
+        "O tempo não é restaurado ao morrer ou recarregar. Acima de 6 horas, é necessária outra partida.",
+        "Vale a precisão no fim do jogo. Abaixo de 70%, é necessária outra partida."
       ]
     },
     {
       "title": "Uncharted 4: desafios de combate",
-      "body": "Com a história terminada, abra a seleção de encontro e faça uma conquista por vez, recarregando o ponto de controle. Os nomes dos encontros aqui estão no original em inglês. Em quase todas, sair do encontro no meio zera a conta.",
+      "body": "Após a história, use a seleção de encontro e conclua uma conquista por vez, recarregando o ponto de controle. Os nomes dos encontros estão no original em inglês. Na maioria, sair do encontro reinicia a contagem.",
       "achievements": [
         "TROPHY_NAME_STEALTH_KILL_LOW",
         "TROPHY_NAME_HEADSHOT_LOW",
@@ -89,7 +89,7 @@
     },
     {
       "title": "The Lost Legacy: história e coletáveis",
-      "body": "Uma campanha bem mais curta. Jogue no Demolidor pegando tudo e pare nas conquistas de lugar certo, principalmente no Capítulo 4, que é um mapa aberto. O que faltar volta pela seleção de capítulo, que mostra o contador de cada coletável.",
+      "body": "Campanha mais curta. Jogue no Demolidor, colete todos os itens e conclua as conquistas de local específico, principalmente no Capítulo 4, de mapa aberto. A seleção de capítulo mostra o contador de cada coletável.",
       "achievements": [
         "TROPHY_NAME_TREASURE_ENTHUSIAST",
         "TROPHY_NAME_FIRST_PICS",
@@ -125,7 +125,7 @@
     },
     {
       "title": "The Lost Legacy: desafios de combate",
-      "body": "Depois dos créditos, use a seleção de encontro no Explorador com as armas do menu de bônus. As ruínas do Capítulo 3 resolvem várias de uma vez, o Capítulo 6 é o lugar do C4 e o Capítulo 8 tem o helicóptero.",
+      "body": "Após os créditos, use a seleção de encontro no Explorador com as armas do menu de bônus. As ruínas do Capítulo 3 cobrem várias conquistas, o Capítulo 6 é indicado para o C4 e o Capítulo 8 tem o helicóptero.",
       "achievements": [
         "TROPHY_NAME_LAST_BULLET",
         "TROPHY_NAME_REENTER_STEALTH",
@@ -150,15 +150,15 @@
       "warnings": []
     },
     {
-      "title": "The Lost Legacy: sem dar um tiro",
-      "body": "Feche com um novo jogo no Explorador, só até o começo do Capítulo 5, resolvendo tudo no soco e na furtividade. Salve à mão com frequência. Com esta e o resto da lista, caem as duas conquistas finais.",
+      "title": "The Lost Legacy: sem disparos",
+      "body": "Inicie um novo jogo no Explorador e avance até o início do Capítulo 5, somente com luta corporal e furtividade. Faça saves manuais com frequência. Com esta e as demais, as duas conquistas finais são desbloqueadas.",
       "achievements": [
         "TROPHY_NAME_MELEE_ONLY",
         "TROPHY_NAME_TLL_PLATINUM",
         "TROPHY_NAME_PLATINUM_SP"
       ],
       "warnings": [
-        "Não leve as estatísticas para o novo jogo e não use arma, granada nem cilindro de gás antes do Capítulo 5."
+        "Não transfira as estatísticas para o novo jogo e não use arma, granada nem cilindro de gás antes do Capítulo 5."
       ]
     }
   ],
@@ -184,32 +184,32 @@
       "online": false
     },
     "TROPHY_NAME_FINISH_EXPLORER": {
-      "how": "Termine o Uncharted 4 no Explorador, a dificuldade mais baixa, ou em qualquer outra acima.",
+      "how": "Conclua o Uncharted 4 no Explorador, a dificuldade mais baixa, ou em qualquer outra acima.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_FINISH_EASY": {
-      "how": "Termine o Uncharted 4 no Leve ou acima. Sai junto quando você termina no Demolidor, então não precisa de uma jogada só para ela.",
+      "how": "Conclua o Uncharted 4 no Leve ou acima. Desbloqueada em conjunto ao concluir no Demolidor.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_FINISH_NORMAL": {
-      "how": "Termine o Uncharted 4 no Moderado ou acima. Uma vitória no Demolidor também libera esta.",
+      "how": "Conclua o Uncharted 4 no Moderado ou acima. Uma vitória no Demolidor também libera esta.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_FINISH_HARD": {
-      "how": "Termine o Uncharted 4 no Difícil ou no Demolidor. Indo direto no Demolidor, as duas caem na mesma jogada.",
+      "how": "Conclua o Uncharted 4 no Difícil ou no Demolidor. No Demolidor, as duas são obtidas na mesma campanha.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_FINISH_UHARD": {
-      "how": "Termine todos os capítulos do Uncharted 4 no Demolidor, que já pode ser escolhido desde o início. Fechar só o último capítulo nessa dificuldade não vale. Mira automática e os bônus do jogo não bloqueiam a conquista.",
+      "how": "Conclua todos os capítulos do Uncharted 4 no Demolidor, que já pode ser escolhido desde o início. Fechar só o último capítulo nessa dificuldade não conta. Mira automática e os bônus do jogo não bloqueiam a conquista.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_TREASURE_RELIC": {
-      "how": "Ache os três tesouros estranhos, nos Capítulos 9, 12 e 21. Eles também contam entre os 109.",
+      "how": "Encontre os três tesouros estranhos, nos Capítulos 9, 12 e 21. Eles também contam entre os 109.",
       "steps": [
         "Capítulo 9, Strange Pendant: depois do enigma das cruzes com o balde de água, pule do penhasco à direita e balance na corda até a plataforma com um esqueleto",
         "Capítulo 12, Strange Relic: na ilha da torre antiga, desça pela lama, vá à esquerda, salte no vazio e prenda a corda no último instante para chegar à bacia de pedra",
@@ -224,7 +224,7 @@
       "online": false
     },
     "TROPHY_NAME_JOURNAL_ENTRY_ALL": {
-      "how": "Faça os 25 registros do diário. O que faltar dá para buscar pela seleção de capítulo.",
+      "how": "Faça os 25 registros do diário. O que faltar é possível buscar pela seleção de capítulo.",
       "missable": false,
       "online": false
     },
@@ -244,7 +244,7 @@
       "online": false
     },
     "TROPHY_NAME_COMBAT_NO_KILL": {
-      "how": "No Capítulo 8, atravesse o cemitério (encontro Dormitories) sem atacar e sem ser visto. A conquista cai ao abrir o portão do outro lado.",
+      "how": "No Capítulo 8, atravesse o cemitério (encontro Dormitories) sem atacar e sem ser visto. A conquista é desbloqueada ao abrir o portão do outro lado.",
       "steps": [
         "Suba o barranco perto da saída das catacumbas e ande só pelo mato alto",
         "Suba o muro da direita quando os inimigos se afastarem",
@@ -256,7 +256,7 @@
       "online": false
     },
     "TROPHY_NAME_SCO_TRIAL_SOLVE": {
-      "how": "No Capítulo 9, resolva o primeiro enigma das rodas com até 10 giros. A posição inicial é sorteada, então pense antes de mexer e recarregue o ponto de controle se passar do limite.",
+      "how": "No Capítulo 9, resolva o primeiro enigma das rodas com até 10 giros. A posição inicial é sorteada. Planeje antes de girar e recarregue o ponto de controle se exceder o limite.",
       "steps": [
         "Acione a alavanca à esquerda da sala, encha o balde e leve até a roda",
         "Monte assim: cruz branca à esquerda, cruz grande no meio, cruz preta à direita",
@@ -266,12 +266,12 @@
       "online": false
     },
     "TROPHY_NAME_KNOCK_ROCKS_DOWN": {
-      "how": "No Capítulo 10, passe com o jipe por cima dos 16 montinhos de pedra. O primeiro está logo na sua frente no começo. Olhe os dois lados antes de cada ponte e subida, porque alguns ficam em cima de rochas ou no mato alto. Se faltar algum, refaça o capítulo.",
+      "how": "No Capítulo 10, passe com o jipe por cima dos 16 montes de pedra. O primeiro fica à frente, no início. Olhe os dois lados antes de cada ponte e subida, porque alguns ficam sobre rochas ou na vegetação alta. Se faltar algum, refaça o capítulo.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_LEMUR_CITY": {
-      "how": "No começo do Capítulo 11, vá à esquerda do mercado e compre uma maçã. Depois brinque com o lêmure do homem no fim do mercado e ande na direção do Sully: o bicho rouba a fruta.",
+      "how": "No início do Capítulo 11, vá à esquerda do mercado e compre uma maçã. Em seguida, brinque com o lêmure do homem no fim do mercado e ande na direção do Sully: o animal rouba a fruta.",
       "missable": false,
       "online": false
     },
@@ -296,7 +296,7 @@
       "online": false
     },
     "TROPHY_NAME_DOLPHINS": {
-      "how": "No Capítulo 12, ache três golfinhos atrás da ilha principal e passe perto de cada um com o barco para ele seguir você. O Sam se inclina para o lado onde está o próximo.",
+      "how": "No Capítulo 12, encontre três golfinhos atrás da ilha principal e passe perto de cada um com o barco para que ele siga você. O Sam se inclina para o lado do próximo.",
       "steps": [
         "Um fica longe da costa, atrás da ilha da torre, à esquerda de três pedras",
         "Outro nada bem atrás da ilha grande, entre o primeiro e o terceiro",
@@ -306,9 +306,9 @@
       "online": false
     },
     "TROPHY_NAME_COMBAT_NO_KILL_HARD": {
-      "how": "Vá do Capítulo 13 até o começo do 15 sem que ninguém morra, nem pelas mãos do Sam. No 13, corra direto. No 14, fique totalmente furtivo, porque o Sam mata quem vir vocês. Faça na história ou pela seleção de capítulo, no Explorador: a seleção de encontro não serve.",
+      "how": "Avance do Capítulo 13 até o início do 15 sem nenhuma morte, inclusive pelas mãos do Sam. No 13, corra direto. No 14, mantenha-se totalmente furtivo, porque o Sam mata quem vir vocês. Conclua na história ou pela seleção de capítulo, no Explorador: a seleção de encontro não é válida.",
       "steps": [
-        "Antes de começar, veja se as mortes nas estatísticas estão em zero, porque há relatos de falha nesta conquista",
+        "Antes de começar, verifique se as mortes nas estatísticas estão em zero, porque há relatos de falha nesta conquista",
         "Capítulo 13: passe correndo e cuidado com o lança-granadas no morro",
         "Capítulo 14: são dois encontros, os dois pelo mato",
         "Recarregue o ponto de controle se alguém morrer"
@@ -317,7 +317,7 @@
       "online": false
     },
     "TROPHY_NAME_ELENA_JEEP": {
-      "how": "No Capítulo 17, chegue ao jipe sem matar ninguém. Se a Elena atirar em alguém, também estraga. No Explorador, vá pelo penhasco e pela corda sem ser visto, e não atropele ninguém na fuga.",
+      "how": "No Capítulo 17, chegue ao jipe sem matar ninguém. Mortes causadas pela Elena também invalidam. No Explorador, siga pelo penhasco e pela corda sem ser visto e não atropele ninguém na fuga.",
       "missable": false,
       "online": false
     },
@@ -326,26 +326,26 @@
       "steps": [
         "Use um botão para os cortes da esquerda e o outro para os da direita",
         "Deixe o da direita como padrão e só troque quando ele vier pela esquerda",
-        "Cuidado com o golpe girando, que vem da direita"
+        "Atenção ao golpe giratório, que vem da direita"
       ],
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_BANDICOOT_HIGH_SCORE": {
-      "how": "No Epílogo, faça mais de 3.500 pontos na fase do Crash Bandicoot. Só vale nesse capítulo. Pegue quase todas as maçãs e a vida extra em uma caixa de madeira no começo, não morra e termine rápido.",
+      "how": "No Epílogo, faça mais de 3.500 pontos na fase do Crash Bandicoot, disponível somente nesse capítulo. Colete quase todas as maçãs e a vida extra em uma caixa de madeira no início, não morra e conclua rápido.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_FINISH_SPEEDRUN": {
-      "how": "Termine o Uncharted 4 em até 6 horas de jogo. Vá no Explorador com mira automática e pule todas as cenas, que contam no tempo. O relógio para no carregamento e na pausa, mas morrer não devolve os minutos.",
+      "how": "Conclua o Uncharted 4 em até 6 horas de jogo. Vá no Explorador com mira automática e pule todas as cenas, que contam no tempo. O relógio para no carregamento e na pausa, mas morrer não devolve os minutos.",
       "missable": true,
-      "when": "O tempo é da partida inteira: se passar de 6 horas, só começando um novo jogo.",
+      "when": "O tempo considera toda a partida. Acima de 6 horas, é necessário um novo jogo.",
       "online": false
     },
     "TROPHY_NAME_SHARPSHOOTER": {
-      "how": "Termine o jogo com 70% de precisão ou mais. Jogue no Explorador com a mira automática ligada, sem atirar à toa, e acompanhe a porcentagem nas estatísticas. Uma pistola forte como a Barok .44 ajuda, e inimigos blindados são bons para subir a média.",
+      "how": "Conclua o jogo com 70% de precisão ou mais. Jogue no Explorador com a mira automática, sem disparos desnecessários, e acompanhe a porcentagem nas estatísticas. Uma pistola forte como a Barok .44 ajuda, e inimigos blindados elevam a média.",
       "missable": true,
-      "when": "Vale a precisão da partida no fim do jogo: se terminar abaixo de 70%, só em um novo jogo.",
+      "when": "Vale a precisão no fim do jogo. Abaixo de 70%, é necessário um novo jogo.",
       "online": false
     },
     "TROPHY_NAME_STEALTH_KILL_LOW": {
@@ -354,7 +354,7 @@
       "online": false
     },
     "TROPHY_NAME_HEADSHOT_LOW": {
-      "how": "Mate 20 inimigos com tiro na cabeça. Vem no ritmo da história.",
+      "how": "Mate 20 inimigos com tiro na cabeça. Desbloqueada no ritmo da história.",
       "missable": false,
       "online": false
     },
@@ -374,17 +374,17 @@
       "online": false
     },
     "TROPHY_NAME_NO_DEATH_100_KILLS": {
-      "how": "Mate 100 inimigos sem morrer em combate. No encontro Ballroom (Capítulo 7), eles voltam sem parar nas sacadas enquanto você não for até o carro. Morrer de queda não zera a conta.",
+      "how": "Mate 100 inimigos sem morrer em combate. No encontro Ballroom (Capítulo 7), eles ressurgem nas sacadas enquanto você não for até o carro. Morrer de queda não reinicia a contagem.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_VERTICAL_TAKEDOWN": {
-      "how": "No encontro Bridge (Capítulo 8), o primeiro inimigo anda até embaixo de você. Caia em cima dele, recarregue o ponto de controle e repita 30 vezes. Não saia do encontro no meio, ou a conta volta a zero.",
+      "how": "No encontro Bridge (Capítulo 8), o primeiro inimigo caminha até a posição abaixo de você. Elimine-o por cima, recarregue o ponto de controle e repita 30 vezes. Sair do encontro reinicia a contagem.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_STEALTH_KILL_HIGH": {
-      "how": "Some 30 eliminações furtivas. As verticais também contam, então farme as duas juntas no encontro Bridge, do Capítulo 8.",
+      "how": "Acumule 30 eliminações furtivas. As verticais também contam; combine as duas no encontro Bridge, do Capítulo 8.",
       "missable": false,
       "online": false
     },
@@ -415,22 +415,22 @@
       "online": false
     },
     "TROPHY_NAME_CL_GRENADE_LAUNCHER": {
-      "how": "Termine a história para liberar a escolha de armas e a munição infinita nos bônus. Depois abra o encontro Drawbridge (Capítulo 10) com o China Lake e mate 10 em um minuto.",
+      "how": "Conclua a história para liberar a escolha de armas e a munição infinita nos bônus. Depois abra o encontro Drawbridge (Capítulo 10) com o China Lake e mate 10 em um minuto.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_ARMORED_MELEE": {
-      "how": "No encontro Avery's Tower (Capítulo 10), pule das ruínas em cima de um blindado para arrancar o capacete e termine no soco, sem dar nenhum tiro nele. São dois por vez: recarregue o ponto de controle até somar 5.",
+      "how": "No encontro Avery's Tower (Capítulo 10), pule das ruínas sobre um blindado para arrancar o capacete e finalize com socos, sem atirar nele. São dois por vez: recarregue o ponto de controle até somar 5.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_ENEMY_DROP_GRENADE": {
-      "how": "Atire em 10 inimigos na hora em que forem lançar a granada. No encontro Market Escape (Capítulo 11), use o Demolidor, em que eles jogam mais. Mate os dois da esquerda e espere o da direita. Faça os 10 sem sair do encontro.",
+      "how": "Atire em 10 inimigos no momento em que forem lançar a granada. No encontro Market Escape (Capítulo 11), use o Demolidor, em que eles lançam mais. Mate os dois da esquerda e espere o da direita. Conclua os 10 sem sair do encontro.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_ROPE_VEHICLE_DESTROY": {
-      "how": "No encontro Convoy (Capítulo 11), destrua 10 veículos enquanto é arrastado pela corda. Exploda os dois primeiros com a pistola, recarregue o ponto de controle e repita. Sair do encontro zera a conta.",
+      "how": "No encontro Convoy (Capítulo 11), destrua 10 veículos enquanto é arrastado pela corda. Exploda os dois primeiros com a pistola, recarregue o ponto de controle e repita. Sair do encontro reinicia a contagem.",
       "missable": false,
       "online": false
     },
@@ -440,12 +440,12 @@
       "online": false
     },
     "TROPHY_NAME_BLIND_FIRE": {
-      "how": "Mate 50 inimigos sem usar a mira: atire direto do quadril ou de trás da cobertura. No Explorador, dá para chegar bem perto sem medo.",
+      "how": "Mate 50 inimigos sem usar a mira: atire direto do quadril ou de trás da cobertura. No Explorador, é possível chegar bem perto com segurança.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_EVERY_WEAPON": {
-      "how": "Mate com as 30 armas do jogo. Depois da história, 21 delas saem do menu de bônus. As outras 9 você usa no lugar certo.",
+      "how": "Mate com as 30 armas do jogo. Após a história, 21 delas ficam disponíveis no menu de bônus. As outras 9 exigem locais específicos.",
       "steps": [
         "Capítulo 4: arma de brinquedo, atirando pelo sótão",
         "Capítulo 8, encontro Bridge: dinamite e botijão de gás branco",
@@ -458,12 +458,12 @@
       "online": false
     },
     "TROPHY_NAME_LUDONARRATIVE": {
-      "how": "Mate 1.000 inimigos ao todo. História e encontros repetidos somam. Se faltar, farme no encontro Ballroom (Capítulo 7), em que eles voltam sem parar.",
+      "how": "Mate 1.000 inimigos no total. História e encontros repetidos são somados. Se faltar, repita o encontro Ballroom (Capítulo 7), em que eles ressurgem continuamente.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_TREASURE_ENTHUSIAST": {
-      "how": "Pegue 5 tesouros em The Lost Legacy. Sai logo nos primeiros capítulos.",
+      "how": "Colete 5 tesouros em The Lost Legacy. Desbloqueada nos primeiros capítulos.",
       "missable": false,
       "online": false
     },
@@ -473,7 +473,7 @@
       "online": false
     },
     "TROPHY_NAME_ZIPLINES": {
-      "how": "No Capítulo 2, use as 4 tirolesas, marcadas por uma lâmpada. Uma fica no começo e as outras na fuga pelos telhados. Na fuga, dá para passar direto por uma delas. Se acontecer, refaça o capítulo.",
+      "how": "No Capítulo 2, use as 4 tirolesas, marcadas por uma lâmpada. Uma fica no começo e as outras na fuga pelos telhados. Na fuga, é possível passar direto por uma delas. Se acontecer, refaça o capítulo.",
       "missable": false,
       "online": false
     },
@@ -493,12 +493,12 @@
       "online": false
     },
     "TROPHY_NAME_JEEP_SUICIDE": {
-      "how": "No começo do Capítulo 4, acelere o jipe direto para fora do penhasco que está na sua frente. Vale mesmo morrendo.",
+      "how": "No início do Capítulo 4, acelere o jipe direto para fora do penhasco à frente. A morte não invalida a conquista.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_JEEP_JUMP_TIME": {
-      "how": "Some 30 segundos com o jipe no ar. No Capítulo 4, fique pulando nas pedras em forma de rampa perto do começo, ao sul.",
+      "how": "Acumule 30 segundos com o jipe no ar. No Capítulo 4, salte repetidamente nas pedras em forma de rampa perto do início, ao sul.",
       "missable": false,
       "online": false
     },
@@ -518,12 +518,12 @@
       "online": false
     },
     "TROPHY_NAME_TOWER_YOGA": {
-      "how": "No Capítulo 4, suba a torre central, abra as portas de pedra e escale pelo lado esquerdo da porta meio quebrada até o topo. Lá em cima, fique parado por cerca de um minuto enquanto a Chloe fala.",
+      "how": "No Capítulo 4, suba a torre central, abra as portas de pedra e escale pelo lado esquerdo da porta meio quebrada até o topo. No topo, fique parado por cerca de um minuto enquanto a Chloe fala.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_PUZZLE_NO_DAMAGE": {
-      "how": "No Forte do Machado (Capítulo 4), passe os 3 testes sem ser atingido. A estátua golpeia a cada 3 pulos, então planeje onde vai estar no terceiro. Se errar, recarregue o ponto de controle na hora e ainda vale.",
+      "how": "No Forte do Machado (Capítulo 4), conclua os 3 testes sem ser atingido. A estátua golpeia a cada 3 pulos; planeje a posição do terceiro. Em caso de erro, recarregue o ponto de controle imediatamente.",
       "missable": false,
       "online": false
     },
@@ -570,7 +570,7 @@
       "online": false
     },
     "TROPHY_NAME_RAM_MOTORCYCLES": {
-      "how": "No começo do Capítulo 9, jogue o carro em cima de 10 motos. Vêm bem mais que 10, mas só nesse trecho. Se faltar, recomece o capítulo.",
+      "how": "No início do Capítulo 9, jogue o carro sobre 10 motos. Surgem muito mais de 10, mas somente nesse trecho. Se faltar, reinicie o capítulo.",
       "missable": false,
       "online": false
     },
@@ -580,17 +580,17 @@
       "online": false
     },
     "TROPHY_NAME_MELEE_DRIVER": {
-      "how": "No Capítulo 9, na parte do trem (encontro Train Convoy), pule para um carro, chute o motorista e vá passando para os vizinhos até somar 6. O ponto de controle guarda a conta.",
+      "how": "No Capítulo 9, no trecho do trem (encontro Train Convoy), pule para um carro, derrube o motorista e passe para os vizinhos até somar 6. O ponto de controle mantém a contagem.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_BEAT_GAME": {
-      "how": "Termine The Lost Legacy em qualquer dificuldade e deixe os créditos rolarem até o fim.",
+      "how": "Conclua The Lost Legacy em qualquer dificuldade e deixe os créditos rolarem até o fim.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_BEAT_CRUSHING": {
-      "how": "Termine The Lost Legacy no Demolidor, que já pode ser marcado na primeira jogada mesmo parecendo apagado. A conquista só cai depois dos créditos, então não saia antes.",
+      "how": "Conclua The Lost Legacy no Demolidor, que pode ser selecionado na primeira campanha mesmo com aparência de bloqueado. Desbloqueada somente após os créditos.",
       "missable": false,
       "online": false
     },
@@ -610,22 +610,22 @@
       "online": false
     },
     "TROPHY_NAME_OPTIONAL_CONVO": {
-      "how": "Escute as 17 conversas opcionais. Fique de olho no ícone sobre a cabeça de quem está com você e interaja antes de seguir caminho.",
+      "how": "Escute as 17 conversas opcionais. Observe o ícone sobre a cabeça do acompanhante e interaja antes de avançar.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_LAST_BULLET": {
-      "how": "Atire até sobrar uma bala no carregador da pistola e mate alguém com ela, de preferência na cabeça. Costuma sair sem querer.",
+      "how": "Atire até sobrar uma bala no carregador da pistola e mate alguém com ela, de preferência na cabeça. Costuma ocorrer naturalmente.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_REENTER_STEALTH": {
-      "how": "Deixe que um inimigo veja você, suma no mato ou atrás de uma parede e espere eles pararem de procurar.",
+      "how": "Deixe que um inimigo veja você, esconda-se na vegetação ou atrás de uma parede e aguarde o fim da busca.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_GOLD_WEAPONS": {
-      "how": "Mate 30 inimigos com armas douradas. Elas saem de caixas trancadas e de alguns inimigos. Depois da história, escolha uma no menu de bônus e repita um encontro.",
+      "how": "Mate 30 inimigos com armas douradas, obtidas em caixas trancadas e de alguns inimigos. Após a história, selecione uma no menu de bônus e repita um encontro.",
       "missable": false,
       "online": false
     },
@@ -640,7 +640,7 @@
       "online": false
     },
     "TROPHY_NAME_JEEP_QUICK_KILL": {
-      "how": "Nas ruínas do Capítulo 3, atropele quatro em 20 segundos: dois na água e mais dois morro acima. Se o tempo acabar, reinicie o encontro.",
+      "how": "Nas ruínas do Capítulo 3, atropele quatro em 20 segundos: dois na água e mais dois morro acima. Se o tempo esgotar, reinicie o encontro.",
       "missable": false,
       "online": false
     },
@@ -656,7 +656,7 @@
       "online": false
     },
     "TROPHY_NAME_DAMAGE_VARIETY": {
-      "how": "Em 5 inimigos diferentes, dê um tiro de pistola, troque e dê um de arma longa, e termine no soco. Mire no corpo, para não matar antes da hora.",
+      "how": "Em 5 inimigos diferentes, dê um tiro de pistola, troque e dê um de arma longa, e termine no soco. Mire no corpo, para não matar antes do tempo.",
       "missable": false,
       "online": false
     },
@@ -666,27 +666,27 @@
       "online": false
     },
     "TROPHY_NAME_COVER_FIRE": {
-      "how": "Encoste em uma cobertura e atire sem mirar até matar 20. No Explorador e com a mira automática, fica bem mais fácil acertar.",
+      "how": "Encoste em uma cobertura e atire sem mirar até matar 20. No Explorador e com a mira automática, fica muito mais fácil acertar.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_MARK_ENEMIES": {
-      "how": "Mire em um inimigo e aperte o botão de marcar. Faça 30 no Capítulo 4, nos postos do sudeste e no Forte do Tridente. No Demolidor a marcação não existe, então use o Explorador.",
+      "how": "Mire em um inimigo e pressione o botão de marcar. Faça 30 no Capítulo 4, nos postos do sudeste e no Forte do Tridente. No Demolidor a marcação não existe, então use o Explorador.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_STEALTH_CHAIN": {
-      "how": "Faça 15 eliminações furtivas em sequência no Capítulo 4, juntando o posto do lago e o Forte do Tridente. Matar com arma quebra a sequência, e recarregar o ponto de controle não serve para farmar.",
+      "how": "Faça 15 eliminações furtivas em sequência no Capítulo 4, combinando o posto do lago e o Forte do Tridente. Matar com arma interrompe a sequência, e recarregar o ponto de controle não acumula.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_BUDDY_MELEE": {
-      "how": "Bata no mesmo inimigo junto com a Nadine para sair o golpe em dupla. O encontro APC Escape (Capítulo 5) rende até 2 por tentativa. Recarregue o ponto de controle e acompanhe nas estatísticas até 10.",
+      "how": "Ataque o mesmo inimigo com a Nadine para acionar o golpe em dupla. O encontro APC Escape (Capítulo 5) permite até 2 por tentativa. Recarregue o ponto de controle e acompanhe nas estatísticas até 10.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_C4_APC_EXPLOSIONS": {
-      "how": "No Capítulo 6, pegue C4 nas caixas abertas, cole várias cargas no blindado e detone todas de uma vez. No Moderado, 4 bastaram. No Demolidor, há relato de precisar de 5.",
+      "how": "No Capítulo 6, colete C4 nas caixas abertas, fixe várias cargas no blindado e detone todas ao mesmo tempo. No Moderado, 4 foram suficientes. No Demolidor, há relato de 5.",
       "missable": false,
       "online": false
     },
@@ -701,22 +701,22 @@
       "online": false
     },
     "TROPHY_NAME_HELMET_STEALTH": {
-      "how": "No encontro Helicopter Fight (Capítulo 8), vá pela direita e se esconda no mato perto do caminhão. Um blindado passa ali: tire o capacete e termine na mão, sem ser visto. Recarregue o ponto de controle e repita até 10.",
+      "how": "No encontro Helicopter Fight (Capítulo 8), siga pela direita e esconda-se na vegetação perto do caminhão. Quando o blindado passar, retire o capacete e finalize com luta corporal, sem ser visto. Recarregue o ponto de controle e repita até 10.",
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_NO_KILL_CHOPPER": {
-      "how": "No encontro Helicopter Fight (Capítulo 8), derrube o helicóptero sem matar mais ninguém. É bem mais fácil depois da história, com a RPG e a munição infinita dos bônus.",
+      "how": "No encontro Helicopter Fight (Capítulo 8), derrube o helicóptero sem matar mais ninguém. É muito mais fácil depois da história, com a RPG e a munição infinita dos bônus.",
       "steps": [
         "Abra o encontro com a RPG equipada",
         "Acerte 3 foguetes no helicóptero",
-        "Prenda a corda nele quando passar, suba e acabe com o piloto"
+        "Prenda a corda nele quando passar, suba e elimine o piloto"
       ],
       "missable": false,
       "online": false
     },
     "TROPHY_NAME_ALL_WEAPONS": {
-      "how": "Atire pelo menos uma vez com cada uma das 24 armas. Depois da história, quase todas saem do menu de bônus. Só a DShK, de um blindado no Capítulo 7, e a torreta do Capítulo 9 precisam ser usadas na campanha.",
+      "how": "Atire pelo menos uma vez com cada uma das 24 armas. Após a história, quase todas ficam disponíveis no menu de bônus. Somente a DShK, de um blindado no Capítulo 7, e a torreta do Capítulo 9 exigem a campanha.",
       "missable": false,
       "online": false
     },
@@ -726,14 +726,14 @@
         "Escolha Novo Jogo e responda NÃO quando perguntarem se quer levar tesouros e estatísticas",
         "Jogue no Explorador, com saves manuais antes de cada grupo",
         "No Capítulo 4, evite confusão nos fortes",
-        "A conquista cai quando o título do Capítulo 5 aparece na tela"
+        "A conquista é desbloqueada quando o título do Capítulo 5 aparece na tela"
       ],
       "missable": true,
-      "when": "Um tiro ou explosivo seu antes do Capítulo 5 já estraga: aí só começando um novo jogo, sem levar as estatísticas.",
+      "when": "Um tiro ou explosivo seu antes do Capítulo 5 invalida a conquista e exige um novo jogo, sem transferir as estatísticas.",
       "online": false
     },
     "TROPHY_NAME_TLL_PLATINUM": {
-      "how": "Sai sozinha quando você tiver as outras 48 conquistas de The Lost Legacy.",
+      "how": "Desbloqueada automaticamente quando você tiver as outras 48 conquistas de The Lost Legacy.",
       "missable": false,
       "online": false
     },

@@ -2,13 +2,13 @@
   "appId": 1245620,
   "name": "ELDEN RING",
   "updatedAt": "2026-12-24",
-  "summary": "De 60 a 100 horas, quase tudo derrotando chefes. Dá para fechar em um personagem só se você copiar o save antes dos finais, porque cada final trava os outros. O que mais pega é a arma Bolt of Gransax, que some da capital, e a Malenia, uma das lutas mais duras do jogo.",
+  "summary": "De 60 a 100 horas, com foco nos chefes. Um único personagem é suficiente se o save for copiado antes dos finais, que se excluem. Os pontos críticos são a arma Bolt of Gransax, que fica indisponível na capital, e a Malenia, uma das lutas mais difíceis do jogo.",
   "playthroughs": 1,
   "estHours": 80,
   "stages": [
     {
       "title": "Limgrave e a Academia",
-      "body": "Explore Limgrave e a península do sul antes de bater de frente com o Margit. Depois limpe o castelo do Godrick e siga para a Academia de Raya Lucaria. Suba uma arma só, para não gastar pedra à toa.",
+      "body": "Explore Limgrave e a península ao sul antes de enfrentar o Margit. Em seguida, complete o castelo do Godrick e avance para a Academia de Raya Lucaria. Aprimore uma única arma para economizar pedras.",
       "achievements": [
         "ACH39",
         "ACH25",
@@ -22,7 +22,7 @@
     },
     {
       "title": "Missão da Ranni e subterrâneo",
-      "body": "Comece a missão da Ranni em Caria Manor e siga até o fim. Ela passa por quase todos os chefes do subterrâneo e libera um dos três finais. Faça na ordem e não ataque ninguém que ajuda você.",
+      "body": "Inicie a missão da Ranni em Caria Manor e siga até o fim. Ela inclui quase todos os chefes do subterrâneo e libera um dos três finais. Siga a ordem e não ataque aliados.",
       "achievements": [
         "ACH35",
         "ACH05",
@@ -35,13 +35,13 @@
         "ACH19"
       ],
       "warnings": [
-        "Se a missão da Ranni quebrar, o final Era das Estrelas fica de fora desta jogada.",
-        "Não mate a Fia. Sem a missão dela, o Fortissax não aparece mais."
+        "Se a missão da Ranni for interrompida, o final Era das Estrelas fica indisponível nesta jogada.",
+        "Não mate a Fia. Sem a missão dela, o Fortissax não aparece."
       ]
     },
     {
       "title": "Altus e a capital",
-      "body": "Suba para o Altus Plateau, resolva o vulcão e entre na capital. Pegue a Bolt of Gransax assim que o Morgott cair. Nos esgotos, vença o Mohg, mas não toque na porta vermelha ainda.",
+      "body": "Avance até o Altus Plateau, conclua o vulcão e entre na capital. Colete a Bolt of Gransax após derrotar o Morgott. Nos esgotos, derrote o Mohg sem tocar na porta vermelha.",
       "achievements": [
         "ACH28",
         "ACH36",
@@ -52,13 +52,13 @@
         "ACH30"
       ],
       "warnings": [
-        "A Bolt of Gransax fica na capital, em Leyndell, e some depois que você vence o Maliketh. Pegue logo após o Morgott.",
-        "Não toque na porta vermelha no fundo dos esgotos agora. Ela prende você no final da Chama Frenética."
+        "A Bolt of Gransax fica em Leyndell, a capital, e desaparece após a derrota do Maliketh. Colete-a após derrotar o Morgott.",
+        "Não toque na porta vermelha no fundo dos esgotos. Ela fixa o final da Chama Frenética."
       ]
     },
     {
       "title": "Montanhas, Farum Azula e Haligtree",
-      "body": "Pegue o elevador de Rold e siga pela neve. Vença o Niall para conseguir metade do medalhão que leva à Haligtree. As lutas daqui são as mais pesadas, então chegue com a arma quase no máximo.",
+      "body": "Use o elevador de Rold e atravesse a região nevada. Derrote o Niall para obter metade do medalhão de acesso à Haligtree. Estas são as lutas mais difíceis; aprimore a arma próximo ao máximo.",
       "achievements": [
         "ACH38",
         "ACH21",
@@ -75,7 +75,7 @@
     },
     {
       "title": "Lendários e arma no máximo",
-      "body": "Limpe as listas de lendários antes de encerrar. São 9 armas, 6 cinzas, 7 feitiços e encantos e 8 talismãs. Marque um por um, porque o jogo não mostra o que falta.",
+      "body": "Complete as listas de lendários antes do final: 9 armas, 6 cinzas, 7 feitiços e encantos e 8 talismãs. Registre cada item, porque o jogo não indica os ausentes.",
       "achievements": [
         "ACH13",
         "ACH14",
@@ -84,12 +84,12 @@
         "ACH17"
       ],
       "warnings": [
-        "Cinzas, feitiços e encantos lendários não podem ser passados por outro jogador. Você mesmo precisa achar."
+        "Cinzas, feitiços e encantos lendários não podem ser transferidos por outro jogador."
       ]
     },
     {
       "title": "Os três finais",
-      "body": "Vença a fera final, descanse na graça e feche o jogo sem tocar em nada. Copie a pasta EldenRing, dentro de AppData, para outro lugar. Faça um final, restaure a cópia e faça o próximo. A Chama Frenética fica por último.",
+      "body": "Derrote a fera final, descanse na graça e feche o jogo sem outras ações. Copie a pasta EldenRing, dentro de AppData, para outro local. Conclua um final, restaure a cópia e repita. Deixe a Chama Frenética por último.",
       "achievements": [
         "ACH01",
         "ACH02",
@@ -97,8 +97,8 @@
         "ACH00"
       ],
       "warnings": [
-        "Cada final trava os outros dois. Copie o save antes de tocar na estátua ou na marca azul.",
-        "Não comece o Novo Jogo+ enquanto faltar final ou lendário."
+        "Os finais se excluem. Copie o save antes de tocar na estátua ou na marca azul.",
+        "Não inicie o Novo Jogo+ enquanto faltar um final ou item lendário."
       ]
     }
   ],
@@ -174,15 +174,15 @@
       "online": false
     },
     "ACH33": {
-      "how": "Derrote o Astel, depois do Lake of Rot: deite no caixão para chegar até ele. Fica no caminho da missão da Ranni. O Fextralife lista essa luta como perdível e o PowerPyx não, então não deixe para depois.",
+      "how": "Derrote o Astel, após o Lake of Rot: deite no caixão para chegar até ele. Fica no trajeto da missão da Ranni. O Fextralife classifica esta luta como perdível, e o PowerPyx, não. Conclua assim que possível.",
       "missable": false,
       "online": false
     },
     "ACH19": {
-      "how": "Faça a missão da Fia, na Mesa-Redonda e em Deeproot Depths, até ela deixar você entrar no sonho onde está o Fortissax. Se matar a Fia antes, perde a luta.",
+      "how": "Conclua a missão da Fia, na Mesa-Redonda e em Deeproot Depths, até ela permitir a entrada no sonho onde está o Fortissax. Matar a Fia antes torna a luta indisponível.",
       "missable": true,
       "online": false,
-      "when": "Perde se matar a Fia antes de entrar no sonho onde está o Fortissax."
+      "when": "Fica indisponível se você matar a Fia antes de entrar no sonho onde está o Fortissax."
     },
     "ACH28": {
       "how": "Derrote o Wyrm de Magma na ravina que leva ao Altus Plateau. É opcional.",
@@ -230,7 +230,7 @@
       "online": false
     },
     "ACH41": {
-      "how": "Depois do Gigante de Fogo, fale com a Melina na forja para queimar a Térvore. Automática.",
+      "how": "Após o Gigante de Fogo, fale com a Melina na forja para queimar a Térvore. Automática.",
       "missable": false,
       "online": false
     },
@@ -245,7 +245,7 @@
       "online": false
     },
     "ACH10": {
-      "how": "Derrote o Maliketh em Farum Azula. Obrigatório. Depois dele a capital muda, então só entre com a Bolt of Gransax na mão.",
+      "how": "Derrote o Maliketh em Farum Azula. Obrigatório. A capital muda em seguida; obtenha a Bolt of Gransax antes.",
       "missable": false,
       "online": false
     },
@@ -270,12 +270,12 @@
       "online": false
     },
     "ACH13": {
-      "how": "Leve uma arma comum até +25 ou uma arma especial até +10. As especiais gastam menos etapas. Uma das pedras finais vem da missão ligada à Malenia.",
+      "how": "Melhore uma arma comum até +25 ou uma arma especial até +10. As especiais exigem menos etapas. Uma das pedras finais é obtida na missão ligada à Malenia.",
       "missable": false,
       "online": false
     },
     "ACH14": {
-      "how": "Junte as 9 armas lendárias. A Bolt of Gransax é a perdível. A Dark Moon Greatsword vem da missão da Ranni. Outro jogador pode largar uma arma para você no cooperativo.",
+      "how": "Reúna as 9 armas lendárias. A Bolt of Gransax é a perdível. A Dark Moon Greatsword é obtida na missão da Ranni. No cooperativo, outro jogador pode transferir uma arma para você.",
       "steps": [
         "Bolt of Gransax: em Leyndell, na lança gigante cravada na cidade, depois do Morgott e antes do Maliketh",
         "Dark Moon Greatsword: recompensa da missão da Ranni",
@@ -284,15 +284,15 @@
       ],
       "missable": true,
       "online": false,
-      "when": "A Bolt of Gransax some quando a capital muda, depois de Maliketh. Pegue antes."
+      "when": "A Bolt of Gransax desaparece quando a capital muda, após Maliketh. Obtenha-a antes."
     },
     "ACH15": {
-      "how": "Junte as 6 cinzas lendárias, que são espíritos de invocação. Não dá para receber de outro jogador.",
+      "how": "Junte as 6 cinzas lendárias, que são espíritos de invocação. Não é possível receber de outro jogador.",
       "missable": false,
       "online": false
     },
     "ACH16": {
-      "how": "Junte os 7 feitiços e encantos lendários. Vale mesmo sem ter os atributos para usar. Não dá para receber de outro jogador.",
+      "how": "Junte os 7 feitiços e encantos lendários. Vale mesmo sem ter os atributos para usar. Não é possível receber de outro jogador.",
       "missable": false,
       "online": false
     },
@@ -305,22 +305,22 @@
       "how": "Com o save copiado, toque na estátua e escolha restaurar o Anel Prístino.",
       "missable": true,
       "online": false,
-      "when": "É um dos finais: perde neste ciclo se escolher outro. Copie o save antes ou faça no NG+."
+      "when": "É um dos finais. Escolher outro o torna indisponível neste ciclo. Copie o save antes ou conclua no NG+."
     },
     "ACH02": {
       "how": "Com a missão da Ranni completa, vá até a marca azul de invocação que aparece no chão e chame por ela.",
       "missable": true,
       "online": false,
-      "when": "Perde se não completar a missão da Ranni antes de escolher o final, ou se escolher outro."
+      "when": "Fica indisponível se você não completar a missão da Ranni antes de escolher o final, ou se escolher outro."
     },
     "ACH03": {
       "how": "Volte aos esgotos da capital, passe pelo altar escondido depois do Mohg, tire o equipamento e abra a porta vermelha. Depois retorne e use a estátua. Faça por último.",
       "missable": true,
       "online": false,
-      "when": "Perde neste ciclo se terminar o jogo com outro final antes."
+      "when": "Fica indisponível neste ciclo se você concluir o jogo com outro final antes."
     },
     "ACH00": {
-      "how": "Sai sozinha quando você tiver as outras 41.",
+      "how": "Desbloqueada automaticamente quando você tiver as outras 41.",
       "missable": false,
       "online": false
     }

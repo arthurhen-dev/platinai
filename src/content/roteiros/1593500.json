@@ -2,13 +2,13 @@
   "appId": 1593500,
   "name": "God of War",
   "updatedAt": "2026-12-23",
-  "summary": "Uma jogada só, de 30 a 40 horas, sem nada para perder: tudo pode ser feito depois da história, e a dificuldade pode baixar a qualquer hora. A maior parte do tempo vai em coleta pelo mapa. O que mais pega é vencer as nove Valquírias, principalmente a rainha.",
+  "summary": "Uma única campanha, de 30 a 40 horas. Nenhuma conquista pode ser perdida: todas ficam disponíveis após a história, e a dificuldade pode ser reduzida a qualquer momento. A maior parte do tempo vai para os coletáveis. A maior dificuldade são as nove Valquírias, principalmente a rainha.",
   "playthroughs": 1,
   "estHours": 35,
   "stages": [
     {
       "title": "História principal",
-      "body": "Vá direto pela campanha, que leva de 12 a 14 horas, na dificuldade que for mais divertida. As conquistas de capítulo caem sozinhas. Vá abrindo baús no caminho, mas sem se preocupar em limpar área ainda.",
+      "body": "Conclua a campanha, de 12 a 14 horas, em qualquer dificuldade. As conquistas de capítulo são automáticas. Abra os baús do caminho, sem necessidade de completar as áreas.",
       "achievements": [
         "ACHIEVEMENT_1",
         "ACHIEVEMENT_16",
@@ -27,7 +27,7 @@
     },
     {
       "title": "Oficina dos anões",
-      "body": "Algumas conquistas custam só um pouco de prata e podem sair durante a campanha. Passe no Brok ou no Sindri sempre que tiver recurso. Venda o que não serve.",
+      "body": "Algumas conquistas exigem pouca prata e podem ser obtidas durante a campanha. Visite o Brok ou o Sindri sempre que houver recursos. Venda os itens sem uso.",
       "achievements": [
         "ACHIEVEMENT_15",
         "ACHIEVEMENT_19",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Coleta em Midgard",
-      "body": "Com a história terminada, use o barco e vá ilha por ilha. O mapa mostra o que falta em cada área. São mais de 300 pontos, então um guia de coletáveis aberto do lado ajuda bastante.",
+      "body": "Após a história, use o barco e complete uma ilha por vez. O mapa indica o que falta em cada área. São mais de 300 pontos; recomenda-se um guia de coletáveis.",
       "achievements": [
         "ACHIEVEMENT_12",
         "ACHIEVEMENT_13",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Muspelheim e Niflheim",
-      "body": "Com as duas línguas aprendidas, abra os reinos extras. Muspelheim é desafio de arena; Niflheim é corrida contra a névoa. Os dois dão os materiais finais das armas.",
+      "body": "Com as duas línguas aprendidas, acesse os reinos extras. Muspelheim oferece desafios de arena; Niflheim, exploração contra a névoa. Ambos fornecem os materiais finais das armas.",
       "achievements": [
         "ACHIEVEMENT_34",
         "ACHIEVEMENT_35",
@@ -71,7 +71,7 @@
     },
     {
       "title": "As nove Valquírias",
-      "body": "Deixe para o final, com armas e armadura no máximo. Baixe para o fácil sem culpa, porque a dificuldade não muda conquista nenhuma. Aprenda os golpes nas oito primeiras antes de chamar a rainha.",
+      "body": "Reserve para o final, com armas e armadura no nível máximo. A dificuldade não altera nenhuma conquista; reduza-a se necessário. Aprenda os golpes nas oito primeiras antes de enfrentar a rainha.",
       "achievements": [
         "ACHIEVEMENT_36",
         "ACHIEVEMENT_ALL"
@@ -86,7 +86,7 @@
       "online": false
     },
     "ACHIEVEMENT_16": {
-      "how": "Abra o baú que o Atreus aponta em \"Path to the Mountain\". Dentro vem sua primeira joia de Ataque Rúnico.",
+      "how": "Abra o baú que o Atreus aponta em \"Path to the Mountain\". Ele contém a primeira joia de Ataque Rúnico.",
       "missable": false,
       "online": false
     },
@@ -96,7 +96,7 @@
       "online": false
     },
     "ACHIEVEMENT_3": {
-      "how": "Termine a parte de Alfheim, no capítulo \"The Light of Alfheim\".",
+      "how": "Conclua a parte de Alfheim, no capítulo \"The Light of Alfheim\".",
       "missable": false,
       "online": false
     },
@@ -116,7 +116,7 @@
       "online": false
     },
     "ACHIEVEMENT_7": {
-      "how": "Leve a cura até o Atreus e feche o capítulo \"The Sickness\".",
+      "how": "Leve a cura até o Atreus e conclua o capítulo \"The Sickness\".",
       "missable": false,
       "online": false
     },
@@ -141,7 +141,7 @@
       "online": false
     },
     "ACHIEVEMENT_15": {
-      "how": "Melhore qualquer armadura no Brok ou no Sindri. As primeiras saem por volta de 1.000 de Hacksilver.",
+      "how": "Melhore qualquer armadura no Brok ou no Sindri. As primeiras custam cerca de 1.000 de Hacksilver.",
       "missable": false,
       "online": false
     },
@@ -151,7 +151,7 @@
       "online": false
     },
     "ACHIEVEMENT_20": {
-      "how": "Encaixe um encantamento em uma armadura que tenha espaço livre. Eles caem de chefes e também são vendidos nas lojas depois de um trecho da história.",
+      "how": "Encaixe um encantamento em uma armadura com espaço livre. Encantamentos são obtidos de chefes e vendidos nas lojas após um trecho da história.",
       "missable": false,
       "online": false
     },
@@ -161,7 +161,7 @@
       "online": false
     },
     "ACHIEVEMENT_29": {
-      "how": "Fabrique as 3 peças da armadura do Viajante. Precisa de 8 fragmentos e 30 troféus que caem dos Viajantes, aqueles cavaleiros de armadura pesada. Uns 4 ou 5 deles bastam.",
+      "how": "Fabrique as 3 peças da armadura do Viajante. São exigidos 8 fragmentos e 30 troféus dos Viajantes, os cavaleiros de armadura pesada. De 4 a 5 deles são suficientes.",
       "steps": [
         "Mate um Viajante e pegue o fragmento",
         "Entregue o fragmento a um dos anões para liberar a receita",
@@ -181,7 +181,7 @@
       "online": false
     },
     "ACHIEVEMENT_12": {
-      "how": "Visite todas as ilhas e praias do Lago dos Nove até a névoa do mapa sumir. Se não cair na hora, faça uma viagem rápida. Vale repassar pela Lookout Tower depois que a água baixar.",
+      "how": "Visite todas as ilhas e praias do Lago dos Nove até remover a névoa do mapa. Se a conquista não for desbloqueada, faça uma viagem rápida. Visite a Lookout Tower novamente após a queda do nível da água.",
       "missable": false,
       "online": false
     },
@@ -220,7 +220,7 @@
       "online": false
     },
     "ACHIEVEMENT_32": {
-      "how": "Ache os 12 mapas do tesouro e cave no lugar que cada um mostra. Compare o desenho com o cenário antes de sair procurando.",
+      "how": "Encontre os 12 mapas do tesouro e cave no lugar que cada um mostra. Compare o desenho com o cenário antes de sair procurando.",
       "missable": false,
       "online": false
     },
@@ -235,17 +235,17 @@
       "online": false
     },
     "ACHIEVEMENT_25": {
-      "how": "Mate os 51 corvos de Odin. Quando houver um por perto, dá para ouvir um som metálico, então pare e olhe para cima.",
+      "how": "Mate os 51 corvos de Odin. Quando houver um por perto, é possível ouvir um som metálico, então pare e olhe para cima.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_17": {
-      "how": "Colete 9 Maçãs de Iðunn, que vêm dos baús Nornir, os de três runas. Para vida e fúria no máximo bastam 18 dos 21 baús.",
+      "how": "Colete 9 Maçãs de Iðunn nos baús Nornir, os de três runas. Para vida e fúria no máximo, bastam 18 dos 21 baús.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_18": {
-      "how": "Colete 9 chifres de hidromel, que saem dos mesmos baús Nornir das maçãs.",
+      "how": "Colete 9 chifres de hidromel, obtidos nos mesmos baús Nornir das maçãs.",
       "missable": false,
       "online": false
     },
@@ -258,7 +258,7 @@
       "how": "Vença as 6 provas de Muspelheim. A última pede 50 inimigos em 8 minutos.",
       "steps": [
         "Faça as provas 1 a 5 no Normal e depois no Difícil",
-        "Faça três delas no Impossível para ganhar as 3 chaves; as provas 2, 3 e 5 são as mais tranquilas",
+        "Conclua três delas no Impossível para obter as 3 chaves; as provas 2, 3 e 5 são as mais acessíveis",
         "Evite a prova 1 no Impossível",
         "Use as chaves para abrir a prova 6"
       ],
@@ -266,28 +266,28 @@
       "online": false
     },
     "ACHIEVEMENT_35": {
-      "how": "Abra tudo na câmara central da oficina de Ivaldi: 5 baús e 3 fendas, por 68.500 Mist Echoes no total. Também precisa de 3 Anchors of Fog, que saem de baús dourados do labirinto.",
+      "how": "Abra todos os baús e fendas na câmara central da oficina de Ivaldi: 5 baús e 3 fendas, por 68.500 Mist Echoes no total. Também são exigidos 3 Anchors of Fog, obtidos em baús dourados do labirinto.",
       "steps": [
         "Entre no labirinto, abra baús e pegue tudo que cair",
         "Volte antes da névoa matar, porque morrer apaga o ganho da corrida",
-        "Venda ao Sindri os recursos que achar em Niflheim",
+        "Venda ao Sindri os recursos obtidos em Niflheim",
         "Gaste os ecos na câmara e repita; o autor do guia fazia de 15 a 20 mil por corrida"
       ],
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_27": {
-      "how": "Leve o Machado Leviatã ao nível 6. As Frozen Flames vêm de chefes. O último nível pede uma Chilling Mist of Niflheim, do baú de 5.000 ecos em Niflheim, e só sai depois da história.",
+      "how": "Melhore o Machado Leviatã até o nível 6. As Frozen Flames são obtidas de chefes. O último nível exige uma Chilling Mist of Niflheim, do baú de 5.000 ecos em Niflheim, disponível somente após a história.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_28": {
-      "how": "Leve as Lâminas do Caos ao nível 5. As Chaos Flames vêm de chefes. O último nível pede o Raging Inferno, que a Valquíria de Muspelheim solta, também só depois da história.",
+      "how": "Melhore as Lâminas do Caos até o nível 5. As Chaos Flames são obtidas de chefes. O último nível exige o Raging Inferno, da Valquíria de Muspelheim, disponível somente após a história.",
       "missable": false,
       "online": false
     },
     "ACHIEVEMENT_21": {
-      "how": "Mate 1.000 inimigos. Se faltar no fim, as provas de Muspelheim rendem rápido.",
+      "how": "Mate 1.000 inimigos. Se faltar no final, as provas de Muspelheim são as mais rápidas.",
       "missable": false,
       "online": false
     },
@@ -305,7 +305,7 @@
       "online": false
     },
     "ACHIEVEMENT_ALL": {
-      "how": "Sai sozinha quando você tiver as outras 36.",
+      "how": "Desbloqueada automaticamente quando você tiver as outras 36.",
       "missable": false,
       "online": false
     }

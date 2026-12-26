@@ -2,13 +2,13 @@
   "appId": 202750,
   "name": "Alan Wake's American Nightmare",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede a campanha com as 53 páginas do manuscrito, o Arcade com as fases Nightmare e 2.000 Possuídos derrotados, em cerca de 8 a 13 horas. Nada se perde de vez, porque dá para repetir os trechos da história. O que mais pega são os recordes do Arcade.",
+  "summary": "A platina exige a campanha com as 53 páginas do manuscrito, o Arcade com as fases Nightmare e 2.000 Possuídos derrotados, em cerca de 8 a 13 horas. Nenhuma conquista é perdida em definitivo, porque os trechos da história podem ser repetidos. As mais difíceis são os recordes do Arcade.",
   "playthroughs": 1,
   "estHours": 10,
   "stages": [
     {
       "title": "Campanha com as páginas do manuscrito",
-      "body": "Jogue os três atos na dificuldade que quiser e vá atrás das páginas, que aparecem como interrogação no minimapa. Com 10 páginas abre a maleta da Magnum e com 20 a do fuzil de assalto. Os Splitters aparecem cedo, então já resolva o tiro duplo.",
+      "body": "Conclua os três atos em qualquer dificuldade e colete as páginas, indicadas por interrogações no minimapa. Com 10 páginas, a maleta da Magnum é liberada; com 20, a do fuzil de assalto. Os Splitters aparecem cedo: aproveite para o tiro duplo.",
       "achievements": [
         "1",
         "10",
@@ -19,8 +19,8 @@
       "warnings": []
     },
     {
-      "title": "Repetir trechos e fechar as 53 páginas",
-      "body": "Depois de zerar, use a opção de repetir cenas no menu do modo História para buscar as páginas que faltarem. Repetir depois do fim evita sobrescrever seus checkpoints. O menu de coletáveis mostra onde ainda falta.",
+      "title": "Repetição de cenas e as 53 páginas",
+      "body": "Após concluir a campanha, use a opção de repetir cenas no menu do modo História para obter as páginas restantes. Repetir após o final evita sobrescrever os checkpoints. O menu de coletáveis indica onde faltam páginas.",
       "achievements": [
         "11"
       ],
@@ -28,7 +28,7 @@
     },
     {
       "title": "Arcade: estrelas e fases Nightmare",
-      "body": "São cinco mapas, cada um com uma versão Nightmare. Junte 24 estrelas para abrir todas as Nightmare antes de se preocupar com recorde. Fique perto da munição e não pare de se mexer.",
+      "body": "São cinco mapas, cada um com uma versão Nightmare. Obtenha 24 estrelas para liberar todas antes de buscar recordes. Permaneça perto da munição e em movimento.",
       "achievements": [
         "5",
         "8",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Arcade: recordes",
-      "body": "Com as fases abertas, escolha o mapa em que você se sai melhor e jogue para pontuar. Pegue sinalizadores, armas e granadas de luz cedo.",
+      "body": "Com as fases liberadas, escolha o mapa de melhor desempenho e jogue pela pontuação. Colete sinalizadores, armas e granadas de luz no início.",
       "achievements": [
         "9",
         "6"
@@ -47,7 +47,7 @@
     },
     {
       "title": "Completar os 2.000 Possuídos",
-      "body": "Os abates da História e do Arcade somam, e muita gente chega perto só jogando o resto. Confira o total na tela de estatísticas e farme o que faltar.",
+      "body": "Os abates da História e do Arcade são somados. Verifique o total na tela de estatísticas e complete a diferença.",
       "achievements": [
         "12"
       ],
@@ -81,7 +81,7 @@
       "online": false
     },
     "11": {
-      "how": "Junte as 53 páginas. Três vêm sozinhas pela história, e o resto sai explorando cada área, de preferência antes de avançar o objetivo.",
+      "how": "Reúna as 53 páginas. Três são obtidas na história, e as demais exigem explorar cada área, de preferência antes de avançar o objetivo.",
       "missable": false,
       "online": false
     },
@@ -91,17 +91,17 @@
       "online": false
     },
     "8": {
-      "how": "Termine uma fase usando só lanterna e sinalizadores, sem atirar com arma. Fique longe dos primeiros Possuídos e não pare de circular.",
+      "how": "Conclua uma fase usando só lanterna e sinalizadores, sem atirar com arma. Fique longe dos primeiros Possuídos e não pare de circular.",
       "missable": false,
       "online": false
     },
     "7": {
-      "how": "Some 24 estrelas para liberar todas as fases Nightmare. Na prática, três estrelas em cada fase normal e o resto nas Nightmare.",
+      "how": "Acumule 24 estrelas para liberar todas as fases Nightmare. Na prática, três estrelas em cada fase normal e o resto nas Nightmare.",
       "missable": false,
       "online": false
     },
     "9": {
-      "how": "Faça 70.000 pontos em uma fase Nightmare. Os inimigos aguentam bem mais, então fique perto de uma caixa de munição.",
+      "how": "Faça 70.000 pontos em uma fase Nightmare. Os inimigos aguentam muito mais, então fique perto de uma caixa de munição.",
       "missable": false,
       "online": false
     },
@@ -111,7 +111,7 @@
       "online": false
     },
     "12": {
-      "how": "Derrote 2.000 Possuídos somando História e Arcade. Para farmar, um guia usa a parte final com as fontes de sombra, que ficam gerando inimigos enquanto você não as destrói.",
+      "how": "Derrote 2.000 Possuídos somando História e Arcade. Para acumular, um guia usa a parte final com as fontes de sombra, que geram inimigos enquanto não são destruídas.",
       "missable": false,
       "online": false
     }

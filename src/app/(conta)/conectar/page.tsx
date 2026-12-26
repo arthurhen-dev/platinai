@@ -26,7 +26,7 @@ export default async function ConnectPage({ searchParams }: PageProps<"/conectar
         <li>O Platin.ai apenas lê seus dados. Nada é alterado na Steam.</li>
         {local && <li>Os dados ficam salvos somente neste PC.</li>}
         <li>
-          “Detalhes dos jogos” precisa estar público na Steam.{" "}
+          “Detalhes dos jogos” deve estar público na Steam.{" "}
           <a className="text-ink underline decoration-edge underline-offset-4" href="https://steamcommunity.com/my/edit/settings" target="_blank" rel="noreferrer">
             Abrir privacidade da Steam
           </a>

@@ -2,13 +2,13 @@
   "appId": 503560,
   "name": "911 Operator",
   "updatedAt": "2026-12-24",
-  "summary": "São 18 medalhas, e quase todas saem jogando plantões normais. O que mais pega é o que vem com o tempo: 30 plantões, 15 cidades e as contagens de 50. No fim ficam a campanha e a dificuldade Expert.",
+  "summary": "São 18 medalhas, quase todas obtidas em plantões normais. As mais demoradas dependem de tempo: 30 plantões, 15 cidades e as contagens de 50. Por último, a campanha e a dificuldade Expert.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Treino e primeiros plantões",
-      "body": "Faça o treinamento e comece a campanha com calma. Resolva as chamadas com cuidado, porque a sua reputação depende de como cada caso termina.",
+      "body": "Conclua o treinamento e inicie a campanha. Atenda às chamadas com atenção, porque a reputação depende do desfecho de cada caso.",
       "achievements": [
         "achiv_field",
         "achiv_lifesaving",
@@ -19,7 +19,7 @@
     },
     {
       "title": "Casos especiais",
-      "body": "Estas dependem do tipo de chamada que aparece. Fique de olho nas ligações diferentes e nos casos com bandidos armados.",
+      "body": "Estas dependem do tipo de chamada recebida. Atenção às ligações incomuns e aos casos com criminosos armados.",
       "achievements": [
         "achiv_smile",
         "achiv_tactical",
@@ -29,8 +29,8 @@
       "warnings": []
     },
     {
-      "title": "Somando com o tempo",
-      "body": "Aqui é só continuar jogando. Mude de cidade com frequência para contar as 15.",
+      "title": "Contadores de longo prazo",
+      "body": "O progresso acumula com o jogo normal. Troque de cidade com frequência para completar as 15.",
       "achievements": [
         "achiv_driving",
         "achiv_meds",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Campanha, cidade única e Expert",
-      "body": "Termine a campanha, faça o modo Single City Run e deixe as dificuldades altas para quando já souber organizar as equipes.",
+      "body": "Conclua a campanha e o modo Single City Run. Reserve as dificuldades altas para quando dominar a organização das equipes.",
       "achievements": [
         "achiv_honor",
         "achiv_honorary",
@@ -55,17 +55,17 @@
   ],
   "achievements": {
     "achiv_field": {
-      "how": "Termine o treinamento do jogo.",
+      "how": "Conclua o treinamento do jogo.",
       "missable": false,
       "online": null
     },
     "achiv_lifesaving": {
-      "how": "Quando alguém ligar pedindo socorro, passe as instruções corretas de primeiros socorros até a pessoa ser salva.",
+      "how": "Quando alguém pedir socorro por telefone, forneça as instruções corretas de primeiros socorros até a pessoa ser salva.",
       "missable": false,
       "online": null
     },
     "achiv_valor": {
-      "how": "Termine 3 plantões em sequência sem ninguém morrer e sem erro grave. A wiki do jogo diz que precisam ser na mesma cidade, então não troque de cidade no meio.",
+      "how": "Conclua 3 plantões em sequência sem ninguém morrer e sem erro grave. A wiki do jogo diz que precisam ser na mesma cidade, então não troque de cidade no meio.",
       "missable": false,
       "online": null
     },
@@ -90,12 +90,12 @@
       "online": null
     },
     "achiv_heart": {
-      "how": "Tenha alguém da equipe ferido ou morto durante um plantão. Costuma sair sem querer. Se não sair, vem junto com a Medalha do Sacrifício.",
+      "how": "Tenha um membro da equipe ferido ou morto durante um plantão. Costuma ocorrer naturalmente. Caso contrário, é obtida com a Medalha do Sacrifício.",
       "missable": false,
       "online": null
     },
     "achiv_sacrefice": {
-      "how": "Em um caso perigoso em que alguém da sua equipe morreu, continue e resolva mesmo assim. A conquista pode aparecer só no fim do plantão.",
+      "how": "Em um caso perigoso com a morte de um membro da equipe, continue e resolva a ocorrência. A conquista pode aparecer somente no fim do plantão.",
       "missable": false,
       "online": null
     },
@@ -115,7 +115,7 @@
       "online": null
     },
     "achiv_advanced": {
-      "how": "Basta um membro da equipe chegar a um nível alto de experiência. Use sempre a mesma pessoa e não deixe ela morrer.",
+      "how": "Leve um membro da equipe a um nível alto de experiência. Use sempre a mesma pessoa e mantenha-a viva.",
       "missable": false,
       "online": null
     },
@@ -145,7 +145,7 @@
       "online": null
     },
     "achiv_above": {
-      "how": "Termine o jogo no Expert, a dificuldade mais alta.",
+      "how": "Conclua o jogo no Expert, a dificuldade mais alta.",
       "missable": false,
       "online": null
     }

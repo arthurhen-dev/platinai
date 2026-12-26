@@ -10,7 +10,7 @@ export interface Roteiro {
   playthroughs: number | null;
   estHours: number | null;
   stages: PlatinumStage[];
-  achievements: Record<string, { how: string; steps?: string[]; missable: boolean | null; /** Até quando dá para fazer, nas que se perdem */ when?: string; online: boolean | null }>;
+  achievements: Record<string, { how: string; steps?: string[]; missable: boolean | null; /** Prazo das conquistas perdíveis */ when?: string; online: boolean | null }>;
   sources: GuideSource[];
 }
 

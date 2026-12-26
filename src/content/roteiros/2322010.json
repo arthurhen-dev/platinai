@@ -2,13 +2,13 @@
   "appId": 2322010,
   "name": "God of War Ragnarök",
   "updatedAt": "2026-12-24",
-  "summary": "Uma jogada só e sem nada para perder: tudo continua disponível depois da história. O jogo principal leva de 40 a 50 horas no modo mais fácil, e o Valhalla soma de 6 a 8. O que mais pega é a coleta nos Nove Reinos e os dois chefes finais, o Rei Hrólf e a Gná.",
+  "summary": "Uma única campanha, sem conquistas perdíveis: tudo permanece disponível após a história. O jogo principal leva de 40 a 50 horas no modo mais fácil, e o Valhalla, de 6 a 8. As mais difíceis são a coleta nos Nove Reinos e os dois chefes finais, o Rei Hrólf e a Gná.",
   "playthroughs": 1,
   "estHours": 52,
   "stages": [
     {
       "title": "História principal",
-      "body": "Siga as missões na dificuldade que quiser, porque ela pode mudar a qualquer hora e não afeta conquista. Todas desta etapa caem no caminho. Pegue o que estiver à vista, mas não pare para limpar mapa: várias áreas pedem ferramentas que só chegam mais tarde.",
+      "body": "Jogue em qualquer dificuldade: ela pode ser alterada a qualquer momento e não afeta conquistas. Todas desta etapa são automáticas. Colete os itens visíveis, sem completar os mapas: várias áreas exigem ferramentas posteriores.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_9",
         "NEW_ACHIEVEMENT_1_10",
@@ -28,7 +28,7 @@
     },
     {
       "title": "Favores pelos reinos",
-      "body": "Comece por Svartalfheim, passe por Midgard e depois Vanaheim e Alfheim. Boa parte dá para adiantar durante a campanha, mas o funeral só abre com ela terminada. Passe na casa do Sindri para pegar o pedido do Ratatoskr.",
+      "body": "Comece por Svartalfheim e siga para Midgard, Vanaheim e Alfheim. Grande parte pode ser feita durante a campanha, mas o funeral só é liberado ao final. Visite a casa do Sindri para receber o pedido do Ratatoskr.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_25",
         "NEW_ACHIEVEMENT_1_22",
@@ -43,7 +43,7 @@
     },
     {
       "title": "A Cratera de Vanaheim",
-      "body": "Faça \"Scent of Survival\" para abrir essa região enorme e opcional. Limpe as três áreas, selva, sumidouros e planícies, juntando as caçadas com os cervos. Aproveite para fazer os favores \"Casualties of War\", que contam para os artefatos.",
+      "body": "Conclua \"Scent of Survival\" para liberar esta região opcional. Complete as três áreas, selva, sumidouros e planícies, junto com as caçadas com os cervos. Conclua também os favores \"Casualties of War\", contabilizados nos artefatos.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_27",
         "NEW_ACHIEVEMENT_1_19",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Coleta dos Nove Reinos",
-      "body": "O mapa mostra quanto falta em cada região, menos relíquias, escudos e joias do amuleto. Limpe um reino por vez para não ficar indo e voltando. Nada some depois da história, então não há pressa.",
+      "body": "O mapa mostra o progresso de cada região, exceto relíquias, escudos e joias do amuleto. Complete um reino por vez. Nada fica indisponível após a história.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_1",
         "NEW_ACHIEVEMENT_1_2",
@@ -66,7 +66,7 @@
     },
     {
       "title": "Muspelheim e os chefes finais",
-      "body": "Suba um conjunto de armadura ao máximo antes das lutas grandes. Faça as provas do Crucible, que também dão material, e depois encare o Rei Hrólf e a Gná. A última relíquia vem do Hrólf, por isso a Coletor fecha aqui.",
+      "body": "Melhore um conjunto de armadura ao máximo antes das lutas principais. Conclua as provas do Crucible, que também fornecem material, e enfrente o Rei Hrólf e a Gná. A última relíquia vem do Hrólf e conclui a Coletor.",
       "achievements": [
         "NEW_ACHIEVEMENT_1_31",
         "NEW_ACHIEVEMENT_2_0",
@@ -79,7 +79,7 @@
     },
     {
       "title": "Valhalla: a história",
-      "body": "É um modo à parte, aberto pelo menu inicial, em que cada morte volta ao começo. Seu progresso da campanha não vem junto. A primeira tentativa pode acabar em morte sem culpa, porque a história pede isso. Dá para sair nas lojas e continuar depois.",
+      "body": "Modo separado, acessado pelo menu inicial, em que cada morte retorna ao começo. O progresso da campanha não é transferido. A história prevê a morte na primeira tentativa. É possível sair nas lojas e continuar depois.",
       "achievements": [
         "NEW_ACHIEVEMENT_2_5",
         "NEW_ACHIEVEMENT_2_14",
@@ -92,8 +92,8 @@
       "warnings": []
     },
     {
-      "title": "Valhalla: o que sobra",
-      "body": "Com a história do modo fechada, faltam mais umas três tentativas. Varie arma, escudo e Fúria para somar reinos e Maestrias. Entre em todas as arenas do labirinto e pegue a chave do Capitão logo no começo de cada uma.",
+      "title": "Valhalla: conquistas restantes",
+      "body": "Após a história do modo, são necessárias cerca de três tentativas. Varie arma, escudo e Fúria para acumular reinos e Maestrias. Entre em todas as arenas do labirinto e obtenha a chave do Capitão no início de cada uma.",
       "achievements": [
         "NEW_ACHIEVEMENT_2_9",
         "NEW_ACHIEVEMENT_2_15",
@@ -106,7 +106,7 @@
   ],
   "achievements": {
     "NEW_ACHIEVEMENT_1_9": {
-      "how": "Vença a luta contra o urso em \"Surviving Fimbulwinter\", a primeira missão. Vem sozinha.",
+      "how": "Vença a luta contra o urso em \"Surviving Fimbulwinter\", a primeira missão. Desbloqueada automaticamente.",
       "missable": false,
       "online": false
     },
@@ -116,7 +116,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_8": {
-      "how": "Compre qualquer habilidade no menu com o XP que cair. Sai nos primeiros minutos.",
+      "how": "Compre qualquer habilidade no menu com o XP que cair. Desbloqueada nos primeiros minutos.",
       "missable": false,
       "online": false
     },
@@ -146,7 +146,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_6": {
-      "how": "Cai no começo da missão \"Reunion\", quando o Kratos completa as três Fúrias Espartanas (Fury, Valor e Wrath). Não precisa fazer nada extra.",
+      "how": "Desbloqueada no início da missão \"Reunion\", quando o Kratos completa as três Fúrias Espartanas (Fury, Valor e Wrath).",
       "missable": false,
       "online": false
     },
@@ -156,7 +156,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_15": {
-      "how": "Vença o Heimdall em \"Creatures of Prophecy\". O Hilt of Hofud, que conta para a conquista Coletor, vem dele.",
+      "how": "Derrote o Heimdall em \"Creatures of Prophecy\". Ele concede o Hilt of Hofud, exigido na conquista Coletor.",
       "missable": false,
       "online": false
     },
@@ -258,7 +258,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_2": {
-      "how": "São os 14 livros da coleção Poemas de Kvasir. Eles contam como artefatos, então saem no caminho da próxima. O códice mostra os que faltam.",
+      "how": "São os 14 livros da coleção Poemas de Kvasir. Eles contam como artefatos e avançam junto com a próxima. O códice mostra os que faltam.",
       "missable": false,
       "online": false
     },
@@ -268,22 +268,22 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_7": {
-      "how": "Tudo vem dos 35 baús Nornir, os de três runas: 15 maçãs para a vida e 15 frascos para a fúria. O que sai depende de quantos você já abriu, não do baú, então a ordem é livre.",
+      "how": "Obtidos nos 35 baús Nornir, os de três runas: 15 maçãs para a vida e 15 frascos para a fúria. O conteúdo depende de quantos já foram abertos, não do baú; a ordem é livre.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1_20": {
-      "how": "O amuleto tem 9 encaixes e 2 já vêm abertos. Para o resto, ache 7 Joias da Yggdrasil em baús lendários e entregue na oficina.",
+      "how": "O amuleto tem 9 encaixes, 2 já abertos. Para os demais, encontre 7 Joias da Yggdrasil em baús lendários e entregue-as na oficina.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1_17": {
-      "how": "São cinco escudos: Guardian, Dauntless, Stone Wall, Shatter Star e Onslaught. Um vem da história, um de baú lendário e três são fabricados na oficina. Os acessórios de escudo não entram na conta.",
+      "how": "São cinco escudos: Guardian, Dauntless, Stone Wall, Shatter Star e Onslaught. Um é obtido na história, um em baú lendário e três são fabricados na oficina. Os acessórios de escudo não contam.",
       "missable": false,
       "online": false
     },
     "NEW_ACHIEVEMENT_1_31": {
-      "how": "Vença as 15 provas do Crucible, em Muspelheim. São 6 no começo, nas três espadas, e outras 9 que abrem depois. Completar o favor \"The Final Challenges\" fecha a conta.",
+      "how": "Vença as 15 provas do Crucible, em Muspelheim. São 6 no início, nas três espadas, e outras 9 liberadas depois. O favor \"The Final Challenges\" completa a contagem.",
       "steps": [
         "Junte as duas metades da semente: uma no baú lendário de Modvitnir's Rig, outra em Alberich Hollow, que pede a Lança Draupnir",
         "Faça as duas provas de cada espada e abra o baú Nornir do centro",
@@ -303,7 +303,7 @@
     "NEW_ACHIEVEMENT_2_2": {
       "how": "Derrote todos os Berserkers das lápides espalhadas pelos reinos e depois o Rei Hrólf, em King's Grave, Midgard. Fecha o favor \"Fit for a King\".",
       "steps": [
-        "Chegue ao nível 9 de equipamento",
+        "Atinja o nível 9 de equipamento",
         "Compre a Pedra da Ressurreição na oficina",
         "Baixe a dificuldade para a mais fácil só nessa luta, se quiser",
         "Ligue o ponto de controle de minichefes na acessibilidade de combate"
@@ -317,12 +317,12 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_18": {
-      "how": "São 14 relíquias, e o jogo chama parte delas de punhos de espada. Várias vêm da história e de favores. Há relatos de o Hilt of Dainsleif não aparecer para fabricar: confira se tem o Svefnthorn e as páginas perdidas.",
+      "how": "São 14 relíquias, algumas chamadas de punhos de espada. Várias são obtidas na história e em favores. Há relatos de o Hilt of Dainsleif não aparecer para fabricação: verifique se você tem o Svefnthorn e as páginas perdidas.",
       "steps": [
-        "Ache as 4 páginas perdidas e fabrique Dainsleif, Angrvadall, Ridill e Tyrfing",
+        "Encontre as 4 páginas perdidas e fabrique Dainsleif, Angrvadall, Ridill e Tyrfing",
         "Reviste o corpo em The Applecore para o Talisman of Meign e, depois da história, fabrique o Huldra Project #9 por 10.000 de Hacksilver",
         "Pegue o Hilt of Gram no baú lendário do Templo da Luz e o Mystical Heirloom atrás de uma parede no Lago dos Nove",
-        "Mate os 48 corvos de Odin e feche \"The Eyes of Odin\" para o Hilt of Forsbrandr",
+        "Mate os 48 corvos de Odin e conclua \"The Eyes of Odin\" para obter o Hilt of Forsbrandr",
         "Vença os dois Viajantes das planícies da Cratera para o Hilt of Hrotti e olhe os destroços da prisão Aesir, em Niflheim, para o Motsognir's Call",
         "Derrote todos os Berserkers e o Rei Hrólf para o Hilt of Skofnung"
       ],
@@ -330,7 +330,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_1_0": {
-      "how": "Sai sozinha com as outras 35 do jogo principal. As 12 do Valhalla não são necessárias para ela.",
+      "how": "Desbloqueada automaticamente com as outras 35 do jogo principal. As 12 do Valhalla não são necessárias para ela.",
       "missable": false,
       "online": false
     },
@@ -340,7 +340,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_14": {
-      "how": "Depois da primeira morte, jogue uma tentativa até voltar à área inicial (The Shore). Antes de sair de novo, interaja com o pilar de luz amarela e troque o visual. Não muda nenhum atributo.",
+      "how": "Após a primeira morte, jogue uma tentativa até voltar à área inicial (The Shore). Antes de sair de novo, interaja com o pilar de luz amarela e troque o visual. Não muda nenhum atributo.",
       "missable": false,
       "online": false
     },
@@ -360,7 +360,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_10": {
-      "how": "Depois de vencer o Týr três vezes, a estátua aparece no caminho da quarta luta. Também é parte obrigatória da história.",
+      "how": "Após vencer o Týr três vezes, a estátua aparece antes da quarta luta. Também é parte obrigatória da história.",
       "missable": false,
       "online": false
     },
@@ -389,9 +389,9 @@
       "steps": [
         "Fúria I a III e Escudo I a III: troque de Fúria e de escudo a cada tentativa",
         "Viagem: escolha portas até passar pelos 7 tipos de recompensa",
-        "Labirinto grego: abra 9 baús gregos na área final, em umas duas tentativas",
+        "Labirinto grego: abra 9 baús gregos na área final, em cerca de duas tentativas",
         "Melhorias permanentes: compre 15 em The Shore",
-        "Glifos rúnicos: ache um leve e um pesado nos baús"
+        "Glifos rúnicos: encontre um leve e um pesado nos baús"
       ],
       "missable": false,
       "online": false
@@ -402,7 +402,7 @@
       "online": false
     },
     "NEW_ACHIEVEMENT_2_12": {
-      "how": "Precisa ser tudo em uma tentativa, porque o total não acumula. Mate todos os Chosen do labirinto e jogue duas arenas: uma só costuma parar perto de 14 mil. Combina bem com a tentativa do Fórum.",
+      "how": "Exige uma única tentativa, porque o total não acumula. Mate todos os Chosen do labirinto e jogue duas arenas: uma só costuma chegar perto de 14 mil. Combine com a tentativa do Fórum.",
       "missable": false,
       "online": false
     }

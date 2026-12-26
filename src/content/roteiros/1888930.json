@@ -2,13 +2,13 @@
   "appId": 1888930,
   "name": "The Last of Us Part I",
   "updatedAt": "2026-12-24",
-  "summary": "Uma campanha e a história extra Left Behind, entre 15 e 25 horas, em qualquer dificuldade. Nada se perde, porque a seleção de capítulo deixa voltar a qualquer trecho. O que mais pega é a coleta: 97 artefatos, 54 conversas e as piadas da Ellie.",
+  "summary": "Uma campanha e a história extra Left Behind, de 15 a 25 horas, em qualquer dificuldade. Nenhuma conquista pode ser perdida, porque a seleção de capítulo dá acesso a todos os trechos. O foco são os coletáveis: 97 artefatos, 54 conversas e as piadas da Ellie.",
   "playthroughs": 1,
   "estHours": 20,
   "stages": [
     {
-      "title": "Campanha com os olhos abertos",
-      "body": "Jogue a história na dificuldade que quiser, até no Muito Leve. Vasculhe cada sala antes de seguir, porque quase tudo aqui é coleta. Tenha sempre uma faca improvisada no bolso para as portas trancadas. O que passar batido dá para buscar depois.",
+      "title": "Campanha e coletáveis",
+      "body": "Jogue em qualquer dificuldade, inclusive no Muito Leve. Explore cada sala antes de avançar, porque quase todas as conquistas são de coleta. Mantenha uma faca improvisada para as portas trancadas. Os itens ausentes podem ser obtidos depois.",
       "achievements": [
         "71d5d57326f5b8f1",
         "2143304396bed9b2",
@@ -26,7 +26,7 @@
     },
     {
       "title": "Cinco momentos da história",
-      "body": "São ações rápidas em pontos exatos da campanha, uma em Bill's Town, uma em Pittsburgh, uma em The Suburbs e duas em Tommy's Dam. Faça um save manual um pouco antes de cada uma. Se errar, reinicie o ponto de controle.",
+      "body": "Ações rápidas em pontos exatos da campanha: uma em Bill's Town, uma em Pittsburgh, uma em The Suburbs e duas em Tommy's Dam. Faça um save manual antes de cada uma. Em caso de erro, reinicie o ponto de controle.",
       "achievements": [
         "44d4de56b74c610b",
         "c87c609f99e09e9e",
@@ -38,7 +38,7 @@
     },
     {
       "title": "Armas e fabricação",
-      "body": "Vá fazendo junto com a campanha. Concentre as peças em uma arma só e fabrique cada item pelo menos uma vez assim que a receita abrir. As armas brancas são o que mais costuma sobrar para o fim.",
+      "body": "Conclua durante a campanha. Concentre as peças em uma única arma e fabrique cada item ao menos uma vez após liberar a receita. As armas brancas costumam ficar para o final.",
       "achievements": [
         "5d6eea83aff89166",
         "2c22acdebba9a201",
@@ -48,7 +48,7 @@
     },
     {
       "title": "Left Behind",
-      "body": "Com a campanha fechada, jogue a história extra da Ellie. Quase tudo acontece no shopping e em sequência, então siga a ordem abaixo. Colete também os 14 artefatos e as 14 conversas daqui.",
+      "body": "Após a campanha, jogue a história extra da Ellie. Quase tudo ocorre no shopping e em sequência; siga a ordem abaixo. Colete também os 14 artefatos e as 14 conversas.",
       "achievements": [
         "2a0b62cab5f059d9",
         "b1c7582cb4bdbe80",
@@ -61,7 +61,7 @@
     },
     {
       "title": "Limpeza final",
-      "body": "Estas três somam a campanha e Left Behind, por isso ficam por último. Abra a seleção de capítulo, veja o contador de cada trecho e volte só onde falta. Carregar um capítulo antigo esconde os seguintes, então guarde um save manual do fim da história para recuperar tudo.",
+      "body": "Estas três somam a campanha e Left Behind. Na seleção de capítulo, verifique o contador de cada trecho e retorne somente aos incompletos. Carregar um capítulo anterior oculta os seguintes; mantenha um save manual do fim da história.",
       "achievements": [
         "8b77f28f25db173c",
         "8e2d13fc783f696f",
@@ -99,11 +99,11 @@
       "online": false
     },
     "33d7ce435071bec5": {
-      "how": "Ache as 5 caixas de ferramentas vermelhas, na ordem da história. A seleção de capítulo não conta essa categoria, então anote você mesmo as que já pegou.",
+      "how": "Encontre as 5 caixas de ferramentas vermelhas, na ordem da história. A seleção de capítulo não mostra essa categoria; registre as que já coletou.",
       "steps": [
         "Bill's Town: arsenal do Bill, no porão da igreja, primeira sala à esquerda",
         "Pittsburgh: bancada da garagem dos caçadores, em \"Alone and Forsaken\"",
-        "The Suburbs: depósito dos esgotos, pouco depois da plataforma ligada",
+        "The Suburbs: depósito dos esgotos, pouco depois da plataforma ativada",
         "The University: Science Building, sala atrás da porta que pede faca",
         "Bus Depot: tenda médica grande, depois de sair da rodoviária"
       ],
@@ -168,7 +168,7 @@
       "online": false
     },
     "44d4de56b74c610b": {
-      "how": "Em Bill's Town, trecho \"High School Escape\", pegue o bilhete do Frank na casa onde está o carro. Entregue ao Bill, espere ele jogar fora e recolha do chão antes de empurrar o veículo.",
+      "how": "Em Bill's Town, trecho \"High School Escape\", pegue o bilhete do Frank na casa onde está o carro. Entregue-o ao Bill, espere ele descartá-lo e recolha do chão antes de empurrar o veículo.",
       "missable": false,
       "online": false
     },
@@ -178,7 +178,7 @@
       "online": false
     },
     "fb3aefb32ef01d3f": {
-      "how": "Nos esgotos de The Suburbs, leve a Ellie no estrado de madeira até o gerador. Assim que ela ligar, nade até o Henry e o Sam e suba na plataforma antes de ela partir. Perdeu, é só voltar ao ponto de controle.",
+      "how": "Nos esgotos de The Suburbs, leve a Ellie no estrado de madeira até o gerador. Assim que ela ativá-lo, nade até o Henry e o Sam e suba na plataforma antes da partida. Em caso de erro, retorne ao ponto de controle.",
       "missable": false,
       "online": false
     },
@@ -193,7 +193,7 @@
       "online": false
     },
     "5d6eea83aff89166": {
-      "how": "Fabrique os seis: kit médico, molotov, faca improvisada, melhoria de arma branca, bomba de pregos e bomba de fumaça. Dá para fechar de Pittsburgh em diante, conforme as receitas vão abrindo.",
+      "how": "Fabrique os seis itens: kit médico, molotov, faca improvisada, melhoria de arma branca, bomba de pregos e bomba de fumaça. Disponível a partir de Pittsburgh, conforme as receitas são liberadas.",
       "missable": false,
       "online": false
     },
@@ -214,7 +214,7 @@
       "online": false
     },
     "2a0b62cab5f059d9": {
-      "how": "Em \"Mallrats\", aceite o desafio da Riley e quebre as sete janelas do carro vermelho antes que ela acabe com o azul. Vá em volta no sentido anti-horário. Se ela estiver na última, recarregue.",
+      "how": "Em \"Mallrats\", aceite o desafio da Riley e quebre as sete janelas do carro vermelho antes que ela conclua o azul. Contorne no sentido anti-horário. Se ela estiver na última, recarregue.",
       "missable": false,
       "online": false
     },
@@ -229,17 +229,17 @@
       "online": false
     },
     "80b0d9d2f5a006fa": {
-      "how": "Em \"Fun and Games\", ganhe da Riley na guerra de pistolas de água, melhor de três. Encha a pistola, dê a volta por trás das prateleiras e pegue ela de lado. Se for perder a rodada, recarregue.",
+      "how": "Em \"Fun and Games\", vença a Riley na guerra de pistolas de água, melhor de três. Encha a pistola, contorne as prateleiras e acerte-a de lado. Se for perder a rodada, recarregue.",
       "missable": false,
       "online": false
     },
     "af668020bf9cc65b": {
-      "how": "Em \"The Enemy of My Enemy\", jogue tijolo ou garrafa perto dos caçadores para os infectados irem em cima deles. Um caçador precisa morrer para contar. Se eles limparem a sala sem briga, volte ao ponto de controle.",
+      "how": "Em \"The Enemy of My Enemy\", jogue tijolo ou garrafa perto dos caçadores para atrair os infectados até eles. Um caçador deve morrer. Se eles liberarem a sala sem perdas, retorne ao ponto de controle.",
       "missable": false,
       "online": false
     },
     "d8be398c779c55da": {
-      "how": "Termine Left Behind, a história da Ellie com a Riley, em qualquer dificuldade.",
+      "how": "Conclua Left Behind, a história da Ellie com a Riley, em qualquer dificuldade.",
       "missable": false,
       "online": false
     },
@@ -256,7 +256,7 @@
       "online": false
     },
     "8e2d13fc783f696f": {
-      "how": "São 54 conversas, 40 na campanha e 14 em Left Behind, e o jogo lista as 6 piadas junto com elas. Aperte o comando quando aparecer sobre alguém ou algum objeto e espere o papo acabar antes de sair andando.",
+      "how": "São 54 conversas, 40 na campanha e 14 em Left Behind, e o jogo lista as 6 piadas junto com elas. Pressione o comando quando aparecer sobre um personagem ou objeto e espere o fim da conversa antes de se afastar.",
       "missable": false,
       "online": false
     },
@@ -266,7 +266,7 @@
       "online": false
     },
     "0cc86a431a4a8154": {
-      "how": "Sai sozinha quando as outras 28 estiverem feitas. Se faltar algo, os contadores da seleção de capítulo mostram em que trecho voltar.",
+      "how": "Desbloqueada automaticamente quando as outras 28 estiverem feitas. Se faltar algo, os contadores da seleção de capítulo mostram em que trecho voltar.",
       "missable": false,
       "online": false
     }

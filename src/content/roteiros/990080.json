@@ -2,13 +2,13 @@
   "appId": 990080,
   "name": "Hogwarts Legacy",
   "updatedAt": "2026-12-24",
-  "summary": "Platina de paciência: 60 a 80 horas entre uma campanha completa e três começos curtos, um para cada outra casa. Quase nada se perde, só não dá para trocar de casa no mesmo personagem. O que mais pega são os 603 itens de coleção, as 95 Provas de Merlim e a Magia Ancestral nos 34 tipos de inimigo.",
+  "summary": "São de 60 a 80 horas entre uma campanha completa e três inícios curtos, um para cada outra casa. Quase nada pode ser perdido, mas não é possível trocar de casa no mesmo personagem. As mais demoradas são os 603 itens de coleção, as 95 Provas de Merlim e a Magia Ancestral nos 34 tipos de inimigo.",
   "playthroughs": 4,
   "estHours": 70,
   "stages": [
     {
       "title": "História principal",
-      "body": "Siga a história com a casa que você quiser e use Magia Ancestral em cada inimigo novo desde Hogsmeade. É o único cuidado importante. A primeira conquista de casa também sai aqui.",
+      "body": "Avance pela história com qualquer casa e use Magia Ancestral em cada novo inimigo desde Hogsmeade. A primeira conquista de casa é desbloqueada nesta etapa.",
       "achievements": [
         "PFA_1",
         "PFA_6",
@@ -25,12 +25,12 @@
         "PFA_13"
       ],
       "warnings": [
-        "Não dá para trocar de casa depois da Seleção."
+        "Não é possível trocar de casa após a Seleção."
       ]
     },
     {
       "title": "Feitiços e colegas",
-      "body": "Faça as tarefas dos professores para ter todos os feitiços. Depois feche as linhas da Natsai, da Poppy e do Sebastian, as do Deek e as corridas de vassoura. Termine com o resto das secundárias.",
+      "body": "Conclua as tarefas dos professores para aprender todos os feitiços. Em seguida, finalize as missões da Natsai, da Poppy, do Sebastian e do Deek, as corridas de vassoura e as demais missões secundárias.",
       "achievements": [
         "PFA_44",
         "PFA_33",
@@ -45,7 +45,7 @@
     },
     {
       "title": "Sala Precisa",
-      "body": "Compre sementes e receitas em Hogsmeade e deixe plantas e poções rodando. Enquanto isso, capture criaturas para o viveiro. Guarde material raro para a terceira melhoria.",
+      "body": "Compre sementes e receitas em Hogsmeade e mantenha a produção de plantas e poções. Em paralelo, capture criaturas para o viveiro. Guarde materiais raros para a terceira melhoria.",
       "achievements": [
         "PFA_28",
         "PFA_27",
@@ -57,7 +57,7 @@
     },
     {
       "title": "Combate",
-      "body": "Vá às arenas para o combo de 100 e limpe acampamentos com Petrificus Totalus. Compare a lista de inimigos com os que você já acertou com Magia Ancestral e procure os que faltam.",
+      "body": "Use as arenas para o combo de 100 e os acampamentos para Petrificus Totalus. Compare a lista de inimigos com os já atingidos por Magia Ancestral e localize os restantes.",
       "achievements": [
         "PFA_42",
         "PFA_36",
@@ -68,7 +68,7 @@
     },
     {
       "title": "Coleta do mapa",
-      "body": "Vá região por região com a vassoura, usando Revelio sem parar. Chamas de Flu, Provas de Merlim, masmorras e estátuas na mesma passada. As coleções fecham por último.",
+      "body": "Percorra cada região com a vassoura, usando Revelio com frequência. Conclua Chamas de Flu, Provas de Merlim, masmorras e estátuas na mesma visita. As coleções são concluídas por último.",
       "achievements": [
         "PFA_35",
         "PFA_21",
@@ -80,12 +80,12 @@
         "PFA_22"
       ],
       "warnings": [
-        "Ao aceitar a missão das borboletas em Hogsmeade, termine logo: seguir outras borboletas antes pode fazer você perder uma conjuração."
+        "Conclua a missão das borboletas em Hogsmeade logo após aceitá-la: seguir outras borboletas antes pode causar a perda de uma conjuração."
       ]
     },
     {
       "title": "Nível 40 e Taça das Casas",
-      "body": "Com o mapa limpo você já deve estar perto do 40. Faça a missão da taça no nível 34 em diante e gaste todos os talentos.",
+      "body": "Com o mapa concluído, o nível fica próximo de 40. Faça a missão da taça a partir do nível 34 e gaste todos os talentos.",
       "achievements": [
         "PFA_14",
         "PFA_45",
@@ -95,7 +95,7 @@
     },
     {
       "title": "As outras três casas",
-      "body": "Crie um personagem para cada casa que falta e vá só pela história até a Câmara do Mapa. São umas 2 horas por personagem, sem precisar de secundária nenhuma.",
+      "body": "Crie um personagem para cada casa restante e avance somente pela história até a Câmara do Mapa. São cerca de 2 horas por personagem, sem missões secundárias.",
       "achievements": [
         "PFA_2",
         "PFA_3",
@@ -107,32 +107,32 @@
   ],
   "achievements": {
     "PFA_1": {
-      "how": "Jogue a introdução e passe pela Cerimônia de Seleção. Não tem como perder.",
+      "how": "Jogue a introdução e passe pela Cerimônia de Seleção. Não pode ser perdida.",
       "missable": false,
       "online": false
     },
     "PFA_2": {
-      "how": "Escolha a Sonserina na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Pulando diálogos e secundárias, dá umas 2 horas.",
+      "how": "Escolha a Sonserina na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Pulando diálogos e secundárias, dá cerca de 2 horas.",
       "missable": true,
-      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
+      "when": "A casa é escolhida na Cerimônia de Seleção e não pode ser alterada. Fica indisponível nesta partida com outra casa.",
       "online": false
     },
     "PFA_3": {
       "how": "Escolha a Lufa-Lufa na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. É a casa menos escolhida entre os jogadores da Steam, então quase sempre sobra para um personagem extra.",
       "missable": true,
-      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
+      "when": "A casa é escolhida na Cerimônia de Seleção e não pode ser alterada. Fica indisponível nesta partida com outra casa.",
       "online": false
     },
     "PFA_4": {
-      "how": "Escolha a Grifinória na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Se for um personagem extra, vá só de missão principal e leva umas 2 horas.",
+      "how": "Escolha a Grifinória na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Se for um personagem extra, vá só de missão principal e leva cerca de 2 horas.",
       "missable": true,
-      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
+      "when": "A casa é escolhida na Cerimônia de Seleção e não pode ser alterada. Fica indisponível nesta partida com outra casa.",
       "online": false
     },
     "PFA_5": {
-      "how": "Escolha a Corvinal na Cerimônia de Seleção e avance a história até entrar na Câmara do Mapa, depois da missão \"Jackdaw's Rest\". A casa não muda depois, então cada uma pede um personagem próprio. Num personagem extra, ignore tudo que não for missão principal e fecha em umas 2 horas.",
+      "how": "Escolha a Corvinal na Cerimônia de Seleção e avance até entrar na Câmara do Mapa, após a missão \"Jackdaw's Rest\". A casa não pode ser alterada; cada uma exige um personagem próprio. Com um personagem extra, faça somente as missões principais e conclua em cerca de 2 horas.",
       "missable": true,
-      "when": "A casa é escolhida na Cerimônia de Seleção e não muda: com outra casa nesta partida, perde.",
+      "when": "A casa é escolhida na Cerimônia de Seleção e não pode ser alterada. Fica indisponível nesta partida com outra casa.",
       "online": false
     },
     "PFA_6": {
@@ -146,7 +146,7 @@
       "online": false
     },
     "PFA_8": {
-      "how": "Conheça Charles Rookwood na Câmara do Mapa. Sai na missão principal \"Percival Rackham's Trial\".",
+      "how": "Conheça Charles Rookwood na Câmara do Mapa. Desbloqueada na missão principal \"Percival Rackham's Trial\".",
       "missable": false,
       "online": false
     },
@@ -166,7 +166,7 @@
       "online": false
     },
     "PFA_11": {
-      "how": "Veja todas as memórias da Penseira. Elas vêm com a missão principal, sem coleta extra.",
+      "how": "Veja todas as memórias da Penseira. Elas fazem parte da missão principal.",
       "missable": false,
       "online": false
     },
@@ -181,12 +181,12 @@
       "online": false
     },
     "PFA_14": {
-      "how": "Depois dos créditos ainda tem jogo: faça \"Weasley's Watchful Eye\" e, no nível 34, \"The House Cup\". A conquista sai quando sua casa leva a taça.",
+      "how": "Após os créditos ainda tem jogo: faça \"Weasley's Watchful Eye\" e, no nível 34, \"The House Cup\". A conquista é desbloqueada quando sua casa leva a taça.",
       "missable": false,
       "online": false
     },
     "PFA_15": {
-      "how": "Termine as 7 missões da Natsai Onai.",
+      "how": "Conclua as 7 missões da Natsai Onai.",
       "missable": false,
       "online": false
     },
@@ -196,12 +196,12 @@
       "online": false
     },
     "PFA_17": {
-      "how": "Termine as 8 missões da Poppy Sweeting.",
+      "how": "Conclua as 8 missões da Poppy Sweeting.",
       "missable": false,
       "online": false
     },
     "PFA_18": {
-      "how": "Termine as 9 missões do Sebastian Sallow. Vá fazendo uma por vez conforme aparecerem no diário.",
+      "how": "Conclua as 9 missões do Sebastian Sallow, conforme surgirem no diário.",
       "missable": false,
       "online": false
     },
@@ -211,7 +211,7 @@
         "Faça a aula de voo, na história",
         "Compre uma vassoura na loja Spintwitches por 600",
         "Corra a primeira pista e fale com Albie Weekes para melhorar a vassoura",
-        "Repita entre uma corrida e outra, e a última fica bem mais fácil"
+        "Repita entre uma corrida e outra, e a última fica muito mais fácil"
       ],
       "missable": false,
       "online": false
@@ -222,14 +222,14 @@
       "online": false
     },
     "PFA_21": {
-      "how": "Feche todos os níveis de um desafio. Qualquer um serve, e sai naturalmente jogando.",
+      "how": "Conclua todos os níveis de um desafio. Qualquer um é válido.",
       "missable": false,
       "online": false
     },
     "PFA_22": {
-      "how": "Complete todas as coleções, um total de 603 itens entre inimigos, aparências, páginas, características, varinhas e conjurações. Pegue as recompensas dos desafios, porque muitas entram na conta. Há relatos de contador travado, principalmente no PS5, então vá conferindo.",
+      "how": "Complete todas as coleções, um total de 603 itens entre inimigos, aparências, páginas, características, varinhas e conjurações. Resgate as recompensas dos desafios, porque muitas contam. Há relatos de contador travado, principalmente no PS5; verifique o progresso com frequência.",
       "steps": [
-        "Termine história, secundárias e desafios",
+        "Conclua história, secundárias e desafios",
         "Resgate todas as recompensas no menu de desafios",
         "Veja em Coleções qual categoria falta",
         "Use Revelio em cada sala e área nova",
@@ -239,7 +239,7 @@
       "online": false
     },
     "PFA_23": {
-      "how": "Use Magia Ancestral pela primeira vez. Vem na história, na missão \"Secrets of the Restricted Section\".",
+      "how": "Use Magia Ancestral pela primeira vez. Desbloqueada na história, na missão \"Secrets of the Restricted Section\".",
       "missable": false,
       "online": false
     },
@@ -249,28 +249,28 @@
       "online": false
     },
     "PFA_25": {
-      "how": "Atordoe 10 inimigos com mandrágoras. Leve várias de uma vez e solte uma no meio de um acampamento cheio.",
+      "how": "Atordoe 10 inimigos com mandrágoras. Leve várias e use uma no centro de um acampamento cheio.",
       "steps": [
         "Compre a semente na Dogweed and Deathcap",
         "Plante em um vaso pequeno na Sala Precisa",
-        "Espere uns 10 minutos e colha",
+        "Espere cerca de 10 minutos e colha",
         "Use perto de um grupo de inimigos"
       ],
       "missable": false,
       "online": false
     },
     "PFA_26": {
-      "how": "Crie filhotes das 12 criaturas que se reproduzem no viveiro. A fênix fica de fora. Vá capturando para o viveiro sempre que passar por uma toca, para não ter que voltar.",
+      "how": "Crie filhotes das 12 criaturas que se reproduzem no viveiro. A fênix não conta. Capture criaturas para o viveiro sempre que passar por uma toca.",
       "missable": false,
       "online": false
     },
     "PFA_27": {
-      "how": "Prepare pelo menos uma de cada poção. As receitas que faltarem você compra na J. Pippin's, em Hogsmeade. Cada preparo leva tempo real, então deixe rodando enquanto faz outra coisa na Sala Precisa.",
+      "how": "Prepare pelo menos uma de cada poção. As receitas que faltarem você compra na J. Pippin's, em Hogsmeade. Cada preparo leva tempo real, então deixe rodando enquanto faz outro item na Sala Precisa.",
       "missable": false,
       "online": false
     },
     "PFA_28": {
-      "how": "Cultive os 8 tipos de planta. As sementes vêm da The Magic Neep e da Dogweed and Deathcap. Plante na Sala Precisa e espere crescer.",
+      "how": "Cultive os 8 tipos de planta. As sementes são vendidas na The Magic Neep e na Dogweed and Deathcap. Plante na Sala Precisa e aguarde o crescimento.",
       "missable": false,
       "online": false
     },
@@ -285,12 +285,12 @@
       "online": false
     },
     "PFA_31": {
-      "how": "Chegue ao nível 40 e gaste os 36 pontos de talento. Se não aparecer na hora, mude de área ou recarregue o save.",
+      "how": "Atinja o nível 40 e gaste os 36 pontos de talento. Se a conquista não aparecer, mude de área ou recarregue o save.",
       "missable": false,
       "online": false
     },
     "PFA_32": {
-      "how": "Chegue ao topo do escritório do diretor. Dá para entrar durante a missão \"The Polyjuice Plot\" ou subir a torre mais alta por fora, até a sacada. Alohomora no nível 3 também abre caminho por dentro.",
+      "how": "Chegue ao topo do escritório do diretor. É possível entrar durante a missão \"The Polyjuice Plot\" ou subir a torre mais alta por fora, até a sacada. Alohomora no nível 3 também abre caminho por dentro.",
       "missable": false,
       "online": false
     },
@@ -305,7 +305,7 @@
       "online": false
     },
     "PFA_35": {
-      "how": "Ache um grupo de borboletas e siga até elas pararem em círculo. Lance Revelio ali e abra o baú.",
+      "how": "Encontre um grupo de borboletas e siga até elas pararem em círculo. Lance Revelio ali e abra o baú.",
       "missable": false,
       "online": false
     },
@@ -315,7 +315,7 @@
       "online": false
     },
     "PFA_37": {
-      "how": "Complete as 95 Provas de Merlim. Aprenda todos os feitiços antes, senão algumas ficam para depois, e vá limpando uma região por vez.",
+      "how": "Complete as 95 Provas de Merlim. Aprenda todos os feitiços antes, exigidos em algumas delas, e conclua uma região por vez.",
       "missable": false,
       "online": false
     },
@@ -330,7 +330,7 @@
       "online": false
     },
     "PFA_40": {
-      "how": "Ache as 33 estátuas de seminviso. A missão \"The Man Behind the Moons\" apresenta a coleta e usa as estátuas para melhorar o Alohomora até o nível 3.",
+      "how": "Encontre as 33 estátuas de seminviso. A missão \"The Man Behind the Moons\" apresenta a coleta e usa as estátuas para melhorar o Alohomora até o nível 3.",
       "missable": false,
       "online": false
     },
@@ -363,7 +363,7 @@
       "online": false
     },
     "PFA_45": {
-      "how": "Chegue ao nível 40, o máximo. Se sobrar nível depois de limpar o mapa, repita as arenas de batalha para ganhar experiência.",
+      "how": "Atinja o nível 40, o máximo. Se sobrar nível depois de limpar o mapa, repita as arenas de batalha para ganhar experiência.",
       "missable": false,
       "online": false
     }

@@ -2,25 +2,25 @@
   "appId": 264710,
   "name": "Subnautica",
   "updatedAt": "2026-12-24",
-  "summary": "Uma campanha só, em Sobrevivência ou Liberdade, dá conta das 17 conquistas, e quase todas seguem a história. As duas que pegam são chocar o peixe-fofo e enviar a cápsula do tempo antes de decolar. O Acheev registra mediana de 109 horas de jogo entre quem completou, mas isso é tempo total jogado, não a duração do roteiro.",
+  "summary": "Uma única campanha, em Sobrevivência ou Liberdade, cobre as 17 conquistas, e quase todas seguem a história. As duas que exigem atenção são chocar o peixe-fofo e enviar a cápsula do tempo antes da decolagem. O Acheev registra mediana de 109 horas entre quem completou, referente ao tempo total jogado, não à duração do roteiro.",
   "playthroughs": 1,
   "estHours": null,
   "stages": [
     {
       "title": "Do raso ao Seamoth",
-      "body": "Jogue em Sobrevivência ou Liberdade, porque o Criativo não libera conquistas. Explore perto da cápsula, monte uma base pequena com escotilha e escaneie destroços até ter o Seamoth.",
+      "body": "Jogue em Sobrevivência ou Liberdade, porque o Criativo não libera conquistas. Explore perto da cápsula, construa uma base com escotilha e escaneie destroços até obter o Seamoth.",
       "achievements": [
         "DiveForTheVeryFirstTime",
         "BuildBase",
         "BuildSeamoth"
       ],
       "warnings": [
-        "Não use o modo Criativo: ele não dá conquistas."
+        "O modo Criativo não libera conquistas."
       ]
     },
     {
       "title": "Ilhas e Aurora",
-      "body": "Visite a ilha montanhosa e a ilha flutuante. Quando o reator da Aurora explodir, vá com proteção contra radiação, conserte tudo e escaneie os P.R.A.W.N. na mesma viagem.",
+      "body": "Visite a ilha montanhosa e a ilha flutuante. Após a explosão do reator da Aurora, vá com proteção contra radiação, faça os reparos e escaneie os P.R.A.W.N. na mesma viagem.",
       "achievements": [
         "FindPrecursorGun",
         "FindDegasiFloatingIslandsBase",
@@ -31,7 +31,7 @@
     },
     {
       "title": "Rastro da Degasi e Cyclops",
-      "body": "Siga para as bases fundas da Degasi, primeiro a de 300 metros e depois a de 500. Junte os fragmentos do Cyclops para a descida seguinte. Traga o ovo de peixe-fofo e deixe chocando.",
+      "body": "Siga para as bases profundas da Degasi, primeiro a de 300 metros e depois a de 500. Reúna os fragmentos do Cyclops para a próxima descida. Colete o ovo de peixe-fofo e inicie a incubação.",
       "achievements": [
         "FindDegasiJellyshroomCavesBase",
         "FindDegasiDeepGrandReefBase",
@@ -39,12 +39,12 @@
         "HatchCutefish"
       ],
       "warnings": [
-        "Existem só cinco ovos de peixe-fofo e o animal precisa ser solto antes do lançamento final."
+        "Existem somente cinco ovos de peixe-fofo, e o animal deve ser solto antes do lançamento final."
       ]
     },
     {
       "title": "Rio Perdido e zona de lava",
-      "body": "Leve o Cyclops ou o P.R.A.W.N. bem melhorado. Passe pela pesquisa de doença, pela Usina Térmica e pela contenção, pegando as tábuas no caminho. Termine com a cura.",
+      "body": "Use o Cyclops ou o P.R.A.W.N. com melhorias avançadas. Visite a pesquisa de doença, a Usina Térmica e a contenção, coletando as tábuas do caminho. Conclua com a cura.",
       "achievements": [
         "FindPrecursorLostRiverFacility",
         "FindPrecursorLavaCastleFacility",
@@ -55,14 +55,14 @@
     },
     {
       "title": "Cápsula e decolagem",
-      "body": "Desligue a arma alienígena e construa o Neptune. Faça um save manual dentro do foguete, envie a cápsula do tempo e só então decole.",
+      "body": "Desative a arma alienígena e construa o Neptune. Faça um save manual dentro do foguete, envie a cápsula do tempo e, em seguida, decole.",
       "achievements": [
         "DeployTimeCapsule",
         "LaunchRocket"
       ],
       "warnings": [
-        "Decolar encerra a história. Sem um save anterior, a cápsula do tempo fica para trás.",
-        "Confira antes se o reator da Aurora foi consertado e se o peixe-fofo foi solto."
+        "A decolagem encerra a história. Sem um save anterior, a cápsula do tempo fica indisponível.",
+        "Antes de decolar, verifique o reparo do reator da Aurora e a soltura do peixe-fofo."
       ]
     }
   ],
@@ -73,7 +73,7 @@
       "online": false
     },
     "BuildBase": {
-      "how": "Fabrique o Habitat Builder, monte qualquer módulo de base e coloque uma escotilha nele. A prata que você precisa costuma aparecer entre 60 e 90 metros.",
+      "how": "Fabrique o Habitat Builder, monte qualquer módulo de base e instale uma escotilha. A prata necessária costuma aparecer entre 60 e 90 metros.",
       "missable": false,
       "online": false
     },
@@ -88,7 +88,7 @@
       "online": false
     },
     "RepairAuroraReactor": {
-      "how": "Depois que o reator explodir, entre na Aurora e solde todas as rachaduras. A conquista vem ao fechar a última. O final do jogo não obriga este conserto, então não esqueça.",
+      "how": "Após a explosão do reator, entre na Aurora e solde todas as rachaduras. Desbloqueada ao reparar a última. O final do jogo não exige este reparo; conclua-o antes.",
       "steps": [
         "Leve traje antirradiação, ferramenta de reparo e cortador a laser.",
         "Se puder, leve também o canhão de propulsão.",
@@ -109,12 +109,12 @@
       "online": false
     },
     "FindDegasiJellyshroomCavesBase": {
-      "how": "Desça às cavernas de coguléia, por volta de 300 metros, e entre na base abandonada. Pegue todos os PDAs, porque a conquista vem com o registro de Bart Torgal chamado Stalker Teeth.",
+      "how": "Desça às cavernas de coguléia, por volta de 300 metros, e entre na base abandonada. Colete todos os PDAs: o registro de Bart Torgal chamado Stalker Teeth concede a conquista.",
       "missable": false,
       "online": false
     },
     "FindDegasiDeepGrandReefBase": {
-      "how": "A base fica nas profundezas dos grandes recifes, a uns 500 metros. Pegue os PDAs até achar o registro Risk Taking, que dá a conquista. Cuidado com os Crabsquids e aproveite para levar o ovo de peixe-fofo que está no chão.",
+      "how": "A base fica nas profundezas dos grandes recifes, a cerca de 500 metros. Colete os PDAs até encontrar o registro Risk Taking, que concede a conquista. Atenção aos Crabsquids. Leve também o ovo de peixe-fofo que está no chão.",
       "missable": false,
       "online": false
     },
@@ -124,7 +124,7 @@
       "online": false
     },
     "HatchCutefish": {
-      "how": "Pegue um ovo de peixe-fofo, choque e solte o bichinho. Só existem cinco ovos no mapa, então guarde um reserva se conseguir.",
+      "how": "Colete um ovo de peixe-fofo, incube-o e solte o animal. Há somente cinco ovos no mapa; guarde um reserva, se possível.",
       "steps": [
         "Pegue o ovo na base da Degasi dos grandes recifes.",
         "Na sua base, construa um Alien Containment com escotilha: 5 vidros, 4 titânios e 1 quartzo.",
@@ -132,11 +132,11 @@
         "Leve o peixe-fofo no inventário, saia da base, solte na água e interaja com ele."
       ],
       "missable": true,
-      "when": "Só há cinco ovos no mapa, e a decolagem encerra o save: solte o peixe-fofo antes disso.",
+      "when": "Há somente cinco ovos no mapa, e a decolagem encerra o save. Solte o peixe-fofo antes.",
       "online": false
     },
     "FindPrecursorLostRiverFacility": {
-      "how": "Entre no Rio Perdido pela Blood Kelp Trench ou pela Bulb Zone, com Cyclops ou um P.R.A.W.N. ou Seamoth bem melhorado. A conquista vem ao entrar na Instalação de Pesquisa Sobre Doença.",
+      "how": "Entre no Rio Perdido pela Blood Kelp Trench ou pela Bulb Zone, com Cyclops ou um P.R.A.W.N. ou Seamoth com melhorias avançadas. Desbloqueada ao entrar na Instalação de Pesquisa Sobre Doença.",
       "missable": false,
       "online": false
     },
@@ -146,7 +146,7 @@
       "online": false
     },
     "FindPrecursorPrisonFacility": {
-      "how": "Use a tábua azul para entrar na Instalação de Contenção Primária, nos lagos de lava, a uns 1.400 metros. Siga até os ovos do Imperador do Mar se a conquista não vier na entrada.",
+      "how": "Use a tábua azul para entrar na Instalação de Contenção Primária, nos lagos de lava, a cerca de 1.400 metros. Siga até os ovos do Imperador do Mar se a conquista não vier na entrada.",
       "missable": false,
       "online": false
     },
@@ -164,7 +164,7 @@
     "DeployTimeCapsule": {
       "how": "Construa o foguete Neptune, crie sua própria cápsula do tempo dentro dele e envie pela cabine antes da decolagem. Achar a cápsula de outro jogador não conta.",
       "missable": true,
-      "when": "Só na cabine do Neptune, antes de decolar. Depois do lançamento o save acaba.",
+      "when": "Somente na cabine do Neptune, antes da decolagem, que encerra o save.",
       "online": false
     },
     "LaunchRocket": {

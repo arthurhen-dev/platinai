@@ -2,13 +2,13 @@
   "appId": 641990,
   "name": "The Escapists 2",
   "updatedAt": "2026-12-24",
-  "summary": "São 58 conquistas: 40 do jogo base e 18 de três prisões vendidas como DLC. Muita coisa sai só vivendo a rotina da cadeia antes de fugir. O que mais pega são as que dependem de gente, como vencer 10 partidas Versus on-line, e os contadores de favores e nocautes.",
+  "summary": "São 58 conquistas: 40 do jogo base e 18 de três prisões vendidas como DLC. Muitas ocorrem na rotina da prisão, antes da fuga. As mais demoradas dependem de outros jogadores, como vencer 10 partidas Versus online, e os contadores de favores e nocautes.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Centre Perks 2.0: rotina e atributos",
-      "body": "Fique alguns dias nesta prisão antes de fugir. Siga a rotina, pegue favores, marque paredes e use o tempo livre na academia e na biblioteca. Faça os três dias sem suspeita logo no começo, antes de aprontar.",
+      "body": "Permaneça alguns dias nesta prisão antes de fugir. Siga a rotina, aceite favores, marque paredes e use o tempo livre na academia e na biblioteca. Conclua os três dias sem suspeita logo no início.",
       "achievements": [
         "AllModCons",
         "ArtfulDodger",
@@ -23,12 +23,12 @@
         "SoapOnARope"
       ],
       "warnings": [
-        "Boas Intenções vale em uma única sessão: se a suspeita subir ou você sair, os três dias recomeçam."
+        "Boas Intenções deve ser concluída em uma única sessão. Se a suspeita subir ou você sair, os três dias recomeçam."
       ]
     },
     {
-      "title": "Confusão e fuga",
-      "body": "Terminada a parte de bom moço, é hora de brigar, provocar os cães e bater em guarda com bolo. Passe uns dias na solitária e depois fuja.",
+      "title": "Conflitos e fuga",
+      "body": "Após os objetivos de bom comportamento, participe de brigas, provoque os cães e acerte um guarda com um bolo. Passe alguns dias na solitária e, em seguida, fuja.",
       "achievements": [
         "DrLove",
         "TheCakeIsALie",
@@ -38,12 +38,12 @@
         "HolidayBlues"
       ],
       "warnings": [
-        "Brigar e perder leva o contrabando que estiver com você. Guarde o que importa antes."
+        "Perder uma briga elimina o contrabando que estiver com você. Guarde os itens importantes antes."
       ]
     },
     {
       "title": "Trabalhos em quatro prisões",
-      "body": "Vá passando pela H.M.P. Offshore, Area 17 e U.S.S. Anomaly fazendo os trabalhos que faltam. Em cada uma, resolva a conquista própria do lugar e só então fuja.",
+      "body": "Conclua os trabalhos restantes na H.M.P. Offshore, na Area 17 e no U.S.S. Anomaly. Em cada uma, obtenha a conquista própria do local antes de fugir.",
       "achievements": [
         "MansBestFriend",
         "CallOfSnooty",
@@ -58,7 +58,7 @@
     },
     {
       "title": "Restante das prisões do jogo base",
-      "body": "Feche as clássicas que faltam e as três de transporte. Varie o método de fuga para chegar às 7 fugas especiais, e complete aqui os contadores.",
+      "body": "Conclua as prisões clássicas restantes e as três de transporte. Varie o método de fuga para obter as 7 fugas especiais e complete os contadores.",
       "achievements": [
         "EscapingIsMyForte",
         "ACampDeparture",
@@ -75,7 +75,7 @@
     },
     {
       "title": "Com outras pessoas",
-      "body": "Chame um amigo para tudo de uma vez: a área de dois jogadores, o duelo de espadas e as partidas on-line. As 10 vitórias no Versus são o que mais demora.",
+      "body": "Convide um amigo para a área de dois jogadores, o duelo de espadas e as partidas online. As 10 vitórias no Versus são as mais demoradas.",
       "achievements": [
         "ToMeToYou",
         "IAmYourFather",
@@ -87,7 +87,7 @@
     },
     {
       "title": "Prisões dos DLCs",
-      "body": "Cada DLC é uma prisão com fuga de um jogador, fuga de dois, duas missões e uma brincadeira. Faça as missões e a brincadeira antes de fugir.",
+      "body": "Cada DLC é uma prisão com fuga de um jogador, fuga de dois, duas missões e uma ação opcional. Conclua as missões e a ação antes de fugir.",
       "achievements": [
         "WhatItDoesInTheShadowsDLC02",
         "BumpInTheNightDLC02",
@@ -123,7 +123,7 @@
       "online": null
     },
     "GoodIntentions": {
-      "how": "Passe 3 dias seguidos do jogo com a suspeita em zero, sem fechar a partida. Siga a rotina no horário, não brigue e não mexa em mesas.",
+      "how": "Passe 3 dias seguidos do jogo com a suspeita em zero, sem fechar a partida. Siga a rotina no horário, não brigue e não reviste mesas.",
       "missable": false,
       "online": null
     },
@@ -148,7 +148,7 @@
       "online": null
     },
     "CriminalMastermind": {
-      "how": "Chegue a 100 de Intelecto na estante da biblioteca. Segure o botão para subir a barra e mantenha ela dentro da área que se move.",
+      "how": "Atinja 100 de Intelecto na estante da biblioteca. Segure o botão para subir a barra e mantenha-a dentro da área móvel.",
       "missable": false,
       "online": null
     },
@@ -158,17 +158,17 @@
       "online": null
     },
     "KeepItClean": {
-      "how": "Marque 200 lugares com o X vermelho. Vá marcando tudo enquanto segue a rotina e nem vai perceber.",
+      "how": "Marque 200 locais com o X vermelho. Faça as marcações durante a rotina.",
       "missable": false,
       "online": null
     },
     "SoapOnARope": {
-      "how": "Some 3 dias no chuveiro. Na Centre Perks 2.0, fique lá da chamada da manhã até a da noite, durma na cela e repita.",
+      "how": "Acumule 3 dias no chuveiro. Na Centre Perks 2.0, fique lá da chamada da manhã até a da noite, durma na cela e repita.",
       "missable": false,
       "online": null
     },
     "DrLove": {
-      "how": "Perca uma briga para um guarda ou detento. O médico aparece e carrega você para a enfermaria.",
+      "how": "Perca uma briga para um guarda ou detento. O médico leva você para a enfermaria.",
       "missable": false,
       "online": null
     },
@@ -188,7 +188,7 @@
       "online": null
     },
     "AreYouLonesomeTonight": {
-      "how": "Some 3 dias na solitária. Não descasque batatas, porque isso encurta a pena. Quando sair, renda-se de novo para voltar.",
+      "how": "Acumule 3 dias na solitária. Não descasque batatas, porque isso encurta a pena. Quando sair, renda-se de novo para voltar.",
       "missable": false,
       "online": null
     },
@@ -198,7 +198,7 @@
       "online": null
     },
     "MansBestFriend": {
-      "how": "Agrade um cachorro até a opinião dele sobre você ficar alta. O trabalho no canil, na H.M.P. Offshore, é o jeito indicado.",
+      "how": "Agrade um cachorro até elevar a opinião dele sobre você. O trabalho no canil, na H.M.P. Offshore, é o mais indicado.",
       "missable": false,
       "online": null
     },
@@ -208,7 +208,7 @@
       "online": null
     },
     "DryingOut": {
-      "how": "Fuja da H.M.P. Offshore por qualquer método. Se for do jeito do golfinho, já leva Call of Snooty junto.",
+      "how": "Fuja da H.M.P. Offshore por qualquer método. Se for da forma do golfinho, já leva Call of Snooty junto.",
       "missable": false,
       "online": null
     },
@@ -223,7 +223,7 @@
       "online": null
     },
     "TheNakedChef": {
-      "how": "Consiga o trabalho da cozinha na U.S.S. Anomaly ou na K.A.P.O.W. Camp, tire o uniforme e faça a cota, que é de 4 tortas.",
+      "how": "Obtenha o trabalho da cozinha na U.S.S. Anomaly ou na K.A.P.O.W. Camp, tire o uniforme e faça a cota, que é de 4 tortas.",
       "missable": false,
       "online": null
     },
@@ -239,7 +239,7 @@
         "H.M.P. Offshore: marcenaria e canil.",
         "Area 17: encanamento e ferraria.",
         "U.S.S. Anomaly: fazenda, mineração, engenharia e cozinha.",
-        "Se a vaga já tiver dono, prenda ele na conversa durante o horário de trabalho. Ele perde a cota e a vaga abre."
+        "Se a vaga já estiver ocupada, mantenha o detento em conversa durante o horário de trabalho. Ele perde a cota e a vaga é liberada."
       ],
       "missable": false,
       "online": null
@@ -270,7 +270,7 @@
       "online": null
     },
     "TheMobileEscapist": {
-      "how": "Fuja das 3 prisões de transporte que vêm no jogo base.",
+      "how": "Fuja das 3 prisões de transporte incluídas no jogo base.",
       "missable": false,
       "online": null
     },
@@ -280,17 +280,17 @@
       "online": null
     },
     "TellMeWhatsYourFavour": {
-      "how": "Aceite favores dos detentos com exclamação verde; dá para ter até 6 ao mesmo tempo. Use os itens com fundo de cor especial, que são os do favor.",
+      "how": "Aceite favores dos detentos com exclamação verde; é possível ter até 6 ao mesmo tempo. Use os itens com fundo de cor especial, que são os do favor.",
       "missable": false,
       "online": null
     },
     "BadIntentions": {
-      "how": "Nocauteie 100 detentos no total. Use uma arma razoável, mas nada precioso: se você cair, perde o contrabando.",
+      "how": "Nocauteie 100 detentos no total. Use uma arma razoável, mas de baixo valor: uma derrota elimina o contrabando.",
       "missable": false,
       "online": null
     },
     "Bad Intentions2": {
-      "how": "Nocauteie 50 guardas no total. Vá com arma e roupa decentes, sem investir demais, porque perder a briga leva tudo embora.",
+      "how": "Nocauteie 50 guardas no total. Use arma e roupa razoáveis, de baixo valor, porque uma derrota elimina os itens.",
       "missable": false,
       "online": null
     },
@@ -315,7 +315,7 @@
       "online": true
     },
     "OnlineEnforcer": {
-      "how": "Vença 10 partidas no modo Versus on-line. Se não achar gente, combine com amigos.",
+      "how": "Vença 10 partidas no modo Versus online. Se não houver jogadores disponíveis, combine com amigos.",
       "missable": false,
       "online": true
     },
@@ -390,7 +390,7 @@
       "online": null
     },
     "00005F": {
-      "how": "Na Dungeons and Duct Tape, ache o trono real e use.",
+      "how": "Na Dungeons and Duct Tape, encontre o trono real e use-o.",
       "missable": false,
       "online": null
     },

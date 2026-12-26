@@ -2,13 +2,13 @@
   "appId": 815370,
   "name": "Green Hell",
   "updatedAt": "2026-12-23",
-  "summary": "São duas partes: a história com suas provas de sobrevivência e a campanha Spirits of Amazonia, com três tribos para conquistar. A parte da história leva 25 horas ou mais, e o resto soma em cima disso. O que mais pega é terminar na dificuldade Green Hell, em que morrer apaga tudo.",
+  "summary": "São duas partes: a história com as provas de sobrevivência e a campanha Spirits of Amazonia, com três tribos. A história leva 25 horas ou mais, além do restante. A mais difícil é concluir na dificuldade Green Hell, em que a morte apaga o progresso.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
       "title": "Tutorial e primeiras noites",
-      "body": "Faça o tutorial e depois comece a história na dificuldade Bem-vindo à Selva. Fogo, abrigo, ferramenta e primeira noite saem sozinhos. Já deixe os contadores de caminhada e sanguessugas correndo.",
+      "body": "Conclua o tutorial e inicie a história na dificuldade Bem-vindo à Selva. Fogo, abrigo, ferramenta e primeira noite são naturais. Os contadores de caminhada e sanguessugas avançam em paralelo.",
       "achievements": [
         "ACH_TUTORIAL",
         "ACH_SAFE_WATER",
@@ -25,7 +25,7 @@
     },
     {
       "title": "História e os dois finais",
-      "body": "Siga as quatro ayahuascas, lendo todo papel e marcando lugares no mapa. Pegue o saco de ouro na mina. No Research Lab Camp, faça um save, veja o final bom com o ouro na mochila e recarregue para o final ruim.",
+      "body": "Conclua as quatro ayahuascas, leia todos os documentos e marque os locais no mapa. Colete o saco de ouro na mina. No Research Lab Camp, salve, veja o final bom com o ouro na mochila e recarregue para o final ruim.",
       "achievements": [
         "ACH_AYAHUASKA",
         "ACH_WILLSON",
@@ -39,14 +39,14 @@
         "ACH_BAD_ENDING"
       ],
       "warnings": [
-        "Pegue o cogumelo verde antes da quarta ayahuasca.",
+        "Colete o cogumelo verde antes da quarta ayahuasca.",
         "Faça um save separado no Research Lab Camp antes de escolher o final.",
-        "Se deixar o saco de ouro guardado na base, busque antes de terminar."
+        "Se o saco de ouro estiver guardado na base, busque-o antes de concluir."
       ]
     },
     {
       "title": "Sobrevivência e coleções",
-      "body": "Agora use um save tranquilo para caça, pesca, plantio e doenças. Salve antes das maluquices, como carne humana ou juntar todas as doenças. A fogueira de 5 dias combina com ficar na base cuidando das plantas.",
+      "body": "Use um save separado para caça, pesca, plantio e doenças. Salve antes das ações de risco, como comer carne humana ou reunir todas as doenças. A fogueira de 5 dias pode ser feita durante o cuidado das plantas.",
       "achievements": [
         "ACH_KING_OF_THE_JUNGLE",
         "ACH_FISHING",
@@ -70,7 +70,7 @@
     },
     {
       "title": "Desafios e regras especiais",
-      "body": "Complete os 7 desafios do menu e aproveite o Blacksmith para a armadura de metal. Depois faça uma partida de sobrevivência na dificuldade Rei da Selva sem matar nada; se só comer planta e seguir até o dia 25, sai Vegano também.",
+      "body": "Conclua os 7 desafios do menu e use o Blacksmith para a armadura de metal. Em seguida, jogue uma partida de sobrevivência na dificuldade Rei da Selva sem matar animais. Com alimentação somente vegetal até o dia 25, Vegano também é desbloqueada.",
       "achievements": [
         "ACH_ALL_CHALLENGES",
         "ACH_IRONMAN",
@@ -79,12 +79,12 @@
         "ACH_VEGAN"
       ],
       "warnings": [
-        "Em Pacifista, matar um único bicho, quebrar uma colmeia ou mexer em armadilha invalida a tentativa. Em Vegano, é comer carne."
+        "Em Pacifista, matar um animal, quebrar uma colmeia ou mexer em uma armadilha invalida a tentativa. Em Vegano, comer carne."
       ]
     },
     {
       "title": "Spirits of Amazonia",
-      "body": "É uma campanha à parte, com três tribos. Descubra as aldeias, junte confiança com lendas, acampamentos e resgates e faça a provação de cada uma. Só então siga para os Yabahuaca e o fim da história.",
+      "body": "Campanha separada, com três tribos. Descubra as aldeias, obtenha confiança com lendas, acampamentos e resgates e conclua a provação de cada uma. Em seguida, siga para os Yabahuaca e o fim da história.",
       "achievements": [
         "RAPORT_BACK_TO_THE_BASE",
         "DISCOVER_VILLAGE_MUAGI",
@@ -116,12 +116,12 @@
     },
     {
       "title": "Green Hell, a prova final",
-      "body": "Refaça a história na dificuldade mais alta. Pule o tutorial, junte recursos e vá direto às quatro ayahuascas. Leve curativos e armas, e lembre que vida e energia enchem quando você acorda de cada alucinação.",
+      "body": "Repita a história na dificuldade mais alta. Pule o tutorial, reúna recursos e siga para as quatro ayahuascas. Leve curativos e armas. Vida e energia são restauradas ao acordar de cada alucinação.",
       "achievements": [
         "ACH_ENDING_GREENHELL"
       ],
       "warnings": [
-        "Nesta dificuldade não existe save: morrer é recomeçar do zero."
+        "Esta dificuldade não permite save. A morte reinicia o jogo."
       ]
     }
   ],
@@ -137,7 +137,7 @@
       "online": null
     },
     "ACH_1ST_TOOL": {
-      "how": "Fabrique qualquer ferramenta. Sai no comecinho.",
+      "how": "Fabrique qualquer ferramenta. Desbloqueada no início.",
       "missable": false,
       "online": null
     },
@@ -167,7 +167,7 @@
       "online": null
     },
     "ACH_MAGGOT_WOUND": {
-      "how": "Quando uma ferida ficar marrom ou verde, coloque larvas nela. Você acha larvas em animal apodrecido ou em carne estragada na mochila.",
+      "how": "Quando uma ferida ficar marrom ou verde, coloque larvas nela. As larvas são encontradas em animais apodrecidos ou em carne estragada na mochila.",
       "missable": false,
       "online": null
     },
@@ -187,7 +187,7 @@
       "online": null
     },
     "ACH_SNOWMAN": {
-      "how": "Ache os pacotes com boneco de neve em três lugares: aeroporto, Drug Factory e uma caverna.",
+      "how": "Encontre os pacotes com boneco de neve em três lugares: aeroporto, Drug Factory e uma caverna.",
       "steps": [
         "Aeroporto, no galpão pequeno: 29W 23S.",
         "Drug Factory, na mesa ao lado do micro-ondas: 50W 27S.",
@@ -200,7 +200,7 @@
       "how": "Na história, antes da quarta ayahuasca, passe por uma caverna até um acampamento escondido e pegue um cogumelo verde.",
       "steps": [
         "Vá até perto de 34W 34S e suba para dentro da caverna.",
-        "Siga até o trecho em que dá para nadar para a direita.",
+        "Siga até o trecho em que é possível nadar para a direita.",
         "Saia perto de 32W 30S, no acampamento escondido.",
         "Pegue um cogumelo verde na pedra."
       ],
@@ -234,7 +234,7 @@
       "online": null
     },
     "ACH_GREEDY": {
-      "how": "Na mina de ouro, onde você pega o gancho de escalada, há um saco de ouro em uma mesa perto. Termine a história com ele na mochila; serve qualquer final.",
+      "how": "Na mina de ouro, onde você pega o gancho de escalada, há um saco de ouro em uma mesa perto. Conclua a história com ele na mochila; serve qualquer final.",
       "missable": false,
       "online": null
     },
@@ -253,7 +253,7 @@
       "steps": [
         "Peixes: angelfish, arowana, peacock bass e discus fish.",
         "Também peixes: arraia de rio e piranha vermelha.",
-        "Outros bichos: camarão, mystery snail e caranguejo vermelho."
+        "Outros animais: camarão, mystery snail e caranguejo vermelho."
       ],
       "missable": false,
       "online": null
@@ -275,7 +275,7 @@
       "online": null
     },
     "ACH_FIREPLACE_GOING": {
-      "how": "Mantenha uma única fogueira acesa por mais de 5 dias, na dificuldade Bem-vindo à Selva ou acima. A pequena dura umas 15 horas de jogo e a grande umas 20, então durma por perto e coloque madeira antes de apagar.",
+      "how": "Mantenha uma única fogueira acesa por mais de 5 dias, na dificuldade Bem-vindo à Selva ou acima. A pequena dura cerca de 15 horas de jogo e a grande cerca de 20, então durma por perto e coloque madeira antes de apagar.",
       "missable": false,
       "online": null
     },
@@ -295,7 +295,7 @@
       "online": null
     },
     "ACH_CIRCLE_OF_LIFE": {
-      "how": "Faça um animal ter filhotes. Junte bichos da mesma espécie no cercado e cuide deles.",
+      "how": "Faça um animal ter filhotes. Junte animais da mesma espécie no cercado e cuide deles.",
       "missable": null,
       "online": null
     },
@@ -320,7 +320,7 @@
       "online": null
     },
     "ACH_CATCH_AT_ONCE": {
-      "how": "Junte todos esses problemas de uma vez, sem curar nenhum. Salve antes, tire a armadura e comece pela região de 46W 30S. Se morrer no meio, recarregue e tente de novo.",
+      "how": "Acumule todos esses problemas ao mesmo tempo, sem curar nenhum. Salve antes, retire a armadura e comece pela região de 46W 30S. Se morrer, recarregue e tente novamente.",
       "missable": false,
       "online": null
     },
@@ -335,7 +335,7 @@
       "online": null
     },
     "ACH_TRAVEL": {
-      "how": "Ande 64 km a pé. A conta soma todas as partidas, então vem com o tempo.",
+      "how": "Ande 64 km a pé. O total é somado entre todas as partidas.",
       "missable": false,
       "online": null
     },
@@ -345,22 +345,22 @@
       "online": null
     },
     "ACH_IRONMAN": {
-      "how": "Fabrique 4 peças de armadura de metal e vista todas. O desafio Blacksmith é o jeito recomendado. Fora dele, use latas de metal e o minério de ferro de algumas cavernas.",
+      "how": "Fabrique 4 peças de armadura de metal e vista todas. O desafio Blacksmith é a opção recomendada. Fora dele, use latas de metal e o minério de ferro de algumas cavernas.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVE_10": {
-      "how": "No modo sobrevivência, aguente 10 dias na dificuldade Rei da Selva (King of the Jungle) ou acima. Dá para fazer junto com Pacifista.",
+      "how": "No modo sobrevivência, sobreviva 10 dias na dificuldade Rei da Selva (King of the Jungle) ou acima. É possível fazer junto com Pacifista.",
       "missable": false,
       "online": null
     },
     "ACH_PACIFIST": {
-      "how": "Aguente 10 dias na dificuldade Rei da Selva ou acima sem matar bicho nem gente, sem destruir colmeia e sem mexer em armadilha. Viva de planta e fuja das brigas.",
+      "how": "Sobreviva 10 dias na dificuldade Rei da Selva ou acima sem matar animais nem pessoas, sem destruir colmeias e sem mexer em armadilhas. Alimente-se de plantas e evite conflitos.",
       "missable": false,
       "online": null
     },
     "ACH_VEGAN": {
-      "how": "Aguente 25 dias comendo só cogumelos e comida de origem vegetal, na dificuldade Bem-vindo à Selva (Welcome to the Jungle) ou acima. Uma mordida em carne estraga a tentativa.",
+      "how": "Sobreviva 25 dias somente com cogumelos e comida de origem vegetal, na dificuldade Bem-vindo à Selva (Welcome to the Jungle) ou acima. Comer carne invalida a tentativa.",
       "missable": null,
       "online": null
     },
@@ -390,7 +390,7 @@
       "online": null
     },
     "ACH_HEAL_10_TRIBES": {
-      "how": "Ache um membro da tribo ferido e cure. O nome da conquista é a dica: leve molineria.",
+      "how": "Encontre um membro da tribo ferido e cure. O nome da conquista é a dica: leve molineria.",
       "missable": null,
       "online": null
     },
@@ -440,7 +440,7 @@
       "online": null
     },
     "ACH_GAIN_REPUTATION_800_PLANTING": {
-      "how": "Junte 800 de confiança com os Mu'agi. Acampamentos inimigos rendem 40 (grandes) ou 5 (pequenos), e cada lenda rende 100.",
+      "how": "Acumule 800 de confiança com os Mu'agi. Acampamentos inimigos concedem 40 (grandes) ou 5 (pequenos), e cada lenda, 100.",
       "missable": null,
       "online": null
     },
@@ -450,7 +450,7 @@
       "online": null
     },
     "ACH_GAIN_REPUTATION_800_FISHING": {
-      "how": "Junte 800 de confiança com os Habbacu, do mesmo jeito: lendas, acampamentos e ajuda à tribo.",
+      "how": "Junte 800 de confiança com os Habbacu, da mesma forma: lendas, acampamentos e ajuda à tribo.",
       "missable": null,
       "online": null
     },
@@ -480,17 +480,17 @@
       "online": null
     },
     "ACH_COMPLETE_SOA3_STORY": {
-      "how": "Termine a história de Spirits of Amazonia. Ela passa pelas três tribos e segue até a aldeia dos Yabahuaca.",
+      "how": "Conclua a história de Spirits of Amazonia. Ela passa pelas três tribos e segue até a aldeia dos Yabahuaca.",
       "missable": null,
       "online": null
     },
     "COMPLETE_ALL_SOA_ACHIEVEMENTS": {
-      "how": "Feche todas as outras conquistas de Spirits of Amazonia. Esta cai sozinha depois da última.",
+      "how": "Conclua todas as outras conquistas de Spirits of Amazonia. Esta cai sozinha depois da última.",
       "missable": null,
       "online": null
     },
     "ACH_ENDING_GREENHELL": {
-      "how": "Termine a história na dificuldade Green Hell. Morreu, acabou: não há save para voltar. Deixe para o fim, quando já souber o caminho de cor.",
+      "how": "Conclua a história na dificuldade Green Hell. Não há save: a morte reinicia o jogo. Deixe para o final, com o caminho já memorizado.",
       "missable": false,
       "online": null
     }

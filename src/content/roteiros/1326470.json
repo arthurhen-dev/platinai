@@ -2,13 +2,13 @@
   "appId": 1326470,
   "name": "Sons Of The Forest",
   "updatedAt": "2026-12-24",
-  "summary": "Dá para fechar em um único mundo, desde que você guarde um save antes do último bunker para ver os dois finais. O que mais pega são as 50 páginas de anotações, os 1.000 buracos e provar todas as comidas. Uma conquista precisa de outra pessoa: receber permissão de administrador no multijogador.",
+  "summary": "Um único mundo é suficiente, com um save antes do último bunker para ver os dois finais. As mais demoradas são as 50 páginas de anotações, os 1.000 buracos e provar todas as comidas. Uma conquista exige outra pessoa: receber permissão de administrador no multijogador.",
   "playthroughs": 1,
   "estHours": null,
   "stages": [
     {
       "title": "Primeiros dias e base",
-      "body": "Monte a base com muitos troncos e use a pá sempre que tiver uns minutos livres. Fabrique as armas artesanais e coloque o Kelvin para pescar. Os contadores de dia andam sozinhos.",
+      "body": "Construa a base com muitos troncos e use a pá com frequência. Fabrique as armas artesanais e designe o Kelvin para pescar. Os contadores de dias avançam automaticamente.",
       "achievements": [
         "ACH_SURVIVE_DAY_1",
         "ACH_STRUCTURE_50_LOGS",
@@ -22,18 +22,18 @@
     },
     {
       "title": "Virginia e Kelvin",
-      "body": "Trate bem a Virginia desde o começo e mantenha os dois companheiros vivos. A confiança dela no máximo também é exigida em uma conquista do final.",
+      "body": "Trate bem a Virginia desde o início e mantenha os dois companheiros vivos. A confiança máxima dela também é exigida em uma conquista do final.",
       "achievements": [
         "ACH_VIRGINIA_GPS",
         "ACH_VIRGINIA_MAX_SENTIMENT"
       ],
       "warnings": [
-        "Proteja Kelvin e Virginia até o fim: uma das conquistas exige os dois vivos."
+        "Proteja Kelvin e Virginia até o fim. Uma das conquistas exige os dois vivos."
       ]
     },
     {
       "title": "Cavernas, bunkers e saque",
-      "body": "Vá ao avião caído e aos bunkers para juntar relógios, dinheiro e Fi-Z, recarregando o save para o saque voltar. Imprima um item de cada tipo quando tiver resina e guarde peças para a armadura.",
+      "body": "Visite o avião caído e os bunkers para obter relógios, dinheiro e Fi-Z, recarregando o save para restaurar o saque. Com resina disponível, imprima um item de cada tipo. Guarde peças para a armadura.",
       "achievements": [
         "ACH_KILL_SLUGGIE",
         "ACH_COLLECT_WATCHES",
@@ -49,7 +49,7 @@
     },
     {
       "title": "Volta completa pelo mapa",
-      "body": "Faça uma única passada com lista na mão para páginas, projetos, câmeras e roupas. Marque os pontos com GPS e prove toda comida nova que aparecer.",
+      "body": "Percorra o mapa uma única vez com uma lista de páginas, projetos, câmeras e roupas. Marque os pontos com GPS e prove cada nova comida.",
       "achievements": [
         "ACH_FOUND_FOOTAGE",
         "ACH_OWN_ALL_CLOTHING",
@@ -61,8 +61,8 @@
       "warnings": []
     },
     {
-      "title": "Os contadores longos",
-      "body": "Complete o que falta em troncos, buracos e dias. Alterne cavar e construir enquanto o calendário corre até o dia 50.",
+      "title": "Contadores longos",
+      "body": "Complete troncos, buracos e dias restantes. Alterne escavação e construção até o dia 50.",
       "achievements": [
         "ACH_SURVIVE_DAY_25",
         "ACH_STRUCTURE_500_LOGS",
@@ -74,14 +74,14 @@
     },
     {
       "title": "Os dois finais",
-      "body": "Faça um save separado antes do último bunker, com os companheiros vivos e a Virginia no máximo. Veja um final, recarregue e escolha o outro.",
+      "body": "Faça um save separado antes do último bunker, com os companheiros vivos e a confiança da Virginia no máximo. Veja um final, recarregue e escolha o outro.",
       "achievements": [
         "ACH_FINISH_STORY_WITH_ALL_NPCS",
         "ACH_LEAVE_THE_ISLAND",
         "ACH_STAY_BEHIND"
       ],
       "warnings": [
-        "Os finais são escolhas opostas. Sem o save de antes do último bunker, você teria de refazer a história."
+        "Os finais se excluem. Sem um save antes do último bunker, é necessário refazer a história."
       ]
     }
   ],
@@ -92,17 +92,17 @@
       "online": null
     },
     "ACH_SURVIVE_DAY_10": {
-      "how": "Chegue vivo ao dia 10. Dormir na barraca faz o tempo passar, mas fique de olho na fome.",
+      "how": "Sobreviva até o dia 10. Dormir na barraca avança o tempo; controle a fome.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVE_DAY_25": {
-      "how": "Chegue vivo ao dia 25. Vem junto com o resto do 100%.",
+      "how": "Chegue vivo ao dia 25. Desbloqueada com o resto do 100%.",
       "missable": false,
       "online": null
     },
     "ACH_SURVIVE_DAY_50": {
-      "how": "Chegue vivo ao dia 50. Se só faltar tempo, estoque comida e bebida e vá dormindo na barraca.",
+      "how": "Sobreviva até o dia 50. Se faltar somente tempo, estoque comida e bebida e durma na barraca.",
       "missable": false,
       "online": null
     },
@@ -137,7 +137,7 @@
       "online": null
     },
     "ACH_EAT_RAW_FISH": {
-      "how": "Coma 20 peixes sem cozinhar. Mande o Kelvin pescar e vá comendo o que ele trouxer.",
+      "how": "Coma 20 peixes sem cozinhar. Designe o Kelvin para pescar.",
       "missable": false,
       "online": null
     },
@@ -147,12 +147,12 @@
       "online": null
     },
     "ACH_CRAFT_ALL_WEAPONS": {
-      "how": "Fabrique as armas artesanais: tocha, arco, molotov, porrete e lança. O guia inclui também a ferramenta de reparo, então faça as seis coisas por garantia.",
+      "how": "Fabrique as armas artesanais: tocha, arco, molotov, porrete e lança. O guia inclui também a ferramenta de reparo; fabrique os seis itens por garantia.",
       "missable": false,
       "online": null
     },
     "ACH_KILL_SLUGGIE": {
-      "how": "Ache um Sluggy nas cavernas, normalmente encaixado entre as rochas, e exploda com uma bomba. Costuma haver bombas por perto.",
+      "how": "Encontre um Sluggy nas cavernas, normalmente encaixado entre as rochas, e exploda com uma bomba. Costuma haver bombas por perto.",
       "missable": false,
       "online": null
     },
@@ -214,12 +214,12 @@
       "online": null
     },
     "ACH_DISCOVERED_BLUEPRINTS": {
-      "how": "Encontre os 16 projetos espalhados pela ilha. Eles são separados das construções que já vêm no livro, então siga uma lista e marque cada um.",
+      "how": "Encontre os 16 projetos espalhados pela ilha. Eles são diferentes das construções já incluídas no livro; siga uma lista e marque cada um.",
       "missable": false,
       "online": null
     },
     "ACH_FOUND_FOOTAGE": {
-      "how": "Ache as quatro câmeras de ação e assista à gravação de cada uma.",
+      "how": "Encontre as quatro câmeras de ação e assista à gravação de cada uma.",
       "missable": false,
       "online": null
     },
@@ -232,24 +232,24 @@
       "how": "Entregue um localizador GPS à Virginia.",
       "missable": true,
       "online": null,
-      "when": "Perde se a Virginia morrer antes: ela some do save de vez."
+      "when": "Fica indisponível se a Virginia morrer antes, porque a morte é permanente no save."
     },
     "ACH_VIRGINIA_MAX_SENTIMENT": {
       "how": "Leve a confiança da Virginia ao máximo. Ela sobe aos poucos conforme vocês convivem e interagem.",
       "missable": true,
       "online": null,
-      "when": "Perde se a Virginia morrer antes: ela some do save de vez."
+      "when": "Fica indisponível se a Virginia morrer antes, porque a morte é permanente no save."
     },
     "ACH_TRUSTED": {
-      "how": "Em uma partida multijogador, o dono do servidor precisa dar a você a permissão de administrador. Só entrar no servidor não basta; combine com um amigo.",
+      "how": "Em uma partida multijogador, o dono do servidor deve conceder a você a permissão de administrador. Somente entrar no servidor não é suficiente; combine com um amigo.",
       "missable": false,
       "online": true
     },
     "ACH_FINISH_STORY_WITH_ALL_NPCS": {
-      "how": "Termine a história com Kelvin e Virginia vivos. A Virginia precisa estar com a confiança no máximo antes da cena final.",
+      "how": "Conclua a história com Kelvin e Virginia vivos. A Virginia precisa estar com a confiança no máximo antes da cena final.",
       "missable": true,
       "online": null,
-      "when": "Perde se Kelvin ou Virginia morrer de vez no save antes do fim da história."
+      "when": "Fica indisponível se Kelvin ou Virginia morrer em definitivo antes do fim da história."
     },
     "ACH_LEAVE_THE_ISLAND": {
       "how": "No fim da história, escolha ir embora no helicóptero. Se já fez o outro final, recarregue o save de antes do último bunker.",
@@ -261,7 +261,7 @@
       "how": "No fim da história, escolha o artefato e fique na ilha. É o oposto de fugir de helicóptero, então salve antes do último bunker para ver os dois finais.",
       "missable": true,
       "online": null,
-      "when": "É um dos finais: ao embarcar no helicóptero o jogo acaba. Só com um save de antes da escolha."
+      "when": "É um dos finais. Embarcar no helicóptero encerra o jogo; faça um save antes da escolha."
     }
   },
   "sources": [

@@ -2,13 +2,13 @@
   "appId": 292030,
   "name": "The Witcher 3: Wild Hunt",
   "updatedAt": "2026-12-24",
-  "summary": "Dá para fazer tudo em uma campanha, desde que ela seja inteira em Marcha da Morte. O jogo base leva de 100 a 150 horas segundo o guia, e a Steam ainda pede as conquistas das duas expansões. O que mais pega são as escolhas que se perdem antes da Ilha das Brumas e as cartas de gwent de missão única.",
+  "summary": "Uma única campanha é suficiente, desde que seja inteira em Marcha da Morte. O jogo base leva de 100 a 150 horas, segundo o guia, e a Steam exige também as conquistas das duas expansões. Os pontos críticos são as escolhas anteriores à Ilha das Brumas e as cartas de gwent de missão única.",
   "playthroughs": 1,
   "estHours": 150,
   "stages": [
     {
       "title": "Pomar Branco e Velen",
-      "body": "Comece direto em Marcha da Morte e não mexa mais na dificuldade. Compre as cartas da estalagem de Pomar Branco, vença o primeiro adversário e junte os cinco Locais de Poder. Em Velen, siga a Keira até o fim, faça os contratos e entre nas lutas e corridas.",
+      "body": "Comece em Marcha da Morte e não altere a dificuldade. Compre as cartas da estalagem de Pomar Branco, vença o primeiro adversário e visite os cinco Locais de Poder. Em Velen, conclua a linha da Keira, os contratos, as lutas e as corridas.",
       "achievements": [
         "LILAC",
         "POWER_OVERWHELMING",
@@ -24,14 +24,14 @@
         "BOOKWORM"
       ],
       "warnings": [
-        "Baixar a dificuldade uma única vez já custa a conquista de Marcha da Morte.",
-        "Salve antes de The Incident at White Orchard e pegue as cartas de lá primeiro.",
-        "Não mate a Keira: ela faz falta na batalha de Kaer Morhen."
+        "Reduzir a dificuldade uma única vez invalida a conquista de Marcha da Morte.",
+        "Salve antes de The Incident at White Orchard e obtenha primeiro as cartas do local.",
+        "Não mate a Keira: ela é necessária na batalha de Kaer Morhen."
       ]
     },
     {
       "title": "Novigrad",
-      "body": "Antes de avançar na história, limpe as secundárias de Triss, Roche e Dijkstra, que são a base de Regicida e Rapaziada. Faça o torneio de gwent e o contrato do dúplice logo. Aproveite o herborista para comprar fórmulas.",
+      "body": "Antes de avançar na história, conclua as missões secundárias de Triss, Roche e Dijkstra, base de Regicida e Rapaziada. Conclua cedo o torneio de gwent e o contrato do dúplice. Compre fórmulas no herborista.",
       "achievements": [
         "FRIEND_IN_NEED",
         "THE_DOPPLER_EFFECT",
@@ -42,13 +42,13 @@
         "FEARLESS_VAMPIRE_SLAYER"
       ],
       "warnings": [
-        "As missões políticas de Novigrad somem depois da Ilha das Brumas.",
-        "Salve antes de A Matter of Life and Death e de High Stakes: os dois têm cartas de gwent que não voltam."
+        "As missões políticas de Novigrad ficam indisponíveis após a Ilha das Brumas.",
+        "Salve antes de A Matter of Life and Death e de High Stakes: ambas têm cartas de gwent únicas."
       ]
     },
     {
       "title": "Skellige e a Ilha das Brumas",
-      "body": "Faça a linha da coroação e resgate o Hjalmar. Escolha o Sven na missão do espírito do bosque. Antes de navegar para a Ilha das Brumas, confira os sete aliados e guarde um save separado.",
+      "body": "Conclua a linha da coroação e resgate o Hjalmar. Escolha o Sven na missão do espírito do bosque. Antes de navegar para a Ilha das Brumas, verifique os sete aliados e faça um save separado.",
       "achievements": [
         "NECROMANCER",
         "WOODLAND_SPIRIT",
@@ -63,7 +63,7 @@
     },
     {
       "title": "Final da história",
-      "body": "Com os aliados garantidos, siga a principal. Faça Reason of State assim que abrir e mantenha a dificuldade até os créditos. Guarde um save depois do final e não comece o Novo Jogo+ ainda.",
+      "body": "Com os aliados garantidos, avance pela história principal. Conclua Reason of State ao ser liberada e mantenha a dificuldade até os créditos. Faça um save após o final e não inicie o Novo Jogo+.",
       "achievements": [
         "ASSASSIN",
         "XENONAUT",
@@ -73,12 +73,12 @@
         "WALKED_THE_PATH"
       ],
       "warnings": [
-        "Em Blindingly Obvious, a resposta errada para o Dijkstra tranca Regicida. Salve antes."
+        "Em Blindingly Obvious, a resposta incorreta ao Dijkstra bloqueia Regicida. Salve antes."
       ]
     },
     {
-      "title": "Limpeza do mapa",
-      "body": "Agora sem pressa: feche contratos, ninhos, corridas, lutas de punho e cartas que faltam. O nível 35 chega junto.",
+      "title": "Conclusão do mapa",
+      "body": "Complete contratos, ninhos, corridas, lutas de punho e cartas restantes. O nível 35 é atingido no processo.",
       "achievements": [
         "FIEND_OR_FOE",
         "ASHES_TO_ASHES",
@@ -95,12 +95,12 @@
         "MUNCHKIN"
       ],
       "warnings": [
-        "Corridas e lutas de punho podem não dar segunda chance. Salve antes e recarregue se perder."
+        "Corridas e lutas de punho podem não permitir nova tentativa. Salve antes e recarregue em caso de derrota."
       ]
     },
     {
       "title": "Conquistas de combate",
-      "body": "São contadores que quase não sobem jogando normalmente. Separe umas sessões no acampamento Devil's Pit e faça uma de cada vez.",
+      "body": "Contadores que avançam pouco no jogo normal. Reserve sessões no acampamento Devil's Pit e conclua um por vez.",
       "achievements": [
         "HUMPTY_DUMPTY",
         "OVERKILL",
@@ -116,7 +116,7 @@
     },
     {
       "title": "Hearts of Stone e Blood and Wine",
-      "body": "As expansões contam para os 100% na Steam. Faça Hearts of Stone primeiro e depois vá a Toussaint. Quase tudo que se perde aqui acontece dentro de uma missão específica, então salve no começo de cada uma.",
+      "body": "As expansões contam para os 100% na Steam. Conclua Hearts of Stone e, em seguida, Toussaint. Quase todas as conquistas perdíveis ocorrem em missões específicas; salve no início de cada uma.",
       "achievements": [
         "EP1_1",
         "EP1_2",
@@ -146,16 +146,16 @@
         "EP2_8"
       ],
       "warnings": [
-        "Casamento, leilão e Mundo Pintado só acontecem uma vez.",
-        "Golyat morre logo na primeira luta de Toussaint: acerte o olho dele com a besta.",
-        "Salve antes da Little Flint Girl: cada final dá uma conquista diferente.",
-        "Não encerre as missões das Guerras do Vinho antes de resolver os dois vinhedos."
+        "Casamento, leilão e Mundo Pintado ocorrem uma única vez.",
+        "Golyat morre na primeira luta de Toussaint: acerte o olho dele com a besta.",
+        "Salve antes da Little Flint Girl: cada final concede uma conquista diferente.",
+        "Não encerre as missões das Guerras do Vinho antes de concluir os dois vinhedos."
       ]
     }
   ],
   "achievements": {
     "LILAC": {
-      "how": "Vem na história: siga o rastro da Yennefer até encontrar com ela.",
+      "how": "Desbloqueada na história: siga o rastro da Yennefer até encontrar com ela.",
       "missable": false,
       "online": false
     },
@@ -165,14 +165,14 @@
       "online": false
     },
     "FAMILY_COUNSELOR": {
-      "how": "Vem na história de Velen, na linha do Barão Sanguinário: descubra o paradeiro da esposa e da filha dele.",
+      "how": "Desbloqueada na história de Velen, na linha do Barão Sanguinário: descubra o paradeiro da esposa e da filha dele.",
       "missable": false,
       "online": false
     },
     "FRIENDS_WITH_BENEFITS": {
-      "how": "Depois das missões principais com a Keira (Hunting a Witch, Wandering in the Dark), siga os pedidos dela até o fim, a partir de An Invitation from Keira Metz. Não lute com ela no desfecho: a Keira viva também conta para a batalha de Kaer Morhen.",
+      "how": "Após as missões principais com a Keira (Hunting a Witch, Wandering in the Dark), siga os pedidos dela até o fim, a partir de An Invitation from Keira Metz. Não lute com ela no desfecho: a Keira viva também conta para a batalha de Kaer Morhen.",
       "missable": true,
-      "when": "Faça a linha da Keira até o fim antes de ir para a Ilha das Brumas.",
+      "when": "Conclua a linha da Keira antes de ir para a Ilha das Brumas.",
       "online": false
     },
     "SHRIEKER": {
@@ -183,7 +183,7 @@
     "FIST_OF_THE_SOUTH_STAR": {
       "how": "Vença uma luta de punho sem levar nenhum soco. Faça contra um dos primeiros adversários e recarregue o save se ele acertar você.",
       "missable": true,
-      "when": "As lutas de punho são limitadas: se acabarem sem uma vitória limpa, perde.",
+      "when": "As lutas de punho são limitadas. Fica indisponível se acabarem sem uma vitória limpa.",
       "online": false
     },
     "GERALT_AND_FRIENDS": {
@@ -207,7 +207,7 @@
       "online": false
     },
     "ARMED_AND_DANGEROUS": {
-      "how": "Ache os diagramas de um conjunto de bruxo, fabrique e equipe tudo. O da Escola do Grifo fica em Velen, tem 6 peças e é o que dá para completar mais cedo.",
+      "how": "Encontre os diagramas de um conjunto de bruxo, fabrique e equipe tudo. O da Escola do Grifo fica em Velen, tem 6 peças e é o que é possível completar mais cedo.",
       "missable": false,
       "online": false
     },
@@ -217,20 +217,20 @@
       "online": false
     },
     "FRIEND_IN_NEED": {
-      "how": "Vem na história de Novigrad, quando você acha e solta o Dandelion.",
+      "how": "Desbloqueada na história de Novigrad, ao encontrar e libertar o Dandelion.",
       "missable": false,
       "online": false
     },
     "THE_DOPPLER_EFFECT": {
-      "how": "Em Novigrad, faça o contrato An Elusive Thief e resolva a situação do dúplice. Faça assim que puder, porque o acesso a ele pode sumir.",
+      "how": "Em Novigrad, conclua o contrato An Elusive Thief e resolva a situação do dúplice. Faça assim que possível, porque o acesso pode ficar indisponível.",
       "missable": true,
-      "when": "Se o dúplice fugir ou o contrato An Elusive Thief falhar, não dá para refazer.",
+      "when": "Se o dúplice fugir ou o contrato An Elusive Thief falhar, não é possível refazer.",
       "online": false
     },
     "GWENT_MASTER": {
       "how": "Faça High Stakes, o torneio do Passiflora, em Novigrad. A inscrição custa 1.000 coroas e são quatro partidas seguidas. Perder uma encerra a missão, então salve entre elas.",
       "missable": true,
-      "when": "O torneio do Passiflora acontece uma vez: perder uma partida só se desfaz carregando save anterior.",
+      "when": "O torneio do Passiflora ocorre uma única vez. Em caso de derrota, carregue um save anterior.",
       "online": false
     },
     "BOMBARDIER": {
@@ -251,22 +251,22 @@
     "FEARLESS_VAMPIRE_SLAYER": {
       "how": "Conclua o contrato de Sarasti, que é um vampiro. Também conta para a conquista de todos os contratos.",
       "missable": true,
-      "when": "Se o contrato Mystery of the Byways Murders acabar sem você pressionar os moradores, perde o Sarasti.",
+      "when": "O Sarasti fica indisponível se o contrato Mystery of the Byways Murders terminar sem pressionar os moradores.",
       "online": false
     },
     "NECROMANCER": {
-      "how": "Vem na história de Skellige, quando Yennefer faz o corpo do Skjall falar.",
+      "how": "Desbloqueada na história de Skellige, quando Yennefer faz o corpo do Skjall falar.",
       "missable": false,
       "online": false
     },
     "WOODLAND_SPIRIT": {
-      "how": "Em Skellige, na missão In the Heart of the Woods, fique do lado do Sven e mate o espírito do bosque. A outra escolha fecha a missão sem a conquista, então salve antes.",
+      "how": "Em Skellige, na missão In the Heart of the Woods, apoie o Sven e mate o espírito do bosque. A outra escolha encerra a missão sem a conquista; salve antes.",
       "missable": true,
-      "when": "Em In the Heart of the Woods, aceitar a proposta do Harald faz a luta não acontecer.",
+      "when": "Em In the Heart of the Woods, aceitar a proposta do Harald cancela a luta.",
       "online": false
     },
     "MAKER": {
-      "how": "Faça a linha da sucessão de Skellige até a coroação. Em King's Gambit, escolha ajudar Cerys ou Hjalmar. Se você se recusar a ajudar (terceira opção), perde.",
+      "how": "Conclua a linha da sucessão de Skellige até a coroação. Em King's Gambit, escolha ajudar Cerys ou Hjalmar. A terceira opção, recusar a ajuda, torna a conquista indisponível.",
       "steps": [
         "Conclua Possession e The Lord of Undvik",
         "Salve antes de King's Gambit",
@@ -274,26 +274,26 @@
         "Veja a coroação"
       ],
       "missable": true,
-      "when": "Em King's Gambit, apoie Cerys ou Hjalmar antes de Battle Preparations. Sem isso, perde.",
+      "when": "Em King's Gambit, apoie Cerys ou Hjalmar antes de Battle Preparations. Caso contrário, fica indisponível.",
       "online": false
     },
     "SOMETHING_MORE": {
-      "how": "Vem na história: é o reencontro com a Ciri.",
+      "how": "Desbloqueada na história: é o reencontro com a Ciri.",
       "missable": false,
       "online": false
     },
     "FULL_CREW": {
       "how": "Leve sete aliados para a batalha de Kaer Morhen. Tudo precisa estar pronto antes de navegar para a Ilha das Brumas. Faça um save manual ali e só apague depois que a conquista sair.",
       "steps": [
-        "Keira: termine a linha dela sem matá-la e chame para Kaer Morhen",
+        "Keira: conclua a linha dela sem matá-la e chame para Kaer Morhen",
         "Triss: em Now or Never, peça para ela ficar dizendo que a ama",
         "Roche e Ves: faça An Eye for an Eye e fale com o Roche em Brothers in Arms",
         "Zoltan: fale com ele em Brothers in Arms: Novigrad",
         "Ermion: fale com ele em Brothers in Arms: Skellige",
-        "Hjalmar: ajude em Undvik e apoie ele ou a Cerys em King's Gambit"
+        "Hjalmar: ajude em Undvik e apoie-o, ou apoie a Cerys, em King's Gambit"
       ],
       "missable": true,
-      "when": "Os sete aliados precisam estar garantidos antes de ir para a Ilha das Brumas.",
+      "when": "Garanta os sete aliados antes de ir para a Ilha das Brumas.",
       "online": false
     },
     "ASSASSIN": {
@@ -307,11 +307,11 @@
         "Reason of State"
       ],
       "missable": true,
-      "when": "A cadeia toda precisa ser feita antes de ir para a Ilha das Brumas, sem recusar o Dijkstra.",
+      "when": "Conclua toda a sequência antes de ir para a Ilha das Brumas, sem recusar o Dijkstra.",
       "online": false
     },
     "XENONAUT": {
-      "how": "Vem na história: viaje a Tir ná Lia e convença Ge'els a virar as costas para o Eredin.",
+      "how": "Desbloqueada na história: viaje a Tir ná Lia e convença Ge'els a virar as costas para o Eredin.",
       "missable": false,
       "online": false
     },
@@ -321,20 +321,20 @@
       "online": false
     },
     "PASSED_THE_TRIAL": {
-      "how": "Termine a história. Numa campanha em Marcha da Morte, as três conquistas de dificuldade saem juntas.",
+      "how": "Conclua a história. Em uma campanha em Marcha da Morte, as três conquistas de dificuldade são desbloqueadas em conjunto.",
       "missable": false,
       "online": false
     },
     "RAN_THE_GAUNTLET": {
-      "how": "Termine a história em Sangue e Glória ou em Marcha da Morte. Quem joga na dificuldade máxima leva esta junto.",
+      "how": "Conclua a história em Sangue e Glória ou em Marcha da Morte. Quem joga na dificuldade máxima leva esta junto.",
       "missable": true,
-      "when": "Perde nesta partida se você jogar abaixo de Sangue e Glória: não baixe a dificuldade até o fim.",
+      "when": "Fica indisponível nesta partida abaixo de Sangue e Glória. Não reduza a dificuldade até o fim.",
       "online": false
     },
     "WALKED_THE_PATH": {
-      "how": "Comece o jogo em Marcha da Morte e nunca baixe a dificuldade, nem por uma luta. A dificuldade do gwent é separada e pode ficar no fácil.",
+      "how": "Inicie o jogo em Marcha da Morte e nunca reduza a dificuldade, nem por uma luta. A dificuldade do gwent é separada e pode ficar no fácil.",
       "missable": true,
-      "when": "Baixar de Marcha da Morte uma única vez, até o fim da história, perde nesta partida.",
+      "when": "Reduzir a dificuldade Marcha da Morte uma única vez, até o fim da história, invalida a conquista nesta partida.",
       "online": false
     },
     "FIEND_OR_FOE": {
@@ -348,36 +348,36 @@
       "online": false
     },
     "THE_PROFESSIONAL": {
-      "how": "Conclua os 25 contratos de bruxo que contam, os que pegam nos quadros de aviso e com moradores. O jogo não avisa quais faltam, então mantenha sua própria lista e vá riscando.",
+      "how": "Conclua os 25 contratos de bruxo válidos, obtidos nos quadros de aviso e com moradores. O jogo não indica os que faltam; mantenha uma lista.",
       "missable": true,
-      "when": "Um contrato que falha não volta. Atenção a An Elusive Thief: se o dúplice fugir, perde.",
+      "when": "Um contrato que falha não retorna. Atenção a An Elusive Thief: se o dúplice fugir, a conquista fica indisponível.",
       "online": false
     },
     "EVEN_ODDS": {
       "how": "Em dois contratos, mate o monstro só com espada e esquiva. Nada de Sinais, poções, óleos ou bombas, e tire os mutagênicos antes da luta. Escolha contratos de nível baixo.",
       "missable": true,
-      "when": "Só vale em monstros de contrato: se os contratos acabarem antes dos dois, não dá mais.",
+      "when": "Somente em monstros de contrato. Fica indisponível se os contratos acabarem antes dos dois.",
       "online": false
     },
     "BRAWLER": {
-      "how": "Vença as outras três lutas de punho de Skellige para abrir o duelo com o Olaf, em Urialla Harbor. Salve antes: ele é bem mais duro que os outros.",
+      "how": "Vença as outras três lutas de punho de Skellige para abrir o duelo com o Olaf, em Urialla Harbor. Salve antes: ele é muito mais duro que os outros.",
       "missable": false,
       "online": false
     },
     "BRAWL_MASTER": {
       "how": "Vença as lutas de punho de Velen, Novigrad e Skellige, 14 no total, incluindo os campeões. O campeão de cada região só aparece depois dos outros três. As lutas de Velen abrem após a missão Bloody Baron. Salve antes de cada uma e recarregue se perder.",
       "missable": true,
-      "when": "Uma luta de punho que ficar para trás como derrota não se recupera: recarregue o save na hora.",
+      "when": "Uma derrota em luta de punho não pode ser recuperada. Recarregue o save imediatamente.",
       "online": false
     },
     "FAST_AND_FURIOUS": {
-      "how": "Vença as 11 corridas: 3 em Velen, 4 em Novigrad e 4 em Skellige. Salve antes de cada uma e, se perder, recarregue na hora, porque a corrida pode não voltar.",
+      "how": "Vença as 11 corridas: 3 em Velen, 4 em Novigrad e 4 em Skellige. Salve antes de cada uma e, em caso de derrota, recarregue imediatamente, porque a corrida pode não retornar.",
       "missable": true,
-      "when": "Há corrida que não repete, como a do memorial Vegelbud: se perder, carregue o save.",
+      "when": "Algumas corridas não se repetem, como a do memorial Vegelbud. Em caso de derrota, carregue o save.",
       "online": false
     },
     "CARD_COLLECTOR": {
-      "how": "Junte todas as cartas do jogo base. O perigo são as que vêm de missões e eventos que acontecem uma vez só. Compre as de cada taverneiro ao chegar na região e jogue com todo mundo que aceitar.",
+      "how": "Reúna todas as cartas do jogo base. Atenção às obtidas em missões e eventos únicos. Compre as de cada taverneiro ao chegar à região e jogue com todos os adversários disponíveis.",
       "steps": [
         "Pomar Branco: compre as cartas da estalagem e vença o primeiro adversário",
         "Salve antes de The Incident at White Orchard",
@@ -386,7 +386,7 @@
         "Depois, vença os adversários comuns que faltarem"
       ],
       "missable": true,
-      "when": "Cartas de missões e eventos únicos somem de vez se você perder a partida ou passar do momento.",
+      "when": "Cartas de missões e eventos únicos ficam indisponíveis após uma derrota na partida ou o fim do evento.",
       "online": false
     },
     "GLOBETROTTER": {
@@ -410,17 +410,17 @@
       "online": false
     },
     "MUNCHKIN": {
-      "how": "Chegue ao nível 35. Contratos e missões secundárias levam você até lá, em geral depois da história.",
+      "how": "Atinja o nível 35. Contratos e missões secundárias levam você até lá, em geral depois da história.",
       "missable": false,
       "online": false
     },
     "HUMPTY_DUMPTY": {
-      "how": "Vá ao acampamento de bandidos Devil's Pit, em Velen, que tem beiradas altas. Atraia os bandidos para perto da queda e use Aard. Dá para derrubar uns 4 a 6 por visita; faça uma viagem rápida e volte para eles reaparecerem.",
+      "how": "Vá ao acampamento de bandidos Devil's Pit, em Velen, que tem beiradas altas. Atraia os bandidos para perto da queda e use Aard. É possível derrubar cerca de 4 a 6 por visita; faça uma viagem rápida e volte para eles reaparecerem.",
       "missable": false,
       "online": false
     },
     "OVERKILL": {
-      "how": "O inimigo precisa sangrar, estar envenenado e pegar fogo ao mesmo tempo, dez vezes. Alvos resistentes ajudam, porque não morrem antes da hora. O acampamento Devil's Pit é um bom lugar.",
+      "how": "O inimigo precisa sangrar, estar envenenado e pegar fogo ao mesmo tempo, dez vezes. Alvos resistentes ajudam, porque não morrem antes do tempo. O acampamento Devil's Pit é um bom lugar.",
       "steps": [
         "Virote de ponta larga (Broadhead Bolt) para o sangramento",
         "Bomba Devil's Puffball para o veneno",
@@ -431,7 +431,7 @@
       "online": false
     },
     "ENEMY_OF_MY_ENEMY": {
-      "how": "Libere a habilidade de Axii que controla um inimigo (Puppet) e use em grupos de humanos. O controlado precisa dar o golpe final, então deixe os outros já machucados. São 20 mortes no total.",
+      "how": "Libere a habilidade de Axii que controla um inimigo (Puppet) e use-a em grupos de humanos. O controlado deve dar o golpe final; enfraqueça os outros antes. São 20 mortes no total.",
       "missable": false,
       "online": false
     },
@@ -441,12 +441,12 @@
       "online": false
     },
     "MASTER_MARKSMAN": {
-      "how": "São 50 humanos mortos com virote na cabeça, e só vale o tiro que mata. Mire na mão, porque a mira automática vai no peito. Enfraqueça o inimigo antes e finalize com a besta.",
+      "how": "São 50 humanos mortos com virote na cabeça; somente o tiro fatal conta. Use a mira manual, porque a automática aponta para o peito. Enfraqueça o inimigo antes e finalize com a besta.",
       "missable": false,
       "online": false
     },
     "ENVIRONMENTALLY_UNFRIENDLY": {
-      "how": "Mate 50 inimigos com o cenário: gás do pântano, ninhos de insetos, barris e outros objetos. Vá somando durante o jogo.",
+      "how": "Mate 50 inimigos com o cenário: gás do pântano, ninhos de insetos, barris e outros objetos.",
       "missable": false,
       "online": false
     },
@@ -466,36 +466,36 @@
       "online": false
     },
     "EP1_1": {
-      "how": "Vem no começo de Hearts of Stone: vença o príncipe transformado em sapo.",
+      "how": "Desbloqueada no início de Hearts of Stone, ao derrotar o príncipe transformado em sapo.",
       "missable": false,
       "online": false
     },
     "EP1_2": {
       "how": "Na missão Dead Man's Party, faça todas as atividades do casamento antes de voltar a falar com o Gaunter O'Dimm.",
       "missable": true,
-      "when": "Só durante o casamento em Dead Man's Party, antes de encerrar a festa com o Gaunter O'Dimm.",
+      "when": "Somente durante o casamento em Dead Man's Party, antes de encerrar a festa com o Gaunter O'Dimm.",
       "online": false
     },
     "EP1_3": {
       "how": "Na missão Open Sesame!, compre os três itens do leilão. Chegue com mais de 1.000 coroas.",
       "missable": true,
-      "when": "Só no leilão da missão Open Sesame!: saiu de lá sem comprar os três, perdeu.",
+      "when": "Somente no leilão da missão Open Sesame!. Fica indisponível ao sair sem comprar os três.",
       "online": false
     },
     "EP1_4": {
       "how": "Na missão Scenes From a Marriage, recrie as 8 lembranças da Iris no Mundo Pintado antes de sair.",
       "missable": true,
-      "when": "Só dentro do Mundo Pintado em Scenes From a Marriage: recrie tudo antes de sair.",
+      "when": "Somente no Mundo Pintado, em Scenes From a Marriage. Recrie todas as cenas antes de sair.",
       "online": false
     },
     "EP1_6": {
       "how": "Também em Scenes From a Marriage, na luta contra os 6 pesadelos: dê um golpe em cada um para que todos lutem juntos e só então derrote o grupo. Salve antes.",
       "missable": true,
-      "when": "Só na luta dos pesadelos em Scenes From a Marriage: se matar um cedo, recarregue o checkpoint.",
+      "when": "Somente na luta dos pesadelos, em Scenes From a Marriage. Se um morrer cedo, recarregue o checkpoint.",
       "online": false
     },
     "EP1_5": {
-      "how": "Termine a história de Hearts of Stone.",
+      "how": "Conclua a história de Hearts of Stone.",
       "missable": false,
       "online": false
     },
@@ -520,12 +520,12 @@
       "online": false
     },
     "EP1_11": {
-      "how": "Mate 20 vacas. Salve antes, porque é só pela conquista.",
+      "how": "Mate 20 vacas. Salve antes e recarregue depois, se preferir.",
       "missable": false,
       "online": false
     },
     "EP1_12": {
-      "how": "Ache uma encosta bem íngreme e deixe o Geralt escorregar por 10 segundos sem parar.",
+      "how": "Encontre uma encosta bem íngreme e deixe o Geralt escorregar por 10 segundos sem parar.",
       "missable": false,
       "online": false
     },
@@ -535,49 +535,49 @@
       "online": false
     },
     "EP2_1": {
-      "how": "Vem ao chegar em Toussaint, no início de Blood and Wine.",
+      "how": "Desbloqueada ao chegar a Toussaint, no início de Blood and Wine.",
       "missable": false,
       "online": false
     },
     "EP2_13": {
-      "how": "Na luta de abertura em Toussaint, acerte um virote no olho do Golyat, pela fresta do capacete. Se ele morrer de outro jeito, recarregue o checkpoint.",
+      "how": "Na luta de abertura em Toussaint, acerte um virote no olho do Golyat, pela abertura do capacete. Se ele morrer de outra forma, recarregue o checkpoint.",
       "missable": true,
-      "when": "Só na luta de abertura contra o Golyat: se ele morrer sem o virote no olho, recarregue.",
+      "when": "Somente na luta de abertura contra o Golyat. Se ele morrer sem o virote no olho, recarregue.",
       "online": false
     },
     "EP2_4": {
       "how": "Vença todas as provas do torneio em The Warble of a Smitten Knight e aceite ir até o fim quando perguntarem. Salve entre as provas.",
       "missable": true,
-      "when": "Só no torneio de The Warble of a Smitten Knight: uma derrota ou desistência perde a chance.",
+      "when": "Somente no torneio de The Warble of a Smitten Knight. Uma derrota ou desistência torna a conquista indisponível.",
       "online": false
     },
     "EP2_5": {
       "how": "Mostre as cinco virtudes (compaixão, generosidade, honra, bravura e sabedoria) nas escolhas pelo ducado. Depois termine There Can Be Only One para receber a Aerondight.",
       "missable": true,
-      "when": "As virtudes dependem de escolhas ao longo de Blood and Wine, feitas uma vez só.",
+      "when": "As virtudes dependem de escolhas únicas ao longo de Blood and Wine.",
       "online": false
     },
     "EP2_9": {
-      "how": "Resolva os problemas dos dois vinhedos das Guerras do Vinho antes de entregar qualquer uma das missões. Encerrar um lado só faz perder a conquista.",
+      "how": "Resolva os problemas dos dois vinhedos das Guerras do Vinho antes de entregar qualquer uma das missões. Encerrar um lado só torna a conquista indisponível.",
       "steps": [
-        "Conclua The Deus in the Machina, Consorting e Belgaard sem dar o trabalho por encerrado",
+        "Conclua The Deus in the Machina, Consorting e Belgaard sem encerrar o trabalho",
         "Medite três dias",
         "Volte e fale com Liam e Matilda"
       ],
       "missable": true,
-      "when": "Entregar uma das missões dos vinhedos antes de ajudar os dois lados encerra a chance.",
+      "when": "Entregar uma das missões dos vinhedos antes de ajudar os dois lados torna a conquista indisponível.",
       "online": false
     },
     "EP2_3": {
-      "how": "É o final oposto: não fale com a Little Flint Girl em Beyond Hill and Dale. Sem a fita, a Syanna morre e o Geralt acaba preso. Use o mesmo save da outra para ver os dois.",
+      "how": "É o final oposto: não converse com a Little Flint Girl em Beyond Hill and Dale. Sem a fita, a Syanna morre e o Geralt é preso. Use o mesmo save da outra para ver os dois.",
       "missable": true,
-      "when": "É o final oposto: se a Syanna sobreviver, não sai. Faça um save antes de The Night of Long Fangs.",
+      "when": "É o final oposto. Fica indisponível se a Syanna sobreviver. Salve antes de The Night of Long Fangs.",
       "online": false
     },
     "EP2_2": {
       "how": "Precisa da Syanna viva no final. Em Beyond Hill and Dale, consiga a fita com a Little Flint Girl e siga até a condecoração. Salve antes dessa parte.",
       "missable": true,
-      "when": "Decidido em Blood and Wine: se a Syanna não sobreviver ao final, perde nesta partida.",
+      "when": "Decidida em Blood and Wine. Fica indisponível nesta partida se a Syanna não sobreviver ao final.",
       "online": false
     },
     "EP2_11": {

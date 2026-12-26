@@ -2,13 +2,13 @@
   "appId": 1097840,
   "name": "Gears 5",
   "updatedAt": "2026-12-24",
-  "summary": "São 181 conquistas e poucas pessoas chegam perto do fim: a mais rara aparece em 0,4% das contas da Steam. A campanha e o DLC dá para fechar com calma, mas o resto pede Horda, Fuga e Versus por muito tempo, com 60 realistamentos e 100 mil abates. Encare como projeto longo e jogue com um grupo fixo.",
+  "summary": "São 181 conquistas, e a mais rara aparece em 0,4% das contas da Steam. A campanha e o DLC são acessíveis. As demais exigem muitas horas de Horda, Fuga e Versus, com 60 realistamentos e 100 mil abates. Recomenda-se um grupo fixo.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Campanha, primeira passada",
-      "body": "Faça o Treinamento e jogue a história na dificuldade que você curte. As conquistas de capítulo caem sozinhas. Aproveite para usar cada habilidade do Jack do jeito que a conquista pede, com calma e em grupo grande de inimigos.",
+      "body": "Conclua o Treinamento e a história em qualquer dificuldade. As conquistas de capítulo são automáticas. Use cada habilidade do Jack nas condições pedidas, de preferência contra grupos grandes.",
       "achievements": [
         "CompleteBootCamp",
         "Act1Chapter1StoryPoint",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Limpeza dos Atos 2 e 3",
-      "body": "Os mapas abertos dos Atos 2 e 3 guardam as armas Relíquia e a maioria dos componentes do Jack. Passe por todas as secundárias antes de seguir a história. Use um guia de mapa ao lado, porque são 90 colecionáveis nos quatro atos.",
+      "body": "Os mapas abertos dos Atos 2 e 3 contêm as armas Relíquia e a maioria dos componentes do Jack. Conclua as missões secundárias antes de avançar. Consulte um guia de mapa para os 90 colecionáveis dos quatro atos.",
       "achievements": [
         "Skiff",
         "Relic1",
@@ -53,12 +53,12 @@
         "JackbotHijack"
       ],
       "warnings": [
-        "O Enforcer Relíquia só existe no Ato 2, Capítulo 2, antes de abrir o primeiro portão de Nova Esperança."
+        "O Enforcer Relíquia está disponível somente no Ato 2, Capítulo 2, antes da abertura do primeiro portão de Nova Esperança."
       ]
     },
     {
       "title": "Campanha difícil e DLC Detona-Colmeias",
-      "body": "Com o Jack forte, volte para as dificuldades altas, de preferência em trio. Depois jogue o DLC Detona-Colmeias. Faça Insano com um time que você conhece.",
+      "body": "Com o Jack aprimorado, repita a campanha nas dificuldades altas, de preferência em trio. Em seguida, jogue o DLC Detona-Colmeias. Para o Insano, use um grupo conhecido.",
       "achievements": [
         "CompleteAllActsOfCampaignInsane",
         "InconceivableCompleteAllChapters",
@@ -86,7 +86,7 @@
     },
     {
       "title": "Horda e Horda Frenética",
-      "body": "Boa parte da Horda pode sair no Fácil, segundo o Twinfinite, então comece por aí. A Horda Frenética rende as conquistas de mapa e de grupo. Combine classes diferentes e já vá subindo cada uma.",
+      "body": "Grande parte da Horda pode ser concluída no Fácil, segundo o Twinfinite. A Horda Frenética cobre as conquistas de mapa e de grupo. Alterne as classes para evoluir todas.",
       "achievements": [
         "HordePerksKill",
         "HordeComplete50Waves",
@@ -122,7 +122,7 @@
     },
     {
       "title": "Fuga",
-      "body": "Jogue primeiro as colmeias normais com amigos para aprender o ritmo do veneno. Depois vá para as operações no Experiente e só no fim para o Mestre. Três pessoas entrosadas fazem muita diferença.",
+      "body": "Comece pelas colmeias normais em grupo para aprender o ritmo do veneno. Avance para as operações no Experiente e, por último, no Mestre. Recomenda-se um trio fixo.",
       "achievements": [
         "MapBuilderCompleteEscapeFeatured",
         "CreateAndPublishMap",
@@ -154,7 +154,7 @@
     },
     {
       "title": "Versus",
-      "body": "Aqui você depende de achar partida, então entre em horário cheio. Vá limpando os modos menores e os mapas pedidos primeiro. As ranqueadas ficam para quando sua mira estiver em dia.",
+      "body": "Estas conquistas dependem de encontrar partidas; prefira horários de maior movimento. Comece pelos modos menores e pelos mapas exigidos. Deixe as partidas ranqueadas para o final.",
       "achievements": [
         "ArcadePlay",
         "ArcadeWin5",
@@ -200,7 +200,7 @@
     },
     {
       "title": "Progressão longa",
-      "body": "Estas conquistas medem tempo de jogo. Não vale caçar uma por uma: escolha o modo que você mais gosta e deixe os números subirem. As duas 5.0 Total fecham tudo.",
+      "body": "Estas conquistas medem tempo de jogo. Escolha o modo de sua preferência e acumule progresso. As duas 5.0 Total encerram a lista.",
       "achievements": [
         "TourObjectives",
         "Tour1",
@@ -321,17 +321,17 @@
       "online": false
     },
     "CompleteAllActsOfCampaignAnyDifficulty": {
-      "how": "Termine os quatro atos. A dificuldade não importa aqui.",
+      "how": "Conclua os quatro atos. A dificuldade não importa aqui.",
       "missable": false,
       "online": false
     },
     "JackbotFlash": {
-      "how": "Na campanha, solte o Flash do Jack quando houver pelo menos 3 inimigos juntos, para atordoar todos de uma vez.",
+      "how": "Na campanha, use o Flash do Jack contra pelo menos 3 inimigos próximos, para atordoar todos.",
       "missable": false,
       "online": false
     },
     "JackbotShock": {
-      "how": "Coloque a Armadilha de Choque do Jack no caminho de um grupo e pegue 6 inimigos na mesma armadilha. Escolha uma onda de inimigos fracos que correm juntos.",
+      "how": "Coloque a Armadilha de Choque do Jack no caminho de um grupo e atinja 6 inimigos com a mesma armadilha. Escolha uma onda de inimigos fracos.",
       "missable": false,
       "online": false
     },
@@ -341,12 +341,12 @@
       "online": false
     },
     "JackbotBarrier": {
-      "how": "Ative a Barreira do Jack e deixe os inimigos atirarem nela. A bala que volta precisa dar o abate.",
+      "how": "Ative a Barreira do Jack e deixe os inimigos atirarem nela. O tiro refletido deve causar a morte.",
       "missable": false,
       "online": false
     },
     "JackbotCloak": {
-      "how": "Fique invisível com a Camuflagem do Jack e execute 3 inimigos antes de ela acabar. Escolha inimigos próximos uns dos outros.",
+      "how": "Use a Camuflagem do Jack e execute 3 inimigos antes do fim do efeito. Escolha inimigos próximos.",
       "missable": false,
       "online": false
     },
@@ -356,7 +356,7 @@
       "online": null
     },
     "ExecuteRejects": {
-      "how": "Finalize 100 Corrompidos com execução. Conta em qualquer modo, então vá somando enquanto joga.",
+      "how": "Finalize 100 Corrompidos com execução. Conta em qualquer modo.",
       "missable": false,
       "online": null
     },
@@ -381,7 +381,7 @@
       "online": false
     },
     "Relic2": {
-      "how": "Mate um inimigo com cada uma das 17 armas Relíquia. Pegou, usou: garanta o abate logo.",
+      "how": "Mate um inimigo com cada uma das 17 armas Relíquia. Ao obter cada uma, use-a imediatamente.",
       "steps": [
         "Enforcer: Ato 2, Capítulo 2, à esquerda em Nova Esperança, antes do primeiro portão",
         "Longshot: no celeiro vermelho, no norte do mapa do Ato 2",
@@ -399,12 +399,12 @@
       "online": false
     },
     "JackbotAllUbers": {
-      "how": "Consiga todas as melhorias Supremas do Jack. Muitas vêm de missões secundárias e de Condors caídos dos Atos 2 e 3, então faça todas.",
+      "how": "Obtenha todas as melhorias Supremas do Jack. Muitas são obtidas em missões secundárias e em Condors caídos dos Atos 2 e 3; conclua todas.",
       "missable": false,
       "online": false
     },
     "JackbotProgression": {
-      "how": "Complete todas as habilidades e passivas do Jack. São necessários 273 componentes, e existem 289 na campanha, então dá para deixar poucos para trás.",
+      "how": "Complete todas as habilidades e passivas do Jack. São necessários 273 componentes, e existem 289 na campanha, então é possível deixar poucos para trás.",
       "missable": false,
       "online": false
     },
@@ -419,7 +419,7 @@
       "online": false
     },
     "CompleteAllActsOfCampaignInsane": {
-      "how": "Termine todos os atos no Insano. Jogue com amigos e deixe alguém cuidando de reanimar.",
+      "how": "Conclua todos os atos no Insano. Jogue com amigos e deixe alguém cuidando de reanimar.",
       "missable": false,
       "online": null
     },
@@ -429,7 +429,7 @@
       "online": null
     },
     "IronmanCompleteAllChapters": {
-      "how": "Conclua todos os capítulos no Modo Herói, no Experiente ou acima. Poucos jogadores da Steam têm esta, então deixe para quando já souber a campanha de cor.",
+      "how": "Conclua todos os capítulos no Modo Herói, no Experiente ou acima. Poucos jogadores da Steam têm esta conquista; reserve para quando dominar a campanha.",
       "missable": false,
       "online": null
     },
@@ -439,12 +439,12 @@
       "online": null
     },
     "CompleteActOfCampaign3PCoop": {
-      "how": "Termine um ato com três pessoas no cooperativo. Pode ser o mesmo ato em que alguém joga de Jack.",
+      "how": "Conclua um ato com três pessoas no cooperativo. Pode ser o mesmo ato em que alguém joga de Jack.",
       "missable": false,
       "online": null
     },
     "CompleteActBatistaAsMarcus": {
-      "how": "Ative a skin do Batista para o Marcus e termine todos os capítulos de um ato com ela ligada.",
+      "how": "Ative a skin do Batista para o Marcus e conclua todos os capítulos de um ato com ela.",
       "missable": false,
       "online": false
     },
@@ -479,17 +479,17 @@
       "online": false
     },
     "CompleteAllActsDLCAnyDifficulty": {
-      "how": "Termine todos os capítulos do DLC Detona-Colmeias em qualquer dificuldade.",
+      "how": "Conclua todos os capítulos do DLC Detona-Colmeias em qualquer dificuldade.",
       "missable": false,
       "online": false
     },
     "CompleteAllActsDLCInsaneDifficulty": {
-      "how": "Termine todos os capítulos do DLC no Insano. Se tiver um trio pronto, junte com a conquista de cooperativo.",
+      "how": "Conclua todos os capítulos do DLC no Insano. Se tiver um trio pronto, junte com a conquista de cooperativo.",
       "missable": false,
       "online": null
     },
     "DLCAct3PlayerCoop": {
-      "how": "Conclua o DLC com três jogadores no esquadrão. Em dupla não vale.",
+      "how": "Conclua o DLC com três jogadores no esquadrão. Em dupla não conta.",
       "missable": false,
       "online": null
     },
@@ -504,7 +504,7 @@
       "online": false
     },
     "HivebusterAbilities2": {
-      "how": "Ache todas as melhorias de habilidade dos personagens escondidas pelo DLC.",
+      "how": "Encontre todas as melhorias de habilidade dos personagens escondidas pelo DLC.",
       "missable": false,
       "online": false
     },
@@ -539,7 +539,7 @@
       "online": null
     },
     "HordeUltimates": {
-      "how": "Junte 5 jogadores, guardem as habilidades Supremas e ativem todas juntas na hora de matar um chefe. Combine a contagem por voz.",
+      "how": "Reúna 5 jogadores, guardem as habilidades Supremas e ativem todas ao mesmo tempo ao matar um chefe. Combinem a contagem por voz.",
       "missable": false,
       "online": true
     },
@@ -559,12 +559,12 @@
       "online": null
     },
     "HordeConsecutiveWavesCharacters": {
-      "how": "Passe por 50 ondas seguidas com Lizzie Carmine, Clayton Carmine, Baird ou Cole. Dá para juntar com a conquista das 50 ondas.",
+      "how": "Passe por 50 ondas seguidas com Lizzie Carmine, Clayton Carmine, Baird ou Cole. É possível juntar com a conquista das 50 ondas.",
       "missable": false,
       "online": null
     },
     "Hordebusters": {
-      "how": "Some 50 ondas de Horda com Mac, Keegan e Lahni no mesmo esquadrão.",
+      "how": "Acumule 50 ondas de Horda com Mac, Keegan e Lahni no mesmo esquadrão.",
       "missable": false,
       "online": null
     },
@@ -579,7 +579,7 @@
       "online": null
     },
     "HordeFrenzy1": {
-      "how": "Some 60 ondas de Horda Frenética no Insano ou acima.",
+      "how": "Acumule 60 ondas de Horda Frenética no Insano ou acima.",
       "missable": false,
       "online": null
     },
@@ -594,7 +594,7 @@
       "online": null
     },
     "HordeMapTiles1": {
-      "how": "Termine a Horda em um mapa que chegou na Operação 4.",
+      "how": "Conclua a Horda em um mapa que chegou na Operação 4.",
       "missable": false,
       "online": null
     },
@@ -619,7 +619,7 @@
       "online": null
     },
     "OP5_EliminationsHollowstorm": {
-      "how": "Consiga 100 eliminações no mapa Nexus.",
+      "how": "Obtenha 100 eliminações no mapa Nexus.",
       "missable": false,
       "online": null
     },
@@ -649,7 +649,7 @@
       "online": null
     },
     "OP5_LevelSubclasses": {
-      "how": "Suba um Batedor, um Tanque e um Suporte até o nível 5. É o começo natural de quem varia de classe.",
+      "how": "Leve um Batedor, um Tanque e um Suporte até o nível 5. Desbloqueada naturalmente ao variar de classe.",
       "missable": false,
       "online": null
     },
@@ -659,7 +659,7 @@
       "online": null
     },
     "PvECharacter10AtMaxLevel": {
-      "how": "Chegue ao nível 15 com 10 personagens. Troque de classe assim que uma chegar lá.",
+      "how": "Atinja o nível 15 com 10 personagens. Troque de classe assim que uma chegar lá.",
       "missable": false,
       "online": null
     },
@@ -684,12 +684,12 @@
       "online": null
     },
     "EscapeVenom": {
-      "how": "Consiga 5 abates enquanto estiver dentro do veneno. Fique para trás de propósito com bastante vida e volte rápido.",
+      "how": "Obtenha 5 abates enquanto estiver dentro do veneno. Fique para trás intencionalmente com bastante vida e volte rápido.",
       "missable": false,
       "online": null
     },
     "SlowDownVenom": {
-      "how": "Ache a Sala do Depurador durante a Fuga e ative para atrasar o veneno.",
+      "how": "Encontre a Sala do Depurador durante a Fuga e ative para atrasar o veneno.",
       "missable": false,
       "online": null
     },
@@ -749,7 +749,7 @@
       "online": null
     },
     "EscapeNoFiring": {
-      "how": "Termine uma Fuga no Mestre sem disparar nenhuma vez. O GameRevolution sugere juntar com a conclusão no Mestre que você já vai precisar. Combine só corpo a corpo.",
+      "how": "Conclua uma Fuga no Mestre sem disparar nenhuma vez. O GameRevolution sugere juntar com a conclusão no Mestre que você já vai precisar. Combine só corpo a corpo.",
       "missable": false,
       "online": null
     },
@@ -774,7 +774,7 @@
       "online": null
     },
     "OP5_EscapeBeatFeaturedGoldTime1": {
-      "how": "Bata o tempo de ouro da Fuga em Destaque. Decorem o caminho antes de tentar para valer.",
+      "how": "Supere o tempo de ouro da Fuga em Destaque. Memorizem o caminho antes.",
       "missable": false,
       "online": true
     },
@@ -799,7 +799,7 @@
       "online": true
     },
     "ArcadeWin5": {
-      "how": "Some 5 vitórias no Arcade. Jogue com um grupo para facilitar.",
+      "how": "Acumule 5 vitórias no Arcade. Jogue com um grupo para facilitar.",
       "missable": false,
       "online": true
     },
@@ -824,7 +824,7 @@
       "online": true
     },
     "ArcadeBlitz3": {
-      "how": "Termine uma Blitz de Arcade com um personagem que entrou na Operação 2 ou na 3.",
+      "how": "Conclua uma Blitz de Arcade com um personagem que entrou na Operação 2 ou na 3.",
       "missable": false,
       "online": true
     },
@@ -864,7 +864,7 @@
       "online": true
     },
     "GridironPlantGrenade": {
-      "how": "No Gridiron, grude uma granada na parede (toque no botão de corpo a corpo com ela na mão) e espere alguém passar.",
+      "how": "No Gridiron, fixe uma granada na parede (pressione o botão de corpo a corpo com ela equipada) e aguarde a passagem de um inimigo.",
       "missable": false,
       "online": true
     },
@@ -899,12 +899,12 @@
       "online": true
     },
     "OP5_EliminationsGP": {
-      "how": "Some 2.000 pontos de eliminação em uma única partida do Competitivo.",
+      "how": "Acumule 2.000 pontos de eliminação em uma única partida do Competitivo.",
       "missable": false,
       "online": true
     },
     "OP5_RingBreakGP": {
-      "how": "Some 1.000 pontos quebrando círculos em uma única partida do Competitivo. Fique no objetivo.",
+      "how": "Acumule 1.000 pontos quebrando círculos em uma única partida do Competitivo. Fique no objetivo.",
       "missable": false,
       "online": true
     },
@@ -914,17 +914,17 @@
       "online": null
     },
     "NewMaps": {
-      "how": "Termine uma partida de Versus em sete mapas: Arena dos Líderes Supremos, Elevador, Meio, Caixas, Nethercutt, Fosso e Núcleo.",
+      "how": "Conclua uma partida de Versus em sete mapas: Arena dos Líderes Supremos, Elevador, Meio, Caixas, Nethercutt, Fosso e Núcleo.",
       "missable": false,
       "online": null
     },
     "Operation4VersusMaps": {
-      "how": "Termine uma partida de Versus em Reator, em Banco de Sangue e em Finalização.",
+      "how": "Conclua uma partida de Versus em Reator, em Banco de Sangue e em Finalização.",
       "missable": false,
       "online": null
     },
     "OP5_CompleteVersusMatchOnOp5Maps": {
-      "how": "Termine uma partida de Versus em Regência, Rio, Nexus, Torre do Relógio e Trânsito.",
+      "how": "Conclua uma partida de Versus em Regência, Rio, Nexus, Torre do Relógio e Trânsito.",
       "missable": false,
       "online": null
     },
@@ -959,7 +959,7 @@
       "online": null
     },
     "OP8_WinEvents": {
-      "how": "Vença 10 partidas nos eventos de Versus. Só dá para jogar quando houver evento ativo.",
+      "how": "Vença 10 partidas nos eventos de Versus. Só é possível jogar quando houver evento ativo.",
       "missable": false,
       "online": true
     },
@@ -984,7 +984,7 @@
       "online": true
     },
     "GearsAlliesFullSquad": {
-      "how": "Termine um Versus em equipe só com aliados de nível 5. Precisa de um grupo fixo de verdade.",
+      "how": "Conclua um Versus em equipe só com aliados de nível 5. Precisa de um grupo fixo de verdade.",
       "missable": false,
       "online": true
     },
@@ -1024,7 +1024,7 @@
       "online": null
     },
     "ReUp1": {
-      "how": "Chegue ao nível máximo da conta e faça o primeiro realistamento.",
+      "how": "Atinja o nível máximo da conta e faça o primeiro realistamento.",
       "missable": false,
       "online": null
     },
@@ -1099,22 +1099,22 @@
       "online": null
     },
     "VersusKills1": {
-      "how": "Some 25 mil abates no Versus.",
+      "how": "Acumule 25 mil abates no Versus.",
       "missable": false,
       "online": null
     },
     "VersusKills2": {
-      "how": "Some 100 mil abates no Versus. É das mais demoradas da lista.",
+      "how": "Acumule 100 mil abates no Versus. É das mais demoradas da lista.",
       "missable": false,
       "online": null
     },
     "VersusAssists1": {
-      "how": "Some 12.500 assistências no Versus.",
+      "how": "Acumule 12.500 assistências no Versus.",
       "missable": false,
       "online": null
     },
     "VersusAssists2": {
-      "how": "Some 50 mil assistências no Versus.",
+      "how": "Acumule 50 mil assistências no Versus.",
       "missable": false,
       "online": null
     },
@@ -1124,7 +1124,7 @@
       "online": null
     },
     "OP5_CollectHeroicSkins1": {
-      "how": "Consiga sua primeira skin da raridade Heroica.",
+      "how": "Obtenha sua primeira skin da raridade Heroica.",
       "missable": false,
       "online": null
     },
@@ -1144,7 +1144,7 @@
       "online": null
     },
     "Seriously5": {
-      "how": "É a soma de várias metas. Vá riscando uma por vez.",
+      "how": "Reúne várias metas. Conclua uma por vez.",
       "steps": [
         "Terminar a campanha no Insano",
         "Dominar os mapas de lançamento da Horda e da Fuga",

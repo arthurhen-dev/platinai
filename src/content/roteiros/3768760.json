@@ -2,13 +2,13 @@
   "appId": 3768760,
   "name": "007 First Light",
   "updatedAt": "2026-12-24",
-  "summary": "A platina leva umas 20 horas em uma única história, em qualquer dificuldade. Nada se perde, porque há seleção de capítulo. O que pede atenção são os 92 colecionáveis e o modo TacSim, que é online.",
+  "summary": "A platina leva cerca de 20 horas em uma única campanha, em qualquer dificuldade. Nenhuma conquista pode ser perdida, porque há seleção de capítulo. Exigem atenção os 92 colecionáveis e o modo TacSim, que é online.",
   "playthroughs": 1,
   "estHours": 20,
   "stages": [
     {
       "title": "Treino e primeiras missões",
-      "body": "Jogue a história na dificuldade que quiser e vá pegando colecionáveis. Aproveite o treino para o tiro na arma.",
+      "body": "Jogue em qualquer dificuldade e colete os colecionáveis. Use o treino para a conquista do tiro na arma.",
       "achievements": [
         "KNT_Achievement_01",
         "KNT_Achievement_02",
@@ -21,7 +21,7 @@
     },
     {
       "title": "Eslováquia e o leilão",
-      "body": "Nos capítulos 8 a 10 há bons pontos para as façanhas de combate, como a lavanderia e a emboscada.",
+      "body": "Os capítulos 8 a 10 oferecem boas oportunidades para as conquistas de combate, como a lavanderia e a emboscada.",
       "achievements": [
         "KNT_Achievement_04",
         "KNT_Achievement_05",
@@ -36,8 +36,8 @@
       "warnings": []
     },
     {
-      "title": "Até o fim da história",
-      "body": "Siga até o capítulo 17. O laser passa a valer a partir do capítulo 9.",
+      "title": "Conclusão da história",
+      "body": "Avance até o capítulo 17. O laser fica disponível a partir do capítulo 9.",
       "achievements": [
         "KNT_Achievement_09",
         "KNT_Achievement_10",
@@ -55,8 +55,8 @@
       "warnings": []
     },
     {
-      "title": "Colecionáveis que faltam",
-      "body": "Volte pela seleção de capítulo e feche cada tipo. O jogo só mostra a contagem por tipo, não por capítulo.",
+      "title": "Colecionáveis restantes",
+      "body": "Use a seleção de capítulo e complete cada tipo. O jogo mostra a contagem por tipo, não por capítulo.",
       "achievements": [
         "KNT_Achievement_19",
         "KNT_Achievement_20",
@@ -66,12 +66,12 @@
         "KNT_Achievement_23"
       ],
       "warnings": [
-        "Há relatos de conquista de colecionável que não caiu; um guia sugere guardar backup do save antes do último item."
+        "Há relatos de falha no desbloqueio das conquistas de colecionáveis. Um guia recomenda fazer uma cópia do save antes do último item."
       ]
     },
     {
       "title": "TacSim",
-      "body": "Modo online. Faça operação e combates, depois feche o nível de autorização 3.",
+      "body": "Modo online. Conclua a operação e os combates e, em seguida, o nível de autorização 3.",
       "achievements": [
         "KNT_Achievement_33",
         "KNT_Achievement_34",
@@ -79,103 +79,103 @@
         "KNT_Achievement_35"
       ],
       "warnings": [
-        "Depende dos servidores do jogo."
+        "Exige os servidores do jogo."
       ]
     }
   ],
   "achievements": {
     "KNT_Achievement_01": {
-      "how": "Vem pela história no fim do capítulo 1 (Against the Odds).",
+      "how": "Desbloqueada no fim do capítulo 1 (Against the Odds).",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_02": {
-      "how": "Vem pela história no fim do capítulo 5 (A New Home).",
+      "how": "Desbloqueada no fim do capítulo 5 (A New Home).",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_03": {
-      "how": "Vem pela história no fim do capítulo 6 (A Night Out).",
+      "how": "Desbloqueada no fim do capítulo 6 (A Night Out).",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_04": {
-      "how": "Vem pela história no capítulo 8, depois de vencer o homem loiro na adega e desarmar a bomba.",
+      "how": "Desbloqueada no capítulo 8, depois de vencer o homem loiro na adega e desarmar a bomba.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_05": {
-      "how": "Vem pela história no fim do capítulo 8.",
+      "how": "Desbloqueada no fim do capítulo 8.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_06": {
-      "how": "Vem pela história no capítulo 10, depois do leilão do drone.",
+      "how": "Desbloqueada no capítulo 10, depois do leilão do drone.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_07": {
-      "how": "Vem pela história no capítulo 10, depois de atravessar o navio desarmando as armadilhas de fio.",
+      "how": "Desbloqueada no capítulo 10, depois de atravessar o navio desarmando as armadilhas de fio.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_08": {
-      "how": "Vem pela história no fim do capítulo 10.",
+      "how": "Desbloqueada no fim do capítulo 10.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_09": {
-      "how": "Vem pela história no capítulo 11, depois da parte de atirador no telhado.",
+      "how": "Desbloqueada no capítulo 11, depois da parte de atirador no telhado.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_10": {
-      "how": "Vem pela história no capítulo 11, depois do chefe Murto.",
+      "how": "Desbloqueada no capítulo 11, depois do chefe Murto.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_11": {
-      "how": "Vem pela história no fim do capítulo 11.",
+      "how": "Desbloqueada no fim do capítulo 11.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_12": {
-      "how": "Vem pela história no capítulo 12, ao entrar na cobertura.",
+      "how": "Desbloqueada no capítulo 12, ao entrar na cobertura.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_13": {
-      "how": "Vem pela história no fim do capítulo 12.",
+      "how": "Desbloqueada no fim do capítulo 12.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_14": {
-      "how": "Vem pela história no capítulo 14, depois do segundo confronto com Murto.",
+      "how": "Desbloqueada no capítulo 14, depois do segundo confronto com Murto.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_15": {
-      "how": "Vem pela história no fim do capítulo 14.",
+      "how": "Desbloqueada no fim do capítulo 14.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_16": {
-      "how": "Vem pela história no fim do capítulo 15 (Man of the Hour).",
+      "how": "Desbloqueada no fim do capítulo 15 (Man of the Hour).",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_17": {
-      "how": "Vem pela história no fim do capítulo 16.",
+      "how": "Desbloqueada no fim do capítulo 16.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_18": {
-      "how": "Vem pela história no fim do capítulo 17 (For England).",
+      "how": "Desbloqueada no fim do capítulo 17 (For England).",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_19": {
-      "how": "Junte os 10 cartões postais. O que faltar dá para buscar pela seleção de capítulo.",
+      "how": "Junte os 10 cartões postais. O que faltar é possível buscar pela seleção de capítulo.",
       "missable": false,
       "online": false
     },
@@ -205,7 +205,7 @@
       "online": false
     },
     "KNT_Achievement_25": {
-      "how": "Atire na arma na mão do inimigo. Já dá no treino do capítulo 3.",
+      "how": "Atire na arma na mão do inimigo. Disponível a partir do treino do capítulo 3.",
       "missable": false,
       "online": false
     },
@@ -240,12 +240,12 @@
       "online": false
     },
     "KNT_Achievement_32": {
-      "how": "Num confronto em área restrita, use um dispositivo de distração. Eles liberam no capítulo 4.",
+      "how": "Em um confronto em área restrita, use um dispositivo de distração. Eles liberam no capítulo 4.",
       "missable": false,
       "online": false
     },
     "KNT_Achievement_33": {
-      "how": "Complete uma Operação no TacSim (liberada depois da história). Leva uns 3 minutos. Precisa estar online.",
+      "how": "Complete uma Operação no TacSim (liberada depois da história). Leva cerca de 3 minutos. Precisa estar online.",
       "missable": false,
       "online": true
     },
@@ -255,7 +255,7 @@
       "online": true
     },
     "KNT_Achievement_35": {
-      "how": "Chegue ao nível 3 de autorização no TacSim. Fazer antes as outras três do modo é o caminho mais rápido; há relatos de atraso para liberar.",
+      "how": "Atinja o nível 3 de autorização no TacSim. Fazer antes as outras três do modo é o caminho mais rápido; há relatos de atraso para liberar.",
       "missable": false,
       "online": true
     },
@@ -265,7 +265,7 @@
       "online": true
     },
     "KNT_Achievement_37": {
-      "how": "Ache os 9 itens de legado.",
+      "how": "Encontre os 9 itens de legado.",
       "missable": false,
       "online": false
     }

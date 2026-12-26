@@ -2,13 +2,13 @@
   "appId": 254700,
   "name": "Resident Evil 4 (2005)",
   "updatedAt": "2026-12-24",
-  "summary": "São duas campanhas e o modo Separate Ways: uma no Normal pegando as conquistas perdíveis, a história da Ada para liberar roupas e a última no Profissional. O que mais pega é o que passa rápido na primeira campanha: o lago, o Verdugo e as tampinhas de garrafa.",
+  "summary": "São duas campanhas e o modo Separate Ways: uma no Normal com as conquistas perdíveis, a história da Ada para liberar roupas e a última no Profissional. Os pontos críticos são o lago, o Verdugo e as tampinhas de garrafa, na primeira campanha.",
   "playthroughs": 2,
   "estHours": null,
   "stages": [
     {
       "title": "Campanha 1 no Normal: vila e lago",
-      "body": "Jogue a primeira campanha no Normal, sem pressa. Toque o sino, encare o El Gigante e, perto do fim do capítulo 1-3, faça a conquista do lago antes de começar a luta de verdade. Salve logo antes, porque ela termina em game over.",
+      "body": "Jogue a primeira campanha no Normal. Toque o sino, enfrente o El Gigante e, perto do fim do capítulo 1-3, conclua a conquista do lago antes de iniciar a luta. Salve antes, porque ela termina em game over.",
       "achievements": [
         "ACHIEVEMENT_1",
         "ACHIEVEMENT_2",
@@ -17,12 +17,12 @@
         "ACHIEVEMENT_5"
       ],
       "warnings": [
-        "A conquista do lago só dá para fazer no capítulo 1-3, antes da luta com o monstro. Salve antes de subir no barco."
+        "A conquista do lago só está disponível no capítulo 1-3, antes da luta com o monstro. Salve antes de entrar no barco."
       ]
     },
     {
       "title": "Campanha 1 no Normal: castelo e ilha",
-      "body": "No castelo aparecem as galerias de tiro das tampinhas: faça cada uma assim que abrir. Perto do fim do capítulo 4-1 vem o Verdugo, que precisa ser derrotado de verdade. Depois é seguir a história até o Saddler.",
+      "body": "No castelo ficam as galerias de tiro das tampinhas; conclua cada uma ao ser liberada. Perto do fim do capítulo 4-1, derrote o Verdugo. Em seguida, avance até o Saddler.",
       "achievements": [
         "ACHIEVEMENT_6",
         "ACHIEVEMENT_7",
@@ -31,13 +31,13 @@
         "ACHIEVEMENT_9"
       ],
       "warnings": [
-        "Verdugo: a porta do elevador abre depois de uns 4 minutos. Se você fugir por ela, perde a conquista.",
-        "Tampinhas: as galerias só existem em alguns capítulos. A última chance é no capítulo 5-3."
+        "Verdugo: a porta do elevador abre após cerca de 4 minutos. Fugir por ela perde a conquista.",
+        "Tampinhas: as galerias existem somente em alguns capítulos. A última oportunidade é o capítulo 5-3."
       ]
     },
     {
       "title": "Separate Ways: as roupas",
-      "body": "Com o jogo terminado uma vez, jogue Separate Ways, a história da Ada. Ela libera o segundo conjunto de roupas do Leon e da Ashley.",
+      "body": "Após concluir o jogo, jogue Separate Ways, a história da Ada, que libera o segundo conjunto de roupas do Leon e da Ashley.",
       "achievements": [
         "ACHIEVEMENT_12"
       ],
@@ -45,7 +45,7 @@
     },
     {
       "title": "Campanha 2: Profissional",
-      "body": "Deixe a dificuldade mais alta por último. Comece no New Game+ com as armas já melhoradas e as de munição infinita que você liberou terminando o jogo.",
+      "body": "Deixe a dificuldade mais alta por último. Inicie o New Game+ com as armas melhoradas e as de munição infinita já liberadas.",
       "achievements": [
         "ACHIEVEMENT_10"
       ],
@@ -54,38 +54,38 @@
   ],
   "achievements": {
     "ACHIEVEMENT_1": {
-      "how": "Vem ao tocar o sino misterioso, na parte da vila.",
+      "how": "Desbloqueada ao tocar o sino misterioso, na área da vila.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_2": {
-      "how": "Perto do fim do capítulo 1-3 você chega a um lago grande com um barco. Atire na água para acordar o monstro antes da hora: ele engole o Leon com barco e tudo, e a conquista sai mesmo com o game over.",
+      "how": "Perto do fim do capítulo 1-3 você chega a um lago grande com um barco. Atire na água para acordar o monstro antes do tempo: ele engole o Leon com barco e tudo, e a conquista é desbloqueada mesmo com o game over.",
       "steps": [
         "Salve o jogo antes de subir no barco",
         "Entre no barco e atire algumas vezes na água",
-        "Depois do game over, carregue o save e siga a história"
+        "Após o game over, carregue o save e siga a história"
       ],
       "missable": true,
       "online": null,
-      "when": "Atire na água do lago antes da luta com o Del Lago. Depois do chefe, só numa partida nova."
+      "when": "Atire na água do lago antes da luta com o Del Lago. Após o chefe, exige uma nova partida."
     },
     "ACHIEVEMENT_3": {
-      "how": "Vem na história, ao vencer o El Gigante.",
+      "how": "Desbloqueada na história, ao vencer o El Gigante.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_4": {
-      "how": "Vem na história, ao resgatar a Ashley.",
+      "how": "Desbloqueada na história, ao resgatar a Ashley.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_5": {
-      "how": "Vem na história, ao derrotar o chefe da vila.",
+      "how": "Desbloqueada na história, ao derrotar o chefe da vila.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_6": {
-      "how": "O Verdugo aparece no fim do capítulo 4-1, no corredor do elevador sem energia. Congele ele com um tanque de nitrogênio líquido e atire com o lança-foguetes: um foguete nele congelado acaba com a luta.",
+      "how": "O Verdugo aparece no fim do capítulo 4-1, no corredor do elevador sem energia. Congele-o com um tanque de nitrogênio líquido e atire com o lança-foguetes: um foguete encerra a luta.",
       "steps": [
         "Compre um lança-foguetes no mercador antes de chegar ao elevador",
         "Ligue a energia no fim do corredor, desviando dos ataques com os botões que aparecem na tela",
@@ -94,15 +94,15 @@
       ],
       "missable": true,
       "online": null,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "ACHIEVEMENT_7": {
-      "how": "Vem na história, ao derrotar o Salazar e sair do castelo.",
+      "how": "Desbloqueada na história, ao derrotar o Salazar e sair do castelo.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_8": {
-      "how": "Vem na história, ao derrotar o Krauser.",
+      "how": "Desbloqueada na história, ao derrotar o Krauser.",
       "missable": false,
       "online": null
     },
@@ -118,20 +118,20 @@
       ],
       "missable": true,
       "online": null,
-      "when": "Os guias marcam como perdível: faça assim que aparecer a chance."
+      "when": "Classificada como perdível pelos guias. Conclua na primeira oportunidade."
     },
     "ACHIEVEMENT_9": {
-      "how": "Vem na história, ao derrotar o Saddler e escapar. Terminar também libera o primeiro conjunto de roupas.",
+      "how": "Desbloqueada na história, ao derrotar o Saddler e escapar. Terminar também libera o primeiro conjunto de roupas.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_12": {
-      "how": "São dois conjuntos de roupas. O primeiro sai ao terminar o jogo pela primeira vez, e o segundo, para o Leon e a Ashley, ao terminar Separate Ways.",
+      "how": "São dois conjuntos de roupas. O primeiro é liberado ao concluir o jogo pela primeira vez, e o segundo, para o Leon e a Ashley, ao concluir Separate Ways.",
       "missable": false,
       "online": null
     },
     "ACHIEVEMENT_10": {
-      "how": "Termine o jogo no Profissional. Usar o New Game+ com armas melhoradas e de munição infinita deixa bem mais tranquilo.",
+      "how": "Conclua o jogo no Profissional. O New Game+ com armas melhoradas e de munição infinita facilita a campanha.",
       "missable": false,
       "online": null
     }

@@ -2,13 +2,13 @@
   "appId": 220240,
   "name": "Far Cry 3",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede a história, todos os 34 postos avançados, coletáveis, as 54 habilidades e alguns truques de combate, em umas 20 a 25 horas numa jogada só. Nada se perde, porque dá para reiniciar os postos pelo menu. O que mais pega são os coletáveis e o pôquer.",
+  "summary": "A platina exige a história, os 34 postos avançados, coletáveis, as 54 habilidades e desafios de combate, de 20 a 25 horas em uma única campanha. Nenhuma conquista pode ser perdida, porque os postos podem ser reiniciados pelo menu. As mais demoradas são os coletáveis e o pôquer.",
   "playthroughs": 1,
   "estHours": 23,
   "stages": [
     {
       "title": "História",
-      "body": "Faça a campanha e resolva paralelamente torres, relíquias e caça quando passar perto. As 12 conquistas de história saem sozinhas. Os guias dizem que a dificuldade não interfere, então pode jogar no fácil.",
+      "body": "Conclua a campanha e, em paralelo, torres, relíquias e caça próximas. As 12 conquistas de história são automáticas. Segundo os guias, a dificuldade não interfere.",
       "achievements": [
         "FarCry3_Ach_1",
         "FarCry3_Ach_2",
@@ -27,7 +27,7 @@
     },
     {
       "title": "Torres, postos, caça e criação",
-      "body": "Torres de rádio abrem o mapa e postos liberados viram base. Caçando e colhendo plantas você melhora o equipamento e vai somando seringas. Atividades paralelas pedem só uma de cada tipo.",
+      "body": "As torres de rádio revelam o mapa e os postos liberados servem de base. Caça e coleta de plantas melhoram o equipamento e fornecem seringas. Das atividades paralelas, basta uma de cada tipo.",
       "achievements": [
         "FarCry3_Ach_21",
         "FarCry3_Ach_18",
@@ -44,12 +44,12 @@
         "FarCry3_Ach_25"
       ],
       "warnings": [
-        "Com todos os postos liberados, os piratas quase somem. Use Opções > Jogabilidade > Reiniciar postos avançados para voltar a ter alvos."
+        "Com todos os postos liberados, restam poucos piratas. Use Opções > Jogabilidade > Reiniciar postos avançados para restaurar os inimigos."
       ]
     },
     {
-      "title": "Truques de combate",
-      "body": "São metas rápidas se feitas de propósito. Um bom lugar para várias é a casa do Welshore Wrecker (X 437,9 Y 795,0). Reinicie os postos se faltar inimigo.",
+      "title": "Desafios de combate",
+      "body": "Objetivos rápidos e específicos. A casa do Welshore Wrecker (X 437,9 Y 795,0) é indicada para vários. Reinicie os postos se faltarem inimigos.",
       "achievements": [
         "FarCry3_Ach_43",
         "FarCry3_Ach_39",
@@ -62,8 +62,8 @@
       "warnings": []
     },
     {
-      "title": "Coletáveis e passeios",
-      "body": "Com as torres ativas, percorra o mapa atrás de relíquias, cartas e cartões de memória. Um guia de mapa ajuda bastante.",
+      "title": "Coletáveis e exploração",
+      "body": "Com as torres ativas, percorra o mapa em busca de relíquias, cartas e cartões de memória. Recomenda-se um guia de mapa.",
       "achievements": [
         "FarCry3_Ach_22",
         "FarCry3_Ach_23",
@@ -77,7 +77,7 @@
     },
     {
       "title": "Habilidades, dinheiro e pôquer",
-      "body": "Feche o que sobrou. A experiência da história e das missões paralelas basta para todas as habilidades, sem precisar farmar.",
+      "body": "Complete as conquistas restantes. A experiência da história e das missões paralelas é suficiente para todas as habilidades.",
       "achievements": [
         "FarCry3_Ach_14",
         "FarCry3_Ach_15",
@@ -165,7 +165,7 @@
       "online": false
     },
     "FarCry3_Ach_19": {
-      "how": "Liberte todos os 34 postos. Dá para reiniciar os postos pelo menu depois.",
+      "how": "Liberte todos os 34 postos. É possível reiniciar os postos pelo menu depois.",
       "missable": false,
       "online": false
     },
@@ -210,7 +210,7 @@
       "online": false
     },
     "FarCry3_Ach_25": {
-      "how": "Libere 50 verbetes no Guia de Sobrevivência. Vem com o jogo normal.",
+      "how": "Libere 50 verbetes no Guia de Sobrevivência. Desbloqueada com o jogo normal.",
       "missable": false,
       "online": false
     },
@@ -240,7 +240,7 @@
       "online": false
     },
     "FarCry3_Ach_37": {
-      "how": "Some 50 abates com o lança-chamas. Deixe a arma no inventário entre as missões.",
+      "how": "Acumule 50 abates com o lança-chamas. Deixe a arma no inventário entre as missões.",
       "missable": false,
       "online": false
     },
@@ -270,7 +270,7 @@
       "online": false
     },
     "FarCry3_Ach_36": {
-      "how": "Numa praia do norte, em X 619,7 Y 559,4, ache a estrela enterrada e aperte o botão junto da cabeça.",
+      "how": "Em uma praia do norte, em X 619,7 Y 559,4, encontre a estrela enterrada e pressione o botão perto da cabeça.",
       "missable": false,
       "online": false
     },

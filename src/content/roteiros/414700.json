@@ -2,13 +2,13 @@
   "appId": 414700,
   "name": "Outlast 2",
   "updatedAt": "2026-12-24",
-  "summary": "A platina pede todos os documentos e gravações e zerar no Insano sem trocar bateria. Umas 10 horas ou mais, conforme a habilidade. Nada é perdível de vez, e o que mais pega é o Insano com morte permanente.",
+  "summary": "A platina exige todos os documentos e gravações e a conclusão no Insano sem trocar bateria. Duração de cerca de 10 horas ou mais, conforme a habilidade. Nenhuma conquista é perdida em definitivo. A mais difícil é o Insano, com morte permanente.",
   "playthroughs": 2,
   "estHours": 10,
   "stages": [
     {
-      "title": "Primeira jogada: coletáveis",
-      "body": "Jogue no Normal ou no Pesadelo com um guia aberto, pegando documentos e gravando tudo. A história libera sozinha as conquistas dela.",
+      "title": "Primeira campanha: coletáveis",
+      "body": "Jogue no Normal ou no Pesadelo com um guia, coletando documentos e gravações. As conquistas da história são automáticas.",
       "achievements": [
         "Achievement_8",
         "Achievement_9",
@@ -26,8 +26,8 @@
       "warnings": []
     },
     {
-      "title": "Contadores e truques na mesma jogada",
-      "body": "Aproveite para usar curativos, mergulhar, ligar o microfone, rastejar e deslizar no corredor da escola.",
+      "title": "Contadores e ações na mesma campanha",
+      "body": "Use curativos, mergulhe, ative o microfone, rasteje e deslize no corredor da escola.",
       "achievements": [
         "Achievement_20",
         "Achievement_21",
@@ -36,20 +36,20 @@
         "Achievement_24"
       ],
       "warnings": [
-        "Os contadores de curativos e microfone não se farmam recarregando checkpoint."
+        "Os contadores de curativos e microfone não acumulam ao recarregar o checkpoint."
       ]
     },
     {
-      "title": "Limpeza pela seleção de capítulos",
-      "body": "Volte pelo menu aos capítulos com documento, gravação ou desafio faltando.",
+      "title": "Itens restantes pela seleção de capítulos",
+      "body": "Retorne aos capítulos com documentos, gravações ou desafios pendentes.",
       "achievements": [
         "Achievement_1"
       ],
       "warnings": []
     },
     {
-      "title": "Corrida final no Insano",
-      "body": "Depois de um treino no Pesadelo, encare o Insano sem recarregar a câmera e sem se esconder em barril ou armário. Ela entrega quase todo o resto.",
+      "title": "Campanha final no Insano",
+      "body": "Após praticar no Pesadelo, jogue no Insano sem recarregar a câmera e sem se esconder em barris ou armários. Esta campanha concede quase todas as conquistas restantes.",
       "achievements": [
         "Achievement_6",
         "Achievement_4",
@@ -59,8 +59,8 @@
         "Achievement_2"
       ],
       "warnings": [
-        "No Insano não há checkpoint: morreu, começa de novo.",
-        "Entrar num barril ou armário uma vez anula a tentativa de Profeta."
+        "No Insano não há checkpoint. A morte reinicia o jogo.",
+        "Entrar em um barril ou armário uma única vez invalida a tentativa de Profeta."
       ]
     }
   ],
@@ -71,12 +71,12 @@
       "online": false
     },
     "Achievement_2": {
-      "how": "Zere no Difícil ou acima. Vem junto com o fim no Insano.",
+      "how": "Zere no Difícil ou acima. Desbloqueada com o fim no Insano.",
       "missable": false,
       "online": false
     },
     "Achievement_3": {
-      "how": "Zere no Pesadelo ou acima. Também vem junto com o Insano, mas vale usar o Pesadelo como treino.",
+      "how": "Conclua no Pesadelo ou acima. O Insano também conta, mas o Pesadelo serve de treino.",
       "missable": false,
       "online": false
     },
@@ -86,7 +86,7 @@
       "online": false
     },
     "Achievement_5": {
-      "how": "Faça uma jogada inteira sem entrar em barril nem armário. Dá para somar na corrida do Insano.",
+      "how": "Conclua uma campanha inteira sem entrar em barris nem armários. É possível combinar com a campanha no Insano.",
       "missable": false,
       "online": false
     },
@@ -95,14 +95,14 @@
       "missable": false,
       "online": false,
       "steps": [
-        "Decore o caminho numa jogada de treino no Pesadelo.",
+        "Memorize o caminho em uma campanha de treino no Pesadelo.",
         "Aumente o gama no jogo e o brilho da tela.",
         "Ande pelos trechos conhecidos sem a câmera e guarde carga para as partes difíceis.",
         "Prefira se esgueirar a fugir correndo."
       ]
     },
     "Achievement_7": {
-      "how": "Termine em menos de 4 horas. Sabendo o caminho e pulando coletáveis, sobra bastante folga; a corrida do Insano costuma liberar junto.",
+      "how": "Conclua em menos de 4 horas. Com o caminho conhecido e sem coletáveis, há folga no tempo; a campanha no Insano costuma cumprir o requisito.",
       "missable": false,
       "online": false
     },
@@ -152,7 +152,7 @@
       "online": false
     },
     "Achievement_17": {
-      "how": "Pegue os 55 documentos. O que ficar para trás pode ser buscado pela seleção de capítulos.",
+      "how": "Pegue os 55 documentos. Um item perdido pode ser buscado pela seleção de capítulos.",
       "missable": false,
       "online": false
     },
@@ -167,17 +167,17 @@
       "online": false
     },
     "Achievement_20": {
-      "how": "Use 10 curativos. O Normal é a dificuldade com mais curativos. A contagem não se farma recarregando checkpoint, então some numa mesma jogada.",
+      "how": "Use 10 curativos. O Normal é a dificuldade com mais curativos. Recarregar o checkpoint não acumula; conclua na mesma campanha.",
       "missable": false,
       "online": false
     },
     "Achievement_21": {
-      "how": "Acumule 10 minutos submerso. Em Lamentações, no trecho do lago, agache perto da margem e suba a cada 30 segundos para não se afogar. Faça numa mesma jogada.",
+      "how": "Acumule 10 minutos submerso. Em Lamentações, no trecho do lago, agache perto da margem e suba a cada 30 segundos para não se afogar. Conclua na mesma campanha.",
       "missable": false,
       "online": false
     },
     "Achievement_22": {
-      "how": "Deixe o microfone da câmera ligado por 20 minutos somados. Ele gasta bateria, então junte bastantes antes, e faça numa mesma jogada.",
+      "how": "Mantenha o microfone da câmera ativo por 20 minutos no total. Ele consome bateria; reúna várias antes e conclua na mesma campanha.",
       "missable": false,
       "online": false
     },
@@ -187,7 +187,7 @@
       "online": false
     },
     "Achievement_24": {
-      "how": "Rasteje 500 metros somados. Faça num lugar tranquilo, por uns 10 minutos, até aparecer.",
+      "how": "Rasteje 500 metros no total. Use um local seguro, por cerca de 10 minutos.",
       "missable": false,
       "online": false
     }

@@ -14,7 +14,7 @@ export async function GET(request: Request) {
   if (!fromCron(request)) return fail(401, "Não autorizado.");
   if (!steamReady() || !canResearch()) return fail(503, "Configure a Steam, o Supabase e a IA com pesquisa primeiro.");
   const { data, error } = await adminClient().from("platinum_guides").select("app_id").limit(1000);
-  if (error) return fail(500, "Não foi possível ler os guias.");
+  if (error) return fail(500, "Não foi possível ler os roteiros.");
   const ready = new Set(data.map((r) => r.app_id));
   for (const [appId, name] of CATALOG_NAMES) {
     // Quem falhou ou não tem fonte confiável só volta para a fila depois de 30 dias.

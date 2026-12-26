@@ -2,13 +2,13 @@
   "appId": 1222140,
   "name": "Detroit: Become Human",
   "updatedAt": "2026-12-24",
-  "summary": "Platina tranquila, de umas 20 horas, sem nada difícil no controle. São duas campanhas, uma com todo mundo vivo e outra com o Connor morrendo sempre, mais algumas repetições de capítulo. O que mais pega são as revistas, que mudam conforme suas escolhas.",
+  "summary": "Platina de cerca de 20 horas, sem exigência de habilidade. São duas campanhas, uma com todos vivos e outra com o Connor morrendo em todas as chances, além da repetição de alguns capítulos. A maior dificuldade são as revistas, que variam conforme as escolhas.",
   "playthroughs": 2,
   "estHours": 20,
   "stages": [
     {
-      "title": "Campanha boa: até o carrossel",
-      "body": "Jogue no Casual, com calma, e faça as escolhas gentis. Mantenha todo mundo vivo e trate bem o Hank. Pegue todas as revistas que encontrar. As conquistas de capítulo aparecem no fluxograma, no fim de cada um.",
+      "title": "Primeira campanha: até o carrossel",
+      "body": "Jogue no Casual e faça as escolhas pacíficas. Mantenha todos vivos e preserve a amizade com o Hank. Colete todas as revistas encontradas. As conquistas de capítulo aparecem no fluxograma ao fim de cada um.",
       "achievements": [
         "1",
         "2",
@@ -29,8 +29,8 @@
       "warnings": []
     },
     {
-      "title": "Campanha boa: da torre ao final",
-      "body": "Continue pacífico com o Markus, poupe a Chloe e faça o Connor virar divergente em \"Crossroads\". Kara, Alice e Luther cruzam a fronteira juntos. Terminando assim, você leva a maior parte da lista de uma vez.",
+      "title": "Primeira campanha: da torre ao final",
+      "body": "Mantenha o Markus pacífico, poupe a Chloe e torne o Connor divergente em \"Crossroads\". Kara, Alice e Luther devem cruzar a fronteira juntos. Este final desbloqueia a maior parte da lista.",
       "achievements": [
         "20",
         "22",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Todos vivos",
-      "body": "Se alguém dos dez morreu na primeira campanha, volte ao capítulo onde aconteceu e jogue dali até o fim com as escolhas pacíficas. Se ninguém morreu, já caiu junto. São umas 3 horas no pior caso.",
+      "body": "Se um dos dez personagens morreu na primeira campanha, retorne ao capítulo correspondente e jogue até o fim com as escolhas pacíficas. A repetição leva até 3 horas. Se todos sobreviveram, a conquista já foi desbloqueada.",
       "achievements": [
         "48"
       ],
@@ -61,7 +61,7 @@
     },
     {
       "title": "Escolhas contrárias",
-      "body": "Use a seleção de capítulos para pegar o outro lado de cada decisão. Dá para emendar: \"Capitol Park\" violento, ataque na marcha, revolução. Aproveite para pegar as revistas que só aparecem nesses caminhos.",
+      "body": "Use a seleção de capítulos para fazer as escolhas opostas. Uma sequência possível: \"Capitol Park\" violento, ataque na marcha e revolução. Colete as revistas exclusivas desses caminhos.",
       "achievements": [
         "6",
         "12",
@@ -76,24 +76,24 @@
         "37"
       ],
       "warnings": [
-        "Deixe esta parte para depois de Sobreviventes, porque estas escolhas matam gente ou estragam relações."
+        "Conclua Sobreviventes antes desta etapa. Estas escolhas causam mortes e prejudicam relações."
       ]
     },
     {
-      "title": "Connor morre em todas",
-      "body": "Faça uma História Nova do começo ao fim, com o Connor maltratando o Hank e morrendo em cada chance. Atire nas Tracis para o Hank puxar o gatilho na ponte. Pule cenas com a Kara e o Markus deixando os dois morrerem cedo. Leva umas 6 horas.",
+      "title": "Connor morre em todas as chances",
+      "body": "Inicie uma História Nova, com o Connor hostil ao Hank e morrendo em cada chance. Atire nas Tracis para que o Hank dispare na ponte. Para encurtar a campanha, permita a morte antecipada da Kara e do Markus. Duração aproximada: 6 horas.",
       "achievements": [
         "15",
         "18",
         "45"
       ],
       "warnings": [
-        "Seleção de capítulos não vale para Eu Voltarei, e uma chance de morte perdida obriga a refazer."
+        "A seleção de capítulos não conta para Eu Voltarei. Uma chance de morte perdida exige refazer a campanha."
       ]
     },
     {
       "title": "Revistas e extras",
-      "body": "Abra o menu Extras, veja quais revistas faltam e repita só esses capítulos. Por último, gaste os pontos acumulados na loja de extras até somar 20.000.",
+      "body": "No menu Extras, verifique as revistas ausentes e repita somente os capítulos correspondentes. Por último, gaste 20.000 pontos na loja de extras.",
       "achievements": [
         "42",
         "47"
@@ -113,17 +113,17 @@
       "online": false
     },
     "3": {
-      "how": "Em \"A New Home\", com a Kara, arrume o andar de cima e o quarto da Alice. Escolha falas carinhosas até ela dar a chave e abra a caixa.",
+      "how": "Em \"A New Home\", com a Kara, arrume o andar de cima e o quarto da Alice. Escolha falas carinhosas até receber a chave e abra a caixa.",
       "missable": false,
       "online": false
     },
     "4": {
-      "how": "Em \"Partners\", junte as pistas da casa e reconstrua o crime. Depois arraste a cadeira até debaixo do alçapão e suba no sótão.",
+      "how": "Em \"Partners\", reúna as pistas da casa e reconstrua o crime. Em seguida, arraste a cadeira até debaixo do alçapão e suba ao sótão.",
       "missable": false,
       "online": false
     },
     "5": {
-      "how": "Em \"Stormy Night\", sirva o jantar, pegue a Alice e fuja da casa com ela. Fique escondida até dar para correr e entre no ônibus.",
+      "how": "Em \"Stormy Night\", sirva o jantar, pegue a Alice e fuja da casa com ela. Permaneça escondida até o caminho ficar livre e entre no ônibus.",
       "missable": false,
       "online": false
     },
@@ -138,7 +138,7 @@
       "online": false
     },
     "8": {
-      "how": "Em \"The Interrogation\", vá pelo diálogo até aparecer a opção de convencer o androide e escolha ela. Se errar, repita só este capítulo.",
+      "how": "Em \"The Interrogation\", avance no diálogo até a opção de convencer o androide e selecione-a. Em caso de erro, repita somente este capítulo.",
       "missable": false,
       "online": false
     },
@@ -148,7 +148,7 @@
       "online": false
     },
     "10": {
-      "how": "Em \"Waiting for Hank\", mexa na mesa do Hank na delegacia e analise as 8 pistas antes de seguir.",
+      "how": "Em \"Waiting for Hank\", examine a mesa do Hank na delegacia e analise as 8 pistas antes de seguir.",
       "missable": false,
       "online": false
     },
@@ -158,7 +158,7 @@
       "online": false
     },
     "12": {
-      "how": "Em \"The Nest\", acompanhe a perseguição até o fim e, quando o Hank ficar pendurado, vá atrás do Rupert. Isso atrapalha a amizade com o Hank, então faça numa repetição.",
+      "how": "Em \"The Nest\", acompanhe a perseguição até o fim e, quando o Hank ficar pendurado, vá atrás do Rupert. Isso atrapalha a amizade com o Hank, então faça em uma repetição.",
       "missable": false,
       "online": false
     },
@@ -188,7 +188,7 @@
       "online": false
     },
     "18": {
-      "how": "Em \"The Bridge\", o Hank precisa odiar o Connor. Trate ele mal desde o começo, atire nas Tracis em \"The Eden Club\" e provoque nas respostas até ele puxar o gatilho. Encaixa na campanha de Eu Voltarei.",
+      "how": "Em \"The Bridge\", o Hank deve odiar o Connor. Trate-o mal desde o início, atire nas Tracis em \"The Eden Club\" e provoque nas respostas até ele puxar o gatilho. Combine com a campanha de Eu Voltarei.",
       "missable": false,
       "online": false
     },
@@ -203,7 +203,7 @@
       "online": false
     },
     "21": {
-      "how": "Exige deixar o Simon ferido para trás em \"Stratford Tower\". Depois, em \"Public Enemy\", siga o rastro de sangue azul com o Connor até achar o Simon e conecte com ele. Bate de frente com Sobreviventes, então faça repetindo capítulos.",
+      "how": "Exige deixar o Simon ferido em \"Stratford Tower\". Em seguida, em \"Public Enemy\", siga o rastro de sangue azul com o Connor até encontrar o Simon e conecte-se com ele. É incompatível com Sobreviventes; repita os capítulos.",
       "missable": false,
       "online": false
     },
@@ -228,7 +228,7 @@
       "online": false
     },
     "26": {
-      "how": "Em \"Freedom March\", mantenha a posição as duas vezes e aceite o sacrifício. Pode custar o Markus, então não faça na campanha em que todo mundo precisa viver.",
+      "how": "Em \"Freedom March\", mantenha a posição as duas vezes e aceite o sacrifício. Pode custar o Markus, então não faça na campanha em que todos devem viver.",
       "missable": false,
       "online": false
     },
@@ -243,7 +243,7 @@
       "online": false
     },
     "29": {
-      "how": "Em \"Last Chance, Connor\", entre na sala de evidências com a chave do Hank e a senha do arquivo. Reative um dos androides com a peça certa e engane ele para tirar a localização de Jericho.",
+      "how": "Em \"Last Chance, Connor\", entre na sala de evidências com a chave do Hank e a senha do arquivo. Reative um dos androides com a peça correta e engane-o para obter a localização de Jericho.",
       "missable": false,
       "online": false
     },
@@ -273,7 +273,7 @@
       "online": false
     },
     "35": {
-      "how": "Em \"Crossroads\", finja estar morta e não se mexa para não ser pega. Depois passe pelos postos de controle em \"Battle for Detroit\" e cruze a fronteira. Com opinião pública a favor, o guarda deixa passar sem ninguém se sacrificar.",
+      "how": "Em \"Crossroads\", finja estar morta e não se mova para não ser capturada. Em seguida, passe pelos postos de controle em \"Battle for Detroit\" e cruze a fronteira. Com a opinião pública a favor, o guarda permite a passagem sem sacrifícios.",
       "missable": false,
       "online": false
     },
@@ -283,12 +283,12 @@
       "online": false
     },
     "37": {
-      "how": "No discurso final, com o Connor ao lado do Markus, não resista ao controle da CyberLife. Ele acaba matando a liderança dos divergentes.",
+      "how": "No discurso final, com o Connor ao lado do Markus, não resista ao controle da CyberLife. Ele mata a liderança dos divergentes.",
       "missable": false,
       "online": false
     },
     "38": {
-      "how": "No mesmo final, resista. No jardim, ande até o painel azul em forma de mão e toque nele antes do tempo acabar.",
+      "how": "No mesmo final, resista. No jardim, ande até o painel azul em forma de mão e toque nele antes do fim do tempo.",
       "missable": false,
       "online": false
     },
@@ -298,7 +298,7 @@
       "online": false
     },
     "40": {
-      "how": "Em \"Crossroads\", escolha se tornar divergente. Durante o jogo, vá aumentando a instabilidade de software com escolhas empáticas para a opção aparecer.",
+      "how": "Em \"Crossroads\", escolha se tornar divergente. Durante o jogo, aumente a instabilidade de software com escolhas empáticas para liberar a opção.",
       "missable": false,
       "online": false
     },
@@ -323,7 +323,7 @@
       "how": "Hank e Connor precisam terminar vivos e amigos.",
       "steps": [
         "Salve o Hank em \"The Nest\"",
-        "Não deixe ele atirar em \"The Bridge\"",
+        "Não deixe que ele atire em \"The Bridge\"",
         "Não mate a Chloe em \"Meet Kamski\"",
         "Vire divergente em \"Crossroads\"",
         "Na torre da CyberLife, salve o Hank e responda Sumo e Cole",
@@ -338,7 +338,7 @@
         "Saia da casa do Zlatko com o Luther",
         "Mande ele subir em \"Midnight Train\"",
         "Ajude o Luther ferido em \"Crossroads\"",
-        "Finja de morta e não se mexa para não ser capturada",
+        "Finja de morta e não se mova para não ser capturada",
         "Passe pelos postos e pela rodoviária sem ser descoberta"
       ],
       "missable": false,
@@ -350,32 +350,32 @@
         "\"The Hostage\", \"The Interrogation\" (precisa ter achado o androide em \"Partners\") e \"On the Run\"",
         "\"The Nest\": erre os comandos depois da primeira estufa",
         "\"The Bridge\": Hank atira, com relação hostil e as Tracis mortas",
-        "\"Public Enemy\": deixe o tempo acabar contra o androide",
+        "\"Public Enemy\": deixe o tempo esgotar contra o androide",
         "\"Last Chance, Connor\": descubra Jericho antes e perca a luta para o Gavin",
         "\"Crossroads\": continue máquina e perca a luta para o policial"
       ],
       "missable": true,
-      "when": "Vale só em uma História Nova: se o Connor sobreviver a uma chance de morte, só começando outra.",
+      "when": "Somente em uma História Nova. Se o Connor sobreviver a uma chance de morte, é necessário começar outra.",
       "online": false
     },
     "46": {
-      "how": "Termine o jogo uma vez, com qualquer final.",
+      "how": "Conclua o jogo uma vez, com qualquer final.",
       "missable": false,
       "online": false
     },
     "47": {
-      "how": "Gaste 20.000 pontos de bônus no menu Extras. Os pontos vêm de abrir caminhos nos fluxogramas, e itens novos aparecem conforme a história avança. Compre qualquer coisa: arte, vídeos, trilha.",
+      "how": "Gaste 20.000 pontos de bônus no menu Extras. Os pontos são obtidos ao abrir caminhos nos fluxogramas, e novos itens surgem com o avanço da história. Qualquer item é válido: arte, vídeos ou trilha.",
       "missable": false,
       "online": false
     },
     "48": {
-      "how": "Termine com Connor, Hank, Kara, Alice, Luther, Markus, Simon, North, Josh e Chloe vivos. Se alguém morreu, volte ao capítulo da morte e siga dali.",
+      "how": "Conclua com Connor, Hank, Kara, Alice, Luther, Markus, Simon, North, Josh e Chloe vivos. Se alguém morreu, retorne ao capítulo correspondente e continue a partir dele.",
       "steps": [
         "Simon: entre na torre Stratford enganando os guardas",
         "Connor: em \"Public Enemy\", avance contra o androide; em \"Crossroads\", vire divergente",
         "Chloe: não atire em \"Meet Kamski\"",
         "Markus: só protesto pacífico, e salve North e Josh quando precisarem",
-        "Kara: finja de morta e não se mexa em \"Crossroads\"",
+        "Kara: finja de morta e não se mova em \"Crossroads\"",
         "Fronteira: escolha não sacrificar ninguém, com opinião pública a favor"
       ],
       "missable": false,

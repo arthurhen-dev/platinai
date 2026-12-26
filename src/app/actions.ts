@@ -1,5 +1,7 @@
 "use server";
 
+import { rm } from "node:fs/promises";
+import path from "node:path";
 import { revalidatePath } from "next/cache";
 import { cookies } from "next/headers";
 import { z } from "zod";
@@ -163,11 +165,15 @@ export async function deleteAccount(confirmation: string): Promise<ActionResult>
   if (!repo) return { ok: false, error: "Sessão encerrada. Abra o Platin.ai novamente." };
   if (repo.mode === "steam") {
     const { id } = await repo.profile();
-    if (localMode()) {
+    const local = localMode();
+    if (local) {
       const db = adminClient();
       const { error } = await db.from("profiles").delete().eq("id", id);
       const { error: again } = error ? { error } : await db.from("profiles").insert({ id });
-      return again ? { ok: false, error: "Não foi possível excluir os dados. Tente novamente." } : { ok: true };
+      if (again) return { ok: false, error: "Não foi possível excluir os dados. Tente novamente." };
+      // A lista lida da página da Steam no login fica em um arquivo ao lado do banco.
+      await rm(path.join(local.dir, "biblioteca.json"), { force: true }).catch(() => {});
+      return { ok: true };
     }
     const { error } = await adminClient().auth.admin.deleteUser(id);
     if (error) return { ok: false, error: "Não foi possível excluir a conta. Tente novamente." };
