@@ -13,6 +13,7 @@ import { stateText } from "../game-card";
 import { Button } from "../ui/button";
 import { Mark } from "../logo";
 import { Medal } from "../medal";
+import { Ring } from "../progress-bar";
 import { offset, placeAt, slot, useCarousel } from "./carousel";
 import { center } from "./scroll";
 import { FadingArt } from "./fading-art";
@@ -53,8 +54,8 @@ export function ConsoleHome({ skin, items }: { skin: Skin; items: ConsoleItem[] 
     );
   }
   return (
-    <div ref={box} data-first data-fixed onWheel={skin === "fliperama" ? undefined : wheel} className="hidden h-dvh overflow-hidden lg:block">
-      {skin === "vidro" ? <Stage {...view} /> : skin === "locadora" ? <Rental {...view} /> : <Cabinet {...view} />}
+    <div ref={box} data-first data-fixed onWheel={skin === "fliperama" || skin === "vapor" ? undefined : wheel} className="hidden h-dvh overflow-hidden lg:block">
+      {skin === "vidro" ? <Stage {...view} /> : skin === "locadora" ? <Rental {...view} /> : skin === "estacao" ? <Station {...view} /> : skin === "vapor" ? <Boiler {...view} /> : <Cabinet {...view} />}
     </div>
   );
 }
@@ -306,7 +307,7 @@ function Rental({ items, games, at, select, current: { game, why } }: View) {
   );
 }
 
-/** Esmeralda: só as capas, em grade. O nome e a porcentagem aparecem na que tem o mouse ou o controle em cima, junto com o neon. */
+/** Esmeralda: só as capas, em grade, com a barra fina de progresso na base. O nome e a porcentagem aparecem na que tem o mouse ou o controle em cima, junto com o neon. */
 function Emerald({ items, at, select }: View) {
   return (
     <section aria-label="Seus jogos" className="px-10 pb-20 pt-[calc(6.5rem+var(--top))]">
@@ -327,9 +328,9 @@ function Emerald({ items, at, select }: View) {
                       </span>
                     )}
                   </span>
-                  <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
-                    <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
-                  </span>
+                </span>
+                <span className="absolute inset-x-0 bottom-0 h-1 bg-black/50">
+                  <span className={cn("block h-full", p === 100 ? "plate" : "bg-blue")} style={{ width: `${p}%` }} />
                 </span>
               </Link>
             </li>
@@ -406,6 +407,179 @@ function Cabinet({ items, games, at, select, current: { game, why } }: View) {
             <Link href={gameHref(game.appId)}>{action(game)}</Link>
           </Button>
           {!unread(game) && <span className="nums text-ink-2">{plural(game.total, "conquista", "conquistas")} no total</span>}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Estação: os jogos são paradas de uma linha, no pé da tela. Na parada atual, a capa abre a ficha ao lado, e as outras abrem espaço. */
+function Station({ items, games, at, select, current: { game, why } }: View) {
+  const n = items.length;
+  const done = !unread(game) && game.total > 0 && game.unlocked === game.total;
+  return (
+    <section className="relative flex h-full flex-col justify-end overflow-hidden" aria-label="Seus jogos">
+      <FadingArt game={game} games={games} />
+      <span className="absolute inset-0 bg-linear-to-t from-bg from-8% via-bg/70 via-46% to-transparent to-82%" aria-hidden="true" />
+      <span className="absolute inset-0 bg-linear-to-r from-bg/70 to-transparent to-58%" aria-hidden="true" />
+      <div className="relative px-16" aria-live="polite">
+        <p className="text-lg text-blue-ink">{why}</p>
+        <h1 className="display mt-1 line-clamp-2 max-w-[22ch] text-[clamp(2.125rem,7.4dvh,4.75rem)] leading-[1.04] text-title">{game.name}</h1>
+      </div>
+      <div className="relative mt-[4.5dvh] h-[calc(25dvh+13dvh)] shrink-0">
+        {/* A linha: acesa até a parada atual. */}
+        <span className="absolute inset-x-0 top-[0.4375rem] h-0.5 bg-ink/22" aria-hidden="true" />
+        <ul
+          className="trilho relative"
+          style={
+            {
+              // Perto do fim da linha a fila encosta na direita, em vez de deixar um vazio depois da última parada.
+              "--sobra": `min(${at} * var(--passo), max(0px, 100vw - var(--borda) * 2 - ${n - at - 1} * var(--passo) - var(--capa) - var(--ficha)))`,
+            } as React.CSSProperties
+          }
+        >
+          {items.map(({ game: g }, i) => {
+            const on = i === at;
+            const all = !unread(g) && g.total > 0 && g.unlocked === g.total;
+            return (
+              <li key={g.appId} style={{ "--x": `calc(${i - at} * var(--passo) + var(--sobra)${i > at ? " + var(--ficha)" : ""})` } as React.CSSProperties}>
+                <span className={cn("parada mx-auto block size-4 rounded-full border-2 border-bg", on ? "scale-125 bg-blue" : i < at ? "bg-ink-2" : "bg-ink-3")} aria-hidden="true" />
+                <Link
+                  data-i={i}
+                  data-on={on || undefined}
+                  href={gameHref(g.appId)}
+                  draggable={false}
+                  onFocus={() => select(i)}
+                  onMouseDown={hold}
+                  onClick={pick(on)}
+                  aria-label={on ? `${spoken(g)}. ${action(g)}` : spoken(g)}
+                  className={cn("mt-[2dvh] block h-(--alto) overflow-hidden rounded-md transition-opacity duration-300", all && "shine", !on && "opacity-75 hover:opacity-100")}
+                >
+                  <GameCover game={g} large={on} className="h-full w-full rounded-md" />
+                </Link>
+                {on && (
+                  <div key={g.appId} className="ficha absolute left-full top-[calc(1rem+2dvh)] flex h-(--alto) w-(--ficha) flex-col justify-center pl-7 pr-5">
+                    {unread(g) ? (
+                      <p className="text-lg text-ink-2">{remaining(g)}</p>
+                    ) : (
+                      <>
+                        <span className="flex items-center gap-5">
+                          <Ring unlocked={g.unlocked} total={g.total} size={92} />
+                          <span>
+                            <span className="block text-lg font-semibold">{done ? "Platinado" : remaining(g)}</span>
+                            <span className="nums block text-ink-2">
+                              {g.unlocked} de {g.total}
+                            </span>
+                            {g.playtimeMinutes > 0 && <span className="nums block text-ink-2">{hours(g.playtimeMinutes)}</span>}
+                          </span>
+                        </span>
+                        <Button asChild variant="primary" className="mt-5 self-start">
+                          <Link href={gameHref(g.appId)} tabIndex={-1}>
+                            {action(g)}
+                          </Link>
+                        </Button>
+                      </>
+                    )}
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+const TICKS = 21;
+/** Do 0% ao 100%, o ponteiro anda 240 graus. */
+const turn = (p: number) => -120 + p * 2.4;
+
+/** O progresso como pressão: enche até a platina. */
+function Pressure({ p }: { p: number }) {
+  return (
+    <svg viewBox="0 0 200 168" className="h-[clamp(9rem,21dvh,13rem)] shrink-0" aria-hidden="true">
+      <circle cx="100" cy="100" r="94" className="fill-bg/70 stroke-edge" strokeWidth="2" />
+      {Array.from({ length: TICKS }, (_, i) => {
+        const at = (i / (TICKS - 1)) * 100;
+        const big = i % 5 === 0;
+        return <line key={i} x1="100" x2="100" y1="14" y2={big ? 30 : 23} strokeWidth={big ? 4 : 2.5} strokeLinecap="round" className={at <= p ? "stroke-blue" : "stroke-ink/30"} transform={`rotate(${turn(at)} 100 100)`} />;
+      })}
+      <g className="ponteiro" style={{ transform: `rotate(${turn(p)}deg)` }}>
+        <path d="M100 38 104 100h-8z" className="fill-blue-ink" />
+      </g>
+      <circle cx="100" cy="100" r="8" className="fill-blue-ink" />
+      <text x="100" y="146" textAnchor="middle" className="nums fill-ink" fontSize="30" fontWeight="700">
+        {p}%
+      </text>
+    </svg>
+  );
+}
+
+/** Vapor: a biblioteca inteira em uma lista na lateral, e o jogo escolhido no resto da tela, com um manômetro no lugar da barra. */
+function Boiler({ items, games, at, select, current: { game, why } }: View) {
+  const list = useRef<HTMLUListElement>(null);
+  useEffect(() => {
+    const row = list.current?.children[at];
+    if (row) center(row as HTMLElement);
+  }, [at]);
+  const p = percent(game.unlocked, game.total);
+  const facts = [
+    ["Conquistas", unread(game) ? null : `${game.unlocked} de ${game.total}`],
+    ["Situação", remaining(game)],
+    ["Tempo de jogo", game.playtimeMinutes > 0 ? hours(game.playtimeMinutes) : null],
+  ].filter((f): f is [string, string] => f[1] !== null);
+  return (
+    <section className="grid h-full grid-cols-[22rem_minmax(0,1fr)] pt-[calc(4rem+var(--top))]" aria-label="Seus jogos">
+      <ul ref={list} className="scroll-hide relative overflow-y-auto border-r border-line bg-black/20 px-3 py-4">
+        {items.map(({ game: g }, i) => {
+          const on = i === at;
+          return (
+            <li key={g.appId}>
+              <Link
+                data-i={i}
+                data-on={on || undefined}
+                href={gameHref(g.appId)}
+                onFocus={() => select(i)}
+                onMouseDown={hold}
+                onClick={pick(on)}
+                aria-label={spoken(g)}
+                className={cn("relative flex h-14 items-center gap-3 overflow-hidden rounded-md pl-4 pr-3 outline-none", on ? "bg-raise" : "text-ink-2 hover:bg-panel hover:text-ink")}
+              >
+                <span className={cn("absolute inset-y-2.5 left-0 w-1 rounded-full bg-blue transition-transform duration-200", !on && "scale-y-0")} aria-hidden="true" />
+                <span className="h-11 w-[1.8rem] shrink-0 overflow-hidden rounded-[3px]">
+                  <GameCover game={g} small className="size-full" />
+                </span>
+                <span className={cn("min-w-0 flex-1 truncate text-[0.9375rem]", on && "font-semibold")}>{g.name}</span>
+                {!unread(g) && <span className={cn("nums shrink-0 text-sm", g.unlocked === g.total ? "font-semibold text-done" : on ? "text-ink" : "text-ink-3")}>{percent(g.unlocked, g.total)}%</span>}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+      <div className="relative flex flex-col justify-end overflow-hidden px-12 pb-20">
+        <FadingArt game={game} games={games} />
+        <span className="absolute inset-0 bg-linear-to-t from-bg from-10% via-bg/62 via-46% to-transparent to-84%" aria-hidden="true" />
+        <span className="nevoa absolute inset-0 overflow-hidden" aria-hidden="true" />
+        <div className="relative" aria-live="polite">
+          <p className="text-blue-ink">{why}</p>
+          <h1 className="display mt-1 line-clamp-2 max-w-[24ch] text-[clamp(2.125rem,6.6dvh,4rem)] leading-[1.06] text-title">{game.name}</h1>
+          <div className="mt-[3dvh] flex items-end gap-10">
+            {!unread(game) && <Pressure p={p} />}
+            <div className="pb-1">
+              <dl className="grid gap-2">
+                {facts.map(([label, value]) => (
+                  <div key={label} className="flex gap-4">
+                    <dt className="w-32 text-ink-2">{label}</dt>
+                    <dd className="nums font-semibold">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <Button asChild variant="primary" size="lg" className="mt-6">
+                <Link href={gameHref(game.appId)}>{action(game)}</Link>
+              </Button>
+            </div>
+          </div>
         </div>
       </div>
     </section>

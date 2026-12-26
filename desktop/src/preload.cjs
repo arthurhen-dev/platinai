@@ -13,6 +13,8 @@ contextBridge.exposeInMainWorld("platify", {
   onUnlock: (listener) => listen("overlay:unlock", listener),
   unlocks: (list) => ipcRenderer.send("overlay:unlocks", list),
   pin: () => ipcRenderer.send("overlay:pin"),
+  /** O lugar e o tamanho escolhidos para a conquista fixada, ou null para desistir. */
+  placed: (chosen) => ipcRenderer.send("overlay:placed", chosen),
   hide: () => ipcRenderer.send("overlay:hide"),
   settings: () => ipcRenderer.send("overlay:settings"),
   retry: () => ipcRenderer.send("overlay:retry"),

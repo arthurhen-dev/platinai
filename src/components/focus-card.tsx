@@ -65,11 +65,14 @@ export function useFocus(appId: number | null, visible: boolean) {
 
 const hint = "rounded-sm border border-edge px-1.5 py-0.5 font-sans text-xs font-medium text-ink";
 
+/** Medida do cartão em 100%. A janela tem este tamanho vezes o que a pessoa escolheu (CARD, em desktop/src/main.cjs). */
+export const CARD = { width: 420, height: 212 };
+
 /** Cartão pequeno que fica sobre o jogo: uma conquista e um passo, legível de relance. */
 export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus | null | undefined; flash: { text: string; bad?: boolean } | null; running: number | null; shortcuts: { toggle: string; pin: string; step: string } }) {
   const a = focus?.achievement;
   return (
-    <div className="flex h-dvh flex-col overflow-hidden rounded-lg border border-edge glow px-4 pb-3 pt-3.5" role="status">
+    <div className="flex h-full flex-col overflow-hidden rounded-lg border border-edge glow px-4 pb-3 pt-3.5" role="status">
       {!running ? (
         <p className="my-auto text-lg font-medium">Abra um jogo pela Steam para ver o próximo passo.</p>
       ) : focus === undefined ? (
@@ -125,6 +128,15 @@ export function FocusCard({ focus, flash, running, shortcuts }: { focus: Focus |
           </div>
         </>
       )}
+    </div>
+  );
+}
+
+/** O cartão em qualquer tamanho: tudo dentro dele cresce junto. */
+export function SizedCard({ size, ...props }: { size: number } & React.ComponentProps<typeof FocusCard>) {
+  return (
+    <div style={{ ...CARD, zoom: size }}>
+      <FocusCard {...props} />
     </div>
   );
 }

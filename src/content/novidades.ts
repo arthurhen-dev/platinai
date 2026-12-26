@@ -18,6 +18,18 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.7.0": {
+    changes: [
+      { title: "Controle de PC", text: "Perfil próprio, com verificação dos botões na primeira conexão.", image: "controle.webp" },
+      { title: "Conquista fixada", text: "Escolha o tamanho e qualquer posição na tela.", image: "fixada.webp" },
+      { title: "Tema Estação", text: "Azul-noite, com os jogos em uma linha na parte inferior.", image: "estacao.webp" },
+      { title: "Tema Vapor", text: "Biblioteca na lateral e medidor de progresso.", image: "vapor.webp" },
+      { title: "Tema Branco", text: "Fundo branco com gradiente roxo.", image: "branco.webp" },
+      { title: "XCaixa", text: "Barra de progresso em todas as capas.", image: "xcaixa.webp" },
+      { title: "HowLongToBeat", text: "Consulte o tempo de cada jogo a partir da página dele.", image: "tempo.webp" },
+    ],
+    more: ["Navegação corrigida em controles de PC", "O jogo selecionado é mantido ao retornar à lista com o controle"],
+  },
   "1.6.7": {
     changes: [{ title: "Controles de PC", text: "Mais modelos reconhecidos. Nos demais, configure os botões em Ajustes.", image: "controle.webp" }],
     more: ["LB e RB (L1 e R1) corrigidos nesses controles"],

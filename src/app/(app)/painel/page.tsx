@@ -40,7 +40,7 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
 
   // Cada tema tem o seu Início na tela grande. No celular, e enquanto não há jogos, vale o de baixo.
   const skin = skinOf(parseTheme((await cookies()).get(THEME_COOKIE)?.value));
-  const items = consoleItems(games, current, closest, wanted, short, skin === "esmeralda" ? Infinity : 24);
+  const items = consoleItems(games, current, closest, wanted, short, skin === "esmeralda" || skin === "vapor" ? Infinity : 24);
 
   return (
     <>

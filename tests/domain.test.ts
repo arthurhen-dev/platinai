@@ -4,6 +4,7 @@ import { gameState, milestones, overview, percent, shelves, sortGames } from "@/
 import { autoRoteiro } from "@/lib/auto-roteiro";
 import { CATALOG, CATALOG_NAMES } from "@/lib/catalog";
 import { buildRoadmap, nextSteps } from "@/lib/roadmap";
+import { timeHref } from "@/lib/links";
 import { matches } from "@/lib/text";
 import type { Game, PlatinumGuide } from "@/lib/types";
 
@@ -163,3 +164,9 @@ describe("roteiro", () => {
   });
 });
 
+describe("HowLongToBeat", () => {
+  it("abre a pesquisa com o nome do jogo, sem os sinais de marca", () => {
+    expect(timeHref("DARK SOULS™ III")).toBe("https://howlongtobeat.com/?q=DARK%20SOULS%20III");
+    expect(timeHref("Ori & the Blind Forest®")).toBe("https://howlongtobeat.com/?q=Ori%20%26%20the%20Blind%20Forest");
+  });
+});

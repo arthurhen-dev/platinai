@@ -8,8 +8,10 @@ export interface DesktopState {
   appId: number | null;
   /** Quando o programa viu o jogo abrir (ms) */
   since: number | null;
-  /** panel: por cima do jogo, com mouse. card: cartão fixado, os cliques passam para o jogo */
-  mode: "hidden" | "panel" | "card";
+  /** panel: por cima do jogo, com mouse. card: cartão fixado, os cliques passam para o jogo. place: a pessoa escolhe o lugar do cartão */
+  mode: "hidden" | "panel" | "card" | "place";
+  /** x e y vêm só em "place": de 0 a 1 do espaço que sobra na tela */
+  card?: { size: number; x?: number; y?: number };
   shortcuts: { toggle: string; pin: string; step: string };
 }
 export interface DesktopUnlock {
@@ -29,6 +31,7 @@ export interface DesktopBridge {
   /** Conquistas que o servidor confirmou, para o programa avisar as que ainda não avisou */
   unlocks(list: DesktopUnlock[]): void;
   pin(): void;
+  placed(chosen: { x: number; y: number; size: number } | null): void;
   hide(): void;
   settings(): void;
   login(): void;

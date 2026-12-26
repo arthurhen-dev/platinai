@@ -1,4 +1,11 @@
 {
+  "1.7.0": [
+    "Controle de PC: perfil próprio, com verificação dos botões na primeira conexão",
+    "Conquista fixada: tamanho e posição livres na tela",
+    "Três temas novos: Estação, Vapor e Branco",
+    "XCaixa: barra de progresso em todas as capas",
+    "HowLongToBeat na página do jogo"
+  ],
   "1.6.7": [
     "LB e RB (L1 e R1) corrigidos em controles de PC",
     "Ajustes: nova opção Configurar botões"

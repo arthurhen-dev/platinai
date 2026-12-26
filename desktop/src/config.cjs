@@ -18,8 +18,13 @@ const DEFAULTS = {
   /** Endereço do servidor, gravado no pacote na hora de gerar o programa */
   serverUrl: EMBEDDED ? `http://localhost:${PORT}` : platifyServer,
   shortcuts: { toggle: "Shift+F1", pin: "Shift+F2", step: "Shift+F3" },
-  /** Canto do cartão fixado e dos avisos de conquista */
+  /** Canto dos avisos de conquista */
   corner: "top-right",
+  /** Canto da conquista fixada, enquanto a pessoa não escolhe um lugar na tela */
+  cardCorner: "top-right",
+  /** Lugar livre: de 0 a 1 do espaço que sobra na tela, para valer em qualquer monitor. Vazio, vale o canto */
+  cardSpot: null,
+  cardSize: 1,
   cardOpacity: 0.95,
   toasts: true,
   /** Segundos depois do aviso da Steam */
@@ -61,6 +66,9 @@ function validShortcut(value) {
 const CORNERS = ["top-left", "top-right", "bottom-left", "bottom-right"];
 const clamp = (n, min, max, fallback) => (Number.isFinite(Number(n)) ? Math.min(max, Math.max(min, Number(n))) : fallback);
 
+const spot = (v) => (v && typeof v === "object" && Number.isFinite(v.x) && Number.isFinite(v.y) ? { x: clamp(v.x, 0, 1, 0), y: clamp(v.y, 0, 1, 0) } : null);
+const SIZE = { min: 0.6, max: 1.8 };
+
 /** Aceita qualquer coisa vinda do disco ou da tela e devolve sempre uma configuração válida. */
 function normalize(input, base = DEFAULTS) {
   const i = input && typeof input === "object" ? input : {};
@@ -70,6 +78,10 @@ function normalize(input, base = DEFAULTS) {
     serverUrl: EMBEDDED ? DEFAULTS.serverUrl : (cleanUrl(i.serverUrl) ?? base.serverUrl),
     shortcuts: { toggle: pick("toggle"), pin: pick("pin"), step: pick("step") },
     corner: CORNERS.includes(i.corner) ? i.corner : base.corner,
+    // Até a 1.6 um canto só valia para os dois.
+    cardCorner: CORNERS.includes(i.cardCorner) ? i.cardCorner : base === DEFAULTS && CORNERS.includes(i.corner) ? i.corner : base.cardCorner,
+    cardSpot: i.cardSpot === undefined ? base.cardSpot : spot(i.cardSpot),
+    cardSize: clamp(i.cardSize ?? base.cardSize, SIZE.min, SIZE.max, base.cardSize),
     // Abaixo de 80% o texto some em cenas claras.
     cardOpacity: clamp(i.cardOpacity ?? base.cardOpacity, 0.8, 1, base.cardOpacity),
     toasts: typeof i.toasts === "boolean" ? i.toasts : base.toasts,

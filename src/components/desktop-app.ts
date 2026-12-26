@@ -27,6 +27,8 @@ declare global {
       phone(): Promise<PhoneState>;
       setPhone(action: "on" | "off" | "renew"): Promise<PhoneState>;
       settings(): void;
+      /** Escolher na tela o lugar e o tamanho da conquista fixada. */
+      place?(): void;
       update(): Promise<Update | null>;
       onUpdate(callback: (update: Update | null) => void): () => void;
       /** `waiting`: ainda está baixando, e a instalação começa sozinha no fim. */

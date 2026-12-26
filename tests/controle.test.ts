@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { rank } from "@/components/console/focus";
-import { layoutOf, nameOf, padOf, parsePad, readPad, recognized } from "@/lib/controle";
+import { already, layoutOf, nameOf, needsCheck, padOf, parsePad, readPad } from "@/lib/controle";
 
 const pad = (over: object = {}, on: number[] = [], total = 17) => ({ id: "Xbox 360 Controller (XInput STANDARD GAMEPAD)", mapping: "standard" as GamepadMappingType, axes: [0, 0, 0, 0], buttons: Array.from({ length: total }, (_, i) => ({ pressed: on.includes(i), value: on.includes(i) ? 1 : 0 })), ...over });
 
@@ -15,7 +15,8 @@ describe("controle", () => {
     expect(padOf("Controller (STANDARD GAMEPAD Vendor: 045e Product: 028e)")).toBe("xbox360");
     // O Windows dá este nome a todos os controles de Xbox: não dá para dizer que é o do 360.
     expect(padOf("Xbox 360 Controller (XInput STANDARD GAMEPAD)")).toBe("xboxone");
-    expect(padOf("USB Gamepad")).toBe("xboxone");
+    expect(padOf("USB Gamepad")).toBe("pc");
+    expect(padOf("Logitech Dual Action (STANDARD GAMEPAD Vendor: 046d Product: c216)")).toBe("pc");
   });
   it("só aceita escolhas conhecidas", () => {
     expect(parsePad("ps5")).toBe("ps5");
@@ -45,11 +46,12 @@ describe("controle", () => {
     expect(pc("0079:0006", [4, 5, 2])).toEqual(["confirm", "previous", "next"]);
     // No modo de celular há dois números sem uso no meio.
     expect(pc("2563:0526", [6, 7, 0, 3, 4])).toEqual(["confirm", "list", "search", "previous", "next"]);
-    // Fora do catálogo, a ordem mais comum, e o app avisa que não conhece.
+    // Fora do catálogo, a ordem mais comum.
     expect(pc("ffff:0001", [4, 5])).toEqual(["previous", "next"]);
-    expect(recognized({ id: "USB Gamepad (Vendor: ffff Product: 0001)", mapping: "" })).toBe(false);
-    expect(recognized({ id: "USB Gamepad (Vendor: 0810 Product: 0001)", mapping: "" })).toBe(true);
-    expect(recognized({ id: "Xbox 360 Controller (XInput STANDARD GAMEPAD)", mapping: "standard" })).toBe(true);
+    // De marca desconhecida, o app confere com a pessoa: o mesmo código serve a controles diferentes.
+    expect(needsCheck("USB Gamepad (Vendor: 0810 Product: 0001)")).toBe(true);
+    expect(needsCheck("Xbox 360 Controller (XInput STANDARD GAMEPAD)")).toBe(false);
+    expect(needsCheck("Wireless Controller (STANDARD GAMEPAD Vendor: 054c Product: 09cc)")).toBe(false);
   });
   it("vale o que a pessoa ensinou, em qualquer controle", () => {
     const id = "Xbox 360 Controller (XInput STANDARD GAMEPAD)";
@@ -59,6 +61,25 @@ describe("controle", () => {
     // O número antigo deixa de valer, e o que não foi ensinado continua.
     expect(readPad(pad({}, [4, 5, 0]), layout).down.size).toBe(0);
     expect([...readPad(pad({}, [2, 13]), layout).down]).toEqual(["list", "down"]);
+  });
+  it("aprende setas e gatilhos que vêm em eixos", () => {
+    const id = "USB Gamepad (Vendor: 0810 Product: 0001)";
+    const at = (axes: Record<number, number>) => pad({ id, mapping: "", axes: Array.from({ length: 10 }, (_, i) => axes[i] ?? (i === 9 ? 1.28 : 0)) }, [], 12);
+    // Setas invertidas no eixo 9 e gatilho em um eixo que descansa em -1.
+    const layout = layoutOf({ id, mapping: "" }, { up: { axis: 9, value: 0.14 }, down: { axis: 9, value: -1 }, pageUp: { axis: 3, value: 1 } });
+    expect([...readPad(at({ 9: 0.1428 }), layout).down]).toEqual(["up"]);
+    expect([...readPad(at({ 9: -1 }), layout).down]).toEqual(["down"]);
+    expect(readPad(at({ 3: -1 }), layout).down.size).toBe(0);
+    expect([...readPad(at({ 3: 0.9 }), layout).down]).toEqual(["pageUp"]);
+    expect(readPad(at({}), layout).down.size).toBe(0);
+  });
+  it("sabe quando o botão já faz o que devia", () => {
+    const base = layoutOf({ id: "USB Gamepad (Vendor: 0810 Product: 0001)", mapping: "" });
+    expect(already(base, 6, "previous")).toBe(true);
+    expect(already(base, 0, "confirm")).toBe(false);
+    expect(already(base, { axis: 9, value: -1 }, "up")).toBe(true);
+    expect(already(base, { axis: 1, value: -1 }, "up")).toBe(true);
+    expect(already(base, { axis: 7, value: -1 }, "up")).toBe(false);
   });
   it("mostra o nome do controle que não é de Xbox nem de PlayStation", () => {
     expect(nameOf("USB Gamepad  (Vendor: 0810 Product: 0001)")).toBe("USB Gamepad (0810:0001)");

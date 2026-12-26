@@ -2,6 +2,7 @@ const { contextBridge, ipcRenderer } = require("electron");
 
 contextBridge.exposeInMainWorld("platifyApp", {
   settings: () => ipcRenderer.send("app:settings"),
+  place: () => ipcRenderer.send("app:place"),
   phone: () => ipcRenderer.invoke("app:phone"),
   setPhone: (action) => ipcRenderer.invoke("app:phone-set", action),
   retry: () => ipcRenderer.send("app:retry"),

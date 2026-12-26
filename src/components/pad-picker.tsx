@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { nameOf, PAD_COOKIE, type Pad, PADS, padOf } from "@/lib/controle";
 import { FaceButtons, PadButton } from "./console/buttons";
-import { teach, usePadId, useSetup } from "./console/controls";
+import { configured, teach, usePadId, useSetup } from "./console/controls";
 import { openPadSetup } from "./console/pad-setup";
 import { OptionList } from "./option-list";
 import { remember } from "./theme-picker";
@@ -34,6 +34,7 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
     setChosen(value);
     remember(PAD_COOKIE, value ?? "auto");
     router.refresh();
+    if (value === "pc" && id !== null && !configured(id)) openPadSetup();
   };
   return (
     <>
@@ -47,7 +48,7 @@ export function PadPicker({ initial }: { initial: Pad | null }) {
       <p className="mt-4 text-sm text-ink-2">{id !== null ? `Controle detectado: ${nameOf(id)}` : chosen !== null ? "Aplicado a qualquer controle conectado" : "Conecte o controle e pressione um botão"}</p>
       <div className="mt-4 grid justify-items-start gap-3">
         <Button onClick={openPadSetup}>Configurar botões</Button>
-        {id !== null && setup && <Button onClick={() => teach(id, null)}>Restaurar padrão</Button>}
+        {id !== null && setup && Object.keys(setup).length > 0 && <Button onClick={() => teach(id, null)}>Restaurar padrão</Button>}
       </div>
       <ul className="mt-6 grid gap-y-3">
         {USES.map(([buttons, label]) => (

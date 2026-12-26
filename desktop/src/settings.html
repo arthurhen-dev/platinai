@@ -11,16 +11,18 @@
   <label><span>Fixar conquista na tela</span><input id="pin" type="text" readonly data-shortcut /></label>
   <label><span>Concluir passo</span><input id="step" type="text" readonly data-shortcut /></label>
   <small>Selecione um campo e pressione as teclas.</small>
-  <h2>Exibição no jogo</h2>
+  <h2>Notificação</h2>
   <label class="check"><input id="toasts" type="checkbox" /> Notificar conquistas</label>
   <small id="off" hidden>Somente a notificação da Steam será exibida.</small>
-  <div class="grid">
-    <label><span>Canto da tela</span><select id="corner"><option value="top-right">Superior direito</option><option value="top-left">Superior esquerdo</option><option value="bottom-right">Inferior direito</option><option value="bottom-left">Inferior esquerdo</option></select></label>
-    <label><span>Delay da notificação: <output id="delayOut"></output> s</span><input id="toastDelay" type="range" min="0" max="15" step="1" /></label>
-  </div>
-  <label><span>Opacidade da conquista fixada: <output id="opacityOut"></output>%</span><input id="cardOpacity" type="range" min="0.8" max="1" step="0.05" /></label>
+  <label><span>Canto da tela</span><select id="corner"><option value="top-right">Superior direito</option><option value="top-left">Superior esquerdo</option><option value="bottom-right">Inferior direito</option><option value="bottom-left">Inferior esquerdo</option></select></label>
+  <label><span>Delay da notificação: <output id="delayOut"></output> s</span><input id="toastDelay" type="range" min="0" max="15" step="1" /></label>
   <div class="row"><button type="button" id="test">Testar notificação</button></div>
   <small>Se a notificação não aparecer, use o modo “sem borda” no jogo.</small>
+  <h2>Conquista fixada</h2>
+  <label><span>Posição</span><select id="cardPlace"><option value="top-right">Superior direito</option><option value="top-left">Superior esquerdo</option><option value="bottom-right">Inferior direito</option><option value="bottom-left">Inferior esquerdo</option><option value="free">Personalizada</option></select></label>
+  <label><span>Tamanho: <output id="sizeOut"></output>%</span><input id="cardSize" type="range" min="0.6" max="1.8" step="0.05" /></label>
+  <label><span>Opacidade: <output id="opacityOut"></output>%</span><input id="cardOpacity" type="range" min="0.8" max="1" step="0.05" /></label>
+  <div class="row"><button type="button" id="place">Posicionar na tela</button></div>
   <div id="serverRow">
     <h2>Servidor</h2>
     <label><span>Endereço do Platin.ai</span><input id="serverUrl" type="url" required spellcheck="false" /></label>

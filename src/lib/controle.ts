@@ -7,6 +7,7 @@ export const PADS = [
   { id: "ps3", label: "PS3" },
   { id: "ps4", label: "PS4" },
   { id: "ps5", label: "PS5" },
+  { id: "pc", label: "Controle de PC" },
 ] as const;
 export type Pad = (typeof PADS)[number]["id"];
 export const PAD_COOKIE = "platin_controle";
@@ -38,6 +39,7 @@ const codes = (id: string) => {
 /**
  * De qual controle é este nome. O Windows entrega quase todo controle de Xbox como "Xbox 360 Controller (XInput)",
  * mesmo os novos: aí vale o do Xbox One, com os botões do meio de hoje, e a pessoa pode trocar em Ajustes.
+ * Os de outras marcas são "Controle de PC".
  */
 export function padOf(id: string): Pad {
   const code = codes(id);
@@ -47,19 +49,26 @@ export function padOf(id: string): Pad {
   if (/dualshock ?3|sixaxis|\bps3\b|playstation ?(\(r\))? ?3/i.test(id)) return "ps3";
   if (/dualshock|\bps4\b|playstation/i.test(id) || code?.vendor === "054c") return "ps4";
   if (/xbox series/i.test(id)) return "xboxseries";
-  return "xboxone";
+  if (/xbox|xinput/i.test(id) || code?.vendor === "045e") return "xboxone";
+  return "pc";
 }
 
 export type Direction = "up" | "down" | "left" | "right";
 export type PadAction = "confirm" | "back" | "list" | "search" | "previous" | "next" | "pageUp" | "pageDown" | "home" | "settings" | "menu" | Direction;
 
-/** Os que a pessoa ensina ao app, na ordem em que ele pergunta. As setas vêm sozinhas. */
-export const SETUP = ["confirm", "back", "list", "search", "previous", "next", "pageUp", "pageDown", "settings", "menu"] as const;
-/** Número de cada botão no controle da pessoa. */
-export type Setup = Partial<Record<(typeof SETUP)[number], number>>;
+/** O que a pessoa ensina ao app, na ordem em que ele pergunta. */
+export const SETUP = ["confirm", "back", "up", "previous", "next", "list", "search", "pageUp", "pageDown", "settings", "menu", "down", "left", "right"] as const;
+/** Se estes cinco já fazem o que deviam, a ordem dos botões está certa e o resto não precisa ser perguntado. */
+export const QUICK = 5;
+/** Um botão, pelo número, ou um eixo que passa deste valor. Setas e gatilhos vêm em eixos em muitos controles. */
+export type Input = number | { axis: number; value: number };
+export type Setup = Partial<Record<(typeof SETUP)[number], Input>>;
 
 export interface Layout {
   buttons: Record<number, PadAction>;
+  axes?: { axis: number; value: number; action: PadAction }[];
+  /** As setas vêm no eixo 9, com um valor para cada direção */
+  hat?: boolean;
   /** Eixo da alavanca direita, para cima e para baixo */
   stick: number;
 }
@@ -72,15 +81,16 @@ const STANDARD: Layout = {
   stick: 3,
 };
 /** Controle da Sony que o PC não converteu: quadrado, xis, bola e triângulo vêm nesta ordem. */
-const SONY: Layout = { buttons: { ...COMMON, 0: "list", 1: "confirm", 2: "back", 12: "home", 13: "home" }, stick: 5 };
-/** Fora do catálogo, a ordem mais comum. A pessoa corrige em Ajustes. */
-const UNKNOWN: Layout = { buttons: COMMON, stick: 5 };
+const SONY: Layout = { buttons: { ...COMMON, 0: "list", 1: "confirm", 2: "back", 12: "home", 13: "home" }, hat: true, stick: 5 };
+/** Fora do catálogo, a ordem mais comum. */
+const UNKNOWN: Layout = { buttons: COMMON, hat: true, stick: 5 };
+const HAT_AXIS = 9;
 const HAT: Direction[][] = [["up"], ["up", "right"], ["right"], ["right", "down"], ["down"], ["down", "left"], ["left"], ["left", "up"]];
 
 type Raw = Pick<Gamepad, "id" | "mapping"> & { buttons: readonly { pressed: boolean; value?: number }[]; axes: readonly number[] };
 
 /** Ordem das letras de cada linha do catálogo. */
-const LISTED: PadAction[] = [...SETUP, "home", "up", "down", "left", "right"];
+const LISTED: PadAction[] = ["confirm", "back", "list", "search", "previous", "next", "pageUp", "pageDown", "settings", "menu", "home", "up", "down", "left", "right"];
 function listed(id: string): Layout | undefined {
   const code = codes(id);
   const line = code && buttonsOf(code.vendor, code.product);
@@ -88,41 +98,59 @@ function listed(id: string): Layout | undefined {
   const buttons: Layout["buttons"] = {};
   LISTED.forEach((action, i) => line[i] !== "-" && (buttons[parseInt(line[i], 36)] = action));
   const stick = line[LISTED.length];
-  return { buttons, stick: stick === "-" ? UNKNOWN.stick : Number(stick) };
+  return { buttons, hat: true, stick: stick === "-" ? UNKNOWN.stick : Number(stick) };
 }
 
 /**
  * O que cada botão deste controle faz. O navegador só põe na ordem padrão os controles de Xbox, de PlayStation e poucos
- * outros. Nos demais, cada fabricante numera do seu jeito: vale o que a pessoa ensinou e, depois, o catálogo.
+ * outros. Nos demais, cada fabricante numera do seu jeito, e controles diferentes usam o mesmo código: o catálogo é só o
+ * palpite inicial. Vale sempre o que a pessoa ensinou.
  */
 export function layoutOf(pad: Pick<Gamepad, "id" | "mapping">, setup?: Setup | null): Layout {
   const base = pad.mapping === "standard" ? STANDARD : codes(pad.id)?.vendor === "054c" ? SONY : (listed(pad.id) ?? UNKNOWN);
   if (!setup) return base;
-  const taught = Object.entries(setup) as [PadAction, number][];
   const buttons = Object.fromEntries(Object.entries(base.buttons).filter(([, action]) => !(action in setup))) as Layout["buttons"];
-  for (const [action, at] of taught) buttons[at] = action;
-  return { ...base, buttons };
+  const axes: NonNullable<Layout["axes"]> = [];
+  for (const [action, input] of Object.entries(setup) as [PadAction, Input][]) {
+    if (typeof input === "number") buttons[input] = action;
+    else axes.push({ ...input, action });
+  }
+  return { ...base, buttons, axes, hat: base.hat && !("up" in setup) };
 }
-/** O app sabe a ordem dos botões deste controle. */
-export const recognized = (pad: Pick<Gamepad, "id" | "mapping">) => layoutOf(pad) !== UNKNOWN;
+/** O que a pessoa apertou já faz isto, sem ensinar nada. */
+export function already({ buttons, hat }: Layout, input: Input, action: PadAction): boolean {
+  if (typeof input === "number") return buttons[input] === action;
+  const { axis, value } = input;
+  if (axis === HAT_AXIS) return Boolean(hat) && HAT[Math.round(((value + 1) * 7) / 2)]?.join() === action;
+  // A alavanca esquerda sempre anda. Em alguns controles as setas são ela.
+  return (axis === 0 && action === (value < 0 ? "left" : "right")) || (axis === 1 && action === (value < 0 ? "up" : "down"));
+}
+/** Marca sem ordem conhecida: na primeira vez, o app confere os botões com a pessoa. */
+export const needsCheck = (id: string) => padOf(id) === "pc";
 
 /** Nome para mostrar em Ajustes. Com o código do modelo quando não é de Xbox nem de PlayStation. */
 export function nameOf(id: string): string {
+  const pad = padOf(id);
+  if (pad !== "pc") return PADS.find((p) => p.id === pad)!.label;
   const code = codes(id);
-  if (/standard gamepad/i.test(id) || !code || code.vendor === "054c") return PADS.find((p) => p.id === padOf(id))!.label;
-  return `${id.replace(/\s*\(.*$/, "").trim() || "Controle"} (${code.vendor}:${code.product})`;
+  const name = id.replace(/\s*\(.*$/, "").trim() || "Controle de PC";
+  return code ? `${name} (${code.vendor}:${code.product})` : name;
 }
 
+/** No eixo das setas cada direção é um valor exato, e parado ele fica fora da faixa. Nos outros, basta passar da metade. */
+const reached = (v: number, { axis, value }: { axis: number; value: number }) => (axis === HAT_AXIS ? Math.abs(v - value) < 0.08 : value > 0 ? v > 0.5 && v <= 1.01 : v < -0.5 && v >= -1.01);
+
 /** O que está apertado agora. `scroll` vem da alavanca direita. */
-export function readPad(pad: Raw, { buttons, stick } = layoutOf(pad)): { down: Set<PadAction>; scroll: number } {
+export function readPad(pad: Raw, { buttons, axes, hat, stick } = layoutOf(pad)): { down: Set<PadAction>; scroll: number } {
   const down = new Set<PadAction>();
   pad.buttons.forEach((b, i) => {
     const action = buttons[i];
     // Os gatilhos são analógicos: um toque leve de quem só apoia o dedo não conta.
     if (action && b.pressed && (!(action === "pageUp" || action === "pageDown") || (b.value ?? 1) > 0.4)) down.add(action);
   });
+  for (const way of axes ?? []) if (reached(pad.axes[way.axis] ?? 0, way)) down.add(way.action);
   // Sem conversão, as setas costumam vir em um eixo à parte.
-  if (pad.mapping !== "standard" && pad.axes.length > 9 && Math.abs(pad.axes[9]) <= 1.01) for (const d of HAT[Math.round(((pad.axes[9] + 1) * 7) / 2)] ?? []) down.add(d);
+  if (hat && pad.axes.length > HAT_AXIS && Math.abs(pad.axes[HAT_AXIS]) <= 1.01) for (const d of HAT[Math.round(((pad.axes[HAT_AXIS] + 1) * 7) / 2)] ?? []) down.add(d);
   const [x = 0, y = 0] = pad.axes;
   if (Math.abs(x) > 0.6 || Math.abs(y) > 0.6) down.add(Math.abs(x) > Math.abs(y) ? (x > 0 ? "right" : "left") : y > 0 ? "down" : "up");
   const right = pad.axes[stick] ?? 0;

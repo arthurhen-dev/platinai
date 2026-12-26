@@ -109,10 +109,11 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
       <DemoNote status={guide.status} />
       <p className="leitura">{guide.summary}</p>
       {(guide.playthroughs || guide.estHours) && (
-        <p className="nums mt-2 text-sm text-ink-2">
+        <p className="nums mt-2 text-sm text-ink-2 empty:hidden">
           {[
             guide.playthroughs && plural(guide.playthroughs, "partida", "partidas"),
-            guide.estHours && `cerca de ${hours(guide.estHours * 60)} (estimativa)`,
+            // Na página do jogo, a estimativa já está no topo.
+            base !== "/jogo" && guide.estHours && `cerca de ${hours(guide.estHours * 60)} (estimativa)`,
           ]
             .filter(Boolean)
             .join(", ")}

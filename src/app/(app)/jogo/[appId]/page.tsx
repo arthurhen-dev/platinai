@@ -7,6 +7,7 @@ import { ReplayCelebration } from "@/components/celebration";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTabs, parseTab } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
+import { GameTimes } from "@/components/game-times";
 import { NextUp } from "@/components/next-up";
 import { Empty } from "@/components/page";
 import { PlayButton } from "@/components/play-button";
@@ -58,7 +59,9 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             {/* A próxima conquista fica à direita do progresso na tela grande e logo embaixo dele no celular. */}
             <div className={cn("max-lg:flex max-lg:flex-col", next && "lg:grid lg:grid-cols-[minmax(0,36rem)_minmax(0,28rem)] lg:items-end lg:gap-x-10")}>
               <div className="min-w-0 max-lg:contents">
-                {game.playtimeMinutes > 0 && <p className="nums mt-2 text-ink-2">{hours(game.playtimeMinutes)} jogadas</p>}
+                <GameTimes name={game.name} estHours={done ? null : guide?.estHours}>
+                  {game.playtimeMinutes > 0 && <span>{hours(game.playtimeMinutes)} jogadas</span>}
+                </GameTimes>
                 {game.total > 0 && (
                   <div className="mt-6 lg:max-w-xl">
                     <div className="nums mb-2 flex items-baseline justify-between gap-4">

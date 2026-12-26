@@ -8,6 +8,7 @@ import { Backdrop } from "@/components/backdrop";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTabs } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
+import { GameTimes } from "@/components/game-times";
 import { Empty } from "@/components/page";
 import { TranslateNow } from "@/components/translate-now";
 import { Button } from "@/components/ui/button";
@@ -85,9 +86,9 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
           </span>
           <div className="min-w-0 flex-1">
           <h1 className="brutal text-3xl text-title sm:text-6xl">{game.name}</h1>
-          <p className="nums mt-2 text-ink-2">
-            {achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}
-          </p>
+          <GameTimes name={game.name}>
+            <span>{achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}</span>
+          </GameTimes>
           <GameTags tags={game.tags.slice(0, 4)} link={false} className="mt-4" />
           <div className="mt-6">{store}</div>
           </div>

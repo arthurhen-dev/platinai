@@ -89,6 +89,8 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
           {skin === "locadora" && <Signs me={me} />}
           {skin === "fliperama" && <Marquee me={me} />}
           {skin === "esmeralda" && <Icons me={me} />}
+          {skin === "estacao" && <Lines me={me} />}
+          {skin === "vapor" && <Pipes me={me} />}
           <main
             id="conteudo"
             className={cn(
@@ -212,6 +214,69 @@ function Icons({ me }: { me: Me }) {
         })}
       </nav>
       <BackButton />
+      <div className="ml-auto flex items-center gap-4">
+        <Clock />
+        <ProfileMenu me={me} />
+      </div>
+    </header>
+  );
+}
+
+/** Estação: as abas são paradas de uma linha, no centro. A aberta fica acesa. */
+function Lines({ me }: { me: Me }) {
+  const active = useActive();
+  return (
+    <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-[calc(5rem+var(--top))] items-center justify-between px-10 pt-(--top) lg:flex">
+      <span className="veil-top" aria-hidden="true" />
+      <div className="flex flex-1 items-center gap-5">
+        <Link href="/painel" aria-label="Platin.ai, início">
+          <Mark className="size-7" />
+        </Link>
+        <BackButton />
+      </div>
+      <nav aria-label="Principal" className="relative flex">
+        <span className="absolute inset-x-12 bottom-[0.6875rem] h-0.5 bg-ink/22" aria-hidden="true" />
+        {TABS.map((item) => {
+          const on = active(item);
+          return (
+            <Link key={item.href} href={item.href} aria-current={on ? "page" : undefined} className={cn("relative flex w-28 flex-col items-center gap-2 rounded-md pb-1.5 pt-1 text-[0.9375rem] transition-colors", on ? "font-semibold text-ink" : "text-ink-2 hover:text-ink")}>
+              {item.label}
+              <span className={cn("size-3 rounded-full border-2 border-bg transition-[scale,background-color] duration-200", on ? "scale-150 bg-blue" : "bg-ink-3")} aria-hidden="true" />
+            </Link>
+          );
+        })}
+      </nav>
+      <div className="flex flex-1 items-center justify-end gap-4">
+        <Clock />
+        <ProfileMenu me={me} />
+      </div>
+    </header>
+  );
+}
+
+/** Vapor: barra fina com as abas à esquerda e um traço aceso na aberta. */
+function Pipes({ me }: { me: Me }) {
+  const active = useActive();
+  return (
+    <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-[calc(4rem+var(--top))] items-stretch border-b border-line bar pl-6 pr-6 pt-(--top) lg:flex">
+      <Link href="/painel" aria-label="Platin.ai, início" className="mr-5 flex items-center">
+        <Mark className="size-7" />
+      </Link>
+      <nav aria-label="Principal" className="mr-6 flex min-w-0">
+        {TABS.map((item) => {
+          const on = active(item);
+          return (
+            <Link key={item.href} href={item.href} aria-current={on ? "page" : undefined} className={cn("relative flex items-center gap-2 px-4 text-[0.9375rem] transition-colors", on ? "font-semibold text-ink" : "text-ink-2 hover:text-ink")}>
+              <item.icon className={cn("size-[1.125rem]", on && "text-blue-ink")} aria-hidden="true" />
+              {item.label}
+              {on && <span className="absolute inset-x-3 bottom-0 h-[3px] rounded-t-full bg-blue" aria-hidden="true" />}
+            </Link>
+          );
+        })}
+      </nav>
+      <div className="flex items-center">
+        <BackButton />
+      </div>
       <div className="ml-auto flex items-center gap-4">
         <Clock />
         <ProfileMenu me={me} />

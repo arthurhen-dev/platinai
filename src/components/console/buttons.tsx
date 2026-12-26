@@ -16,8 +16,20 @@ const SHAPE_COLOR: Record<Face, string> = { confirm: "#93b8ff", back: "#ff8388",
 
 const isXbox = (pad: Pad) => pad.startsWith("xbox");
 
+/** Onde cada um fica. Em controle de PC as letras mudam de uma marca para outra, e o lugar não. */
+const SPOT: Record<Face, [number, number]> = { confirm: [12, 17], back: [17, 12], list: [7, 12], search: [12, 7] };
+
 /** Um dos quatro botões da direita, com a letra ou a forma do controle da pessoa. */
 function FaceButton({ pad, button }: { pad: Pad; button: Face }) {
+  if (pad === "pc")
+    return (
+      <svg viewBox="0 0 24 24" className="size-6 shrink-0" aria-hidden="true">
+        <circle cx="12" cy="12" r="11.25" fill="#24212c" stroke="rgb(255 255 255 / 0.3)" strokeWidth="1" />
+        {(Object.keys(SPOT) as Face[]).map((b) => (
+          <circle key={b} cx={SPOT[b][0]} cy={SPOT[b][1]} r={b === button ? 3.1 : 1.5} fill="#fff" fillOpacity={b === button ? 1 : 0.38} />
+        ))}
+      </svg>
+    );
   const body = pad === "xbox360" ? GLASS_COLOR[button] : pad === "ps5" ? "#f5f4f9" : pad === "xboxseries" ? "#0c0b10" : "#24212c";
   const ring = pad === "ps5" ? "#77748a" : pad === "xboxseries" ? "rgb(255 255 255 / 0.24)" : "rgb(255 255 255 / 0.3)";
   return (
@@ -68,12 +80,13 @@ const MIDDLE: Record<Pad, Record<"settings" | "menu", React.ReactNode>> = {
   xboxseries: { settings: <path d="M3.5 3.5h6v5h-6zM6.5 11v1.5h6v-5H11" />, menu: BARS },
   ps3: { settings: "Select", menu: "Start" },
   ps4: { settings: "Share", menu: "Options" },
+  pc: { settings: "Select", menu: "Start" },
   ps5: { settings: <path d="M8 6.4V3M5.2 7.4 3 4.9M10.8 7.4 13 4.9M6 11.5h4" />, menu: BARS },
 };
 
 function Middle({ pad, button }: { pad: Pad; button: "home" | "settings" | "menu" }) {
   // O do meio leva a marca do controle: aqui, só o nome dela.
-  const mark = button === "home" ? (isXbox(pad) ? "Xbox" : "PS") : MIDDLE[pad][button];
+  const mark = button === "home" ? (isXbox(pad) ? "Xbox" : pad === "pc" ? "Home" : "PS") : MIDDLE[pad][button];
   return (
     <span aria-hidden="true" className={cn("inline-grid h-[1.375rem] shrink-0 place-items-center rounded-full border border-edge bg-raise text-ink", typeof mark === "string" ? "px-2 text-[0.6875rem] font-semibold leading-none" : pad === "ps5" ? "w-7" : "w-[1.375rem]")}>
       {typeof mark === "string" ? (
@@ -112,9 +125,20 @@ export function FaceDiamond({ pad, lit }: { pad: Pad; lit: Face }) {
     <span className="grid grid-cols-3 gap-1 [&_svg]:size-10" aria-hidden="true">
       {(["search", "list", "back", "confirm"] as const).map((b) => (
         <span key={b} className={cn("grid rounded-full", PLACE[b], b === lit ? "outline-2 outline-offset-2 outline-blue-ink" : "opacity-30")}>
-          <FaceButton pad={pad} button={b} />
+          {pad === "pc" ? <span className={cn("size-10 rounded-full border border-edge", b === lit ? "bg-blue" : "bg-raise")} /> : <FaceButton pad={pad} button={b} />}
         </span>
       ))}
     </span>
+  );
+}
+
+/** As setas do controle, com uma acesa. */
+export function Cross({ lit }: { lit: "up" | "down" | "left" | "right" }) {
+  const turn = { up: 0, right: 90, down: 180, left: 270 };
+  return (
+    <svg viewBox="0 0 48 48" className="size-28" aria-hidden="true">
+      <path d="M18 5h12v13h13v12H30v13H18V30H5V18h13z" className="fill-raise stroke-edge" strokeWidth="1" strokeLinejoin="round" />
+      <path d="M24 8.5 28.5 15h-9z" className="fill-blue-ink" transform={`rotate(${turn[lit]} 24 24)`} />
+    </svg>
   );
 }

@@ -26,6 +26,13 @@ export function OverlaySettings() {
             <Switch id="avisos" checked={toasts} onCheckedChange={setToasts} />
           </div>
         )}
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b border-line py-4">
+          <span className="min-w-0">
+            Conquista fixada
+            <span className="block text-sm text-ink-2">Escolha o tamanho e a posição na tela</span>
+          </span>
+          <Button onClick={() => window.platifyApp?.place?.()}>Posicionar</Button>
+        </div>
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
           <span className="min-w-0">
             Overlay

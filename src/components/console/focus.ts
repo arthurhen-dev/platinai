@@ -154,8 +154,9 @@ export function move(direction: Direction): boolean {
   const vertical = direction === "up" || direction === "down";
   const sign = direction === "right" || direction === "down" ? 1 : -1;
   const barred = (el: HTMLElement) => !window && el.closest(BARS);
-  // Quem chega às abas do jogo cai na que está aberta.
+  // Quem chega às abas do jogo cai na que está aberta. Quem volta aos jogos do Início cai no que já estava escolhido.
   const open = (el: HTMLElement) => {
+    if (el.dataset.i !== undefined && from.dataset.i === undefined) return el.dataset.on !== undefined;
     const tabs = el.closest("[data-abas]");
     return !tabs || tabs.contains(from) || el.ariaCurrent === "page";
   };

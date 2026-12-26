@@ -5,8 +5,9 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { cn } from "@/lib/utils";
+import { CardPlacer } from "./card-placer";
 import { desktop, useDesktop } from "./desktop";
-import { FocusCard, useFocus } from "./focus-card";
+import { SizedCard, useFocus } from "./focus-card";
 import { Mark } from "./logo";
 import { useNowPlaying } from "./now-playing";
 import { LiveProvider } from "./overlay-live";
@@ -89,7 +90,8 @@ function Shell({ demo, running, children }: { demo: boolean; running: number | n
     if (mode === "panel") router.refresh();
   }, [mode, router]);
 
-  if (card) return <FocusCard focus={focus} flash={flash} running={running} shortcuts={keys} />;
+  if (card) return <SizedCard size={state.card?.size ?? 1} focus={focus} flash={flash} running={running} shortcuts={keys} />;
+  if (state?.mode === "place") return <CardPlacer state={state} focus={focus} />;
   return (
     <OverlayFrame key={mode}>
       <header className="flex h-14 shrink-0 items-center gap-1 border-b border-line pl-4 pr-2">

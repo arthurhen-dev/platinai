@@ -34,6 +34,22 @@ test("recusa atalhos que bloqueariam a digitação", () => {
   for (const bad of ["P", "Space", "Shift", "Shift+", "", null, "Control+Foo"]) assert.ok(!c.validShortcut(bad), String(bad));
 });
 
+test("conquista fixada: lugar e tamanho sempre dentro do limite", () => {
+  // Quem vem da 1.6 tinha um canto só para os dois.
+  const old = c.normalize({ corner: "bottom-left" });
+  assert.equal(old.cardCorner, "bottom-left");
+  assert.equal(old.cardSpot, null);
+  assert.equal(old.cardSize, 1);
+  const next = c.normalize({ cardSpot: { x: 0.25, y: 3 }, cardSize: 9 }, old);
+  assert.deepEqual(next.cardSpot, { x: 0.25, y: 1 });
+  assert.equal(next.cardSize, 1.8);
+  // Mudar outra coisa não perde o lugar; escolher um canto, sim.
+  assert.deepEqual(c.normalize({ corner: "top-left" }, next).cardSpot, { x: 0.25, y: 1 });
+  assert.equal(c.normalize({ corner: "top-left" }, next).cardCorner, "bottom-left");
+  assert.equal(c.normalize({ cardCorner: "top-left", cardSpot: null }, next).cardSpot, null);
+  assert.equal(c.normalize({ cardSpot: { x: "a", y: 1 } }, next).cardSpot, null);
+});
+
 test("configuração corrompida volta ao padrão e salva de forma íntegra", () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "platify-"));
   fs.writeFileSync(path.join(dir, "config.json"), "{quebrado");

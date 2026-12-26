@@ -194,6 +194,71 @@
   --capa-b: #1c0f04;
   --glow: linear-gradient(100deg, #2b1806 0%, #160c04 46%, #0c0602 100%);
 }
+:root[data-theme="estacao"] {
+  color-scheme: dark;
+  --color-bg: #050a20;
+  --color-pop: #0e1a45;
+  --color-bar: rgb(5 10 32 / 0.93);
+  --color-panel: rgb(150 185 255 / 0.07);
+  --color-raise: rgb(150 185 255 / 0.15);
+  --color-line: rgb(150 185 255 / 0.16);
+  --color-edge: rgb(160 192 255 / 0.36);
+  --color-ink: #f3f6ff;
+  --color-ink-2: #c2cff0;
+  --color-ink-3: #97a8d6;
+  --color-blue: #5b8cff;
+  --color-blue-ink: #9dbcff;
+  --color-blue-deep: rgb(91 140 255 / 0.16);
+  --color-cta: #f3f6ff;
+  --color-on-cta: #0b1a4d;
+  --color-done-2: #dbe6ff;
+  --plate: linear-gradient(135deg, #ffffff, #8fb2ff 52%, #eaf1ff);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --capa-a: #27459c;
+  --capa-b: #0a1335;
+  --glow: radial-gradient(76rem 48rem at 78% -14%, #2446a8 0%, rgb(36 70 168 / 0) 66%), linear-gradient(170deg, #0c1a4e 0%, #070e2c 46%, #03061a 100%);
+}
+:root[data-theme="vapor"] {
+  color-scheme: dark;
+  --color-bg: #111922;
+  --color-pop: #1e2a36;
+  --color-bar: rgb(17 25 34 / 0.94);
+  --color-panel: rgb(178 212 240 / 0.06);
+  --color-raise: rgb(178 212 240 / 0.13);
+  --color-line: rgb(178 212 240 / 0.14);
+  --color-edge: rgb(178 212 240 / 0.33);
+  --color-ink: #eff5fa;
+  --color-ink-2: #bdccd9;
+  --color-ink-3: #95a8b8;
+  --color-blue: #58aee0;
+  --color-blue-ink: #95d0f3;
+  --color-blue-deep: rgb(88 174 224 / 0.15);
+  --color-cta: #9ad6f7;
+  --color-on-cta: #07202f;
+  /* Latão: só no que está em 100%. */
+  --color-done: #f3b98d;
+  --color-done-2: #f6d9c4;
+  --plate: linear-gradient(135deg, #fff1e6, #dd9159 52%, #ffe6d4);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-control: 6px;
+  --capa-a: #33536e;
+  --capa-b: #131d27;
+  --glow: radial-gradient(70rem 40rem at 84% 112%, #2f5673 0%, rgb(47 86 115 / 0) 66%), linear-gradient(180deg, #1f2f3f 0%, #0d141b 100%);
+}
+/* Branco de verdade, com o roxo entrando pelos cantos. */
+:root[data-theme="branco"] {
+  @apply light-tokens;
+  --color-bg: #ffffff;
+  --color-pop: #ffffff;
+  --color-bar: rgb(255 255 255 / 0.94);
+  --color-panel: rgb(109 71 196 / 0.07);
+  --color-raise: rgb(109 71 196 / 0.12);
+  --glow: radial-gradient(min(76rem, 110vw) min(52rem, 78vw) at 100% -8%, #a078f4 0%, rgb(168 130 248 / 0.7) 28%, rgb(196 168 255 / 0.28) 52%, rgb(255 255 255 / 0) 72%), radial-gradient(min(70rem, 100vw) min(46rem, 66vw) at -4% 110%, #a57df6 0%, rgb(178 140 255 / 0.56) 34%, rgb(255 255 255 / 0) 70%), linear-gradient(#ffffff, #ffffff);
+}
 :root[data-theme="light"] {
   @apply light-tokens;
 }
@@ -661,7 +726,7 @@ html:has([data-overlay]) body::before {
     color-mix(in srgb, var(--color-bg) min(var(--veil-max, 66%), calc(var(--veil, 18%) + var(--s) * 130%)), transparent);
 }
 /* No tema claro o texto é escuro: a imagem aparece inteira em cima e clareia só atrás dele. */
-[data-theme="light"] .backdrop {
+:is([data-theme="light"], [data-theme="branco"]) .backdrop {
   --veil-max: 90%;
   --veil: 10%;
   --fade: 96%;
@@ -1074,6 +1139,39 @@ html:not([data-controle]) .so-controle {
     transparent 100%
   );
 }
+/* Branco: os véus são um pedaço do próprio fundo, senão o roxo dos cantos sairia cortado por uma faixa branca. */
+[data-theme="branco"] :is(.veil-top, .veil-bottom) {
+  background: none;
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--glow);
+    background-size: 100vw 100dvh;
+    background-repeat: no-repeat;
+  }
+  &::after {
+    mask-image: linear-gradient(to bottom, rgb(0 0 0 / 0.88), rgb(0 0 0 / 0.8) 22%, rgb(0 0 0 / 0.58) 46%, rgb(0 0 0 / 0.28) 70%, transparent);
+  }
+  &::before {
+    mask-image: linear-gradient(to bottom, #000 58%, rgb(0 0 0 / 0.88) 68%, rgb(0 0 0 / 0.62) 78%, transparent);
+  }
+}
+[data-theme="branco"] .veil-bottom {
+  &::before {
+    content: none;
+  }
+  &::after {
+    background-position: 0 100%;
+    mask-image: linear-gradient(to top, #000, rgb(0 0 0 / 0.94) 38%, rgb(0 0 0 / 0.66) 62%, rgb(0 0 0 / 0.24) 84%, transparent);
+  }
+}
+@supports not (animation-timeline: scroll()) {
+  [data-theme="branco"] .veil-top::before {
+    content: none;
+  }
+}
 /* No Início de tela grande os véus são os da própria imagem (.stage-art), atrás das capas. No celular o palco existe escondido. */
 @media (min-width: 64rem) {
   html:has([data-stage]) .veil-bottom {
@@ -1226,7 +1324,7 @@ html:not([data-controle]) .so-controle {
     mask-image: linear-gradient(to bottom, transparent 34%, rgb(0 0 0 / 0.7) 58%, rgb(0 0 0 / 0.8));
   }
 }
-[data-theme="light"] {
+:is([data-theme="light"], [data-theme="branco"]) {
   @apply light-glass light-stage;
 }
 @media (prefers-color-scheme: light) {
@@ -1423,4 +1521,80 @@ html:not([data-pad]) ul:not(:has(.neon-card:hover)) .neon-card:focus-visible,
   transition:
     transform 260ms var(--ease-out),
     box-shadow 260ms var(--ease-out);
+}
+
+/* ───── Estação ───── */
+/* Uma linha com uma parada para cada jogo. Só transform e opacity se movem: a fila inteira anda na placa de vídeo. */
+.trilho {
+  --alto: 25dvh;
+  --capa: calc(var(--alto) * 0.6667);
+  --passo: calc(var(--capa) + 1.25rem);
+  --ficha: 21rem;
+  --borda: 4rem;
+}
+.trilho > li {
+  position: absolute;
+  left: var(--borda);
+  top: 0;
+  width: var(--capa);
+  transform: translateX(var(--x));
+  transition: transform 460ms var(--ease-arrive);
+}
+.trilho .parada {
+  transition:
+    scale 300ms var(--ease-out),
+    background-color 300ms;
+}
+.trilho [data-on] {
+  box-shadow: 0 0 0 3px var(--color-ink);
+}
+.ficha {
+  animation: ficha 420ms var(--ease-arrive) both;
+}
+@keyframes ficha {
+  from {
+    opacity: 0;
+    transform: translateX(-2rem);
+  }
+}
+[data-theme="estacao"] .display {
+  font-weight: 600;
+}
+
+/* ───── Vapor ───── */
+/* Névoa na base da imagem: duas manchas largas que passam bem devagar. */
+.nevoa::before,
+.nevoa::after {
+  content: "";
+  position: absolute;
+  inset: auto -30% -18% -30%;
+  height: 62%;
+  background:
+    radial-gradient(34% 58% at 24% 72%, rgb(214 233 240 / 0.3), transparent),
+    radial-gradient(28% 50% at 58% 80%, rgb(214 233 240 / 0.24), transparent),
+    radial-gradient(30% 56% at 84% 70%, rgb(214 233 240 / 0.26), transparent);
+  animation: nevoa 46s ease-in-out infinite alternate;
+}
+.nevoa::after {
+  height: 48%;
+  opacity: 0.7;
+  animation-duration: 31s;
+  animation-direction: alternate-reverse;
+}
+@keyframes nevoa {
+  from {
+    transform: translateX(-9%);
+  }
+  to {
+    transform: translateX(9%);
+  }
+}
+.ponteiro {
+  transform-box: view-box;
+  transform-origin: 100px 100px;
+  transition: transform 620ms var(--ease-arrive);
+}
+[data-theme="vapor"] .display {
+  font-weight: 650;
+  letter-spacing: -0.012em;
 }

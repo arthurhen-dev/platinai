@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useSyncExternalStore } from "react";
-import { type Layout, layoutOf, type PadAction, padOf, readPad, type Setup } from "@/lib/controle";
+import { type Input, type Layout, layoutOf, type PadAction, padOf, readPad, type Setup } from "@/lib/controle";
 import { focused, land, move, roll, shown, start, unlight } from "./focus";
 import { still } from "./scroll";
 
@@ -61,7 +61,10 @@ function search(elsewhere: () => void) {
 const REPEATS = new Set<PadAction>(["up", "down", "left", "right", "pageUp", "pageDown"]);
 const FIRST_REPEAT = 380;
 const REPEAT = 130;
+/** Botão preso, seta que nunca soltou e seta segurada tempo demais: é defeito ou outro aparelho, e não a mão da pessoa. */
 const STUCK = 3000;
+const NEVER_LEFT = 1200;
+const TOO_LONG = 15_000;
 
 /** Nome do último controle usado. Quem alterna entre dois vê sempre os botões do que está na mão. */
 let last: string | null = null;
@@ -78,7 +81,8 @@ const watch = (notify: () => void) => {
 /** Controle em uso, ou null sem nenhum ligado. */
 export const usePadId = () => useSyncExternalStore(watch, () => last, () => null);
 
-const SETUPS = "platin_botoes";
+// Não aproveita o que foi ensinado na 1.6.7 ("platin_botoes"): lá as setas ficavam de fora.
+const SETUPS = "platin_controles";
 /** Botões ensinados pela pessoa, por controle. Ficam neste aparelho. */
 let setups: Record<string, Setup> | null = null;
 function taught() {
@@ -107,17 +111,19 @@ export function teach(id: string, setup: Setup | null) {
   }
   for (const notify of watchers) notify();
 }
+/** A pessoa já conferiu os botões deste controle. */
+export const configured = (id: string) => id in taught();
 export const useSetup = (id: string | null) => useSyncExternalStore(watch, () => (id === null ? null : (taught()[id] ?? null)), () => null);
 
 /** Enquanto a pessoa ensina os botões, o que ela aperta vai para cá, e o app não se mexe. */
-let learning: ((pad: Gamepad, button: number) => void) | null = null;
-/** O que já estava apertado. Vazio no começo: o botão que abriu a janela não conta. */
-let sunk: Set<string> | null = null;
+let learning: ((pad: Gamepad, input: Input) => void) | null = null;
+/** Botões que já estavam apertados e onde cada eixo descansa. Vazio no começo: o botão que abriu a janela não conta. */
+let before: { sunk: Set<string>; rest: Map<string, number>; away: Map<string, number> } | null = null;
 /** Terminou agora: o último botão ainda está apertado, e não pode valer no app. */
 let settling = false;
-export function onLearning(handler: (pad: Gamepad, button: number) => void) {
+export function onLearning(handler: (pad: Gamepad, input: Input) => void) {
   learning = handler;
-  sunk = null;
+  before = null;
   return () => {
     if (learning !== handler) return;
     learning = null;
@@ -125,16 +131,30 @@ export function onLearning(handler: (pad: Gamepad, button: number) => void) {
   };
 }
 function learn(pads: Gamepad[]) {
-  const before = sunk;
-  sunk = new Set();
+  const first = before === null;
+  before ??= { sunk: new Set(), rest: new Map(), away: new Map() };
+  const sunk = new Set<string>();
   for (const pad of pads) {
     pad.buttons.forEach((b, i) => {
       if (!b.pressed) return;
       const key = `${pad.index}:${i}`;
-      sunk!.add(key);
-      if (before && !before.has(key)) learning?.(pad, i);
+      sunk.add(key);
+      if (!first && !before!.sunk.has(key)) learning?.(pad, i);
+    });
+    pad.axes.forEach((v, i) => {
+      const key = `${pad.index}:${i}`;
+      const rest = before!.rest.get(key);
+      if (rest === undefined) return void before!.rest.set(key, v);
+      if (Math.abs(v - rest) < 0.5) return void before!.away.delete(key);
+      const seen = before!.away.get(key);
+      // Só vale parado no mesmo valor por duas leituras: no meio do caminho, a seta para cima pode passar por outra.
+      if (seen === undefined || (seen !== Infinity && Math.abs(seen - v) > 0.05)) return void before!.away.set(key, v);
+      if (seen === Infinity) return;
+      before!.away.set(key, Infinity);
+      if (!first) learning?.(pad, { axis: i, value: i === 9 ? v : Math.sign(v - rest) });
     });
   }
+  before.sunk = sunk;
 }
 
 interface Actions {
@@ -257,7 +277,10 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
     const held = new Map<PadAction, number>();
     /** Desde quando cada botão de cada controle está apertado. */
     const since = new Map<string, number>();
+    /** Setas que já soltaram alguma vez. */
+    const loose = new Set<string>();
     const centered = new Set<number>();
+    const leaned = new Map<number, number>();
     const run = (action: PadAction) => {
       pressed.set(action, performance.now());
       document.documentElement.dataset.controle = "";
@@ -307,15 +330,22 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
         for (const action of all) {
           const key = `${pad.index}:${action}`;
           if (!since.has(key)) since.set(key, now);
-          // Aparelho com um botão preso, que o Windows também chama de controle: não pode calar o que está na mão.
-          if (!REPEATS.has(action) && now - since.get(key)! > STUCK) continue;
+          const time = now - since.get(key)!;
+          if (time > (!REPEATS.has(action) ? STUCK : loose.has(key) ? TOO_LONG : NEVER_LEFT)) continue;
           down.add(action);
           used = true;
         }
-        for (const key of since.keys()) if (key.startsWith(`${pad.index}:`) && !all.has(key.slice(key.indexOf(":") + 1) as PadAction)) since.delete(key);
+        for (const key of since.keys()) {
+          if (!key.startsWith(`${pad.index}:`) || all.has(key.slice(key.indexOf(":") + 1) as PadAction)) continue;
+          since.delete(key);
+          loose.add(key);
+        }
         // Em alguns controles este eixo é um gatilho, que parado já marca o máximo. Só vale depois de passar pelo meio.
-        if (!lean) centered.add(pad.index);
-        else if (centered.has(pad.index)) {
+        if (!lean) {
+          centered.add(pad.index);
+          leaned.delete(pad.index);
+        } else if (!leaned.has(pad.index)) leaned.set(pad.index, now);
+        if (lean && centered.has(pad.index) && now - leaned.get(pad.index)! < TOO_LONG) {
           scroll = lean;
           if (Math.abs(lean) > LEANING) leaning = now;
           used = true;

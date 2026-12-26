@@ -48,10 +48,12 @@ let told = { version: null, note: null };
 let peek = null;
 /** Para onde voltar quando o painel fecha: escondido ou cartão. */
 let resting = "hidden";
-/** mode: hidden (nada na tela), panel (por cima do jogo, com mouse) ou card (cartão fixado, os cliques passam) */
+/** Quem abriu a escolha do lugar da conquista fixada, para voltar para lá. */
+let placing = null;
+/** mode: hidden (nada na tela), panel (por cima do jogo, com mouse), card (cartão fixado, os cliques passam) ou place (a pessoa escolhe o lugar do cartão) */
 const state = { appId: null, since: null, mode: "hidden" };
 
-const snapshot = () => ({ ...state, corner: config.corner, shortcuts: config.shortcuts });
+const snapshot = () => ({ ...state, shortcuts: config.shortcuts, card: { size: config.cardSize, ...(state.mode === "place" && placing.at) } });
 const originOf = (url) => {
   try {
     return new URL(url).origin;
@@ -170,7 +172,7 @@ const windowState = () => ({ maximized: Boolean(main?.isMaximized()), fullscreen
 /** As telas que não vêm do servidor seguem o tema escolhido no app, e não o do Windows. */
 async function followTheme() {
   const jar = session.fromPartition(PARTITION).cookies;
-  const apply = (value) => (nativeTheme.themeSource = value === "light" || value === "system" ? value : "dark");
+  const apply = (value) => (nativeTheme.themeSource = value === "branco" ? "light" : value === "light" || value === "system" ? value : "dark");
   apply((await jar.get({ url: config.serverUrl, name: "platify_tema" }).catch(() => []))[0]?.value);
   jar.on("changed", (_e, cookie, _cause, removed) => cookie.name === "platify_tema" && !removed && apply(cookie.value));
 }
@@ -211,14 +213,47 @@ async function followSession() {
 function bounds(mode) {
   // Abre no monitor onde o jogador está.
   const display = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
-  if (mode !== "card") return display.bounds;
+  return mode === "card" ? cardBounds(display) : display.bounds;
+}
+function cardBounds(display) {
+  const width = Math.round(CARD.width * config.cardSize);
+  const height = Math.round(CARD.height * config.cardSize);
+  if (config.cardSpot) {
+    const { x, y, width: w, height: h } = display.bounds;
+    return { x: Math.round(x + (w - width) * config.cardSpot.x), y: Math.round(y + (h - height) * config.cardSpot.y), width, height };
+  }
   const a = display.workArea;
   return {
-    x: config.corner.endsWith("left") ? a.x + CARD.margin : a.x + a.width - CARD.width - CARD.margin,
-    y: config.corner.startsWith("top") ? a.y + CARD.margin : a.y + a.height - CARD.height - CARD.margin,
-    width: CARD.width,
-    height: CARD.height,
+    x: config.cardCorner.endsWith("left") ? a.x + CARD.margin : a.x + a.width - width - CARD.margin,
+    y: config.cardCorner.startsWith("top") ? a.y + CARD.margin : a.y + a.height - height - CARD.margin,
+    width,
+    height,
   };
+}
+
+/** Mostra a conquista fixada solta na tela, para a pessoa arrastar e mudar o tamanho. */
+function openPlacer(from, size = config.cardSize) {
+  if (placing) return;
+  const display = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
+  const { x, y, width, height } = cardBounds(display);
+  const free = (at, start, room) => (room > 0 ? Math.min(1, Math.max(0, (at - start) / room)) : 0);
+  placing = { from, before: state.mode, at: { size, x: free(x, display.bounds.x, display.bounds.width - width), y: free(y, display.bounds.y, display.bounds.height - height) } };
+  if (from === "settings") settingsWindow?.hide();
+  setMode("place");
+}
+function closePlacer(chosen) {
+  if (!placing) return;
+  const { from, before } = placing;
+  if (chosen) {
+    const { cardSpot, cardSize } = store.normalize({ cardSpot: chosen, cardSize: chosen.size }, config);
+    if (cardSpot) remember({ cardSpot, cardSize });
+  }
+  placing = null;
+  setMode(before);
+  if (from === "settings" && settingsWindow) {
+    settingsWindow.webContents.send("settings:card", chosen ? { cardSize: config.cardSize, cardSpot: config.cardSpot } : null);
+    settingsWindow.show();
+  } else if (from === "app") showMain();
 }
 
 /**
@@ -303,6 +338,11 @@ const publish = () => overlay && fromServer(overlay.webContents.getURL()) && ove
 
 function setMode(mode) {
   clearTimeout(peek);
+  // Qualquer outra coisa que mexa no overlay encerra a escolha do lugar, sem salvar.
+  if (placing && mode !== "place") {
+    if (placing.from === "settings") settingsWindow?.show();
+    placing = null;
+  }
   if (mode !== "hidden" && overlay.webContents.getURL().startsWith("file:")) loadOverlay();
   const changed = state.mode !== mode;
   state.mode = mode;
@@ -330,7 +370,7 @@ function setMode(mode) {
 }
 
 const closePanel = () => setMode(resting);
-const togglePanel = () => (state.mode === "panel" ? closePanel() : setMode("panel"));
+const togglePanel = () => (state.mode === "place" ? closePlacer(null) : state.mode === "panel" ? closePanel() : setMode("panel"));
 function toggleCard() {
   // Espiando pelo atalho de concluir, fixar mantém o cartão na tela.
   resting = state.mode === "card" && resting === "card" ? "hidden" : "card";
@@ -480,12 +520,15 @@ async function forgetSteam() {
 // ───────────── Configurações ─────────────
 
 function openSettings() {
-  if (settingsWindow) return settingsWindow.focus();
+  if (settingsWindow) {
+    settingsWindow.show();
+    return settingsWindow.focus();
+  }
   const before = state.mode;
   setMode("hidden");
   settingsWindow = new BrowserWindow({
     width: 540,
-    height: 800,
+    height: Math.min(960, screen.getPrimaryDisplay().workAreaSize.height),
     icon,
     title: "Configurações de overlay",
     autoHideMenuBar: true,
@@ -549,6 +592,9 @@ ipcMain.handle("overlay:state", (e) => (isOverlay(e) ? snapshot() : null));
 ipcMain.on("overlay:pin", (e) => isOverlay(e) && toggleCard());
 ipcMain.on("overlay:hide", (e) => isOverlay(e) && closePanel());
 ipcMain.on("overlay:settings", (e) => isOverlay(e) && openSettings());
+ipcMain.on("overlay:placed", (e, chosen) => isOverlay(e) && closePlacer(chosen && typeof chosen === "object" ? { x: chosen.x, y: chosen.y, size: chosen.size } : null));
+ipcMain.on("app:place", (e) => isMain(e) && openPlacer("app"));
+ipcMain.on("settings:place", (e, size) => isSettings(e) && openPlacer("settings", store.normalize({ cardSize: size }, config).cardSize));
 function retry(load) {
   if (waiting()) {
     server.crashes = 0;

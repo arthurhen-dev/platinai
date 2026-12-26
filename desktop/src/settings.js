@@ -17,6 +17,9 @@ const values = () => ({
   serverUrl: $("serverUrl").value,
   shortcuts: { toggle: $("toggle").value, pin: $("pin").value, step: $("step").value },
   corner: $("corner").value,
+  // O lugar livre é salvo na hora, pela própria tela. Daqui sai só a volta para um canto.
+  ...($("cardPlace").value !== "free" && { cardCorner: $("cardPlace").value, cardSpot: null }),
+  cardSize: Number($("cardSize").value),
   cardOpacity: Number($("cardOpacity").value),
   toastDelay: Number($("toastDelay").value),
   toasts: $("toasts").checked,
@@ -27,6 +30,7 @@ const changed = () => saved !== null && JSON.stringify(values()) !== saved;
 const refresh = () => {
   $("delayOut").value = $("toastDelay").value;
   $("opacityOut").value = Math.round($("cardOpacity").value * 100);
+  $("sizeOut").value = Math.round($("cardSize").value * 100);
   // Com o aviso desligado, o teste não pode dar a entender que está tudo certo.
   const on = $("toasts").checked;
   $("off").hidden = on;
@@ -35,6 +39,12 @@ const refresh = () => {
 };
 $("form").addEventListener("input", refresh);
 $("form").addEventListener("change", refresh);
+// "Personalizada" só faz sentido com um lugar escolhido.
+let free = false;
+let corner = "top-right";
+const place = () => window.settings.place(Number($("cardSize").value));
+$("cardPlace").addEventListener("change", () => $("cardPlace").value === "free" && !free && place());
+$("place").onclick = place;
 
 for (const input of document.querySelectorAll("[data-shortcut]")) {
   input.addEventListener("keydown", (e) => {
@@ -76,11 +86,31 @@ window.settings.onToasts((on) => {
   refresh();
 });
 
+const showCard = (c) => {
+  free = Boolean(c.cardSpot);
+  corner = c.cardCorner ?? corner;
+  $("cardPlace").value = free ? "free" : corner;
+  $("cardSize").value = c.cardSize;
+};
+// Voltou da escolha na tela: o que foi escolhido lá já está salvo.
+window.settings.onCard((card) => {
+  // Desistiu sem nunca ter escolhido um lugar: volta para o canto.
+  if (!card) {
+    if (!free) $("cardPlace").value = corner;
+    return refresh();
+  }
+  const clean = !changed();
+  showCard(card);
+  if (clean) saved = JSON.stringify(values());
+  refresh();
+});
+
 window.settings.get().then((c) => {
   $("serverUrl").value = c.serverUrl;
   $("serverRow").hidden = c.embedded;
   for (const k of ["toggle", "pin", "step"]) $(k).value = c.shortcuts[k];
   $("corner").value = c.corner;
+  showCard(c);
   $("cardOpacity").value = c.cardOpacity;
   $("toastDelay").value = c.toastDelay;
   $("toasts").checked = c.toasts;
