@@ -11,7 +11,8 @@ import { achievementHref, gameHref } from "@/lib/links";
 import { gameState, percent } from "@/lib/progress";
 import type { Category, Game, JourneyEntry } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { AchievementIcon, GameCover } from "./art";
+import { AchievementIcon, GameCover, WideCover } from "./art";
+import { useSkin } from "./skin";
 import { Mover, useDragOrder } from "./mover";
 import { ProgressBar } from "./progress-bar";
 import { Button } from "./ui/button";
@@ -38,6 +39,7 @@ const NAMED = 3;
 const PRIORITY = { 1: "Alta", 2: "Média", 3: "Baixa" } as const;
 
 export function JourneyBoard({ items }: { items: JourneyItem[] }) {
+  const desk = useSkin() === "vapor";
   const [pending, start] = useTransition();
   const active = items.filter((i) => !i.entry.archivedAt);
   const [order, setOrder] = useOptimistic(active, (_: JourneyItem[], next: JourneyItem[]) => next);
@@ -131,10 +133,14 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           if (entry.compact) {
             return (
               <li data-linha="jogo" data-ordem={game.appId} key={game.appId} className={cn("relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2 pl-3 transition-colors hover:border-edge", held && "border-blue bg-raise opacity-80")}>
-                <Link href={gameHref(game.appId)} className="salta w-9 shrink-0" tabIndex={-1} aria-hidden="true">
-                  <span className={cn("block rounded-md p-0.5", done && "metal shine")}>
-                    <GameCover game={game} small />
-                  </span>
+                <Link href={gameHref(game.appId)} className={cn("salta shrink-0", desk ? "w-16" : "w-9")} tabIndex={-1} aria-hidden="true">
+                  {desk ? (
+                    <WideCover game={game} className="rounded-sm" />
+                  ) : (
+                    <span className={cn("block rounded-md p-0.5", done && "metal shine")}>
+                      <GameCover game={game} small />
+                    </span>
+                  )}
                 </Link>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline justify-between gap-3">
@@ -165,9 +171,9 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
             );
           }
           return (
-            <li data-ordem={game.appId} key={game.appId} className={cn("grid grid-cols-[4rem_minmax(0,1fr)] gap-x-4 rounded-lg border border-line bg-panel p-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-6", held && "border-blue bg-raise opacity-80")}>
-              <Link href={gameHref(game.appId)} className={cn("self-start rounded-md p-0.5 sm:row-span-2", done && "metal")} tabIndex={-1} aria-hidden="true">
-                <GameCover game={game} small />
+            <li data-ordem={game.appId} key={game.appId} className={cn("grid gap-x-4 rounded-lg border border-line bg-panel p-4", desk ? "grid-cols-[6rem_minmax(0,1fr)] sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-x-5" : "grid-cols-[4rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-6", held && "border-blue bg-raise opacity-80")}>
+              <Link href={gameHref(game.appId)} className={cn("self-start rounded-md sm:row-span-2", !desk && "p-0.5", !desk && done && "metal")} tabIndex={-1} aria-hidden="true">
+                {desk ? <WideCover game={game} className="rounded-sm" /> : <GameCover game={game} small />}
               </Link>
               <div className="min-w-0">
                 <div className="flex items-start justify-between gap-3">
@@ -297,7 +303,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           <ul className="mt-4">
             {archived.map(({ game }) => (
               <li key={game.appId} className="flex items-center gap-4 border-b border-line py-2">
-                <GameCover game={game} small className="w-9" />
+                {desk ? <WideCover game={game} className="w-16 shrink-0 rounded-sm" /> : <GameCover game={game} small className="w-9" />}
                 <Link href={gameHref(game.appId)} className="min-w-0 flex-1 truncate">
                   {game.name}
                 </Link>

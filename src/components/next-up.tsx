@@ -11,7 +11,7 @@ import { FocusToggle } from "./toggles";
 /** A próxima conquista, à vista assim que o jogo abre: qual é, como se faz e o botão de levar para o jogo. */
 export function NextUp({ a, active, className }: { a: Achievement; active: boolean; className?: string }) {
   return (
-    <section aria-labelledby="proxima" className={cn("rounded-lg border border-line bg-bg/75 p-4 backdrop-blur-md", className)}>
+    <section aria-labelledby="proxima" data-painel className={cn("rounded-lg border border-line bg-bg/75 p-4 backdrop-blur-md", className)}>
       <h2 id="proxima" className="text-sm font-medium text-ink-2">
         Próxima conquista
       </h2>

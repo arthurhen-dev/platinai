@@ -58,7 +58,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
   }
 
   return (
-    <>
+    <div data-estatisticas>
       <PageHeader title="Estatísticas" />
       <Figures
         items={[
@@ -69,7 +69,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
         ]}
       />
 
-      <div className="mt-10">
+      <div data-solta className="mt-10">
         <ActivityPanel
           activity={buildActivity({ sessions, unlocks, now })}
           hoursNote={fortnight > 0 ? `Últimas duas semanas, segundo a Steam: ${hours(fortnight)}` : null}
@@ -176,7 +176,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
           )}
         </div>
       </Section>
-    </>
+    </div>
   );
 }
 

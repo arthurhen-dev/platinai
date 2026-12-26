@@ -4,6 +4,7 @@ import { AchievementList } from "@/components/achievement-list";
 import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
 import { ReplayCelebration } from "@/components/celebration";
+import { DeskColumns, DeskGameHeader, DeskGameStats } from "@/components/desk/game";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTabs, parseTab } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
@@ -20,6 +21,7 @@ import { dateTime, hours } from "@/lib/format";
 import { gameState, percent } from "@/lib/progress";
 import { nextSteps } from "@/lib/roadmap";
 import { requireRepo } from "@/lib/session";
+import { readSkin } from "@/lib/skin";
 import { cn } from "@/lib/utils";
 import { inWindow } from "@/lib/window";
 
@@ -40,11 +42,85 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
   const { repo, game } = await load(params);
   const asked = (await searchParams).aba;
   const state = gameState(game);
-  const [achievements, journey, window, guide] = await Promise.all([repo.achievements(game.appId), repo.journey(), inWindow(), repo.platinumGuide(game.appId)]);
+  const [achievements, journey, window, guide, skin] = await Promise.all([repo.achievements(game.appId), repo.journey(), inWindow(), repo.platinumGuide(game.appId), readSkin()]);
   const next = nextSteps(achievements, 1, game.activeApiName, guide)[0];
   // Todo jogo tem roteiro. Platinado, abre nas conquistas.
   const tab = parseTab(asked) ?? (state === "completed" ? "conquistas" : "roteiro");
   const done = state === "completed";
+
+  const actions = (
+    <>
+      {window && <PlayButton appId={game.appId} name={game.name} />}
+      {!done && state !== "unavailable" && <JourneyToggle second={window} appId={game.appId} journey={journey} />}
+      {done && <ReplayCelebration game={game} />}
+      {state !== "unavailable" && <SyncButton appId={game.appId} />}
+    </>
+  );
+  const times = (
+    <GameTimes name={game.name} estHours={done ? null : guide?.estHours}>
+      {game.playtimeMinutes > 0 && <span>{hours(game.playtimeMinutes)} jogadas</span>}
+    </GameTimes>
+  );
+  const content =
+    state === "unavailable" ? (
+      <Empty title="Jogo sem conquistas na Steam">
+        {game.name} permanece na biblioteca, mas não pode ser platinado.
+      </Empty>
+    ) : achievements.length === 0 && game.achStatus !== "private" && game.achStatus !== "error" ? (
+      <ReadNow appId={game.appId}>
+        <Empty title="Conquistas não carregadas" action={<SyncButton appId={game.appId} />}>
+          A Steam não respondeu. Tente novamente em instantes.
+        </Empty>
+      </ReadNow>
+    ) : achievements.length === 0 ? (
+      <Empty
+        title={game.achStatus === "private" ? "Perfil da Steam privado" : "Conquistas não carregadas"}
+        action={
+          <>
+            <SyncButton appId={game.appId} />
+            {game.achStatus === "private" && (
+              <Button asChild>
+                <a href="https://steamcommunity.com/my/edit/settings" target="_blank" rel="noreferrer">
+                  Abrir privacidade da Steam
+                </a>
+              </Button>
+            )}
+          </>
+        }
+      >
+        {game.achStatus === "private" ? "Defina “Meu perfil” e “Detalhes dos jogos” como públicos na Steam e atualize." : "A Steam não respondeu. Atualize para tentar novamente."}
+      </Empty>
+    ) : (
+      <>
+        {game.provisional && <ReadNow appId={game.appId} />}
+        {achievements.some((a) => a.untranslated) && <TranslateNow appId={game.appId} />}
+        {(game.achStatus === "error" || game.achStatus === "private") && (
+          <p className="mb-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
+            Não foi possível atualizar. Exibindo o último progresso salvo.
+          </p>
+        )}
+        <GameTabs base={`/jogo/${game.appId}`} tab={tab} />
+        {tab === "conquistas" && <AchievementList achievements={achievements} gameName={game.name} active={game.activeApiName} />}
+        {tab === "roteiro" && <GameRoteiro repo={repo} game={game} achievements={achievements} base="/jogo" />}
+      </>
+    );
+
+  // Vapor: sem imagem de fundo, com o conteúdo em painéis.
+  if (skin === "vapor") {
+    const stats = achievements.length > 0 && <DeskGameStats game={game} achievements={achievements} />;
+    return (
+      <>
+        <DeskGameHeader game={game} info={<>{times}{done && game.completedAt && <p className="nums text-done">Platinado em {dateTime(game.completedAt)}</p>}</>} tags={<GameTags tags={game.tags.slice(0, 6)} className="mt-3" />} actions={actions} />
+        {achievements.length > 0 ? (
+          <DeskColumns first={next && <NextUp a={next} active={game.activeApiName === next.apiName} />} last={stats}>
+            {content}
+          </DeskColumns>
+        ) : (
+          <div className="mt-4">{content}</div>
+        )}
+      </>
+    );
+  }
 
   return (
     <>
@@ -59,9 +135,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
             {/* A próxima conquista fica à direita do progresso na tela grande e logo embaixo dele no celular. */}
             <div className={cn("max-lg:flex max-lg:flex-col", next && "lg:grid lg:grid-cols-[minmax(0,36rem)_minmax(0,28rem)] lg:items-end lg:gap-x-10")}>
               <div className="min-w-0 max-lg:contents">
-                <GameTimes name={game.name} estHours={done ? null : guide?.estHours}>
-                  {game.playtimeMinutes > 0 && <span>{hours(game.playtimeMinutes)} jogadas</span>}
-                </GameTimes>
+                {times}
                 {game.total > 0 && (
                   <div className="mt-6 lg:max-w-xl">
                     <div className="nums mb-2 flex items-baseline justify-between gap-4">
@@ -75,10 +149,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
                 )}
                 <GameTags tags={game.tags.slice(0, 4)} className={cn("max-lg:order-2", next ? "mt-4 max-lg:mt-6" : "mt-4")} />
                 <div className="mt-6 flex flex-wrap gap-2 max-lg:order-2">
-                  {window && <PlayButton appId={game.appId} name={game.name} />}
-                  {!done && state !== "unavailable" && <JourneyToggle second={window} appId={game.appId} journey={journey} />}
-                  {done && <ReplayCelebration game={game} />}
-                  {state !== "unavailable" && <SyncButton appId={game.appId} />}
+                  {actions}
                 </div>
                 {done && game.completedAt && <p className="mt-3 text-sm text-done-2 max-lg:order-2">Platinado em {dateTime(game.completedAt)}</p>}
               </div>
@@ -88,48 +159,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
         </div>
       </div>
 
-      {state === "unavailable" ? (
-        <Empty title="Jogo sem conquistas na Steam">
-          {game.name} permanece na biblioteca, mas não pode ser platinado.
-        </Empty>
-      ) : achievements.length === 0 && game.achStatus !== "private" && game.achStatus !== "error" ? (
-        <ReadNow appId={game.appId}>
-          <Empty title="Conquistas não carregadas" action={<SyncButton appId={game.appId} />}>
-            A Steam não respondeu. Tente novamente em instantes.
-          </Empty>
-        </ReadNow>
-      ) : achievements.length === 0 ? (
-        <Empty
-          title={game.achStatus === "private" ? "Perfil da Steam privado" : "Conquistas não carregadas"}
-          action={
-            <>
-              <SyncButton appId={game.appId} />
-              {game.achStatus === "private" && (
-                <Button asChild>
-                  <a href="https://steamcommunity.com/my/edit/settings" target="_blank" rel="noreferrer">
-                    Abrir privacidade da Steam
-                  </a>
-                </Button>
-              )}
-            </>
-          }
-        >
-          {game.achStatus === "private" ? "Defina “Meu perfil” e “Detalhes dos jogos” como públicos na Steam e atualize." : "A Steam não respondeu. Atualize para tentar novamente."}
-        </Empty>
-      ) : (
-        <>
-          {game.provisional && <ReadNow appId={game.appId} />}
-          {achievements.some((a) => a.untranslated) && <TranslateNow appId={game.appId} />}
-          {(game.achStatus === "error" || game.achStatus === "private") && (
-            <p className="mb-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
-              Não foi possível atualizar. Exibindo o último progresso salvo.
-            </p>
-          )}
-          <GameTabs base={`/jogo/${game.appId}`} tab={tab} />
-          {tab === "conquistas" && <AchievementList achievements={achievements} gameName={game.name} active={game.activeApiName} />}
-          {tab === "roteiro" && <GameRoteiro repo={repo} game={game} achievements={achievements} base="/jogo" />}
-        </>
-      )}
+      {content}
     </>
   );
 }

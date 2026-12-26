@@ -14,7 +14,7 @@ export function PageHeader({ title, children, action }: { title: string; childre
 
 export function Section({ title, action, children, className }: { title: string; action?: React.ReactNode; children: React.ReactNode; className?: string }) {
   return (
-    <section className={cn("mt-10", className)}>
+    <section data-secao className={cn("mt-10", className)}>
       <div className="mb-4 flex items-baseline justify-between gap-4">
         <h2 className="display text-xl">{title}</h2>
         {action}
@@ -27,7 +27,7 @@ export function Section({ title, action, children, className }: { title: string;
 /** Parte de Ajustes. */
 export function SettingsRow({ title, icon, children, className }: { title: string; icon?: React.ReactNode; children: React.ReactNode; className?: string }) {
   return (
-    <section className={cn("@container", className)}>
+    <section data-ajuste className={cn("@container", className)}>
       <h2 className={cn("display mb-4 text-xl", icon && "flex items-center gap-3")}>
         {icon}
         {title}
@@ -50,7 +50,7 @@ export function Empty({ title, children, action }: { title: string; children: Re
 /** Números em linha, separados por fios, sem caixas. */
 export function Figures({ items }: { items: { label: string; value: string; complete?: boolean }[] }) {
   return (
-    <dl className="grid grid-cols-2 border-t border-line sm:grid-cols-3 lg:flex">
+    <dl data-numeros className="grid grid-cols-2 border-t border-line sm:grid-cols-3 lg:flex">
       {items.map((i) => (
         <div key={i.label} className="flex flex-col-reverse border-b border-line py-4 pr-4 max-sm:last:odd:col-span-2 lg:flex-1">
           <dt className="text-xs text-ink-2">{i.label}</dt>

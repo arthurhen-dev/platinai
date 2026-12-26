@@ -8,6 +8,7 @@ import { dateTime, hours, rarity } from "@/lib/format";
 import type { Repo } from "@/lib/repo";
 import { cn } from "@/lib/utils";
 import { AchievementIcon } from "./art";
+import { Crumb } from "./desk/crumb";
 import { Checklist } from "./checklist";
 import { ClassifyDialog } from "./classify";
 import { GenerateGuide } from "./generate-guide";
@@ -48,14 +49,15 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
   ];
 
   return (
-    <article>
+    <article data-detalhe>
+      {!dense && <Crumb name={a.name} />}
       {/* No app o Voltar já está em cima, e o nome do jogo vai embaixo do título. No overlay, este link é o Voltar. */}
       {dense && (
         <Link href={`${base}/${appId}`} data-chrome className="inline-flex h-9 items-center gap-2 text-sm text-ink-2 hover:text-ink">
           <ArrowLeft className="size-4" /> {game.name}
         </Link>
       )}
-      <header className={cn("flex items-start gap-4", dense ? "mt-3" : "sm:gap-6")}>
+      <header data-painel className={cn("flex items-start gap-4", dense ? "mt-3" : "sm:gap-6")}>
         <span className={cn("shrink-0 rounded-md p-[3px]", a.unlocked && "metal")}>
           <AchievementIcon achievement={a} className={dense ? "size-14" : "size-16 sm:size-24"} />
         </span>
@@ -81,7 +83,7 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
       {a.facts?.note && <p className="mt-6 leitura border-l-2 border-rose pl-3">{a.facts.note}</p>}
 
       <div className={cn("mt-10 grid grid-cols-[minmax(0,1fr)] gap-x-10 gap-y-10", !dense && "lg:grid-cols-[minmax(0,1fr)_22rem] min-[137.5rem]:grid-cols-[minmax(0,1fr)_34rem]")}>
-        <section className={cn("order-2", !dense && "lg:order-1")}>
+        <section data-painel className={cn("order-2", !dense && "lg:order-1")}>
           <h2 className="display mb-4 text-xl">Como desbloquear</h2>
           {guide ? (
             <GuideView guide={guide} />
@@ -106,12 +108,12 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
         </section>
         <div className={cn("grid content-start gap-10", dense ? "order-1" : "max-lg:contents lg:order-2")}>
           {!a.unlocked && (
-            <section className="order-1">
+            <section data-painel className="order-1">
               <h2 className="display mb-4 text-xl">Seus passos</h2>
               <Checklist appId={appId} apiName={apiName} items={checklist} guideSteps={guide?.steps ?? []} />
             </section>
           )}
-          <section className={dense ? "hidden" : "order-3"}>
+          <section data-painel className={dense ? "hidden" : "order-3"}>
             <h2 className="display mb-4 text-xl">Detalhes</h2>
             <dl>
               {details.map(([label, value, origin]) => (

@@ -44,7 +44,7 @@ const escape = () => (document.activeElement ?? document).dispatchEvent(new Keyb
 /** Vai para a busca desta tela. Onde não há busca, `elsewhere` leva à Biblioteca e o campo abre assim que aparecer. */
 function search(elsewhere: () => void) {
   const open = () => {
-    const field = shown('main input[type="search"]');
+    const field = shown('main input[type="search"]') ?? shown('header[data-fixed] input[type="search"]');
     if (!field) return false;
     document.documentElement.dataset.pad = "on";
     scrollTo({ top: 0, behavior: "instant" });

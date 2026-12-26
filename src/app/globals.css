@@ -220,35 +220,6 @@
   --capa-b: #0a1335;
   --glow: radial-gradient(76rem 48rem at 78% -14%, #2446a8 0%, rgb(36 70 168 / 0) 66%), linear-gradient(170deg, #0c1a4e 0%, #070e2c 46%, #03061a 100%);
 }
-:root[data-theme="vapor"] {
-  color-scheme: dark;
-  --color-bg: #111922;
-  --color-pop: #1e2a36;
-  --color-bar: rgb(17 25 34 / 0.94);
-  --color-panel: rgb(178 212 240 / 0.06);
-  --color-raise: rgb(178 212 240 / 0.13);
-  --color-line: rgb(178 212 240 / 0.14);
-  --color-edge: rgb(178 212 240 / 0.33);
-  --color-ink: #eff5fa;
-  --color-ink-2: #bdccd9;
-  --color-ink-3: #95a8b8;
-  --color-blue: #58aee0;
-  --color-blue-ink: #95d0f3;
-  --color-blue-deep: rgb(88 174 224 / 0.15);
-  --color-cta: #9ad6f7;
-  --color-on-cta: #07202f;
-  /* Latão: só no que está em 100%. */
-  --color-done: #f3b98d;
-  --color-done-2: #f6d9c4;
-  --plate: linear-gradient(135deg, #fff1e6, #dd9159 52%, #ffe6d4);
-  --radius-sm: 4px;
-  --radius-md: 6px;
-  --radius-lg: 8px;
-  --radius-control: 6px;
-  --capa-a: #33536e;
-  --capa-b: #131d27;
-  --glow: radial-gradient(70rem 40rem at 84% 112%, #2f5673 0%, rgb(47 86 115 / 0) 66%), linear-gradient(180deg, #1f2f3f 0%, #0d141b 100%);
-}
 /* Branco de verdade, com o roxo entrando pelos cantos. */
 :root[data-theme="branco"] {
   @apply light-tokens;
@@ -1559,42 +1530,4 @@ html:not([data-pad]) ul:not(:has(.neon-card:hover)) .neon-card:focus-visible,
 }
 [data-theme="estacao"] .display {
   font-weight: 600;
-}
-
-/* ───── Vapor ───── */
-/* Névoa na base da imagem: duas manchas largas que passam bem devagar. */
-.nevoa::before,
-.nevoa::after {
-  content: "";
-  position: absolute;
-  inset: auto -30% -18% -30%;
-  height: 62%;
-  background:
-    radial-gradient(34% 58% at 24% 72%, rgb(214 233 240 / 0.3), transparent),
-    radial-gradient(28% 50% at 58% 80%, rgb(214 233 240 / 0.24), transparent),
-    radial-gradient(30% 56% at 84% 70%, rgb(214 233 240 / 0.26), transparent);
-  animation: nevoa 46s ease-in-out infinite alternate;
-}
-.nevoa::after {
-  height: 48%;
-  opacity: 0.7;
-  animation-duration: 31s;
-  animation-direction: alternate-reverse;
-}
-@keyframes nevoa {
-  from {
-    transform: translateX(-9%);
-  }
-  to {
-    transform: translateX(9%);
-  }
-}
-.ponteiro {
-  transform-box: view-box;
-  transform-origin: 100px 100px;
-  transition: transform 620ms var(--ease-arrive);
-}
-[data-theme="vapor"] .display {
-  font-weight: 650;
-  letter-spacing: -0.012em;
 }

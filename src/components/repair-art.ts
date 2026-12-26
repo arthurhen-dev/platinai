@@ -6,6 +6,8 @@ export interface FreshArt {
   /** Capas em pé, na ordem em que vale tentar */
   covers: string[];
   header: string | null;
+  /** Capa deitada */
+  wide: string | null;
   hero: string | null;
 }
 

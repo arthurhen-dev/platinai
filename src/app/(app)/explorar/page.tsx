@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { GameCover } from "@/components/art";
+import { GameCover, WideCover } from "@/components/art";
 import { CategoryChips } from "@/components/category-chips";
 import { HoverLink } from "@/components/hover-link";
 import { PageHeader } from "@/components/page";
@@ -9,11 +9,13 @@ import { CATALOG } from "@/lib/catalog";
 import { plural } from "@/lib/format";
 import { allow } from "@/lib/limits";
 import { gameHref } from "@/lib/links";
-import { percent } from "@/lib/progress";
+import { gameState, percent } from "@/lib/progress";
 import { requireRepo } from "@/lib/session";
+import { readSkin } from "@/lib/skin";
 import { searchStore } from "@/lib/steam/api";
 import { matches } from "@/lib/text";
 import type { Game } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Explorar jogos" };
 
@@ -36,6 +38,32 @@ function Grid({ games, owned, covers }: { games: readonly (readonly [number, str
                 <span className="line-clamp-2 text-sm font-medium leading-snug">{name}</span>
               </span>
               {mine && <span className="nums mt-1 block text-xs text-blue-ink">{mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca"}</span>}
+              </span>
+            </HoverLink>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/** Vapor: capa deitada, nome e, para os jogos da pessoa, o progresso. */
+function DeskStore({ games, owned }: { games: readonly (readonly [number, string])[]; owned: Map<number, Game> }) {
+  return (
+    <ul className="desk-grid">
+      {games.map(([appId, name]) => {
+        const mine = owned.get(appId);
+        return (
+          <li key={appId} className="min-w-0">
+            <HoverLink href={mine ? gameHref(appId) : `/explorar/${appId}`} className="desk-card flex h-full min-w-0 flex-col">
+              <WideCover game={{ appId, name, headerUrl: mine?.headerUrl ?? null }} />
+              <span className="block px-3 py-2.5">
+                <span className="block truncate text-base font-semibold" title={name}>
+                  {name}
+                </span>
+                <span className={cn("nums mt-0.5 block truncate text-xs", mine ? (gameState(mine) === "completed" ? "text-done" : "text-blue-ink") : "text-ink-3")}>
+                  {mine ? (mine.total > 0 ? `Na biblioteca, ${percent(mine.unlocked, mine.total)}%` : "Na biblioteca") : "Fora da biblioteca"}
+                </span>
               </span>
             </HoverLink>
           </li>
@@ -68,13 +96,14 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
     results = [...new Map([...local, ...(remote ?? [])]).entries()].slice(0, 60);
   }
 
+  const desk = (await readSkin()) === "vapor";
   const lists = category ? [category.games] : CATALOG.map((s, i) => s.games.slice(0, preview(i)));
   const covers = await repo.covers([...new Set((term ? results : lists.flat()).map(([id]) => id))].filter((id) => !owned.has(id)));
 
   return (
     <>
       <PageHeader title="Explorar" />
-      <StoreSearch term={term} />
+      {!desk && <StoreSearch term={term} />}
 
       {term ? (
         <section className="mt-10" aria-live="polite">
@@ -89,14 +118,14 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
               {repo.mode === "demo" ? "Na demonstração, a busca inclui somente os destaques." : "A busca da Steam está indisponível. Exibindo seus jogos e os destaques."}
             </p>
           )}
-          {results.length > 0 ? <Grid games={results} owned={owned} covers={covers} /> : <p className="text-ink-2">Tente usar apenas parte do nome.</p>}
+          {results.length > 0 ? (desk ? <DeskStore games={results} owned={owned} /> : <Grid games={results} owned={owned} covers={covers} />) : <p className="text-ink-2">Tente usar apenas parte do nome.</p>}
         </section>
       ) : (
         <>
           <CategoryChips items={[{ slug: "", name: "Todos" }, ...CATALOG.map(({ slug, name }) => ({ slug, name }))]} active={category?.slug ?? ""} />
           {(category ? [category] : CATALOG).map((s, i) => (
-            <section key={s.slug} className="mt-10">
-              <div className="mb-4 flex items-baseline justify-between gap-4">
+            <section key={s.slug} className={desk ? "mt-6" : "mt-10"}>
+              <div className={cn("flex items-baseline justify-between gap-4", desk ? "mb-3" : "mb-4")}>
                 <h2 className="display text-xl">{s.name}</h2>
                 {!category && s.games.length > 6 && (
                   <Link href={`/explorar?categoria=${s.slug}`} className="shrink-0 -my-2.5 py-2.5 text-sm text-ink-2 underline underline-offset-4 hover:text-ink">
@@ -104,9 +133,15 @@ export default async function ExplorePage({ searchParams }: PageProps<"/explorar
                   </Link>
                 )}
               </div>
-              <div className={category ? undefined : i === 0 ? "previa dupla" : "previa"}>
-                <Grid games={lists[i]} owned={owned} covers={covers} />
-              </div>
+              {desk ? (
+                <div className={category ? undefined : i === 0 ? "desk-previa dupla" : "desk-previa"}>
+                  <DeskStore games={lists[i]} owned={owned} />
+                </div>
+              ) : (
+                <div className={category ? undefined : i === 0 ? "previa dupla" : "previa"}>
+                  <Grid games={lists[i]} owned={owned} covers={covers} />
+                </div>
+              )}
             </section>
           ))}
         </>

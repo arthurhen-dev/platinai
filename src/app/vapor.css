@@ -1,0 +1,688 @@
+/*
+ * Tema Vapor: biblioteca digital de jogos, com cara de programa de mesa.
+ * Superfícies sólidas, painéis retangulares, letra compacta e nada de imagem de fundo.
+ * As cores, medidas e tempos daqui foram definidos pelo dono do projeto. Só este tema usa este arquivo.
+ */
+:root[data-theme="vapor"] {
+  color-scheme: dark;
+  /* Do fundo para a frente: tela, barra superior, painel, elevado, sob o cursor. */
+  --color-bg: #171a21;
+  --color-bar: #1b2838;
+  --color-panel: #202c3a;
+  --color-pop: #263445;
+  --color-raise: #30445a;
+  --color-blue-deep: #263d50;
+  --color-line: rgb(255 255 255 / 0.06);
+  --color-edge: #35475a;
+  --color-ink: #f5f5f5;
+  --color-title: #f5f5f5;
+  --color-ink-2: #c7d5e0;
+  --color-ink-3: #8f98a0;
+  --color-off: #626b73;
+  --color-blue: #66c0f4;
+  --color-blue-ink: #66c0f4;
+  --color-cta: #1b75bb;
+  --color-on-cta: #ffffff;
+  --color-done: #5baf78;
+  --color-done-2: #5baf78;
+  --plate: linear-gradient(#5baf78, #5baf78);
+  /* "rose" marca o que se perde: aqui é aviso, em amarelo. Erro de verdade usa o vermelho, mais abaixo. */
+  --color-rose: #d9a441;
+  --color-rose-deep: rgb(217 164 65 / 0.12);
+  --erro: #d75a5a;
+  --capa-a: #2a475e;
+  --capa-b: #1b2838;
+  --glow: linear-gradient(#171a21, #171a21);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 6px;
+  --radius-control: 4px;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  /* 12, 13, 14, 16, 18, 24 e 26. O que é menor que isso é rótulo do menu. */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-lg: 1rem;
+  --text-xl: 1.125rem;
+  --text-xl--line-height: 1.35;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.625rem;
+  --text-3xl--line-height: 1.2;
+  --text-4xl: 1.625rem;
+  --text-6xl: 1.75rem;
+  --text-6xl--line-height: 1.2;
+  --leitura: 72ch;
+  --lit: var(--color-pop);
+  /* Barra superior: 56 px. No celular, mais o recorte da tela. */
+  --barra: calc(3.5rem + env(safe-area-inset-top));
+  --lateral: 0px;
+}
+@media (min-width: 40rem) {
+  :root[data-theme="vapor"] {
+    --lateral: 3.5rem;
+  }
+}
+@media (min-width: 64rem) {
+  :root[data-theme="vapor"] {
+    --lateral: 15rem;
+  }
+  :root[data-theme="vapor"]:has([data-mesa="curta"]) {
+    --lateral: 3.5rem;
+  }
+}
+
+/* ───── Janela do programa ───── */
+/* Os três botões da janela entram na barra superior, e ela passa a arrastar a janela. Com o aviso de versão nova, a faixa dele volta a ocupar o topo. */
+:root[data-theme="vapor"][data-janela]:has([data-mesa]):not([data-aviso]) {
+  --top: 0px;
+  --botoes: 7.75rem;
+}
+:root[data-theme="vapor"][data-janela][data-cheia]:has([data-mesa]) {
+  --botoes: 0px;
+}
+:root[data-theme="vapor"][data-janela]:has([data-mesa]):not([data-aviso]) .window-bar {
+  left: auto;
+  height: var(--barra);
+}
+:root[data-theme="vapor"][data-aviso] .window-bar {
+  background: #1b75bb;
+  & [role="status"] button {
+    border-radius: 4px;
+    color: #1b2838;
+  }
+}
+.desk-drag {
+  -webkit-app-region: drag;
+  & :is(a, button, input, label, nav, form) {
+    -webkit-app-region: no-drag;
+  }
+}
+
+/* ───── Menu lateral ───── */
+.desk-side {
+  width: var(--lateral);
+  background: #171a21;
+  container-type: inline-size;
+  transition: width 160ms var(--ease-out);
+}
+.desk-side[data-aberta] {
+  width: 15rem;
+  box-shadow: 8px 0 24px rgb(0 0 0 / 0.4);
+}
+@media (min-width: 64rem) {
+  .desk-side[data-aberta] {
+    width: var(--lateral);
+    box-shadow: none;
+  }
+}
+.desk-item {
+  position: relative;
+  display: flex;
+  height: 2.25rem;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 4px;
+  padding-inline: 0.6875rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-ink-2);
+  transition:
+    background-color 140ms,
+    color 140ms;
+  &:hover {
+    background: #263445;
+    color: var(--color-ink);
+  }
+  &[aria-current] {
+    background: #263d50;
+    color: var(--color-ink);
+  }
+  &[aria-current]::before {
+    content: "";
+    position: absolute;
+    inset-block: 0.375rem;
+    left: 0;
+    width: 3px;
+    border-radius: 0 2px 2px 0;
+    background: #66c0f4;
+  }
+}
+.desk-sub {
+  height: 1.875rem;
+  gap: 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+.desk-group + .desk-group {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--color-line);
+  padding-top: 0.75rem;
+}
+/* Recolhido: só os ícones. */
+.desk-short {
+  display: none;
+}
+@container (width < 10rem) {
+  .desk-side .desk-label {
+    display: none;
+  }
+  .desk-side .desk-short {
+    display: contents;
+  }
+}
+@media (pointer: coarse) {
+  .desk-item {
+    height: 2.75rem;
+  }
+  .desk-sub {
+    height: 2.5rem;
+  }
+}
+
+/* ───── Barra superior ───── */
+.desk-bar {
+  left: var(--lateral);
+  height: var(--barra);
+  background: #1b2838;
+  padding: env(safe-area-inset-top) calc(1rem + var(--botoes, 0px)) 0 1rem;
+  transition: left 160ms var(--ease-out);
+}
+@media (min-width: 40rem) {
+  .desk-bar {
+    padding-inline: 1.5rem calc(1.25rem + var(--botoes, 0px));
+  }
+}
+.desk-tool {
+  transition:
+    background-color 140ms,
+    color 140ms;
+  &:hover,
+  &[data-state="open"] {
+    background: #263445;
+    color: var(--color-ink);
+  }
+  &[aria-disabled="true"] {
+    cursor: default;
+  }
+}
+[data-theme="vapor"] [data-perfil] {
+  scale: none;
+  & > * {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 4px;
+  }
+}
+@media (pointer: coarse) {
+  [data-theme="vapor"] [data-perfil] {
+    padding: 0.375rem;
+  }
+}
+
+/* ───── Conteúdo ───── */
+.desk-main {
+  padding: calc(var(--top) + var(--barra) + 1.25rem) 1rem calc(5.5rem + env(safe-area-inset-bottom));
+  transition: padding-left 160ms var(--ease-out);
+}
+@media (min-width: 40rem) {
+  .desk-main {
+    padding: calc(var(--top) + var(--barra) + 1.5rem) 1.5rem 2.5rem calc(var(--lateral) + 1.5rem);
+  }
+}
+.desk-main:has(~ .desk-hints) {
+  padding-bottom: 5rem;
+}
+.desk-hints {
+  left: var(--lateral);
+  background: #1b2838;
+}
+html:has([data-mesa]) {
+  scroll-padding-top: calc(var(--top) + var(--barra) + 1.5rem);
+}
+
+/* Cartões de jogo */
+.desk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+@media (min-width: 40rem) {
+  .desk-grid {
+    grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+    gap: 0.875rem;
+  }
+}
+.desk-card,
+.desk-panel {
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background: #202c3a;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+}
+.desk-card {
+  transition:
+    background-color 150ms,
+    border-color 150ms;
+  &:hover {
+    background: #263445;
+    border-color: rgb(255 255 255 / 0.12);
+  }
+  &:focus-visible {
+    border-color: #66c0f4;
+    outline: 1px solid #66c0f4;
+    outline-offset: 0;
+  }
+}
+/* Linha de lista: o fundo muda sob o cursor, e a escolhida ganha o traço azul do menu. */
+.desk-row {
+  position: relative;
+  transition: background-color 140ms;
+  &:hover {
+    background: #263445;
+  }
+  &:focus-visible {
+    background: #263d50;
+    outline: none;
+    box-shadow: inset 3px 0 0 #66c0f4;
+  }
+}
+
+/* ───── O que o app inteiro usa, com a cara deste tema ───── */
+[data-theme="vapor"] .display {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+[data-theme="vapor"] .brutal {
+  font-family: inherit;
+  font-stretch: normal;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-transform: none;
+}
+/* Painéis */
+[data-theme="vapor"] .group-box {
+  border: 1px solid var(--color-line);
+}
+[data-mesa] :is([data-ajuste], [data-secao]:not(:has(.desk-grid, .desk-card, .desk-panel)), [data-painel]) {
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background: #202c3a;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+  padding: 1rem;
+  /* Dentro do painel, um grupo fica um tom abaixo, para não sumir. */
+  & .group-box {
+    background: #1b2838;
+  }
+  & > h2:first-child,
+  & > div:first-child > h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+}
+@media (min-width: 40rem) {
+  [data-mesa] :is([data-ajuste], [data-secao]:not(:has(.desk-grid, .desk-card, .desk-panel)), [data-painel]) {
+    padding: 1.25rem;
+  }
+}
+[data-mesa] [data-secao] {
+  margin-top: 1.5rem;
+}
+[data-mesa] [data-secao] > div:first-child {
+  margin-bottom: 0.75rem;
+}
+[data-theme="vapor"] .hover\:bg-panel:hover {
+  background: #263445;
+}
+/* Estatísticas: dois painéis por linha. O histórico, que é uma lista, usa a largura toda. */
+[data-mesa] [data-estatisticas] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  & > * {
+    margin-block: 0;
+  }
+  & [data-solta] {
+    display: contents;
+  }
+}
+@media (min-width: 80rem) {
+  [data-mesa] [data-estatisticas] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    & > :is(header, [data-numeros], :has(#historico)) {
+      grid-column: 1 / -1;
+    }
+    /* Metas é curto e fica ao lado de uma lista longa. */
+    & > :has(form) {
+      align-self: start;
+    }
+  }
+}
+[data-mesa] [data-numeros] {
+  display: grid;
+  gap: 0.75rem;
+  border: 0;
+  & > div {
+    border: 1px solid var(--color-line);
+    border-radius: 6px;
+    background: #202c3a;
+    padding: 0.75rem 1rem;
+  }
+  & dt {
+    color: var(--color-ink-3);
+  }
+  & dd {
+    font-size: 1.25rem;
+  }
+}
+@media (min-width: 40rem) {
+  [data-mesa] [data-numeros] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+/* Ajustes: um painel por parte, em uma coluna só. */
+[data-mesa] [data-ajustes] {
+  gap: 1rem;
+}
+/* Conquista: cada bloco em um painel. */
+[data-mesa] [data-detalhe] {
+  & > .mt-6 {
+    margin-top: 1rem;
+  }
+  & > .mt-10 {
+    margin-top: 1rem;
+  }
+  & .gap-y-10,
+  & .gap-10 {
+    gap: 1rem;
+  }
+}
+[data-mesa] .conquista {
+  gap: 0.75rem;
+  padding: 0.75rem 0.5rem;
+  & .leitura {
+    max-width: 110ch;
+  }
+}
+/* Enquanto carrega: os cartões já no formato em que vão aparecer. */
+[data-theme="vapor"] [data-esqueleto] {
+  grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+  gap: 0.875rem;
+  & > * {
+    aspect-ratio: 1 / 1;
+    background: #202c3a;
+  }
+}
+/* Botões */
+[data-theme="vapor"] [data-botao] {
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    color 150ms;
+  &:active:not(:disabled) {
+    scale: none;
+    filter: brightness(0.92);
+  }
+}
+[data-theme="vapor"] [data-botao="primary"] {
+  background: #1b75bb;
+  color: #fff;
+  &:hover:not(:disabled) {
+    background: #2388d0;
+  }
+}
+[data-theme="vapor"] [data-botao="outline"] {
+  border-color: transparent;
+  background: #30445a;
+  &:hover:not(:disabled) {
+    background: #3a516a;
+  }
+}
+[data-theme="vapor"] [data-botao="danger"] {
+  border-color: var(--erro);
+  color: var(--color-ink);
+  &:hover:not(:disabled) {
+    background: rgb(215 90 90 / 0.22);
+  }
+}
+/* Erro */
+[data-theme="vapor"] [role="alert"] {
+  --color-rose: #ea8a8a;
+}
+/* Campos */
+[data-theme="vapor"] [data-campo] {
+  border-color: #35475a;
+  background-color: #171a21;
+  transition: border-color 150ms;
+  &:hover {
+    border-color: #48607a;
+  }
+  &:focus {
+    border-color: #66c0f4;
+    outline: 1px solid #66c0f4;
+    outline-offset: 0;
+  }
+}
+[data-theme="vapor"] input[type="search"]::-webkit-search-cancel-button {
+  filter: invert(1) grayscale(1) opacity(0.6);
+}
+@media (pointer: fine) {
+  [data-theme="vapor"] :is([data-campo], [data-botao].h-10) {
+    height: 2.25rem;
+  }
+  [data-theme="vapor"] [data-botao].h-9 {
+    height: 2rem;
+  }
+  [data-theme="vapor"] [data-botao].h-12 {
+    height: 2.5rem;
+  }
+  [data-theme="vapor"] [data-botao].size-10 {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+/* Barra de progresso: 6 px */
+[data-theme="vapor"] [role="progressbar"] {
+  height: 6px;
+  border-radius: 3px;
+  background: #35475a;
+  & > * {
+    border-radius: 3px;
+    background: #66c0f4;
+  }
+  & > .plate {
+    background: #5baf78;
+  }
+}
+/* Filtros */
+[data-theme="vapor"] .chip {
+  height: 2rem;
+  border: 1px solid var(--color-line);
+  padding-inline: 0.75rem;
+  background: #263445;
+  font-size: 0.8125rem;
+  transition:
+    background-color 140ms,
+    border-color 140ms;
+  &:hover {
+    background: #30445a;
+  }
+  &:active {
+    scale: none;
+  }
+  &:is([aria-pressed="true"], [aria-current="page"]) {
+    border-color: #66c0f4;
+    background: #263d50;
+    color: var(--color-ink);
+  }
+}
+@media (pointer: coarse) {
+  [data-theme="vapor"] .chip {
+    height: 2.75rem;
+  }
+}
+/* Abas do jogo: sublinhadas, na largura do painel. */
+[data-mesa] div:has(> [data-abas]) {
+  margin: 0 -1rem 1rem;
+  border-bottom: 1px solid var(--color-line);
+  padding-inline: 1rem;
+}
+[data-mesa] [data-abas] {
+  gap: 1.5rem;
+  padding: 0;
+  background: none;
+  & > * {
+    position: relative;
+    height: 2.75rem;
+    padding-inline: 0.125rem;
+    border-radius: 0;
+    font-size: 0.875rem;
+  }
+  & > [aria-current="page"] {
+    background: none;
+    color: var(--color-ink);
+  }
+  & > [aria-current="page"]::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 2px;
+    background: #66c0f4;
+  }
+}
+/* Janelas e menus */
+[data-theme="vapor"] .menu-in {
+  animation-duration: 140ms;
+}
+.tip {
+  animation: fade-in 120ms ease-out;
+}
+/* O aviso rápido desce para baixo da barra superior, e o clique nele não pode virar arraste da janela. */
+[data-sonner-toaster] {
+  -webkit-app-region: no-drag;
+}
+
+/* ───── Controle ───── */
+/* Sem capa saltando nem luz: o escolhido ganha a borda azul. */
+[data-theme="vapor"] .salta::before,
+[data-theme="vapor"] .shine::after {
+  content: none;
+}
+[data-theme="vapor"][data-pad] {
+  & :focus,
+  & label:has(> input.sr-only:focus),
+  & [data-linha]:has([data-estica]:focus) {
+    outline: 2px solid #66c0f4;
+    outline-offset: 1px;
+    animation: none;
+  }
+  & [data-estica]:focus {
+    outline: none;
+  }
+  & .desk-card:focus {
+    border-color: #66c0f4;
+    background: #263d50;
+  }
+  & .desk-row:focus,
+  & .desk-item:focus {
+    outline-offset: -2px;
+    background: #263d50;
+  }
+  /* Dentro de uma faixa que rola, o contorno de fora seria cortado. */
+  & .chip:focus {
+    outline-offset: -2px;
+  }
+  & :is([data-linha], [data-linha="jogo"]):has([data-estica]:focus) {
+    translate: none;
+    outline-offset: -2px;
+    background: #263d50;
+    & .salta {
+      scale: none;
+      translate: none;
+    }
+  }
+  & ol:has(> [data-linha="jogo"] [data-estica]:focus) > li {
+    opacity: 1;
+  }
+}
+
+/* Prévia de categoria no Explorar: só fileiras inteiras. Cartão de 13,5rem com 0,875rem de intervalo. */
+.desk-previa {
+  container-type: inline-size;
+}
+@media (width < 40rem) {
+  .desk-previa .desk-grid > :nth-child(n + 5) {
+    display: none;
+  }
+}
+@media (width >= 40rem) {
+  @container (width < 27.875rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 3),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 3) {
+      display: none;
+    }
+  }
+  @container (27.875rem <= width < 42.25rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 5),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 5) {
+      display: none;
+    }
+  }
+  @container (42.25rem <= width < 56.625rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 4),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 7) {
+      display: none;
+    }
+  }
+  @container (56.625rem <= width < 71rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 5),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 9) {
+      display: none;
+    }
+  }
+  @container (71rem <= width < 85.375rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 6),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 11) {
+      display: none;
+    }
+  }
+  @container (85.375rem <= width < 99.75rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 7),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 13) {
+      display: none;
+    }
+  }
+  @container (99.75rem <= width < 114.125rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 8),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 15) {
+      display: none;
+    }
+  }
+  @container (114.125rem <= width < 128.5rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 9),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 17) {
+      display: none;
+    }
+  }
+  @container (128.5rem <= width < 142.875rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 10),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 19) {
+      display: none;
+    }
+  }
+  @container (142.875rem <= width < 157.25rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 11),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 21) {
+      display: none;
+    }
+  }
+  @container (width >= 157.25rem) {
+    .desk-previa:not(.dupla) .desk-grid > :nth-child(n + 12),
+    .desk-previa.dupla .desk-grid > :nth-child(n + 23) {
+      display: none;
+    }
+  }
+}

@@ -9,7 +9,7 @@ import { Input } from "./ui/field";
 const PAUSE = 450;
 
 /** Busca enquanto a pessoa digita, como a da Biblioteca. */
-export function StoreSearch({ term }: { term: string }) {
+export function StoreSearch({ term, className = "max-w-xl" }: { term: string; className?: string }) {
   const router = useRouter();
   const [text, setText] = useState(term);
   const [busy, start] = useTransition();
@@ -35,7 +35,7 @@ export function StoreSearch({ term }: { term: string }) {
   return (
     <form
       role="search"
-      className="max-w-xl"
+      className={className}
       onSubmit={(e) => {
         e.preventDefault();
         search(text);

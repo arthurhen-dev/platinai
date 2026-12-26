@@ -1,6 +1,6 @@
 "use client";
 
-import { Blend, Gauge, Joystick, LayoutGrid, LibraryBig, Monitor, Moon, Sun, TrainFront } from "lucide-react";
+import { Blend, Joystick, LayoutGrid, LibraryBig, Monitor, Moon, PanelLeft, Sun, TrainFront } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { MOTION_COOKIE, skinOf, THEME_BG, THEME_COOKIE, type Theme } from "@/lib/theme";
@@ -16,7 +16,7 @@ const OPTIONS = [
   { id: "fliperama", label: "Fliperama", help: "Estilo arcade", icon: Joystick },
   { id: "esmeralda", label: "XCaixa", help: "Grade verde", icon: LayoutGrid },
   { id: "estacao", label: "Estação", help: "Azul-noite", icon: TrainFront },
-  { id: "vapor", label: "Vapor", help: "Lista lateral", icon: Gauge },
+  { id: "vapor", label: "Vapor", help: "Menu lateral", icon: PanelLeft },
 ] as const;
 
 export function remember(name: string, value: string) {

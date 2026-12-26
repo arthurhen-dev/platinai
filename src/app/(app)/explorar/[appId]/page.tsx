@@ -5,6 +5,8 @@ import { cache } from "react";
 import { AchievementList } from "@/components/achievement-list";
 import { GameCover } from "@/components/art";
 import { Backdrop } from "@/components/backdrop";
+import { Crumb } from "@/components/desk/crumb";
+import { DeskGameHeader } from "@/components/desk/game";
 import { GameRoteiro } from "@/components/game-roteiro";
 import { GameTabs } from "@/components/game-tabs";
 import { GameTags } from "@/components/game-tags";
@@ -19,6 +21,7 @@ import { plural } from "@/lib/format";
 import { allow } from "@/lib/limits";
 import { gameHref, storeHref } from "@/lib/links";
 import { requireRepo } from "@/lib/session";
+import { readSkin } from "@/lib/skin";
 import { getOffer, SteamError } from "@/lib/steam/api";
 
 const load = cache(async (value: string) => {
@@ -76,6 +79,34 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
   const { game, achievements } = opened;
   const asked = (await searchParams).aba;
   const guide = asked !== "conquistas";
+  const times = (
+    <GameTimes name={game.name}>
+      <span>{achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}</span>
+    </GameTimes>
+  );
+  const content =
+    achievements.length === 0 ? (
+      <Empty title="Jogo sem conquistas na Steam">Não é possível platinar este jogo.</Empty>
+    ) : (
+      <>
+        {achievements.some((a) => a.untranslated) && <TranslateNow appId={appId} />}
+        <GameTabs base={`/explorar/${appId}`} tab={guide ? "roteiro" : "conquistas"} />
+        {guide ? (
+          <GameRoteiro repo={repo} game={game} achievements={achievements} base={null} />
+        ) : (
+          <AchievementList achievements={achievements} gameName={game.name} base={null} />
+        )}
+      </>
+    );
+  if ((await readSkin()) === "vapor") {
+    return (
+      <>
+        <Crumb name={game.name} />
+        <DeskGameHeader game={game} mine={false} info={times} tags={<GameTags tags={game.tags.slice(0, 6)} link={false} className="mt-3" />} actions={store} />
+        {achievements.length > 0 ? <div className="desk-panel mt-4 px-4 pb-4">{content}</div> : <div className="mt-4">{content}</div>}
+      </>
+    );
+  }
   return (
     <>
       <Backdrop game={game} />
@@ -86,27 +117,13 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
           </span>
           <div className="min-w-0 flex-1">
           <h1 className="brutal text-3xl text-title sm:text-6xl">{game.name}</h1>
-          <GameTimes name={game.name}>
-            <span>{achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}</span>
-          </GameTimes>
+          {times}
           <GameTags tags={game.tags.slice(0, 4)} link={false} className="mt-4" />
           <div className="mt-6">{store}</div>
           </div>
         </div>
       </div>
-      {achievements.length === 0 ? (
-        <Empty title="Jogo sem conquistas na Steam">Não é possível platinar este jogo.</Empty>
-      ) : (
-        <>
-          {achievements.some((a) => a.untranslated) && <TranslateNow appId={appId} />}
-          <GameTabs base={`/explorar/${appId}`} tab={guide ? "roteiro" : "conquistas"} />
-          {guide ? (
-            <GameRoteiro repo={repo} game={game} achievements={achievements} base={null} />
-          ) : (
-            <AchievementList achievements={achievements} gameName={game.name} base={null} />
-          )}
-        </>
-      )}
+      {content}
     </>
   );
 }

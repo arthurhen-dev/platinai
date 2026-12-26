@@ -6,6 +6,7 @@ import { WindowBar } from "@/components/window-bar";
 import { MOTION_COOKIE, parseTheme, THEME_BG, THEME_COOKIE } from "@/lib/theme";
 import { inWindow } from "@/lib/window";
 import "./globals.css";
+import "./vapor.css";
 
 export const metadata: Metadata = {
   title: { default: "Platin.ai", template: "%s | Platin.ai" },
@@ -46,7 +47,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {children}
         <Toaster
           position="top-center"
-          offset="calc(1rem + var(--top) + env(safe-area-inset-top))"
+          offset="calc(1rem + var(--top) + var(--barra, 0px) + env(safe-area-inset-top))"
           mobileOffset={{ top: "calc(4rem + env(safe-area-inset-top))" }}
           toastOptions={{
             style: { background: "var(--color-pop)", border: "1px solid var(--color-edge)", color: "var(--color-ink)", fontFamily: "inherit", fontSize: "0.875rem", borderRadius: "var(--radius-md)" },

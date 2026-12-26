@@ -1,4 +1,9 @@
 {
+  "1.7.1": [
+    "Tema Vapor refeito, com menu lateral e barra superior",
+    "Biblioteca em grade ou em lista, com filtros e ordenação",
+    "Página do jogo em painéis, com estatísticas"
+  ],
   "1.7.0": [
     "Controle de PC: perfil próprio, com verificação dos botões na primeira conexão",
     "Conquista fixada: tamanho e posição livres na tela",

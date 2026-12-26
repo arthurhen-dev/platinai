@@ -49,8 +49,8 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
   };
   const hasTime = (["session", "month"] as const).some((p) => activity[p].bars.some((b) => b.minutes));
   return (
-    <div className="grid gap-10">
-      <section aria-labelledby="g-conquistas">
+    <div data-solta className="grid gap-10">
+      <section data-painel aria-labelledby="g-conquistas">
         <h2 id="g-conquistas" className="display mb-4 text-lg">
           Conquistas recentes
         </h2>
@@ -62,7 +62,7 @@ export function ActivityPanel({ activity, hoursNote }: { activity: Activity; hou
           rows={activity[unlocks].bars.map((b) => ({ label: b.label, detail: b.detail, value: b.achievements }))}
         />
       </section>
-      <section aria-labelledby="g-horas">
+      <section data-painel aria-labelledby="g-horas">
         <h2 id="g-horas" className="display mb-4 text-lg">
           Horas recentes
         </h2>

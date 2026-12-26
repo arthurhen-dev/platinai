@@ -3,7 +3,9 @@ import { center, heading, slideTo } from "./scroll";
 
 const TARGETS = 'a[href], button:not([disabled]), select:not([disabled]), input:not([disabled]):not([type="hidden"]), textarea, summary, [tabindex="0"]';
 /** Barra de abas, topo e rodapé: ficam parados na tela enquanto a página rola. */
-const BARS = "header[data-fixed], nav[data-fixed], footer[data-fixed]";
+const BARS = "header[data-fixed], nav[data-fixed], footer[data-fixed], aside[data-fixed]";
+/** Menu lateral do tema Vapor: anda para cima e para baixo, e o conteúdo fica à direita. */
+const SIDE = "aside[data-fixed]";
 /** Altura do topo, em pontos: o que está atrás dele não conta como visível. */
 const TOP = 92;
 /** O próximo item precisa estar a menos disto, em alturas de tela. Mais longe, a página rola um pouco e a pessoa lê o que há no meio. */
@@ -166,7 +168,18 @@ export function move(direction: Direction): boolean {
   let a: Box = area(from);
   const go = (items: typeof others, reach = Infinity) => rank(a, items, direction).some(({ el, ahead }) => ahead <= reach && land(el, direction));
 
+  const side = bars.filter((o) => o.el.closest(SIDE));
+  // Com menu lateral, só ele fica ao lado do conteúdo, e só a barra superior fica acima.
+  const across = side.length ? (vertical ? bars.filter((o) => !side.includes(o)) : side) : bars;
+  if (from.closest(SIDE) && !window) {
+    if (vertical) return go(side);
+    return direction === "right" && (go(content.filter((o) => onScreen(o.el))) || go(content) || go(bars));
+  }
   if (barred(from)) {
+    // Sugestões da busca abertas embaixo do campo.
+    const hints = bars.filter((o) => o.el.closest("[data-sugestoes]"));
+    if (vertical && hints.length && go(hints)) return true;
+    if (direction === "left" && side.length) return go(bars.filter((o) => o.el.closest(BARS) === from.closest(BARS))) || go(side);
     // Nas barras, para os lados só há as outras abas. Para cima ou para baixo, volta ao que está à vista.
     if (!vertical) return go(bars.filter((o) => o.el.closest(BARS) === from.closest(BARS)));
     return go(content.filter((o) => onScreen(o.el))) || go(content) || go(bars);
@@ -178,7 +191,7 @@ export function move(direction: Direction): boolean {
       const edge = a.bottom < TOP ? TOP : innerHeight;
       a = { left: a.left, right: a.right, top: edge, bottom: edge };
     }
-    if (vertical) return go(content, innerHeight * REACH) || roll(sign) || go(content) || go(bars);
+    if (vertical) return go(content, innerHeight * REACH) || roll(sign) || go(content) || go(across);
   }
-  return go(content) || go(bars);
+  return go(content) || go(across);
 }

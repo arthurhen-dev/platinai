@@ -237,6 +237,31 @@ export function GameCover({ game, className, small, large, eager }: { game: Cove
   );
 }
 
+/** Capa deitada, 16:9, a mesma da loja. Sem ela, a faixa do topo da loja, cortada dos lados. */
+export function WideCover({ game, className, eager }: { game: { appId: number; name: string; headerUrl?: string | null }; className?: string; eager?: boolean }) {
+  const demo = isDemo(game.appId);
+  const [broken, setBroken] = useState(false);
+  const failed = useCallback(() => setBroken(true), []);
+  const fresh = useFreshArt(game.appId, broken);
+  const urls = demo ? [] : [cdn(game.appId, "capsule_616x353.jpg"), fresh?.wide, game.headerUrl, fresh?.header, cdn(game.appId, "header.jpg")];
+  const { src, ref, onError, onLoad } = useFallback([...new Set(urls)], failed);
+  return (
+    <span className={cn("relative block aspect-video overflow-hidden bg-bg", className)}>
+      {src ? (
+        <img key={src} ref={ref} src={src} onError={onError} onLoad={onLoad} alt="" loading={eager ? "eager" : "lazy"} decoding="async" className="absolute inset-0 size-full object-cover" />
+      ) : demo ? (
+        <GeneratedCover appId={game.appId} name={game.name} title={false} />
+      ) : (
+        fresh !== undefined && (
+          <span className="@container absolute inset-0 grid place-items-center bg-linear-to-br from-(--capa-a) to-(--capa-b) text-white [--color-ink:#fff]">
+            <Mark className="size-[max(0.75rem,15cqw)]" />
+          </span>
+        )
+      )}
+    </span>
+  );
+}
+
 /** Fundo de tela cheia de um jogo sem arte: só as cores do app. Os desenhos são da demonstração. */
 export function EmptyScene({ appId, name }: { appId: number; name: string }) {
   if (isDemo(appId)) return <GeneratedCover appId={appId} name={name} title={false} />;

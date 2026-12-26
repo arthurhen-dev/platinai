@@ -223,6 +223,8 @@ export async function getStore(appIds: number[]) {
       name: str(item.name),
       cover_url: file(assets.library_capsule),
       header_url: file(assets.header),
+      /** Capa deitada da loja, 616×353 */
+      wide_cover: file(assets.main_capsule),
       // Arte de divulgação, sem logo. A versão 2x tem 3840 px de largura.
       hero_url: file(assets.library_hero_2x, assets.library_hero),
       tags,

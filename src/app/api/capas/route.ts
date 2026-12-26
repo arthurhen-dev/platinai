@@ -34,7 +34,7 @@ export async function POST(request: Request) {
       if (art && name) {
         await db.from("games").upsert({ app_id: id, name, cover_url: cover, header_url: art.header_url, hero_url: art.hero_url, tags: art.tags, art_synced_at });
       }
-      return [id, { covers: [...new Set(cover ? [cover, ...known] : [])], header: art?.header_url ?? null, hero: art?.hero_url ?? null }] as const;
+      return [id, { covers: [...new Set(cover ? [cover, ...known] : [])], header: art?.header_url ?? null, wide: art?.wide_cover ?? null, hero: art?.hero_url ?? null }] as const;
     }),
   );
   return Response.json(Object.fromEntries(games));

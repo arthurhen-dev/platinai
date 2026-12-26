@@ -18,6 +18,15 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.7.1": {
+    changes: [
+      { title: "Tema Vapor refeito", text: "Menu lateral, barra superior com busca e notificações, sem imagem de fundo.", image: "inicio.webp" },
+      { title: "Biblioteca em grade", text: "Capas horizontais, com progresso, tempo de jogo e status.", image: "biblioteca.webp" },
+      { title: "Biblioteca em lista", text: "Selecione uma coluna para ordenar.", image: "lista.webp" },
+      { title: "Página do jogo em painéis", text: "Progresso, conquistas, filtros, ordenação e estatísticas.", image: "jogo.webp" },
+    ],
+    more: ["Ajustes com índice lateral no tema Vapor"],
+  },
   "1.7.0": {
     changes: [
       { title: "Controle de PC", text: "Perfil próprio, com verificação dos botões na primeira conexão.", image: "controle.webp" },

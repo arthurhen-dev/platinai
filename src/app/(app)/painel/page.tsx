@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { cookies } from "next/headers";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { AchievementIcon } from "@/components/art";
 import { ConsoleHome, type ConsoleItem } from "@/components/console/home";
+import { DeskHome } from "@/components/desk/home";
 import { GameCard } from "@/components/game-card";
 import { Warning } from "@/components/guides";
 import { Notice } from "@/components/notice";
@@ -18,8 +18,9 @@ import { achievementHref } from "@/lib/links";
 import { toPlaying } from "@/lib/playing";
 import { gameState, overview, shelves, sortGames } from "@/lib/progress";
 import { requireRepo } from "@/lib/session";
-import { parseTheme, skinOf, THEME_COOKIE } from "@/lib/theme";
+import { readSkin } from "@/lib/skin";
 import type { Game } from "@/lib/types";
+import { inWindow } from "@/lib/window";
 
 export const metadata: Metadata = { title: "Início" };
 
@@ -28,7 +29,9 @@ const more = "-my-2.5 shrink-0 py-2.5 text-sm text-ink-2 underline underline-off
 /** O que fazer agora. Os números e gráficos ficam em Estatísticas. */
 export default async function DashboardPage({ searchParams }: PageProps<"/painel">) {
   const repo = await requireRepo();
-  const [profile, games, journey, recent, query] = await Promise.all([repo.profile(), repo.games(), repo.journey(), repo.recentUnlocks(4), searchParams]);
+  const skin = await readSkin();
+  const desk = skin === "vapor";
+  const [profile, games, journey, recent, query] = await Promise.all([repo.profile(), repo.games(), repo.journey(), repo.recentUnlocks(desk ? 8 : 4), searchParams]);
   const wanted = journey.filter((j) => !j.archivedAt).flatMap((j) => games.find((g) => g.appId === j.appId && gameState(g) !== "completed") ?? []);
   const { current, closest, short } = shelves(games, wanted.map((g) => g.appId));
   const [missable, last] = await Promise.all([
@@ -38,14 +41,24 @@ export default async function DashboardPage({ searchParams }: PageProps<"/painel
   const o = overview(games);
   const reading = games.length > 0 && o.completable === 0 && o.count.unread > 0;
 
+  if (desk && games.length > 0) {
+    return (
+      <>
+        <Notice query={query} />
+        {query.conectada === "1" && <OverlayTip />}
+        {profile.libraryPublic === false && <PrivacyNotice className="mb-4" />}
+        <DeskHome games={games} wanted={wanted} recent={recent} missable={missable} inside={await inWindow()} />
+      </>
+    );
+  }
+
   // Cada tema tem o seu Início na tela grande. No celular, e enquanto não há jogos, vale o de baixo.
-  const skin = skinOf(parseTheme((await cookies()).get(THEME_COOKIE)?.value));
-  const items = consoleItems(games, current, closest, wanted, short, skin === "esmeralda" || skin === "vapor" ? Infinity : 24);
+  const items = consoleItems(games, current, closest, wanted, short, skin === "esmeralda" ? Infinity : 24);
 
   return (
     <>
       {items.length > 0 && <ConsoleHome skin={skin} items={items} />}
-      <div className={items.length > 0 ? "lg:hidden" : "mx-auto max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(6.5rem+var(--head)+var(--top))]"}>
+      <div className={desk ? undefined : items.length > 0 ? "lg:hidden" : "mx-auto max-w-[80rem] lg:px-12 lg:pb-40 lg:pt-[calc(6.5rem+var(--head)+var(--top))]"}>
       <Notice query={query} />
       {query.conectada === "1" && <OverlayTip />}
       <header className="flex flex-wrap items-center justify-between gap-4">

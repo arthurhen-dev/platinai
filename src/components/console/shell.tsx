@@ -11,6 +11,8 @@ import { Mark } from "../logo";
 import { BackButton, BackRow, useBack } from "../back-button";
 import { Heading, type Me, TABS, useActive } from "../nav";
 import { useAction } from "../use-action";
+import { DeskFrame, type DeskData } from "../desk/frame";
+import { SkinProvider } from "../skin";
 import { Clock, Dock, ProfileMenu, TopBar } from "./chrome";
 import { PadButton } from "./buttons";
 import { CurrentPad } from "./pad-hint";
@@ -43,8 +45,8 @@ function Hints({ pad, className }: { pad: Pad; className?: string }) {
   );
 }
 
-/** Moldura do app. Cada tema tem a sua na tela grande; no celular, todos usam a barra de vidro. */
-export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me; /** Botões escolhidos em Ajustes. Vazio: os do controle ligado */ pad: Pad | null; children: React.ReactNode }) {
+/** Moldura do app. Cada tema tem a sua na tela grande; no celular, usam a barra de vidro. O Vapor tem moldura própria em todas as telas. */
+export function Shell({ skin, me, pad: chosen, desk, children }: { skin: Skin; me: Me; /** Botões escolhidos em Ajustes. Vazio: os do controle ligado */ pad: Pad | null; /** Só no tema Vapor */ desk: DeskData | null; children: React.ReactNode }) {
   const router = useRouter();
   const path = usePathname();
   const back = useBack();
@@ -81,7 +83,35 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
     arrows: !glass || home,
   });
   const pad = found && (chosen ?? found);
+  const forPad = (
+    <>
+      <PadKeyboard pad={pad ?? "xboxone"} />
+      <PadSetup pad={pad ?? chosen ?? "xboxone"} />
+    </>
+  );
+  if (desk) {
+    return (
+      <SkinProvider value={skin}>
+        <Heading value={heading}>
+          <CurrentPad value={pad}>
+            <DeskFrame me={me} data={desk}>
+              <main id="conteudo" className="desk-main">
+                {children}
+              </main>
+              {pad && (
+                <footer data-fixed className="desk-hints fixed bottom-0 right-0 z-30 hidden h-12 items-center border-t border-line px-6 lg:flex">
+                  <Hints pad={pad} />
+                </footer>
+              )}
+            </DeskFrame>
+            {forPad}
+          </CurrentPad>
+        </Heading>
+      </SkinProvider>
+    );
+  }
   return (
+    <SkinProvider value={skin}>
     <Heading value={heading}>
       <CurrentPad value={pad}>
         <div className="console">
@@ -90,7 +120,6 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
           {skin === "fliperama" && <Marquee me={me} />}
           {skin === "esmeralda" && <Icons me={me} />}
           {skin === "estacao" && <Lines me={me} />}
-          {skin === "vapor" && <Pipes me={me} />}
           <main
             id="conteudo"
             className={cn(
@@ -112,11 +141,11 @@ export function Shell({ skin, me, pad: chosen, children }: { skin: Skin; me: Me;
               <Hints pad={pad} />
             </footer>
           )}
-          <PadKeyboard pad={pad ?? "xboxone"} />
-          <PadSetup pad={pad ?? chosen ?? "xboxone"} />
+          {forPad}
         </div>
       </CurrentPad>
     </Heading>
+    </SkinProvider>
   );
 }
 
@@ -247,37 +276,6 @@ function Lines({ me }: { me: Me }) {
         })}
       </nav>
       <div className="flex flex-1 items-center justify-end gap-4">
-        <Clock />
-        <ProfileMenu me={me} />
-      </div>
-    </header>
-  );
-}
-
-/** Vapor: barra fina com as abas à esquerda e um traço aceso na aberta. */
-function Pipes({ me }: { me: Me }) {
-  const active = useActive();
-  return (
-    <header data-fixed className="fixed inset-x-0 top-0 z-30 hidden h-[calc(4rem+var(--top))] items-stretch border-b border-line bar pl-6 pr-6 pt-(--top) lg:flex">
-      <Link href="/painel" aria-label="Platin.ai, início" className="mr-5 flex items-center">
-        <Mark className="size-7" />
-      </Link>
-      <nav aria-label="Principal" className="mr-6 flex min-w-0">
-        {TABS.map((item) => {
-          const on = active(item);
-          return (
-            <Link key={item.href} href={item.href} aria-current={on ? "page" : undefined} className={cn("relative flex items-center gap-2 px-4 text-[0.9375rem] transition-colors", on ? "font-semibold text-ink" : "text-ink-2 hover:text-ink")}>
-              <item.icon className={cn("size-[1.125rem]", on && "text-blue-ink")} aria-hidden="true" />
-              {item.label}
-              {on && <span className="absolute inset-x-3 bottom-0 h-[3px] rounded-t-full bg-blue" aria-hidden="true" />}
-            </Link>
-          );
-        })}
-      </nav>
-      <div className="flex items-center">
-        <BackButton />
-      </div>
-      <div className="ml-auto flex items-center gap-4">
         <Clock />
         <ProfileMenu me={me} />
       </div>

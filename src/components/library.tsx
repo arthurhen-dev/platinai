@@ -1,6 +1,6 @@
 "use client";
 
-import { LayoutGrid, List, Search } from "lucide-react";
+import { ArrowDown, ArrowUp, LayoutGrid, List, Search } from "lucide-react";
 import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
 import { savePreferences } from "@/app/actions";
@@ -11,8 +11,10 @@ import { matches } from "@/lib/text";
 import type { Game, GameState, LibrarySort, LibraryView } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { GameCover } from "./art";
+import { COLUMNS, DeskGrid, DeskRow } from "./desk/cards";
 import { GameCard, GameRow } from "./game-card";
 import { Medal } from "./medal";
+import { useSkin } from "./skin";
 import { Button } from "./ui/button";
 import { Input, Select } from "./ui/field";
 import { useUrl, useUrlText } from "./use-url";
@@ -76,6 +78,7 @@ function Platinums({ games }: { games: Game[] }) {
 /** `ver=quase-la`, vindo do Início: os começados, do mais perto do 100% ao mais longe. */
 export function Library({ games, view: initialView, sort: savedSort }: { games: Game[]; view: LibraryView; sort: LibrarySort }) {
   const [params, set] = useUrl();
+  const desk = useSkin() === "vapor";
   const closest = params.get("ver") === "quase-la";
   const tag = params.get("tag") ?? "";
   const filter = [...FILTERS.map((f) => f.id), "unread" as const].find((id) => id === params.get("filtro")) ?? (closest ? "in_progress" : "all");
@@ -102,6 +105,128 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
   const vitrine = filter === "all" && !tag && !q && view === "grid" && games.some((g) => gameState(g) === "completed");
   const list = vitrine ? shown.filter((g) => gameState(g) !== "completed") : shown;
 
+  const order = (value: LibrarySort) => {
+    set({ ordem: value });
+    void savePreferences({ librarySort: value });
+  };
+  const show = (v: LibraryView) => {
+    setView(v);
+    void savePreferences({ libraryView: v });
+  };
+  const reset = () => {
+    setQuery("");
+    set({ filtro: null, tag: null, ver: null, ate: null });
+  };
+  const chips = filters
+    .filter((f) => f.id === "all" || f.id === filter || count(f.id) > 0)
+    .map((f) => (
+      <button key={f.id} type="button" aria-pressed={filter === f.id} onClick={() => set({ filtro: f.id, ate: null })} className="chip nums">
+        {f.label} <span className={filter === f.id ? "opacity-70" : "text-ink-3"}>{count(f.id)}</span>
+      </button>
+    ));
+  const byTag = (wrap: string) =>
+    tags.length > 0 && (
+      <Select aria-label="Filtrar por tag" wrap={wrap} value={tag} onChange={(e) => set({ tag: e.target.value, ate: null })}>
+        <option value="">Todas as tags</option>
+        {tags.map(([t, n]) => (
+          <option key={t} value={t}>
+            {t} ({n})
+          </option>
+        ))}
+      </Select>
+    );
+  const bySort = (wrap: string) => (
+    <Select aria-label="Ordenar por" wrap={wrap} value={sort} onChange={(e) => order(e.target.value as LibrarySort)}>
+      {SORTS.map((s) => (
+        <option key={s.id} value={s.id}>
+          {s.label}
+        </option>
+      ))}
+    </Select>
+  );
+  const views = (
+    <div className={cn("flex rounded-control border border-edge p-[3px] pointer-coarse:h-11", desk ? "h-9" : "h-10")} role="group" aria-label="Visualização">
+      {(["grid", "list"] as const).map((v) => (
+        <button
+          key={v}
+          type="button"
+          aria-pressed={view === v}
+          aria-label={v === "grid" ? "Capas" : "Lista"}
+          title={v === "grid" ? "Capas" : "Lista"}
+          onClick={() => show(v)}
+          className={cn("grid aspect-square h-full place-items-center rounded-[calc(var(--radius-control)-3px)] transition-colors", view === v ? "bg-raise text-ink" : "text-ink-3 hover:text-ink")}
+        >
+          {v === "grid" ? <LayoutGrid className="size-4" /> : <List className="size-4" />}
+        </button>
+      ))}
+    </div>
+  );
+  const nothing = (
+    <div className="py-10">
+      <p>{q ? `Nenhum resultado para “${query.trim()}” neste filtro.` : "Nenhum jogo neste filtro."}</p>
+      <Button className="mt-4" onClick={reset}>
+        Mostrar todos os jogos
+      </Button>
+    </div>
+  );
+  const further = list.length > limit && (
+    <div className="mt-10 text-center">
+      <Button onClick={() => set({ ate: String(limit + PAGE) })}>Mostrar mais {Math.min(PAGE, list.length - limit)}</Button>
+    </div>
+  );
+
+  // Vapor: a busca é a da barra superior, e filtros e ordem ficam juntos em um painel.
+  if (desk) {
+    const done = shown.filter((g) => gameState(g) === "completed");
+    return (
+      <>
+        <div className="desk-panel flex flex-wrap items-center gap-2 p-2.5">
+          <div className="scroll-hide flex gap-2 max-sm:-mx-2.5 max-sm:overflow-x-auto max-sm:px-2.5 sm:flex-wrap" role="group" aria-label="Filtrar jogos">
+            {chips}
+          </div>
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 max-sm:w-full sm:ml-auto sm:flex">
+            {byTag("max-sm:col-span-2 sm:w-44")}
+            {bySort("sm:w-52")}
+            {views}
+          </div>
+        </div>
+        {shown.length === 0 ? (
+          nothing
+        ) : view === "grid" ? (
+          <>
+            {vitrine && (
+              <Shelf title="Platinados" count={done.length} more={done.length > SHOWN ? "/concluidos" : undefined}>
+                <DeskGrid games={done.slice(0, SHOWN)} />
+              </Shelf>
+            )}
+            {list.length > 0 &&
+              (vitrine ? (
+                <Shelf title="Outros jogos" count={list.length}>
+                  <DeskGrid games={list.slice(0, limit)} />
+                </Shelf>
+              ) : (
+                <div className="mt-4">
+                  <DeskGrid games={list.slice(0, limit)} />
+                </div>
+              ))}
+          </>
+        ) : (
+          <div className="desk-panel mt-4">
+            <TableHead sort={sort} order={order} />
+            <ul>
+              {list.slice(0, limit).map((g) => (
+                <li key={g.appId} className="border-b border-line last:border-b-0">
+                  <DeskRow game={g} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {further}
+      </>
+    );
+  }
+
   return (
     <>
       <div className="grid grid-cols-[1fr_auto] gap-2 sm:flex sm:items-center">
@@ -110,64 +235,13 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
           <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
           <Input type="search" value={query} placeholder="Buscar jogo" className="pl-10" onChange={(e) => setQuery(e.target.value)} />
         </label>
-        {tags.length > 0 && (
-          <Select aria-label="Filtrar por tag" wrap="col-span-2 sm:w-52" value={tag} onChange={(e) => set({ tag: e.target.value, ate: null })}>
-            <option value="">Todas as tags</option>
-            {tags.map(([t, n]) => (
-              <option key={t} value={t}>
-                {t} ({n})
-              </option>
-            ))}
-          </Select>
-        )}
-        <Select
-          aria-label="Ordenar por"
-          wrap="sm:ml-auto sm:w-56"
-          value={sort}
-          onChange={(e) => {
-            const value = e.target.value as LibrarySort;
-            set({ ordem: value });
-            void savePreferences({ librarySort: value });
-          }}
-        >
-          {SORTS.map((s) => (
-            <option key={s.id} value={s.id}>
-              {s.label}
-            </option>
-          ))}
-        </Select>
-        <div className="flex h-10 rounded-control border border-edge p-[3px] pointer-coarse:h-11" role="group" aria-label="Visualização">
-          {(["grid", "list"] as const).map((v) => (
-            <button
-              key={v}
-              type="button"
-              aria-pressed={view === v}
-              aria-label={v === "grid" ? "Capas" : "Lista"}
-              title={v === "grid" ? "Capas" : "Lista"}
-              onClick={() => {
-                setView(v);
-                void savePreferences({ libraryView: v });
-              }}
-              className={cn("grid aspect-square h-full place-items-center rounded-[calc(var(--radius-control)-3px)] transition-colors", view === v ? "bg-raise text-ink" : "text-ink-3 hover:text-ink")}
-            >
-              {v === "grid" ? <LayoutGrid className="size-4" /> : <List className="size-4" />}
-            </button>
-          ))}
-        </div>
+        {byTag("col-span-2 sm:w-52")}
+        {bySort("sm:ml-auto sm:w-56")}
+        {views}
       </div>
 
       <div className="scroll-hide -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filtrar jogos">
-        {filters.filter((f) => f.id === "all" || f.id === filter || count(f.id) > 0).map((f) => (
-          <button
-            key={f.id}
-            type="button"
-            aria-pressed={filter === f.id}
-            onClick={() => set({ filtro: f.id, ate: null })}
-            className="chip nums"
-          >
-            {f.label} <span className={filter === f.id ? "opacity-70" : "text-ink-3"}>{count(f.id)}</span>
-          </button>
-        ))}
+        {chips}
       </div>
 
       {vitrine && <Platinums games={games} />}
@@ -175,12 +249,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
       <div className={vitrine ? "mt-10" : "mt-6"}>
         {vitrine && list.length > 0 && <h2 className="display mb-4 text-xl">Outros jogos</h2>}
         {shown.length === 0 ? (
-          <div className="py-10">
-            <p>{q ? `Nenhum resultado para “${query.trim()}” neste filtro.` : "Nenhum jogo neste filtro."}</p>
-            <Button className="mt-4" onClick={() => (setQuery(""), set({ filtro: null, tag: null, ver: null, ate: null }))}>
-              Mostrar todos os jogos
-            </Button>
-          </div>
+          nothing
         ) : view === "grid" ? (
           <ul className="capas max-[430px]:[--n:2]">
             {list.slice(0, limit).map((g) => (
@@ -198,12 +267,49 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
             ))}
           </ul>
         )}
-        {list.length > limit && (
-          <div className="mt-10 text-center">
-            <Button onClick={() => set({ ate: String(limit + PAGE) })}>Mostrar mais {Math.min(PAGE, list.length - limit)}</Button>
-          </div>
-        )}
+        {further}
       </div>
     </>
+  );
+}
+
+function Shelf({ title, count, more, children }: { title: string; count: number; more?: string; children: React.ReactNode }) {
+  return (
+    <section className="mt-6 first-of-type:mt-5">
+      <div className="mb-3 flex items-center gap-3">
+        <h2 className="text-xl font-semibold">{title}</h2>
+        <span className="nums text-sm text-ink-3">{count}</span>
+        <span className="h-px flex-1 bg-line" aria-hidden="true" />
+        {more && (
+          <Link href={more} className="text-sm text-ink-2 underline-offset-4 hover:text-ink hover:underline">
+            Ver todos
+          </Link>
+        )}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+/** Cabeçalho da lista: cada coluna que dá para ordenar é um botão. */
+function TableHead({ sort, order }: { sort: LibrarySort; order: (value: LibrarySort) => void }) {
+  const by = (label: string, value: LibrarySort, className?: string, back?: LibrarySort) => {
+    const on = sort === value || sort === back;
+    const up = value === "name" ? sort === value : sort === back;
+    return (
+      <button type="button" aria-pressed={on} title={`Ordenar por ${label.toLowerCase()}`} onClick={() => order(sort === value && back ? back : value)} className={cn("flex h-full items-center gap-1 rounded-sm hover:text-ink", on && "text-ink", className)}>
+        {label} {on && (up ? <ArrowUp className="size-3" aria-hidden="true" /> : <ArrowDown className="size-3" aria-hidden="true" />)}
+      </button>
+    );
+  };
+  return (
+    <div className={cn(COLUMNS, "h-9 border-b border-line bg-bar px-3 text-xs font-medium text-ink-3")}>
+      <span className="col-span-2">{by("Nome", "name", "")}</span>
+      <span className="max-xl:hidden">Status</span>
+      <span className="max-md:hidden">{by("Última sessão", "recent")}</span>
+      <span className="max-md:hidden">{by("Tempo", "playtime", "ml-auto")}</span>
+      <span className="max-md:hidden">Conquistas</span>
+      <span>{by("%", "percent_desc", "ml-auto", "percent_asc")}</span>
+    </div>
   );
 }

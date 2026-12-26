@@ -162,7 +162,7 @@ function ScrollThumb() {
     box.addEventListener("pointercancel", up);
   };
   return (
-    <div ref={track} hidden aria-hidden="true" onPointerDown={drag} className="group/s fixed bottom-1 right-0 top-[calc(var(--top)+0.25rem)] z-40 w-3 [[hidden]]:hidden">
+    <div ref={track} hidden aria-hidden="true" onPointerDown={drag} className="group/s fixed bottom-1 right-0 top-[calc(var(--top)+var(--barra,0px)+0.25rem)] z-40 w-3 [[hidden]]:hidden">
       <span ref={thumb} className={cn("absolute right-[3px] top-0 w-1.5 rounded-full bg-ink/45 transition-[opacity,width,background-color] duration-300 group-hover/s:w-2 group-hover/s:opacity-100 group-active/s:bg-ink/70", shown ? "opacity-100" : "opacity-0")} />
     </div>
   );

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
+import { WithIndex } from "@/components/desk/index-nav";
 import { PadPicker } from "@/components/pad-picker";
 import { PageHeader, SettingsRow } from "@/components/page";
 import { PrivacyNotice } from "@/components/privacy-notice";
@@ -35,7 +36,8 @@ export default async function SettingsPage() {
     <div>
       <PageHeader title="Ajustes" />
       {/* Pedido do usuário: tudo em uma coluna só, na vertical. Programa fica sempre no fim. */}
-      <div className="grid gap-10">
+      <WithIndex>
+      <div data-ajustes className="grid gap-10">
         <SettingsRow title="Aparência">
           <ThemePicker initial={parseTheme(store.get(THEME_COOKIE)?.value)} />
           <MotionToggle initial={store.get(MOTION_COOKIE)?.value !== "nao"} />
@@ -133,6 +135,7 @@ export default async function SettingsPage() {
 
         <ProgramSection />
       </div>
+      </WithIndex>
     </div>
   );
 }

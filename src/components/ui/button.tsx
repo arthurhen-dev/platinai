@@ -28,5 +28,5 @@ type Props = React.ComponentProps<"button"> & VariantProps<typeof buttonVariants
 
 export function Button({ className, variant, size, asChild, type, ...props }: Props) {
   const Comp = asChild ? Slot.Root : "button";
-  return <Comp className={cn(buttonVariants({ variant, size }), className)} type={asChild ? undefined : (type ?? "button")} {...props} />;
+  return <Comp data-botao={variant ?? "outline"} className={cn(buttonVariants({ variant, size }), className)} type={asChild ? undefined : (type ?? "button")} {...props} />;
 }
