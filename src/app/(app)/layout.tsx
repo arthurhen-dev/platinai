@@ -3,8 +3,10 @@ import { Celebration } from "@/components/celebration";
 import { Shell } from "@/components/console/shell";
 import type { DeskData } from "@/components/desk/frame";
 import { DemoBanner } from "@/components/demo-banner";
+import { SavedScenes } from "@/components/fundos";
 import { SyncProvider } from "@/components/sync";
 import { WhatsNew } from "@/components/whats-new";
+import { parseScreen, SCREEN_COOKIE } from "@/lib/cena";
 import { PAD_COOKIE, parsePad } from "@/lib/controle";
 import { localMode } from "@/lib/env";
 import { plural } from "@/lib/format";
@@ -13,6 +15,7 @@ import { gameState, overview, percent, sortGames, unfinished } from "@/lib/progr
 import type { Repo } from "@/lib/repo";
 import type { Game } from "@/lib/types";
 import { parseTheme, SIDE_COOKIE, skinOf, THEME_COOKIE } from "@/lib/theme";
+import { inWindow } from "@/lib/window";
 
 const DAY = 86_400_000;
 
@@ -36,17 +39,23 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const desk = skin === "vapor" ? await deskData(repo, games, store.get(SIDE_COOKIE)?.value === "curta") : null;
   const party = prefs.celebrations ? completed.find((g) => !g.celebratedAt) : undefined;
 
+  // O Vapor não tem imagem de fundo: guardar todas gastaria disco e internet à toa.
+  const inside = skin !== "vapor" && localMode() !== null && (await inWindow());
+  const arts = `${games.length}/${games.filter((g) => g.wideUrl !== null).length}`;
+
   return (
     <SyncProvider mode={repo.mode} auto={auto}>
-      <a href="#conteudo" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-done focus:px-4 focus:py-2 focus:text-bg">
-        Pular para o conteúdo
-      </a>
-      {repo.mode === "demo" && <DemoBanner />}
-      <Shell skin={skin} me={me} desk={desk} pad={parsePad(store.get(PAD_COOKIE)?.value)}>
-        {children}
-      </Shell>
-      <WhatsNew />
-      {party && <Celebration key={party.appId} game={party} />}
+      <SavedScenes inside={inside} initial={parseScreen(store.get(SCREEN_COOKIE)?.value)} mark={arts}>
+        <a href="#conteudo" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-done focus:px-4 focus:py-2 focus:text-bg">
+          Pular para o conteúdo
+        </a>
+        {repo.mode === "demo" && <DemoBanner />}
+        <Shell skin={skin} me={me} desk={desk} pad={parsePad(store.get(PAD_COOKIE)?.value)}>
+          {children}
+        </Shell>
+        <WhatsNew />
+        {party && <Celebration key={party.appId} game={party} />}
+      </SavedScenes>
     </SyncProvider>
   );
 }

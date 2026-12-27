@@ -1,4 +1,9 @@
 {
+  "1.7.3": [
+    "Início: imagem de fundo nítida desde a troca de jogo",
+    "Imagens de fundo da biblioteca salvas no PC, disponíveis sem internet",
+    "Tema Estação: capas da Biblioteca carregam mais rápido"
+  ],
   "1.7.2": [
     "Tema Estação refeito, com a imagem do jogo em tela cheia",
     "Biblioteca, Explorar e Platinas com capas horizontais grandes",

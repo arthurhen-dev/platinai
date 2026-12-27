@@ -1,9 +1,11 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import type { Screen } from "@/lib/cena";
 import type { Game } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { EmptyScene, useScene } from "../art";
+import { useSaved } from "../fundos";
 import { still } from "./scroll";
 
 /** A troca dura o mesmo que o giro das capas e arranca com ele. */
@@ -12,10 +14,16 @@ const FADE = 420;
 const SHARPEN = 260;
 /** Passando muito rápido, nem todo jogo do caminho ganha a própria troca: seriam imagens demais por cima uma da outra. */
 const APART = 90;
-/** Só depois que as capas param é que a nítida abre: no meio do giro ela daria uma travada. */
-const LANDED = 460;
-/** Com tudo parado, prepara a nítida dos vizinhos, uma por vez. */
-const QUIET = [800, 1100];
+/** A nítida que não estava pronta, de quem pulou vários jogos. A espera é só para não abrir as que passam com a tecla presa. */
+const CATCH_UP = 110;
+/** As dos próximos abrem quando as capas já quase pararam, uma por vez: várias no meio do giro dariam uma travada. */
+const LANDED = 240;
+const APIECE = 90;
+/**
+ * Quantas ficam prontas à frente, no sentido em que a pessoa anda, e atrás. Assim a troca já é direto para a nítida.
+ * Cada uma ocupa uma tela inteira de memória de vídeo: em 4K são menos, e fora do programa elas viriam da internet.
+ */
+const near = (screen: Screen | null) => (screen === null ? [1, 1] : screen >= 3840 ? [2, 1] : [3, 3]);
 /** Quando buscar as pequenas: primeiro as mais perto do jogo atual, depois o resto da fila. */
 const REACH = [
   [250, 4],
@@ -129,6 +137,7 @@ function useStack() {
  */
 export function FadingArt({ game, games, sharp = true, className }: { game: Game; games: Game[]; sharp?: boolean; className?: string }) {
   const { appId } = game;
+  const [ahead, behind] = near(useSaved());
   const at = games.findIndex((g) => g.appId === appId);
   /** Distância na fila, dando a volta. */
   const far = useCallback((i: number) => Math.min(Math.abs(i - at), games.length - Math.abs(i - at)), [at, games.length]);
@@ -138,11 +147,16 @@ export function FadingArt({ game, games, sharp = true, className }: { game: Game
   const [fulls, setFulls] = useState<ReadonlySet<number>>(() => new Set(sharp ? [appId] : []));
 
   const els = useRef(new Map<Key, HTMLElement>());
+  /** Podem aparecer agora. A nítida só entra aqui depois de estar na placa de vídeo. */
   const ready = useRef(new Set<Key>());
+  /** Nítidas já abertas na memória. */
+  const opened = useRef(new Set<Key>());
   const now = useRef(appId);
   const { show, uses, drop } = useStack();
   const last = useRef(-Infinity);
   const later = useRef(0);
+  /** De onde a pessoa veio e para que lado está indo. */
+  const course = useRef({ at, way: 1 });
 
   /** Põe na tela a melhor imagem que já existe do jogo atual. */
   const update = useCallback(() => {
@@ -160,21 +174,17 @@ export function FadingArt({ game, games, sharp = true, className }: { game: Game
       else {
         els.current.delete(key);
         ready.current.delete(key);
+        opened.current.delete(key);
         drop(key);
       }
     },
     [drop],
   );
-  const onReady = useCallback(
+  /** Leva uma nítida para a placa de vídeo, quase invisível. São dois quadros até ela poder aparecer. */
+  const warm = useCallback(
     (key: Key) => {
       const el = els.current.get(key);
-      if (!el) return;
-      if (key.endsWith("light")) {
-        ready.current.add(key);
-        if (key === keyOf(now.current, "light")) update();
-        return;
-      }
-      // Dois quadros para a placa de vídeo receber a imagem antes de ela começar a aparecer.
+      if (!el || ready.current.has(key) || !opened.current.has(key)) return;
       el.style.opacity = "0.004";
       el.style.zIndex = "9999";
       setTimeout(() => {
@@ -182,6 +192,38 @@ export function FadingArt({ game, games, sharp = true, className }: { game: Game
         ready.current.add(key);
         if (key === keyOf(now.current, "full")) update();
       }, 60);
+    },
+    [update],
+  );
+  /**
+   * Só a do jogo atual e a dos vizinhos ficam na placa de vídeo. As outras esperam abertas na memória, sem ser desenhadas:
+   * cada imagem de tela cheia a mais pesaria em todo quadro do giro.
+   */
+  const settle = useCallback(() => {
+    const beside = new Set([0, 1, -1].map((d) => games[(((at + d) % games.length) + games.length) % games.length]?.appId));
+    for (const key of opened.current) {
+      const id = Number(key.split(":")[0]);
+      if (beside.has(id)) warm(key);
+      else if (ready.current.has(key) && !uses(id)) {
+        ready.current.delete(key);
+        els.current.get(key)!.style.opacity = "0";
+      }
+    }
+  }, [at, games, uses, warm]);
+  const settled = useRef(settle);
+  useLayoutEffect(() => {
+    settled.current = settle;
+  }, [settle]);
+  const onReady = useCallback(
+    (key: Key) => {
+      if (!els.current.has(key)) return;
+      if (key.endsWith("light")) {
+        ready.current.add(key);
+        if (key === keyOf(now.current, "light")) update();
+        return;
+      }
+      opened.current.add(key);
+      settled.current();
     },
     [update],
   );
@@ -194,11 +236,12 @@ export function FadingArt({ game, games, sharp = true, className }: { game: Game
     const go = () => {
       last.current = performance.now();
       update();
+      warm(keyOf(appId, "full"));
     };
     if (wait > 0) later.current = window.setTimeout(go, wait);
     else go();
     return () => clearTimeout(later.current);
-  }, [appId, update]);
+  }, [appId, update, warm]);
 
   useEffect(() => {
     const timers = REACH.map(([ms, n]) => setTimeout(() => setReach(n), ms));
@@ -210,12 +253,23 @@ export function FadingArt({ game, games, sharp = true, className }: { game: Game
 
   useEffect(() => {
     if (!sharp) return;
-    const near = [0, 1, -1].map((d) => games[(at + d + games.length) % games.length]?.appId).filter((id) => id !== undefined);
-    // Saem da memória as nítidas que não são mais do jogo, dos vizinhos nem estão na tela.
-    const add = (id: number) => setFulls((all) => (all.has(id) && [...all].every((f) => near.includes(f)) ? all : new Set([...[...all].filter((f) => near.includes(f) || uses(f)), id])));
-    const timers = [setTimeout(() => add(near[0]), LANDED), ...near.slice(1).map((id, i) => setTimeout(() => add(id), LANDED + QUIET[i]))];
+    const n = games.length;
+    const step = (((at - course.current.at) % n) + n) % n;
+    if (step) course.current = { at, way: step * 2 <= n ? 1 : -1 };
+    const { way } = course.current;
+    const order = [0, ...Array.from({ length: ahead }, (_, i) => (i + 1) * way), ...Array.from({ length: behind }, (_, i) => -(i + 1) * way)];
+    const close = [...new Set(order.map((d) => games[(((at + d) % n) + n) % n]?.appId).filter((id) => id !== undefined))];
+    // Saem da memória as que ficaram longe, menos as que ainda aparecem.
+    const add = (id: number) =>
+      setFulls((all) => {
+        const next = new Set([...[...all].filter((f) => close.includes(f) || uses(f)), id]);
+        return next.size === all.size && [...next].every((f) => all.has(f)) ? all : next;
+      });
+    const missing = close.filter((id) => !els.current.has(keyOf(id, "full")));
+    const now = missing[0] === appId ? [setTimeout(() => add(appId), CATCH_UP)] : [];
+    const timers = [setTimeout(settle, LANDED), ...now, ...missing.slice(now.length).map((id, i) => setTimeout(() => add(id), LANDED + i * APIECE))];
     return () => timers.forEach(clearTimeout);
-  }, [at, games, sharp, uses]);
+  }, [at, appId, games, sharp, uses, ahead, behind, settle]);
 
   return (
     <span className={cn("absolute inset-0 isolate block overflow-hidden", className)} aria-hidden="true">

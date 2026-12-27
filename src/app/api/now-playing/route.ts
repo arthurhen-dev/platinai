@@ -1,19 +1,15 @@
 import { toPlaying } from "@/lib/playing";
 import { getRepo } from "@/lib/session";
 import { localMode } from "@/lib/env";
+import { openNow } from "@/lib/local/open-now";
 import { getPlaying } from "@/lib/steam/api";
-import { adminClient } from "@/lib/supabase/server";
 
 const TTL = 30_000;
 // Várias abas e aparelhos da mesma pessoa não multiplicam as consultas à Steam.
 const recent = new Map<string, { at: number; appId: number | null }>();
 
 async function playing(id: string, steamId: string) {
-  if (localMode()) {
-    // O próprio programa registra a sessão a cada meio minuto enquanto o jogo está aberto.
-    const { data } = await adminClient().from("play_sessions").select("app_id").eq("user_id", id).eq("source", "live").gt("ended_at", new Date(Date.now() - 75_000).toISOString()).order("ended_at", { ascending: false }).limit(1);
-    return (data?.[0]?.app_id as number | undefined) ?? null;
-  }
+  if (localMode()) return openNow(id);
   const hit = recent.get(id);
   if (hit && Date.now() - hit.at < TTL) return hit.appId;
   if (recent.size > 5000) recent.clear();

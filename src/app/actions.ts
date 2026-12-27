@@ -6,6 +6,7 @@ import { revalidatePath } from "next/cache";
 import { cookies } from "next/headers";
 import { z } from "zod";
 import { localMode } from "@/lib/env";
+import { forget } from "@/lib/fundos";
 import { overview } from "@/lib/progress";
 import type { Repo } from "@/lib/repo";
 import { DEMO_COOKIE, getRepo } from "@/lib/session";
@@ -173,6 +174,7 @@ export async function deleteAccount(confirmation: string): Promise<ActionResult>
       if (again) return { ok: false, error: "Não foi possível excluir os dados. Tente novamente." };
       // A lista lida da página da Steam no login fica em um arquivo ao lado do banco.
       await rm(path.join(local.dir, "biblioteca.json"), { force: true }).catch(() => {});
+      await forget(local.dir).catch(() => {});
       return { ok: true };
     }
     const { error } = await adminClient().auth.admin.deleteUser(id);

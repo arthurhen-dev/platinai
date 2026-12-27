@@ -74,7 +74,7 @@ const LOCAL: Part[] = [
   },
   {
     title: "Armazenamento",
-    items: ["Somente neste PC, na pasta %APPDATA%\\Platify.", "Não há conta nem cópia na internet."],
+    items: ["Somente neste PC, na pasta %APPDATA%\\Platify, com as imagens de fundo dos jogos.", "Não há conta nem cópia na internet."],
   },
   {
     title: "Serviços externos",
