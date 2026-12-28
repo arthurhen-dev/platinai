@@ -1,0 +1,315 @@
+{
+  "appId": 678950,
+  "name": "DRAGON BALL FighterZ",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem de 130 a 150 horas. O modo História, o Arcade e os 200 Desafios de Combo levam de 20 a 30; o resto vai para os 20 milhões de zeni e os 530.000 PB online. Não há conquistas perdíveis. As da Arena podem demorar mais que o indicado para aparecer.",
+  "playthroughs": null,
+  "estHours": 140,
+  "stages": [
+    {
+      "title": "Saguão e treino",
+      "body": "Converse com os personagens do saguão para concluir os tutoriais de missão. Depois, faça os tutoriais de batalha, uma partida local e o torneio contra a CPU.",
+      "achievements": [
+        "ACHIEVEMENT034",
+        "ACHIEVEMENT035",
+        "ACHIEVEMENT014",
+        "ACHIEVEMENT012",
+        "ACHIEVEMENT013",
+        "ACHIEVEMENT015"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Modo História",
+      "body": "Conclua os três arcos com a mesma equipe e enfrente os inimigos opcionais. No último arco, use a Androide 21 e as habilidades de experiência para chegar ao nível 40.",
+      "achievements": [
+        "ACHIEVEMENT005",
+        "ACHIEVEMENT011",
+        "ACHIEVEMENT010",
+        "ACHIEVEMENT008",
+        "ACHIEVEMENT006",
+        "ACHIEVEMENT007",
+        "ACHIEVEMENT009",
+        "ACHIEVEMENT033"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Arcade",
+      "body": "Conclua os três percursos na dificuldade normal e obtenha o ranking S no Percurso Estilo Cobra, que tem somente três lutas.",
+      "achievements": [
+        "ACHIEVEMENT001",
+        "ACHIEVEMENT004",
+        "ACHIEVEMENT002",
+        "ACHIEVEMENT003"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios de Combo",
+      "body": "Faça os oito primeiros desafios dos 24 personagens e complete com os do número 9. Cada um rende 5.000 zeni.",
+      "achievements": [
+        "ACHIEVEMENT016",
+        "ACHIEVEMENT017",
+        "ACHIEVEMENT018"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Partidas online",
+      "body": "Conclua as partidas ranqueadas, casuais e da Arena. O resultado só importa para os 530.000 PB. Combine com amigos as partidas da Arena, porque a contagem delas pode atrasar.",
+      "achievements": [
+        "ACHIEVEMENT019",
+        "ACHIEVEMENT020",
+        "ACHIEVEMENT021",
+        "ACHIEVEMENT027",
+        "ACHIEVEMENT023",
+        "ACHIEVEMENT028",
+        "ACHIEVEMENT024",
+        "ACHIEVEMENT025",
+        "ACHIEVEMENT031",
+        "ACHIEVEMENT026",
+        "ACHIEVEMENT029",
+        "ACHIEVEMENT022"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Zeni",
+      "body": "Com as outras conquistas prontas, repita o modo História na dificuldade difícil com três habilidades de zeni até somar 20 milhões.",
+      "achievements": [
+        "ACHIEVEMENT030",
+        "ACHIEVEMENT032"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT001": {
+      "how": "No Arcade, vença as 3 lutas do Percurso Estilo Cobra, na dificuldade normal. É o mais curto e também serve para o ranking S.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT002": {
+      "how": "No Arcade, conclua o Percurso Espaçonave com Gravidade Extrema na dificuldade normal. Troque de lutador antes que a vida de um deles acabe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT003": {
+      "how": "No Arcade, conclua o Percurso Câmara Hiperbólica do Tempo, o mais longo dos três, na dificuldade normal. Repetir o ataque leve faz combos automáticos e resolve a maior parte das lutas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT004": {
+      "how": "Faça no Percurso Estilo Cobra, que tem somente 3 lutas. Duas notas S e uma A já resultam em S no total.",
+      "steps": [
+        "Escolha a dificuldade normal.",
+        "Ataque com combos leves repetidos, sem direção.",
+        "Troque de lutador para manter a vida alta.",
+        "Finalize o último oponente com um Ataque Meteoro."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT005": {
+      "how": "Desbloqueada ao concluir o primeiro arco do modo História, o Arco do Super Guerreiro. Suba o nível dos mesmos três lutadores durante o arco.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT006": {
+      "how": "Desbloqueada ao concluir o segundo arco do modo História, o Arco do Guerreiro Inimigo, liberado depois do primeiro.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT007": {
+      "how": "Desbloqueada ao concluir o terceiro arco do modo História, o Arco da Androide 21. A própria Androide 21 entra na equipe nesse arco, já no nível 31.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT008": {
+      "how": "É o nível do lutador no modo História, mostrado acima da barra de vida. Use sempre os mesmos personagens e enfrente também os inimigos opcionais dos mapas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT009": {
+      "how": "Uma atualização passou a exigir três lutadores no nível 40. Mantenha os três na equipe ativa.",
+      "steps": [
+        "No Arco da Androide 21, coloque a Androide 21 na equipe, porque ela começa no nível 31.",
+        "Equipe até três habilidades Victory EXP Up.",
+        "Repita mapas do modo História até os três chegarem ao nível 40."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT010": {
+      "how": "O clone do Kid Boo aparece ao acaso no lugar de um inimigo comum dos mapas do modo História. Quanto mais inimigos derrotados no mapa, maior a chance.",
+      "steps": [
+        "Repita o mapa 5 do capítulo 5 do Arco do Super Guerreiro.",
+        "Derrote todos os inimigos, exceto o que fica mais ao sul e o chefe.",
+        "Se o clone não aparecer, reinicie o mapa."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT011": {
+      "how": "Desbloqueada na luta contra o clone de Goku, chefe do capítulo 2 do Arco do Super Guerreiro. A conversa começa sozinha durante a luta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT012": {
+      "how": "No saguão, abra Batalha Local e conclua uma partida contra a CPU, com qualquer equipe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT013": {
+      "how": "Em Batalha Local, crie um torneio contra a CPU e vença-o. O personagem usado não importa.",
+      "steps": [
+        "Escolha 1 jogador e 2 CPUs, com força 1.",
+        "Marque a seleção de personagem somente na primeira luta.",
+        "Defina uma vitória por luta e vença as partidas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT014": {
+      "how": "Em Treino, abra os tutoriais de batalha e conclua os 12. Os comandos aparecem na tela.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT015": {
+      "how": "No modo Treinamento, escolha Gohan (Jovem) e deixe as 5 barras de Ki cheias. O Kamehameha Pai e Filho com força total causa mais de 6.000 de dano sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT016": {
+      "how": "Em Treino, faça os Desafios de Combo. Cada personagem tem 10, em ordem de dificuldade; os três primeiros de 10 personagens já somam 30.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT017": {
+      "how": "Continue nos Desafios de Combo até 100. Fazer os cinco primeiros de 20 personagens evita os mais difíceis.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT018": {
+      "how": "São 240 desafios no jogo base, 10 para cada um dos 24 personagens. Faça do 1 ao 8 com todos e complete com o 9 até 200. O 10 pode ficar de fora.",
+      "steps": [
+        "Libere os personagens bloqueados antes de começar.",
+        "Assista à demonstração do combo no próprio menu.",
+        "Conclua os desafios 1 a 8 dos 24 personagens, que somam 192.",
+        "Complete os 8 restantes com os desafios 9 mais curtos."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT019": {
+      "how": "No saguão online, abra Partida Mundial, escolha Partida Ranqueada e jogue até o fim. Perder também conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT020": {
+      "how": "Conclua 10 Partidas Ranqueadas em Partida Mundial. O resultado não importa, desde que a luta termine.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT021": {
+      "how": "Conclua 20 Partidas Ranqueadas em Partida Mundial, com vitória ou derrota. Elas também somam PB para a conquista de 530.000.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT022": {
+      "how": "Vença Partidas Ranqueadas até somar 530.000 PB. Cada vitória rende cerca de 6.500 a 7.500. A partir de 200.000, derrotas tiram pontos, e mais ainda contra jogadores de posição inferior.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT023": {
+      "how": "Em Partida Mundial, escolha Partida Casual e conclua 10, com qualquer resultado.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT024": {
+      "how": "No saguão online, entre no grande círculo vermelho e conclua uma partida contra outra pessoa. Se a conquista não aparecer, continue jogando, porque ela costuma atrasar.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT025": {
+      "how": "Conclua 10 partidas no círculo da Arena. A contagem atrasa com frequência, e algumas pessoas precisaram de mais partidas que o indicado.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT026": {
+      "how": "No saguão online, escolha uma partida da Arena em andamento e assista até o fim. Entre em saguões cheios ou combine a luta com dois amigos, porque pode ser difícil encontrar uma.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT027": {
+      "how": "Em Partida Mundial, escolha Partida Casual e conclua uma, com qualquer resultado.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT028": {
+      "how": "Continue nas Partidas Casuais da Partida Mundial até 20. Perder também conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT029": {
+      "how": "No saguão online, abra o Canal de Replays e inicie qualquer luta, como as dos melhores jogadores. Durante o replay, abra os Selos Z (Y no controle de Xbox), escolha um e confirme com LB ou RB.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT030": {
+      "how": "Conta todo o zeni recebido, mesmo o já gasto. Cada Desafio de Combo paga 5.000, e a missão diária, 2.000. O restante vem de repetir o modo História na dificuldade difícil.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT031": {
+      "how": "Conclua 20 partidas no círculo da Arena. A contagem pode falhar: há relatos de liberação somente entre 40 e 50 partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT032": {
+      "how": "É a mais demorada: cerca de 110 horas de lutas repetidas. O método indicado rende por volta de 180.000 por hora.",
+      "steps": [
+        "Termine o modo História e comece de novo na dificuldade difícil.",
+        "No mapa 15 do capítulo 8 do terceiro arco, obtenha três habilidades Victory Zeni Up Lv. 6.",
+        "Leve três lutadores ao nível 100 e equipe as três habilidades.",
+        "Repita esse mesmo mapa com combos leves."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT033": {
+      "how": "Conta todo o zeni recebido, mesmo o já gasto. O modo História é a fonte principal; os 200 Desafios de Combo, a 5.000 cada, já somam 1 milhão sozinhos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT034": {
+      "how": "No saguão, converse com os personagens que têm uma missão. Desbloqueada ao concluir o primeiro tutorial de missão.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT035": {
+      "how": "Abra a lista de missões no saguão, com RB, e escolha uma para ir direto ao local. Conclua sete, conversando com cada personagem e abrindo o modo que ele explica.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/dragon-ball-fighterz-trophy-guide-roadmap/",
+      "title": "PowerPyx: Dragon Ball FighterZ Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/dragon-ball-fighterz-fastest-zeni-farming-method/",
+      "title": "PowerPyx: Dragon Ball FighterZ Fastest Zeni Farming Method"
+    },
+    {
+      "url": "https://gameranx.com/features/id/136368/article/dragon-ball-fighterz-how-to-farm-zeni-fast-farming-guide/",
+      "title": "Gameranx: How To Farm Zeni Fast"
+    },
+    {
+      "url": "https://gameranx.com/features/id/136371/article/dragon-ball-fighterz-how-to-unlock-all-trophies-collectibles-guide/",
+      "title": "Gameranx: How To Unlock All Trophies"
+    }
+  ]
+}

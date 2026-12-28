@@ -903,16 +903,12 @@ html:not([data-pad]) .cine-cartao:is(:hover, :focus-visible),
 }
 
 /* ───── Controle ───── */
+[data-theme="estacao"] {
+  --luz-perto: rgb(108 184 255 / 0.75);
+  --luz-longe: rgb(0 124 232 / 0.7);
+  --luz-sobre: rgb(108 184 255 / 0.2);
+}
 [data-theme="estacao"][data-pad] {
-  & :focus,
-  & label:has(> input.sr-only:focus),
-  & [data-linha]:has([data-estica]:focus) {
-    outline: 2px solid #6cb8ff;
-    outline-offset: 3px;
-  }
-  & :is([data-estica], .cine-cartao, [data-i]):focus {
-    outline: none;
-  }
   & .cine-cartao:focus .salta {
     scale: 1.045;
     translate: none;

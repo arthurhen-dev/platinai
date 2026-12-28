@@ -1,0 +1,398 @@
+{
+  "appId": 624270,
+  "name": "The Painscreek Killings",
+  "updatedAt": "2026-12-28",
+  "summary": "Uma partida completa e uma segunda, de poucos minutos, cobrem as 33 conquistas. A investigação leva de 10 a 20 horas. Somente o final You're Fired pode ser perdido na partida, porque exige progresso baixo. O mais trabalhoso é achar todos os diários, cartas e chaves.",
+  "playthroughs": 2,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Chegada e demissão",
+      "body": "Conclua o tutorial na ponte. Saia da cidade em seguida para ver o final da demissão e inicie uma nova partida para a investigação completa.",
+      "achievements": [
+        "Tutorial Completed",
+        "You're Fired"
+      ],
+      "warnings": [
+        "O final You're Fired exige progresso baixo. Uma nova partida substitui os itens da anterior, segundo relato de jogador."
+      ]
+    },
+    {
+      "title": "Posto do xerife, Ann's Inn e igreja",
+      "body": "Reviste o posto do xerife e abra o arquivo com o código 7741. Pegue a slim jim na igreja e abra o carro de Steve Moss.",
+      "achievements": [
+        "James Howard's Story",
+        "The Secret Lies With Her",
+        "Guest's Lost Cap",
+        "Matthew Brooks' Story"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Mansão dos Roberts",
+      "body": "Comece pela sala de segurança, que guarda as chaves dos quartos. Siga para o quarto de Trisha, a sala de chá, o quarto principal e o escritório.",
+      "achievements": [
+        "Mary Martinez's Story",
+        "Trisha Roberts' Story",
+        "Vivian Roberts' Story",
+        "Charles Roberts' Story"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Hospital e casas",
+      "body": "Pegue as chaves da casa dos Tyler, do quarto 203 e do porão no hospital. Leve o martelo do porão para as casas de Bernard e dos Tyler.",
+      "achievements": [
+        "Dying Man's Letter",
+        "Bernard Hopkin's Story",
+        "Bloody Knife",
+        "Dorothy Patterson's Story",
+        "Wanda Tyler's Story",
+        "Derrick Tyler's Story",
+        "Andrew Reed's Story",
+        "Oliver Gibson's Story",
+        "Steve Moss' Story"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Cabana de caça, jardim e cemitério",
+      "body": "Use a chave do quarto de Trisha para entrar na cabana. Abra a sala oculta, volte ao jardim da mansão e desça pelo poço. Com o medalhão do fundo, abra a caixa de Sofia na casa de Dorothy. Termine com a pá no cemitério.",
+      "achievements": [
+        "Scott Brooks' Story",
+        "Scott's Secrets",
+        "The Hidden Truth",
+        "Here Lies Sofia",
+        "Best Friends Forever",
+        "Sofia Miller's Story"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Coleções completas",
+      "body": "Confira as listas do menu antes de subir ao sótão da igreja. O jogo salva somente ao entrar em uma nova área ou ao sair para o menu.",
+      "achievements": [
+        "All Tools Found",
+        "All Newspaper Articles Found",
+        "All Keys Found",
+        "All Letters Found"
+      ],
+      "warnings": [
+        "Pegue as cartas do sótão antes de ouvir a fita, porque ela inicia a perseguição."
+      ]
+    },
+    {
+      "title": "Finais",
+      "body": "Salve pelo menu e ouça a fita no sótão da igreja. Obtenha primeiro o final ruim, use Continuar e repita a sequência para os demais. Deixe o final correto com 100% por último.",
+      "achievements": [
+        "Missing Journalist",
+        "Case Unsolved",
+        "Truth Revealed",
+        "Completionist"
+      ],
+      "warnings": [
+        "Depois que a fita toca, a cidade não pode mais ser explorada. Salve e saia para o menu antes de ouvi-la."
+      ]
+    }
+  ],
+  "achievements": {
+    "Tutorial Completed": {
+      "how": "No início do jogo, atravesse a ponte e corra com a tecla Shift.",
+      "missable": false,
+      "online": false
+    },
+    "You're Fired": {
+      "how": "Inicie uma partida, volte para o carro vermelho e saia da cidade sem investigar. Qualquer resposta sobre o culpado e a arma serve. Faça isso antes da investigação completa, porque uma nova partida apaga o save.",
+      "missable": true,
+      "when": "Somente enquanto o progresso estiver baixo. Depois disso, exige iniciar uma nova partida.",
+      "online": false
+    },
+    "James Howard's Story": {
+      "how": "No posto do xerife, leia o diário de 1995 na gaveta inferior da mesa do escritório.",
+      "missable": false,
+      "online": false
+    },
+    "The Secret Lies With Her": {
+      "how": "Abra o carro preto de Steve Moss, em frente à Ann's Inn, e examine a foto de Sofia. A ferramenta slim jim, que abre o carro, está no depósito da igreja.",
+      "missable": false,
+      "online": false
+    },
+    "Guest's Lost Cap": {
+      "how": "Na Ann's Inn, entre no quarto 202 e pegue o boné atrás do armário.",
+      "missable": false,
+      "online": false
+    },
+    "Dying Man's Letter": {
+      "how": "No 2º andar do hospital, entre no quarto 205. A carta está no canto, no vão entre o armário e a parede externa. Ela não conta para a conquista de todas as cartas.",
+      "missable": false,
+      "online": false
+    },
+    "Matthew Brooks' Story": {
+      "how": "Leia os três diários de Matthew na igreja. A chave da igreja fica do lado de fora.",
+      "steps": [
+        "1971: caixa de papelão no armário do quarto do 2º andar.",
+        "1975: gaveta do criado-mudo esquerdo do mesmo quarto.",
+        "1995: gaveta superior da mesa do escritório do 2º andar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Charles Roberts' Story": {
+      "how": "Leia os cinco diários de Charles na mansão.",
+      "steps": [
+        "1974-1 e 1974-2: sala oculta do escritório. Na estante, mova o 4º livro a partir da direita, o 6º a partir da esquerda e o 3º a partir da direita.",
+        "1993: sofá vermelho da galeria do 1º andar.",
+        "1995-1: cofre oculto da galeria. O código está no baú de Sofia, na casa de Dorothy.",
+        "1995-2: gaveta central da mesa do escritório, com o código KQBK."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Vivian Roberts' Story": {
+      "how": "Leia os três diários de Vivian no 2º andar da mansão.",
+      "steps": [
+        "1972: gaveta superior do móvel com abajur verde, na sala de chá. A chave está na sala de segurança.",
+        "1994: armário à direita da cama do quarto principal, com acesso pela sala de chá.",
+        "1995: gaveta central da mesa da sala de chá. A chave está na mesa do escritório de Bernard."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Trisha Roberts' Story": {
+      "how": "Leia os três diários de Trisha na mansão.",
+      "steps": [
+        "1989: closet do quarto de Trisha, no 2º andar. A chave está na sala de segurança. O diário traz os 5 dígitos da porta do escritório.",
+        "1993: prateleira do galpão do jardim. O código está no cofre do quarto de Scott, na igreja.",
+        "1994: gaveta inferior do criado-mudo direito do quarto. A chave está na área trancada do jardim."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Mary Martinez's Story": {
+      "how": "Leia os dois diários de Mary na mansão.",
+      "steps": [
+        "1993: sobre uma máquina de lavar, na lavanderia do 1º andar.",
+        "1995: gaveta inferior direita do armário do quarto da empregada, no 2º andar. Leia o bilhete na porta para entrar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Bernard Hopkin's Story": {
+      "how": "Leia os quatro diários na casa de Bernard, no 2º andar. A chave da casa está na mansão.",
+      "steps": [
+        "1994: terceira gaveta à direita da mesa do escritório.",
+        "1995-1: gaveta inferior da mesa pequena do quarto. A chave do quarto está no porão do hospital.",
+        "1995-2: criado-mudo ao lado da cama.",
+        "1995-3: gaveta central da mesa do escritório. O código vem da posição dos dardos na foto da caixa de correio 201 da Ann's Inn."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Bloody Knife": {
+      "how": "Na casa de Bernard, vá ao escritório e use o martelo para tirar os pregos da tábua manchada de sangue no piso. O martelo está no depósito do porão do hospital.",
+      "missable": false,
+      "online": false
+    },
+    "Dorothy Patterson's Story": {
+      "how": "Leia os cinco diários de Dorothy.",
+      "steps": [
+        "1973: criado-mudo direito do quarto de Dorothy na mansão. A chave está na sala de segurança.",
+        "1995-1: segunda gaveta da mesa do mesmo quarto.",
+        "1975: gaveta superior direita da mesa do escritório da casa de Dorothy. A chave está no criado-mudo de Trisha.",
+        "1995-2: gaveta do criado-mudo do quarto 203 do hospital. A chave está na sala do Dr. Johnson.",
+        "1995-3: criado-mudo do quarto do 2º andar da casa de Dorothy."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Sofia Miller's Story": {
+      "how": "Na casa de Dorothy Patterson, abra a caixa de Sofia na prateleira do quarto do 2º andar com o código 0526 e leia o diário de 1975. O código está gravado no medalhão do fundo do poço da mansão.",
+      "missable": false,
+      "online": false
+    },
+    "Wanda Tyler's Story": {
+      "how": "Leia os três diários de Wanda. A chave da casa dos Tyler está no hospital.",
+      "steps": [
+        "1974: caixa de papelão no armário ao lado da porta do quarto dela, no 2º andar da casa.",
+        "1981: gaveta emperrada do criado-mudo do quarto. Abra com o martelo do porão do hospital.",
+        "1995: móvel pequeno no canto do quarto 102 do hospital, no 1º andar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Derrick Tyler's Story": {
+      "how": "Leia os três diários de Derrick.",
+      "steps": [
+        "1990: caixa de papelão no quarto dele, no 2º andar da casa dos Tyler.",
+        "1995: gaveta inferior do armário ao lado da porta do mesmo quarto.",
+        "1993: caixa vermelha com tampa de madeira, na garagem da mansão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Andrew Reed's Story": {
+      "how": "Na casa de Andrew Reed, leia o diário de 1994 na prateleira do cômodo do 2º andar. Obtenha o acesso à casa na Ann's Inn.",
+      "missable": false,
+      "online": false
+    },
+    "Oliver Gibson's Story": {
+      "how": "Na loja Oliver's Photography, leia o diário de 1996 na gaveta inferior da mesa de trabalho do escritório. Uma mensagem no telefone da Ann's Inn indica quem tem a chave reserva.",
+      "missable": false,
+      "online": false
+    },
+    "Steve Moss' Story": {
+      "how": "Leia os cinco diários do detetive Steve Moss.",
+      "steps": [
+        "1997-1: banco do passageiro do carro dele, em frente à Ann's Inn.",
+        "1997-2: gaveta superior da mesa do quarto 201 da Ann's Inn. A chave está no quarto principal da mansão.",
+        "1997-3: canto do piso do necrotério, no porão do hospital.",
+        "1997-4: porta-luvas do carro.",
+        "1997-5: caixa de correio 201, na recepção da Ann's Inn. A chave está no bueiro da estrada."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Scott Brooks' Story": {
+      "how": "Leia os seis diários de Scott, na igreja e na cabana de caça.",
+      "steps": [
+        "1985: gaveta superior da mesa do quarto dele na igreja.",
+        "1990: cofre atrás do pôster do mesmo quarto. O código é a data no avião de madeira.",
+        "1993-1: gaveta da mesa com gramofone na cabana. A chave da cabana está no quarto de Trisha.",
+        "1993-2: baú de Scott, no depósito da igreja. A chave está na cabana.",
+        "1994: prateleira do porão da cabana.",
+        "1995: mesa da sala oculta do porão da cabana."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Scott's Secrets": {
+      "how": "Na cabana de caça, desça ao porão e abra a sala oculta de Scott. A pista está em um livro da própria cabana.",
+      "missable": false,
+      "online": false
+    },
+    "The Hidden Truth": {
+      "how": "Na sala oculta do porão da cabana de caça, leia o diário de Scott de 1995, na gaveta direita do meio da mesa.",
+      "missable": false,
+      "online": false
+    },
+    "Here Lies Sofia": {
+      "how": "Abra o jardim trancado da mansão, desça pelo poço e chegue ao fundo. A chave do portão está na sala oculta da cabana de caça.",
+      "missable": false,
+      "online": false
+    },
+    "Best Friends Forever": {
+      "how": "No cemitério, use a pá no chão ao lado da pedra grande do canto para desenterrar a cápsula do tempo e pegar a foto. A pá está na loja Oliver's Photography.",
+      "missable": false,
+      "online": false
+    },
+    "All Tools Found": {
+      "how": "Reúna as ferramentas. Se a conquista não aparecer, salve, saia e carregue o jogo de novo.",
+      "steps": [
+        "Slim jim: depósito da igreja.",
+        "Martelo: depósito do porão do hospital.",
+        "Pá e chave inglesa: loja Oliver's Photography.",
+        "Medalhão: fundo do poço, no jardim trancado da mansão.",
+        "Lanterna: há unidades na Ann's Inn, no hospital, na mansão e no posto do xerife."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "All Newspaper Articles Found": {
+      "how": "Leia os dez jornais.",
+      "steps": [
+        "Posto do xerife: mesa do escritório e mural da parede.",
+        "Ann's Inn: balcão da recepção.",
+        "Igreja: banco do salão e mesa do escritório de Matthew.",
+        "Hospital: criado-mudo do quarto 203.",
+        "Mansão: balcão do bar no 2º andar, mesa do fax no 1º andar e caixa de papelão na sala oculta do escritório.",
+        "Casa de Dorothy: criado-mudo do quarto trancado."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "All Keys Found": {
+      "how": "Pegue todas as chaves da cidade. Se a conquista não aparecer, salve, saia e carregue o jogo de novo.",
+      "steps": [
+        "Posto do xerife: chave do portão antigo e chave do carro.",
+        "Exterior: chave da igreja e chave do século XIX, no bueiro da estrada.",
+        "Ann's Inn: chaves dos quartos.",
+        "Hospital: registros médicos, quarto 203, casa dos Tyler e chaves do porão.",
+        "Mansão: sala de segurança, quarto principal, quarto de Trisha e jardim.",
+        "Cabana de caça: baú de Scott, chave em cruz, portão do jardim e caixa de música."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "All Letters Found": {
+      "how": "Reúna as 33 cartas e documentos. As mais esquecidas estão nos passos abaixo.",
+      "steps": [
+        "Posto do xerife: laudo não divulgado do legista, no arquivo de código 7741.",
+        "Mansão: carta de agradecimento no móvel do fax, carta de Scott na caixa de música de Trisha e testamento no cofre da galeria.",
+        "Hospital: ameaça a Henry, na gaveta da sala do Dr. Johnson.",
+        "Parquinho: presente de Sofia, na caixa do toco de árvore.",
+        "Cemitério: confissão de Derrick, na cápsula do tempo.",
+        "Sótão da igreja: cartas de Calvin e de Sofia. Pegue as duas antes de ouvir a fita."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Missing Journalist": {
+      "how": "No sótão da igreja, ouça a fita de áudio para iniciar a perseguição e deixe o assassino alcançar Janet. Depois, carregue o jogo e tente de novo para os outros finais.",
+      "missable": false,
+      "online": false
+    },
+    "Case Unsolved": {
+      "how": "Com mais da metade das pistas, vá até o carro e saia da cidade. Aponte o culpado ou a arma errada.",
+      "missable": false,
+      "online": false
+    },
+    "Truth Revealed": {
+      "how": "Ouça a fita no sótão da igreja, siga a figura feminina que mostra o caminho e escape do assassino. No fim, aponte Matthew Brooks como culpado e o machado como arma.",
+      "missable": false,
+      "online": false
+    },
+    "Completionist": {
+      "how": "Reúna 100% dos diários, cartas, jornais, chaves e ferramentas. Depois, escape na sequência final e aponte Matthew Brooks e o machado.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1370429119",
+      "title": "Comunidade da Steam: guia de Innocentive"
+    },
+    {
+      "url": "https://steamcommunity.com/app/624270/discussions/0/1620599015897795583",
+      "title": "Comunidade da Steam: All Letters Found Help"
+    },
+    {
+      "url": "https://steamcommunity.com/app/624270/discussions/0/3277925755448141233",
+      "title": "Comunidade da Steam: All tools, diaries, keys"
+    },
+    {
+      "url": "https://steamcommunity.com/app/624270/discussions/0/1488866180592398477",
+      "title": "Comunidade da Steam: Dying Man's Letter"
+    },
+    {
+      "url": "https://steamcommunity.com/app/624270/discussions/0/1694919808756903777",
+      "title": "Comunidade da Steam: Dorothy Patterson's Story"
+    },
+    {
+      "url": "https://steamcommunity.com/app/624270/discussions/0/4760955978895118540",
+      "title": "Comunidade da Steam: pistas de locais"
+    },
+    {
+      "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/ThePainscreekKillings",
+      "title": "TV Tropes: The Painscreek Killings"
+    },
+    {
+      "url": "https://www.mobygames.com/game/114073",
+      "title": "MobyGames: The Painscreek Killings"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3306340884",
+      "title": "Guia da comunidade Steam: The most complete walkthrough"
+    }
+  ]
+}

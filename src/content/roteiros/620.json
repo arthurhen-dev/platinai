@@ -1,0 +1,427 @@
+{
+  "appId": 620,
+  "name": "Portal 2",
+  "updatedAt": "2026-12-28",
+  "summary": "A campanha individual e a cooperativa somam de 15 a 30 horas. Nenhuma conquista é perdível, porque capítulos e câmaras podem ser repetidos. Mais de 20 exigem um parceiro, e uma delas pede um amigo que nunca jogou o modo cooperativo. As mais difíceis são Ainda Vivos e Esmaga TV.",
+  "playthroughs": 1,
+  "estHours": 25,
+  "stages": [
+    {
+      "title": "Capítulos 1 a 3",
+      "body": "Siga a história. Na Câmara 06 do capítulo 2 há três conquistas: o cubo no botão, a torreta na placa e o rádio. Na 07, leve o Cubo Companheiro até o elevador. Treine a Câmara 10 do capítulo 3 para o limite de 70 segundos.",
+      "achievements": [
+        "ACH.SURVIVE_CONTAINER_RIDE",
+        "ACH.WAKE_UP",
+        "ACH.LASER",
+        "ACH.BOX_HOLE_IN_ONE",
+        "ACH.CLEAN_UP",
+        "ACH.LAUNCH_TURRET",
+        "ACH.SAVE_CUBE",
+        "ACH.SPEED_RUN_LEVEL",
+        "ACH.BRIDGE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Capítulos 4 e 5",
+      "body": "Durante a fuga, entre na sala que GLaDOS indica antes de seguir Wheatley. Na fábrica de torretas, salve a torreta da esteira e fique no lugar da torreta modelo.",
+      "achievements": [
+        "ACH.BREAK_OUT",
+        "ACH.REENTER_TEST_CHAMBERS",
+        "ACH.SAVE_REDEMPTION_TURRET",
+        "ACH.NOT_THE_DROID",
+        "ACH.STALEMATE_ASSOCIATE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Capítulos 6 e 7",
+      "body": "Na Aperture antiga, procure as portas vitrificadas, o cais vazio e o retrato escondido. Agarre o cubo azul no ar na terceira câmara do capítulo 6.",
+      "achievements": [
+        "ACH.CATCH_CRAZY_BOX",
+        "ACH.A3_DOORS",
+        "ACH.NO_BOAT",
+        "ACH.ADDICTED_TO_SPUDS",
+        "ACH.BLUE_GEL",
+        "ACH.PORTRAIT",
+        "ACH.ORANGE_GEL",
+        "ACH.WHITE_GEL"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Capítulos 8 e 9",
+      "body": "Fique parado na primeira câmara de Wheatley e quebre os monitores de todas as câmaras. No capítulo 9, volte e pule no poço. Se faltar algo, use a seleção de capítulo.",
+      "achievements": [
+        "ACH.DEFIANT",
+        "ACH.TRIVIAL_TEST",
+        "ACH.BREAK_MONITORS",
+        "ACH.TRACTOR_BEAM",
+        "ACH.WHEATLEY_TRIES_TO",
+        "ACH.COMPLIANT",
+        "ACH.SHOOT_THE_MOON"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Cooperativo: percursos e gestos",
+      "body": "Jogue os cinco percursos com um parceiro fixo e comunicação por voz. Use os gestos sempre que forem liberados e faça um diante de uma câmera em cada percurso.",
+      "achievements": [
+        "ACH.HI_FIVE_YOUR_PARTNER",
+        "ACH.TEAM_BUILDING",
+        "ACH.ROCK_CRUSHES_ROBOT",
+        "ACH.PORTAL_TAUNT",
+        "ACH.FOUR_PORTALS",
+        "ACH.MASS_AND_VELOCITY",
+        "ACH.HUG_NAME",
+        "ACH.PARTNER_DROP",
+        "ACH.YOU_MONSTER",
+        "ACH.EXCURSION_FUNNELS",
+        "ACH.WITH_STYLE",
+        "ACH.NEW_BLOOD",
+        "ACH.TAUNTS",
+        "ACH.TAUNT_CAMERA"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Cooperativo: desafios e amigos",
+      "body": "Repita câmaras específicas para os desafios de tempo, portais e cubos. Complete o percurso 4 sem mortes em uma tentativa e procure o cubo escondido em outra. Termine com o iniciante e os três abraços.",
+      "achievements": [
+        "ACH.NICE_CATCH",
+        "ACH.SPEED_RUN_COOP",
+        "ACH.LIMITED_PORTALS",
+        "ACH.PARTY_OF_THREE",
+        "ACH.STAYING_ALIVE",
+        "ACH.SUMMER_SALE",
+        "ACH.TEACHER",
+        "ACH.SPREAD_THE_LOVE"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH.SURVIVE_CONTAINER_RIDE": {
+      "how": "Desbloqueada no início do capítulo 1, quando o contêiner de Wheatley bate na parede e você entra na antiga pista de testes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.WAKE_UP": {
+      "how": "Desbloqueada no fim do capítulo 1, quando Wheatley aciona os disjuntores e GLaDOS desperta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.LASER": {
+      "how": "Desbloqueada ao concluir a Câmara de Teste 01 do capítulo 2, a primeira com o laser.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.BOX_HOLE_IN_ONE": {
+      "how": "Na Câmara de Teste 06 do capítulo 2, coloque um portal na superfície inclinada à direita e outro no painel acima do botão. Acione o interruptor duas vezes: o cubo cai sobre o botão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.CLEAN_UP": {
+      "how": "Na Câmara de Teste 06 do capítulo 2, leve o rádio que cai com o lixo até a toca do Rat Man, acima dos painéis inclinados.",
+      "steps": [
+        "Acione o interruptor perto da saída e pegue o rádio no meio do lixo.",
+        "Volte ao início com ele na mão.",
+        "Coloque um portal na parede da esquerda, ao fundo, e outro onde a Placa Aérea de Fé lança você.",
+        "Salte na placa com o rádio e entre pela janela da sala escondida.",
+        "Leve o rádio até o fim da sala para captar o sinal."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH.LAUNCH_TURRET": {
+      "how": "Na Câmara de Teste 06 do capítulo 2, pegue a torreta que cai com o lixo e solte-a na Placa Aérea de Fé do início. A Câmara 15 do capítulo 3 é outra opção.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.SAVE_CUBE": {
+      "how": "Na Câmara de Teste 07 do capítulo 2, abra a saída e coloque um portal do lado de fora da porta. Volte, pegue o Cubo Companheiro do botão e atravesse o portal com ele até o elevador.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.SPEED_RUN_LEVEL": {
+      "how": "No capítulo 3, repita a Câmara de Teste 10 até decorar a sequência. O tempo começa ao entrar na câmara e termina quando o cubo toca o botão. O Modo Desafio reinicia mais rápido e também conta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.BRIDGE": {
+      "how": "Desbloqueada ao concluir a Câmara de Teste 11 do capítulo 3, a primeira com a Ponte de Luz Sólida.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.BREAK_OUT": {
+      "how": "Na Câmara de Teste 21, no capítulo 4, siga Wheatley pela abertura quando ele oferecer a fuga.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.REENTER_TEST_CHAMBERS": {
+      "how": "No capítulo 4, durante a fuga com Wheatley pelas passarelas, entre na sala à esquerda que GLaDOS anuncia como último teste, com plantas em volta da porta, e morra nela.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.SAVE_REDEMPTION_TURRET": {
+      "how": "No capítulo 5, na segunda esteira de redenção, a que leva ao incinerador, procure a torreta quase intacta com o laser aceso e pegue-a. Ela agradece e a conquista é desbloqueada.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.NOT_THE_DROID": {
+      "how": "No capítulo 5, na sala de controle das torretas, use portais para entrar onde Wheatley quebrou o vidro. Retire a torreta modelo do detector e fique no lugar dela até ser analisada.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.STALEMATE_ASSOCIATE": {
+      "how": "No fim do capítulo 5, no confronto com GLaDOS, pressione o botão de impasse quando a troca de núcleos travar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.CATCH_CRAZY_BOX": {
+      "how": "No capítulo 6, na terceira câmara, jogue Gel Repulsor sobre o cubo preso na caixa de vidro. Ele quica e quebra o vidro: agarre-o no ar. Salve antes e recarregue se ele tocar o chão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.A3_DOORS": {
+      "how": "No capítulo 6, use o interfone ao lado de seis portas de aço marcadas como \"Vitrified\", em dois grupos de três.",
+      "steps": [
+        "Suba pelo poço do elevador alto até a Estação de Bombeamento Alfa.",
+        "Use portais para ir à passarela oposta à entrada e acione os três interfones.",
+        "Na sala acima daquela em que está a batata com GLaDOS, entre pela passarela superior.",
+        "Suba nos móveis do canto esquerdo ao fundo e passe pela porta atrás do armário.",
+        "Acione os três interfones do corredor."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH.NO_BOAT": {
+      "how": "No capítulo 6, após as três últimas portas vitrificadas, saia pela abertura à direita e caminhe pelo cais até a boia salva-vidas com o nome Borealis.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.ADDICTED_TO_SPUDS": {
+      "how": "Perto do fim do capítulo 6, pegue a batata com GLaDOS no escritório do alto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.BLUE_GEL": {
+      "how": "Desbloqueada ao concluir as câmaras do Gel Repulsor (azul), no capítulo 6.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.PORTRAIT": {
+      "how": "No capítulo 7, após a primeira câmara do Gel Propulsor, atire um portal na parede atrás do portão trancado à esquerda e outro perto da passarela. Entre no escritório e olhe o retrato de Cave Johnson e Caroline.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.ORANGE_GEL": {
+      "how": "Desbloqueada ao concluir as câmaras do Gel Propulsor (laranja), no capítulo 7.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.WHITE_GEL": {
+      "how": "No capítulo 7, na primeira área do Gel Conversor (branco), cubra as torres com o gel, suba por portais até o alto da segunda e lance-se da plataforma inclinada para a passarela em frente.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.DEFIANT": {
+      "how": "Na primeira câmara de Wheatley, no capítulo 8, vá até o botão e fique parado, sem pressioná-lo. A conquista é desbloqueada em cerca de 30 segundos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.TRIVIAL_TEST": {
+      "how": "No capítulo 8, resolva a primeira câmara de Wheatley. Ele apresenta a mesma câmara de novo: resolva-a pela segunda vez.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.BREAK_MONITORS": {
+      "how": "No capítulo 8, quebre os 11 monitores de Wheatley. O monitor da armadilha no início do capítulo 9 não conta. Salve antes de cada um.",
+      "steps": [
+        "Câmaras 1, 2, 3 e 15: erga o cubo com o Funil de Excursão e lance-o no monitor. Na 3, faça isso na primeira seção.",
+        "Câmara 4: pegue a torreta atrás do botão e aponte-a para o monitor.",
+        "Câmara 5: quebre os dois monitores com cubos lançados pelo funil.",
+        "Câmara 6: lance-se contra o monitor com a Placa Aérea de Fé.",
+        "Câmaras 11 e 12: desvie o laser até o monitor com o cubo de redirecionamento.",
+        "Câmara 16: cubra só duas torretas com Gel Repulsor e use a que sobrar para atirar no monitor."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH.TRACTOR_BEAM": {
+      "how": "Desbloqueada ao concluir a Câmara de Teste 15 do capítulo 8.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.WHEATLEY_TRIES_TO": {
+      "how": "No início do capítulo 9, escape da armadilha: abra um portal na área branca à esquerda para o gel branco cair, deixe-o respingar no chão e abra o outro portal sob seus pés.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.COMPLIANT": {
+      "how": "No início do capítulo 9, depois de escapar da plataforma com espinhos, corra pela passarela até Wheatley chamar você de volta. Retorne e pule no poço quando ele pedir.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.SHOOT_THE_MOON": {
+      "how": "Desbloqueada ao concluir a história: na luta final, atire um portal na Lua quando o teto se abrir.",
+      "missable": false,
+      "online": false
+    },
+    "ACH.HI_FIVE_YOUR_PARTNER": {
+      "how": "Conclua o Percurso de Calibração, no início do modo cooperativo. O cumprimento com o parceiro é automático.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.TEAM_BUILDING": {
+      "how": "Conclua as 6 câmaras do percurso 1. O modo cooperativo aceita parceiro online ou tela dividida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.ROCK_CRUSHES_ROBOT": {
+      "how": "Libere o gesto de pedra, papel e tesoura no percurso 1. Repita com o parceiro até vencer 3 vezes seguidas. Só o vencedor recebe a conquista.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.PORTAL_TAUNT": {
+      "how": "Na sala central ou na Câmara 1 do percurso 1, coloque um portal na parede, espere o parceiro iniciar um gesto e atire o outro no chão embaixo dele.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.FOUR_PORTALS": {
+      "how": "Na Câmara 1 do percurso 1, coloque um portal no chão e outro no teto e entre em queda contínua. O parceiro coloca os dois portais dele no seu caminho, também no chão e no teto, para você passar pelos quatro.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.MASS_AND_VELOCITY": {
+      "how": "Conclua as 8 câmaras do percurso 2, liberado após o percurso 1.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.HUG_NAME": {
+      "how": "Conclua as 8 câmaras do percurso 3.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.PARTNER_DROP": {
+      "how": "Na Câmara 1 do percurso 3, estenda a ponte de luz sobre a gosma com um portal seu. Peça ao parceiro que faça um gesto no meio dela e mude o portal de lugar para a ponte sumir.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.YOU_MONSTER": {
+      "how": "Na Câmara 6 do percurso 3, posicionem uma Ponte de Luz Sólida entre você e a torreta e use o gesto de dança diante dela.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.EXCURSION_FUNNELS": {
+      "how": "Conclua as 9 câmaras do percurso 4.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.WITH_STYLE": {
+      "how": "Entre em um Funil de Excursão ou em queda contínua entre um portal no chão e outro no teto. Faça dois gestos antes de tocar o chão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.NEW_BLOOD": {
+      "how": "Conclua os cinco percursos cooperativos. O último é Géis de Mobilidade. A ordem não importa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.TAUNTS": {
+      "how": "Use cada um dos 8 gestos pelo menu, por conta própria. Eles são liberados ao longo dos percursos, e o oitavo vem no último. Nos gestos em dupla, só conta para quem inicia.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.TAUNT_CAMERA": {
+      "how": "Em cada um dos cinco percursos, pare diante de uma câmera de GLaDOS, como a do fim do percurso, e faça um gesto. O progresso é mantido entre partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.NICE_CATCH": {
+      "how": "Na Câmara 6 do percurso 2, aperte o botão para soltar o cubo assim que o parceiro acionar a Placa Aérea de Fé abaixo do duto: ele agarra o cubo no ar. Conta para os dois. Se o cubo se perder, reiniciem a câmara.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.SPEED_RUN_COOP": {
+      "how": "No percurso 2, repitam as Câmaras 1, 2, 3 e 4, as mais curtas, até concluir três delas em menos de 60 segundos cada. Não precisam ser seguidas. Combinem a posição dos portais antes de começar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.LIMITED_PORTALS": {
+      "how": "Na Câmara 3 do percurso 3, usem 3 portais na primeira sala e 2 na segunda, somando os dois jogadores. Se passarem de 5, reiniciem a câmara.",
+      "steps": [
+        "Na primeira sala, usem a ponte de luz e o duto para pegar a esfera e colocá-la no receptáculo.",
+        "Na segunda, atire um portal onde a ponte termina e o outro no teto, para a ponte ficar na vertical.",
+        "Saltem na Placa Aérea de Fé: o corpo bate na ponte vertical e cai na saída."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH.PARTY_OF_THREE": {
+      "how": "Na parte final da Câmara 9 do percurso 4, ao flutuar pelo funil em direção ao escritório do fundo, atire um portal na parede da esquerda para desviá-lo. Uma porta se abre e mostra o cubo. Os espinhos matam em seguida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.STAYING_ALIVE": {
+      "how": "Conclua as 9 câmaras do percurso 4 sem mortes de nenhum dos dois. Se alguém morrer, recomecem da Câmara 1. As mais perigosas são 3, 6, 8 e 9. Não tentem Festa a Três na mesma vez.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.SUMMER_SALE": {
+      "how": "Na Câmara 6 do percurso 5, não deixem o cubo se perder. Se isso ocorrer, reiniciem a câmara. O DLC Sixense MotionPack impede a conquista: desative-o.",
+      "steps": [
+        "Coloque um portal sob o duto do cubo e outro na superfície inclinada em frente à rampa.",
+        "Solte o cubo: ele atravessa, e o parceiro o agarra.",
+        "Mude os portais para as duas plataformas próximas à água, para o parceiro com o cubo passar e derrubar as torretas da saída.",
+        "Coloque um portal na superfície inclinada em frente à saída e lancem-se até a porta."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH.TEACHER": {
+      "how": "Conclua os cinco percursos, adicione à lista de amigos alguém que nunca jogou o modo cooperativo e convide essa pessoa para o Percurso de Calibração online. Tela dividida e parceiro aleatório não contam.",
+      "missable": false,
+      "online": true
+    },
+    "ACH.SPREAD_THE_LOVE": {
+      "how": "Conclua o modo cooperativo para liberar o gesto de abraço. Use-o com três amigos diferentes da sua lista da Steam, incluindo o parceiro da campanha.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://theportalwiki.com/wiki/Obtaining_portal_2_achievements",
+      "title": "Portal Wiki: Obtaining Portal 2 achievements"
+    },
+    {
+      "url": "https://achievements.fandom.com/wiki/Portal_2",
+      "title": "Achievements Wiki: Portal 2"
+    },
+    {
+      "url": "https://www.gamesradar.com/portal-2-achievements-and-trophies-guide/2",
+      "title": "GamesRadar: Portal 2 Achievements and Trophies Guide"
+    },
+    {
+      "url": "https://www.gamesradar.com/portal-2-achievements-and-trophies-guide/4",
+      "title": "GamesRadar: Co-Op Achievements and Trophies"
+    },
+    {
+      "url": "https://www.playstationlifestyle.net/?p=152812",
+      "title": "PlayStation LifeStyle: Portal 2 Trophy Guide"
+    },
+    {
+      "url": "https://www.uhs-hints.com/uhsweb/hints/portal2/2174",
+      "title": "UHS: Portal 2 Achievement List"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Portal-2/walkthrough/5",
+      "title": "TrueAchievements: Portal 2 Walkthrough"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Portal-2/walkthrough",
+      "title": "TrueAchievements: Portal 2 Walkthrough (visão geral)"
+    }
+  ]
+}

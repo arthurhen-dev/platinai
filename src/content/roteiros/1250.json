@@ -1,0 +1,1872 @@
+{
+  "appId": 1250,
+  "name": "Killing Floor",
+  "updatedAt": "2026-12-28",
+  "summary": "São 285 conquistas, e mais da metade pede vitória em cada mapa nas quatro dificuldades, até Hell on Earth. Nenhuma é perdível: as de Natal, Circo e Halloween valem o ano todo desde 2014. Duas dependem de fatores externos: o machado de Dwarfs!?, com falha conhecida, e um personagem de pré-venda.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Mapas clássicos em Normal e Hard",
+      "body": "Use um servidor que aceite conquistas ou hospede a partida: comandos e mutators não aprovados desligam o progresso. Comece por West London em Normal e siga para Hard com a equipe formada. A descrição pede duração Long, de 10 ondas.",
+      "achievements": [
+        "WinWestLondonNormal",
+        "WinManorNormal",
+        "WinBioticsLabNormal",
+        "WinFarmNormal",
+        "WinOfficesNormal",
+        "WinAllMapsNormal",
+        "WinWestLondonHard",
+        "WinManorHard",
+        "WinFarmHard",
+        "WinOfficesHard",
+        "WinBioticsLabHard",
+        "WinAllMapsHard",
+        "WinFoundryNormal",
+        "WinFoundryHard",
+        "WinAsylumNormal",
+        "WinAsylumHard",
+        "WinWyreNormal",
+        "WinWyreHard",
+        "WinAll3SummerMapsNormal",
+        "WinAll3SummerMapsHard",
+        "WinBiohazardNormal",
+        "WinBiohazardHard",
+        "WinCrashNormal",
+        "WinCrashHard",
+        "WinDepartedNormal",
+        "WinDepartedHard",
+        "WinFilthsCrossNormal",
+        "WinFilthsCrossHard",
+        "WinHospitalHorrorsNormal",
+        "WinHospitalHorrorsHard",
+        "WinIcebreakerNormal",
+        "WinIcebreakerHard",
+        "WinMountainPassNormal",
+        "WinMountainPassHard",
+        "WinSuburbiaNormal",
+        "WinSuburbiaHard",
+        "WinWaterworksNormal",
+        "WinWaterworksHard",
+        "CompleteNewAchievementsNormal",
+        "CompleteNewAchievementsHard",
+        "WinSantasEvilLairNormal",
+        "WinSantasEvilLairHard",
+        "WinSideshowNormal",
+        "WinSideshowHard",
+        "Achievement133",
+        "Achievement134",
+        "Achievement137"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Perks, contagens e armas",
+      "body": "Troque de perk a cada partida para evoluir os sete ao mesmo tempo. Antes da onda, escolha uma conquista de arma e compre só o que ela pede. As que exigem outra pessoa saem mais rápido com um amigo.",
+      "achievements": [
+        "KillXEnemies",
+        "KillXBloats",
+        "KillXSirens",
+        "KillXStalkersWithExplosives",
+        "KillXEnemiesWithFireAxe",
+        "KillXScrakesWithChainsaw",
+        "KillXBurningEnemiesWithCrossbow",
+        "KillXEnemiesFeedingOnCorpses",
+        "KillXEnemiesWithGrenade",
+        "Kill4EnemiesWithHuntingShotgunShot",
+        "KillEnemyUsingBloatAcid",
+        "KillFleshpoundWithMelee",
+        "MedicKillXEnemiesWithKnife",
+        "TurnXEnemiesIntoGiblets",
+        "TurnXFleshpoundsIntoGiblets",
+        "HealSelfXTimes",
+        "OnlySurvivorXWaves",
+        "DonateXCashToTeammates",
+        "AcquireXMinutesOfZedTime",
+        "MaxOutAllPerks",
+        "KillPatriarchBeforeHeHeals",
+        "KillPatriarchWithLAW",
+        "KillXEnemies2",
+        "KillXEnemies3",
+        "Kill1000EnemiesWithPipebomb",
+        "KillHuskWithFlamethrower",
+        "KillPatriarchOnlyCrossbows",
+        "Gib500ZedsWithM79",
+        "LaserSightedEBRHeadshots25InARow",
+        "Kill1000ZedsWithSCAR",
+        "Heal200TeammatesWithMP7",
+        "Kill100FleshpoundsWithAA12",
+        "Kill20CrawlersKilledInAir",
+        "Obliterate10ZedsWithPipebomb",
+        "Get1000BurnDamageWithMac10",
+        "Achievement132",
+        "KillZedThatHurtPlayerWithM7A3",
+        "KillOneOfEachZedsWithKSG",
+        "KillZedWithSA80AndFNFal",
+        "Kill2ScrakesOneBulletWithBarret",
+        "Kill6ZedWithoutReloadingMKB42",
+        "Kill4StalkersNailgun",
+        "HealAllPlayersWith1MedicNade",
+        "GetHeadshotsOn4ZedsSPS",
+        "PushScrakeSPJ",
+        "KillZedWithImpactSPG",
+        "Kill5ZedsInZedTimeNoReloadSPT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Natal, Circo e Halloween",
+      "body": "Estas conquistas valem o ano todo desde a atualização 1064, de 2014, e quase todas contam com zeds comuns. Se alguma de Bedlam não avançar, procure na lista um servidor que use zeds de Halloween e aceite conquistas.",
+      "achievements": [
+        "KillChristmasPatriarch",
+        "KnifeChristmasFleshpound",
+        "MeleeKill2ChristmasGorefastFromBack",
+        "KillChristmasScrakeWithFire",
+        "Kill3ChristmasBloatsWithBullpup",
+        "KillChristmasCrawlerWithXBow",
+        "KillChristmasSirenWithLawImpact",
+        "Kill3ChristmasStalkersWithLAR",
+        "KillChristmasHuskWithPistol",
+        "MeleeKill3ChristmasZedsInOneSlomo",
+        "Drop3Tier3WeaponsForOthersChristmas",
+        "ChristmasVomitLive10Seconds",
+        "Unlock10ofChristmasAchievements",
+        "Kill20ChristmasClots",
+        "KillSideshowPatriarch",
+        "KillSideshowGorefastWithMelee",
+        "Kill2SideshowStalkerWithBackstab",
+        "Kill5SideshowCrawlersWithBullpup",
+        "Kill5SideshowBloats",
+        "KillSideshowScrakeWithCrossbow",
+        "KillSideshowHuskWithLAW",
+        "Kill3SideshowClotsWithLAR",
+        "KillSideshowFleshpoundWithPistol",
+        "Drop5Tier2WeaponsOneWaveSideshow",
+        "SurviveSideshowSirenScreamPlus10Sec",
+        "MeleeKill4SideshowZedsInOneSlomo",
+        "Kill10SideshowClotsWithFireWeapon",
+        "Unlock10ofSideshowAchievements",
+        "KillHalloweenPatriarchInBedlam",
+        "DecapBurningHalloweenZedInBedlam",
+        "Kill250HalloweenZedsInBedlam",
+        "WinBedlamHardHalloween",
+        "Kill25HalloweenScrakesInBedlam",
+        "Kill5HalloweenZedsWithoutReload",
+        "Unlock6ofHalloweenAchievements",
+        "Kill15XMasHusksWithHuskCannon",
+        "KillXMasPatriarchWithClaymoreDecap",
+        "Kill1XMasZedWithFullM4Clip",
+        "KillXMasScrakeWithDirectM203Nade",
+        "Heal3000PointsWithMP5DuringXMas",
+        "Kill12XMasZedsWith1BenelliClip",
+        "KillXMasZedWithEveryRevolverShot",
+        "HoldAll3DualiesDuringXMas",
+        "KillSelectXMasZedsOnSingleMap",
+        "Complete6ReaperAchievements",
+        "Kill1000HillbillyZeds",
+        "Kill15HillbillyCrawlersThomOrMKB",
+        "Kill1Hillbilly1HuskAndZedIn1Shot",
+        "Kill5HillbillyZedsIn10SecsSythOrAxe",
+        "Set3HillbillyGorefastsOnFire",
+        "Kill12ClotsWithOneMagWithMK23",
+        "ScrakeAndFP1ShotLawHarpoon",
+        "BileOrFlameEachZed",
+        "Kill10ZedsSeekerOrM32In5Secs"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Mapas novos e colecionáveis",
+      "body": "Nestes mapas a descrição pede só a vitória, e jogadores relatam que a duração Short conta. Procure os colecionáveis em Normal, com um único zed vivo no fim da onda.",
+      "achievements": [
+        "WinIceCaveNormal",
+        "WinIceCaveHard",
+        "WinHellrideNormal",
+        "WinHellrideHard",
+        "WinHillbillyNormal",
+        "WinHillbillyHard",
+        "WinSteamLandNormal",
+        "WinSteamLandHard",
+        "WinFrightyardNormal",
+        "WinFrightyardHard",
+        "WinHellNormal",
+        "WinHellHard",
+        "WinForgottenNormal",
+        "WinForgottenHard",
+        "WinSirensBelchNormal",
+        "WinSirensBelchHard",
+        "WinStrongholdNormal",
+        "WinStrongholdHard",
+        "WinTransitNormal",
+        "WinTransitHard",
+        "WinClandestineNormal",
+        "WinClandestineHard",
+        "WinThrillsChillsNormal",
+        "WinThrillsChillsHard",
+        "HereIsToUs",
+        "AttemptingReentry",
+        "Set200ZedOnFireInHillbilly",
+        "Destroy25GnomesInHillbilly",
+        "ButItsAllRed",
+        "GameOverMan",
+        "OneSmallStepForMan",
+        "DwarfAxe",
+        "HaveMyAxe",
+        "DestroyPukeyDolls",
+        "CompleteArcadeGames",
+        "BlindingBigBrother",
+        "PlayWithOrAsBallHero",
+        "DestroyBeerSteins",
+        "DestroyGoldBags",
+        "DestroySkulls",
+        "CollectSnowGlobes"
+      ],
+      "warnings": [
+        "Gimli That Axe tem falha conhecida, e No Time for Love, Dr. Jones depende de um personagem de pré-venda encerrada."
+      ]
+    },
+    {
+      "title": "Modo Objetivo",
+      "body": "Jogue Steamland, Fright Yard e Transit no Modo Objetivo. Faça primeiro as conquistas de tarefas em Normal, com comunicação por voz, e repita os mapas nas outras dificuldades.",
+      "achievements": [
+        "WinSteamLandObjNormal",
+        "WinSteamLandObjHard",
+        "WinSteamLandObjSuicidal",
+        "WinSteamLandObjHell",
+        "WinFrightyardObjNormal",
+        "WinFrightyardObjHard",
+        "WinFrightyardObjSuicidal",
+        "WinFrightyardObjHell",
+        "WinTransitObjNormal",
+        "WinTransitObjHard",
+        "WinTransitObjSuicidal",
+        "WinTransitObjHell",
+        "AllBreakersActive",
+        "EscortRingmaster",
+        "DefendRingmaster",
+        "NoCarrierDamageGoldBars",
+        "CompleteSPMrsFosterAchievements",
+        "ClawMachineMaster",
+        "ExScientist",
+        "777",
+        "NitroInXSeconds",
+        "KillXZedsDuringWeld",
+        "PickUpDoorKey",
+        "DestroyDNAVials",
+        "CompleteMsClamleyAchievements"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Todos os mapas em Suicidal",
+      "body": "Só avance com perks no nível 5 ou 6. Forme uma equipe com Support, Sharpshooter, Medic e Demolitions e guarde Pipebombs para o Patriarca.",
+      "achievements": [
+        "WinWestLondonSuicidal",
+        "WinManorSuicidal",
+        "WinFarmSuicidal",
+        "WinOfficesSuicidal",
+        "WinBioticsLabSuicidal",
+        "WinAllMapsSuicidal",
+        "WinFoundrySuicidal",
+        "WinAsylumSuicidal",
+        "WinWyreSuicidal",
+        "WinAll3SummerMapsSuicidal",
+        "WinBiohazardSuicidal",
+        "WinCrashSuicidal",
+        "WinDepartedSuicidal",
+        "WinFilthsCrossSuicidal",
+        "WinHospitalHorrorsSuicidal",
+        "WinIcebreakerSuicidal",
+        "WinMountainPassSuicidal",
+        "WinSuburbiaSuicidal",
+        "WinWaterworksSuicidal",
+        "CompleteNewAchievementsSuicidal",
+        "WinSantasEvilLairSuicidal",
+        "WinSideshowSuicidal",
+        "WinIceCaveSuicidal",
+        "WinHellrideSuicidal",
+        "WinHillbillySuicidal",
+        "WinSteamLandSuicidal",
+        "WinFrightyardSuicidal",
+        "WinHellSuicidal",
+        "WinForgottenSuicidal",
+        "WinSirensBelchSuicidal",
+        "WinStrongholdSuicidal",
+        "WinTransitSuicidal",
+        "WinClandestineSuicidal",
+        "WinThrillsChillsSuicidal",
+        "Achievement135",
+        "AmusingDeath",
+        "DefeatPatriarchOnSuicidal"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Todos os mapas em Hell on Earth",
+      "body": "Use a mesma equipe, com perks no nível 6. Comece pelos mapas de vitória simples em duração Short e deixe Filth's Cross e Suburbia para o fim.",
+      "achievements": [
+        "WinWestLondonHell",
+        "WinManorHell",
+        "WinFarmHell",
+        "WinOfficesHell",
+        "WinBioticsLabHell",
+        "WinFoundryHell",
+        "WinAsylumHell",
+        "WinWyreHell",
+        "WinBiohazardHell",
+        "WinCrashHell",
+        "WinDepartedHell",
+        "WinFilthsCrossHell",
+        "WinHospitalHorrorsHell",
+        "WinIcebreakerHell",
+        "WinMountainPassHell",
+        "WinSuburbiaHell",
+        "WinWaterworksHell",
+        "CompleteNewAchievementsHell",
+        "WinSantasEvilLairHell",
+        "WinSideshowHell",
+        "WinIceCaveHell",
+        "WinHellrideHell",
+        "WinHillbillyHell",
+        "WinSteamLandHell",
+        "WinFrightyardHell",
+        "WinHellHell",
+        "WinForgottenHell",
+        "WinSirensBelchHell",
+        "WinStrongholdHell",
+        "WinTransitHell",
+        "WinClandestineHell",
+        "WinThrillsChillsHell",
+        "Achievement136",
+        "AGiantstepBackForHumanity"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "WinWestLondonNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em West London, com duração Long e dificuldade Normal. O mapa é aberto e claro, bom para tiros na cabeça. A igreja, com a porta soldada, serve de base.",
+      "missable": false,
+      "online": false
+    },
+    "WinManorNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Manor, com duração Long e dificuldade Normal. As portas da mansão obrigam os zeds a entrar em fila. Defenda uma delas e solde as outras.",
+      "missable": false,
+      "online": false
+    },
+    "WinBioticsLabNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Biotics Lab, com duração Long e dificuldade Normal. Há dois pontos fáceis de defender, e um deles é a sala em que a partida começa.",
+      "missable": false,
+      "online": false
+    },
+    "WinFarmNormal": {
+      "how": "Vença as 10 ondas e o Patriarca no mapa da fazenda, com duração Long e dificuldade Normal. O terreno aberto permite acertar a cabeça dos zeds antes que eles cheguem perto.",
+      "missable": false,
+      "online": false
+    },
+    "WinOfficesNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Offices, com duração Long e dificuldade Normal. Na luta contra o Patriarca, saia dos corredores com escada, onde não há proteção contra a metralhadora.",
+      "missable": false,
+      "online": false
+    },
+    "WinAllMapsNormal": {
+      "how": "Obtida ao vencer uma partida Long em West London, Manor, Biotics Lab, Offices e o mapa da fazenda, todos na dificuldade Normal.",
+      "missable": false,
+      "online": false
+    },
+    "WinWestLondonHard": {
+      "how": "Vença as 10 ondas e o Patriarca em West London, com duração Long e dificuldade Hard. Leve um Support para soldar portas e um Sharpshooter para os Scrakes, que surgem a partir da onda 5.",
+      "missable": false,
+      "online": false
+    },
+    "WinManorHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Manor, com duração Long e dificuldade Hard. Guarde as Pipebombs para a onda 7, quando surgem os Fleshpounds.",
+      "missable": false,
+      "online": false
+    },
+    "WinFarmHard": {
+      "how": "Vença as 10 ondas e o Patriarca no mapa da fazenda, com duração Long e dificuldade Hard. Mate os Husks e as Sirens antes dos zeds de contato, porque atacam de longe.",
+      "missable": false,
+      "online": false
+    },
+    "WinOfficesHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Offices, com duração Long e dificuldade Hard. Leve um Support para soldar portas e um Sharpshooter para os Scrakes, que surgem a partir da onda 5.",
+      "missable": false,
+      "online": false
+    },
+    "WinBioticsLabHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Biotics Lab, com duração Long e dificuldade Hard. Deixe um Medic junto do grupo e divida o dinheiro entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinAllMapsHard": {
+      "how": "Obtida ao vencer uma partida Long em West London, Manor, Biotics Lab, Offices e o mapa da fazenda, todos na dificuldade Hard.",
+      "missable": false,
+      "online": false
+    },
+    "WinFoundryNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Foundry, com duração Long e dificuldade Normal. Escolha uma sala com porta, solde os acessos laterais e deixe só um caminho para os zeds.",
+      "missable": false,
+      "online": false
+    },
+    "WinFoundryHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Foundry, com duração Long e dificuldade Hard. Guarde as Pipebombs para a onda 7, quando surgem os Fleshpounds.",
+      "missable": false,
+      "online": false
+    },
+    "WinAsylumNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Bedlam, com duração Long e dificuldade Normal. O mapa é escuro e apertado. Fiquem juntos e usem a lanterna da pistola 9mm ou da espingarda.",
+      "missable": false,
+      "online": false
+    },
+    "WinAsylumHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Bedlam, com duração Long e dificuldade Hard. Deixe um Medic junto do grupo e divida o dinheiro entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinWyreNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Wyre, com duração Long e dificuldade Normal. O mapa é amplo. Recue em círculos e mantenha distância em vez de se fechar em um canto.",
+      "missable": false,
+      "online": false
+    },
+    "WinWyreHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Wyre, com duração Long e dificuldade Hard. Mate os Husks e as Sirens antes dos zeds de contato, porque atacam de longe.",
+      "missable": false,
+      "online": false
+    },
+    "WinAll3SummerMapsNormal": {
+      "how": "Obtida ao vencer uma partida Long em Foundry, Bedlam e Wyre, todos na dificuldade Normal.",
+      "missable": false,
+      "online": false
+    },
+    "WinAll3SummerMapsHard": {
+      "how": "Obtida ao vencer uma partida Long em Foundry, Bedlam e Wyre, todos na dificuldade Hard.",
+      "missable": false,
+      "online": false
+    },
+    "WinBiohazardNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Biohazard, com duração Long e dificuldade Normal. Solde as portas laterais antes de cada onda para receber os zeds por um só lado.",
+      "missable": false,
+      "online": false
+    },
+    "WinBiohazardHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Biohazard, com duração Long e dificuldade Hard. Leve um Support para soldar portas e um Sharpshooter para os Scrakes, que surgem a partir da onda 5.",
+      "missable": false,
+      "online": false
+    },
+    "WinCrashNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Crash, com duração Long e dificuldade Normal. A partida ocorre em um depósito urbano. Fique com uma parede atrás de você e um só corredor à frente.",
+      "missable": false,
+      "online": false
+    },
+    "WinCrashHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Crash, com duração Long e dificuldade Hard. Guarde as Pipebombs para a onda 7, quando surgem os Fleshpounds.",
+      "missable": false,
+      "online": false
+    },
+    "WinDepartedNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Departed, com duração Long e dificuldade Normal. O ritmo é intenso nessa área industrial. Mate primeiro os Clots, que seguram você no lugar.",
+      "missable": false,
+      "online": false
+    },
+    "WinDepartedHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Departed, com duração Long e dificuldade Hard. Deixe um Medic junto do grupo e divida o dinheiro entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinFilthsCrossNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Filth's Cross, com duração Long e dificuldade Normal. A estação de metrô é um dos mapas mais difíceis, segundo a própria produtora. Deixe-a para o fim da lista.",
+      "missable": false,
+      "online": false
+    },
+    "WinFilthsCrossHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Filth's Cross, com duração Long e dificuldade Hard. Mate os Husks e as Sirens antes dos zeds de contato, porque atacam de longe.",
+      "missable": false,
+      "online": false
+    },
+    "WinHospitalHorrorsNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Hospital Horrors, com duração Long e dificuldade Normal. Os corredores estreitos favorecem Pipebombs e espingardas, que atingem vários zeds por vez.",
+      "missable": false,
+      "online": false
+    },
+    "WinHospitalHorrorsHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Hospital Horrors, com duração Long e dificuldade Hard. Leve um Support para soldar portas e um Sharpshooter para os Scrakes, que surgem a partir da onda 5.",
+      "missable": false,
+      "online": false
+    },
+    "WinIcebreakerNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Icebreaker, com duração Long e dificuldade Normal. O navio balança durante a tempestade. Defenda uma área interna com poucas entradas.",
+      "missable": false,
+      "online": false
+    },
+    "WinIcebreakerHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Icebreaker, com duração Long e dificuldade Hard. Guarde as Pipebombs para a onda 7, quando surgem os Fleshpounds.",
+      "missable": false,
+      "online": false
+    },
+    "WinMountainPassNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Mountain Pass, com duração Long e dificuldade Normal. Combinem uma rota de recuo antes da primeira onda e sigam juntos até o comerciante.",
+      "missable": false,
+      "online": false
+    },
+    "WinMountainPassHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Mountain Pass, com duração Long e dificuldade Hard. Deixe um Medic junto do grupo e divida o dinheiro entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinSuburbiaNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Suburbia, com duração Long e dificuldade Normal. O mapa é escuro e confuso. Combinem um ponto de encontro antes da primeira onda.",
+      "missable": false,
+      "online": false
+    },
+    "WinSuburbiaHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Suburbia, com duração Long e dificuldade Hard. Mate os Husks e as Sirens antes dos zeds de contato, porque atacam de longe.",
+      "missable": false,
+      "online": false
+    },
+    "WinWaterworksNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Waterworks, com duração Long e dificuldade Normal. O corredor estreito perto de um dos comerciantes é um bom ponto de defesa.",
+      "missable": false,
+      "online": false
+    },
+    "WinWaterworksHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Waterworks, com duração Long e dificuldade Hard. Leve um Support para soldar portas e um Sharpshooter para os Scrakes, que surgem a partir da onda 5.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteNewAchievementsNormal": {
+      "how": "Obtida ao vencer partidas Long, na dificuldade Normal, em Biohazard, Crash, Departed, Filth's Cross, Hospital Horrors, Icebreaker, Mountain Pass, Suburbia e Waterworks.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteNewAchievementsHard": {
+      "how": "Obtida ao vencer partidas Long, na dificuldade Hard, em Biohazard, Crash, Departed, Filth's Cross, Hospital Horrors, Icebreaker, Mountain Pass, Suburbia e Waterworks.",
+      "missable": false,
+      "online": false
+    },
+    "WinSantasEvilLairNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Santa's Evil Lair, com duração Long e dificuldade Normal. Também conta para Bad Santa, que pede uma vitória neste mapa.",
+      "missable": false,
+      "online": false
+    },
+    "WinSantasEvilLairHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Santa's Evil Lair, com duração Long e dificuldade Hard. Guarde as Pipebombs para a onda 7, quando surgem os Fleshpounds.",
+      "missable": false,
+      "online": false
+    },
+    "WinSideshowNormal": {
+      "how": "Vença as 10 ondas e o Patriarca em Abusement Park, com duração Long e dificuldade Normal. Também conta para Punk'd, que pede uma vitória neste mapa.",
+      "missable": false,
+      "online": false
+    },
+    "WinSideshowHard": {
+      "how": "Vença as 10 ondas e o Patriarca em Abusement Park, com duração Long e dificuldade Hard. Mate os Husks e as Sirens antes dos zeds de contato, porque atacam de longe.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement133": {
+      "how": "Vença as 10 ondas e o Patriarca em Aperture, com duração Long e dificuldade Normal. Não abra a porta soldada cercada de avisos durante a partida: ela atrapalha a defesa.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement134": {
+      "how": "Vença as 10 ondas e o Patriarca em Aperture, com duração Long e dificuldade Hard. Deixe um Medic junto do grupo e divida o dinheiro entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement137": {
+      "how": "Em Aperture, use o soldador para abrir a porta cercada de avisos e entre na sala do núcleo de GLaDOS. Há relatos antigos de que só contava no evento, antes de as conquistas serem liberadas de vez em 2014.",
+      "missable": false,
+      "online": false
+    },
+    "KillXEnemies": {
+      "how": "Mate 100 zeds em qualquer mapa. Desbloqueada durante a primeira partida longa.",
+      "missable": false,
+      "online": false
+    },
+    "KillXBloats": {
+      "how": "Some 200 Bloats. Eles aparecem desde a primeira onda. Mire na cabeça para interromper o vômito e evitar a explosão.",
+      "missable": false,
+      "online": false
+    },
+    "KillXSirens": {
+      "how": "Some 100 Sirens. Atire de longe, porque o grito fere em volta dela e destrói granadas no ar.",
+      "missable": false,
+      "online": false
+    },
+    "KillXStalkersWithExplosives": {
+      "how": "Stalkers surgem a partir da onda 2 e deixam sombra mesmo invisíveis. Jogue granadas ou use a M79 quando um grupo se aproximar, até somar 20.",
+      "missable": false,
+      "online": false
+    },
+    "KillXEnemiesWithFireAxe": {
+      "how": "Compre o Fire Axe, um dos itens mais baratos, e use o perk Berserker. Fique em uma porta para receber os zeds em fila e mate 15 na mesma onda.",
+      "missable": false,
+      "online": false
+    },
+    "KillXScrakesWithChainsaw": {
+      "how": "Como Berserker, compre a Chainsaw e mate 2 Scrakes na mesma onda. Eles surgem a partir da onda 5. Os golpes os atordoam.",
+      "missable": false,
+      "online": false
+    },
+    "KillXBurningEnemiesWithCrossbow": {
+      "how": "Peça a um Firebug que incendeie os grupos e dê o tiro final com a Crossbow. Sozinho, use granadas de Firebug a partir do nível 3, que são incendiárias.",
+      "missable": false,
+      "online": false
+    },
+    "KillXEnemiesFeedingOnCorpses": {
+      "how": "Exige um parceiro morto. Clots e Crawlers só comem o corpo se não virem ninguém vivo.",
+      "steps": [
+        "Combine com um amigo para ele morrer longe de você, em outra sala.",
+        "Espere atrás de uma parede até os zeds se abaixarem sobre o corpo.",
+        "Mate-os rápido: o primeiro tiro interrompe a refeição.",
+        "Repita em cada onda até somar 10."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "KillXEnemiesWithGrenade": {
+      "how": "Feche uma porta com solda, espere o grupo se juntar do outro lado e jogue uma granada quando a porta ceder. Support e Demolitions causam mais dano com granadas.",
+      "missable": false,
+      "online": false
+    },
+    "Kill4EnemiesWithHuntingShotgunShot": {
+      "how": "Como Support, compre a Hunting Shotgun. O disparo atravessa alvos: espere quatro Clots em fila em um corredor e atire de perto.",
+      "missable": false,
+      "online": false
+    },
+    "KillEnemyUsingBloatAcid": {
+      "how": "Enfraqueça um Clot e fique atrás dele em relação ao Bloat. O vômito também fere outros zeds e dá o golpe final.",
+      "missable": false,
+      "online": false
+    },
+    "KillFleshpoundWithMelee": {
+      "how": "A partir da onda 7, enfraqueça um Fleshpound com a equipe e dê o último golpe com qualquer arma branca. O Berserker resiste mais ao dano.",
+      "missable": false,
+      "online": false
+    },
+    "MedicKillXEnemiesWithKnife": {
+      "how": "Com o perk Field Medic, mate 8 zeds com a faca na mesma onda. Faça isso na primeira, em que surgem quase só Clots.",
+      "missable": false,
+      "online": false
+    },
+    "TurnXEnemiesIntoGiblets": {
+      "how": "Some 500 zeds despedaçados. Granadas, M79, M32 e Pipebombs fazem isso com grupos inteiros.",
+      "missable": false,
+      "online": false
+    },
+    "TurnXFleshpoundsIntoGiblets": {
+      "how": "Enfraqueça o Fleshpound e finalize com explosivo, como Pipebomb, LAW ou M32. Repita até somar 5.",
+      "missable": false,
+      "online": false
+    },
+    "HealSelfXTimes": {
+      "how": "Em partidas cooperativas, use a seringa em si mesmo sempre que perder vida, até somar 100. A do Field Medic recarrega mais rápido.",
+      "missable": false,
+      "online": true
+    },
+    "OnlySurvivorXWaves": {
+      "how": "Termine 10 ondas como o único vivo da equipe. Combine com um amigo que aceite morrer no início de cada onda e jogue em um mapa amplo, como Wyre, em dificuldade baixa.",
+      "missable": false,
+      "online": true
+    },
+    "DonateXCashToTeammates": {
+      "how": "No comércio, jogue dinheiro para um parceiro que tenha até metade do seu valor, até somar £1.000. Faça isso com quem acabou de entrar na partida.",
+      "missable": false,
+      "online": true
+    },
+    "AcquireXMinutesOfZedTime": {
+      "how": "Some 5 minutos de câmera lenta, ativada por abates violentos e tiros na cabeça. Commando e Berserker prolongam o efeito a partir do nível 3.",
+      "missable": false,
+      "online": false
+    },
+    "MaxOutAllPerks": {
+      "how": "Leve os sete perks ao nível 5. O progresso vem de ações próprias de cada um e soma todas as partidas.",
+      "steps": [
+        "Berserker: 3,5 milhões de dano com armas brancas.",
+        "Commando: 3,5 milhões de dano com rifles, além de abates de Stalkers.",
+        "Firebug: 3,5 milhões de dano com fogo. Demolitions: dano com explosivos.",
+        "Sharpshooter: 5.500 abates com tiro na cabeça. A 9mm conta desde a primeira onda.",
+        "Support: 3,5 milhões de dano com espingardas e 250.000 pontos de solda.",
+        "Field Medic: 25.000 pontos de cura em parceiros."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "KillPatriarchBeforeHeHeals": {
+      "how": "Em dificuldade baixa, empilhe de 10 a 15 Pipebombs junto a uma porta soldada e atraia o Patriarca. Se ele fugir para se curar, persiga-o e finalize com a AA12.",
+      "missable": false,
+      "online": false
+    },
+    "KillPatriarchWithLAW": {
+      "how": "Compre a LAW antes da onda final e guarde um foguete. Depois da terceira cura, com o Patriarca fraco, dê o último tiro com ela.",
+      "missable": false,
+      "online": false
+    },
+    "KillXEnemies2": {
+      "how": "Some 1.000 abates. O total vem durante as primeiras vitórias em mapas.",
+      "missable": false,
+      "online": false
+    },
+    "KillXEnemies3": {
+      "how": "Some 10.000 abates. O total vem durante as vitórias em mapas e a evolução dos perks.",
+      "missable": false,
+      "online": false
+    },
+    "Kill1000EnemiesWithPipebomb": {
+      "how": "Com o perk Demolitions, coloque Pipebombs em corredores e portas antes de cada onda. Moonbase, Biotics Lab e Hospital Horrors têm passagens estreitas. Repita até somar 1.000.",
+      "missable": false,
+      "online": false
+    },
+    "KillHuskWithFlamethrower": {
+      "how": "Com o perk Firebug, a partir da onda 2 ou 3, vá por trás de paredes até o Husk e queime-o de perto antes do primeiro disparo. Ele resiste ao fogo, então mantenha a chama contínua.",
+      "missable": false,
+      "online": false
+    },
+    "KillPatriarchOnlyCrossbows": {
+      "how": "Jogue sozinho ou com parceiros que usem só a Crossbow na luta final. Acerte a cabeça do Patriarca para atordoá-lo e use dificuldade baixa.",
+      "missable": false,
+      "online": false
+    },
+    "Gib500ZedsWithM79": {
+      "how": "Como Demolitions, compre a M79 e atire no meio de grupos, a média distância. Repita até somar 500 zeds despedaçados.",
+      "missable": false,
+      "online": false
+    },
+    "LaserSightedEBRHeadshots25InARow": {
+      "how": "Com a M14 EBR e a mira laser ligada, acerte 25 tiros seguidos na cabeça. Tiros que não matam também contam, então repita na cabeça de um mesmo zed resistente.",
+      "missable": false,
+      "online": false
+    },
+    "Kill1000ZedsWithSCAR": {
+      "how": "Como Commando, use a SCAR como arma principal nas partidas longas até somar 1.000 abates.",
+      "missable": false,
+      "online": false
+    },
+    "Heal200TeammatesWithMP7": {
+      "how": "Como Field Medic, compre a MP7M e use o disparo secundário, que lança dardos de cura. Some 200 curas em parceiros.",
+      "missable": false,
+      "online": true
+    },
+    "Kill100FleshpoundsWithAA12": {
+      "how": "Como Support, compre a AA12 e use-a contra os Fleshpounds, da onda 7 à 10. No nível 6, um carregador inteiro derruba um deles.",
+      "missable": false,
+      "online": false
+    },
+    "Kill20CrawlersKilledInAir": {
+      "how": "Com a M79, atire nos Crawlers no momento do salto. Eles surgem a partir da onda 2 e pulam quando você está perto.",
+      "missable": false,
+      "online": false
+    },
+    "Obliterate10ZedsWithPipebomb": {
+      "how": "Mate 10 zeds com uma única Pipebomb.",
+      "steps": [
+        "Entre em uma sala fechada, como a igreja de West London, e solde a porta.",
+        "Coloque a Pipebomb logo atrás da porta.",
+        "Espere o grupo se juntar do lado de fora.",
+        "Afaste-se: a bomba explode quando a porta cede e eles entram."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Get1000BurnDamageWithMac10": {
+      "how": "Com o perk Firebug, a MAC-10 dispara balas incendiárias. Acerte vários zeds uma vez cada e deixe o fogo agir até somar 1.000 de dano.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement132": {
+      "how": "Compre a batata dourada do comerciante, que custa £70.000. Todos os jogadores da equipe recebem a conquista.",
+      "steps": [
+        "Entre em um servidor dedicado que aceite conquistas, em um mapa oficial.",
+        "Jogue uma ou duas ondas para se equipar.",
+        "Deixe um único zed vivo, com um jogador o distraindo.",
+        "Os outros recolhem armas pelo mapa e as vendem no comerciante.",
+        "Entreguem todo o dinheiro a uma pessoa, que faz a compra."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "KillZedThatHurtPlayerWithM7A3": {
+      "how": "Compre a M7A3, arma de Field Medic. Deixe um Clot ferir você ou um parceiro e mate esse mesmo zed com ela.",
+      "missable": false,
+      "online": false
+    },
+    "KillOneOfEachZedsWithKSG": {
+      "how": "Como Support, use a HSG-1 em uma partida longa e mate com ela ao menos um zed de cada tipo, incluindo o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "KillZedWithSA80AndFNFal": {
+      "how": "Mate um zed com a Bullpup e outro com a FN FAL. As duas são armas de Commando.",
+      "missable": false,
+      "online": false
+    },
+    "Kill2ScrakesOneBulletWithBarret": {
+      "how": "Compre a M99, cujo tiro atravessa alvos. Espere dois Scrakes enfraquecidos em linha, em um corredor, e acerte os dois com um disparo.",
+      "missable": false,
+      "online": false
+    },
+    "Kill6ZedWithoutReloadingMKB42": {
+      "how": "Com a MKb42 e o perk Commando, mate 6 zeds sem recarregar. Mire na cabeça de Clots.",
+      "missable": false,
+      "online": false
+    },
+    "Kill4StalkersNailgun": {
+      "how": "Compre a pistola de pregos Vlad 9000, arma de Support, e mate 4 Stalkers na mesma partida. Elas surgem a partir da onda 2.",
+      "missable": false,
+      "online": false
+    },
+    "HealAllPlayersWith1MedicNade": {
+      "how": "Exige seis jogadores, todos feridos e juntos. Como Field Medic, jogue uma granada de cura no grupo depois de um ataque de Sirens. Biotics Lab e Clandestine mantêm a equipe unida.",
+      "missable": false,
+      "online": true
+    },
+    "GetHeadshotsOn4ZedsSPS": {
+      "how": "Com a M14 EBR ou o Long Musket, mate quatro tipos diferentes de zed com quatro tiros na cabeça, sem recarregar. Clot, Gorefast, Stalker e Crawler são os mais frágeis.",
+      "missable": false,
+      "online": false
+    },
+    "PushScrakeSPJ": {
+      "how": "Como Support, atire de perto em um Scrake com a Hunting Shotgun até ele recuar. O disparo secundário do Multichamber ZED Thrower também serve.",
+      "missable": false,
+      "online": false
+    },
+    "KillZedWithImpactSPG": {
+      "how": "Atire com a M79 ou a M32 em um Clot a poucos passos: a granada mata pelo impacto antes de se armar.",
+      "missable": false,
+      "online": false
+    },
+    "Kill5ZedsInZedTimeNoReloadSPT": {
+      "how": "Com a Bullpup de carregador cheio, espere a câmera lenta perto de um grupo de Clots e mate 5 com tiros na cabeça sem recarregar. O Commando prolonga o efeito.",
+      "missable": false,
+      "online": false
+    },
+    "KillChristmasPatriarch": {
+      "how": "Derrote o Patriarca em qualquer mapa. Desde a atualização 1064, a versão comum também conta.",
+      "missable": false,
+      "online": false
+    },
+    "KnifeChristmasFleshpound": {
+      "how": "Enfraqueça um Fleshpound com a equipe e dê o último golpe com a faca. Ele surge a partir da onda 7.",
+      "missable": false,
+      "online": false
+    },
+    "MeleeKill2ChristmasGorefastFromBack": {
+      "how": "Deixe o Gorefast perseguir um parceiro e acerte-o pelas costas com uma arma branca. Repita com outro na mesma onda.",
+      "missable": false,
+      "online": false
+    },
+    "KillChristmasScrakeWithFire": {
+      "how": "Enfraqueça um Scrake, a partir da onda 5, e finalize com o Flamethrower ou outra arma de fogo incendiária.",
+      "missable": false,
+      "online": false
+    },
+    "Kill3ChristmasBloatsWithBullpup": {
+      "how": "Compre a Bullpup, uma das armas mais baratas de Commando, e mate 3 Bloats na mesma onda. Atire só neles e deixe os outros zeds para a equipe.",
+      "missable": false,
+      "online": false
+    },
+    "KillChristmasCrawlerWithXBow": {
+      "how": "Com a Crossbow, espere o Crawler parar antes do salto e atire. Ele surge a partir da onda 2.",
+      "missable": false,
+      "online": false
+    },
+    "KillChristmasSirenWithLawImpact": {
+      "how": "Atire com a LAW a poucos passos da Siren: o foguete a atinge antes de se armar e mata pelo impacto, sem explodir.",
+      "missable": false,
+      "online": false
+    },
+    "Kill3ChristmasStalkersWithLAR": {
+      "how": "Com o Lever Action Rifle carregado, mate 3 Stalkers sem recarregar. Guarde os tiros para elas a partir da onda 2.",
+      "missable": false,
+      "online": false
+    },
+    "KillChristmasHuskWithPistol": {
+      "how": "Mate um Husk com qualquer pistola. A Handcannon causa mais dano que a 9mm. Mire na cabeça enquanto ele carrega o disparo.",
+      "missable": false,
+      "online": false
+    },
+    "MeleeKill3ChristmasZedsInOneSlomo": {
+      "how": "Como Berserker, com a Katana, entre em um grupo de Clots. Quando a câmera lenta começar, mate 3 zeds seguidos antes que ela termine.",
+      "missable": false,
+      "online": false
+    },
+    "Drop3Tier3WeaponsForOthersChristmas": {
+      "how": "Compre 3 armas de nível 3, as mais caras do comerciante, como AA12 e SCAR. Solte cada uma para um parceiro, que precisa matar ao menos um zed com ela.",
+      "missable": false,
+      "online": true
+    },
+    "ChristmasVomitLive10Seconds": {
+      "how": "Na dificuldade Hard ou acima, com vida cheia, deixe um Bloat vomitar em você, afaste-se e sobreviva 10 segundos. O perk Berserker resiste melhor ao ácido.",
+      "missable": false,
+      "online": false
+    },
+    "Unlock10ofChristmasAchievements": {
+      "how": "Obtida ao concluir 10 das 13 conquistas de Natal de 2010 e vencer uma partida em Santa's Evil Lair.",
+      "missable": false,
+      "online": false
+    },
+    "Kill20ChristmasClots": {
+      "how": "Mate 20 Clots na mesma onda. A primeira onda de uma partida longa tem quase só eles.",
+      "missable": false,
+      "online": false
+    },
+    "KillSideshowPatriarch": {
+      "how": "Derrote o Patriarca em qualquer mapa. Desde a atualização 1064, a versão comum também conta.",
+      "missable": false,
+      "online": false
+    },
+    "KillSideshowGorefastWithMelee": {
+      "how": "Mate um Gorefast com qualquer arma branca. Ele aparece desde a primeira onda.",
+      "missable": false,
+      "online": false
+    },
+    "Kill2SideshowStalkerWithBackstab": {
+      "how": "Deixe a Stalker atacar um parceiro e acerte-a pelas costas com uma arma branca. Repita com outra na mesma onda.",
+      "missable": false,
+      "online": false
+    },
+    "Kill5SideshowCrawlersWithBullpup": {
+      "how": "Compre a Bullpup e mate 5 Crawlers na mesma onda, a partir da segunda. Eles saem de dutos e frestas e têm pouca vida.",
+      "missable": false,
+      "online": false
+    },
+    "Kill5SideshowBloats": {
+      "how": "Mate 5 Bloats na mesma partida, com qualquer arma. Uma partida longa tem mais do que isso.",
+      "missable": false,
+      "online": false
+    },
+    "KillSideshowScrakeWithCrossbow": {
+      "how": "Como Sharpshooter, acerte a cabeça de um Scrake com a Crossbow até matá-lo. Ele surge a partir da onda 5.",
+      "missable": false,
+      "online": false
+    },
+    "KillSideshowHuskWithLAW": {
+      "how": "Mate um Husk com um foguete da LAW. Atire a média distância, com ele parado para carregar o disparo.",
+      "missable": false,
+      "online": false
+    },
+    "Kill3SideshowClotsWithLAR": {
+      "how": "Compre o Lever Action Rifle, o rifle mais barato do Sharpshooter, e mate 3 Clots na mesma onda.",
+      "missable": false,
+      "online": false
+    },
+    "KillSideshowFleshpoundWithPistol": {
+      "how": "Enfraqueça um Fleshpound com a equipe e dê o último tiro com uma pistola, como a Handcannon.",
+      "missable": false,
+      "online": false
+    },
+    "Drop5Tier2WeaponsOneWaveSideshow": {
+      "how": "Durante o mesmo intervalo, compre um Fire Axe, solte-o no chão e repita até somar 5. Jogadores confirmam que repetir a mesma arma de nível 2 funciona.",
+      "missable": false,
+      "online": false
+    },
+    "SurviveSideshowSirenScreamPlus10Sec": {
+      "how": "Na dificuldade Hard ou acima, com vida cheia, chegue perto de uma Siren, receba um grito, recue e sobreviva 10 segundos.",
+      "missable": false,
+      "online": false
+    },
+    "MeleeKill4SideshowZedsInOneSlomo": {
+      "how": "Como Berserker no nível 3 ou acima, com a Katana, espere a câmera lenta no meio de um grupo de Clots. Cada abate prolonga o efeito: mate 4 na mesma sequência.",
+      "missable": false,
+      "online": false
+    },
+    "Kill10SideshowClotsWithFireWeapon": {
+      "how": "Com o Flamethrower, a MAC-10 de Firebug ou o Trench Gun, mate 10 Clots.",
+      "missable": false,
+      "online": false
+    },
+    "Unlock10ofSideshowAchievements": {
+      "how": "Obtida ao concluir 10 das 13 conquistas do Circo e vencer uma partida em Abusement Park.",
+      "missable": false,
+      "online": false
+    },
+    "KillHalloweenPatriarchInBedlam": {
+      "how": "Derrote o Patriarca em Bedlam. Jogue em dificuldade baixa e duração Short. Se a versão comum não contar, procure na lista um servidor com zeds de Halloween que aceite conquistas.",
+      "missable": false,
+      "online": false
+    },
+    "DecapBurningHalloweenZedInBedlam": {
+      "how": "Em Bedlam, queime um zed com o Flamethrower e arranque a cabeça dele com uma arma branca ou um tiro certeiro antes que morra.",
+      "missable": false,
+      "online": false
+    },
+    "Kill250HalloweenZedsInBedlam": {
+      "how": "Some 250 abates em Bedlam. Uma ou duas partidas longas são suficientes.",
+      "missable": false,
+      "online": false
+    },
+    "WinBedlamHardHalloween": {
+      "how": "Vença uma partida Long em Bedlam na dificuldade Hard. É a mesma partida de Gone Mental. Se não contar, procure na lista um servidor com zeds de Halloween que aceite conquistas.",
+      "missable": false,
+      "online": false
+    },
+    "Kill25HalloweenScrakesInBedlam": {
+      "how": "Some 25 Scrakes em Bedlam, sempre com o golpe final seu. Eles surgem a partir da onda 5, por isso escolha duração Long. Um jogador relata que a aparência do Scrake não importa. Se não avançar, procure na lista um servidor com zeds de Halloween que aceite conquistas.",
+      "missable": false,
+      "online": false
+    },
+    "Kill5HalloweenZedsWithoutReload": {
+      "how": "Mate 5 zeds com a mesma arma sem recarregar. A 9mm, com tiros na cabeça na primeira onda, é suficiente.",
+      "missable": false,
+      "online": false
+    },
+    "Unlock6ofHalloweenAchievements": {
+      "how": "Obtida ao concluir as 6 conquistas de Halloween de 2011: cinco em Bedlam e uma de matar 5 zeds sem recarregar. Libera o personagem Commando Chicken.",
+      "missable": false,
+      "online": false
+    },
+    "Kill15XMasHusksWithHuskCannon": {
+      "how": "Como Firebug, compre o Husk Fireball Launcher e mate 15 Husks com ele. O Husk resiste ao fogo: use disparos carregados na cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "KillXMasPatriarchWithClaymoreDecap": {
+      "how": "Como Berserker, com a Claymore, mate um Scrake, um Fleshpound e o Patriarca na mesma partida. A equipe deve enfraquecê-los e deixar o último golpe para você.",
+      "missable": false,
+      "online": false
+    },
+    "Kill1XMasZedWithFullM4Clip": {
+      "how": "Com a M4 de carregador cheio, mate um único zed, gaste o resto das balas no ar e recarregue. Nenhum outro zed pode morrer com esse carregador.",
+      "missable": false,
+      "online": false
+    },
+    "KillXMasScrakeWithDirectM203Nade": {
+      "how": "Compre a M4 203. Enfraqueça um Scrake com o rifle e finalize com a granada acertando diretamente o corpo dele.",
+      "missable": false,
+      "online": false
+    },
+    "Heal3000PointsWithMP5DuringXMas": {
+      "how": "Como Field Medic, compre a MP5M e use o disparo secundário, que lança dardos de cura. Some 3.000 pontos de vida curados em parceiros.",
+      "missable": false,
+      "online": true
+    },
+    "Kill12XMasZedsWith1BenelliClip": {
+      "how": "Como Support, com a Combat Shotgun cheia, atire em zeds enfileirados em um corredor. Cada disparo precisa atravessar e matar cerca de dois.",
+      "missable": false,
+      "online": false
+    },
+    "KillXMasZedWithEveryRevolverShot": {
+      "how": "Com o .44 Magnum cheio, mate um zed com cada um dos disparos do tambor. Faça isso na primeira onda, com tiros na cabeça de Clots.",
+      "missable": false,
+      "online": false
+    },
+    "HoldAll3DualiesDuringXMas": {
+      "how": "Compre a segunda 9mm, duas Handcannons e dois .44 Magnum e mantenha tudo no inventário ao mesmo tempo. O Support carrega até 24 blocos de peso, contra 15 dos demais.",
+      "missable": false,
+      "online": false
+    },
+    "KillSelectXMasZedsOnSingleMap": {
+      "how": "Na mesma partida, mate 15 Clots, 5 Stalkers, 5 Crawlers, 1 Siren e 1 Bloat. Uma partida longa em qualquer mapa cobre a lista.",
+      "missable": false,
+      "online": false
+    },
+    "Complete6ReaperAchievements": {
+      "how": "Obtida ao concluir as 6 conquistas especiais de Hillbilly Horror e vencer uma partida no mapa. Libera o personagem Grim Reaper.",
+      "missable": false,
+      "online": false
+    },
+    "Kill1000HillbillyZeds": {
+      "how": "Some 1.000 abates. Hillbilly Horror conta sempre, e jogadores relatam avanço também com zeds comuns.",
+      "missable": false,
+      "online": false
+    },
+    "Kill15HillbillyCrawlersThomOrMKB": {
+      "how": "Com a Tommy Gun ou a MKb42, mate 15 Crawlers na mesma partida em Hillbilly Horror. Eles surgem a partir da onda 2.",
+      "missable": false,
+      "online": false
+    },
+    "Kill1Hillbilly1HuskAndZedIn1Shot": {
+      "how": "Em Hillbilly Horror, espere um zed fraco passar na frente de um Husk ferido e atravesse os dois com um tiro da M99 ou do Buzzsaw Bow.",
+      "missable": false,
+      "online": false
+    },
+    "Kill5HillbillyZedsIn10SecsSythOrAxe": {
+      "how": "Em Hillbilly Horror, como Berserker, espere um grupo de Clots se juntar em uma porta e mate 5 em 10 segundos com o Fire Axe ou a Scythe.",
+      "missable": false,
+      "online": false
+    },
+    "Set3HillbillyGorefastsOnFire": {
+      "how": "Em Hillbilly Horror, incendeie 3 Gorefasts com o Trench Gun ou a Flare Pistol. Eles aparecem desde a primeira onda.",
+      "missable": false,
+      "online": false
+    },
+    "Kill12ClotsWithOneMagWithMK23": {
+      "how": "Compre a Mk.23 e, na primeira onda, mate 12 Clots com um único carregador. Cada tiro precisa acertar a cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "ScrakeAndFP1ShotLawHarpoon": {
+      "how": "A partir da onda 7, enfraqueça um Scrake e um Fleshpound, junte os dois e mate-os na mesma explosão com a LAW ou o Seal Squeal.",
+      "missable": false,
+      "online": false
+    },
+    "BileOrFlameEachZed": {
+      "how": "Com o Flamethrower, mate ao menos um zed de cada tipo. Husks resistem ao fogo, e Scrakes e Fleshpounds precisam ser enfraquecidos antes.",
+      "missable": false,
+      "online": false
+    },
+    "Kill10ZedsSeekerOrM32In5Secs": {
+      "how": "Como Demolitions, compre a M32, espere um grupo grande atrás de uma porta soldada e dispare em sequência quando ela ceder. São 10 abates em 5 segundos.",
+      "missable": false,
+      "online": false
+    },
+    "WinIceCaveNormal": {
+      "how": "Vença uma partida em Ice Cave na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Defenda um túnel com uma só entrada e deixe outro livre para recuar.",
+      "missable": false,
+      "online": false
+    },
+    "WinIceCaveHard": {
+      "how": "Vença uma partida em Ice Cave na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Leve um Support para soldar portas e um Sharpshooter para os zeds grandes.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellrideNormal": {
+      "how": "Vença uma partida em Hellride na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Observe na primeira partida onde o comerciante abre em cada intervalo.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellrideHard": {
+      "how": "Vença uma partida em Hellride na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Mate primeiro os Clots, que seguram você, e depois Husks e Sirens.",
+      "missable": false,
+      "online": false
+    },
+    "WinHillbillyNormal": {
+      "how": "Vença uma partida em Hillbilly Horror na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Também conta para Grim Reaper, que pede uma vitória neste mapa.",
+      "missable": false,
+      "online": false
+    },
+    "WinHillbillyHard": {
+      "how": "Vença uma partida em Hillbilly Horror na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Deixe um Medic junto do grupo e compre colete já na primeira pausa.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandNormal": {
+      "how": "Vença uma partida em Steamland na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Jogue no modo de ondas. As conquistas do Modo Objetivo são separadas.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandHard": {
+      "how": "Vença uma partida em Steamland na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Leve um Support para soldar portas e um Sharpshooter para os zeds grandes.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardNormal": {
+      "how": "Vença uma partida em Fright Yard na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Jogue no modo de ondas. As conquistas do Modo Objetivo são separadas.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardHard": {
+      "how": "Vença uma partida em Fright Yard na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Mate primeiro os Clots, que seguram você, e depois Husks e Sirens.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellNormal": {
+      "how": "Vença uma partida em Hell na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Com um parceiro que use Harchier Spebbington, a partida Short também conta para No Time for Love, Dr. Jones.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellHard": {
+      "how": "Vença uma partida em Hell na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Deixe um Medic junto do grupo e compre colete já na primeira pausa.",
+      "missable": false,
+      "online": false
+    },
+    "WinForgottenNormal": {
+      "how": "Vença uma partida em Forgotten na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Solde os acessos laterais e receba os zeds por um só lado.",
+      "missable": false,
+      "online": false
+    },
+    "WinForgottenHard": {
+      "how": "Vença uma partida em Forgotten na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Leve um Support para soldar portas e um Sharpshooter para os zeds grandes.",
+      "missable": false,
+      "online": false
+    },
+    "WinSirensBelchNormal": {
+      "how": "Vença uma partida em Siren's Belch na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Na vila nevada, defenda uma casa com poucas portas e procure as canecas entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinSirensBelchHard": {
+      "how": "Vença uma partida em Siren's Belch na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Mate primeiro os Clots, que seguram você, e depois Husks e Sirens.",
+      "missable": false,
+      "online": false
+    },
+    "WinStrongholdNormal": {
+      "how": "Vença uma partida em Stronghold na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. No castelo, defenda uma passagem estreita e procure os sacos de ouro entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinStrongholdHard": {
+      "how": "Vença uma partida em Stronghold na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Deixe um Medic junto do grupo e compre colete já na primeira pausa.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitNormal": {
+      "how": "Vença uma partida em Transit na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Jogue no modo de ondas. As conquistas do Modo Objetivo são separadas.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitHard": {
+      "how": "Vença uma partida em Transit na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Leve um Support para soldar portas e um Sharpshooter para os zeds grandes.",
+      "missable": false,
+      "online": false
+    },
+    "WinClandestineNormal": {
+      "how": "Vença uma partida em Clandestine na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. O mapa tem salas pequenas e fechadas, boas para a equipe defender uma única entrada.",
+      "missable": false,
+      "online": false
+    },
+    "WinClandestineHard": {
+      "how": "Vença uma partida em Clandestine na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Mate primeiro os Clots, que seguram você, e depois Husks e Sirens.",
+      "missable": false,
+      "online": false
+    },
+    "WinThrillsChillsNormal": {
+      "how": "Vença uma partida em Thrills Chills na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. No parque nevado, procure os globos de neve entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "WinThrillsChillsHard": {
+      "how": "Vença uma partida em Thrills Chills na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Deixe um Medic junto do grupo e compre colete já na primeira pausa.",
+      "missable": false,
+      "online": false
+    },
+    "HereIsToUs": {
+      "how": "Vença uma partida em Moonbase na dificuldade Normal. Jogadores relatam que a duração Short, de 4 ondas, também conta. A gravidade baixa ajuda a escapar de Scrakes e Fleshpounds. Cuidado com Sirens e Crawlers.",
+      "missable": false,
+      "online": false
+    },
+    "AttemptingReentry": {
+      "how": "Vença uma partida em Moonbase na dificuldade Hard. Jogadores relatam que a duração Short, de 4 ondas, também conta. Salte para longe de Scrakes e Fleshpounds e mate as Sirens de longe.",
+      "missable": false,
+      "online": false
+    },
+    "Set200ZedOnFireInHillbilly": {
+      "how": "Em Hillbilly Horror, duração Long e dificuldade Beginner, compre o Trench Gun após a primeira onda e acerte cada zed uma vez para incendiá-lo. Tente somar os 200 na mesma partida, porque há relatos de falha na contagem.",
+      "missable": false,
+      "online": false
+    },
+    "Destroy25GnomesInHillbilly": {
+      "how": "Em Hillbilly Horror, atire nos 25 gnomos escondidos na mesma partida. Deixe um único zed vivo no fim da onda para procurar sem pressa.",
+      "missable": false,
+      "online": false
+    },
+    "ButItsAllRed": {
+      "how": "Em Moonbase, recolha as 16 peças da Z.E.D. Gun espalhadas pelo mapa. Deixe um único zed vivo no fim da onda para procurar. As peças liberam a compra da arma.",
+      "missable": false,
+      "online": false
+    },
+    "GameOverMan": {
+      "how": "Reúna as 16 peças em Moonbase e compre a Z.E.D. Gun. Atinja os zeds para deixá-los lentos e mate-os, ou deixe a equipe matá-los, até somar 20.",
+      "missable": false,
+      "online": false
+    },
+    "OneSmallStepForMan": {
+      "how": "Com a Schneidzekk, a arma mais cara de Field Medic, some 500 abates durante quedas. Em Moonbase, a gravidade baixa prolonga cada salto: pule e atire na descida.",
+      "missable": false,
+      "online": false
+    },
+    "DwarfAxe": {
+      "how": "Depende do jogo gratuito Dwarfs!? e tem falha conhecida desde 2019: alguns jogadores não a recebem mesmo com tudo certo.",
+      "steps": [
+        "Em Dwarfs!?, obtenha a conquista Not-a-war-hammer.",
+        "Na Steam, abra Editar perfil, Privacidade, e deixe os detalhes dos jogos como públicos.",
+        "Abra Killing Floor e entre em um servidor online que aceite conquistas.",
+        "Se não funcionar, troque de servidor e tente de novo."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "HaveMyAxe": {
+      "how": "Exige o machado de Dwarfs!?, liberado por Gimli That Axe. Um parceiro que o tenha também pode soltá-lo para você. Mate 30 Fleshpounds com golpes pelas costas enquanto eles perseguem outro jogador.",
+      "missable": false,
+      "online": false
+    },
+    "DestroyPukeyDolls": {
+      "how": "Em Steamland, destrua todos os bonecos do palhaço Pukey na mesma partida. São cerca de 50, e alguns ficam nas salas do comerciante. Jogue em Normal ou acima: em Beginner não conta.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteArcadeGames": {
+      "how": "Em Steamland, conclua os três jogos do parque: Pop the Clot, Strong Man e Grenade Toss. Faça isso entre as ondas ou com um único zed vivo, em Normal ou acima.",
+      "missable": false,
+      "online": false
+    },
+    "BlindingBigBrother": {
+      "how": "Em Fright Yard, destrua as 30 câmeras. Olhe para postes, paredes e contêineres entre as ondas, com um único zed vivo.",
+      "missable": false,
+      "online": false
+    },
+    "PlayWithOrAsBallHero": {
+      "how": "Vença uma partida Short em Hell com alguém usando Harchier Spebbington. O personagem só foi dado na pré-venda do jogo The Ball. Se você não o tem, procure um parceiro que o tenha.",
+      "missable": false,
+      "online": true
+    },
+    "DestroyBeerSteins": {
+      "how": "Em Siren's Belch, quebre todas as canecas de cerveja espalhadas pelo mapa. Deixe um único zed vivo no fim da onda para procurar.",
+      "missable": false,
+      "online": false
+    },
+    "DestroyGoldBags": {
+      "how": "Em Stronghold, colete todos os sacos de tesouro espalhados pelo castelo. Deixe um único zed vivo no fim da onda para procurar.",
+      "missable": false,
+      "online": false
+    },
+    "DestroySkulls": {
+      "how": "Em Clandestine, destrua as 30 caveiras. Deixe um único zed vivo no fim da onda e percorra sala por sala.",
+      "missable": false,
+      "online": false
+    },
+    "CollectSnowGlobes": {
+      "how": "Em Thrills Chills, destrua os 15 globos de neve. Deixe um único zed vivo no fim da onda para procurar.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandObjNormal": {
+      "how": "Conclua Steamland no Modo Objetivo, na dificuldade Normal. Repare as caixas de energia, escolte o Ringmaster e leve as três barras de ouro. Um Medic deve cuidar só dele.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandObjHard": {
+      "how": "Conclua Steamland no Modo Objetivo, na dificuldade Hard. Na etapa do ouro, solte as barras para lutar e pegue-as quando a área estiver limpa.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandObjSuicidal": {
+      "how": "Conclua Steamland no Modo Objetivo, na dificuldade Suicidal. Fleshpounds surgem já na segunda ou terceira onda. Leve Pipebombs desde o início.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandObjHell": {
+      "how": "Conclua Steamland no Modo Objetivo, na dificuldade Hell on Earth. Reúna seis jogadores com perks no nível 6 e treine a etapa das barras de ouro em dificuldade menor.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardObjNormal": {
+      "how": "Conclua Fright Yard no Modo Objetivo, na dificuldade Normal. Siga as tarefas no canto superior esquerdo da tela: mover a carga, atrair Bloats ao poço e buscar combustível nos caça-níqueis.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardObjHard": {
+      "how": "Conclua Fright Yard no Modo Objetivo, na dificuldade Hard. Na etapa do cais, os zeds vêm de duas direções e há espaço para recuar.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardObjSuicidal": {
+      "how": "Conclua Fright Yard no Modo Objetivo, na dificuldade Suicidal. Distribua as funções antes de começar: quem opera, quem defende e quem cura.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardObjHell": {
+      "how": "Conclua Fright Yard no Modo Objetivo, na dificuldade Hell on Earth. Reúna seis jogadores com perks no nível 6 e decorem a ordem das tarefas em dificuldade menor.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitObjNormal": {
+      "how": "Conclua Transit no Modo Objetivo, na dificuldade Normal. Leve o frasco de nitroglicerina, solde os dois transformadores e vença a luta final, contra dois Patriarcas.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitObjHard": {
+      "how": "Conclua Transit no Modo Objetivo, na dificuldade Hard. O frasco deixa o portador lento. Dois jogadores devem limpar o caminho à frente.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitObjSuicidal": {
+      "how": "Conclua Transit no Modo Objetivo, na dificuldade Suicidal. Na penúltima missão, recue para a área anterior em vez de defender a sala do reator.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitObjHell": {
+      "how": "Conclua Transit no Modo Objetivo, na dificuldade Hell on Earth. Reúna seis jogadores com perks no nível 6. Guarde Pipebombs para os dois Patriarcas no fim.",
+      "missable": false,
+      "online": false
+    },
+    "AllBreakersActive": {
+      "how": "No Modo Objetivo de Steamland, na primeira etapa, repare as 5 caixas de energia e volte às danificadas até todas marcarem 100% ao mesmo tempo. Divida as caixas entre os jogadores.",
+      "missable": false,
+      "online": false
+    },
+    "EscortRingmaster": {
+      "how": "No Modo Objetivo de Steamland, limpe o caminho à frente do Ringmaster na escolta. Ele não pode ser atingido mais de 15 vezes. Uma pessoa deve ficar sempre ao lado dele.",
+      "missable": false,
+      "online": false
+    },
+    "DefendRingmaster": {
+      "how": "No Modo Objetivo de Steamland, na etapa em que o Ringmaster fica parado, cerque-o e mate os Husks primeiro. Ele não pode ser atingido mais de 15 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "NoCarrierDamageGoldBars": {
+      "how": "No Modo Objetivo de Steamland, leve as 3 barras de ouro sem que o portador sofra dano. Solte a barra quando um zed se aproximar e pegue-a depois de limpar a área.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteSPMrsFosterAchievements": {
+      "how": "Obtida ao concluir 4 das 6 conquistas de partida do verão de 2013, vencer Steamland nos dois modos e ter Punk'd. Libera a personagem Steampunk Mrs. Foster.",
+      "missable": false,
+      "online": false
+    },
+    "ClawMachineMaster": {
+      "how": "No Modo Objetivo de Fright Yard, na etapa da carga, um jogador opera o guindaste enquanto os outros o defendem. Prenda o gancho em até 125 segundos.",
+      "missable": false,
+      "online": false
+    },
+    "ExScientist": {
+      "how": "No Modo Objetivo de Fright Yard, deixe dez Bloats caírem no poço de bile. Eles entram sozinhos. Vigie as duas escadas e mate os outros zeds longe dali: três de outro tipo no poço zeram a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "777": {
+      "how": "No Modo Objetivo de Fright Yard, ganhe o combustível na primeira tentativa no caça-níqueis. Depende de sorte, e errar exige repetir o mapa até a segunda metade.",
+      "missable": false,
+      "online": false
+    },
+    "NitroInXSeconds": {
+      "how": "No Modo Objetivo de Transit, um jogador leva a nitroglicerina, que o deixa lento, e os outros limpam o caminho. Chegue ao objetivo em até 135 segundos, sem parar.",
+      "missable": false,
+      "online": false
+    },
+    "KillXZedsDuringWeld": {
+      "how": "No Modo Objetivo de Transit, não termine a etapa de solda. Defenda a sala e somem 250 abates antes de fechar o último transformador.",
+      "missable": false,
+      "online": false
+    },
+    "PickUpDoorKey": {
+      "how": "No Modo Objetivo de Transit, avance pelas etapas até o jogo pedir a chave da porta e seja você a pegá-la.",
+      "missable": false,
+      "online": false
+    },
+    "DestroyDNAVials": {
+      "how": "No Modo Objetivo de Transit, destrua todos os frascos de DNA. Procure nas salas de laboratório e verifique cada uma antes de avançar para a próxima etapa.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteMsClamleyAchievements": {
+      "how": "Obtida ao concluir as quatro conquistas de tarefas de Transit e vencer o Modo Objetivo em Hard ou acima. Libera a personagem Dra. Rachel Clamely.",
+      "missable": false,
+      "online": false
+    },
+    "WinWestLondonSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em West London, com duração Long e dificuldade Suicidal. Use um perk no nível 5 ou 6, que já começa a partida com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinManorSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Manor, com duração Long e dificuldade Suicidal. Contra Fleshpounds, use Pipebombs no caminho deles ou uma AA12 com Support no nível 6.",
+      "missable": false,
+      "online": false
+    },
+    "WinFarmSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca no mapa da fazenda, com duração Long e dificuldade Suicidal. Para o Patriarca, empilhe de 10 a 15 Pipebombs junto a uma porta soldada e atraia-o até elas.",
+      "missable": false,
+      "online": false
+    },
+    "WinOfficesSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Offices, com duração Long e dificuldade Suicidal. Use um perk no nível 5 ou 6, que já começa a partida com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinBioticsLabSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Biotics Lab, com duração Long e dificuldade Suicidal. Contra Scrakes, use a Crossbow de um Sharpshooter ou os golpes de um Berserker, que os atordoam.",
+      "missable": false,
+      "online": false
+    },
+    "WinAllMapsSuicidal": {
+      "how": "Obtida ao vencer uma partida Long em West London, Manor, Biotics Lab, Offices e o mapa da fazenda, todos na dificuldade Suicidal.",
+      "missable": false,
+      "online": false
+    },
+    "WinFoundrySuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Foundry, com duração Long e dificuldade Suicidal. Contra Fleshpounds, use Pipebombs no caminho deles ou uma AA12 com Support no nível 6.",
+      "missable": false,
+      "online": false
+    },
+    "WinAsylumSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Bedlam, com duração Long e dificuldade Suicidal. Contra Scrakes, use a Crossbow de um Sharpshooter ou os golpes de um Berserker, que os atordoam.",
+      "missable": false,
+      "online": false
+    },
+    "WinWyreSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Wyre, com duração Long e dificuldade Suicidal. Para o Patriarca, empilhe de 10 a 15 Pipebombs junto a uma porta soldada e atraia-o até elas.",
+      "missable": false,
+      "online": false
+    },
+    "WinAll3SummerMapsSuicidal": {
+      "how": "Obtida ao vencer uma partida Long em Foundry, Bedlam e Wyre, todos na dificuldade Suicidal.",
+      "missable": false,
+      "online": false
+    },
+    "WinBiohazardSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Biohazard, com duração Long e dificuldade Suicidal. Use um perk no nível 5 ou 6, que já começa a partida com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinCrashSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Crash, com duração Long e dificuldade Suicidal. Contra Fleshpounds, use Pipebombs no caminho deles ou uma AA12 com Support no nível 6.",
+      "missable": false,
+      "online": false
+    },
+    "WinDepartedSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Departed, com duração Long e dificuldade Suicidal. Contra Scrakes, use a Crossbow de um Sharpshooter ou os golpes de um Berserker, que os atordoam.",
+      "missable": false,
+      "online": false
+    },
+    "WinFilthsCrossSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Filth's Cross, com duração Long e dificuldade Suicidal. Para o Patriarca, empilhe de 10 a 15 Pipebombs junto a uma porta soldada e atraia-o até elas.",
+      "missable": false,
+      "online": false
+    },
+    "WinHospitalHorrorsSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Hospital Horrors, com duração Long e dificuldade Suicidal. Use um perk no nível 5 ou 6, que já começa a partida com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinIcebreakerSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Icebreaker, com duração Long e dificuldade Suicidal. Contra Fleshpounds, use Pipebombs no caminho deles ou uma AA12 com Support no nível 6.",
+      "missable": false,
+      "online": false
+    },
+    "WinMountainPassSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Mountain Pass, com duração Long e dificuldade Suicidal. Contra Scrakes, use a Crossbow de um Sharpshooter ou os golpes de um Berserker, que os atordoam.",
+      "missable": false,
+      "online": false
+    },
+    "WinSuburbiaSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Suburbia, com duração Long e dificuldade Suicidal. Para o Patriarca, empilhe de 10 a 15 Pipebombs junto a uma porta soldada e atraia-o até elas.",
+      "missable": false,
+      "online": false
+    },
+    "WinWaterworksSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Waterworks, com duração Long e dificuldade Suicidal. Use um perk no nível 5 ou 6, que já começa a partida com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteNewAchievementsSuicidal": {
+      "how": "Obtida ao vencer partidas Long, na dificuldade Suicidal, em Biohazard, Crash, Departed, Filth's Cross, Hospital Horrors, Icebreaker, Mountain Pass, Suburbia e Waterworks.",
+      "missable": false,
+      "online": false
+    },
+    "WinSantasEvilLairSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Santa's Evil Lair, com duração Long e dificuldade Suicidal. Contra Fleshpounds, use Pipebombs no caminho deles ou uma AA12 com Support no nível 6.",
+      "missable": false,
+      "online": false
+    },
+    "WinSideshowSuicidal": {
+      "how": "Vença as 10 ondas e o Patriarca em Abusement Park, com duração Long e dificuldade Suicidal. Para o Patriarca, empilhe de 10 a 15 Pipebombs junto a uma porta soldada e atraia-o até elas.",
+      "missable": false,
+      "online": false
+    },
+    "WinIceCaveSuicidal": {
+      "how": "Vença uma partida em Ice Cave na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use um perk no nível 5 ou 6, que já começa com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellrideSuicidal": {
+      "how": "Vença uma partida em Hellride na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Empilhe Pipebombs junto a uma porta soldada para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinHillbillySuicidal": {
+      "how": "Vença uma partida em Hillbilly Horror na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use Pipebombs contra Fleshpounds e a Crossbow contra Scrakes.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandSuicidal": {
+      "how": "Vença uma partida em Steamland na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use um perk no nível 5 ou 6, que já começa com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardSuicidal": {
+      "how": "Vença uma partida em Fright Yard na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Empilhe Pipebombs junto a uma porta soldada para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellSuicidal": {
+      "how": "Vença uma partida em Hell na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use Pipebombs contra Fleshpounds e a Crossbow contra Scrakes.",
+      "missable": false,
+      "online": false
+    },
+    "WinForgottenSuicidal": {
+      "how": "Vença uma partida em Forgotten na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use um perk no nível 5 ou 6, que já começa com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinSirensBelchSuicidal": {
+      "how": "Vença uma partida em Siren's Belch na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Empilhe Pipebombs junto a uma porta soldada para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinStrongholdSuicidal": {
+      "how": "Vença uma partida em Stronghold na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use Pipebombs contra Fleshpounds e a Crossbow contra Scrakes.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitSuicidal": {
+      "how": "Vença uma partida em Transit na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use um perk no nível 5 ou 6, que já começa com arma própria.",
+      "missable": false,
+      "online": false
+    },
+    "WinClandestineSuicidal": {
+      "how": "Vença uma partida em Clandestine na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Empilhe Pipebombs junto a uma porta soldada para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinThrillsChillsSuicidal": {
+      "how": "Vença uma partida em Thrills Chills na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Use Pipebombs contra Fleshpounds e a Crossbow contra Scrakes.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement135": {
+      "how": "Vença as 10 ondas e o Patriarca em Aperture, com duração Long e dificuldade Suicidal. Contra Scrakes, use a Crossbow de um Sharpshooter ou os golpes de um Berserker, que os atordoam.",
+      "missable": false,
+      "online": false
+    },
+    "AmusingDeath": {
+      "how": "Vença uma partida em Moonbase na dificuldade Suicidal. Jogadores relatam que a duração Short, de 4 ondas, também conta. Coloque Pipebombs nos corredores estreitos e use os saltos para fugir dos zeds grandes.",
+      "missable": false,
+      "online": false
+    },
+    "DefeatPatriarchOnSuicidal": {
+      "how": "Obtida na primeira vitória na dificuldade Suicidal, em qualquer mapa. Comece por West London, que é aberto e claro.",
+      "missable": false,
+      "online": false
+    },
+    "WinWestLondonHell": {
+      "how": "Vença as 10 ondas e o Patriarca em West London, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Nesta dificuldade, pular não solta você dos Clots.",
+      "missable": false,
+      "online": false
+    },
+    "WinManorHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Manor, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e um Medic. O bônus do Sharpshooter na cabeça é menor nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinFarmHell": {
+      "how": "Vença as 10 ondas e o Patriarca no mapa da fazenda, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e guarde de 10 a 15 Pipebombs para derrubar o Patriarca antes que ele se cure.",
+      "missable": false,
+      "online": false
+    },
+    "WinOfficesHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Offices, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Nesta dificuldade, pular não solta você dos Clots.",
+      "missable": false,
+      "online": false
+    },
+    "WinBioticsLabHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Biotics Lab, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Solde os acessos, mate Husks e Sirens primeiro e nunca enfrente um Fleshpound sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "WinFoundryHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Foundry, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e um Medic. O bônus do Sharpshooter na cabeça é menor nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinAsylumHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Bedlam, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Solde os acessos, mate Husks e Sirens primeiro e nunca enfrente um Fleshpound sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "WinWyreHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Wyre, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e guarde de 10 a 15 Pipebombs para derrubar o Patriarca antes que ele se cure.",
+      "missable": false,
+      "online": false
+    },
+    "WinBiohazardHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Biohazard, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Nesta dificuldade, pular não solta você dos Clots.",
+      "missable": false,
+      "online": false
+    },
+    "WinCrashHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Crash, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e um Medic. O bônus do Sharpshooter na cabeça é menor nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinDepartedHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Departed, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Solde os acessos, mate Husks e Sirens primeiro e nunca enfrente um Fleshpound sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "WinFilthsCrossHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Filth's Cross, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e guarde de 10 a 15 Pipebombs para derrubar o Patriarca antes que ele se cure.",
+      "missable": false,
+      "online": false
+    },
+    "WinHospitalHorrorsHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Hospital Horrors, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Nesta dificuldade, pular não solta você dos Clots.",
+      "missable": false,
+      "online": false
+    },
+    "WinIcebreakerHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Icebreaker, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e um Medic. O bônus do Sharpshooter na cabeça é menor nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinMountainPassHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Mountain Pass, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Solde os acessos, mate Husks e Sirens primeiro e nunca enfrente um Fleshpound sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "WinSuburbiaHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Suburbia, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e guarde de 10 a 15 Pipebombs para derrubar o Patriarca antes que ele se cure.",
+      "missable": false,
+      "online": false
+    },
+    "WinWaterworksHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Waterworks, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Nesta dificuldade, pular não solta você dos Clots.",
+      "missable": false,
+      "online": false
+    },
+    "CompleteNewAchievementsHell": {
+      "how": "Obtida ao vencer partidas Long, na dificuldade Hell on Earth, em Biohazard, Crash, Departed, Filth's Cross, Hospital Horrors, Icebreaker, Mountain Pass, Suburbia e Waterworks.",
+      "missable": false,
+      "online": false
+    },
+    "WinSantasEvilLairHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Santa's Evil Lair, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e um Medic. O bônus do Sharpshooter na cabeça é menor nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinSideshowHell": {
+      "how": "Vença as 10 ondas e o Patriarca em Abusement Park, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6 e guarde de 10 a 15 Pipebombs para derrubar o Patriarca antes que ele se cure.",
+      "missable": false,
+      "online": false
+    },
+    "WinIceCaveHell": {
+      "how": "Vença uma partida em Ice Cave na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6. Pular não solta você dos Clots nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellrideHell": {
+      "how": "Vença uma partida em Hellride na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6, com ao menos um Medic e um Support.",
+      "missable": false,
+      "online": false
+    },
+    "WinHillbillyHell": {
+      "how": "Vença uma partida em Hillbilly Horror na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6 e guarde Pipebombs para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinSteamLandHell": {
+      "how": "Vença uma partida em Steamland na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6. Pular não solta você dos Clots nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinFrightyardHell": {
+      "how": "Vença uma partida em Fright Yard na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6, com ao menos um Medic e um Support.",
+      "missable": false,
+      "online": false
+    },
+    "WinHellHell": {
+      "how": "Vença uma partida em Hell na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6 e guarde Pipebombs para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinForgottenHell": {
+      "how": "Vença uma partida em Forgotten na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6. Pular não solta você dos Clots nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinSirensBelchHell": {
+      "how": "Vença uma partida em Siren's Belch na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6, com ao menos um Medic e um Support.",
+      "missable": false,
+      "online": false
+    },
+    "WinStrongholdHell": {
+      "how": "Vença uma partida em Stronghold na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6 e guarde Pipebombs para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "WinTransitHell": {
+      "how": "Vença uma partida em Transit na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6. Pular não solta você dos Clots nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "WinClandestineHell": {
+      "how": "Vença uma partida em Clandestine na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6, com ao menos um Medic e um Support.",
+      "missable": false,
+      "online": false
+    },
+    "WinThrillsChillsHell": {
+      "how": "Vença uma partida em Thrills Chills na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6 e guarde Pipebombs para o Patriarca.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement136": {
+      "how": "Vença as 10 ondas e o Patriarca em Aperture, com duração Long e dificuldade Hell on Earth. Reúna uma equipe com perks no nível 6. Solde os acessos, mate Husks e Sirens primeiro e nunca enfrente um Fleshpound sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "AGiantstepBackForHumanity": {
+      "how": "Vença uma partida em Moonbase na dificuldade Hell on Earth. Jogadores relatam que a duração Short, de 4 ondas, também conta. Reúna uma equipe com perks no nível 6 e use os saltos para não ser cercado.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/624076027932884497",
+      "title": "Tripwire: Killing Floor Update 1064"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/458607518213108609",
+      "title": "Comunidade da Steam: Is it possible to get all achievements?"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/604147932848988463",
+      "title": "Comunidade da Steam: Looking For Players, Vanilla, Europe"
+    },
+    {
+      "url": "https://giantbomb.com/wiki/Games/Killing_Floor",
+      "title": "Giant Bomb: Killing Floor"
+    },
+    {
+      "url": "https://www.toptiertactics.com/2012/02/meet-the-specimens-killing-floor-beginners-guide-part-2/",
+      "title": "Top Tier Tactics: Meet the specimens"
+    },
+    {
+      "url": "https://www.toptiertactics.com/2012/02/know-your-perks-killing-floor-beginners-guide-part-3/",
+      "title": "Top Tier Tactics: Know your perks"
+    },
+    {
+      "url": "https://killingfloor-net.pages.dev/en/archive/guides/patriarch-boss-guide",
+      "title": "KillingFloor.net: How to Defeat the Patriarch"
+    },
+    {
+      "url": "https://killingfloor-net.pages.dev/en/archive/guides/objective-mode-walkthrough",
+      "title": "KillingFloor.net: Objective Mode Guide"
+    },
+    {
+      "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/YMMV/KillingFloor",
+      "title": "TV Tropes: Killing Floor"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/624076851297777283",
+      "title": "Comunidade da Steam: Dignity for the Dead"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/810939350911876469",
+      "title": "Comunidade da Steam: Golden potato"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/666828126815592591/?l=turkish",
+      "title": "Comunidade da Steam: Getting Chunky"
+    },
+    {
+      "url": "https://cheatcc.com/articles/killing-floor-cheats-codes-cheat-codes-walkthrough-guide-faq-unlockables-for-pc-pc/",
+      "title": "CheatCC: requisitos de nível dos perks"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/2592234299576946371",
+      "title": "Steam: conquistas de evento liberadas o ano todo"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1250/discussions/0/558751179507550231",
+      "title": "Steam: This is No Ordinary Rabbit!"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails?id=1386472634",
+      "title": "Guia da comunidade Steam: Achievements, A Complete Reference"
+    }
+  ]
+}

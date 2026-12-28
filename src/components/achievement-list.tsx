@@ -122,7 +122,7 @@ export function AchievementList({
   return (
     <div className={dense ? undefined : desk ? "@container" : "lista"}>
       <div className={cn("flex flex-col gap-3", !dense && (desk ? "@min-[77rem]:flex-row @min-[77rem]:items-center @min-[77rem]:justify-between" : "xl:flex-row xl:items-center xl:justify-between"))}>
-        <div className={cn("scroll-hide -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0", !dense && "sm:flex-wrap")} role="group" aria-label="Filtrar conquistas">
+        <div className={cn("scroll-hide -mx-4 flex gap-2 overflow-x-auto px-4", dense ? "-my-4 py-4" : "sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0")} role="group" aria-label="Filtrar conquistas">
           {FILTERS.filter((f) => f.id === filter || f.id === "all" || f.id === "missable" || counts[f.id] > 0).map((f) => (
             <button
               key={f.id}

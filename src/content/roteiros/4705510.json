@@ -1,0 +1,595 @@
+{
+  "appId": 4705510,
+  "name": "Happy Wheels",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem concluir todos os níveis em destaque, 1.000 níveis jogados, 1.000 km percorridos e 25 recordes de tempo contra outros jogadores. A mediana é de cerca de 43 horas. Não há conquistas perdíveis, pois todo nível pode ser repetido.",
+  "playthroughs": null,
+  "estHours": 43,
+  "stages": [
+    {
+      "title": "Destaques com cada personagem",
+      "body": "Comece pelo menu Play. Conclua 3 níveis com cada um dos 11 personagens e aprenda os comandos: Z ejeta, e Espaço, Shift e Ctrl mudam conforme o veículo.",
+      "achievements": [
+        "DIE_10_TIMES",
+        "LOSE_50_LIMBS",
+        "PLAY_10_LEVELS",
+        "RESTART_LEVEL_20_TIMES",
+        "TRAVEL_10_KM",
+        "BEAT_FEATURED_LEVELS_WITH_WHEELCHAIR_GUY",
+        "BEAT_FEATURED_LEVELS_WITH_SEGWAY_GUY",
+        "BEAT_FEATURED_LEVELS_WITH_IRRESPONSIBLE_DAD",
+        "BEAT_FEATURED_LEVELS_WITH_EFFECTIVE_SHOPPER",
+        "BEAT_FEATURED_LEVELS_WITH_MOPED_COUPLE",
+        "BEAT_FEATURED_LEVELS_WITH_LAWNMOWER_MAN",
+        "BEAT_FEATURED_LEVELS_WITH_EXPLORER_GUY",
+        "BEAT_FEATURED_LEVELS_WITH_SANTA_CLAUS",
+        "BEAT_FEATURED_LEVELS_WITH_POGOSTICK_MAN",
+        "BEAT_FEATURED_LEVELS_WITH_IRRESPONSIBLE_MOM",
+        "BEAT_FEATURED_LEVELS_WITH_HELICOPTER_GUY"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Manobras e veículos",
+      "body": "Faça primeiro os giros simples e depois os duplos. Nos níveis da comunidade citados, procure pelo nome e confira o autor.",
+      "achievements": [
+        "VEHICLE_FRONTFLIP",
+        "VEHICLE_BACKFLIP",
+        "VEHICLE_DOUBLE_FRONTFLIP",
+        "VEHICLE_DOUBLE_BACKFLIP",
+        "REACH_MAXIMUM_SPEED",
+        "HOVER_ROCKET_10_SECONDS",
+        "POGO_10_METERS_HIGH",
+        "SHOPPING_FLIP",
+        "CARRY_SELF_MAGNET"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Situações específicas",
+      "body": "Cada conquista pede uma cena única. Não reinicie após um ferimento, porque a situação pode ser a que você precisa.",
+      "achievements": [
+        "THROW_SWORD_INTO_HEAD",
+        "THROW_A_HEAD",
+        "HARPOON_SONS_HEAD_TO_WALL",
+        "HARPOON_SON_TO_DAD",
+        "LOSE_BOTH_ARMS_WHILE_HANGING",
+        "DEATH_BY_TOILET",
+        "DEFEAT_GRAVELORD_TITO",
+        "SMASH_THE_BISCUITS",
+        "IT_BLEW_MY_BUTT_APART",
+        "MOW_OWN_HEAD",
+        "COLLECT_100_TOKENS"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Vitórias com ferimentos",
+      "body": "Chegue à linha final na condição pedida. O personagem precisa estar vivo ao cruzar a linha.",
+      "achievements": [
+        "CARRY_CHILD_TO_VICTORY",
+        "ACHIEVE_VICTORY_ON_SEGWAY_WITHOUT_FEET",
+        "ACHIEVE_VICTORY_AS_A_MOURNING_FATHER",
+        "ACHIEVE_VICTORY_AS_A_MOURNING_MOTHER",
+        "ACHIEVE_VICTORY_AS_A_WIDOWER",
+        "ACHIEVE_VICTORY_DESPITE_ARROWS",
+        "ACHIEVE_VICTORY_WITHOUT_MOVING",
+        "ACHIEVE_VICTORY_AFTER_SPIKES",
+        "ACHIEVE_VICTORY_BEFORE_BLEEDING_TO_DEATH",
+        "ACHIEVE_VICTORY_WITHOUT_LIMBS",
+        "ACHIEVE_VICTORY_WITHOUT_ELVES"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Comunidade, editor e recordes",
+      "body": "Conecte a conta, avalie e favorite níveis e publique um nível próprio. Depois procure níveis curtos com pelo menos 10 competidores para os recordes.",
+      "achievements": [
+        "EDITOR_PLAYTESTER",
+        "SAVE_A_REPLAY",
+        "SAVE_A_REPLAY_BEATING_A_LEVEL_YOU_CREATED",
+        "RATE_A_LEVEL",
+        "RATE_10_LEVELS",
+        "FAVORITE_5_LEVELS",
+        "SPEED_RUNNER_1",
+        "SPEED_RUNNER_2",
+        "SPEED_RUNNER_3"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Todos os destaques e tempos",
+      "body": "Conclua os níveis em destaque que faltam e tente os dois tempos. As contagens de mortes e distância avançam ao mesmo tempo.",
+      "achievements": [
+        "BEAT_HAPPY_GREEN_HILLS_IN_10_SECONDS",
+        "BEAT_OBSTACLE_COURSE_IN_20_SECONDS",
+        "BEAT_ALL_FEATURED_LEVELS",
+        "PLAY_100_LEVELS",
+        "DIE_100_TIMES",
+        "LOSE_500_LIMBS",
+        "TRAVEL_100_KM"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Contagens longas",
+      "body": "Deixe por último o que faltar. Junte contagens no mesmo nível: o Lawnmower Man soma mortes, cabeças, troncos e cérebros, e os níveis de lâminas somam membros e decapitações.",
+      "achievements": [
+        "CRUSH_1000_HEADS",
+        "DIE_1000_TIMES",
+        "LOSE_5000_LIMBS",
+        "GET_DECAPITATED_500_TIMES",
+        "EXPOSE_1000_INTESTINES",
+        "EXPOSE_1000_HEARTS",
+        "EXPOSE_1000_VERTEBRAE",
+        "SMASH_500_VEHICLES",
+        "100_ELVES_DIE",
+        "GET_IMPALED_500_TIMES",
+        "MOW_100_TORSOS",
+        "MOW_100_FRUITS",
+        "MOW_100_BRAINS",
+        "END_YOUR_BLOODLINE_500_TIMES",
+        "CAUSE_5000_DEATHS",
+        "TRAVEL_1000_KM",
+        "PLAY_1000_LEVELS"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "CRUSH_1000_HEADS": {
+      "how": "Use o Lawnmower Man no nível da comunidade Kills Farm, de Ternavskiy, que lança uma multidão sob as lâminas. Também serve o nível Free Your Minds, de Redemtor1, repetido até somar 1.000 cabeças.",
+      "missable": false,
+      "online": false
+    },
+    "DIE_10_TIMES": {
+      "how": "Morra 10 vezes, em qualquer nível. Desbloqueada nas primeiras tentativas.",
+      "missable": false,
+      "online": false
+    },
+    "DIE_100_TIMES": {
+      "how": "Morra 100 vezes no total. Desbloqueada enquanto você tenta os níveis em destaque.",
+      "missable": false,
+      "online": false
+    },
+    "DIE_1000_TIMES": {
+      "how": "Some 1.000 mortes. No fim, escolha um nível com perigo logo no início e reinicie com Tab e R após cada morte. Conta junto com membros perdidos e decapitações.",
+      "missable": false,
+      "online": false
+    },
+    "LOSE_50_LIMBS": {
+      "how": "Perca 50 braços, pernas, mãos ou pés no total. Desbloqueada durante as primeiras mortes.",
+      "missable": false,
+      "online": false
+    },
+    "LOSE_500_LIMBS": {
+      "how": "Some 500 membros perdidos. Níveis com serras, minas e espinhos arrancam vários por tentativa.",
+      "missable": false,
+      "online": false
+    },
+    "LOSE_5000_LIMBS": {
+      "how": "Some 5.000 membros perdidos. Repita um nível com minas ou serras no início, que arranque os quatro membros de uma vez, e reinicie com Tab e R.",
+      "missable": false,
+      "online": false
+    },
+    "GET_DECAPITATED_500_TIMES": {
+      "how": "Seja decapitado 500 vezes. Procure na lista da comunidade um nível com serra ou lâmina na altura do pescoço e repita.",
+      "missable": false,
+      "online": false
+    },
+    "EXPOSE_1000_INTESTINES": {
+      "how": "Some 1.000 trechos de intestino expostos. Eles aparecem quando um corpo é partido ao meio, então repita níveis com serras ou lâminas.",
+      "missable": false,
+      "online": false
+    },
+    "EXPOSE_1000_HEARTS": {
+      "how": "Some 1.000 corações expostos. Eles saem quando o tronco de um personagem é destruído. Repita níveis cheios de personagens com o Lawnmower Man.",
+      "missable": false,
+      "online": false
+    },
+    "EXPOSE_1000_VERTEBRAE": {
+      "how": "Some 1.000 vértebras expostas. Repita níveis da comunidade em que muitos corpos são destruídos ou decapitados.",
+      "missable": false,
+      "online": false
+    },
+    "RESTART_LEVEL_20_TIMES": {
+      "how": "Reinicie um mesmo nível 20 vezes, pelo menu (Tab) ou com Tab e R. Desbloqueada ao insistir em um nível difícil.",
+      "missable": false,
+      "online": false
+    },
+    "SMASH_500_VEHICLES": {
+      "how": "Quebre o seu veículo 500 vezes. Escolha um nível com queda alta ou mina logo no início, destrua o veículo e reinicie.",
+      "missable": false,
+      "online": false
+    },
+    "REACH_MAXIMUM_SPEED": {
+      "how": "Atinja a velocidade máxima com qualquer personagem. Use uma descida longa ou o nível SPEED IS KEY, da comunidade.",
+      "missable": false,
+      "online": false
+    },
+    "100_ELVES_DIE": {
+      "how": "Com o Santa Claus, deixe morrer 100 elfos que puxam o trenó. O nível Downsizing, de valoWT69, repetido algumas vezes, completa a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "VEHICLE_BACKFLIP": {
+      "how": "Suba uma rampa alta com qualquer veículo e incline o corpo para trás até completar um giro no ar.",
+      "missable": false,
+      "online": false
+    },
+    "VEHICLE_DOUBLE_BACKFLIP": {
+      "how": "Complete dois giros para trás no mesmo salto. Use o nível Redundant Ostentati, de Pixelzocker, e gire antes de chegar à linha final.",
+      "missable": false,
+      "online": false
+    },
+    "VEHICLE_FRONTFLIP": {
+      "how": "Suba uma rampa alta com qualquer veículo e incline o corpo para a frente até completar um giro no ar.",
+      "missable": false,
+      "online": false
+    },
+    "VEHICLE_DOUBLE_FRONTFLIP": {
+      "how": "Complete dois giros para a frente no mesmo salto. O nível Redundant Ostentati, de Pixelzocker, tem uma queda longa que dá tempo para os giros.",
+      "missable": false,
+      "online": false
+    },
+    "THROW_SWORD_INTO_HEAD": {
+      "how": "Procure sword throw na lista da comunidade. Segure a espada com Espaço, balance o corpo e solte para acertar a cabeça de um personagem.",
+      "missable": false,
+      "online": false
+    },
+    "THROW_A_HEAD": {
+      "how": "Saia do veículo com Z, segure a cabeça solta de um personagem com Espaço e solte-a em movimento. O nível You Forgot This, de sammyplayzO56, facilita.",
+      "missable": false,
+      "online": false
+    },
+    "GET_IMPALED_500_TIMES": {
+      "how": "Seja empalado 500 vezes. Procure na comunidade um nível de queda sobre espinhos, deixe-se cair e reinicie com Tab e R.",
+      "missable": false,
+      "online": false
+    },
+    "HARPOON_SONS_HEAD_TO_WALL": {
+      "how": "Com o Irresponsible Dad, faça um arpão atravessar a cabeça do filho e prendê-la na parede. Use o nível stick around kid, de Xadel345.",
+      "missable": false,
+      "online": false
+    },
+    "HARPOON_SON_TO_DAD": {
+      "how": "Com o Irresponsible Dad, aproxime-se de um lançador de arpões sem sair da bicicleta, para que um único arpão atravesse pai e filho.",
+      "missable": false,
+      "online": false
+    },
+    "MOW_100_TORSOS": {
+      "how": "Use o Lawnmower Man no nível da comunidade Kills Farm, de Ternavskiy, que lança uma multidão sob as lâminas. Passe com o cortador sobre 100 troncos e não saia do veículo. Reinicie com Tab e R.",
+      "missable": false,
+      "online": false
+    },
+    "MOW_100_FRUITS": {
+      "how": "Com o Lawnmower Man, passe o cortador sobre 100 frutas. Repita o nível Smoothie Deluxe, de SpookedSpooks.",
+      "missable": false,
+      "online": false
+    },
+    "MOW_100_BRAINS": {
+      "how": "Com o Lawnmower Man, passe o cortador sobre 100 cérebros de personagens. Repita o nível Voracious, de Foxietty.",
+      "missable": false,
+      "online": false
+    },
+    "MOW_OWN_HEAD": {
+      "how": "Com o Lawnmower Man, saia do cortador (Z) e deixe a própria cabeça ser puxada pelas lâminas. O nível User Error, de huggeboy44, é feito para isso.",
+      "missable": false,
+      "online": false
+    },
+    "HOVER_ROCKET_10_SECONDS": {
+      "how": "Com o Wheelchair Guy, aponte o jato para baixo com Shift e Ctrl. Controle o jato com Espaço e fique 10 segundos no ar.",
+      "missable": false,
+      "online": false
+    },
+    "POGO_10_METERS_HIGH": {
+      "how": "Com o Pogostick Man, segure Espaço para carregar o salto e solte. Encadeie saltos carregados até subir 10 metros. O nível Lonely at the top, de Essssssh, ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "SHOPPING_FLIP": {
+      "how": "Com a Effective Shopper, salte alto, saia do carrinho com Z e gire para a frente. Segure Espaço para se prender de novo ao carrinho.",
+      "steps": [
+        "Procure o nível Power Move, de valoWT69.",
+        "Ganhe altura antes de sair do carrinho.",
+        "Gire com as setas enquanto cai.",
+        "Segure Espaço quando as mãos chegarem ao carrinho."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "CARRY_SELF_MAGNET": {
+      "how": "Com o Helicopter Man, use o ímã para levantar o próprio corpo. O nível Autopilot Achiev, de Plectros, prepara a situação. Shift sobe o ímã, Ctrl desce e Espaço solta.",
+      "missable": false,
+      "online": false
+    },
+    "CARRY_CHILD_TO_VICTORY": {
+      "how": "Com o Helicopter Man, prenda uma criança viva no ímã e leve-a até a linha final. Use o nível Savior, de zaporeprx.",
+      "missable": false,
+      "online": false
+    },
+    "END_YOUR_BLOODLINE_500_TIMES": {
+      "how": "Com o Irresponsible Dad, deixe o filho morrer 500 vezes no total. Repita o nível Damn It Achievement, da comunidade, e reinicie com Tab e R.",
+      "missable": false,
+      "online": false
+    },
+    "LOSE_BOTH_ARMS_WHILE_HANGING": {
+      "how": "Saia do veículo, segure-se em algo com Espaço e deixe que os dois braços sejam arrancados enquanto segura. O nível Tenacious Achieve, de Pixelzocker, faz isso.",
+      "missable": false,
+      "online": false
+    },
+    "DEATH_BY_TOILET": {
+      "how": "Morra atingido por um vaso sanitário em queda. Use o nível not like this, de Rayhan447.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEAT_GRAVELORD_TITO": {
+      "how": "No nível PARK SOULS, de ofyuk, da lista da comunidade, chegue até Gravelord Tito, suba pelos braços dele e bata na cabeça até derrubá-lo. Depois alcance a linha final.",
+      "missable": false,
+      "online": true
+    },
+    "SMASH_THE_BISCUITS": {
+      "how": "Com a Effective Shopper, derrube as compras do carrinho e esmague os biscoitos, passando por cima deles ou caindo sobre eles.",
+      "missable": false,
+      "online": false
+    },
+    "IT_BLEW_MY_BUTT_APART": {
+      "how": "Com o Helicopter Man, destrua a pelve do personagem, separando as pernas do tronco. Ele diz a frase da conquista quando dá certo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_ON_SEGWAY_WITHOUT_FEET": {
+      "how": "Com o Segway Guy, caia de uma altura média para perder os pés sem sair do veículo e siga até a linha final.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_AS_A_MOURNING_FATHER": {
+      "how": "Com o Irresponsible Dad, vença depois que o filho morrer. Ele precisa morrer em um obstáculo: ejetá-lo com Ctrl não conta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_AS_A_MOURNING_MOTHER": {
+      "how": "Com a Irresponsible Mom, vença depois que as duas crianças morrerem em obstáculos. Ejetá-las não conta. O nível my kids dont call, de snif_snif, ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_AS_A_WIDOWER": {
+      "how": "Com o Moped Couple, vença depois que a mulher morrer em um obstáculo. Ejetá-la não conta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_DESPITE_ARROWS": {
+      "how": "Chegue à linha final com 20 flechas no corpo. Use o nível alternative medicine, de ratjelly_, e proteja a cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_WITHOUT_MOVING": {
+      "how": "Abra um nível em que o cenário leva você até o fim e não aperte nenhuma tecla. Use o nível Lethargic, de Acrylics.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_AFTER_SPIKES": {
+      "how": "Encoste em espinhos sem morrer, solte-se e alcance a linha final. Use o nível Forget My Past Acevm, de Primehitfire.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_BEFORE_BLEEDING_TO_DEATH": {
+      "how": "Alcance a linha final depois de ser partido ao meio, antes de o personagem morrer. Faça isso a poucos metros da chegada.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVE_VICTORY_WITHOUT_LIMBS": {
+      "how": "Alcance a linha final sem braços e sem pernas. Use o nível I do things my way, de amberthekid.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_HAPPY_GREEN_HILLS_IN_10_SECONDS": {
+      "how": "Em Happy Green Hills, use o Pogostick Man e a mina do início, que lança você na direção da chegada em 8 a 9 segundos.",
+      "steps": [
+        "Saia do pogo com Z assim que o nível começar.",
+        "Segure Baixo e Esquerda durante a queda.",
+        "De bruços, solte Baixo por um instante e segure de novo para se arrastar até a mina.",
+        "Após a explosão, mantenha o corpo encolhido para não prender as pernas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BEAT_OBSTACLE_COURSE_IN_20_SECONDS": {
+      "how": "No menu Play, abra Obstacle Course?, que aceita qualquer personagem. Veja nos replays do nível a rota de quem fez menos de 20 segundos e repita com o mesmo personagem.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_ALL_FEATURED_LEVELS": {
+      "how": "Conclua todos os níveis do menu Play que têm vitória possível. São cerca de 140. Comece pelos personagens que faltam e veja os replays dos outros jogadores quando travar.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_WHEELCHAIR_GUY": {
+      "how": "Conclua 3 níveis do menu Play com o Wheelchair Guy. Ele é fixo em Mountain Swings, Helicopter Rampage e Godwin The Goat. Também serve em Happy Green Hills.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_SEGWAY_GUY": {
+      "how": "Conclua 3 níveis do menu Play com o Segway Guy. É o personagem com mais destaques, como a série Dawn of the Dead, Haunted Mansion 2 e Planet X.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_IRRESPONSIBLE_DAD": {
+      "how": "Conclua 3 níveis do menu Play com o Irresponsible Dad. Ele é fixo em DC metro station, HAPPY SOULS e Happy Wheels Future. Escolha os que têm caminho mais curto.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_EFFECTIVE_SHOPPER": {
+      "how": "Conclua 3 níveis do menu Play com a Effective Shopper. Quase nenhum destaque é exclusivo dela, então use os que aceitam qualquer personagem, como Happy Green Hills, Car Thief e Chaos City.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_MOPED_COUPLE": {
+      "how": "Conclua 3 níveis do menu Play com o Moped Couple. Ele é fixo em Four Seasons, Classic Happy Wheels, Crossed Off e Dragon Flight School.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_LAWNMOWER_MAN": {
+      "how": "Conclua 3 níveis do menu Play com o Lawnmower Man. Ele é fixo em The Combine 2.1, Ultimate Payback, Rap Battle 3 e The Lawnmower Man.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_EXPLORER_GUY": {
+      "how": "Conclua 3 níveis do menu Play com o Explorer Guy. Quase nenhum destaque é exclusivo dele, então use os que aceitam qualquer personagem, como Happy Green Hills, Car Thief e Chaos City.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_SANTA_CLAUS": {
+      "how": "Conclua 3 níveis do menu Play com o Santa Claus. Ele é fixo em North Pole Rush. Complete com níveis que aceitam qualquer personagem, como Happy Green Hills e Chaos City.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_POGOSTICK_MAN": {
+      "how": "Conclua 3 níveis do menu Play com o Pogostick Man. Ele é fixo em Pogoventure e JETBOY-X-TREME. Complete com Happy Green Hills, que aceita qualquer personagem.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_IRRESPONSIBLE_MOM": {
+      "how": "Conclua 3 níveis do menu Play com a Irresponsible Mom. Ela é fixa em Original Level 3 e An Elephant. Complete com Happy Green Hills, que aceita qualquer personagem.",
+      "missable": false,
+      "online": false
+    },
+    "BEAT_FEATURED_LEVELS_WITH_HELICOPTER_GUY": {
+      "how": "Conclua 3 níveis do menu Play com o Helicopter Man. Ele é fixo em Make Way v1.1. Complete com níveis que aceitam qualquer personagem, como Happy Green Hills e Chaos City.",
+      "missable": false,
+      "online": false
+    },
+    "EDITOR_PLAYTESTER": {
+      "how": "No menu principal, abra o Level Editor, coloque qualquer peça e teste o nível com a tecla T. Repita 10 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "SAVE_A_REPLAY": {
+      "how": "Ao terminar um nível, abra o menu com Tab e escolha salvar o replay. É necessário ter uma conta conectada.",
+      "missable": false,
+      "online": true
+    },
+    "SAVE_A_REPLAY_BEATING_A_LEVEL_YOU_CREATED": {
+      "how": "Crie um nível simples no Level Editor, com a linha final perto do início, e publique-o. Abra-o pela lista, vença e salve o replay.",
+      "missable": false,
+      "online": true
+    },
+    "RATE_A_LEVEL": {
+      "how": "Jogue um nível da comunidade e dê uma nota a ele. É necessário ter uma conta conectada.",
+      "missable": false,
+      "online": true
+    },
+    "RATE_10_LEVELS": {
+      "how": "Dê nota a 10 níveis diferentes. Avalie cada nível da comunidade que você abrir para as outras conquistas.",
+      "missable": false,
+      "online": true
+    },
+    "FAVORITE_5_LEVELS": {
+      "how": "Marque 5 níveis da comunidade como favoritos. Favorite os que você vai repetir para as contagens.",
+      "missable": false,
+      "online": true
+    },
+    "CAUSE_5000_DEATHS": {
+      "how": "Use o Lawnmower Man no nível da comunidade Kills Farm, de Ternavskiy, que lança uma multidão sob as lâminas. Cause 5.000 mortes no total. A contagem avança junto com cabeças, troncos e cérebros.",
+      "missable": false,
+      "online": false
+    },
+    "TRAVEL_10_KM": {
+      "how": "Percorra 10 km no total. Desbloqueada enquanto você joga os níveis em destaque.",
+      "missable": false,
+      "online": false
+    },
+    "TRAVEL_100_KM": {
+      "how": "Percorra 100 km no total. Níveis longos de descida ou de velocidade somam mais por tentativa.",
+      "missable": false,
+      "online": false
+    },
+    "TRAVEL_1000_KM": {
+      "how": "Percorra 1.000 km no total, andando, saltando ou voando. Deixe para o fim e repita níveis longos em que o personagem avança em alta velocidade.",
+      "missable": false,
+      "online": false
+    },
+    "PLAY_10_LEVELS": {
+      "how": "Jogue 10 níveis, em destaque ou da comunidade.",
+      "missable": false,
+      "online": false
+    },
+    "PLAY_100_LEVELS": {
+      "how": "Jogue 100 níveis no total. A lista de destaques tem mais de 100, então conta junto com a conquista de concluir todos.",
+      "missable": false,
+      "online": false
+    },
+    "PLAY_1000_LEVELS": {
+      "how": "Jogue 1.000 níveis no total. Abra níveis curtos da lista da comunidade, um após o outro. Os níveis avaliados e os de recorde também contam.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVE_VICTORY_WITHOUT_ELVES": {
+      "how": "Com o Santa Claus, perca todos os elfos do trenó e chegue à linha final. Procure Self-Made na lista da comunidade.",
+      "missable": false,
+      "online": false
+    },
+    "COLLECT_100_TOKENS": {
+      "how": "Colete 100 fichas. As fontes divergem se o total vale por nível ou somado, então escolha um nível da comunidade com 100 fichas ou mais. Não é preciso vencer.",
+      "missable": false,
+      "online": false
+    },
+    "SPEED_RUNNER_1": {
+      "how": "Faça o melhor tempo da lista de replays em um nível com 10 ou mais competidores e envie o replay. Procure níveis curtos e pouco disputados, com pouco mais de 10 tempos.",
+      "missable": false,
+      "online": true
+    },
+    "SPEED_RUNNER_2": {
+      "how": "Faça o melhor tempo da lista de replays em 5 níveis com 10 ou mais competidores e envie o replay. O primeiro recorde já conta. Prefira níveis de poucos segundos.",
+      "missable": false,
+      "online": true
+    },
+    "SPEED_RUNNER_3": {
+      "how": "Faça o melhor tempo da lista de replays em 25 níveis com 10 ou mais competidores e envie o replay. Os recordes anteriores contam. Assista ao replay do líder antes de tentar.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://gamerblurb.com/guides/happy-wheels-achievements-guide",
+      "title": "GamerBlurb: Happy Wheels Achievements Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807291793",
+      "title": "Steam: Happy Wheels, todas as conquistas (em russo)"
+    },
+    {
+      "url": "https://gameshelter.ru/games/happy-wheels/trophy/1607090",
+      "title": "GameShelter: Wrong Tool for the Job"
+    },
+    {
+      "url": "https://gameshelter.ru/games/happy-wheels/trophy/1607122",
+      "title": "GameShelter: I Had a Job To Do"
+    },
+    {
+      "url": "https://guidexon.com/happy-wheels-express-delivery-achievement/",
+      "title": "Guidexon: Express Delivery"
+    },
+    {
+      "url": "https://guidexon.com/happy-wheels-park-safety-achievement/",
+      "title": "Guidexon: Park Safety Award"
+    },
+    {
+      "url": "https://happywheels.fandom.com/wiki/Featured_Levels",
+      "title": "Happy Wheels Wiki: Featured Levels"
+    },
+    {
+      "url": "https://happywheels.fandom.com/wiki/Achievements",
+      "title": "Happy Wheels Wiki: Achievements"
+    },
+    {
+      "url": "https://steamhunters.com/apps/4705510/achievements",
+      "title": "Steam Hunters: Happy Wheels"
+    },
+    {
+      "url": "https://happywheels.fandom.com/wiki/Make_Way!_v1.1",
+      "title": "Happy Wheels Wiki: Make Way! v1.1"
+    }
+  ]
+}

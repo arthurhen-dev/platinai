@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useSyncExternalStore } from "react";
 import { type Input, type Layout, layoutOf, type PadAction, padOf, readPad, type Setup } from "@/lib/controle";
-import { focused, land, move, roll, shown, start, unlight } from "./focus";
+import { drop, focused, land, lift, move, roll, shown, start, unlight } from "./focus";
 import { still } from "./scroll";
 
 /** Pede o teclado na tela para o campo em `detail`. */
@@ -243,13 +243,20 @@ export function useControls({ arrows, path, ...now }: Actions & { /** Setas do t
     const doubled = ["keydown", "keyup", "pointerdown", "mousedown", "pointerup", "mouseup", "click"];
     // Antes de todo mundo: o eco não pode chegar nem aos botões nem às janelas abertas.
     for (const type of doubled) addEventListener(type, mute, { capture: true });
-    const onOut = (e: FocusEvent) => e.target instanceof Element && unlight(e.target);
+    const onIn = (e: FocusEvent) => e.target instanceof Element && lift(e.target);
+    const onOut = (e: FocusEvent) => {
+      if (!(e.target instanceof Element)) return;
+      unlight(e.target);
+      drop(e.target);
+    };
+    addEventListener("focusin", onIn);
     addEventListener("focusout", onOut);
     addEventListener("keydown", onKey);
     addEventListener("mousedown", onMouse);
     addEventListener("mousemove", onMove);
     return () => {
       for (const type of doubled) removeEventListener(type, mute, { capture: true });
+      removeEventListener("focusin", onIn);
       removeEventListener("focusout", onOut);
       removeEventListener("keydown", onKey);
       removeEventListener("mousedown", onMouse);

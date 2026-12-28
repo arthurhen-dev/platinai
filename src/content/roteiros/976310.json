@@ -1,0 +1,574 @@
+{
+  "appId": 976310,
+  "name": "Mortal Kombat 11",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem o Modo História, dois Fatalities com 24 personagens, 250 torres e a exploração da Kripta. Os guias estimam de 50 a 100 horas. Não há conquistas perdíveis. As mais demoradas são as 5 poses de vitória e as 5 introduções, e parte da lista exige conexão com a internet.",
+  "playthroughs": 1,
+  "estHours": 50,
+  "stages": [
+    {
+      "title": "Dojo e Modo História",
+      "body": "Conclua os três blocos de tutoriais e, em seguida, o Modo História em qualquer dificuldade. O capítulo 4 libera Frost, necessária mais adiante.",
+      "achievements": [
+        "trophy-ID001",
+        "trophy-ID002",
+        "trophy-ID003",
+        "trophy-ID012",
+        "trophy-ID013"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fatalities de cada personagem",
+      "body": "Faça os dois Fatalities dos 24 personagens da lista. A IA também pode fazê-los na torre sem fim das Torres Klássicas, mas usar os comandos é mais rápido.",
+      "achievements": [
+        "trophy-ID022",
+        "trophy-ID023",
+        "trophy-ID024",
+        "trophy-ID025",
+        "trophy-ID026",
+        "trophy-ID027",
+        "trophy-ID028",
+        "trophy-ID029",
+        "trophy-ID030",
+        "trophy-ID031",
+        "trophy-ID032",
+        "trophy-ID033",
+        "trophy-ID034",
+        "trophy-ID035",
+        "trophy-ID036",
+        "trophy-ID037",
+        "trophy-ID038",
+        "trophy-ID039",
+        "trophy-ID040",
+        "trophy-ID041",
+        "trophy-ID042",
+        "trophy-ID043",
+        "trophy-ID044",
+        "trophy-ID045",
+        "trophy-ID005",
+        "trophy-ID006",
+        "trophy-ID004"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Lutas contra a CPU",
+      "body": "Abra lutas locais em Muito Fácil, com uma rodada para vencer, e resolva os Brutalities, os Mercy e as contagens de uma única partida.",
+      "achievements": [
+        "trophy-ID007",
+        "trophy-ID008",
+        "trophy-ID009",
+        "trophy-ID020",
+        "trophy-ID047",
+        "trophy-ID046"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Torres",
+      "body": "Conclua a torre Novato com 10 personagens e use os konsumíveis nas Torres do Tempo. Depois some torres com a torre sem fim, encerrando cada uma pelo menu de pausa.",
+      "achievements": [
+        "trophy-ID015",
+        "trophy-ID058",
+        "trophy-ID016",
+        "trophy-ID053",
+        "trophy-ID054",
+        "trophy-ID018",
+        "trophy-ID019"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Kripta",
+      "body": "Siga pelo Pátio, Forja, santuário e Covil do Goro até a Lança do Scorpion. Reúna 25 Fatalities contra 5 personagens para as cabeças do Santuário do Guerreiro e gaste as moedas em baús baratos.",
+      "achievements": [
+        "trophy-ID017",
+        "trophy-ID057",
+        "trophy-ID055",
+        "trophy-ID050",
+        "trophy-ID010",
+        "trophy-ID056",
+        "trophy-ID052",
+        "trophy-ID051"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Modos online",
+      "body": "Nenhuma conquista online exige vitória. Combine horários com outras pessoas para a Batalha em Grupo e o Rei do Pedaço, porque as filas podem estar vazias.",
+      "achievements": [
+        "trophy-ID014",
+        "trophy-ID048",
+        "trophy-ID049",
+        "trophy-ID011",
+        "trophy-ID021"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "trophy-ID001": {
+      "how": "No menu Aprender, abra Tutorial e conclua as 6 lições básicas. Os botões de cada golpe aparecem na tela.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID002": {
+      "how": "No mesmo menu de tutoriais, conclua as 19 lições avançadas, divididas em três blocos. Faça-as depois das básicas.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID003": {
+      "how": "Conclua as 17 lições de estratégia, também divididas em três blocos do menu de tutoriais.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID004": {
+      "how": "O sangue soma em todas as lutas, e os Fatalities são os que mais derramam. Acompanhe o total em Kombat Kard, nas estatísticas de carreira.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID005": {
+      "how": "Some 15 Fatalities diferentes, entre todos os personagens. Cada lutador tem dois, e o segundo funciona pelo comando mesmo sem ter sido liberado na Kripta.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID006": {
+      "how": "Continue até 30 Fatalities diferentes. Fazer os dois de 15 personagens atinge o total, e as conquistas individuais já pedem isso.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID007": {
+      "how": "Use o Brutality de gancho, que todos têm desde o início: finalize a última rodada com Baixo + Y e mantenha Y pressionado. Não defenda nessa rodada.",
+      "steps": [
+        "Abra uma luta local contra a CPU em Muito Fácil, com uma rodada para vencer.",
+        "Reduza a vida do oponente com golpes comuns, sem defender.",
+        "Dê o golpe final com Baixo + Y e segure Y.",
+        "Escolha revanche e repita."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID008": {
+      "how": "Repita o Brutality de gancho (Baixo + Y, com Y pressionado no golpe final) até 100. Pode ser sempre o mesmo, em lutas de uma rodada em Muito Fácil.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID009": {
+      "how": "Quando aparecer \"Finish Him\", fique a meia distância, segure o botão de mudar postura (LT) e pressione Baixo três vezes. Vença o oponente de novo e repita em 10 lutas, porque só vale uma vez por luta.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID010": {
+      "how": "Abra 200 baús pagos com moedas, começando pelos mais baratos, de cerca de 2.000. O total custa perto de 1 milhão. Os recipientes que custam almas não contam. O relógio de Kronika, no Pátio, repõe baús já abertos em troca de moedas.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID011": {
+      "how": "Jogue 50 partidas casuais no modo Versus online. Vencer não é necessário, mas não saia antes do fim.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID012": {
+      "how": "Avance no Modo História até o capítulo 7. Desbloqueada logo após a primeira luta desse capítulo, em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID013": {
+      "how": "Conclua os 12 capítulos do Modo História, em qualquer dificuldade. Ao terminar o capítulo 4, Frost também fica disponível para jogar.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID014": {
+      "how": "Entre em salas de Rei do Pedaço, assista às lutas e dê a nota máxima, 10 de respeito, ao fim de cada uma. Dez lutas completam os 100 pontos.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID015": {
+      "how": "Escolha a torre Novato das Torres Klássicas, que tem 5 lutas, e conclua-a em Muito Fácil.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID016": {
+      "how": "Repita a torre Novato em Muito Fácil com 10 personagens diferentes. Na seleção de personagem, ative a IA (botão X) para ela lutar no seu lugar.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID017": {
+      "how": "Na Kripta, o gongo fica a oeste do Pátio, atrás de uma parede quebrável.",
+      "steps": [
+        "Pegue o Martelo de Shao Kahn no altar da entrada (4459, 250).",
+        "Quebre o portão atrás do altar para chegar ao Pátio.",
+        "No Pátio, quebre a parede ao lado do cofre de Kronika (948, 3843).",
+        "Bata no gongo da sala seguinte (-67, 5163)."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID018": {
+      "how": "Contam as Torres Klássicas e as Torres do Tempo. O jeito mais rápido é abrir a torre sem fim (Endless) das Klássicas, pausar na primeira luta e escolher encerrar a torre: ela conta como concluída.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID019": {
+      "how": "Continue com o mesmo método até 250 torres: inicie a torre sem fim, pause e encerre. São cerca de 2 horas e meia no total.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID020": {
+      "how": "Inicie uma luta contra a CPU em Muito Fácil e pressione o botão de mudar postura (LT) 50 vezes antes de vencer.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID021": {
+      "how": "Nas Torres do Tempo, abra uma torre de chefe, que tem um único oponente, e escolha Batalha em Grupo. Desbloqueada ao iniciar a luta com outras 2 pessoas, mesmo sem vencer.",
+      "steps": [
+        "Conclua as torres de tutorial das Torres do Tempo.",
+        "Procure uma torre com Batalha em Grupo; elas mudam com frequência.",
+        "Use a busca de jogadores ou convide dois amigos."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID022": {
+      "how": "Vença duas lutas com Baraka e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Alimento Para Reflexão, de perto: Trás, Baixo, Trás, Y.",
+        "Pedra, Papel, Baraka, de perto: Trás, Frente, Trás, A."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID023": {
+      "how": "Vença duas lutas com Cassie Cage e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Com Amor <3, a média distância: Baixo, Baixo, Frente, B.",
+        "#GirlPower, a média ou longa distância: Trás, Baixo, Baixo, Trás, Y."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID024": {
+      "how": "Vença duas lutas com Cetrion e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Mantendo o Equilíbrio, a média distância: Trás, Baixo, Frente, Baixo, B.",
+        "Bem e Mal, a média distância: Trás, Baixo, Trás, A."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID025": {
+      "how": "Vença duas lutas com Frost e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox. Frost fica disponível ao concluir o capítulo 4 do Modo História.",
+      "steps": [
+        "Escultura de Gelo, de perto: Frente, Trás, Baixo, X.",
+        "A Iniciativa Cibernética, a média distância: Trás, Frente, Baixo, Frente, B."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID026": {
+      "how": "Vença duas lutas com D'Vorah e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Nova Espécie, de perto: Trás, Frente, Trás, A.",
+        "Cheia de Vermes, a média distância: Trás, Baixo, Baixo, B."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID027": {
+      "how": "Vença duas lutas com Erron Black e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Derretido, a média distância: Baixo, Baixo, Baixo, X.",
+        "Armadilha Mortal, a média distância: Baixo, Frente, Baixo, Y."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID028": {
+      "how": "Vença duas lutas com Jacqui Briggs e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Minas Aracnídeas, a média distância: Frente, Trás, Frente, A.",
+        "Friozinho na Barriga, a média distância: Trás, Frente, Trás, B."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID029": {
+      "how": "Vença duas lutas com Jade e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Ajoelhe-se, a qualquer distância: Baixo, Baixo, Frente, Baixo, B.",
+        "Pole Dance, de perto: Trás, Frente, Baixo, Frente, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID030": {
+      "how": "Vença duas lutas com Jax e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Chegando Com Tudo, de perto: Frente, Baixo, Frente, A.",
+        "Ainda Mandando Bem, de perto: Trás, Frente, Trás, Baixo, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID031": {
+      "how": "Vença duas lutas com Johnny Cage e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Vizinhança do Sr. Cage, de perto: Frente, Trás, Baixo, Baixo, B.",
+        "Quem Contratou Esse Cara?, de perto: Frente, Baixo, Frente, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID032": {
+      "how": "Vença duas lutas com Kabal e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Fúria no Caminho, a média distância: Trás, Frente, Baixo, Frente, A.",
+        "Enganchado, de perto: Baixo, Baixo, Baixo, B."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID033": {
+      "how": "Vença duas lutas com Kano e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Última Dança, de perto: Frente, Baixo, Baixo, X.",
+        "Cabeça Dura, de perto: Trás, Baixo, Frente, Y."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID034": {
+      "how": "Vença duas lutas com Kitana e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Vórtice Sanguíneo, a média distância: Baixo, Baixo, Baixo, Baixo, Y.",
+        "Execução Real, a média distância: Baixo, Trás, Frente, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID035": {
+      "how": "Vença duas lutas com Kollector e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Mais Um Para a Coleção, de perto: Baixo, Baixo, Baixo, Baixo, B.",
+        "Iluminado, de perto: Baixo, Frente, Trás, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID036": {
+      "how": "Vença duas lutas com Kotal Kahn e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Totem do Sacrifício, de perto: Trás, Baixo, Trás, A.",
+        "Ração de Gato, de perto: Trás, Frente, Trás, Frente, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID037": {
+      "how": "Vença duas lutas com Kung Lao e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Cabeça nas Nuvens, de perto: Baixo, Frente, Trás, Baixo, Y.",
+        "Moedor de Carne, de perto: Baixo, Frente, Baixo, A."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID038": {
+      "how": "Vença duas lutas com Liu Kang e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Socos da Morte, de perto: Baixo, Trás, Baixo, Frente, X.",
+        "Estômago da Besta, a média distância: Trás, Baixo, Trás, Frente, Y."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID039": {
+      "how": "Vença duas lutas com Noob e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Problema Duplo, a média distância: Trás, Frente, Trás, Frente, B.",
+        "Decisão Dividida, de perto: Baixo, Baixo, Baixo, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID040": {
+      "how": "Vença duas lutas com Raiden e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Corrente Alternada, a média distância: Trás, Baixo, Trás, X.",
+        "Corrente Contínua, de perto: Baixo, Frente, Trás, A."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID041": {
+      "how": "Vença duas lutas com Scorpion e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Você é o Próximo, de longe: Trás, Baixo, Baixo, X.",
+        "Reação em Cadeia, a média ou longa distância: Baixo, Frente, Trás, Y."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID042": {
+      "how": "Vença duas lutas com Skarlet e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Caos Sangrento, a média distância: Frente, Trás, Baixo, A.",
+        "Ataque Cardíaco, a média distância: Baixo, Baixo, Frente, B."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID043": {
+      "how": "Vença duas lutas com Sonya e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Retirada, a média distância: Baixo, Frente, Trás, Y.",
+        "Queda de Suprimento, de perto: Trás, Frente, Baixo, A."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID044": {
+      "how": "Vença duas lutas com Sub-Zero e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Congelamento Profundo, a média distância: Trás, Frente, Trás, Y.",
+        "Congelamento no Tempo, a média distância: Frente, Baixo, Frente, B."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID045": {
+      "how": "Vença duas lutas com Geras e, em cada uma, faça um dos Fatalities abaixo quando aparecer \"Finish Him\". Os botões são os do controle de Xbox.",
+      "steps": [
+        "Etapas do Tempo, a qualquer distância: Trás, Baixo, Baixo, A.",
+        "Descamação, de perto: Baixo, Frente, Trás, X."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID046": {
+      "how": "Em Kustomizar, crie uma variação de D'Vorah com a habilidade Mother Bug (Inseto Mãe), que ocupa dois espaços.",
+      "steps": [
+        "Abra uma luta local contra a CPU em Muito Fácil, com uma rodada para vencer.",
+        "Deixe o oponente esvaziar a sua vida para o inseto assumir a luta.",
+        "Voe até o oponente e derrote-o como inseto."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID047": {
+      "how": "Inicie uma luta contra a CPU em Muito Fácil e pressione Baixo 100 vezes, com pausas curtas, antes de vencer.",
+      "missable": false,
+      "online": false
+    },
+    "trophy-ID048": {
+      "how": "Em Lutar, abra o Simulador de Batalha de IA, defina a sua equipe e procure batalhas. Conclua 10; o resultado não importa.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID049": {
+      "how": "Continue no Simulador de Batalha de IA até 25 batalhas. A luta pode ser acelerada pelo menu, e perder também conta.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID050": {
+      "how": "Corra pela Kripta com o botão de correr (RT) pressionado. A abertura dos 200 baús já soma boa parte; complete o resto em voltas pelo Pátio.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID051": {
+      "how": "Conclua as torres de personagem das Torres do Tempo para liberar introduções, compradas com moedas. Os baús da sala do trono de Shao Kahn, aberta com 10 cabeças empaladas, também podem trazê-las. Equipe 5 em Kustomizar.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID052": {
+      "how": "Cada cabeça empalada no Santuário do Guerreiro libera uma pose de vitória. Consiga as cabeças de 5 personagens e equipe a vitória de cada um em Kustomizar.",
+      "steps": [
+        "Faça 25 Fatalities contra o mesmo personagem nas Torres Klássicas ou nas Torres do Tempo.",
+        "Repita contra mais 4 personagens.",
+        "Empale as 5 cabeças no Santuário do Guerreiro, na Kripta, e abra os baús.",
+        "Equipe as 5 vitórias em Kustomizar."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID053": {
+      "how": "Selecione konsumíveis antes das lutas das Torres do Tempo. Eles vêm dos baús da Kripta e das próprias torres.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID054": {
+      "how": "Continue equipando konsumíveis antes de cada luta das Torres do Tempo até 100 usos. Leve mais de um por luta sempre que tiver.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID055": {
+      "how": "A Lança do Scorpion fica na Kripta, no Covil do Goro, na sala atrás do trono (-7126, -5248). Use-a para puxar 50 corpos pendurados. Sair e entrar na Kripta faz os corpos voltarem. Se a conquista não aparecer, continue: há relatos de 56 a 75 corpos.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID056": {
+      "how": "Consiga uma cabeça com 25 Fatalities contra o mesmo personagem nas torres e leve-a ao Santuário do Guerreiro, na Kripta. Lutas do modo Versus não contam.",
+      "steps": [
+        "Entre na torre sem fim das Klássicas, em Muito Fácil e com uma rodada, com a IA ativada.",
+        "Pause e encerre a torre depois da primeira luta para enfrentar sempre o mesmo oponente.",
+        "No santuário, à direita do meteorito, confira o contador de 25 no retrato.",
+        "Empale a cabeça na estaca desse personagem."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID057": {
+      "how": "O santuário fica na Kripta, depois da Forja, no caminho da direita. Pague 50.000 moedas de uma só vez, porque valores menores podem não somar.",
+      "missable": false,
+      "online": true
+    },
+    "trophy-ID058": {
+      "how": "Conclua uma torre Novato das Torres Klássicas: os créditos aparecem após o final do personagem. Terminar o Modo História também leva a eles.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/mortal-kombat-11-trophy-guide-roadmap/",
+      "title": "PowerPyx: Mortal Kombat 11 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/mortal-kombat-11-krypt-walkthrough/",
+      "title": "PowerPyx: Mortal Kombat 11 Krypt Walkthrough"
+    },
+    {
+      "url": "https://www.gamepressure.com/mortal-kombat-11/trophy-list/zac340",
+      "title": "Gamepressure: Trophy list"
+    },
+    {
+      "url": "https://gameranx.com/features/id/173569/article/mortal-kombat-11-how-to-unlock-every-achievement-trophy-100-completion-guide/",
+      "title": "Gameranx: How To Unlock Every Achievement"
+    },
+    {
+      "url": "https://www.giga.de/spiele/mortal-kombat-11/tipps/mortal-kombat-11-alle-trophaeen-und-erfolge-leitfaden-fuer-100/",
+      "title": "GIGA: Alle Trophäen und Erfolge"
+    },
+    {
+      "url": "https://www.esports.net/br/guias/fatality-mk11/",
+      "title": "Esports.net: Todos os Fatality de Mortal Kombat 11"
+    },
+    {
+      "url": "https://www.greenmangaming.com/blog/all-the-finishing-moves-in-mortal-kombat-11/",
+      "title": "Green Man Gaming: All the finishing moves in MK11"
+    },
+    {
+      "url": "https://www.cheatcc.com/articles/mortal-kombat-11-ultimate-cheats-codes-cheat-codes-walkthrough-guide-faq-unlockables-for-pc-pc/",
+      "title": "CheatCC: Mortal Kombat 11 Ultimate (PC)"
+    },
+    {
+      "url": "https://vandal.elespanol.com/en/mortal-kombat-11/mortal-kombat-11-ultimate-all-fatalities-and-how-to-perform-them.html",
+      "title": "Vandal: MK11 Ultimate Fatalities"
+    },
+    {
+      "url": "https://progameguides.com/mortal-kombat/how-to-perform-all-fatalities-in-mortal-kombat-11/",
+      "title": "Pro Game Guides: All Fatalities in Mortal Kombat 11"
+    }
+  ]
+}

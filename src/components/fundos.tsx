@@ -15,7 +15,7 @@ const PAUSE = 60_000;
 
 /**
  * Descobre o tamanho da tela e pede ao programa para guardar os fundos da biblioteca, aos poucos.
- * `mark` muda quando chegam jogos ou artes novas, e a fila recomeça. Com a janela fora de vista ou um jogo aberto, ela espera.
+ * `mark` muda quando chegam jogos ou artes novas, e a fila recomeça. Com um jogo aberto ou uma versão nova baixando, ela espera.
  */
 export function SavedScenes({ inside, initial, mark, children }: { /** A página está na janela do programa */ inside: boolean; initial: Screen | null; mark: string; children: React.ReactNode }) {
   const [screen, setScreen] = useState(initial);
@@ -39,7 +39,8 @@ export function SavedScenes({ inside, initial, mark, children }: { /** A página
       if (here) timer = window.setTimeout(work, ms);
     };
     const work = async () => {
-      if (document.hidden) return next(PAUSE / 4);
+      const coming = await window.platifyApp?.update().catch(() => null);
+      if (coming && coming.percent !== null) return next(PAUSE / 6);
       const r = (await fetch(`/api/fundo?tela=${screen}`, { method: "POST" }).then((a) => (a.ok ? a.json() : null), () => null)) as { left: number; wait: boolean } | null;
       if (!r || r.wait) return next(PAUSE);
       if (r.left > 0) next(BETWEEN);

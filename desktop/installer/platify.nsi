@@ -14,7 +14,9 @@ Name "Platin.ai"
 OutFile "${OUT}"
 RequestExecutionLevel user
 InstallDir "$LOCALAPPDATA\Programs\Platify"
-SetCompressor /SOLID zlib
+; Cada arquivo é comprimido sozinho, sem /SOLID: um que muda não altera os outros, e a atualização baixa só ele (src/partes.cjs).
+; lzma daria um arquivo 23% menor, mas dobra o tempo de instalar e soma 3 minutos à publicação, a cada versão.
+SetCompressor zlib
 BrandingText "Platin.ai ${VERSION}"
 
 VIProductVersion "${VERSION}.0"
@@ -85,6 +87,12 @@ Section
   WriteRegStr HKCU "${KEY}" "UninstallString" '"$INSTDIR\Desinstalar.exe"'
   WriteRegDWORD HKCU "${KEY}" "NoModify" 1
   WriteRegDWORD HKCU "${KEY}" "NoRepair" 1
+  ; Guarda este instalador: a próxima atualização copia dele o que não mudou e baixa só o resto (desktop/src/updater.cjs).
+  ; Na atualização, ele já está nessa pasta.
+  ${IfNot} ${Silent}
+    CreateDirectory "$APPDATA\Platify\atualizacao"
+    CopyFiles /SILENT "$EXEPATH" "$APPDATA\Platify\atualizacao\Instalar Platify ${VERSION}.exe"
+  ${EndIf}
   ${If} ${Silent}
     SetOutPath "$PROFILE"
     Exec '"$INSTDIR\Platify.exe"'
@@ -96,5 +104,6 @@ Section "Uninstall"
   Delete "$SMPROGRAMS\Platin.ai.lnk"
   Delete "$DESKTOP\Platin.ai.lnk"
   RMDir /r "$INSTDIR"
+  RMDir /r "$APPDATA\Platify\atualizacao"
   DeleteRegKey HKCU "${KEY}"
 SectionEnd

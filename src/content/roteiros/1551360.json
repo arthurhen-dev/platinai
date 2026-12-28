@@ -1,0 +1,1158 @@
+{
+  "appId": 1551360,
+  "name": "Forza Horizon 5",
+  "updatedAt": "2026-12-28",
+  "summary": "São 164 conquistas, em mais de 100 horas; 55 delas exigem as expansões Hot Wheels e Rally Adventure. Nenhuma se perde de forma definitiva, mas as da Playlist seguem um calendário semanal e exigem internet. As mais difíceis são vencer o Eliminador e completar 50 partidas seguidas de Esconde-Esconde.",
+  "playthroughs": 1,
+  "estHours": 120,
+  "stages": [
+    {
+      "title": "História e postos do Festival",
+      "body": "Avance na Aventura Horizon e construa os cinco postos. Jogue com os Drivatars em dificuldade baixa e faça as fotos e compras no caminho. Quem não tem as expansões não consegue as conquistas delas.",
+      "achievements": [
+        "ACHIEVEMENT_1",
+        "ACHIEVEMENT_2",
+        "ACHIEVEMENT_3",
+        "ACHIEVEMENT_5",
+        "ACHIEVEMENT_6",
+        "ACHIEVEMENT_7",
+        "ACHIEVEMENT_8",
+        "ACHIEVEMENT_9",
+        "ACHIEVEMENT_10",
+        "ACHIEVEMENT_11",
+        "ACHIEVEMENT_12",
+        "ACHIEVEMENT_13",
+        "ACHIEVEMENT_14",
+        "ACHIEVEMENT_57",
+        "ACHIEVEMENT_28",
+        "ACHIEVEMENT_29",
+        "ACHIEVEMENT_51",
+        "ACHIEVEMENT_17",
+        "ACHIEVEMENT_15",
+        "ACHIEVEMENT_26",
+        "ACHIEVEMENT_16"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Playlist do Festival",
+      "body": "Comece cedo, porque estas conquistas seguem o calendário. A estação muda toda quinta-feira, e cada série dura quatro semanas. Reserve uma série inteira para fazer todos os itens. Algumas séries especiais mantêm o inverno nas quatro semanas: confira as estações antes de começar.",
+      "achievements": [
+        "ACHIEVEMENT_32",
+        "ACHIEVEMENT_40",
+        "ACHIEVEMENT_47",
+        "ACHIEVEMENT_55",
+        "ACHIEVEMENT_48",
+        "ACHIEVEMENT_50"
+      ],
+      "warnings": [
+        "Um item perdido na semana impede completar aquela série. As conquistas voltam a ficar disponíveis na série seguinte, enquanto a Playlist for renovada."
+      ]
+    },
+    {
+      "title": "Mapa e coleções do México",
+      "body": "Complete corridas, proezas, estradas, placas, celeiros e casas. Compre os carros pedidos quando tiver dinheiro e gaste os Sorteios que receber.",
+      "achievements": [
+        "ACHIEVEMENT_33",
+        "ACHIEVEMENT_34",
+        "ACHIEVEMENT_35",
+        "ACHIEVEMENT_39",
+        "ACHIEVEMENT_41",
+        "ACHIEVEMENT_42",
+        "ACHIEVEMENT_43",
+        "ACHIEVEMENT_44",
+        "ACHIEVEMENT_46",
+        "ACHIEVEMENT_49",
+        "ACHIEVEMENT_53",
+        "ACHIEVEMENT_23",
+        "ACHIEVEMENT_24",
+        "ACHIEVEMENT_25",
+        "ACHIEVEMENT_27"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Partidas online do México",
+      "body": "Faça as provas do menu Online. O Eliminador depende de prática, e o Esconde-Esconde exige 50 partidas sem abandono. Termine sempre a partida antes de sair.",
+      "achievements": [
+        "ACHIEVEMENT_4",
+        "ACHIEVEMENT_38",
+        "ACHIEVEMENT_20",
+        "ACHIEVEMENT_56",
+        "ACHIEVEMENT_21",
+        "ACHIEVEMENT_22",
+        "ACHIEVEMENT_52",
+        "ACHIEVEMENT_31",
+        "ACHIEVEMENT_30",
+        "ACHIEVEMENT_37",
+        "ACHIEVEMENT_54",
+        "ACHIEVEMENT_88",
+        "ACHIEVEMENT_89",
+        "ACHIEVEMENT_90",
+        "ACHIEVEMENT_91",
+        "ACHIEVEMENT_142",
+        "ACHIEVEMENT_143",
+        "ACHIEVEMENT_144",
+        "ACHIEVEMENT_145",
+        "ACHIEVEMENT_146",
+        "ACHIEVEMENT_147",
+        "ACHIEVEMENT_148",
+        "ACHIEVEMENT_149",
+        "ACHIEVEMENT_150",
+        "ACHIEVEMENT_151"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Histórias extras e Reinos",
+      "body": "Conclua as histórias acrescentadas nas atualizações, a Pista de Testes e os 12 reinos. Nos reinos, entre já com o carro exigido.",
+      "achievements": [
+        "ACHIEVEMENT_86",
+        "ACHIEVEMENT_87",
+        "ACHIEVEMENT_92",
+        "ACHIEVEMENT_93",
+        "ACHIEVEMENT_94",
+        "ACHIEVEMENT_95",
+        "ACHIEVEMENT_96",
+        "ACHIEVEMENT_97",
+        "ACHIEVEMENT_98",
+        "ACHIEVEMENT_99",
+        "ACHIEVEMENT_100",
+        "ACHIEVEMENT_101",
+        "ACHIEVEMENT_129",
+        "ACHIEVEMENT_130",
+        "ACHIEVEMENT_131",
+        "ACHIEVEMENT_132",
+        "ACHIEVEMENT_133",
+        "ACHIEVEMENT_134",
+        "ACHIEVEMENT_135",
+        "ACHIEVEMENT_136",
+        "ACHIEVEMENT_137",
+        "ACHIEVEMENT_138",
+        "ACHIEVEMENT_139",
+        "ACHIEVEMENT_140",
+        "ACHIEVEMENT_141",
+        "ACHIEVEMENT_152",
+        "ACHIEVEMENT_153",
+        "ACHIEVEMENT_154",
+        "ACHIEVEMENT_155",
+        "ACHIEVEMENT_156",
+        "ACHIEVEMENT_157",
+        "ACHIEVEMENT_158",
+        "ACHIEVEMENT_159",
+        "ACHIEVEMENT_160",
+        "ACHIEVEMENT_161",
+        "ACHIEVEMENT_162",
+        "ACHIEVEMENT_163",
+        "ACHIEVEMENT_164",
+        "ACHIEVEMENT_165",
+        "ACHIEVEMENT_166",
+        "ACHIEVEMENT_167",
+        "ACHIEVEMENT_168"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Expansão Hot Wheels",
+      "body": "Suba pela Academia, de Iniciante a Lenda, com um carro no limite de cada classe. As missões cobrem quase tudo; feche no fim as proezas, as voltas limpas e o Goliath.",
+      "achievements": [
+        "ACHIEVEMENT_58",
+        "ACHIEVEMENT_59",
+        "ACHIEVEMENT_60",
+        "ACHIEVEMENT_61",
+        "ACHIEVEMENT_62",
+        "ACHIEVEMENT_63",
+        "ACHIEVEMENT_64",
+        "ACHIEVEMENT_65",
+        "ACHIEVEMENT_66",
+        "ACHIEVEMENT_67",
+        "ACHIEVEMENT_68",
+        "ACHIEVEMENT_69",
+        "ACHIEVEMENT_70",
+        "ACHIEVEMENT_71",
+        "ACHIEVEMENT_72",
+        "ACHIEVEMENT_73",
+        "ACHIEVEMENT_74",
+        "ACHIEVEMENT_75",
+        "ACHIEVEMENT_76",
+        "ACHIEVEMENT_77",
+        "ACHIEVEMENT_78",
+        "ACHIEVEMENT_79",
+        "ACHIEVEMENT_80",
+        "ACHIEVEMENT_81",
+        "ACHIEVEMENT_82",
+        "ACHIEVEMENT_83",
+        "ACHIEVEMENT_84",
+        "ACHIEVEMENT_85"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Expansão Rally Adventure",
+      "body": "Entre nas três equipes, chegue ao nível 8 de cada uma e vença os líderes. Colete placas, caminhões e caixas enquanto dirige entre os eventos.",
+      "achievements": [
+        "ACHIEVEMENT_102",
+        "ACHIEVEMENT_103",
+        "ACHIEVEMENT_104",
+        "ACHIEVEMENT_105",
+        "ACHIEVEMENT_106",
+        "ACHIEVEMENT_107",
+        "ACHIEVEMENT_108",
+        "ACHIEVEMENT_109",
+        "ACHIEVEMENT_110",
+        "ACHIEVEMENT_111",
+        "ACHIEVEMENT_112",
+        "ACHIEVEMENT_113",
+        "ACHIEVEMENT_114",
+        "ACHIEVEMENT_115",
+        "ACHIEVEMENT_116",
+        "ACHIEVEMENT_117",
+        "ACHIEVEMENT_118",
+        "ACHIEVEMENT_119",
+        "ACHIEVEMENT_120",
+        "ACHIEVEMENT_121",
+        "ACHIEVEMENT_122",
+        "ACHIEVEMENT_123",
+        "ACHIEVEMENT_124",
+        "ACHIEVEMENT_125",
+        "ACHIEVEMENT_126",
+        "ACHIEVEMENT_127",
+        "ACHIEVEMENT_128"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT_1": {
+      "how": "Desbloqueada ao terminar a sequência de abertura e chegar ao Festival.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_2": {
+      "how": "Abra o mapa, escolha qualquer corrida de asfalto, terra, cross-country ou rua e termine. A posição não importa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_3": {
+      "how": "Faz parte do começo da história: conclua a exibição contra o avião de carga quando ela aparecer no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_4": {
+      "how": "Vá até um círculo rosa no mapa quando o evento do Arcade estiver ativo e pontue dentro dele. Os horários aparecem no próprio mapa.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_5": {
+      "how": "Avance na história até a Casa Bella ser liberada, a primeira casa do jogo, e entre nela.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_6": {
+      "how": "No Festival ou em uma casa, abra a Concessionária e compre qualquer carro. O mais barato serve.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_7": {
+      "how": "Junte pontos de destaque até o jogo oferecer um novo capítulo e escolha qualquer categoria do Festival.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_8": {
+      "how": "Continue a abrir capítulos da Aventura Horizon. Desbloqueada quando o primeiro evento de final aparecer no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_9": {
+      "how": "São quatro exibições, liberadas pelos capítulos da Aventura Horizon. O carro é fixo; reduza a dificuldade dos Drivatars se perder.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_10": {
+      "how": "Ao abrir um novo capítulo da Aventura, escolha o Horizon Wilds e conclua a expedição que constrói o posto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_11": {
+      "how": "Ao abrir um novo capítulo da Aventura, escolha as Corridas de Rua e conclua a expedição de Guanajuato.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_12": {
+      "how": "Ao abrir um novo capítulo da Aventura, escolha o Horizon Apex, das corridas de asfalto, e conclua a expedição dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_13": {
+      "how": "Ao abrir um novo capítulo da Aventura, escolha o Horizon Baja, das corridas de terra, e conclua a expedição dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_14": {
+      "how": "Ao abrir um novo capítulo da Aventura, escolha o Corre-Corre, das proezas, e conclua a expedição dele. Ele também libera a história Clube de Drift.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_15": {
+      "how": "Junte 200.000 pontos de destaques, somando corridas, proezas, histórias e coleções. Depois, dirija até o Festival para entrar no Hall da Fama.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_16": {
+      "how": "Tristan é o último capítulo de Born Fast. Ele só abre depois do Hall da Fama e dos outros sete capítulos da história. Termine em até 2:25 para as 3 estrelas e use o retorno ao errar uma curva.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_17": {
+      "how": "Escolha uma história curta, veja no mapa quais capítulos têm menos de 3 estrelas e repita um por um.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_57": {
+      "how": "Faz parte da história: siga a expedição que procura um ponto para a antena da rádio e escolha o local.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_20": {
+      "how": "No menu Online, entre no Passeio do Horizon e termine uma corrida ao lado de outras pessoas contra os Drivatars.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_21": {
+      "how": "No EventLab, abra a lista de eventos da comunidade e jogue qualquer um até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_22": {
+      "how": "Abra um evento do EventLab criado por outra pessoa e use a opção de curtir, que envia Fama ao autor.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_23": {
+      "how": "No Modo Foto, enquadre um Mercedes-AMG ONE e confirme que a Promoção Horizon registrou o carro. Ele aparece com Drivatars em corridas da classe S1 ou custa 2.700.000 CR.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_24": {
+      "how": "Fotografe 50 modelos diferentes de raridade Lendária. Os carros dos adversários no grid contam; olhe a raridade no resultado de cada foto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_25": {
+      "how": "Gaste todos os Sorteios e Supersorteios que ganhar ao subir de nível e nas casas. O resultado é aleatório, e carros da Concessionária não contam.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_26": {
+      "how": "Na Coleção de Carros, escolha uma fabricante com poucos modelos, compre os que faltam e receba o bônus dela.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_27": {
+      "how": "Complete uma fabricante com 25 ou mais modelos na Coleção de Carros. A Chevrolet costuma sair mais barato, por cerca de 1.800.000 CR.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_28": {
+      "how": "Durante a expedição do Horizon Wilds, no templo, procure o totem dourado de Tlaloc e tire uma foto dele no Modo Foto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_29": {
+      "how": "Cumpra todos os objetivos de uma expedição, inclusive os opcionais que aparecem na lista da tela.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_30": {
+      "how": "No Eliminador, evite duelos, pegue um carro de nível 6 em uma caixa e vá direto para a chegada quando a corrida final for marcada.",
+      "steps": [
+        "Procure caixas de carro no início e afaste-se dos outros jogadores.",
+        "Prefira um carro que ande bem fora da estrada, como o Ariel Nomad.",
+        "Fique dentro da área segura até restarem poucos competidores.",
+        "Na corrida final, siga em linha reta até o ponto de chegada."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_31": {
+      "how": "No Super7, conclua os sete cartões na mesma tentativa. Quando um for difícil demais, troque por outro; sair no meio zera o progresso.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_32": {
+      "how": "Conclua pelo menos uma atividade em cada uma das quatro estações da mesma série. A estação muda toda quinta-feira, portanto são quatro semanas seguidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_33": {
+      "how": "Vença 80 corridas em pistas diferentes. Diminua a dificuldade dos Drivatars e acompanhe a contagem em Destaques > Corridas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_34": {
+      "how": "Ponha os Drivatars no nível Imbatível e vença seis corridas diferentes. Prefira corridas curtas e um carro ajustado no limite máximo da classe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_35": {
+      "how": "Vá aos radares, zonas de velocidade, zonas de drift, placas de perigo e desbravadores do mapa. O Hoonigan RS200 serve para a maioria; pule as que não conseguir.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_37": {
+      "how": "Escolha um carro das classes B ou C, como o Ford Bronco, e vença um rival. Aumente a classe com melhorias e repita até somar três classes.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_38": {
+      "how": "Conclua as três rodadas dos cinco temas: Velocidade, Drift, Salto, Destruição e Ar. Com duas ou mais pessoas, as metas ficam mais fáceis.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_39": {
+      "how": "No mapa, as estradas em cinza ainda não foram percorridas. Aproxime ao máximo e procure trechos curtos em cidades e becos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_40": {
+      "how": "Conclua todos os itens das quatro semanas de uma série, inclusive desafios diários, semanais, rivais do mês e provas online. As expansões não contam. Se perder um item, recomece na série seguinte.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_41": {
+      "how": "Vá às áreas indicadas pelos rumores e procure o celeiro. Os últimos só aparecem depois da compra das sete casas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_42": {
+      "how": "São 200 placas de XP e 50 de viagem rápida. O mapa marca as que já foram vistas; as altas exigem saltar de rampa ou de encosta. Pegue a do Templo de Quechula na semana de inverno, quando a água da represa baixa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_43": {
+      "how": "Compre o Ford Supervan 3 por 500.000 CR, instale melhorias de potência e tração e salte da Placa de Perigo do Pouso da Águia. No mapa, filtre por placas de perigo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_44": {
+      "how": "As sete casas somam 10.050.000 CR, e algumas só abrem com as expedições. Junte dinheiro com corridas e com a venda de carros repetidos na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_46": {
+      "how": "O Goliath abre no fim da linha do Horizon Apex. Dura cerca de 20 minutos; use a dificuldade mais baixa e um carro estável de classe alta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_47": {
+      "how": "Na Playlist, procure o desafio da estação que pede para bater em objetos. Os desafios diários não contam. Aparecem poucos por série, portanto confira toda quinta-feira.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_48": {
+      "how": "A Temporada de Chuvas é a semana de verão da Playlist. Atravesse os desertos do mapa ou jogue no EventLab um evento com \"Cacti\" no nome, até somar 500.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_49": {
+      "how": "Ao nascer do sol, pare o carro ao lado do Hotel Mirador Balderrama, no penhasco a noroeste, perto do Copper Canyon. Fotografe quando as borboletas estiverem em volta.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_50": {
+      "how": "Somente na semana de primavera há tempestade de areia. Quando ela começar, vá ao Gran Telescopio, na La Gran Caldera, e fotografe o carro com o telescópio ao fundo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_51": {
+      "how": "A expedição de Tulum acontece dentro de uma tempestade tropical: abra o Modo Foto e tire uma foto. Na semana de outono, ela também aparece no modo livre.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_52": {
+      "how": "Na garagem, escolha um carro repetido e barato e use a opção de Entrega de Presente. Qualquer jogador pode ser o destino.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_53": {
+      "how": "Use um carro forte fora da estrada, como o Hoonigan RS200, e faça os dois desbravadores em sequência. A soma dos dois tempos precisa ficar abaixo de 3:30, com 3 estrelas em cada.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_54": {
+      "how": "No menu Online, entre no Horizon Open e vença uma única corrida ou rodada. Não é preciso vencer a série inteira.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_55": {
+      "how": "Resolva a pista de cada Caça ao Tesouro da série e quebre o baú dentro do círculo do mapa. Se perder um, espere a série seguinte.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_56": {
+      "how": "Termine cinco corridas do Passeio à frente de todos os Drivatars. Pessoas da sua equipe podem chegar antes de você.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_58": {
+      "how": "Com a expansão instalada, vá até o marcador perto da La Gran Caldera e conclua a viagem de chegada ao parque.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_59": {
+      "how": "Junte medalhas nas missões da classe B e conclua a qualificatória Ice, Ice, Maybe?.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_60": {
+      "how": "Junte medalhas nas missões da classe A e conclua a qualificatória Surf's Down.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_61": {
+      "how": "Junte medalhas nas missões da classe S1 e conclua a qualificatória Now This Isn't Pod Racing.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_62": {
+      "how": "Junte medalhas nas missões da classe S2 e conclua a qualificatória Bad to the Blade Runner. As 3 estrelas pedem até 1:40.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_63": {
+      "how": "Depois da qualificatória Elite, complete as missões do nível Lenda que liberam o Goliath Hot Wheels e vença com um carro da classe S2.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_64": {
+      "how": "Abra o menu da Academia Hot Wheels e faça as missões menores do nível Iniciante, como descobrir uma área ou bater em uma placa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_65": {
+      "how": "Continue pelas missões dos níveis Iniciante e Profissional. As de descobrir áreas e bater em placas são as mais curtas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_66": {
+      "how": "Exige todas as missões dos cinco níveis. O nível Lenda tem 30 e pede 3 estrelas em todas as proezas, todas as estradas, placas e balões e todas as corridas vencidas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_67": {
+      "how": "Repita as quatro qualificatórias até bater o tempo de 3 estrelas em cada. Use o retorno ao errar e um carro no limite máximo da classe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_68": {
+      "how": "Refere-se às corridas do Parque Hot Wheels. Vença todas as de Velocidade e de Perigo; para a missão do nível Lenda, ponha os Drivatars em Highly Skilled ou acima.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_69": {
+      "how": "São 25 placas: 8 em Forest Falls, 8 no Giant's Canyon, 8 no Ice Cauldron e 1 na praça do Horizon Nexus.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_70": {
+      "how": "São 20 balões: 7 no Giant's Canyon, 6 em Forest Falls, 5 no Ice Cauldron e 2 no Horizon Nexus. Alguns exigem salto, como o que fica depois da rampa da placa de perigo Canyon Fire.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_71": {
+      "how": "Filtre o mapa por estradas e percorra os trechos ainda sem cor, inclusive os acessos curtos entre as pistas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_72": {
+      "how": "Vá ao ícone de história no Nexus e conclua o capítulo The Beginning.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_73": {
+      "how": "A história A History of Speed tem cinco capítulos, que abrem em sequência. Conclua todos, com qualquer número de estrelas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_74": {
+      "how": "Repita os cinco capítulos de A History of Speed que ficaram abaixo de 3 estrelas. Use o retorno para corrigir erros sem reiniciar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_75": {
+      "how": "No EventLab, pesquise por eventos com peças Hot Wheels e jogue até o fim uma criação de outro jogador.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_76": {
+      "how": "Compre o Volkswagen Type 2 De Luxe 1963, instale melhorias de potência e salte da placa de perigo Canyon Jump. O mesmo salto conta para as 3 estrelas das proezas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_77": {
+      "how": "No Parque Hot Wheels, vença uma corrida oficial que tenha trechos da Pista Tobogã, com água. Diminua a dificuldade dos Drivatars se precisar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_78": {
+      "how": "No Parque Hot Wheels, vença uma corrida oficial que tenha trechos da Pista de Gelo, comum no Ice Cauldron. Freie mais cedo, porque o carro escorrega.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_79": {
+      "how": "No Parque Hot Wheels, vença uma corrida oficial que tenha trechos da Pista Treme-Treme, que balança o carro. Diminua a dificuldade dos Drivatars se precisar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_80": {
+      "how": "No Parque Hot Wheels, vença uma corrida oficial que tenha trechos da Pista Magnética, que prende o carro ao trilho. Diminua a dificuldade dos Drivatars se precisar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_81": {
+      "how": "Use um carro muito rápido da classe S2 e o retorno ao errar. Passe da metade do percurso com cerca de 3:00 para ficar abaixo de 6 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_82": {
+      "how": "Na Playlist, abra a aba da estação e faça uma atividade marcada como Hot Wheels. Elas aparecem conforme a sua classe na Academia.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_83": {
+      "how": "No menu Rivais, abra cada rota do Parque Hot Wheels e faça uma volta limpa: sem bater, sem perder ponto de controle e sem usar o retorno. O tempo não importa.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_84": {
+      "how": "Guarde os Sorteios comuns e gire 25 deles com o mapa Hot Wheels carregado.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_85": {
+      "how": "São 20 proezas: 5 placas de perigo, 5 zonas de drift, 5 radares e 5 zonas de velocidade. Ajuste um carro da classe S2 para velocidade e outro para drift.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_86": {
+      "how": "No menu de pausa, abra Emblemas, veja as condições de cada um, cumpra a mais simples e resgate o emblema na mesma tela.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_87": {
+      "how": "Repita o primeiro capítulo do Clube de Drift. No começo do percurso, reduza na curva fechada e bata na pequena piñata rosa em forma de burro, do lado de fora.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_88": {
+      "how": "O nível é do próprio Horizon Open, não o do seu piloto. Jogue corridas ou drift até o nível 10 e confira na tela de resultados.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_89": {
+      "how": "Continue no Horizon Open até o nível 100. Escolha o tipo de partida com mais gente, para gastar menos tempo na fila.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_90": {
+      "how": "No Horizon Open, escolha Corrida Personalizada de asfalto na classe do seu Mercedes-AMG One, selecione o carro no grid e termine em qualquer posição.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_91": {
+      "how": "No Horizon Open, escolha Corrida Personalizada de cross-country na classe do seu Ford Bronco 2021, selecione o carro no grid e termine em qualquer posição.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_92": {
+      "how": "A história do Clube de Drift abre depois do posto do Corre-Corre e tem seis capítulos. Conclua todos, com qualquer número de estrelas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_93": {
+      "how": "Repita os capítulos do Clube de Drift abaixo de 3 estrelas. Faça drifts longos nas curvas abertas e não bata, para não perder o multiplicador.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_94": {
+      "how": "No marcador de história ao norte do Horizon Baja, comece Origens do Horizon e conclua o primeiro capítulo, no Mercedes-AMG ONE.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_95": {
+      "how": "Há uma placa em cada um dos capítulos Colorado, Europa, Austrália e Reino Unido. O capítulo do México não tem.",
+      "steps": [
+        "Colorado: placa do Volkswagen Corrado vermelho.",
+        "Europa: placa do Lamborghini Huracán.",
+        "Austrália: placa do Centenario.",
+        "Reino Unido: placa do McLaren Senna, no início."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_96": {
+      "how": "Origens do Horizon tem cinco capítulos: México, Colorado, Europa, Austrália e Reino Unido. Conclua todos em sequência.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_97": {
+      "how": "Repita os capítulos de Origens do Horizon até bater os tempos de 3 estrelas.",
+      "steps": [
+        "México: 2:10. Colorado: 1:36 no trecho do Corrado.",
+        "Europa: 2:00. Austrália: 1:50 no trecho da picape.",
+        "Reino Unido: 1:30 no trecho final do Senna."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_98": {
+      "how": "Vença quatro Corridas de Rua para abrir a primeira batalha, contra um Ford Mustang Mach 1 1971, em Guanajuato. Vá com um carro da classe C.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_99": {
+      "how": "São quatro batalhas, liberadas a cada quatro vitórias em Corridas de Rua, até 16. Vencer a mesma corrida mais de uma vez também conta.",
+      "steps": [
+        "4 vitórias: Mustang Mach 1, classe C, em Guanajuato.",
+        "8 vitórias: Honda Civic CRX, classe B, ao sul de Mulegé.",
+        "12 vitórias: Toyota Celica, classe A, a noroeste da La Gran Caldera.",
+        "16 vitórias: Lamborghini Murciélago, classe S1, ao sul de Cordillera."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_100": {
+      "how": "A história abre depois da primeira expedição, no marcador ao sul de Cordillera. Conclua os nove capítulos, com qualquer número de estrelas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_101": {
+      "how": "Repita os capítulos de Feito no México até alcançar as metas de 3 estrelas.",
+      "steps": [
+        "VUHL, 1:50; Buggy in the Baja, 4:00; Viva el Vocho, 2:30.",
+        "Through the Eras: 50.000 pontos de habilidade.",
+        "The Timeless Mk1 e The Powerful Mk7: 1:45 cada.",
+        "Living La Vida Loba: 150.000 pontos de habilidade.",
+        "Muchos Caballos, 2:15; La Carrera Panamericana, 3:45."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_102": {
+      "how": "Com a expansão instalada, siga o marcador no México e conclua a viagem de chegada ao posto de Sierra Nueva.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_103": {
+      "how": "Escolha qualquer rali de uma das três equipes. No rali você corre contra o tempo, portanto siga o navegador e termine na frente dos outros tempos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_104": {
+      "how": "Escolha qualquer evento do tipo Horizon Race, em que todos largam juntos, e vença. Diminua a dificuldade se precisar.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_105": {
+      "how": "Conclua o evento de entrada dos Horizon Raptors, a equipe de Alex, que corre na terra.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_106": {
+      "how": "Conclua o evento de entrada dos Apex Predators, a equipe de Alejandra, que corre no asfalto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_107": {
+      "how": "Conclua o evento de entrada dos Grit Reapers, a equipe de Ramiro, que corre à noite em piso misto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_108": {
+      "how": "Chegue ao nível 8 de uma equipe e vença oito eventos dela. Isso libera a corrida contra o líder; use um carro para o piso da equipe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_109": {
+      "how": "Repita o processo nas três equipes: nível 8, oito vitórias e a corrida contra Alex, Alejandra e Ramiro. Cada líder entrega o carro dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_110": {
+      "how": "Vença os três líderes para abrir o Goliath das Terras Erodidas, uma corrida de cerca de sete minutos em piso misto, e termine em primeiro.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_111": {
+      "how": "Vença os eventos de Rally das três equipes, oito em cada. Use pneus de rali e tração nas quatro rodas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_112": {
+      "how": "Vença os eventos do tipo Race das três equipes, oito em cada. Ajuste o carro ao piso: asfalto, terra ou misto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_113": {
+      "how": "São os desafios dos Grit Reapers, em nove níveis: ralis e corridas noturnas, 100 caixas, zonas de drift, fotos e tempos de percurso. O último é vencer Ramiro.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_114": {
+      "how": "São os desafios dos Apex Predators, em nove níveis: ralis e corridas no asfalto, placas, proezas e percursos com tempo. O último é vencer Alejandra.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_115": {
+      "how": "São os desafios dos Horizon Raptors, em nove níveis: ralis e corridas na terra e 100 caminhões piñata. O último é vencer Alex.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_116": {
+      "how": "Complete as três listas de desafios, de Alex, Alejandra e Ramiro. Consulte a página de cada equipe e filtre os pendentes.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_117": {
+      "how": "As placas dos Apex Predators ficam em pontos fixos de Sierra Nueva e aparecem no mapa depois de vistas. Bata nas que estão junto às estradas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_118": {
+      "how": "São 30 placas em pontos fixos. Percorra o mapa região por região e use rampas e encostas para as mais altas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_119": {
+      "how": "Os caminhões aparecem de dia, depois de entrar nos Raptors, e voltam a surgir. Repita as rotas da represa La Presa, da Bike Track e das dunas de Valle de Foráneos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_120": {
+      "how": "As caixas aparecem à noite, depois de entrar nos Grit Reapers. Repita as rotas dos painéis solares de Colinas Juanita e da pedreira de Orogrande; entre no Festival para que elas voltem.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_121": {
+      "how": "Filtre o mapa de Sierra Nueva por estradas e percorra os trechos sem cor, inclusive becos e caminhos de terra curtos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_122": {
+      "how": "São 20 proezas: 5 placas de perigo, 5 radares, 5 zonas de velocidade e 5 zonas de drift. Use um carro de rali potente e outro de drift.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_123": {
+      "how": "Depois do Goliath, abra a Playlist, veja a aba da estação e faça uma atividade marcada como Rally Adventure antes que a semana termine.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_124": {
+      "how": "Participe de um evento de Rally e passe pelo primeiro ponto de tempo parcial do percurso.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_125": {
+      "how": "Cada atividade da equipe soma pontos de reputação. Alterne ralis e corridas na terra e caminhões piñata até o nível 7 dos Horizon Raptors.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_126": {
+      "how": "Cada atividade da equipe soma pontos de reputação. Alterne ralis e corridas no asfalto e as placas da equipe até o nível 7 dos Apex Predators.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_127": {
+      "how": "Cada atividade da equipe soma pontos de reputação. Alterne ralis e corridas noturnas e as caixas da equipe até o nível 7 dos Grit Reapers.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_128": {
+      "how": "O total soma entre sequências. Em um campo ou na pedreira de Orogrande, encadeie drifts, saltos e destruição e pare antes de bater, para guardar os pontos.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_129": {
+      "how": "No marcador da Donut Media, conclua a corrida de introdução, que abre as equipes Hi e Low.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_130": {
+      "how": "Conclua os seis capítulos da equipe Hi, com qualquer número de estrelas. O último é uma prova de melhorias com limite de classe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_131": {
+      "how": "Conclua os seis capítulos da equipe Low, com qualquer número de estrelas. O último é uma prova de melhorias com limite de classe.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_132": {
+      "how": "Repita os capítulos das equipes Hi e Low abaixo de 3 estrelas. Entre as metas estão 55 segundos em Donut Delivery e 150.000 pontos de drift em Bumper 2 Bumper.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_133": {
+      "how": "Pare o carro, abra o Modo Foto e, em Efeitos, mude a posição do personagem para fora do carro. Tire a foto.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_134": {
+      "how": "No Modo Foto, ative uma guia, como a grade, e tire três fotos com ela ligada.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_135": {
+      "how": "No Modo Foto, abra a opção de hora do dia e tire uma foto em cada uma, da padrão às oito predefinições.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_136": {
+      "how": "Entre na Pista de Testes, ao lado do Festival, aplique uma peça em um carro e confirme a compra. Troque de carro e repita até cinco.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_137": {
+      "how": "Entre na Pista de Testes sozinho e dirija pela rodovia ao sul do Festival, ida e volta, sem sair da sessão. Fixe o destaque na tela para ver a distância.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_138": {
+      "how": "Na Pista de Testes, leve um carro como o Koenigsegg Jesko à rodovia principal, passe de 322 km/h e mantenha por 10 segundos sem frear.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_139": {
+      "how": "No marcador em forma de velocímetro, no nordeste do mapa, conclua o primeiro capítulo da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_140": {
+      "how": "Ícones da Velocidade tem oito capítulos. Conclua todos em sequência, com qualquer número de estrelas.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_141": {
+      "how": "Repita os oito capítulos de Ícones da Velocidade até alcançar as metas.",
+      "steps": [
+        "Capítulos 1 a 4: 1:25, 0:45, 2:15 e 1:10.",
+        "Capítulo 5: 1:35. Capítulo 6: 0:50.",
+        "Capítulo 7: 15 habilidades de quase batida.",
+        "Capítulo 8: 1:50."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_142": {
+      "how": "No menu Online, abra o Esconde-Esconde e termine uma partida em cada função. Cada partida reúne seis pessoas: um Escondido e cinco Caçadores.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_143": {
+      "how": "No Esconde-Esconde, termine 25 partidas como Caçador. Vencer não é preciso, mas sair antes do fim anula a partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_144": {
+      "how": "No Esconde-Esconde, termine 5 partidas como Escondido. Conta mesmo se você for capturado.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_145": {
+      "how": "No Esconde-Esconde, termine 20 partidas sem abandonar nenhuma no meio. O resultado não importa. Pare somente depois da tela de resultados.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_146": {
+      "how": "No Esconde-Esconde, termine 50 partidas sem abandonar nenhuma no meio. É permitido jogar outros modos entre elas; confira a sequência no menu do modo.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_147": {
+      "how": "No Esconde-Esconde, termine uma partida em Guanajuato, uma em Mulegé e uma em Playa Azul, em qualquer função.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_148": {
+      "how": "No Esconde-Esconde, misture-se ao trânsito como Escondido e fique perto de uma saída. Quando a zona final aparecer, use o Interruptor de Perseguição para abrir distância e entre nela.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_149": {
+      "how": "No Esconde-Esconde, ache o Escondido, marque-o e fique perto para encher a barra de detecção da equipe. Use ruas paralelas para cercá-lo.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_150": {
+      "how": "No Esconde-Esconde, a distância soma entre partidas como Caçador. São cerca de 80 km; continue dirigindo até o fim de cada partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_151": {
+      "how": "No Esconde-Esconde, como Escondido, espere dois ou três Caçadores chegarem perto antes de usar o Interruptor de Perseguição. O mesmo Caçador conta mais de uma vez, mas o total vale para uma única partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACHIEVEMENT_152": {
+      "how": "Depois da introdução do jogo, vá ao ícone ao lado do Estádio Horizon ou abra Horizon Realms na aba Campanha e entre em qualquer reino.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_153": {
+      "how": "São 12 reinos, com cinco minutos cada no Modo de Habilidade. Use o carro exigido nos oito que têm desafio próprio, para não repetir.",
+      "steps": [
+        "Com carro exigido: Parque de Proezas, Pista de Gelo, Pista Oval, Festa de Verão.",
+        "Com carro exigido: Día de Muertos, Paraíso de Inverno, Arena de Drift Lunar, Pista Neon.",
+        "Com qualquer carro: Retrowave Highway, Cars and Coffee, Labirinto do Estádio e Stadium Track."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_154": {
+      "how": "Antes de entrar, selecione qualquer carro da Hoonigan, como o RS200. Escolha o Parque de Proezas no Modo de Habilidade e jogue os cinco minutos até o fim. Procure o carro na Concessionária ou na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_155": {
+      "how": "Antes de entrar, selecione o Volvo V60 Polestar 2015. Escolha a Pista de Gelo no Modo de Habilidade e jogue os cinco minutos até o fim. Procure o carro na Concessionária ou na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_156": {
+      "how": "Antes de entrar, selecione o KTM X-Bow R 2013. Escolha a Pista Oval no Modo de Habilidade e jogue os cinco minutos até o fim. Procure o carro na Concessionária ou na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_157": {
+      "how": "Antes de entrar, selecione o Pontiac Firebird Trans Am GTA 1987. Escolha a Festa de Verão no Modo de Habilidade e jogue os cinco minutos até o fim. Procure o carro na Concessionária ou na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_158": {
+      "how": "Antes de entrar, selecione qualquer Nissan da garagem. Escolha o Día de Muertos no Modo de Habilidade e jogue os cinco minutos até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_159": {
+      "how": "Antes de entrar, selecione qualquer Lotus. Escolha o Paraíso de Inverno no Modo de Habilidade e jogue os cinco minutos até o fim. Se não tiver um, conclua seis reinos diferentes para receber o Lotus Exige Cup 430.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_160": {
+      "how": "Antes de entrar, selecione qualquer Aston Martin. Escolha a Arena de Drift Lunar no Modo de Habilidade e jogue os cinco minutos até o fim. Procure o carro na Concessionária ou na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_161": {
+      "how": "Antes de entrar, selecione qualquer Lamborghini Aventador. Escolha a Pista Neon no Modo de Habilidade e jogue os cinco minutos até o fim. Procure o carro na Concessionária ou na Casa de Leilões.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_162": {
+      "how": "São cerca de 32 km somados no Labirinto do Estádio. Se a conquista não aparecer no Modo Livre, dê uma volta no Modo de Habilidade.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_163": {
+      "how": "No Modo Livre, use o anel asfaltado ao redor da Arena de Drift Lunar e mantenha cerca de 150 km/h por um minuto, sem bater. O mínimo é 142 km/h.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_164": {
+      "how": "Refere-se ao Modo Livre dos Reinos. Acelere nas retas longas da Retrowave Highway e repita o trajeto até somar 100.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_165": {
+      "how": "No Modo Livre dos Reinos, tire uma foto, troque de carro e repita com 25 modelos diferentes. O reino não importa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_166": {
+      "how": "No Modo Livre da Arena de Drift Lunar, faça drifts curtos e seguidos. Os drifts com freio de mão somam na mesma contagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_167": {
+      "how": "No Modo Livre dos Reinos, dirija um carro de cada década, dos mais antigos aos mais novos. Compre na Concessionária os modelos baratos das décadas que faltam.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_168": {
+      "how": "No Modo Livre dos Reinos, vá ao Paraíso de Inverno e atropele os objetos do cenário em sequência até somar 200 habilidades de destruição.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/forza-horizon-5-trophy-guide-roadmap/",
+      "title": "PowerPyx: Forza Horizon 5 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/forza-horizon-5/",
+      "title": "Nerd Burglars: Forza Horizon 5 Trophy Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/forza-horizon-5-festival-playlist-completion-guide/",
+      "title": "Nerd Burglars: Festival Playlist Completion Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/horizon-stories-and-midnight-battles-in-forza-horizon-5/",
+      "title": "Nerd Burglars: Horizon Stories and Midnight Battles"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/forza-horizon-5-horizon-realms-guide/",
+      "title": "Nerd Burglars: Horizon Realms Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/forza-horizon-5-horizon-open-and-hide-seek-guide/",
+      "title": "Nerd Burglars: Horizon Open and Hide & Seek Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/forza-horizon-5-hot-wheels-academy-collectibles-guide/",
+      "title": "Nerd Burglars: Hot Wheels Academy Collectibles Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/forza-horizon-5-rally-adventure-teams-collectibles-guide/",
+      "title": "Nerd Burglars: Rally Adventure Teams & Collectibles Guide"
+    },
+    {
+      "url": "https://www.theloadout.com/forza-horizon-5/hot-wheels-missions-list",
+      "title": "The Loadout: Hot Wheels Missions List"
+    },
+    {
+      "url": "https://www.gameskinny.com/?p=82320",
+      "title": "GameSkinny: Grit Reapers Challenges Guide"
+    },
+    {
+      "url": "https://jeu.video/article/forza-horizon-5-rally-adventure-guide",
+      "title": "Jeu.video: Rally Adventure Guide"
+    },
+    {
+      "url": "https://trophieshunter.com/games/forza-horizon-5-pc-xbox/achievements/leaving-tracks",
+      "title": "TrophiesHunter: Leaving Tracks"
+    },
+    {
+      "url": "https://forza.net/news/forza-horizon-5-horizon-holiday-mixup-2026",
+      "title": "Forza.net: Horizon Holiday Mix-up (dezembro de 2026)"
+    },
+    {
+      "url": "https://mapmaster.io/games/forza-horizon-5-playstation/guides/Born%20Fast",
+      "title": "MapMaster: Born Fast"
+    },
+    {
+      "url": "https://gamepur.com/guides/how-to-get-the-sierra-verde-dam-bonus-board-in-forza-horizon-5",
+      "title": "Gamepur: Sierra Verde Dam Bonus Board"
+    },
+    {
+      "url": "https://racinggames.gg/forza/where-is-the-temple-of-quechula-in-forza-horizon-5",
+      "title": "RacingGames: Temple of Quechula"
+    },
+    {
+      "url": "https://www.trueachievements.com/viewcomment.aspx?commentid=1666380",
+      "title": "TrueAchievements: Midnight Battles"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "appId": 221100,
+  "name": "DayZ",
+  "updatedAt": "2026-12-28",
+  "summary": "São 13 conquistas, todas em servidores oficiais. Nove podem ser feitas sozinho em poucas vidas; as outras quatro dependem de outros jogadores e são as mais demoradas. Não há conquistas perdíveis, porque o mundo não tem fim e as contagens continuam após a morte.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeiras horas",
+      "body": "Entre em um servidor oficial com um personagem masculino. Coma, beba, mate um infectado e procure armas e mochila nas cidades do litoral. Permaneça no mesmo servidor.",
+      "achievements": [
+        "ACH_BodilyNeeds",
+        "ACH_ActOfMercy",
+        "ACH_Geared",
+        "ACH_Babyface"
+      ],
+      "warnings": [
+        "Servidores da comunidade não liberam conquistas de forma confiável, segundo os guias. Use os oficiais."
+      ]
+    },
+    {
+      "title": "Caça e fogueira",
+      "body": "Siga para o interior, abata um cervo e asse a carne. Guarde fósforos e sinalizador para acender três fogueiras com itens diferentes.",
+      "achievements": [
+        "ACH_NaturalInstincts",
+        "ACH_FieldCook",
+        "ACH_ImTheFirestarter"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Áreas militares",
+      "body": "Com uma arma de fogo e munição, vá a um posto militar. Mate um infectado soldado e use os demais para somar tiros na cabeça.",
+      "achievements": [
+        "ACH_Pacify",
+        "ACH_Lobotomy"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Outros jogadores",
+      "body": "As quatro últimas dependem de outras pessoas. Jogue com amigos no mesmo servidor oficial para curar, algemar e combinar distâncias.",
+      "achievements": [
+        "ACH_HealTheWorld",
+        "ACH_YouHaveTheRight",
+        "ACH_CloseAndPersonal",
+        "ACH_Marksman"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_BodilyNeeds": {
+      "how": "Coma a fruta ou o legume que o personagem já traz no inventário e, em seguida, beba água em uma bomba ou de uma garrafa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Geared": {
+      "how": "Equipe os três itens ao mesmo tempo. Delegacias e postos militares são os melhores lugares para achar armas de fogo.",
+      "steps": [
+        "Procure uma faca ou um machado em casas e galpões.",
+        "Use qualquer mochila; a improvisada é feita com saco de estopa e corda.",
+        "Pegue uma arma de fogo em uma delegacia, mesmo sem munição."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_ActOfMercy": {
+      "how": "Mate um infectado com qualquer arma, até com os punhos. Procure um que esteja sozinho na entrada de um vilarejo e bata na cabeça.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FieldCook": {
+      "how": "Prenda carne crua em um graveto longo e asse-a em uma fogueira feita no chão até o bife ficar cozido.",
+      "steps": [
+        "Mate um animal e corte a carne com uma faca ou um machado.",
+        "Corte um arbusto para obter um graveto longo e aponte-o com a faca.",
+        "Faça uma fogueira com graveto curto e pano, papel ou casca de árvore.",
+        "Coloque o bife no graveto longo e acenda a fogueira.",
+        "Segure o graveto sobre o fogo até a carne mudar para assada."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_ImTheFirestarter": {
+      "how": "Acenda uma fogueira com cada um dos três itens. Monte a fogueira no chão, porque há relatos de que lareiras e fogões das casas não contam.",
+      "steps": [
+        "Fósforos: procure em casas e construções industriais.",
+        "Sinalizador rodoviário: procure em construções industriais.",
+        "Furadeira manual: junte casca de árvore e um graveto curto.",
+        "Monte uma fogueira nova ou apague a anterior antes de cada item.",
+        "Se possível, use os três na mesma vida."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_Babyface": {
+      "how": "Exige um personagem masculino, que se escolhe no menu antes de entrar no servidor. Após a morte, o gênero é sorteado.",
+      "steps": [
+        "Crie um personagem masculino e entre no servidor.",
+        "Sobreviva por cerca de 90 minutos até a barba crescer.",
+        "Segure uma faca, sem olhar para outro objeto.",
+        "Escolha a opção de se barbear."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_NaturalInstincts": {
+      "how": "Procure cervos em campos abertos e na beira das florestas, longe do litoral. Abata um à distância com um rifle, vá até ele com uma faca ou um machado na mão e escolha estripar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Marksman": {
+      "how": "Mate outro jogador a mais de 300 metros com um rifle de precisão com luneta. Regule a mira para a distância antes do tiro.",
+      "steps": [
+        "Obtenha um rifle com luneta em áreas militares ou torres de caça.",
+        "Peça a um aliado que confirme a distância do alvo.",
+        "Atire de um ponto alto em um alvo parado e, se errar, corrija a mira."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_Pacify": {
+      "how": "Mate um infectado com uniforme militar. Eles ficam em bases, acampamentos e postos do exército; em Chernarus, o de Balota é o mais próximo do litoral. Atraia um por vez para fora do grupo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HealTheWorld": {
+      "how": "Use curativos em outros jogadores que estejam sangrando, até 30 vezes. O mesmo jogador conta mais de uma vez, então um amigo que se machuque de novo acelera a contagem.",
+      "steps": [
+        "Leve panos ou bandagens; roupas cortadas com faca viram panos.",
+        "Segure o curativo e mire no jogador ferido.",
+        "Aplique até o sangramento parar e repita."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_YouHaveTheRight": {
+      "how": "Prenda 10 jogadores com algemas, corda, arame ou fita adesiva. Delegacias têm algemas. O jogador precisa estar rendido, por isso use a conversa por voz para negociar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CloseAndPersonal": {
+      "how": "Mate 15 jogadores com arma branca. O golpe final precisa ser da arma: um aliado pode derrubar o alvo antes, e você finaliza com faca, machado ou porrete.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Lobotomy": {
+      "how": "Some 20 mortes com tiro na cabeça, e infectados contam. Suba em um lugar aonde eles não chegam, atire uma vez para atraí-los e acerte a cabeça de cada um. Evite espingardas.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bisecthosting.com/blog/dayz-trophy-trophies-achievements-guide-how-to-get",
+      "title": "BisectHosting: DayZ Trophies Guide"
+    },
+    {
+      "url": "https://www.holy.gg/en/post/dayz-achievement-trophy-guide-all-platforms",
+      "title": "Holy.gg: DayZ Achievement and Trophy Guide"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/DayZ/walkthrough/9",
+      "title": "TrueAchievements: DayZ Achievement Walkthrough"
+    },
+    {
+      "url": "https://steamcommunity.com/app/221100/discussions/0/3416558383298918066",
+      "title": "Comunidade Steam: conquista I'm the firestarter"
+    },
+    {
+      "url": "https://shacknews.com/article/138406/start-fire-dayz",
+      "title": "Shacknews: How to start a fire in DayZ"
+    },
+    {
+      "url": "https://xgamingserver.com/blog/dayz-animal-spawn-locations/",
+      "title": "XGamingServer: DayZ Animal Spawn Locations"
+    },
+    {
+      "url": "https://xgamingserver.com/blog/dayz-best-loot-locations/",
+      "title": "XGamingServer: DayZ Best Loot Locations"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "appId": 2416450,
+  "name": "MOUSE: P.I. For Hire",
+  "updatedAt": "2026-12-28",
+  "summary": "Uma campanha de cerca de 20 horas cobre as 34 conquistas, em qualquer dificuldade. Desde a atualização 1.2.1, as fases podem ser revisitadas, e só o soco no Baderneiro do PR continua com prazo. O mais demorado é vencer 30 partidas de cartas e reunir os 38 jornais, 41 cartas e 29 tirinhas.",
+  "playthroughs": 1,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Primeiras missões",
+      "body": "Jogue do prólogo até Bandel's Laboratory em qualquer dificuldade. Explore as salas laterais, pegue cartas, jornais, tirinhas e esquemas e faça um save manual por missão. Conclua os combates especiais nas arenas do laboratório.",
+      "achievements": [
+        "ACHIEVEMENT_038",
+        "ACHIEVEMENT_030",
+        "ACHIEVEMENT_012",
+        "ACHIEVEMENT_035",
+        "ACHIEVEMENT_032",
+        "ACHIEVEMENT_026",
+        "ACHIEVEMENT_037",
+        "ACHIEVEMENT_041"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Pistas do Mágico e Baía Pancada",
+      "body": "Avance de A Bit of a Scene até Saltwater Cambozo. Antes de cada missão, passe no escritório e aceite os trabalhos secundários. Use os barris da segunda luta de A Bit of a Scene e chute o tubarão no começo de Saltwater Cambozo.",
+      "achievements": [
+        "ACHIEVEMENT_004",
+        "ACHIEVEMENT_016",
+        "ACHIEVEMENT_006",
+        "ACHIEVEMENT_027",
+        "ACHIEVEMENT_029",
+        "ACHIEVEMENT_024",
+        "ACHIEVEMENT_021",
+        "ACHIEVEMENT_017",
+        "ACHIEVEMENT_013"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Caso dos Musaranhos",
+      "body": "Siga de White Lies and Dark Secrets até The Bookkeeper. Procure as pistas opcionais em Damp Evidence, Shrewd Shrews e Swamp Oddity. Ao voltar ao escritório, olhe a entrada do bar Little & Big.",
+      "achievements": [
+        "ACHIEVEMENT_022",
+        "ACHIEVEMENT_028",
+        "ACHIEVEMENT_011"
+      ],
+      "warnings": [
+        "O Baderneiro do PR na porta do bar aparece por tempo limitado. Faça um save manual antes de The Bookkeeper."
+      ]
+    },
+    {
+      "title": "Betty Borocoxô e o Mágico",
+      "body": "Conclua One Flew, Fatal Repulsions e Glugging from the Deep. Entregue os últimos trabalhos secundários e use o bar para vencer as partidas e trocar as fichas. O escritório fecha em Jack Squat e só reabre depois dos créditos.",
+      "achievements": [
+        "ACHIEVEMENT_010",
+        "ACHIEVEMENT_039",
+        "ACHIEVEMENT_001",
+        "ACHIEVEMENT_018",
+        "ACHIEVEMENT_034",
+        "ACHIEVEMENT_007",
+        "ACHIEVEMENT_036"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Final e revisitas",
+      "body": "Conclua a história com os esquemas guardados para a bancada antes do último chefe. Depois dos créditos, você volta ao escritório: vá de carro até uma fase concluída e escolha revisitar para pegar o que faltou.",
+      "achievements": [
+        "ACHIEVEMENT_002",
+        "ACHIEVEMENT_003",
+        "ACHIEVEMENT_019",
+        "ACHIEVEMENT_008",
+        "ACHIEVEMENT_040",
+        "ACHIEVEMENT_015",
+        "ACHIEVEMENT_020"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACHIEVEMENT_002": {
+      "how": "Desbloqueada ao avançar na história. As missões principais entregam todas as habilidades especiais.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_003": {
+      "how": "As armas ficam no caminho das missões principais. Colete todas até o fim da história; a X1 D-Ratificador não conta aqui.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_035": {
+      "how": "Colete as 3 cartas de The Vanishing Act e as 2 de Gumshoe in the Opera. Também há cartas à venda na loja do escritório ou em uma Roadhouse.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_006": {
+      "how": "Siga pelas missões até Bandel's Laboratory e A Bit of a Scene, que têm 2 cartas cada uma. Se faltar alguma, compre na loja do escritório ou em uma Roadhouse.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_036": {
+      "how": "São 41 cartas: as das missões, 8 da loja e as 2 de trabalhos secundários. A loja também vende as cartas de missão que você perdeu.",
+      "steps": [
+        "Loja do escritório ou Roadhouse: 4 cartas custam 500 moedas e 4 custam 1.000.",
+        "Conclua Oh Yes… They Float, de Millie Curd.",
+        "Conclua Friends in Deep Places, de Cameron Bozo.",
+        "Se o dinheiro acabar, repita missões pelo mapa para juntar moedas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_032": {
+      "how": "No bar Little & Big, em frente ao escritório, pague 50 moedas e vença uma partida. Ao rebater, use cartas de força alta; ao arremessar, combine força e defesa de campo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_007": {
+      "how": "Jogue no bar Little & Big ou no bar de uma Roadhouse. Cada partida custa 50 moedas, portanto separe cerca de 1.500. Faça um save manual antes de cada partida e recarregue se perder.",
+      "steps": [
+        "Troque até duas cartas da mão por turno em busca de cartas melhores.",
+        "Rebatendo: vença na força. Com força 3 ou mais, a rebatida limpa todas as bases.",
+        "Arremessando: priorize a força e use a defesa de campo para frear os corredores."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_034": {
+      "how": "Junte 20 fichas de prêmio e troque na máquina Prize D-Spenser, dentro do bar Little & Big. Cada vitória nas Cartas de Beisebol rende 1 ficha, e alguns trabalhos secundários somam mais 6.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_030": {
+      "how": "Procure os jornais nas salas laterais de The Vanishing Act e Gumshoe in the Opera. O jornaleiro em frente ao escritório também vende edições.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_027": {
+      "how": "Continue a busca em Bandel's Laboratory e Cheeseball Sub, com 3 edições em cada missão. Compre as que faltarem com o jornaleiro ou na loja do escritório ou em uma Roadhouse.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_015": {
+      "how": "São 38 edições, e as últimas estão em Fair Enough e na missão final. As que você deixou para trás são vendidas na loja do escritório ou em uma Roadhouse e pelo jornaleiro.",
+      "steps": [
+        "The Vanishing Act, 2; Gumshoe in the Opera, 3; Bandel's Laboratory, 3; A Bit of a Scene, 2.",
+        "Cheeseball Sub, 3; Once Upon a Time…, 2; Saltwater Cambozo, 3; Damp Evidence, 2.",
+        "Shrewd Shrews, 3; It All Points Here, Right?, 3; Swamp Oddity, 3; The Bookkeeper, 1.",
+        "Fase com o nome ao contrário (Where the Hell is Steve Bandel?), 1; Fatal Repulsions, 2; Glugging from the Deep, 1.",
+        "Fair Enough, 3; Big Mouse, Little Hope (segunda visita), 2.",
+        "As demais são vendidas pelo jornaleiro e na loja."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_012": {
+      "how": "As duas primeiras estão no prólogo, Big Mouse, Little Hope. The Vanishing Act e Gumshoe in the Opera têm mais duas cada uma.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_029": {
+      "how": "Pegue as 2 tirinhas de Bandel's Laboratory e as 2 de A Bit of a Scene, além das anteriores. As perdidas são vendidas na loja do escritório ou em uma Roadhouse.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_020": {
+      "how": "São 29 tirinhas, com pelo menos uma em quase todas as missões, inclusive nas quatro últimas. As perdidas são vendidas na loja do escritório ou em uma Roadhouse.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_013": {
+      "how": "Volte ao escritório depois de receber cada missão principal e fale com Tammy, Wanda, John Brown e Stilton. Os cinco primeiros trabalhos vão de Gumshoe in the Opera a Saltwater Cambozo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_018": {
+      "how": "São 14 trabalhos, cada um ligado a uma missão principal. Aceite todos no escritório antes de sair, cumpra o objetivo na fase e volte para entregar. A revisita serve para terminar os incompletos; não há confirmação para os que nunca foram aceitos.",
+      "steps": [
+        "Tammy Tumbler: Gumshoe in the Opera, Cheeseball Sub, The Bookkeeper e One Flew.",
+        "John Brown: A Bit of Curd and Pepper, Saltwater Cambozo, Damp Evidence e Glugging from the Deep.",
+        "Wanda Fuller: Once Upon a Time… Cornelius Stilton: Saltwater Cambozo.",
+        "Millie Curd: It All Points Here, Right? Cameron Bozo: Glugging from the Deep.",
+        "Dentro de To Catch a Mockingmouse: fale com o BMP Yes-Man na Cigar Room 2 e com o agente disfarçado no convés 2."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_024": {
+      "how": "As melhorias começam depois de Bandel's Laboratory. Leve 9 esquemas à oficina de Tammy ou a uma Roadhouse e gaste todos na mesma arma.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_019": {
+      "how": "Reúna 72 esquemas, 9 para cada uma das 8 armas com melhorias. O jogo tem mais de 80, então abra cofres e salas laterais. Há uma bancada de melhoria antes do último chefe.",
+      "steps": [
+        "Armas: Micer, Boomstick, Devarnisher, James Gun, Loose Cannon, Kiss Kiss, Jar-Head e Portable Freezer.",
+        "A Portable Freezer aparece no fim da história: guarde 9 esquemas para ela.",
+        "Os trabalhos Blueprints, Please, Poster Girl e Behind the Nuts dão 2, 3 e 3 esquemas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_026": {
+      "how": "Espere uma arena com muitos inimigos fracos, como as de Bandel's Laboratory, reúna o grupo e use a Boomstick ou um barril explosivo.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_037": {
+      "how": "Nas arenas maiores de Bandel's Laboratory, atraia o grupo inteiro antes de atirar. Use explosivos e a Boomstick; se falhar, recarregue o save e repita.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_041": {
+      "how": "Atraia três inimigos para perto de um barril explosivo e atire no barril. Um tiro carregado da Boomstick em inimigos pequenos alinhados também serve.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_004": {
+      "how": "Chute ou arremesse os barris contra os inimigos; atirar neles conta para outra conquista. A segunda luta de A Bit of a Scene tem 4 barris e pode ser repetida recarregando o save.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_016": {
+      "how": "Atire no barril quando houver inimigos ao lado; chutar ou arremessar não conta. Some os abates ao longo da campanha ou recarregue o save na segunda luta de A Bit of a Scene.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_038": {
+      "how": "Atire na corda listrada que segura pianos, bigornas e refletores quando o inimigo estiver embaixo. A primeira aparece em The Vanishing Act: recarregue o save e repita até somar 20.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_021": {
+      "how": "No início de Saltwater Cambozo, vá ao sul do posto de gasolina até o tubarão gigante pendurado. Chute várias vezes até a placa cair.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_011": {
+      "how": "No meio da história, um Baderneiro do PR aparece na entrada do bar Little & Big, em frente ao escritório. Olhe a porta do bar sempre que voltar de uma missão, de It All Points Here, Right? até The Bookkeeper, e dê um soco nele.",
+      "missable": true,
+      "when": "Somente no meio da história, entre It All Points Here, Right? e The Bookkeeper. Faça um save manual antes de The Bookkeeper.",
+      "online": false
+    },
+    "ACHIEVEMENT_017": {
+      "how": "Colete todas as pistas do caso, inclusive as opcionais. Desbloqueada com a pista Ze Crooked Collab, em Saltwater Cambozo.",
+      "steps": [
+        "The Vanishing Act: pôster na parede do camarim de Steve Bandel.",
+        "Gumshoe in the Opera: fotografe a festa pelas portas duplas depois da cozinha.",
+        "Bandel's Laboratory: parede esquerda da sala do tanque do polvo gigante.",
+        "Se não abrir, revise os trabalhos secundários e revisite as fases anteriores."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_022": {
+      "how": "Colete todas as pistas do caso, inclusive as opcionais. Desbloqueada com a pista Shrew Route: Nuthouse, em Swamp Oddity.",
+      "steps": [
+        "A Bit of a Scene: fotografe a cerca após a emboscada policial e fale com o policial bom na cela.",
+        "Damp Evidence: bilhete na cabana ao lado da mina, desenho no chão de outra cabana e distintivo no esconderijo.",
+        "Shrewd Shrews: fotografe as jaulas logo depois da cachoeira.",
+        "Swamp Oddity: caixa de rapé sobre a mesa da sala escura."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_010": {
+      "how": "Colete todas as pistas do caso, inclusive as opcionais. Desbloqueada com a pista Ze Orders, na mesa da sala de controle de One Flew.",
+      "steps": [
+        "Once Upon a Time…: caminhão tombado no fim da rua, logo no início.",
+        "White Lies and Dark Secrets: diploma na parede do prédio antes do primeiro ringue.",
+        "White Lies and Dark Secrets: foto sobre a lareira, à esquerda da entrada da mansão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_028": {
+      "how": "Reúna todas as pistas do caso e avance até To Catch a Mockingmouse. Desbloqueada com a pista Simms & BMP.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_039": {
+      "how": "Reúna todas as pistas do caso e conclua Fatal Repulsions, onde fica a carta de Vivian. Nessa fase, olhe para baixo atrás do ventilador e pegue a pista na tábua que flutua na água.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_001": {
+      "how": "Reúna todas as pistas do caso e avance até Glugging from the Deep. Desbloqueada com a pista Ze Professor & BMP.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_008": {
+      "how": "Volte ao escritório depois de cada missão e pendure as pistas novas no quadro. A última entra no fim da história; se faltar alguma, revisite a fase pelo mapa.",
+      "missable": false,
+      "online": false
+    },
+    "ACHIEVEMENT_040": {
+      "how": "Desbloqueada ao concluir a missão final da história. A dificuldade não altera as conquistas.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/mouse-p-i-for-hire-trophy-guide-roadmap/",
+      "title": "PowerPyx: Mouse P.I. For Hire Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/mouse-p-i-for-hire-all-collectible-locations-guide/",
+      "title": "PowerPyx: All Collectible Locations Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/mouse-p-i-for-hire-all-side-jobs-guide/",
+      "title": "PowerPyx: All Side Jobs Guide"
+    },
+    {
+      "url": "https://www.neonlightsmedia.com/blog/mouse-pi-for-hire-achievement-guide",
+      "title": "Neon Lights Media: Achievement Guide"
+    },
+    {
+      "url": "https://twistedvoxel.com/mouse-p-i-for-hire-update-1-2-1/",
+      "title": "Twisted Voxel: Update 1.2.1 Adds Level Revisit"
+    },
+    {
+      "url": "https://nerdschalk.com/mouse-p-i-for-hire-how-to-unlock-ray-gun-x1-d-mousifier-location-cost-baseball-cards-strategy-and-achievement-guide/",
+      "title": "Nerds Chalk: How to Unlock Ray Gun (X1 D-Mousifier)"
+    },
+    {
+      "url": "https://itemlevel.net/mouse-p-i-for-hire-herr-flick-of-the-wrist-trophy-achievement-guide/",
+      "title": "Item Level: Herr Flick of the Wrist Guide"
+    },
+    {
+      "url": "https://seekingtech.com/mouse-p-i-for-hire-spike-d-16-tons-trophy-and-achievement-guide/",
+      "title": "Seeking Tech: Spike-D 16 TONS Guide"
+    },
+    {
+      "url": "https://nerdschalk.com/mouse-p-i-for-hire-herr-flick-of-the-wrist-trophy-guide-and-bmp-agitator-location/",
+      "title": "Nerdschalk: Herr Flick of the Wrist and BMP Agitator Location"
+    },
+    {
+      "url": "https://games.gg/mouse-pi-for-hire/guides/mouse-p-i-for-hire-all-side-jobs/",
+      "title": "GAMES.GG: All Side Jobs"
+    }
+  ]
+}

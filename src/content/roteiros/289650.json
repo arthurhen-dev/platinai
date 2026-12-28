@@ -1,0 +1,452 @@
+{
+  "appId": 289650,
+  "name": "Assassin's Creed Unity",
+  "updatedAt": "2026-12-28",
+  "summary": "O jogo base leva de 60 a 80 horas, e a expansão Dead Kings, de 8 a 10. Não há conquistas perdíveis, porque tudo continua disponível após a história. As mais demoradas são os 294 baús, as 128 Insígnias e todas as habilidades. Reanimar e fazer mortes sincronizadas exigem outro jogador.",
+  "playthroughs": 1,
+  "estHours": 80,
+  "stages": [
+    {
+      "title": "História até a Sequência 5",
+      "body": "Siga a história, renove o Café-Théâtre assim que ele abrir e use a Lâmina Oculta sem ser detectado. Cumpra os objetivos opcionais já na primeira tentativa.",
+      "achievements": [
+        "ACU_Ach_1",
+        "ACU_Ach_2",
+        "ACU_Ach_3",
+        "ACU_Ach_4",
+        "ACU_Ach_5",
+        "ACU_Ach_6",
+        "ACU_Ach_19",
+        "ACU_Ach_40",
+        "ACU_Ach_48"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "História até o fim",
+      "body": "Termine as Sequências 6 a 12. Compre as habilidades de arrombamento e de combate assim que liberarem e conclua cada Fenda que surgir.",
+      "achievements": [
+        "ACU_Ach_7",
+        "ACU_Ach_8",
+        "ACU_Ach_9",
+        "ACU_Ach_10",
+        "ACU_Ach_11",
+        "ACU_Ach_12",
+        "ACU_Ach_13",
+        "ACU_Ach_14",
+        "ACU_Ach_15",
+        "ACU_Ach_16"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Combate e ações avulsas",
+      "body": "Acumule estas contagens durante a história. Troque de arma até fechar as duas listas de 20 mortes.",
+      "achievements": [
+        "ACU_Ach_17",
+        "ACU_Ach_21",
+        "ACU_Ach_29",
+        "ACU_Ach_31",
+        "ACU_Ach_32",
+        "ACU_Ach_36",
+        "ACU_Ach_41",
+        "ACU_Ach_42",
+        "ACU_Ach_44",
+        "ACU_Ach_49",
+        "ACU_Ach_25"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Café-Théâtre e Clubes Sociais",
+      "body": "Invista cedo nas renovações para aumentar a renda e termine as missões de cada distrito.",
+      "achievements": [
+        "ACU_Ach_20",
+        "ACU_Ach_24",
+        "ACU_Ach_28",
+        "ACU_Ach_37",
+        "ACU_Ach_39",
+        "ACU_Ach_43"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Paris e Versalhes a 100%",
+      "body": "Sincronize os Panoramas primeiro, porque eles revelam os baús. Depois, limpe um distrito por vez e repita as memórias com desafios pendentes.",
+      "achievements": [
+        "ACU_Ach_18",
+        "ACU_Ach_22",
+        "ACU_Ach_26",
+        "ACU_Ach_30",
+        "ACU_Ach_33",
+        "ACU_Ach_34",
+        "ACU_Ach_35"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Missões cooperativas",
+      "body": "Jogue com amigos para reanimar e fazer mortes sincronizadas. As demais aceitam sessão privada. Colete os pontos de sincronização em cada missão.",
+      "achievements": [
+        "ACU_Ach_23",
+        "ACU_Ach_27",
+        "ACU_Ach_38",
+        "ACU_Ach_45",
+        "ACU_Ach_46",
+        "ACU_Ach_47",
+        "ACU_Ach_50"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dead Kings",
+      "body": "Viaje a Franciade pela carruagem. Termine a história da expansão, os postos e os enigmas e feche os 100% da área.",
+      "achievements": [
+        "ACU_Ach_51",
+        "ACU_Ach_52",
+        "ACU_Ach_53",
+        "ACU_Ach_54",
+        "ACU_Ach_55",
+        "ACU_Ach_56",
+        "ACU_Ach_57"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACU_Ach_1": {
+      "how": "Desbloqueada ao terminar o prólogo, no papel do templário Jacques de Molay. Pegue as relíquias no castelo e siga até o fim da cena.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_13": {
+      "how": "Desbloqueada ao terminar a Sequência 12, a última da história principal. Os colecionáveis e as missões restantes continuam disponíveis depois dela.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_2": {
+      "how": "Desbloqueada ao terminar a Sequência 1, com as memórias Memories of Versailles, The Estates General e High Society.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_3": {
+      "how": "Desbloqueada ao terminar a Sequência 2, com as memórias Imprisoned e Rebirth.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_4": {
+      "how": "Desbloqueada ao terminar a Sequência 3, com as memórias Graduation e Confession.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_5": {
+      "how": "Desbloqueada ao terminar a Sequência 4, com as memórias The Kingdom of Beggars e Le Roi est Mort.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_6": {
+      "how": "Desbloqueada ao terminar a Sequência 5, com as memórias The Silversmith, La Halle aux Blés e The Prophet.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_7": {
+      "how": "Desbloqueada ao terminar a Sequência 6, com as memórias The Jacobin Club e Templar Ambush.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_8": {
+      "how": "Desbloqueada ao terminar a Sequência 7, com as memórias A Cautious Alliance, Meeting with Mirabeau e Confrontation.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_9": {
+      "how": "Desbloqueada ao terminar a Sequência 8, com as memórias The King's Correspondence e September Massacres.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_10": {
+      "how": "Desbloqueada ao terminar a Sequência 9, com as memórias Starving Times, Hoarders e The Escape.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_11": {
+      "how": "Desbloqueada ao terminar a Sequência 10, com as memórias A Dinner Engagement e The Execution.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_12": {
+      "how": "Desbloqueada ao terminar a Sequência 11, com as memórias Bottom of the Barrel e Rise of the Assassin.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_14": {
+      "how": "Complete as 7 missões da Fenda. Colete dados azuis (10 pontos), vermelhos (20) e verdes (50) e elimine inimigos (20) até atingir a pontuação que liberta o Assassino.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_15": {
+      "how": "Depois de libertar o Assassino em uma Fenda, continue pontuando até a segunda meta, que concede o bônus de dados. Repita em 3 Fendas diferentes.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_16": {
+      "how": "Cada Fenda tem um Assassino aprisionado e há somente 7 Fendas. Liberte os 7 e repita 3 missões para chegar a 10.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_17": {
+      "how": "Assassine 100 inimigos com a Lâmina Oculta, sem ser detectado. O contador continua após mortes e reinícios de ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_18": {
+      "how": "Cumpra os objetivos opcionais de todas as memórias das Sequências 1 a 12. Consulte a lista no menu durante a missão e repita as pendentes pelo menu de progresso (Progress Tracker).",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_19": {
+      "how": "Procure no mapa o ícone vermelho de casa, vá até um Clube Social e pague a renovação.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_20": {
+      "how": "Renove os 7 Clubes Sociais e termine as 20 missões que eles liberam.",
+      "steps": [
+        "Bièvre",
+        "Île de la Cité",
+        "Invalides e Louvre",
+        "Marais",
+        "Quartier Latin",
+        "Ventre de Paris"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_21": {
+      "how": "Suba em um telhado, corda ou árvore, espere o inimigo abaixo ficar destacado e pressione o botão de ataque. Faça isso 10 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_22": {
+      "how": "Resolva os 18 Enigmas de Nostradamus. Use a Visão da Águia para achar os símbolos nas paredes. Depois, abra o último quebra-cabeça no porão do Café-Théâtre e equipe a armadura.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_23": {
+      "how": "Vá a um ponto de missão cooperativa no mapa e termine uma missão. Uma sessão privada permite jogar sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_24": {
+      "how": "Conclua os 21 treinos no andar superior do Café-Théâtre. A maioria exige a compra prévia da habilidade treinada, e outros aparecem com o avanço da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_25": {
+      "how": "Compre as habilidades de arrombamento (três níveis de Locksmith), leve gazuas e abra 20 baús trancados.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_26": {
+      "how": "Abra os 294 baús, marcados em azul e amarelo no mapa. Sincronize os Panoramas para revelá-los. Os guias divergem sobre os baús Iniciado e Nômade: um diz que não contam e outro os inclui.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_27": {
+      "how": "Termine uma vez as 11 missões cooperativas e os 7 assaltos. Sessões privadas também contam, mas a dificuldade é maior sem companheiros.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_28": {
+      "how": "Renove cedo o Café-Théâtre e os Clubes Sociais, que geram renda a cada 20 minutos. Recolha o dinheiro no Café até somar 50.000 livres ao longo do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_29": {
+      "how": "Após a Sequência 9, compre One-Handed Weapon Master, Staggering Strike e Ground Execution. Derrube o inimigo com o golpe atordoante e ataque enquanto ele está no chão.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_30": {
+      "how": "Suba aos 23 Panoramas marcados no mapa e sincronize cada um.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_31": {
+      "how": "Ao explorar Paris, atenda 10 eventos de rua, como deter criminosos, alcançar ladrões e dar dinheiro a mendigos.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_32": {
+      "how": "Após a primeira memória da Sequência 2, abra um caso no mapa, examine as pistas e acuse um suspeito. A conquista aparece mesmo com a acusação errada.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_33": {
+      "how": "Volte a Versalhes e colete as 8 Insígnias e os 20 baús da região. O acesso livre começa após a segunda memória da Sequência 1.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_34": {
+      "how": "Escolha um Enigma de Nostradamus no mapa, leia o texto e procure com a Visão da Águia cada símbolo, que leva ao seguinte. Termine a sequência de um enigma.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_35": {
+      "how": "Colete as 128 Insígnias, que ficam perto de telhados, em galhos e acima de montes de feno. Elas aparecem no mapa somente de perto, por isso percorra um distrito de cada vez.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_36": {
+      "how": "Compre a habilidade Money Bombs, na categoria de longo alcance, e solte 20 algibeiras nas ruas. Reiniciar o ponto de controle devolve as algibeiras usadas.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_37": {
+      "how": "Vá ao Café-Théâtre de dia, fique à esquerda do palco e assista à peça até o fim, sem se afastar. Se não houver peça, termine as missões e renovações do Café.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_38": {
+      "how": "Escolha uma missão cooperativa e repita-a até receber os três equipamentos da lista de recompensas. Os pontos de sincronização não contam.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_39": {
+      "how": "Renove um Clube Social e termine todas as missões que ele libera naquele distrito.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_40": {
+      "how": "A partir da Sequência 5, suba à sacada do quarto de Arno no Café-Théâtre e espere a animação terminar.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_41": {
+      "how": "Equipe uma arma longa no menu de equipamento e mate 20 inimigos com ela. O contador continua após a morte.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_42": {
+      "how": "Equipe uma arma pesada no menu de equipamento e mate 20 inimigos com ela. O contador continua após a morte.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_43": {
+      "how": "Na sala do intendente, no Café-Théâtre, compre as 5 renovações: 250, 500, 1.000, 5.000 e 15.000 livres.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_44": {
+      "how": "Atraia guardas para baixo de um elevador e corte a corda, para que o contrapeso caia sobre eles. Uma bomba de fumaça segura o alvo no lugar. A viagem rápida restaura os elevadores.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_45": {
+      "how": "Em uma missão com outra pessoa, espere o companheiro cair, aproxime-se e segure o botão de interação.",
+      "missable": false,
+      "online": true
+    },
+    "ACU_Ach_46": {
+      "how": "Em uma única missão cooperativa ou assalto, aproxime-se por trás sem ser detectado e segure o botão para imobilizar 10 inimigos sem matar.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_47": {
+      "how": "Combine com um ou mais companheiros e assassinem alvos ao mesmo tempo. As 10 mortes podem ser somadas em missões diferentes.",
+      "missable": false,
+      "online": true
+    },
+    "ACU_Ach_48": {
+      "how": "Interaja com 5 sinos de alarme nas áreas vigiadas de Paris. Reiniciar o ponto de controle permite sabotar o mesmo sino de novo.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_49": {
+      "how": "Compre a primeira habilidade de arrombamento (Apprentice Locksmith), leve gazuas e abra 5 portas trancadas.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_50": {
+      "how": "Ganhe pontos na história, nas missões cooperativas e nos assaltos. Colete também os 40 pontos de sincronização, que existem somente nas missões cooperativas e aparecem com a Visão da Águia.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_51": {
+      "how": "Complete 100% de Franciade. Acompanhe pelo menu de progresso.",
+      "steps": [
+        "Memórias da Sequência 13 com os desafios opcionais.",
+        "Missão cooperativa e assalto da expansão.",
+        "Sete enigmas de O Legado de Suger.",
+        "Três postos avançados, Histórias de Franciade e assassinatos misteriosos.",
+        "Todos os Panoramas, baús brancos e vermelhos, artefatos e chapéus de Napoleão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_52": {
+      "how": "Vá a Franciade pela carruagem perto do Café-Théâtre e termine a história de Dead Kings, até a memória A Crown of Thorns.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_53": {
+      "how": "Resolva os 7 enigmas de O Legado de Suger, em Franciade. Os dois primeiros fazem parte da história, após a Memória 3 da Sequência 13. No fim, pegue a espada Águia de Suger.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_54": {
+      "how": "Liberte os três postos de Franciade, que surgem com a história. Em cada um, mate os três oficiais e fuja da área.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_55": {
+      "how": "Termine uma vez a missão cooperativa e o assalto de Franciade. As duas funcionam em sessão privada, sem companheiros.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_56": {
+      "how": "Assim que Léon entregar a Arma Guilhotina na história, atire no primeiro grupo de inimigos. Se não acertar 5 de uma vez, recarregue o ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "ACU_Ach_57": {
+      "how": "Mate 15 líderes, marcados com uma estrela sobre a cabeça, nas missões da história e nos postos de Franciade.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.playstationlifestyle.net/2014/11/14/assassins-creed-unity-trophy-guide/",
+      "title": "PlayStation LifeStyle: Assassin's Creed Unity Trophy Guide"
+    },
+    {
+      "url": "https://www.playstationlifestyle.net/?p=368469",
+      "title": "PlayStation LifeStyle: Dead Kings Trophy Guide"
+    },
+    {
+      "url": "https://powerpyx.com/guides/assassins_creed_unity.html",
+      "title": "PowerPyx: Assassin's Creed Unity Trophy Guide"
+    },
+    {
+      "url": "https://www.gamepressure.com/acunity/achievements-and-trophies/z9c20d",
+      "title": "Gamepressure: Achievements and trophies"
+    },
+    {
+      "url": "https://www.gamerguides.com/assassins-creed-unity/guide/appendix/trophies-achievements",
+      "title": "Gamer Guides: Trophies and Achievements"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Assassins-Creed-Unity/achievements",
+      "title": "TrueAchievements: Assassin's Creed Unity"
+    },
+    {
+      "url": "https://assassinscreedwiki.accesstheanimus.com/wiki/Starving_Times",
+      "title": "Assassin's Creed Wiki: Starving Times"
+    },
+    {
+      "url": "https://primagames.com/eguides/assassins-creed-unity-eguide/reference-analysis/achievements-trophies",
+      "title": "Prima Games: Achievements & Trophies"
+    }
+  ]
+}

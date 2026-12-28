@@ -1,0 +1,336 @@
+{
+  "appId": 2695940,
+  "name": "PANICORE",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem fugir de sete mapas, repetir cada um na dificuldade PAINCORE e coletar todos os documentos. Nenhuma conquista é perdível: os mapas podem ser repetidos, e o Snowbound continua no jogo fora do Natal. O mais demorado são os 2.222 tapas em zumbis e a compra de todos os visuais.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Escola e lobby",
+      "body": "Comece pela escola, o primeiro mapa. Construa a escada, colete os cadernos e fuja. No lobby, encaçape as bolas de sinuca. Em uma partida com outra pessoa, atordoe o colega.",
+      "achievements": [
+        "ACH_LADDER_BUILD",
+        "ACH_SCHOOL_FILES",
+        "ACH_SCHOOL_FINISH",
+        "ACH_BILLIARD_BALLS",
+        "ACH_STUN_EXPLORER",
+        "ACH_LEARNING_EXPLORER"
+      ],
+      "warnings": [
+        "Se você morrer, a contagem de documentos da partida se perde. Colete todos antes de usar a saída."
+      ]
+    },
+    {
+      "title": "Hospital e hospício",
+      "body": "Colete as 8 fichas de cada mapa e depois use a saída. Itens e códigos mudam a cada partida, por isso abra armários e caixas em ordem, sala por sala.",
+      "achievements": [
+        "ACH_HOSPITAL_FILES",
+        "ACH_HOSPITAL_FINISH",
+        "ACH_ASYLUM_FILES",
+        "ACH_ASYLUM_FINISH"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Submarino, base militar, prisão e Snowbound",
+      "body": "Em cada mapa, faça uma visita no modo Exploration para conhecer as salas. Depois, em uma partida normal, colete tudo antes de fugir. A prisão só pode ser comprada a partir do nível 8: se ainda não chegou lá, volte a ela depois.",
+      "achievements": [
+        "ACH_SUBMARINE_CODE",
+        "ACH_SUBMARINE_FILES",
+        "ACH_SUBMARINE_FINISH",
+        "ACH_MILITARYBASE_FILES",
+        "ACH_MILITARY_FINISH",
+        "ACH_PRISON_CLUES",
+        "ACH_PRISON_FINISH",
+        "ACH_SNOWBOUND_GIFTS",
+        "ACH_SNOWBOUND_FINISH"
+      ],
+      "warnings": [
+        "O modo Exploration não libera conquistas."
+      ]
+    },
+    {
+      "title": "Modos opcionais",
+      "body": "Ative o oxigênio limitado e o modo Outbreak nas opções da partida e fuja uma vez em cada um. Continue no Outbreak para acumular tapas em zumbis.",
+      "achievements": [
+        "ACH_OXYGEN",
+        "ACH_OUTBREAK",
+        "ACH_ZOMBIE_SLAPPER"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "PAINCORE e PAINCORE+",
+      "body": "Refaça cada mapa em PAINCORE pela rota que você já domina, sem procurar documentos. Termine com uma fuga em PAINCORE+ na escola ou no hospital.",
+      "achievements": [
+        "ACH_SCHOOL_PAINCORE",
+        "ACH_HOSPITAL_PAINCORE",
+        "ACH_ASYLUM_PAINCORE",
+        "ACH_SUBMARINE_PAINCORE",
+        "ACH_MILITARY_PAINCORE",
+        "ACH_PRISON_PAINCORE",
+        "ACH_SNOWBOUND_PAINCORE",
+        "ACH_MASTER_ESCAPIST"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Nível 15 e visuais",
+      "body": "Complete o nível e o dinheiro que faltarem repetindo o mapa que você conhece melhor. Resolva todas as tarefas e recolha o dinheiro antes de fugir.",
+      "achievements": [
+        "ACH_ADVANCED_EXPLORER",
+        "ACH_EXPERT_EXPLORER",
+        "ACH_RICH"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_SCHOOL_FINISH": {
+      "how": "Na escola, saia pela escada improvisada, que costuma ser a rota mais rápida. A outra saída é o carro da garagem.",
+      "steps": [
+        "Procure nos armários três tábuas, corda, serra e martelo.",
+        "Monte a escada na oficina, em frente ao ponto de início.",
+        "Quebre com o martelo o vidro da caixa vermelha na parede e pegue a chave da porta de emergência.",
+        "Abra a porta de emergência do andar de cima e encaixe a escada acima do ginásio.",
+        "Pelo carro: use a chave de emergência na porta da escadaria à direita do início, coloque óleo e pneu, aperte com a chave de roda e use a chave do carro."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_LADDER_BUILD": {
+      "how": "Na oficina da escola, em frente ao ponto de início, encaixe a corda, prenda as três tábuas no torno e corte todas com a serra. Serrar faz muito barulho.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SCHOOL_FILES": {
+      "how": "Colete 8 cadernos na mesma partida, sem morrer. Eles surgem em pontos variados: salas 2 a 8, 10 e 11, ginásio, banheiro e sala de aula. O inventário (TAB) mostra a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_BILLIARD_BALLS": {
+      "how": "Na mesa de sinuca do lobby, encaçape todas as bolas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_LEARNING_EXPLORER": {
+      "how": "Alcance o nível 5. A experiência vem das tarefas resolvidas nos mapas. O nível aparece no inventário (TAB).",
+      "missable": false,
+      "online": false
+    },
+    "ACH_STUN_EXPLORER": {
+      "how": "Jogue com outra pessoa e atordoe esse colega durante a partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HOSPITAL_FINISH": {
+      "how": "No hospital, saia pelo elevador, que exige menos itens. A outra saída é o helicóptero do telhado.",
+      "steps": [
+        "Encontre a chave do elevador, a parafusadeira elétrica e a chave inglesa.",
+        "Acione o interruptor de emergência do elevador, preso em uma parede aleatória.",
+        "Localize o único elevador sem faíscas. Conserte a caixa elétrica com a chave inglesa e o botão externo com a parafusadeira.",
+        "Use a chave no botão interno e aperte de novo.",
+        "Pelo helicóptero: leve parafusadeira, combustível, cortador de metal e chave do helicóptero, e acione o interruptor dele antes de subir."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_HOSPITAL_FILES": {
+      "how": "Colete 8 fichas na mesma partida, sem morrer. Procure na entrada, nas salas 19, 21, 22 e 32, nos corredores e nas Emergências 1 e 2, inclusive na cadeira de rodas do lado de fora da Emergência 1.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ASYLUM_FINISH": {
+      "how": "No hospício, saia pelo duto do sexto andar ou pela porta de quatro cartões ao lado do início.",
+      "steps": [
+        "Duto: reúna gazua, pé de cabra, válvula e a chave do portão antigo (Old Gate Key).",
+        "Use a gazua na alavanca do elevador e suba ao sexto andar.",
+        "Abra o portão, use a válvula no cano de vapor e arranque a grade branca com o pé de cabra.",
+        "Cartões: use o cartão verde em um computador e conserte o vermelho com os cabos.",
+        "Abra o cofre com o código do quadro-negro para pegar o azul, ache o amarelo nos armários e insira os quatro na porta."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_ASYLUM_FILES": {
+      "how": "Colete 8 fichas de pacientes na mesma partida, sem morrer. Acompanhe a contagem no inventário (TAB) e só use a saída depois de completar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SUBMARINE_FINISH": {
+      "how": "No submarino, prepare a fuga pelo torpedo e saia por ele.",
+      "steps": [
+        "Conserte a parte de trás do torpedo e serre a parte da frente.",
+        "Resolva o enigma do computador na mesma sala.",
+        "Digite a sequência de cores no gerador em frente ao torpedo. Chegue bem perto para os botões responderem."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_SUBMARINE_FILES": {
+      "how": "Colete todos os arquivos do submarino antes de usar a saída. O inventário (TAB) mostra quantos faltam.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SUBMARINE_CODE": {
+      "how": "No submarino, encontre o código e use-o para ler mais sobre a história da embarcação. O modo Exploration, sem monstro, permite procurar o local, mas não libera conquistas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MILITARY_FINISH": {
+      "how": "Conclua a fuga da base militar. Antes, conheça o mapa no modo Exploration, que retira o monstro e não libera conquistas. O monstro daqui age de forma diferente dos outros.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MILITARYBASE_FILES": {
+      "how": "Colete todos os arquivos da base militar antes de fugir. O inventário (TAB) mostra a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PRISON_FINISH": {
+      "how": "Compre o mapa no computador do lobby: a prisão (Ashmore) exige nível 8 e custa $300. Conheça as salas no modo Exploration, que não libera conquistas, e depois conclua a fuga em uma partida normal.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PRISON_CLUES": {
+      "how": "Na prisão, fotografe todas as pistas do mapa antes de usar a saída.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SNOWBOUND_FINISH": {
+      "how": "Conclua a fuga do mapa Project Snowbound. Conheça antes o mapa no modo Exploration, que não libera conquistas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SNOWBOUND_GIFTS": {
+      "how": "Colete todos os presentes do mapa Project Snowbound antes de usar a saída.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_OXYGEN": {
+      "how": "Ative o modo opcional de oxigênio limitado e conclua a fuga de qualquer mapa. A escola, com a escada, tem a rota mais curta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_OUTBREAK": {
+      "how": "Ative o modo opcional Outbreak, que espalha zumbis pelo mapa, e conclua a fuga de qualquer mapa.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ZOMBIE_SLAPPER": {
+      "how": "Jogue no modo Outbreak, que espalha zumbis pelo mapa, e dê tapas em 2.222 deles.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SCHOOL_PAINCORE": {
+      "how": "Escolha a dificuldade PAINCORE e fuja da escola pela escada. O monstro é cego e caça pelo som: ande sem correr, fale baixo no microfone e jogue tijolos para longe a fim de atraí-lo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_HOSPITAL_PAINCORE": {
+      "how": "Na dificuldade PAINCORE, fuja do hospital pelo elevador. As luzes do monstro ficam apagadas: guie-se pelos passos pesados, esconda-se nas jaulas vermelhas ou nas cabines do banheiro e atordoe-o com tijolos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ASYLUM_PAINCORE": {
+      "how": "Na dificuldade PAINCORE, fuja do hospício por uma das duas rotas. A mulher que patrulha o mapa fica mais rápida. Insira cada cartão na porta assim que o encontrar, para liberar espaço no inventário.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SUBMARINE_PAINCORE": {
+      "how": "Na dificuldade PAINCORE, repita a fuga pelo torpedo. O monstro do submarino também reduz o oxigênio, por isso deixe o enigma do computador decorado antes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MILITARY_PAINCORE": {
+      "how": "Na dificuldade PAINCORE, repita a rota de fuga que você já concluiu na base militar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PRISON_PAINCORE": {
+      "how": "Na dificuldade PAINCORE, repita a rota de fuga que você já concluiu na prisão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SNOWBOUND_PAINCORE": {
+      "how": "Na dificuldade PAINCORE, repita a rota de fuga que você já concluiu no Project Snowbound.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MASTER_ESCAPIST": {
+      "how": "Escolha a dificuldade PAINCORE+ e fuja de um mapa qualquer. A escola sozinho, com a morte instantânea desligada nas opções da partida, concede duas tentativas extras. O hospital é a outra opção indicada por jogadores.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ADVANCED_EXPLORER": {
+      "how": "Alcance o nível 10. Resolva o maior número de tarefas em cada mapa antes de fugir, porque são elas que dão experiência.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_EXPERT_EXPLORER": {
+      "how": "Alcance o nível 15. Repita o mapa que você conhece melhor e resolva as tarefas antes de fugir. A fuga dá mais experiência nas dificuldades mais altas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_RICH": {
+      "how": "Compre todos os visuais da loja. Recolha o dinheiro espalhado pelos mapas e fuja: a fuga paga um bônus, maior nas dificuldades mais altas.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://pcinvasion.com/?p=442541",
+      "title": "PC Invasion: All ways to escape the school in Panicore"
+    },
+    {
+      "url": "https://primagames.com/gaming/all-ways-to-escape-the-hospital-in-panicore",
+      "title": "Prima Games: All ways to escape the hospital in Panicore"
+    },
+    {
+      "url": "https://primagames.com/gaming/all-ways-to-escape-the-asylum-in-panicore-vent-keycard",
+      "title": "Prima Games: All ways to escape the Asylum in Panicore"
+    },
+    {
+      "url": "https://primagames.com/gaming/how-to-survive-all-monsters-in-panicore",
+      "title": "Prima Games: How to survive all monsters in Panicore"
+    },
+    {
+      "url": "https://ninewiki.com/?p=1998",
+      "title": "NineWiki: PANICORE Walkthrough"
+    },
+    {
+      "url": "https://ninewiki.com/?p=470",
+      "title": "NineWiki: PANICORE Asylum Guide"
+    },
+    {
+      "url": "https://steamah.com/panicore-all-file-locations-and-maps/",
+      "title": "SteamAH: All File Locations and Maps"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/20227165",
+      "title": "SteamDB: Panicore 1.2 patch notes"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/20424429",
+      "title": "SteamDB: Panicore 1.2.0.2 patch notes"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/16181904",
+      "title": "SteamDB: Panicore 1.1 patch notes"
+    },
+    {
+      "url": "https://steamcommunity.com/app/2695940/discussions/0/4701288069736724645",
+      "title": "Steam: Submarine map escape"
+    },
+    {
+      "url": "https://steamcommunity.com/app/2695940/discussions/0/4628105220313864190",
+      "title": "Steam: PAINCORE+ achievement"
+    },
+    {
+      "url": "https://steamcommunity.com/app/2695940/allnews/?l=indonesian",
+      "title": "PANICORE: notas das versões 1.4 e 1.5"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "appId": 2157830,
+  "name": "John Carpenter's Toxic Commando",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% levam de 60 a 90 horas e exigem as nove missões no Muito Difícil e as quatro classes no nível 40. Não há conquistas perdíveis, porque toda missão pode ser repetida. As mais difíceis são terminar uma missão sem sofrer dano e somar 5.000 abates corpo a corpo.",
+  "playthroughs": null,
+  "estHours": 75,
+  "stages": [
+    {
+      "title": "Campanha na dificuldade baixa",
+      "body": "Conclua as nove missões e conheça as classes. Abra o mapa no início de cada uma, pegue Lodoíta e a Semente de Lodo e dirija os veículos exclusivos.",
+      "achievements": [
+        "WINCH_DESTROYER",
+        "EDUCATED_RUNNER",
+        "WAY_TO_CHURCH",
+        "RIVER_RAID",
+        "MOTEL",
+        "SLUDGE_NEST",
+        "RESCUE",
+        "THE_HUNT",
+        "CEMETERY",
+        "FINAL_MISSION",
+        "COMPLETED_STORY",
+        "BLOODHOUND",
+        "GOLD_DIGGER",
+        "DRIVER"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Condições especiais",
+      "body": "Volte às missões indicadas na dificuldade mais baixa e tente uma condição por vez. Igreja dos Malditos reúne a maior parte delas.",
+      "achievements": [
+        "DOORS_DEFENDER",
+        "SMELL_OF_NAPALM",
+        "BULLS_EYE",
+        "CLEAN_RUN",
+        "PROFESSIONAL_SQUAD",
+        "NO_FRIENDLY_FIRE",
+        "BRUTE_CATCHER",
+        "FEEDERS_SLAYER",
+        "ELUSIVE_MOSQUITO",
+        "FAST_REACTION",
+        "ONE_SHOT_TEN_KILLS",
+        "COOPERATIVE_PLAYER"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Difícil e sem sofrer dano",
+      "body": "Conclua cada missão no Difícil para liberar o Muito Difícil. Alterne as armas entre as partidas e tente terminar Igreja dos Malditos sem sofrer dano.",
+      "achievements": [
+        "SAFETY_FIRST",
+        "WEAPON_CONSUMERIST",
+        "ARMS_BARON",
+        "TIME_TO_CHILL",
+        "REFUELLER",
+        "MECHANIC"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Muito Difícil",
+      "body": "Repita as nove missões no Muito Difícil, com um grupo combinado se possível. Cada missão só abre nessa dificuldade depois de concluída no Difícil. Comece por Igreja dos Malditos e deixe O Poço para o fim.",
+      "achievements": [
+        "EDUCATED_RUNNER_MASTER",
+        "WAY_TO_CHURCH_MASTER",
+        "RIVER_RAID_MASTER",
+        "MOTEL_MASTER",
+        "SLUDGE_NEST_MASTER",
+        "RESCUE_MASTER",
+        "THE_HUNT_MASTER",
+        "CEMETERY_MASTER",
+        "FINAL_MISSION_MASTER",
+        "BLOODRUNNER_MASTER",
+        "PERSISTENT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Classes e contagens",
+      "body": "Troque de classe a cada nível 40 e use sempre a habilidade principal dela. Faça os abates corpo a corpo e com botijões em partidas separadas, na dificuldade baixa.",
+      "achievements": [
+        "CLASS_MASTER",
+        "A_BORN_HILLER",
+        "SHIELD_KILLER",
+        "AIR_RAID",
+        "SAVE_AMMO",
+        "HOT_CRUELTY",
+        "IMPROPER_USE",
+        "SHARPSHOOTER",
+        "SLUDGE_EXTERMINATOR",
+        "CARMAGGEDON",
+        "FAR",
+        "COLD_CRUELTY",
+        "ZOMBIE_GENOCIDEST"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "EDUCATED_RUNNER": {
+      "how": "Primeira missão depois do tutorial. Conclua na dificuldade mais baixa para aprender os controles; os colegas podem ser controlados pelo jogo.",
+      "missable": false,
+      "online": false
+    },
+    "WAY_TO_CHURCH": {
+      "how": "Disponível desde o início. No objetivo final, defenda os portões da igreja até o fim das ondas. Concluir esta missão libera outras cinco.",
+      "missable": false,
+      "online": false
+    },
+    "RIVER_RAID": {
+      "how": "Abre depois de Igreja dos Malditos. Dirija o Veículo Antilodo, que só existe nesta missão.",
+      "missable": false,
+      "online": false
+    },
+    "MOTEL": {
+      "how": "Abre depois de Igreja dos Malditos. Fique dentro do alcance do escudo portátil para não sofrer infecção de lodo.",
+      "missable": false,
+      "online": false
+    },
+    "SLUDGE_NEST": {
+      "how": "Abre depois de Igreja dos Malditos. Junte peças sobressalentes no caminho para ativar torretas e armadilhas nas defesas.",
+      "missable": false,
+      "online": false
+    },
+    "RESCUE": {
+      "how": "Abre depois de Igreja dos Malditos. Mantenha o veículo reparado e abastecido com os botijões de gasolina do mapa.",
+      "missable": false,
+      "online": false
+    },
+    "THE_HUNT": {
+      "how": "Abre depois de Igreja dos Malditos. Dirija o Trap Truck durante a missão, porque ele só aparece aqui.",
+      "missable": false,
+      "online": false
+    },
+    "CEMETERY": {
+      "how": "Abre depois que todas as missões anteriores forem concluídas. Dirija o Cargo Truck, exclusivo desta missão.",
+      "missable": false,
+      "online": false
+    },
+    "FINAL_MISSION": {
+      "how": "Última missão, liberada após as outras oito. Dirija o God-Killer Truck, exclusivo dela.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETED_STORY": {
+      "how": "Desbloqueada ao concluir as nove missões da campanha. A dificuldade não importa, e cada missão pode ser repetida.",
+      "missable": false,
+      "online": false
+    },
+    "EDUCATED_RUNNER_MASTER": {
+      "how": "Conclua A Entrega no Difícil para liberar o Muito Difícil. Leve uma classe e armas já evoluídas, de preferência com um grupo combinado.",
+      "missable": false,
+      "online": false
+    },
+    "WAY_TO_CHURCH_MASTER": {
+      "how": "Conclua Igreja dos Malditos no Difícil para liberar o Muito Difícil. É a mais indicada para começar no Muito Difícil: guarde peças sobressalentes para as defesas dos portões.",
+      "missable": false,
+      "online": false
+    },
+    "RIVER_RAID_MASTER": {
+      "how": "Conclua Isca de Demônio no Difícil para liberar o Muito Difícil. Repare o veículo antes que ele quebre, porque o conserto completo gasta uma peça sobressalente.",
+      "missable": false,
+      "online": false
+    },
+    "MOTEL_MASTER": {
+      "how": "Conclua Raiz do Mal no Difícil para liberar o Muito Difícil. Combine quem carrega o escudo portátil e mantenha todos dentro dele.",
+      "missable": false,
+      "online": false
+    },
+    "SLUDGE_NEST_MASTER": {
+      "how": "Conclua Impasse no Difícil para liberar o Muito Difícil. Procure peças sobressalentes e uma arma pesada nas caixas amarelas antes do objetivo final.",
+      "missable": false,
+      "online": false
+    },
+    "RESCUE_MASTER": {
+      "how": "Conclua Alta Octanagem no Difícil para liberar o Muito Difícil. Escolha a ambulância se ela aparecer: ela recupera a vida de todos a bordo.",
+      "missable": false,
+      "online": false
+    },
+    "THE_HUNT_MASTER": {
+      "how": "Conclua Pegar e Matar no Difícil para liberar o Muito Difícil. Jogue com outras pessoas, porque os colegas controlados pelo jogo ajudam pouco nesta dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "CEMETERY_MASTER": {
+      "how": "Conclua Livrai-nos no Difícil para liberar o Muito Difícil. Deixe para quando a classe estiver perto do nível 40.",
+      "missable": false,
+      "online": false
+    },
+    "FINAL_MISSION_MASTER": {
+      "how": "Conclua O Poço no Difícil para liberar o Muito Difícil. Faça por último, com a classe no nível 40 e armas com melhorias.",
+      "missable": false,
+      "online": false
+    },
+    "BLOODRUNNER_MASTER": {
+      "how": "Conclua as nove missões no Muito Difícil ou acima. A partida rápida também conta e entra direto nessa dificuldade, mas não permite escolher a missão.",
+      "missable": false,
+      "online": false
+    },
+    "BRUTE_CATCHER": {
+      "how": "Coloque C4 no caminho do Bruto e atire nele para reduzir a vida. Quando ele correr na sua direção, detone.",
+      "missable": false,
+      "online": false
+    },
+    "SMELL_OF_NAPALM": {
+      "how": "No fim de Igreja dos Malditos, espere a horda se juntar em um portão e jogue o coquetel no meio dela. A dificuldade baixa facilita.",
+      "missable": false,
+      "online": false
+    },
+    "IMPROPER_USE": {
+      "how": "Segure um botijão de gás e use o ataque corpo a corpo. O inimigo precisa cair com a pancada, não com a explosão. A traseira da picape Grit repõe os botijões.",
+      "steps": [
+        "Escolha a dificuldade mais baixa.",
+        "Fique ao lado da Grit e pegue um botijão.",
+        "Bata nos inimigos comuns, que caem com poucos golpes.",
+        "Evite os inimigos com muita vida."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FEEDERS_SLAYER": {
+      "how": "Na dificuldade mais baixa, atire no Imundo até ele ficar com pouca vida. Troque para a arma corpo a corpo e dê o golpe final.",
+      "missable": false,
+      "online": false
+    },
+    "TIME_TO_CHILL": {
+      "how": "Ative uma metralhadora fixa com 1 peça sobressalente e atire sem soltar até ela travar por calor. Espere esfriar e repita 10 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "A_BORN_HILLER": {
+      "how": "Jogue com a classe médica e use a Aura de Cura, a primeira habilidade dela, perto de colegas feridos. O total soma entre partidas.",
+      "missable": false,
+      "online": false
+    },
+    "BULLS_EYE": {
+      "how": "Jogue com a classe Strike, cuja primeira habilidade é a Bola de Fogo. Lance na horda presa em um portão de Igreja dos Malditos.",
+      "missable": false,
+      "online": false
+    },
+    "COLD_CRUELTY": {
+      "how": "Repita missões na dificuldade mais baixa e use somente a arma corpo a corpo. Costuma ser a última a sair, portanto troque tiros por golpes desde o começo.",
+      "missable": false,
+      "online": false
+    },
+    "HOT_CRUELTY": {
+      "how": "Atire em barris de combustível quando a horda passar por eles. Leve também botijões de gás, jogue no meio do grupo e atire.",
+      "missable": false,
+      "online": false
+    },
+    "SHIELD_KILLER": {
+      "how": "Jogue com o Defensor, cuja primeira habilidade é a barreira. Ative no caminho da horda e deixe os inimigos avançarem contra ela.",
+      "missable": false,
+      "online": false
+    },
+    "SAVE_AMMO": {
+      "how": "Quando um Dínamo surgir no meio da horda, atire nele. A explosão atinge todos em volta e soma vários abates de uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "AIR_RAID": {
+      "how": "Jogue com o Operador e mantenha o drone, a primeira habilidade dele, ativo em todas as ondas. O total soma entre partidas.",
+      "missable": false,
+      "online": false
+    },
+    "SHARPSHOOTER": {
+      "how": "Mire nas pústulas vermelhas dos inimigos. O dano soma entre partidas e costuma chegar ao total ao longo da campanha.",
+      "missable": false,
+      "online": false
+    },
+    "SLUDGE_EXTERMINATOR": {
+      "how": "Destrua todos os tentáculos de lodo que encontrar no caminho dos objetivos. O total soma ao longo das missões.",
+      "missable": false,
+      "online": false
+    },
+    "ONE_SHOT_TEN_KILLS": {
+      "how": "Abra uma caixa amarela com 1 peça sobressalente e pegue a arma pesada. Guarde os tiros para uma horda e não troque de arma até somar 50 abates.",
+      "missable": false,
+      "online": false
+    },
+    "CARMAGGEDON": {
+      "how": "Atropele os grupos que aparecem na estrada, de preferência com o Maverick, que tem para-choque reforçado. O total soma entre partidas.",
+      "missable": false,
+      "online": false
+    },
+    "ZOMBIE_GENOCIDEST": {
+      "how": "Soma todos os abates de todas as partidas. Desbloqueada ao longo do processo de levar as quatro classes ao nível 40.",
+      "missable": false,
+      "online": false
+    },
+    "ELUSIVE_MOSQUITO": {
+      "how": "Quando as bordas da tela escurecerem, o Grudento escolheu você. Corra e pule obstáculos sem parar até o ataque falhar.",
+      "missable": false,
+      "online": false
+    },
+    "FAST_REACTION": {
+      "how": "Atire no Grudento até ele ficar com pouca vida, mas não o mate. Quando ele agarrar um colega, dê o tiro final na hora.",
+      "missable": false,
+      "online": false
+    },
+    "GOLD_DIGGER": {
+      "how": "Procure as árvores de Lodoíta nos mapas, que rendem quantidades grandes. A recompensa do fim da missão não conta.",
+      "missable": false,
+      "online": false
+    },
+    "BLOODHOUND": {
+      "how": "Abra o mapa no início e vá até o ícone azul de cérebro, que marca a Semente de Lodo. Pegue e conclua a missão sem cair; ao renascer, a semente é gasta.",
+      "missable": false,
+      "online": false
+    },
+    "FAR": {
+      "how": "Soma a distância de todas as partidas. Vá de carro até cada objetivo e explore os pontos do mapa ao volante.",
+      "missable": false,
+      "online": false
+    },
+    "REFUELLER": {
+      "how": "Pegue um botijão de gasolina e use na tampa do tanque do veículo. Reabasteça sempre que encontrar um.",
+      "missable": false,
+      "online": false
+    },
+    "MECHANIC": {
+      "how": "Repare o veículo sempre que ele sofrer dano, antes que ele quebre. O total de 100.000 PV soma entre partidas.",
+      "missable": false,
+      "online": false
+    },
+    "DRIVER": {
+      "how": "São 10 veículos: seis aparecem ao acaso nos mapas e quatro só existem em uma missão.",
+      "steps": [
+        "Ao acaso: Maverick, Grit, Thunder, ambulância, Crest e Banshee.",
+        "Isca de Demônio: Veículo Antilodo.",
+        "Pegar e Matar: Trap Truck.",
+        "Livrai-nos: Cargo Truck.",
+        "O Poço: God-Killer Truck."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "WINCH_DESTROYER": {
+      "how": "Obtida normalmente no tutorial. Se faltar, pare um Maverick ou uma Grit diante de um baú trancado, prenda o guincho nele e puxe.",
+      "missable": false,
+      "online": false
+    },
+    "ARMS_BARON": {
+      "how": "Escolha uma única arma, use em todas as missões até o nível 10 e gaste Lodoíta nas melhorias dela.",
+      "missable": false,
+      "online": false
+    },
+    "WEAPON_CONSUMERIST": {
+      "how": "São 16 armas primárias e 3 secundárias, todas disponíveis desde o começo. Mate um inimigo com a arma equipada e troque antes da próxima partida.",
+      "missable": false,
+      "online": false
+    },
+    "COOPERATIVE_PLAYER": {
+      "how": "Adicione três pessoas à lista de amigos dentro do jogo, forme o grupo e concluam qualquer missão. A Entrega, na dificuldade mais baixa, serve.",
+      "missable": false,
+      "online": true
+    },
+    "CLEAN_RUN": {
+      "how": "Jogue Raiz do Mal na dificuldade mais baixa e carregue você mesmo o escudo portátil. Não saia do alcance dele em nenhum momento.",
+      "missable": false,
+      "online": false
+    },
+    "PROFESSIONAL_SQUAD": {
+      "how": "Jogue Igreja dos Malditos na dificuldade mais baixa. Fique perto dos colegas e cure cada um antes que a vida acabe; uma única queda anula a tentativa.",
+      "missable": false,
+      "online": false
+    },
+    "NO_FRIENDLY_FIRE": {
+      "how": "Na dificuldade mais baixa, atire longe dos colegas e deixe explosivos, fogo e a picape Thunder de lado, porque o lança-chamas dela fere o grupo.",
+      "missable": false,
+      "online": false
+    },
+    "SAFETY_FIRST": {
+      "how": "Tente em Igreja dos Malditos, no Difícil. Fique atrás do grupo, longe da linha de frente, e recomece se sofrer qualquer golpe.",
+      "missable": false,
+      "online": false
+    },
+    "DOORS_DEFENDER": {
+      "how": "No fim de Igreja dos Malditos, na dificuldade mais baixa, proteja a porta da frente e o portão lateral. Nenhum deles pode sofrer dano.",
+      "steps": [
+        "Junte peças sobressalentes antes de iniciar a defesa.",
+        "Ative armadilhas e torretas nos dois acessos.",
+        "Alterne entre os lados e limpe cada onda antes que ela chegue ao portão.",
+        "Carregue a torre de pulso eletromagnético quando o aviso aparecer."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PERSISTENT": {
+      "how": "Escolha uma missão curta no Muito Difícil e jogue com um grupo combinado. Mantenha distância da horda e cure-se cedo para não cair nenhuma vez.",
+      "missable": false,
+      "online": false
+    },
+    "CLASS_MASTER": {
+      "how": "Leve as quatro classes ao nível 40. O Muito Difícil dá três vezes mais XP de classe; Igreja dos Malditos é a missão mais indicada para repetir.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.100pguides.com/trophy-guides/toxic-commando",
+      "title": "100% Guides: Toxic Commando Trophy Guide"
+    },
+    {
+      "url": "https://gamerblurb.com/articles/toxic-commando-hidden-achievements-guide",
+      "title": "GamerBlurb: Hidden Achievements Guide"
+    },
+    {
+      "url": "https://gamerblurb.com/articles/toxic-commando-improper-use-guide",
+      "title": "GamerBlurb: Improper Use Guide"
+    },
+    {
+      "url": "https://noobfeed.com/articles/john-carpenters-toxic-commando-hold-the-door-trophy",
+      "title": "NoobFeed: How to Get Hold the Door Trophy"
+    },
+    {
+      "url": "https://noobfeed.com/articles/john-carpenters-toxic-commando-bloodhound-trophy",
+      "title": "NoobFeed: How to Get Bloodhound Trophy"
+    },
+    {
+      "url": "https://community.focus-entmt.com/focus-entertainment/toxic-commando/blogs/359-toxic-commando-vehicles",
+      "title": "Focus Entertainment: Toxic Commando Vehicles"
+    },
+    {
+      "url": "https://games.gg/john-carpenters-toxic-commando/guides/john-carpenters-toxic-commando-trophy-list/",
+      "title": "GAMES.GG: Trophy List"
+    }
+  ]
+}

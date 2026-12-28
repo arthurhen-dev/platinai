@@ -38,7 +38,7 @@ export function CineBar({ me }: { me: Me }) {
       <nav ref={nav} aria-label="Principal" className="cine-abas relative flex h-full">
         <span className="cine-luz" aria-hidden="true" />
         {TABS.map((item, i) => (
-          <Link key={item.href} href={item.href} aria-current={i === at ? "page" : undefined} className={cn("relative flex items-center gap-2.5 px-4 xl:px-5", i === at ? "text-ink" : "text-ink-2 hover:text-ink")}>
+          <Link key={item.href} href={item.href} aria-current={i === at ? "page" : undefined} className={cn("relative flex h-11 items-center gap-2.5 self-center rounded-md px-4 xl:px-5", i === at ? "text-ink" : "text-ink-2 hover:text-ink")}>
             <item.icon className="size-[1.125rem]" strokeWidth={1.75} aria-hidden="true" />
             {item.label}
           </Link>

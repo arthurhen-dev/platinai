@@ -1,0 +1,533 @@
+{
+  "appId": 221040,
+  "name": "Resident Evil 6",
+  "updatedAt": "2026-12-28",
+  "summary": "As quatro campanhas levam de 35 a 50 horas, e 20 das 70 conquistas exigem partidas online em quatro modos extras. Não há conquistas perdíveis, porque a seleção de capítulo permite refazer tudo. As mais demoradas são as 12 habilidades no máximo e as contagens do modo Siege.",
+  "playthroughs": 1,
+  "estHours": 50,
+  "stages": [
+    {
+      "title": "Campanhas de Leon e Chris",
+      "body": "Jogue o tutorial e as duas campanhas em uma dificuldade confortável. Compre primeiro as habilidades de armas de fogo e defesa e pegue os emblemas de serpente com um guia aberto.",
+      "achievements": [
+        "ACH01",
+        "ACH02",
+        "ACH03",
+        "ACH04",
+        "ACH05",
+        "ACH06",
+        "ACH07",
+        "ACH08",
+        "ACH09",
+        "ACH10",
+        "ACH11",
+        "ACH28",
+        "ACH26",
+        "ACH45",
+        "ACH30",
+        "ACH36",
+        "ACH46",
+        "ACH40"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Campanhas de Jake e Ada",
+      "body": "Conclua as outras duas campanhas. Com Jake, guarde munição da Elephant Killer para o capítulo 4. Com Ada, use flechas comuns na ponte do porta-aviões.",
+      "achievements": [
+        "ACH12",
+        "ACH13",
+        "ACH14",
+        "ACH15",
+        "ACH16",
+        "ACH17",
+        "ACH18",
+        "ACH19",
+        "ACH20",
+        "ACH21",
+        "ACH41",
+        "ACH47",
+        "ACH48"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Capítulos escolhidos",
+      "body": "Use a seleção de capítulo para as ações que faltam, trocando de personagem quando a conquista pedir. Helena faz a da Hidra; Leon enfrenta os zumbis dos contra-ataques.",
+      "achievements": [
+        "ACH32",
+        "ACH33",
+        "ACH31",
+        "ACH39",
+        "ACH34",
+        "ACH38",
+        "ACH44",
+        "ACH42",
+        "ACH43"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Profissional e totais",
+      "body": "Compre munição infinita e jogue os 20 capítulos no Profissional, o que cobre as quatro dificuldades. Junte pontos de habilidade, medalhas, títulos e abates por arma no caminho.",
+      "achievements": [
+        "ACH22",
+        "ACH23",
+        "ACH24",
+        "ACH25",
+        "ACH27",
+        "ACH37",
+        "ACH35",
+        "ACH29",
+        "ACH49",
+        "ACH50"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Onslaught e Survivors",
+      "body": "Combine partidas com outra pessoa. Ficando vivo e Trabalho em equipe exigem três pessoas.",
+      "achievements": [
+        "ACH51",
+        "ACH52",
+        "ACH53",
+        "ACH54",
+        "ACH55",
+        "ACH56",
+        "ACH57",
+        "ACH58",
+        "ACH59",
+        "ACH60"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Predator e Siege",
+      "body": "Com duas pessoas, alternem os papéis de agente e Ustanak e, depois, de defesa e ataque. O Siege é o modo mais demorado, por causa das contagens de 100.",
+      "achievements": [
+        "ACH61",
+        "ACH62",
+        "ACH63",
+        "ACH64",
+        "ACH65",
+        "ACH66",
+        "ACH67",
+        "ACH68",
+        "ACH69",
+        "ACH70"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH01": {
+      "how": "Desbloqueada ao concluir o prólogo jogável com Leon e Helena, antes da escolha de campanha.",
+      "missable": false,
+      "online": false
+    },
+    "ACH02": {
+      "how": "Conclua o capítulo no campus e em Tall Oaks. Pegue a primeira escopeta na parte da cidade.",
+      "missable": false,
+      "online": false
+    },
+    "ACH03": {
+      "how": "Conclua o capítulo da catedral. Contra Deborah, atire nos membros que brilham e depois na cabeça. Pegue o rifle semiautomático no caminho.",
+      "missable": false,
+      "online": false
+    },
+    "ACH04": {
+      "how": "Conclua o capítulo das catacumbas. Pegue o fuzil de assalto nos caixões de pedra e, contra o tubarão, atire na língua e nos barris.",
+      "missable": false,
+      "online": false
+    },
+    "ACH05": {
+      "how": "O capítulo começa no avião: pegue a Magnum Lightning Hawk na cabine. Contra a criatura de gás, atire até ela ajoelhar e finalize com golpes corpo a corpo. Depois, siga pela China.",
+      "missable": false,
+      "online": false
+    },
+    "ACH06": {
+      "how": "Conclua o capítulo final de Leon. Contra Simmons, use o para-raios e atire nos olhos dele; perto do helicóptero, pegue o lançador de foguetes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH07": {
+      "how": "Conclua o primeiro capítulo de Chris. Use o inimigo ao lado do corrimão para treinar o ataque furtivo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH08": {
+      "how": "Conclua o capítulo na neve. Jogue com Piers para fazer aqui também a conquista do tiro a 50 metros.",
+      "missable": false,
+      "online": false
+    },
+    "ACH09": {
+      "how": "Conclua o capítulo da perseguição. Pegue o lança-granadas e use a mira a laser para achar a cobra invisível.",
+      "missable": false,
+      "online": false
+    },
+    "ACH10": {
+      "how": "Conclua o capítulo do porta-aviões. Jogue com Chris, que pilota o VTOL no final.",
+      "missable": false,
+      "online": false
+    },
+    "ACH11": {
+      "how": "Conclua o capítulo final de Chris. Contra HAOS, use granadas de luz e escopeta, rompa os casulos e destrua os corações com golpes corpo a corpo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH12": {
+      "how": "Conclua o primeiro capítulo de Jake. Pegue a Magnum Elephant Killer no armazém, porque ela serve para a conquista do piloto no capítulo 4.",
+      "missable": false,
+      "online": false
+    },
+    "ACH13": {
+      "how": "Conclua o capítulo da nevasca. Derrube os insetos em silêncio para não atrair os outros.",
+      "missable": false,
+      "online": false
+    },
+    "ACH14": {
+      "how": "Conclua o capítulo da instalação. Use as medalhas de identificação na estátua do salão: 10 abrem o caminho até o fim, e as 16 liberam antes o fuzil Bear Commander.",
+      "missable": false,
+      "online": false
+    },
+    "ACH15": {
+      "how": "Conclua o capítulo do helicóptero na China. Jogue com Jake, que sobe pela corda até o piloto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH16": {
+      "how": "Conclua o capítulo final de Jake. Derrote Ustanak na área da lava e depois na corrida de saída.",
+      "missable": false,
+      "online": false
+    },
+    "ACH17": {
+      "how": "Conclua o capítulo do submarino. Pegue a escopeta de assalto e resolva o enigma da porta selada.",
+      "missable": false,
+      "online": false
+    },
+    "ACH18": {
+      "how": "Conclua o capítulo do cemitério e das catacumbas. Pegue o rifle de precisão e resolva os enigmas da forca e das cadeiras.",
+      "missable": false,
+      "online": false
+    },
+    "ACH19": {
+      "how": "Conclua o terceiro capítulo de Ada. No teto do ônibus, espere ele parar e atire logo no emblema do andaime, antes que ele volte a andar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH20": {
+      "how": "Conclua o capítulo do porta-aviões. Contra o rosto gigante, atire nos olhos e depois no tanque de nitrogênio líquido.",
+      "missable": false,
+      "online": false
+    },
+    "ACH21": {
+      "how": "Conclua o capítulo final de Ada. O helicóptero tem só 5 mísseis: guarde-os para Simmons e mire a metralhadora nos olhos das costas dele.",
+      "missable": false,
+      "online": false
+    },
+    "ACH22": {
+      "how": "Conclua os cinco capítulos das quatro campanhas no Iniciante ou acima. Uma dificuldade maior também conta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH23": {
+      "how": "Conclua os 20 capítulos no Normal ou acima. Veja na seleção de capítulo quais ainda faltam nessa dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "ACH24": {
+      "how": "Conclua os 20 capítulos no Veterano ou acima. Se for direto ao Profissional, esta conquista vem junto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH25": {
+      "how": "Conclua os 20 capítulos no Profissional, cinco por campanha. Antes, jogue em uma dificuldade menor para liberar e comprar as habilidades de munição infinita.",
+      "steps": [
+        "Termine as quatro campanhas para liberar a munição infinita na loja de habilidades.",
+        "Equipe munição infinita, poder de fogo e defesa.",
+        "Escolha cada capítulo no Profissional pela seleção de capítulo.",
+        "Confira se todos os 20 mostram o resultado no Profissional."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH26": {
+      "how": "No menu Jogar, antes de iniciar uma campanha, abra as placas de identificação, mude qualquer item e saia da tela para salvar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH27": {
+      "how": "Vêm de ações comuns: concluir capítulos, acertar a cabeça, ajudar o parceiro, atacar em silêncio. Níveis do mesmo título não contam; confira no menu de placas de identificação.",
+      "missable": false,
+      "online": false
+    },
+    "ACH28": {
+      "how": "Colete pontos de habilidade em baús, caixas e inimigos. No fim do capítulo, abra a configuração de habilidades e compre a mais barata.",
+      "missable": false,
+      "online": false
+    },
+    "ACH29": {
+      "how": "Leve ao máximo as 12 habilidades que têm níveis, ao custo de 954.000 pontos. Repita a sala de pressurização do capítulo 5 de Chris para juntar pontos.",
+      "steps": [
+        "Armas de fogo, corpo a corpo, defesa e mira.",
+        "Estabilidade, acerto crítico e perfuração.",
+        "Matador de J'avo e caçador de zumbis.",
+        "Barra de combate, recuperação e médico de campo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH30": {
+      "how": "No capítulo 1 de Chris, corra até o inimigo na escada de metal e aplique o ataque furtivo que o joga pelo corrimão. Reinicie do ponto de controle e repita cinco vezes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH31": {
+      "how": "No capítulo 4 de Leon, atire na criatura de gás até ela ajoelhar e use o golpe de misericórdia. Reinicie o capítulo e repita; o menu de registros mostra a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH32": {
+      "how": "No capítulo 2 de Leon, espere um zumbi comum atacar e aperte o golpe corpo a corpo no momento do ataque. Três contra-ataques seguidos são o mínimo; faça quatro por segurança.",
+      "missable": false,
+      "online": false
+    },
+    "ACH33": {
+      "how": "Equipe a habilidade Lobo Solitário (Lone Wolf), para o parceiro não ajudar. No capítulo 2 de Leon, deixe um zumbi derrubar você, mate um inimigo no chão e espere a barra encher.",
+      "missable": false,
+      "online": false
+    },
+    "ACH34": {
+      "how": "Quando um inimigo agarrar ou derrubar o parceiro, chegue perto e use o comando de ajuda. Espere o resgate contar antes de matar o inimigo e repita 10 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH35": {
+      "how": "São 22 armas de campanha, com 10 abates em cada, incluindo as facas e as armas iniciais. Granadas, bomba remota e armas fixas não contam. Veja a contagem em Registros > Armas.",
+      "steps": [
+        "Jogue com os dois personagens de cada campanha, porque algumas armas são exclusivas.",
+        "Hidra: Helena. Rifle antimaterial: Piers. Bastão elétrico: Sherry.",
+        "Pegue as Magnums Lightning Hawk (Leon) e Elephant Killer (Jake).",
+        "Use a besta na campanha de Ada."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH36": {
+      "how": "No capítulo 1 de Chris, derrube o inimigo da escada de metal por cima do corrimão. Reinicie do ponto de controle e repita 10 vezes; os abates continuam contando.",
+      "missable": false,
+      "online": false
+    },
+    "ACH37": {
+      "how": "Abra as placas de identificação e veja qual título está mais avançado, como os de abates ou de uma arma. Repita a ação dele até o quarto nível.",
+      "missable": false,
+      "online": false
+    },
+    "ACH38": {
+      "how": "Complete os quatro emblemas de serpente de três capítulos diferentes. Cada capítulo completo libera uma figura.",
+      "missable": false,
+      "online": false
+    },
+    "ACH39": {
+      "how": "Jogue com Helena na campanha de Leon e equipe a Hidra. Aperte mirar e atirar ao mesmo tempo para o tiro rápido e mate 20 inimigos assim.",
+      "missable": false,
+      "online": false
+    },
+    "ACH40": {
+      "how": "No início do capítulo 2 de Chris, jogue com Piers e use a mira térmica do rifle antimaterial. Fique no fundo da área e acerte a cabeça dos atiradores atrás das janelas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH41": {
+      "how": "Jogue com Sherry e equipe o bastão elétrico. Segure mirar e atacar para carregar e solte no inimigo. No capítulo 1 de Jake há J'avo suficientes para repetir.",
+      "missable": false,
+      "online": false
+    },
+    "ACH42": {
+      "how": "Os zumbis aparecem na campanha de Leon. A contagem soma entre capítulos, e o capítulo 2 tem grupos grandes logo no começo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH43": {
+      "how": "Os J'avo aparecem nas campanhas de Chris, Jake e Ada. A contagem soma entre capítulos e chega ao total ao jogar as três.",
+      "missable": false,
+      "online": false
+    },
+    "ACH44": {
+      "how": "No capítulo 5 de Chris, na área de pesquisa, inimigos saem dos casulos em ondas. Mate todos, reinicie do ponto de controle e repita até 100.",
+      "missable": false,
+      "online": false
+    },
+    "ACH45": {
+      "how": "No capítulo 2 de Leon, mate depressa a criatura de gás dentro da catedral, com explosivos e rifle, antes que ela alcance as duas mulheres. No Iniciante, ela cai mais cedo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH46": {
+      "how": "No fim do capítulo 4 de Chris, pilote com Chris. Destrua os canhões antiaéreos do convés e use a manobra evasiva a cada aviso de míssil. Se a aeronave ficar vermelha, reinicie do ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "ACH47": {
+      "how": "No capítulo 4 de Jake, equipe a Elephant Killer. Suba pela corda do helicóptero, elimine os reforços e atire no piloto encostado nele.",
+      "steps": [
+        "Jogue com Jake.",
+        "Suba pela corda do helicóptero quando os inimigos descerem por ela.",
+        "Se Chris e Piers derrubarem o helicóptero antes, saia do jogo antes da cena e tente de novo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH48": {
+      "how": "No capítulo 4 de Ada, após as três senhas, atravesse a ponte com as flechas comuns da besta, que não fazem barulho. Fique fora dos holofotes; se o alarme tocar, reinicie do ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "ACH49": {
+      "how": "As medalhas vêm no fim de cada capítulo, por ações variadas. Repetidas não contam. Acompanhe o total nas placas de identificação e complete com o modo Mercenários.",
+      "missable": false,
+      "online": false
+    },
+    "ACH50": {
+      "how": "São 80 emblemas, quatro por capítulo e 20 por campanha. Atire em cada um para coletar. Depois de pegar o que falta, já é possível sair do capítulo.",
+      "steps": [
+        "Jogue com um guia de localização aberto, capítulo por capítulo.",
+        "Piers alcança o emblema da ponte no capítulo 2 e o do convés no capítulo 4 de Chris.",
+        "Sherry alcança o do banheiro no capítulo 1 e o do letreiro de neon no capítulo 4 de Jake.",
+        "No capítulo 3 de Jake, use a câmera armada."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH51": {
+      "how": "Modo Onslaught. Encadeie abates e use a provocação para mandar a onda ao mapa do rival. A contagem soma entre partidas e aparece em Registros > Conteúdo extra.",
+      "missable": false,
+      "online": true
+    },
+    "ACH52": {
+      "how": "Modo Onslaught, contra uma pessoa. Crie a sala e troque de mapa depois de cada vitória até vencer em três fases diferentes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH53": {
+      "how": "Modo Onslaught. Guarde o bônus de combo para quando houver um grupo grande na tela e emende 30 abates sem deixar o tempo acabar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH54": {
+      "how": "Modo Onslaught. Mande ondas quando o rival estiver com pouca vida. O golpe final precisa ser de um inimigo enviado por você, em 10 partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH55": {
+      "how": "Modo Onslaught, em partida privada. Fiquem os dois caídos, com o rival primeiro, para que ele morra enquanto você ainda está no chão. A armadilha de espinhos das Catacumbas ajuda.",
+      "missable": false,
+      "online": true
+    },
+    "ACH56": {
+      "how": "Modo Survivors. Vença cinco partidas seguidas de mata-mata; uma derrota zera a sequência. Jogue contra uma pessoa só para reduzir o risco.",
+      "missable": false,
+      "online": true
+    },
+    "ACH57": {
+      "how": "Modo Survivors. Conta o golpe final em agentes, no mata-mata individual ou em equipe. Acompanhe o total em Registros.",
+      "missable": false,
+      "online": true
+    },
+    "ACH58": {
+      "how": "Modo Survivors, no mata-mata individual. Escolha Jake, que tem os melhores golpes corpo a corpo, e vença sem dar nenhum tiro.",
+      "missable": false,
+      "online": true
+    },
+    "ACH59": {
+      "how": "Modo Survivors, em equipe, com pelo menos três pessoas. Depois de morrer, você volta como criatura; mate um agente rival para retornar como humano.",
+      "missable": false,
+      "online": true
+    },
+    "ACH60": {
+      "how": "Modo Survivors, em equipe, com pelo menos três pessoas. Fique no time de dois e vença sem que você ou o colega morra.",
+      "missable": false,
+      "online": true
+    },
+    "ACH61": {
+      "how": "Modo Predator, como agente. Conta quem dá o golpe final em Ustanak, 20 vezes. Escolha um mapa pequeno, como Steel Beast, e uma arma de curta distância.",
+      "missable": false,
+      "online": true
+    },
+    "ACH62": {
+      "how": "Modo Predator, como agente. Mantenha distância e derrote Ustanak sem que ninguém seja agarrado. Com só duas pessoas na sala, depende apenas de você.",
+      "missable": false,
+      "online": true
+    },
+    "ACH63": {
+      "how": "Modo Predator, como Ustanak. Corte o caminho dos agentes até a primeira arma, marcada em branco, e elimine todos no primeiro minuto. Menos agentes na sala facilita.",
+      "missable": false,
+      "online": true
+    },
+    "ACH64": {
+      "how": "Modo Predator, como Ustanak. Agarre os agentes com a garra; correr antes do golpe aumenta o alcance. A contagem de 50 soma entre partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH65": {
+      "how": "Modo Predator. Derrote Ustanak quando restar um único agente. Em uma sala de duas pessoas, qualquer vitória do agente cumpre a condição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH66": {
+      "how": "Modo Siege. Mate 100 agentes e 100 criaturas controlados por pessoas; os do computador não contam. Alterne entre ataque e defesa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH67": {
+      "how": "Modo Siege, como criatura. Dê o golpe final no soldado da BSAA 100 vezes. Abates de outros jogadores não contam.",
+      "missable": false,
+      "online": true
+    },
+    "ACH68": {
+      "how": "Modo Siege, como criatura. Vá direto ao soldado da BSAA e mate-o na sua primeira vida, sem morrer durante o turno de ataque.",
+      "missable": false,
+      "online": true
+    },
+    "ACH69": {
+      "how": "Modo Siege. Vença 10 partidas, em qualquer lado. Conclua a partida inteira para a vitória contar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH70": {
+      "how": "Modo Siege, no turno de defesa. Use o comando de seguir, leve o soldado da BSAA para um canto protegido e não deixe que ele sofra dano.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://nerdburglars.net/trophy-guides/resident-evil-6/",
+      "title": "Nerd Burglars: Resident Evil 6 Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/guides/resident_evil_6.html",
+      "title": "PowerPyx: Resident Evil 6 Trophy Guide"
+    },
+    {
+      "url": "https://www.supercheats.com/guides/resident-evil-6/trophy-guide",
+      "title": "SuperCheats: Resident Evil 6 Trophy Guide"
+    },
+    {
+      "url": "https://www.gamepressure.com/residentevil6/chapter-iii/z042c7",
+      "title": "Gamepressure: Ada Wong, Chapter III Emblems"
+    },
+    {
+      "url": "https://www.evilresource.com/resident-evil-6/items/id-medal",
+      "title": "Evil Resource: ID Medal"
+    },
+    {
+      "url": "https://gamewith.net/resident-evil-6/article/show/12689",
+      "title": "GameWith: Serpent Emblem Locations"
+    },
+    {
+      "url": "https://gamewith.net/resident-evil-6/article/show/12829",
+      "title": "GameWith: Ada Chapter 5"
+    }
+  ]
+}

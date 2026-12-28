@@ -1,0 +1,169 @@
+{
+  "appId": 1373960,
+  "name": "INDIKA",
+  "updatedAt": "2026-12-28",
+  "summary": "Uma campanha de cerca de 5 horas cobre as 16 conquistas. Nenhuma é perdível: a seleção de nível do menu principal permite repetir qualquer trecho. A mais difícil é Como Peixe n'Água, que exige passar pelo secador de peixes sem cair.",
+  "playthroughs": 1,
+  "estHours": 5,
+  "stages": [
+    {
+      "title": "Mosteiro e caverna",
+      "body": "Derrube a escada na torre do mosteiro. Em Tihon, caia no rio 5 vezes antes da balsa, pegue o ícone acima da caverna e atravesse a área vermelha com uma única oração.",
+      "achievements": [
+        "Monastery_DropLadder",
+        "Village_Sinking",
+        "Cave_TakeItem",
+        "Cave_OnePray"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Trem, moinho e estação",
+      "body": "Reze pelo homem ferido logo após a cena do trem e use o cofre para bater o piano. No moinho, reze na sala segura durante a fuga do cão. Na estação, destrua todas as caixas antes de deixar o guindaste.",
+      "achievements": [
+        "Pray_forDying",
+        "Village_ShakePiano",
+        "Dog_Pray",
+        "Station_DestoyAllBox"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fábrica de peixe",
+      "body": "Caia do secador 5 vezes e, em seguida, reinicie o nível para passar por ele sem cair. As outras duas conquistas vêm das cenas da história.",
+      "achievements": [
+        "BeforeVat_FishDeath",
+        "BeforeVat_OneTry",
+        "GettingDry_Shameless",
+        "Game_CutHand"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Lagoa, Spasov e final",
+      "body": "Caia na lagoa 10 vezes, reúna as duas sandálias e pegue o livro na catedral. Conclua a história e assista aos créditos inteiros. Se faltar alguma conquista, use a seleção de nível no menu principal.",
+      "achievements": [
+        "LakePuzzle_FrogDeath",
+        "Lapti",
+        "Item_beforeBatz",
+        "Game_FullWalktrought"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "Monastery_DropLadder": {
+      "how": "No nível Monastery, vá à sala da torre com a escada de madeira. Suba no piano e passe para a pilha de cadeiras: a escada cai durante a subida.",
+      "missable": false,
+      "online": false
+    },
+    "Village_Sinking": {
+      "how": "No nível Tihon, após sair do mosteiro, vá à esquerda e desça as escadas até a cabana. Caia no rio 5 vezes antes de atravessar de balsa.",
+      "missable": false,
+      "online": false
+    },
+    "Cave_TakeItem": {
+      "how": "No nível Tihon, após atravessar o rio, pegue a escada encostada dentro do túnel e apoie-a na entrada da caverna. Suba e interaja com o ícone no parapeito.",
+      "missable": false,
+      "online": false
+    },
+    "Cave_OnePray": {
+      "how": "No nível Tihon, após o elevador da caverna, atravesse a área vermelha com uma única oração. Se rezar pela segunda vez, recarregue o trecho.",
+      "steps": [
+        "Ignore o primeiro ponto em que o jogo pede a oração.",
+        "Volte e suba pelas caixas até a passagem superior.",
+        "Vire-se, segure o comando de rezar e atravesse sem soltar.",
+        "Solte no meio da travessia, suba e desça do outro lado para sair."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Pray_forDying": {
+      "how": "No nível Train Wreck, logo após a cena do trem acidentado, pare diante do homem atravessado pelo vergalhão e use o comando de rezar.",
+      "missable": false,
+      "online": false
+    },
+    "Village_ShakePiano": {
+      "how": "No nível Train Wreck, suba até o último andar da casa inclinada. Empurre o cofre de um canto ao outro 5 vezes: a cada vez a casa inclina e o piano bate na parede.",
+      "missable": false,
+      "online": false
+    },
+    "Dog_Pray": {
+      "how": "No nível Mill, durante a fuga do cão, entre na sala e feche a porta. Empurre a mesa até o canto, suba nela, vire a câmera para o ícone no alto e reze. Há um ponto de controle na sala.",
+      "missable": false,
+      "online": false
+    },
+    "Station_DestoyAllBox": {
+      "how": "No nível Station, ao operar o guindaste, abaixe a carga sobre todas as caixas de madeira. Verifique também embaixo dos vagões, onde algumas ficam escondidas. Desbloqueada ainda no guindaste.",
+      "missable": false,
+      "online": false
+    },
+    "BeforeVat_FishDeath": {
+      "how": "No início do nível Fish Factory, deixe os peixes do secador derrubarem Indika 5 vezes. Faça antes de Como Peixe n'Água.",
+      "missable": false,
+      "online": false
+    },
+    "BeforeVat_OneTry": {
+      "how": "Reinicie o nível Fish Factory e passe pelos dois trechos do secador sem cair. Siga Ilya de perto, pare nos vãos entre os peixes e, no peixe gigante, agache-se sob o vão da cauda. A queda no fim faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "GettingDry_Shameless": {
+      "how": "Desbloqueada ao assistir à cena da secagem das roupas, no fim do nível Fish Factory.",
+      "missable": false,
+      "online": false
+    },
+    "Game_CutHand": {
+      "how": "Desbloqueada ao concluir o nível Stroboscopic Effect, na cena em que Indika corta a mão de Ilya.",
+      "missable": false,
+      "online": false
+    },
+    "LakePuzzle_FrogDeath": {
+      "how": "No nível Pond, a travessia sobre os sapos, caia na água 10 vezes antes de chegar ao outro lado.",
+      "missable": false,
+      "online": false
+    },
+    "Lapti": {
+      "how": "No nível Spasov, colete as duas sandálias antes de seguir pelas escadas.",
+      "steps": [
+        "Use a alavanca para erguer o elevador e suba até o topo: a primeira sandália está lá.",
+        "Do lado de fora, vá à esquerda, passe pelos prédios e não suba as escadas.",
+        "Atravesse as tábuas de madeira até a sacada e pegue a segunda sandália."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Item_beforeBatz": {
+      "how": "Na catedral de João Damasceno, não siga Ilya para a direita no segundo andar. Use o mecanismo que abaixa os pesos, suba neles até o terceiro nível do andaime, vá à esquerda e pegue o livro ao lado da cadeira.",
+      "missable": false,
+      "online": false
+    },
+    "Game_FullWalktrought": {
+      "how": "Pegue o kudets na casa de penhores, no nível Pawnshop, e assista aos créditos até o fim. Há relatos de que ela não é desbloqueada quando os créditos são pulados.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/indika-trophy-guide-roadmap",
+      "title": "PowerPyx: INDIKA Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://knoef.info/?p=79688",
+      "title": "Knoef: Indika Trophy Guide"
+    },
+    {
+      "url": "https://showgamer.com/en/prohozhdeniya-igr/2080-prohozhdenie-indika-gayd-100",
+      "title": "ShowGamer: INDIKA Walkthrough and Guide 100%"
+    },
+    {
+      "url": "https://noobfeed.com/articles/indika-guide-all-achievements",
+      "title": "NoobFeed: INDIKA Guide, All Achievements"
+    },
+    {
+      "url": "https://knoef.info/trophy-guides/ps5/indika-trophy-guide/",
+      "title": "Knoef: Indika Trophy Guide"
+    }
+  ]
+}

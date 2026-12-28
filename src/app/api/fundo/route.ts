@@ -25,7 +25,7 @@ export async function GET(request: Request) {
   return new Response(new Uint8Array(image), { headers: { "Content-Type": kindOf(image)!, "Cache-Control": "private, max-age=31536000, immutable" } });
 }
 
-/** Guarda mais algumas. A janela chama de novo enquanto faltar, e só quando está à vista. */
+/** Guarda mais algumas. A janela chama de novo enquanto faltar. */
 export async function POST(request: Request) {
   if (!sameOrigin(request)) return fail(403, "Origem não permitida.");
   const local = localMode();

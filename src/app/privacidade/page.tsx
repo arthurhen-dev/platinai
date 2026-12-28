@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BackFace } from "@/components/back-button";
+import { LooseControls } from "@/components/console/loose-controls";
 import { Logo } from "@/components/logo";
 import { env } from "@/lib/env";
 
@@ -107,6 +108,7 @@ export default function PrivacyPage() {
   const { contactEmail, local } = env();
   return (
     <main className="mx-auto max-w-[44rem] px-4 pb-20 pt-[calc(1.5rem+var(--top))] sm:px-8">
+      <LooseControls />
       <Link href="/" aria-label="Platin.ai, início">
         <Logo />
       </Link>

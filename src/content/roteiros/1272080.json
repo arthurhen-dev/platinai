@@ -1,0 +1,263 @@
+{
+  "appId": 1272080,
+  "name": "PAYDAY 3",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem repetir os golpes iniciais com condições específicas, em 20 a 30 horas. Não há conquistas perdíveis, porque todo golpe pode ser refeito. As mais difíceis são Operações Especiais, Controle de Tráfego e Legítimo Connoisseur. O jogo exige internet, e várias conquistas pedem de 2 a 4 jogadores.",
+  "playthroughs": null,
+  "estHours": 25,
+  "stages": [
+    {
+      "title": "Primeiros golpes",
+      "body": "Faça os tutoriais, jogue cada golpe uma vez e suba de nível. Use sempre a mesma arma principal, para liberar todos os mods, e compre os itens da máscara com o dinheiro dos golpes.",
+      "achievements": [
+        "ACH_MASK_ON",
+        "ACH_CUSTOMIZE_MASK",
+        "ACH_CORE_BUFFS_ACTIVE",
+        "ACH_PRIMARY_FULL_MOD_UNLOCK",
+        "ACH_BB_OPEN_DEPOSIT_BOXES"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Difícil com barulho",
+      "body": "Reúna de 2 a 4 jogadores e faça em Difícil os objetivos de combate e de coleta. Os mesmos mapas voltam depois em dificuldades maiores.",
+      "achievements": [
+        "ACH_HEIST_KILL_SENTRY_TURRET",
+        "ACH_TASER_BATTERY_ENEMY_STUNS",
+        "ACH_SB_MAX_PAYOUT",
+        "ACH_CD_MAX_PAYOUT",
+        "ACH_AT_CIVILIANS_GONE",
+        "ACH_PH_HUMAN_SHIELD_EXTRACT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Golpes furtivos e rápidos",
+      "body": "Faça estes três com 2 jogadores. Se algo falhar, use a opção de reiniciar: códigos e posições se mantêm. Voltar ao menu principal sorteia tudo de novo.",
+      "achievements": [
+        "ACH_SB_NO_HR_COMPUTER",
+        "ACH_NC_NO_ID_VIP_AREA",
+        "ACH_JS_SPEED_RUN"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Muito Difícil",
+      "body": "Com o grupo já equipado, passe para Muito Difícil. A pintura de Shanda Latrell exige 3 jogadores com conversa por áudio, pois a retirada das peças precisa ser simultânea.",
+      "achievements": [
+        "ACH_BB_NO_DYE_PACKS_EXPLODED",
+        "ACH_CD_MAX_HI_TECH_SECURED",
+        "ACH_NC_SURVIVED_ASSAULTS",
+        "ACH_AG_EXHIBITION_BAGS_SECURED",
+        "ACH_AG_SHANDA_PAINTING_SECURED"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Overkill",
+      "body": "Termine com os três golpes na dificuldade máxima. Diamantes Sujos e Tocando o Céu pedem modo furtivo; Fúria na Estrada pede um grupo completo e bem equipado.",
+      "achievements": [
+        "ACH_JS_MAX_PAYOUT",
+        "ACH_AT_TRUCK_NO_STOP",
+        "ACH_PH_NO_GUARD_KILLS"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_MASK_ON": {
+      "how": "Em qualquer golpe fora do tutorial, segure o comando de colocar a máscara. Ela também é colocada quando o alarme dispara.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CUSTOMIZE_MASK": {
+      "how": "Compre uma máscara vazia, uma estampa e uma cor na loja Gleam, no menu de vendedores. Depois aplique a personalização na tela de máscaras do equipamento.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CORE_BUFFS_ACTIVE": {
+      "how": "Equipe Gunslinger, CQC Specialist (versão Aced) e Escapist. Com um civil por perto, ative os três reforços em sequência.",
+      "steps": [
+        "Corra por 3 segundos para receber RUSH.",
+        "Troque de arma para receber EDGE.",
+        "Agarre um civil como escudo humano para receber GRIT."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_PRIMARY_FULL_MOD_UNLOCK": {
+      "how": "Conclua golpes com a mesma arma principal até liberar o último mod. A Reinfeld 880 libera todos no nível 17; a CAR-4, somente no 29.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BB_OPEN_DEPOSIT_BOXES": {
+      "how": "Dentro do cofre, abra todas as caixas à direita da sala do dinheiro e conclua o golpe. Não é preciso levar o conteúdo. A habilidade Quick Fingers acelera a abertura durante o RUSH.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HEIST_KILL_SENTRY_TURRET": {
+      "how": "Libere a torreta na árvore Engineer e jogue Os Maus Nunca Descansam em Difícil. Conte os abates, pois o jogo não mostra o total, e conclua o golpe.",
+      "steps": [
+        "Posicione a torreta na escada, depois no cofre e nos corredores do cofre.",
+        "Recolha a torreta quando for destruída e posicione-a de novo.",
+        "Fique perto dela e deixe os abates para a torreta."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_TASER_BATTERY_ENEMY_STUNS": {
+      "how": "Em Difícil, espere o Zapper ficar cercado por outros policiais e atire na bateria presa à perna dele. A descarga precisa atingir 4 inimigos de uma vez.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BB_NO_DYE_PACKS_EXPLODED": {
+      "how": "No cofre, desarme o sistema das 8 pilhas de dinheiro (4 à frente e 4 à esquerda) logo após entrar. São necessárias pelo menos 2 pessoas. Entregue somente as bolsas exigidas para a fuga.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SB_MAX_PAYOUT": {
+      "how": "Em Difícil, leve todas as bolsas e todo o dinheiro solto de dentro do cofre antes de fugir. O dinheiro fora do cofre não conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SB_NO_HR_COMPUTER": {
+      "how": "Jogue com 2 pessoas e não use o computador de RH. As posições se mantêm ao reiniciar o golpe, então anote o código e os lugares.",
+      "steps": [
+        "Pegue o cartão vermelho na sala ocupada do térreo, em uma gaveta ou sob papéis.",
+        "Invada o computador da sala de servidores para obter o código do cofre.",
+        "Abra o cofre e, no painel ao lado, veja a cor e a forma dos interruptores que desligam os lasers.",
+        "Pegue o cartão azul com um funcionário ou na sala dos fundos do segundo andar.",
+        "Um jogador usa o computador do diretor enquanto o outro passa o cartão azul."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_JS_SPEED_RUN": {
+      "how": "Jogue em Normal com 2 ou mais pessoas. Descubra antes o código da porta do porão e reinicie o golpe, porque ele não muda.",
+      "steps": [
+        "Um jogador vai ao porão e desliga o alarme das vitrines da sala VIP.",
+        "Outro consegue um código QR, abre a sala VIP e força as vitrines.",
+        "Leve as 5 bolsas da sala VIP à van e fuja antes de 120 segundos."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_JS_MAX_PAYOUT": {
+      "how": "Em Overkill, passe as 13 bolsas de joias pela máquina de limpeza: 8 do salão e 5 da sala VIP. Recolha as joias limpas e leve todas à van.",
+      "steps": [
+        "Desligue as câmeras, atraia o guarda até a oficina e esconda o corpo atrás da máquina.",
+        "Use um código QR para abrir a sala VIP.",
+        "Leve a gerente ao leitor de íris para abrir a oficina.",
+        "Force as vitrines com Social Engineering, que evita suspeitas durante o RUSH.",
+        "Limpe uma bolsa por vez e retire as joias da máquina manualmente."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_NC_NO_ID_VIP_AREA": {
+      "how": "Em Difícil e em modo furtivo, entre na área VIP com o cartão azul do segurança, sem pegar o convite. O único item obrigatório é a carteira de criptomoedas.",
+      "steps": [
+        "Suba na passarela e sabote os 4 alto-falantes sem ser visto.",
+        "Leve o DJ como refém até o escritório à esquerda.",
+        "Use a cabine do DJ para afastar o chefe dos seguranças da entrada VIP e pegue o cartão azul dele.",
+        "Entre na sala de TI pela ventilação do banheiro em frente à pista.",
+        "Desative o painel com o número indicado no alto, à direita da pista.",
+        "Volte à sala de TI, pegue a carteira e fuja."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_NC_SURVIVED_ASSAULTS": {
+      "how": "Em Muito Difícil, defenda a escada no canto inferior direito da boate. Só entregue a última bolsa após o fim do 4º ataque, porque ela inicia um ataque sem fim.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CD_MAX_PAYOUT": {
+      "how": "Em Difícil, procure no pátio os outros 3 contêineres da mesma cor, com 2 bolsas cada. Coloque essas 6 bolsas e os 2 dispositivos no caminhão refrigerado antes de fechá-lo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CD_MAX_HI_TECH_SECURED": {
+      "how": "Em Muito Difícil, leve os 2 dispositivos ao caminhão refrigerado do armazém antes que a barra no canto superior esquerdo diminua. Corra no intervalo entre os ataques.",
+      "steps": [
+        "Compre o favor que retarda a perda de valor, quando ele aparecer.",
+        "Use um colete leve para correr mais.",
+        "Com Escapist, corra por 3 segundos e só então pegue o dispositivo."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_AT_CIVILIANS_GONE": {
+      "how": "Em Difícil, amarre todos os civis e junte-os em um canto protegido. Dois jogadores vigiam os reféns e dois cuidam do caminhão. Derrube a equipe de resgate quando Shade avisar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_AT_TRUCK_NO_STOP": {
+      "how": "Em Overkill, prepare o caminho antes de liberar o caminhão e proteja-o até o fim. Jogue com um grupo completo e coletes resistentes.",
+      "steps": [
+        "Encontre os 2 pares de rampas de metal e cubra os buracos da pista.",
+        "Retire a empilhadeira do caminho.",
+        "Abra o portão eletrônico.",
+        "Libere o caminhão, com 2 jogadores à frente e 2 atrás, usando escudos humanos.",
+        "No fim, jogue as bolsas exigidas no helicóptero e fuja."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_AG_EXHIBITION_BAGS_SECURED": {
+      "how": "Em Muito Difícil, roube as obras das 7 exposições (3 no térreo e 4 no andar de cima) e os 4 quadros exigidos. Leve tudo à van, em modo furtivo, ou ao helicóptero.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_AG_SHANDA_PAINTING_SECURED": {
+      "how": "Em Muito Difícil, reúna 3 jogadores e mantenha o modo furtivo até pegar o quadro no escritório do gerente, no andar de cima.",
+      "steps": [
+        "Veja as 3 esculturas pequenas sobre a mesa do gerente.",
+        "Ache as mesmas 3 peças nas exposições, desative a segurança e abra as vitrines.",
+        "Retirem as 3 peças quase ao mesmo tempo, em contagem regressiva.",
+        "Mova o quadro do escritório para revelar um botão. Um jogador fica entre o quadro e a grade.",
+        "Aperte o botão e pegue a pintura da parede no cômodo com lasers.",
+        "Chame o helicóptero e jogue a pintura dentro dele."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_PH_HUMAN_SHIELD_EXTRACT": {
+      "how": "Em Difícil, jogue com 4 pessoas. Quando a fuga abrir, cada uma agarra um refém e entra com ele na área de saída.",
+      "steps": [
+        "Dispare o alarme e amarre os civis do andar de baixo, com alguns de reserva.",
+        "Junte os reféns perto da varanda da fuga.",
+        "Dois jogadores vigiam os reféns e dois cumprem os objetivos."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_PH_NO_GUARD_KILLS": {
+      "how": "Em Overkill, pegue o SSD em modo furtivo sem matar guardas. Render civis e guardas é permitido. O código do cofre se mantém ao reiniciar, o que permite pular etapas nas próximas tentativas.",
+      "steps": [
+        "Entre pela ventilação à direita e copie o código QR do celular do chefe dos guardas.",
+        "Use o código para pegar o cartão vermelho e abra o escritório do andar de cima.",
+        "Aperte o botão sob a mesa, envenene o uísque no bar e agarre Mason no banheiro.",
+        "Leve Mason ao leitor de íris do quarto principal.",
+        "Compare os números do quadro branco com as digitais do teclado para abrir o cofre.",
+        "Decodifique o SSD no computador do escritório e jogue-o no elevador."
+      ],
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/payday-3-trophy-guide-roadmap/",
+      "title": "PowerPyx: Payday 3 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://steamah.com/?p=118173",
+      "title": "SteamAH: PAYDAY 3 100% Achievement Guide"
+    },
+    {
+      "url": "https://www.ginx.tv/en/?p=53906",
+      "title": "GINX: All Payday 3 Achievements & Trophies"
+    }
+  ]
+}

@@ -122,7 +122,7 @@ function Sidebar({ data, open, over, toggle }: { data: DeskData; open: boolean; 
           <span className="desk-label truncate text-lg font-semibold tracking-tight">Platin.ai</span>
         </Link>
       </div>
-      <nav aria-label="Principal" className="scroll-hide min-h-0 flex-1 overflow-y-auto px-2 py-3">
+      <nav aria-label="Principal" className="scroll-hide -mr-4 min-h-0 flex-1 overflow-y-auto py-3 pl-2 pr-6">
         <Group title="Jogos">{TABS.map(link)}</Group>
         <Group title="Perfil">{ITEMS.slice(TABS.length).map(link)}</Group>
         {data.recent.length > 0 && (

@@ -1,0 +1,255 @@
+{
+  "appId": 2694490,
+  "name": "Path of Exile 2",
+  "updatedAt": "2026-12-28",
+  "summary": "Exige a campanha de seis atos e um bom avanço no fim de jogo, com mais de 80 horas. Não há conquistas perdíveis, e o que ficar para trás pode ser feito depois ou com outro personagem. As mais difíceis são os chefes das duas provações, o último chefe do Atlas e os 100 chefes diferentes. O jogo exige conexão.",
+  "playthroughs": 1,
+  "estHours": 80,
+  "stages": [
+    {
+      "title": "Atos 1 e 2",
+      "body": "Avance pela história e faça os desvios de cada ato. Use o crânio assim que o obtiver e conclua a primeira provação antes de sair do ato 2.",
+      "achievements": [
+        "FRAct1Complete",
+        "FRGemSkull1",
+        "FRAbyssHubEntered",
+        "FRAscend1",
+        "FRAct2Complete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Atos 3 e 4",
+      "body": "No ato 3, ative os seis Vaal Beacons e entre no Templo Perdido antes de seguir. Conclua também a segunda provação. No ato 4, junte os pedaços de mapa das ilhas.",
+      "achievements": [
+        "FRIncursionTempleEntered",
+        "FRGemSkull2",
+        "FRAscend2",
+        "FRAct3Complete",
+        "FRKalguuranTombAct4Entered",
+        "FRAct4Complete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Atos 5 e 6",
+      "body": "Pegue o último crânio em Blighted Crypt e termine a campanha. Derrote os chefes opcionais que encontrar, pois cada um conta para Libertador.",
+      "achievements": [
+        "FRGemSkull3",
+        "FRAct5Complete",
+        "FRAct6Complete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Atlas e mapas",
+      "body": "Suba o nível das Waystones aos poucos e varie os mapas para enfrentar chefes novos. Recolha ouro, abra baús raros e identifique itens únicos ao longo do caminho.",
+      "achievements": [
+        "FRTier5Map",
+        "FRTier10Map",
+        "FRTier15Map",
+        "FRAscend3",
+        "FRTenUniquesIdentified",
+        "FRFiftyRareChests",
+        "FRMillionGold"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Chefes finais",
+      "body": "Enfrente os chefes das duas provações e o último chefe do Atlas somente com o personagem pronto para mapas de nível 15. Complete por último a lista de 100 chefes.",
+      "achievements": [
+        "FRZarokhBoss",
+        "FRTrialmasterBoss",
+        "FREndgamePinnacleBoss",
+        "FRHundredDifferentBosses"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "FRAct1Complete": {
+      "how": "No fim do ato 1, derrote o Conde Geonor em Ogham Manor.",
+      "missable": false,
+      "online": true
+    },
+    "FRAct2Complete": {
+      "how": "No fim do ato 2, derrote Jamanra e fale com The Hooded One na caravana.",
+      "missable": false,
+      "online": true
+    },
+    "FRAct3Complete": {
+      "how": "No fim do ato 3, derrote Doryani no Testing Pit e fale com The Hooded One.",
+      "missable": false,
+      "online": true
+    },
+    "FRAct4Complete": {
+      "how": "No fim do ato 4, derrote Tavakai em Heart of the Tribe e fale com The Hooded One.",
+      "missable": false,
+      "online": true
+    },
+    "FRAct5Complete": {
+      "how": "No fim do ato 5, derrote Lumerius em Square of the Saviour, em Oriath. Aumente antes a resistência a raios.",
+      "missable": false,
+      "online": true
+    },
+    "FRAct6Complete": {
+      "how": "No fim do ato 6, derrote A Besta em Nexus of Nightmare e viaje com Doryani até o Ziggurat Refuge.",
+      "missable": false,
+      "online": true
+    },
+    "FRAscend1": {
+      "how": "No ato 2, conclua o primeiro andar da Provação das Sekhemas, com entrada na caravana Ardura, e escolha a sua Ascendência no altar.",
+      "missable": false,
+      "online": true
+    },
+    "FRAscend2": {
+      "how": "Conclua uma provação mais longa: quatro salas das Provações do Caos, no ato 3, ou dois andares da Provação das Sekhemas.",
+      "steps": [
+        "Provações do Caos: entrada no Temple of Chaos, a partir de Chimeral Wetlands, com um Inscribed Ultimatum",
+        "Provação das Sekhemas: use uma Djinn Barya de dois andares"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "FRAscend3": {
+      "how": "Conclua três andares da Provação das Sekhemas com uma Djinn Barya de nível 60 ou superior, ou dez salas das Provações do Caos com um Inscribed Ultimatum de nível 75 ou superior.",
+      "missable": false,
+      "online": true
+    },
+    "FRTrialmasterBoss": {
+      "how": "Nas Provações do Caos, consiga os três destinos exigidos pela porta final e derrote o Mestre das Provações.",
+      "steps": [
+        "Use um Inscribed Ultimatum de 10 salas",
+        "Repita até obter Cowardly Fate, Deadly Fate e Victorious Fate",
+        "Encaixe os três na porta final e vença a luta"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "FRZarokhBoss": {
+      "how": "Entre na Provação das Sekhemas com uma Djinn Barya de nível 75 ou superior, chegue ao quarto andar e derrote Zarokh. Os chefes dos andares anteriores não contam.",
+      "missable": false,
+      "online": true
+    },
+    "FRGemSkull1": {
+      "how": "No ato 1, em Freythorn, ative os altares de ritual e vença cada luta até surgir The King in the Mists. Derrote-o, pegue o Gembloom Skull e use-o no inventário. Somente pegar o crânio não conta.",
+      "missable": false,
+      "online": true
+    },
+    "FRGemSkull2": {
+      "how": "No ato 3, em Azak Bog, derrote Ignagduk, a bruxa do pântano. Pegue o Gemrot Skull e use-o no inventário.",
+      "missable": false,
+      "online": true
+    },
+    "FRGemSkull3": {
+      "how": "No ato 5, entre em Blighted Crypt a partir de The Hallowed Tombs. Elimine os inimigos em volta do Heart of the Blight, derrote a Blighted Revulsion e use o Gemcrust Skull no inventário.",
+      "missable": false,
+      "online": true
+    },
+    "FRAbyssHubEntered": {
+      "how": "No ato 2, explore as bordas de Mastodon Badlands até achar a caverna Lightless Passage. Siga por ela até o Poço das Almas.",
+      "missable": false,
+      "online": true
+    },
+    "FRIncursionTempleEntered": {
+      "how": "No ato 3, conclua a missão Ancient Beacons e entre no Templo Perdido pelas Vaal Ruins. Faça isso antes de terminar o ato, pois há relatos de falha para quem entra primeiro nos templos do fim de jogo.",
+      "steps": [
+        "Ative o primeiro Vaal Beacon, em Jungle Ruins, e derrote os monstros em volta",
+        "Ative seis no total",
+        "Entre no portal das Vaal Ruins",
+        "Monte o caminho no Temple Console, abra a porta e entre"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "FRKalguuranTombAct4Entered": {
+      "how": "No ato 4, reúna quatro pedaços de mapa e entregue um a Dannig, em Kingsmarch. As outras áreas kalguuranas da campanha não contam.",
+      "steps": [
+        "Navegue com Makoru até Plunder's Point",
+        "Coloque os explosivos de Dannig e detone-os",
+        "Vença os inimigos da expedição",
+        "Entre no Posto Kalguurano Abandonado"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "FRTier5Map": {
+      "how": "Depois da campanha, encaixe uma Waystone de nível 5 em um ponto do Atlas e conclua o mapa.",
+      "missable": false,
+      "online": true
+    },
+    "FRTier10Map": {
+      "how": "Encaixe uma Waystone de nível 10 em um ponto do Atlas e conclua o mapa. Suba um nível por vez com as Waystones obtidas nos mapas.",
+      "missable": false,
+      "online": true
+    },
+    "FRTier15Map": {
+      "how": "Encaixe uma Waystone de nível 15 em um ponto do Atlas e conclua o mapa.",
+      "missable": false,
+      "online": true
+    },
+    "FREndgamePinnacleBoss": {
+      "how": "Derrote o Arbiter of Divinity, no topo da Origin Tower, ao fim da sequência da Precursor Fortress.",
+      "steps": [
+        "Alcance uma Precursor Tower no Atlas e conclua-a",
+        "Conclua o Ancient Gateway",
+        "Reúna os três fragmentos de chave e derrote o Arbiter of Ash",
+        "Vença os chefes do Patriarch Hall e do Matriarch Hall para obter o Origin Spark e o Origin Cradle",
+        "Una os dois itens no Origin Core, na Origin Tower, e entre na luta"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "FRHundredDifferentBosses": {
+      "how": "Derrote os chefes opcionais dos seis atos e depois varie os mapas do Atlas, porque repetir um chefe não conta. As provações também têm chefes próprios.",
+      "missable": false,
+      "online": true
+    },
+    "FRTenUniquesIdentified": {
+      "how": "Guarde todo item único que cair e identifique-o com um Scroll of Wisdom ou de graça com um personagem da cidade, como The Hooded One.",
+      "missable": false,
+      "online": true
+    },
+    "FRMillionGold": {
+      "how": "Acumulada com o ouro recolhido do chão. O que você gasta não reduz a contagem.",
+      "missable": false,
+      "online": true
+    },
+    "FRFiftyRareChests": {
+      "how": "Abra todos os baús de nome amarelo durante os atos e os mapas. São necessários 50.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mejoress.com/how-to-unlock-100-of-achievements-and-platinum-in-path-of-exile-2-1-0/",
+      "title": "Mejoress: 100% Achievements in Path of Exile 2 1.0"
+    },
+    {
+      "url": "https://games.gg/path-of-exile-2/guides/path-of-exile-2-achievements-all-25-how-to-get-them/",
+      "title": "GAMES.GG: All 25 Achievements"
+    },
+    {
+      "url": "https://allthings.how/path-of-exile-2-achievements-trophy-guide/",
+      "title": "All Things How: Achievements Guide"
+    },
+    {
+      "url": "https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-achievements-trophies",
+      "title": "Mythras: Achievements and Trophies"
+    },
+    {
+      "url": "https://metabot.gg/en/path-of-exile-2/achievements/archaeologist",
+      "title": "Metabot: Archaeologist"
+    },
+    {
+      "url": "https://mobalytics.gg/poe-2/profile/lazy-exile/guides/endgame-atlas-progression-guide",
+      "title": "Mobalytics: Endgame Atlas Progression Guide"
+    },
+    {
+      "url": "https://expcarry.com/poe-2-arbiter-of-divinity-origin-tower-mechanics-drops-guide",
+      "title": "ExpCarry: Arbiter of Divinity"
+    }
+  ]
+}

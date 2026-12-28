@@ -1,0 +1,490 @@
+{
+  "appId": 2288340,
+  "name": "ACE COMBAT 8: WINGS OF THEVE",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem duas campanhas, a primeira em Elite e a segunda em ÁS, com ranking S nas 30 missões e 83 registros de assalto. São cerca de 150 horas, a maior parte para somar 25.000.000 de PRM. Duas conquistas podem ser perdidas na campanha em andamento, Seguindo o Manual e Rivalidade Gravada, mas outra campanha resolve.",
+  "playthroughs": 2,
+  "estHours": 150,
+  "stages": [
+    {
+      "title": "Campanha em Elite: até a Missão 10",
+      "body": "Comece em Elite, porque concluir a campanha nessa dificuldade libera ÁS. Faça o treinamento e use as ordens aos alas logo nas primeiras missões. Os ases citados em cada missão só aparecem depois de concluir a campanha uma vez, em Veteran ou acima: ignore-os por enquanto.",
+      "achievements": [
+        "ACH_CLEAR_MISSION_001",
+        "ACH_CLEAR_MISSION_002",
+        "ACH_CLEAR_MISSION_003",
+        "ACH_CLEAR_MISSION_004",
+        "ACH_CLEAR_MISSION_005",
+        "ACH_CLEAR_MISSION_006",
+        "ACH_CLEAR_MISSION_007",
+        "ACH_CLEAR_MISSION_008",
+        "ACH_CLEAR_MISSION_009",
+        "ACH_CLEAR_MISSION_010",
+        "ACH_CLEAR_MISSION_011",
+        "NEW_TRAINING_CLEAR_1",
+        "ACH_PREVIEW_AIRPLANE",
+        "ACH_DEFEAT_ENEMY_WINGMAN",
+        "ACH_DEFEAT_ENEMY_WINGMAN_SPW",
+        "ACH_ACQUIRE_AIRPLANE_1",
+        "ACH_ACQUIRE_PARTS_1"
+      ],
+      "warnings": [
+        "Pular uma decolagem, um pouso ou um reabastecimento impede Seguindo o Manual nesta campanha."
+      ]
+    },
+    {
+      "title": "Missões 11 a 20",
+      "body": "Gaste o PRM em aviões com armas ar-ar e ar-terra, pois as missões alternam os dois tipos de alvo. Compre cópias mais baratas para os alas.",
+      "achievements": [
+        "ACH_CLEAR_MISSION_012",
+        "ACH_CLEAR_MISSION_013",
+        "ACH_CLEAR_MISSION_014",
+        "ACH_CLEAR_MISSION_015",
+        "ACH_CLEAR_MISSION_016",
+        "ACH_CLEAR_MISSION_017",
+        "ACH_CLEAR_MISSION_018",
+        "ACH_CLEAR_MISSION_019",
+        "ACH_CLEAR_MISSION_020",
+        "ACH_CLEAR_MISSION_021",
+        "ACH_ACQUIRE_AIRPLANE_WINGMAN",
+        "ACH_DEFEAT_ENEMY_AIR_1"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Missões 21 a 30",
+      "body": "Conclua a história sem pular nenhuma sequência de voo. A última decolagem libera Seguindo o Manual.",
+      "achievements": [
+        "ACH_CLEAR_MISSION_022",
+        "ACH_CLEAR_MISSION_023",
+        "ACH_CLEAR_MISSION_024",
+        "ACH_CLEAR_MISSION_025_1",
+        "ACH_CLEAR_MISSION_025_2",
+        "ACH_CLEAR_MISSION_026",
+        "ACH_CLEAR_MISSION_027",
+        "ACH_CLEAR_MISSION_028",
+        "ACH_CLEAR_MISSION_029",
+        "ACH_CLEAR_MISSION_030",
+        "ACH_CLEAR_MISSION_ALL",
+        "ACH_SUCCESS_MINIGAME_ALL",
+        "ACH_DEFEAT_ENEMY_GROUND_1"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Missão Livre e medalhas",
+      "body": "Com a Missão Livre aberta, faça as conquistas de menu, a manobra pós-estol e as medalhas de missão única.",
+      "achievements": [
+        "ACH_CUSTOMIZE_AIRPLANE",
+        "ACH_PLAY_REPLAY",
+        "ACH_SUCCESS_POSTSTALLMANEUVER",
+        "ACH_ACQUIRE_MEDAL_1",
+        "ACH_ACQUIRE_AIRPLANE_2"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Campanha em ÁS e registros",
+      "body": "Jogue a segunda campanha em ÁS. Cumpra em cada missão a condição do ás nomeado e tente o ranking S. Na Missão 18, abata o Shadow 24. O restante pode ser refeito em Missão Livre.",
+      "achievements": [
+        "ACH_CLEAR_MISSION_ACE_ALL",
+        "ACH_ACQUIRE_ASSAULT_RECORD_ALL",
+        "ACH_CLEAR_MISSION_ACE_ALL_S",
+        "ACH_DEFEAT_ENEMY_1"
+      ],
+      "warnings": [
+        "O registro de um ás só é salvo se você concluir a missão depois de abatê-lo.",
+        "O registro Acrobates depende das missões 18 e 28 na mesma campanha."
+      ]
+    },
+    {
+      "title": "Acúmulo de PRM",
+      "body": "Por último, repita as missões 27 e 28 até somar 25.000.000 de PRM. Compre a árvore inteira enquanto acumula, pois gastar não reduz o total.",
+      "achievements": [
+        "ACH_ACQUIRE_PARTS_2",
+        "ACH_ACQUIRE_MRP_1",
+        "ACH_ACQUIRE_AIRPLANE_PARTS_ALL",
+        "ACH_ACQUIRE_MRP_2"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_CLEAR_MISSION_001": {
+      "how": "Conclua o prólogo, que apresenta a história e os controles de voo. Desbloqueada em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_002": {
+      "how": "Missão 01, Jokers Wild: abata os aviões de reconhecimento antes da escolta. Ás Gigas: destrua também todos os aviões que não são alvo principal.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_003": {
+      "how": "Missão 02, Nomad: defenda o porta-aviões Endurance dos bombardeiros e dos atacantes em voo baixo. Ás Crematio: destrua 4 aviões nos 3 primeiros minutos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_004": {
+      "how": "Missão 03, Purple Magic Takes Flight: proteja os três radares de White Valley e dê prioridade aos bombardeiros. Ás Raia: derrube todos os bombardeiros longe da base.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_005": {
+      "how": "Missão 04, The Fall of the Numbered Fleets: afunde os navios de Beltaport e de Anderson Port com armas antinavio. Ás Auster: voe por dentro do túnel.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_006": {
+      "how": "Missão 05, Retaking of Theve: destrua a artilharia e os helicópteros que ameaçam o desembarque e proteja a retirada. Ás Custos: mantenha os 8 LCACs vivos na primeira fase.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_007": {
+      "how": "Missão 06, Attack on the Drinwich Airfield: abra caminho para os dois grupos terrestres e não atinja os depósitos de combustível e munição marcados. Ás Flamma: destrua 5 alvos principais em 3 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_008": {
+      "how": "Missão 07, A Lifeline in the Desert: some 24.000 pontos destruindo a usina solar, o aeródromo, os depósitos e a refinaria. Ás Orcus: exploda os tanques de óleo sob o Land Aegis para destruí-lo em cadeia.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_009": {
+      "how": "Missão 08, Retaking of Theve II: derrube primeiro os bombardeiros e depois limpe a frente de cada unidade aliada parada. Ás Tesera: destrua todas as armas de solo que não são alvo principal.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_010": {
+      "how": "Missão 09, The Land Battleship Blockade: ataque as esteiras e as partes expostas do encouraçado terrestre, uma por vez. Ás Judex: destrua as esteiras antes da segunda linha de desaceleração.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_011": {
+      "how": "Missão 10, Over the Rainband: siga o laser de mira até o dirigível que o emite, destrua-o e passe ao próximo laser. Ás Vorago: derrube um dirigível em até 70 segundos após o início do laser.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_012": {
+      "how": "Missão 11, Maximum Payload: siga os rastros de condensação até os transportes Podarge e ataque um de cada vez até cair. Ás Larus: destrua os 4 MiG-31B da Shadow antes do último Podarge.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_013": {
+      "how": "Missão 12, An Island in Darkness: fique perto da base e destrua os C-130 e as cargas de mísseis de cruzeiro antes do lançamento. Ás Imber: destrua todos os LCACs nos 3 primeiros minutos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_014": {
+      "how": "Missão 13, The People of the Lost Country: limpe a zona de pouso antes da chegada do transporte. A missão falha se ele cair. Ás Sicarius: destrua 5 torres de radar antes do pouso.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_015": {
+      "how": "Missão 14: fuja pelo cânion com o A-6E desarmado, na velocidade máxima e colado ao relevo para escapar dos radares e dos mísseis. Não há combate nem ás nesta missão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_016": {
+      "how": "Missão 15, Wings of Wax: impeça os bombardeiros pesados Ladon de atingir a frota, com armas ar-ar. Ás Lupus: derrube um Ladon e abata o ás antes de destruir o segundo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_017": {
+      "how": "Missão 16, Singer: atire somente nos 3 navios com três guindastes e emblema de sol, pois os outros são civis. Depois intercepte os drones explosivos. Ás Currus: surge quando os drones decolam.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_018": {
+      "how": "Missão 17, Land Battleship No. 3: destrua radares, mísseis antiaéreos e interceptadores para abrir passagem ao B-1B. Ás Avus: elimine todos os alvos principais antes de o B-1B chegar à metade do trajeto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_019": {
+      "how": "Missão 18, Moonlight and Shadows: não atinja os foguetes no solo. Espere a decolagem e destrua-os antes do teto de altitude. Ás Curis: abata o Shadow 24.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_020": {
+      "how": "Missão 19, Clearing the Lighthouse: destrua as armas do encouraçado terrestre sem atirar na direção do Elevador Espacial e proteja o bombardeiro aliado. Ás Aleator: abata todos os Su-47.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_021": {
+      "how": "Missão 20, Escort Orbiter: proteja a nave de transporte. Destrua primeiro os mísseis grandes, depois os caças e os B-2. Ás Periodus: derrube pelo menos um B-2.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_022": {
+      "how": "Missão 21, The Star-Bound Bird: defenda o complexo de lançamento e a nave, começando pelos alvos que avançam sobre eles. Ás Alienus: afunde todos os navios inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_023": {
+      "how": "Missão 22, Pursuing the HSCA: danifique a propulsão do HSCA antes que ele entre na zona de defesa de Fatsia e depois recue. Ás Caligo: aproxime-se por baixo sem ser detectado.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_024": {
+      "how": "Missão 23, The Destruction of Expo City: apoie a unidade terrestre que estiver parada e destrua canhões, blindados e navios. Ases Milvus e Cantrix: abata os aviões Gemma e Ventus em até 3 minutos após a chegada deles.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_025_1": {
+      "how": "Missão 24, The Battle of Rocky Island, Day 1: limpe a costa das três praias e depois avance até a usina geotérmica. Ás Sabulum: mantenha todos os LCACs vivos até o desembarque.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_025_2": {
+      "how": "Missão 25, The Battle of Rocky Island, Day 2: alterne o apoio entre os ataques leste e oeste. Ás Cinis: destrua os navios terrestres e os Land Aegis. Ás Silacrum: voe entre os Podarges e o mar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_026": {
+      "how": "Missão 26, Crossing Fleets: proteja a frota dos bombardeiros e mísseis antinavio e leve também armas contra alvos de solo. Ás Lucidius: destrua todas as unidades de superfície da ilha Cima.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_027": {
+      "how": "Missão 27, Fatsia, The Ocean Fortress: destrua os pilares da estrutura, pare de atirar na ordem de rendição e ataque o núcleo por dentro. Ás Stiria: voe pelas aberturas entre os raios da plataforma.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_028": {
+      "how": "Missão 28, A Thousand Points of Light: intercepte as ondas de bombardeiros sobre a ilha Sema e rearme na pista entre elas. Ás Harmonius: derrube 5 bombardeiros nos 5 primeiros minutos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_029": {
+      "how": "Missão 29, Selene: persiga o X-40 e atire somente quando a mira ficar estável, pois ele faz curvas bruscas. Ás Prudens: voe sob uma ponte da via expressa urbana.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_030": {
+      "how": "Missão 30, Song of Wings: proteja o Endurance de mísseis e drones, destrua o tubo de lançamento submerso e pare o submarino antes da colisão. Ás Tegimen: destrua 3 lançadores antes do disparo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_ALL": {
+      "how": "Desbloqueada ao concluir a Missão 30, em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SUCCESS_MINIGAME_ALL": {
+      "how": "Faça todas as decolagens, os pousos e os reabastecimentos aéreos da campanha, sem segurar o botão de pular. Desbloqueada na decolagem da última missão, em qualquer dificuldade.",
+      "missable": true,
+      "when": "Fica indisponível na campanha atual se você pular uma dessas sequências. A Missão Livre não resolve: exige outra campanha.",
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_ACE_ALL": {
+      "how": "Conclua a campanha em Elite para liberar a dificuldade ÁS. Depois conclua outra campanha inteira em ÁS.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CLEAR_MISSION_ACE_ALL_S": {
+      "how": "Obtenha ranking S nas 30 missões em ÁS. As que faltarem podem ser refeitas em Missão Livre, com qualquer avião, menos a Missão 14.",
+      "steps": [
+        "Use o FA-36 com a arma SOD contra alvos de solo e navios.",
+        "Leve armas ar-ar ou SASM nas missões 28 e 29.",
+        "Reinicie a missão inteira se errar no começo: voltar ao ponto de controle reduz a pontuação.",
+        "Na Missão 14, voe em velocidade máxima, porque o tempo vale pontos.",
+        "Na Missão 23, não volte ao ponto de controle. O S pede 51.000 pontos.",
+        "A Missão 28 dura cerca de uma hora e pede 154.000 pontos."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_MEDAL_1": {
+      "how": "Obtenha 10 das 29 medalhas, listadas em Data Viewer, Campaign Data, Campaign Medals. As de missão única são as mais rápidas e podem ser feitas em Missão Livre.",
+      "steps": [
+        "Missão 4: voe pelo túnel. Missão 5: retire pelo menos 4 LCACs.",
+        "Missão 9: destrua os 10 Land Aegis. Missão 12: destrua o Rapid Dragon antes do disparo.",
+        "Missão 14: não seja detectado por radar. Missão 17: destrua os alvos somente com a Joker Flight.",
+        "Missão 21: não deixe a nave escoltada sofrer dano.",
+        "Missão 23: destrua todos os navios terrestres. Missão 25: destrua os 4 Podarges.",
+        "Missão 27: derrube os pilares com inimigos ainda no convés."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_DEFEAT_ENEMY_WINGMAN": {
+      "how": "Selecione um alvo fraco e dê uma ordem por vez (setas do teclado ou direcional): cima para Ataque Adiante, esquerda para Ataque Disperso e baixo para Cobertura. Espere um ala destruir um inimigo após cada ordem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DEFEAT_ENEMY_WINGMAN_SPW": {
+      "how": "Aperte a seta para a direita para permitir armamento especial e dê também uma ordem de ataque ou cobertura, pois os alas só o usam com uma ordem ativa. Espere um deles abater um alvo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_ASSAULT_RECORD_ALL": {
+      "how": "Complete os 83 registros em Data Viewer, Campaign Data, Campaign Assault Records. Os 52 primeiros vêm de unidades fixas da história; os outros 31 são ases com condição própria.",
+      "steps": [
+        "Conclua a campanha uma vez. Depois jogue em Veteran, Elite ou ÁS, pois os 31 ases só surgem assim.",
+        "Cumpra a condição do ás, descrita aqui na conquista de cada missão.",
+        "Abata o ás e conclua a missão. Sair, falhar ou reiniciar apaga o registro.",
+        "Registro Anteros: na Missão Livre 28, abata o Su-57 marcado como Shadow 24.",
+        "Registro Acrobates: abata o Shadow 24 na Missão 18 e, na Missão 28 da mesma campanha, derrube os três Su-57 de escolta antes do Shadow 22.",
+        "Use a Missão Livre para completar os demais."
+      ],
+      "missable": true,
+      "when": "O registro Acrobates exige abater o Shadow 24 na Missão 18 e seguir a mesma campanha até a 28. Sem isso, é preciso outra campanha.",
+      "online": false
+    },
+    "ACH_DEFEAT_ENEMY_1": {
+      "how": "Destrua 3.000 aeronaves no total. São cerca de uma campanha e meia. Repita a Missão 28, que tem ondas longas de bombardeiros e caças.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_MRP_1": {
+      "how": "Some 16.000.000 de PRM ganhos, mesmo que já gastos. Uma campanha inteira rende de 3 a 4 milhões. Repita a Missão 27, que paga perto de 290.000 por tentativa.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_MRP_2": {
+      "how": "Some 25.000.000 de PRM ganhos. Repita a Missão 27 em ÁS, com o FA-36 e a arma SOD, por cerca de 280.000 a 300.000 a cada 12 a 15 minutos.",
+      "steps": [
+        "Bombardeie os aviões parados no aeródromo.",
+        "Derrube o anel externo de pilares da plataforma e depois os internos.",
+        "Entre no núcleo pelo sul e conclua a missão: o PRM só é pago no fim.",
+        "Como alternativa, repita a Missão 28 com armas ar-ar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_AIRPLANE_1": {
+      "how": "Compre aviões na árvore de aeronaves com PRM até ter 5 tipos. O F/A-18C inicial já conta. Dê prioridade a modelos que operam em porta-aviões, exigidos em várias missões.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_AIRPLANE_2": {
+      "how": "Continue pela árvore de aeronaves até ter 20 tipos. Compre primeiro os modelos baratos de cada ramo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_PARTS_1": {
+      "how": "Compre 15 itens na árvore de aeronaves, somando armas especiais e peças. Eles ficam no caminho entre um avião e outro.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_PARTS_2": {
+      "how": "Compre 100 itens na árvore de aeronaves, somando armas especiais e peças. As compras permanecem em novas campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_AIRPLANE_PARTS_ALL": {
+      "how": "Compre todos os itens da árvore de aeronaves. Só os 30 aviões pagos custam 8.900.000 de PRM, sem contar peças e armas. Parte dos modelos aparece após concluir a campanha.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DEFEAT_ENEMY_AIR_1": {
+      "how": "Equipe armas especiais com ícone azul de míssil, como 4AAM ou 6AAM, e destrua 100 inimigos com elas. As que miram vários alvos ao mesmo tempo aceleram a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DEFEAT_ENEMY_GROUND_1": {
+      "how": "Equipe armas especiais com ícone vermelho de bomba, como 4AGM ou bombas, e destrua 100 inimigos com elas. As missões 7 e 27 têm muitos alvos juntos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_SUCCESS_POSTSTALLMANEUVER": {
+      "how": "Em uma missão da campanha, use um avião compatível, como MiG-29A, Su-33, F-35C, Su-47 ou F-22A. O voo livre não conta.",
+      "steps": [
+        "Reduza para menos de 500 km/h.",
+        "Solte o manche por um instante, no centro.",
+        "Segure acelerar e frear ao mesmo tempo (Espaço + Ctrl no teclado).",
+        "Puxe o manche todo para trás.",
+        "Solte o freio e acelere para recuperar o voo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_ACQUIRE_AIRPLANE_WINGMAN": {
+      "how": "Na árvore de aeronaves, escolha um avião que você já tem e compre as três cópias extras dele, uma para cada ala, por um preço menor.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PREVIEW_AIRPLANE": {
+      "how": "No menu da campanha, abra Data Viewer, Aircraft Viewer. Escolha um avião e use o botão de pré-visualização.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_PLAY_REPLAY": {
+      "how": "Salve o replay de uma missão e assista a ele em Data Viewer, Replay Viewer, no menu da campanha.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CUSTOMIZE_AIRPLANE": {
+      "how": "Conclua a campanha uma vez para liberar os conjuntos de aeronave. No menu de missão, abra Aircraft Sets, escolha um espaço, edite o conjunto e troque a skin ou o emblema.",
+      "missable": false,
+      "online": false
+    },
+    "NEW_TRAINING_CLEAR_1": {
+      "how": "Conclua qualquer missão do modo de treinamento. Ela também rende 1.000 PRM.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/ace-combat-8-wings-of-theve-trophy-guide-roadmap/",
+      "title": "PowerPyx: Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/ace-combat-8-all-assault-records-enemy-aces/",
+      "title": "PowerPyx: All Assault Records & Enemy Aces"
+    },
+    {
+      "url": "https://www.powerpyx.com/?p=365421",
+      "title": "PowerPyx: All Ace S-Ranks Walkthrough"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/all-83-assault-records-in-ace-combat-8-wings-of-theve/",
+      "title": "Nerd Burglars: All 83 Assault Records"
+    },
+    {
+      "url": "https://www.theclick.gg/?p=116680",
+      "title": "The Click: Acrobates (Missions 18 and 28)"
+    },
+    {
+      "url": "https://gamerblurb.com/guides/ace-combat-8-achievements-trophy-guide",
+      "title": "GamerBlurb: Achievements & Trophy Guide"
+    },
+    {
+      "url": "https://www.whisperofthehouse.com/ace-combat-8/walkthrough",
+      "title": "Whisper of the House: All 30 Missions Walkthrough"
+    },
+    {
+      "url": "https://www.whisperofthehouse.com/ace-combat-8/medals",
+      "title": "Whisper of the House: All 29 Medals"
+    },
+    {
+      "url": "https://www.whisperofthehouse.com/ace-combat-8/mrp-farm",
+      "title": "Whisper of the House: MRP"
+    },
+    {
+      "url": "https://samurai-gamers.com/ace-combat-8/ac8-wingman-commands/",
+      "title": "Samurai Gamers: Wingman Commands"
+    },
+    {
+      "url": "https://gamerblurb.com/guides/ace-combat-8-how-to-psm-post-stall-maneuver-guide",
+      "title": "GamerBlurb: Post Stall Maneuver"
+    },
+    {
+      "url": "https://www.keengamer.com/articles/guides/ace-combat-8-wings-of-theve-all-missions-list/",
+      "title": "KeenGamer: All Missions List"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/ace-combat-8-wings-of-theve/",
+      "title": "NerdBurglars: Ace Combat 8 Trophy Guide"
+    },
+    {
+      "url": "https://www.theclick.gg/?p=68385",
+      "title": "TheClick: Ace Combat 8 Trophies & Achievements"
+    },
+    {
+      "url": "https://www.keengamer.com/articles/guides/ace-combat-8-wings-of-theve-all-assault-records-and-enemy-aces-guide/",
+      "title": "KeenGamer: All Assault Records and Enemy Aces"
+    }
+  ]
+}

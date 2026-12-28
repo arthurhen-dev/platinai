@@ -1,0 +1,370 @@
+{
+  "appId": 251570,
+  "name": "7 Days to Die",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem o nível 300, 1.000 km percorridos, 28 horas seguidas sem morrer e 25 mortes de outros jogadores. Não há conquistas perdíveis, porque todas podem ser feitas em qualquer mundo. As quatro de matar jogadores pedem um parceiro no multijogador. A estimativa para completar tudo é de 187 horas.",
+  "playthroughs": null,
+  "estHours": 187,
+  "stages": [
+    {
+      "title": "Primeiros dias",
+      "body": "Crie um mundo com o modo de trapaça desligado. Ele e os modos criativo e de depuração bloqueiam conquistas enquanto estão ativos. Siga o tutorial inicial e monte a primeira base.",
+      "achievements": [
+        "StoneAxe",
+        "Bedroll",
+        "BleedOut",
+        "WoodFrame",
+        "LandClaim",
+        "Items50",
+        "Zombies10",
+        "Travel10",
+        "Level7",
+        "Life60Minute"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Mundo principal",
+      "body": "Aumente a experiência nas opções do mundo e avance com missões, saques e Luas de Sangue. Gaste os pontos em Robustez desde o começo.",
+      "achievements": [
+        "Zombies100",
+        "Zombies500",
+        "Level28",
+        "Level70",
+        "Fortitude4",
+        "Fortitude6",
+        "Fortitude8",
+        "Fortitude10",
+        "Travel50",
+        "Items500",
+        "Items1500",
+        "Kills44Mag"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Conquistas ocultas e mortes",
+      "body": "Crie um segundo mundo sem inimigos para as alturas, a escavação, o frio e as mortes. Assim você não perde experiência nem itens no mundo principal.",
+      "achievements": [
+        "Height0",
+        "Height255",
+        "LegBreak",
+        "SubZeroNaked",
+        "Die1",
+        "Die7",
+        "Die14",
+        "Die28",
+        "Items5000"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Jogadores",
+      "body": "Reúna um amigo em uma partida multijogador, libere a morte entre jogadores para todos e desative os inimigos. O total soma entre sessões.",
+      "achievements": [
+        "Players1",
+        "Players5",
+        "Players10",
+        "Players25"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Sobrevivência e viagens",
+      "body": "Em um mundo sem inimigos, fique vivo por 28 horas seguidas de jogo e use o tempo para dirigir. Uma morte zera a contagem de sobrevivência, mas não a de distância.",
+      "achievements": [
+        "Life180Minute",
+        "Life600Minute",
+        "Life1680Minute",
+        "Travel250",
+        "Travel1000"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Níveis altos",
+      "body": "Volte ao mundo principal e concentre-se em hordas e melhoria de blocos até o nível 300. Esta é a parte mais longa dos 100%.",
+      "achievements": [
+        "Zombies2500",
+        "Level140",
+        "Level300"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "StoneAxe": {
+      "how": "Siga o tutorial inicial: junte madeira, pedras pequenas e fibras vegetais e fabrique o machado de pedra no inventário.",
+      "missable": false,
+      "online": false
+    },
+    "Bedroll": {
+      "how": "Fabrique ou encontre um saco de dormir e coloque-o no chão. Ele também passa a ser o seu ponto de retorno após a morte.",
+      "missable": false,
+      "online": false
+    },
+    "BleedOut": {
+      "how": "Deixe um zumbi acertar você até surgir o ícone de sangramento acima da vida. Segure um curativo na mão e use-o em si mesmo.",
+      "missable": false,
+      "online": false
+    },
+    "WoodFrame": {
+      "how": "Fabrique uma estrutura de madeira no inventário, usando somente madeira. O tutorial inicial também pede este item.",
+      "missable": false,
+      "online": false
+    },
+    "LandClaim": {
+      "how": "Coloque no chão o bloco de reivindicação de terra que você recebe no início da partida.",
+      "missable": false,
+      "online": false
+    },
+    "Items50": {
+      "how": "Fabrique 50 itens de qualquer tipo. As estruturas de madeira são a opção mais barata.",
+      "missable": false,
+      "online": false
+    },
+    "Items500": {
+      "how": "Coloque na fila de fabricação lotes grandes de estruturas de madeira, que custam pouca madeira cada uma. O total de 500 soma tudo o que você já fabricou.",
+      "missable": false,
+      "online": false
+    },
+    "Items1500": {
+      "how": "Coloque na fila de fabricação lotes grandes de estruturas de madeira, que custam pouca madeira cada uma. Repita até somar 1.500 itens.",
+      "missable": false,
+      "online": false
+    },
+    "Items5000": {
+      "how": "Coloque na fila de fabricação lotes grandes de estruturas de madeira, que custam pouca madeira cada uma. Um guia estima cerca de 40 minutos para uma fila de 5.000. Controle a fome e a sede enquanto espera.",
+      "missable": false,
+      "online": false
+    },
+    "Zombies10": {
+      "how": "Mate 10 zumbis de qualquer tipo, com qualquer arma. Desbloqueada durante a primeira exploração.",
+      "missable": false,
+      "online": false
+    },
+    "Zombies100": {
+      "how": "Mate 100 zumbis de qualquer tipo. Missões de comerciante que pedem para limpar uma construção juntam muitos em um só lugar.",
+      "missable": false,
+      "online": false
+    },
+    "Zombies500": {
+      "how": "Mate 500 zumbis no total. As hordas da Lua de Sangue, a cada 7 dias na configuração padrão, aceleram a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "Zombies2500": {
+      "how": "Mate 2.500 zumbis no total. Defenda uma base reforçada nas Luas de Sangue e mantenha forjas e fogueiras acesas, que atraem gritadoras (screamers) e novas hordas.",
+      "missable": false,
+      "online": false
+    },
+    "Players1": {
+      "how": "Em uma partida multijogador com a opção de matar jogadores liberada para todos, combine com um amigo e acerte a cabeça dele com uma arma de fogo.",
+      "missable": false,
+      "online": true
+    },
+    "Players5": {
+      "how": "Em uma partida multijogador com a opção de matar jogadores liberada para todos, mate o mesmo parceiro 5 vezes. Espere ele reaparecer por completo, pois antes disso não recebe dano.",
+      "steps": [
+        "Desative o aparecimento de inimigos no mundo.",
+        "Coloquem os sacos de dormir perto um do outro.",
+        "Use uma arma de fogo e mire na cabeça.",
+        "Aguarde o parceiro reaparecer na cama e repita."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Players10": {
+      "how": "Continue na mesma partida multijogador até somar 10 mortes do parceiro. Troquem de papel para que os dois recebam a conquista e as de morte.",
+      "missable": false,
+      "online": true
+    },
+    "Players25": {
+      "how": "Some 25 mortes de jogadores. O total vale entre partidas diferentes, então pode ser feito em mais de uma sessão com o mesmo parceiro.",
+      "missable": false,
+      "online": true
+    },
+    "Travel10": {
+      "how": "Percorra 10 km a pé ou de veículo. Desbloqueada durante a exploração normal.",
+      "missable": false,
+      "online": false
+    },
+    "Travel50": {
+      "how": "Percorra 50 km no total. Desbloqueada durante a exploração, conforme você busca saques e missões.",
+      "missable": false,
+      "online": false
+    },
+    "Travel250": {
+      "how": "Percorra 250 km no total. Use um veículo, como a minibike, em todas as viagens entre comerciantes e missões.",
+      "missable": false,
+      "online": false
+    },
+    "Travel1000": {
+      "how": "Percorra 1.000 km no total. Use um veículo com bastante combustível e percorra trajetos longos em estradas. Combine com as conquistas de tempo de sobrevivência.",
+      "missable": false,
+      "online": false
+    },
+    "Die1": {
+      "how": "Morra uma vez, de qualquer forma. Uma queda alta resolve.",
+      "missable": false,
+      "online": false
+    },
+    "Die7": {
+      "how": "Coloque um saco de dormir no alto de uma coluna de estruturas de madeira, salte, reapareça na cama e repita até somar 7 mortes.",
+      "missable": false,
+      "online": false
+    },
+    "Die14": {
+      "how": "Coloque um saco de dormir no alto de uma coluna de estruturas de madeira, salte, reapareça na cama e repita até somar 14 mortes.",
+      "missable": false,
+      "online": false
+    },
+    "Die28": {
+      "how": "Coloque um saco de dormir no alto de uma coluna de estruturas de madeira, salte, reapareça na cama e repita até somar 28 mortes. Faça isso antes das conquistas de tempo de sobrevivência, em um mundo separado.",
+      "missable": false,
+      "online": false
+    },
+    "Fortitude4": {
+      "how": "Gaste pontos de habilidade no atributo Robustez até o nível 4. Você recebe um ponto por nível de personagem.",
+      "missable": false,
+      "online": false
+    },
+    "Fortitude6": {
+      "how": "Gaste pontos de habilidade no atributo Robustez até o nível 6. Dê prioridade a ele sobre as outras árvores.",
+      "missable": false,
+      "online": false
+    },
+    "Fortitude8": {
+      "how": "Gaste pontos de habilidade no atributo Robustez até o nível 8. Se faltarem pontos, use o Grandpa's Fergit'n Elixir para redistribuir os que já foram gastos.",
+      "missable": false,
+      "online": false
+    },
+    "Fortitude10": {
+      "how": "Gaste pontos de habilidade no atributo Robustez até o nível 10. Se faltarem pontos, redistribua os já gastos com o Grandpa's Fergit'n Elixir.",
+      "missable": false,
+      "online": false
+    },
+    "Level7": {
+      "how": "Suba até o nível 7 com as tarefas iniciais, a coleta de recursos e os primeiros zumbis.",
+      "missable": false,
+      "online": false
+    },
+    "Level28": {
+      "how": "Alcance o nível 28. Matar zumbis, melhorar blocos e limpar construções rende mais experiência que as recompensas das missões.",
+      "missable": false,
+      "online": false
+    },
+    "Level70": {
+      "how": "Alcance o nível 70. Aumente o multiplicador de experiência nas opções do mundo, que chega a 300%, e evite morrer, porque a morte retira experiência.",
+      "missable": false,
+      "online": false
+    },
+    "Level140": {
+      "how": "Alcance o nível 140 com hordas da Lua de Sangue e melhoria de blocos até concreto. Em grupo, fique a até 100 metros dos aliados para dividir a experiência.",
+      "missable": false,
+      "online": false
+    },
+    "Level300": {
+      "how": "Alcance o nível 300, o máximo do jogo. A partir do nível 60, cada nível pede sempre a mesma quantidade de experiência.",
+      "steps": [
+        "Aumente o multiplicador de experiência nas opções do mundo (até 300%).",
+        "Monte uma base de aço e mantenha forjas acesas para atrair gritadoras e hordas.",
+        "Melhore blocos de estrutura até concreto entre os combates.",
+        "Mate as hordas da Lua de Sangue, que dão mais experiência por zumbi.",
+        "Evite morrer, pois cada morte retira experiência do próximo nível."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Height255": {
+      "how": "Leve de 200 a 300 estruturas de madeira, salte e coloque uma sob os pés até tocar o limite invisível do céu. Desative o aparecimento de inimigos, porque um zumbi pode destruir a base da coluna.",
+      "missable": false,
+      "online": false
+    },
+    "Height0": {
+      "how": "Cave em linha reta para baixo até a rocha matriz, um piso azulado que não quebra. O trado motorizado (auger) é mais rápido que a pá. Leve escadas ou estruturas de madeira para voltar.",
+      "missable": false,
+      "online": false
+    },
+    "SubZeroNaked": {
+      "how": "No bioma de neve, fique sem nenhuma roupa ou armadura, com 100% de umidade e temperatura corporal em 0 ou menos.",
+      "steps": [
+        "Prepare chá vermelho em uma fogueira, com água e crisântemo.",
+        "Procure água no bioma de neve, de preferência em um ponto alto.",
+        "Tire todas as roupas e a armadura e entre na água.",
+        "Beba o chá vermelho para baixar mais a temperatura e espere chegar a 0.",
+        "Saia, vista roupas quentes e acenda uma fogueira. Se a conquista não aparecer, reinicie o jogo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Kills44Mag": {
+      "how": "Mate 44 zumbis com a Magnum .44. Compre-a, procure em lojas Shotgun Messiah ou fabrique na bancada com peças de pistola e aço forjado. Mire na cabeça para economizar munição.",
+      "missable": false,
+      "online": false
+    },
+    "LegBreak": {
+      "how": "Quebre a perna em uma queda. A torção não conta: se ela ocorrer, volte ao mesmo ponto e salte de novo. Uma coluna de cerca de 20 estruturas de madeira serve.",
+      "missable": false,
+      "online": false
+    },
+    "Life60Minute": {
+      "how": "Fique vivo por 60 minutos seguidos no mesmo mundo. A morte zera a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "Life180Minute": {
+      "how": "Fique vivo por 180 minutos seguidos no mesmo mundo. A morte zera a contagem, e a sua vida mais longa aparece na tela do personagem.",
+      "missable": false,
+      "online": false
+    },
+    "Life600Minute": {
+      "how": "Fique vivo por 600 minutos seguidos no mesmo mundo. Desative o aparecimento de inimigos e guarde comida e água. A morte zera a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "Life1680Minute": {
+      "how": "Fique vivo por 1.680 minutos seguidos no mesmo mundo. São 28 horas. Crie um mundo sem inimigos, guarde comida e água e junte a contagem com as viagens de veículo.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.yekbot.com/7-days-to-die-achievement-guide/",
+      "title": "YekBot: 7 Days to Die Achievement Guide"
+    },
+    {
+      "url": "https://gameplay.tips/guides/6354-7-days-to-die.html",
+      "title": "Gameplay.tips: 100% Achievement Walkthrough Guide"
+    },
+    {
+      "url": "https://www.bisecthosting.com/blog/7-days-to-die-hidden-achievements-secret-trophies",
+      "title": "BisectHosting: Hidden Achievements Guide"
+    },
+    {
+      "url": "https://trophieshunter.com/games/7-days-to-die-pc/achievements/the-polar-bare-club",
+      "title": "TrophiesHunter: The Polar Bare Club"
+    },
+    {
+      "url": "https://trophieshunter.com/games/7-days-to-die-pc/achievements/alexander-the-great",
+      "title": "TrophiesHunter: Alexander the Great"
+    },
+    {
+      "url": "https://platpursuit.com/games/NPWR38273_00/alrey818/",
+      "title": "PlatPursuit: 7 Days to Die"
+    },
+    {
+      "url": "https://wiki.7d2d.net/basics/leveling-speedrun-guide.html",
+      "title": "7D2D Wiki: Leveling Speedrun"
+    },
+    {
+      "url": "https://steamcommunity.com/app/251570/discussions/4/1841314700713607866",
+      "title": "Steam: opções de mundo que desativam conquistas"
+    },
+    {
+      "url": "https://devtrackers.gg/7-days-to-die/p/338bbe59-easy-anti-cheat-achievements",
+      "title": "DevTrackers: 7 Days to Die, modos que bloqueiam conquistas"
+    }
+  ]
+}

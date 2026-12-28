@@ -1,0 +1,761 @@
+{
+  "appId": 750920,
+  "name": "Shadow of the Tomb Raider: Definitive Edition",
+  "updatedAt": "2026-12-28",
+  "summary": "São de 47 a 64 horas com as sete expansões, em duas campanhas: uma em dificuldade baixa e outra em Obsessão Mortal no Novo Jogo+. Há 14 conquistas perdíveis, todas de combate, porque não há inimigos após a história. O mais trabalhoso é a exploração a 100% e as medalhas das tumbas.",
+  "playthroughs": 2,
+  "estHours": 60,
+  "stages": [
+    {
+      "title": "Cozumel e Selva Peruana",
+      "body": "Comece na dificuldade Esperta e Engenhosa. Em Cozumel, faça as duas conquistas de combate da missão Hunter's Moon. Na selva, conclua as criptas e tumbas.",
+      "achievements": [
+        "PathOfTheStars",
+        "PlayingWithFire",
+        "Gunslinger",
+        "CrimsonBlade",
+        "RecipeForDisaster",
+        "SurvivalInstincts",
+        "FirstSteps",
+        "ToTheNines"
+      ],
+      "warnings": [
+        "A missão Hunter's Moon é o melhor ponto para Brincando com fogo e Atiradora."
+      ]
+    },
+    {
+      "title": "Combate durante a história",
+      "body": "Há poucos encontros com inimigos. Escolha um grupo fácil e recarregue o ponto de controle para repetir a ação até fechar cada contagem.",
+      "achievements": [
+        "LikeAShadow",
+        "MudMonster",
+        "camouflage",
+        "SupriseAirAttack",
+        "TurnTables",
+        "LookThere",
+        "Teamkill",
+        "LastKnownPosition",
+        "Marksman",
+        "SixthSense",
+        "InTheMoment",
+        "MadeToEndure"
+      ],
+      "warnings": [
+        "As 14 conquistas de combate somem com o fim da história, porque os inimigos não reaparecem."
+      ]
+    },
+    {
+      "title": "História até o fim",
+      "body": "Siga a história de Kuwaq Yaku a Paititi. Antes da missão final, confira as conquistas de combate que faltam.",
+      "achievements": [
+        "FireOflife",
+        "TheHiddenCity",
+        "TheUnderworld",
+        "SeasonedClimber",
+        "FamilyTies",
+        "HeartOfTheSerpent",
+        "TheChosenOne",
+        "BackToPaititi",
+        "QueenOfTheDamned",
+        "TheLesserEvil",
+        "QuiteTheAdventure"
+      ],
+      "warnings": [
+        "Feche as conquistas de combate antes da missão final City of the Serpent."
+      ]
+    },
+    {
+      "title": "Vilas, missões e equipamento",
+      "body": "Converse com os moradores, compre nos mercadores e faça as missões secundárias de cada vila. Tudo isto também pode ser feito após a história.",
+      "achievements": [
+        "UnwantedTenants",
+        "HelpThyNeighbor",
+        "GoodSamaritan",
+        "PrisonBreak",
+        "HeartsAndMinds",
+        "BeastOfLegend",
+        "AskingPrice",
+        "BetterEquipped",
+        "ComoTeLlama",
+        "PointofInterest",
+        "FirstBlood",
+        "MakeshiftArsenal",
+        "ThreadTheNeedle",
+        "OnTheGo",
+        "Thanksgiving"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Exploração a 100%",
+      "body": "Após a história, use a viagem rápida e limpe uma região por vez, com os mapas de arquivista.",
+      "achievements": [
+        "DecipherAMonolith",
+        "Archeologist",
+        "DrCroft",
+        "SteleHunter",
+        "TombRaider",
+        "RestingPlaces",
+        "UpToTheChallenge",
+        "Specialized",
+        "TreasureHunter",
+        "UnderwaterArcheologist",
+        "BugCollection",
+        "LegendaryHunter",
+        "UntoldRiches",
+        "Completionist"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Expansões",
+      "body": "Faça as sete missões, equipe as recompensas em um acampamento e repita cada tumba nos dois modos pelo menu principal. Qualquer medalha serve.",
+      "achievements": [
+        "HeirBorn",
+        "DestinysTrialed",
+        "BleedingEdge",
+        "EchoesOfTheFast",
+        "EchoesOfTheFurious",
+        "GoWithTheFlow",
+        "ThatWasABreeze",
+        "EyesOfTheStorm",
+        "FloatLikeAButterfly",
+        "StingLikeABee",
+        "Harmony",
+        "MonkeyDo",
+        "CreatureComforts",
+        "HowlLong",
+        "OrganGrinder",
+        "HeAintHeavy",
+        "MushroomWithAView",
+        "DressedForSuccess",
+        "GoCart",
+        "Cannonized",
+        "WholeWorldBlind",
+        "HydroPower",
+        "SpoiledForChoice",
+        "Rapids",
+        "GoFish",
+        "LeapingLizards",
+        "CaimanConquered",
+        "ReadyToRumble",
+        "ZipIt",
+        "OffshoreCount",
+        "MoonlightSonata",
+        "PutHerselfTogether",
+        "MoonlitKnight",
+        "ChelGame",
+        "ChelAttack",
+        "AllDLCMissionsComplete"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+ em Obsessão Mortal",
+      "body": "Inicie o Novo Jogo+ na dificuldade máxima e siga somente a história. Use esta campanha para as conquistas de combate que ficaram pendentes.",
+      "achievements": [
+        "IAmLaraCroft",
+        "OneWithTheJungle",
+        "ApexPredator"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "PathOfTheStars": {
+      "how": "Desbloqueada na história, em Cozumel, ao decifrar o mural logo depois da primeira tumba.",
+      "missable": false,
+      "online": false
+    },
+    "CrimsonBlade": {
+      "how": "Desbloqueada na história, em Cozumel, ao retirar o punhal no topo do Templo da Lua.",
+      "missable": false,
+      "online": false
+    },
+    "RecipeForDisaster": {
+      "how": "Desbloqueada na história, no fim de Cozumel. Nade e corra até sair da água e subir na parede.",
+      "missable": false,
+      "online": false
+    },
+    "SurvivalInstincts": {
+      "how": "Desbloqueada na história, na Selva Peruana, ao vencer a última luta contra os jaguares.",
+      "missable": false,
+      "online": false
+    },
+    "FireOflife": {
+      "how": "Desbloqueada na história, em Kuwaq Yaku. Resolva o quebra-cabeça das colunas giratórias e entre na sala do mural grande.",
+      "missable": false,
+      "online": false
+    },
+    "TheHiddenCity": {
+      "how": "Desbloqueada na história ao chegar a Paititi com Unuratu, depois do Julgamento da Águia (Trial of the Eagle).",
+      "missable": false,
+      "online": false
+    },
+    "TheUnderworld": {
+      "how": "Desbloqueada na história. Resolva o quebra-cabeça da roda d'água no Cenote e escape até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "FamilyTies": {
+      "how": "Desbloqueada na história ao chegar à cela de Unuratu, na parte alta de Paititi.",
+      "missable": false,
+      "online": false
+    },
+    "HeartOfTheSerpent": {
+      "how": "Desbloqueada na história ao chegar à Missão de San Juan, depois dos campos de petróleo de Porvenir.",
+      "missable": false,
+      "online": false
+    },
+    "TheChosenOne": {
+      "how": "Desbloqueada na história. Resolva o enigma da Via Crucis, sob a Missão de San Juan, e chegue à caixa.",
+      "missable": false,
+      "online": false
+    },
+    "BackToPaititi": {
+      "how": "Desbloqueada na história. Depois de San Juan, volte a Paititi e fale com Etzli no esconderijo dos rebeldes.",
+      "missable": false,
+      "online": false
+    },
+    "QueenOfTheDamned": {
+      "how": "Desbloqueada na história, na missão final City of the Serpent, ao encontrar a rainha.",
+      "missable": false,
+      "online": false
+    },
+    "TheLesserEvil": {
+      "how": "Desbloqueada ao concluir a história em qualquer dificuldade. Leva cerca de 7 horas sem conteúdo opcional.",
+      "missable": false,
+      "online": false
+    },
+    "SeasonedClimber": {
+      "how": "Desbloqueada na história, na volta do Cenote (missão Rebellion Lives), ao escalar a parede inclinada com o novo equipamento.",
+      "missable": false,
+      "online": false
+    },
+    "FirstSteps": {
+      "how": "No primeiro acampamento, perto dos destroços do avião na Selva Peruana, compre qualquer habilidade.",
+      "missable": false,
+      "online": false
+    },
+    "QuiteTheAdventure": {
+      "how": "Conclua a história na dificuldade Esperta e Engenhosa. Terminar em uma dificuldade maior também libera esta.",
+      "missable": false,
+      "online": false
+    },
+    "IAmLaraCroft": {
+      "how": "Conclua a história em Rito de Passagem ou em uma dificuldade maior. Não reduza a dificuldade durante a campanha.",
+      "missable": false,
+      "online": false
+    },
+    "OneWithTheJungle": {
+      "how": "Conclua a história em Unida com a Selva ou em Obsessão Mortal. Não reduza a dificuldade durante a campanha.",
+      "missable": false,
+      "online": false
+    },
+    "ApexPredator": {
+      "how": "Deixe para o Novo Jogo+, que mantém habilidades, dinheiro e inventário. Esta dificuldade não tem marcações na escalada nem pontos de controle, e libera também as três menores.",
+      "missable": false,
+      "online": false
+    },
+    "PlayingWithFire": {
+      "how": "Em Cozumel, na missão Hunter's Moon, lance um coquetel molotov em dois inimigos próximos. Se falhar, recarregue o ponto de controle.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "Gunslinger": {
+      "how": "Em Cozumel, na missão Hunter's Moon, chame a atenção de um grupo e acerte 3 cabeças seguidas com a pistola. Se falhar, recarregue o ponto de controle.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "camouflage": {
+      "how": "Em Kuwaq Yaku, na missão Path of the Living, passe lama no corpo, encoste na parede indicada e puxe o inimigo que se aproximar.",
+      "missable": true,
+      "when": "Somente nas poucas paredes com lama da história. Fica indisponível após a campanha; exige Novo Jogo+.",
+      "online": false
+    },
+    "LikeAShadow": {
+      "how": "Elimine 25 inimigos por trás ou a partir da folhagem, somente quando os outros não estiverem olhando. Recarregar o ponto de controle permite repetir o mesmo grupo.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "MudMonster": {
+      "how": "Compre Serpent's Strike (1 ponto) e Serpent's Fury (2 pontos). Elimine furtivamente um inimigo que tenha outro ao lado e pressione o botão de novo. Repita 3 vezes.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "SupriseAirAttack": {
+      "how": "A habilidade vem na missão Path of the Dead, em Kuwaq Yaku. Suba em um galho e use flechas de corda para enforcar 5 inimigos que passem abaixo.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "TurnTables": {
+      "how": "Deixe-se ver, esconda-se na folhagem e elimine quem vier procurar. Repita até 5, recarregando o ponto de controle se for preciso.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "LookThere": {
+      "how": "Lance uma garrafa ou outro objeto perto de um inimigo e elimine-o enquanto ele verifica o barulho. Faça isso 3 vezes.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "Teamkill": {
+      "how": "Na missão Downpour, em Porvenir, você recebe Jaguar's Fear. Acerte inimigos em grupo com flechas de medo, para que ataquem uns aos outros, até somar 5 mortes.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "LastKnownPosition": {
+      "how": "Deixe-se ver e fique cerca de 15 segundos fora da visão dos inimigos, até pararem a busca. Repita 10 vezes.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "Marksman": {
+      "how": "Acerte 20 tiros na cabeça com o arco, mirando inimigos parados. Recarregue o ponto de controle para repetir o mesmo grupo.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "SixthSense": {
+      "how": "Compre Eye of the Eagle, use uma planta de Percepção antes da luta e elimine 10 inimigos corpo a corpo durante o efeito. Há relatos de que a contagem falha, por isso continue após a décima.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "InTheMoment": {
+      "how": "Compre Scales of the Serpent, use a mistura de Concentração antes da luta e elimine 10 inimigos corpo a corpo durante o efeito. Há relatos de que a contagem falha, por isso continue após a décima.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "MadeToEndure": {
+      "how": "Compre Heart of the Jaguar, use a mistura de Resistência antes da luta e elimine 10 inimigos corpo a corpo durante o efeito. Há relatos de que a contagem falha, por isso continue após a décima.",
+      "missable": true,
+      "when": "Somente enquanto houver inimigos. Fica indisponível após a história, pois nenhum reaparece; exige Novo Jogo+.",
+      "online": false
+    },
+    "DecipherAMonolith": {
+      "how": "Recolha murais, relíquias e documentos da região para subir o nível do idioma pedido (Mam, Quechua ou Yucatec). Depois, examine o monólito.",
+      "missable": false,
+      "online": false
+    },
+    "Archeologist": {
+      "how": "Desbloqueada ao fechar a primeira coleção de artefatos. Quem recolhe o que encontra costuma obtê-la na missão Via Crucis, em San Juan.",
+      "missable": false,
+      "online": false
+    },
+    "DrCroft": {
+      "how": "Colete todas as relíquias, murais e documentos, com a ajuda dos mapas de arquivista. Se faltar um item em Pantheon of the Gods, desenterre a faca antiga atrás de uma casa em Paititi.",
+      "missable": false,
+      "online": false
+    },
+    "SteleHunter": {
+      "how": "Conclua 3 das 9 tumbas de desafio. As duas primeiras ficam na Selva Peruana e a terceira, em Kuwaq Yaku.",
+      "missable": false,
+      "online": false
+    },
+    "TombRaider": {
+      "how": "Conclua as 9 tumbas de desafio. Todas continuam acessíveis após a história.",
+      "steps": [
+        "Selva Peruana: Underworld Gate e Judge's Gaze.",
+        "Kuwaq Yaku: Howling Caves.",
+        "Paititi: Temple of the Sun, Ancient Aqueduct e Path of Battle.",
+        "Cenote: San Cordoba.",
+        "Missão de San Juan: Tree of Life e Thirsty Gods."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "RestingPlaces": {
+      "how": "Entre em 3 criptas e examine o sarcófago no fim de cada uma. As duas primeiras ficam na Selva Peruana e a terceira, em Kuwaq Yaku.",
+      "missable": false,
+      "online": false
+    },
+    "ToTheNines": {
+      "how": "Conclua as duas criptas da Selva Peruana, restaure a capa e as botas Eveningstar em um acampamento e equipe as duas peças.",
+      "missable": false,
+      "online": false
+    },
+    "ThreadTheNeedle": {
+      "how": "Conclua criptas ou compre peças de vestígio com os mercadores. Restaure 5 em um acampamento, com os materiais pedidos.",
+      "missable": false,
+      "online": false
+    },
+    "MakeshiftArsenal": {
+      "how": "Compre a habilidade Raposa's Wit e melhore uma arma até o fim em um acampamento. O arco recurvo, com 8 melhorias, é a opção indicada.",
+      "missable": false,
+      "online": false
+    },
+    "FirstBlood": {
+      "how": "Compre a faca reforçada por 2.900 de ouro no mercado de Paititi. Depois, conclua o resgate de Hakan, que dá a segunda melhoria. Siga essa ordem para evitar uma falha.",
+      "missable": false,
+      "online": false
+    },
+    "UpToTheChallenge": {
+      "how": "Conclua 5 desafios regionais. O progresso aparece na tela do mapa. As cinco primeiras opções estão abaixo.",
+      "steps": [
+        "Selva Peruana, Flower Picker: colha 5 plantas na copa das árvores.",
+        "Selva Peruana, Ruffled Feathers: acerte 4 ninhos pendurados.",
+        "Kuwaq Yaku, Bottom Feeder: colha 5 plantas aquáticas.",
+        "Kuwaq Yaku, Crude Awakenings: exploda 5 barris de óleo.",
+        "Kuwaq Yaku, Nam Deus: destrua 5 totens pendurados."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "HelpThyNeighbor": {
+      "how": "Conclua qualquer missão secundária. A primeira é a dos saqueadores, em Kuwaq Yaku.",
+      "missable": false,
+      "online": false
+    },
+    "GoodSamaritan": {
+      "how": "Conclua 8 missões secundárias em Kuwaq Yaku, Paititi e San Juan. Se a conquista não aparecer, termine as 13, número citado pelo PowerPyx.",
+      "missable": false,
+      "online": false
+    },
+    "UnwantedTenants": {
+      "how": "Em Kuwaq Yaku, fale com Victor, perto do acampamento da vila, e limpe o acampamento dos saqueadores nas ruínas.",
+      "missable": false,
+      "online": false
+    },
+    "PrisonBreak": {
+      "how": "Em Paititi, depois que a parte alta da cidade abrir, faça a missão secundária do resgate de Hakan (Stay of Execution).",
+      "missable": false,
+      "online": false
+    },
+    "HeartsAndMinds": {
+      "how": "Em Paititi, conclua Retrieve the King's Horn e Retrieve the Savior's Amulet. Pegue o colar no sarcófago e leve-o a Uchu.",
+      "missable": false,
+      "online": false
+    },
+    "BeastOfLegend": {
+      "how": "Em Paititi, perto do fim da história, faça Retrieve the Champion's Bow. Ela vem depois do colar de Manko e leva à luta contra o Nahual, um jaguar com armadura.",
+      "missable": false,
+      "online": false
+    },
+    "Specialized": {
+      "how": "Concentre os pontos em uma só cor da árvore de habilidades. Conclua antes as tumbas de desafio, porque algumas habilidades vêm somente delas.",
+      "missable": false,
+      "online": false
+    },
+    "TreasureHunter": {
+      "how": "Em Paititi, fale com o menino Takiy e siga a missão dos dados até a mercadora Moraekah, que vende a gazua. Depois, volte às regiões e abra todos os baús do Conquistador.",
+      "missable": false,
+      "online": false
+    },
+    "AskingPrice": {
+      "how": "Compre qualquer item de um mercador. O primeiro fica no lado norte da vila de Kuwaq Yaku.",
+      "missable": false,
+      "online": false
+    },
+    "BetterEquipped": {
+      "how": "No mercador de Kuwaq Yaku, compre a mira de pistola (1.800), o silenciador (1.400) e a bolsa de munição (1.500).",
+      "missable": false,
+      "online": false
+    },
+    "ComoTeLlama": {
+      "how": "Acaricie 5 lhamas diferentes. Há cinco em Paititi e duas nos estábulos da Missão de San Juan.",
+      "missable": false,
+      "online": false
+    },
+    "PointofInterest": {
+      "how": "Converse com moradores marcados com ícone em Kuwaq Yaku, Paititi e San Juan até 5 deles revelarem um local no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "UnderwaterArcheologist": {
+      "how": "Colete 5 relíquias submersas. O reservatório ao lado da vila de Kuwaq Yaku é um bom ponto de partida.",
+      "missable": false,
+      "online": false
+    },
+    "BugCollection": {
+      "how": "Compre a habilidade Owl's Meal e recolha 20 besouros e aranhas. Eles aparecem mais em tumbas de desafio e perto dos acampamentos.",
+      "missable": false,
+      "online": false
+    },
+    "LegendaryHunter": {
+      "how": "Cace e saqueie 5 animais raros. A habilidade Eagle's Grasp ajuda na caça.",
+      "steps": [
+        "Selva Peruana: toca do jaguar.",
+        "San Juan: caverna Mission Gate.",
+        "Paititi: caverna perto da vila abandonada."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "UntoldRiches": {
+      "how": "Recolha minério de ouro nas tumbas de desafio, que têm de 10 a 12 cada. Quatro tumbas cobrem os 40.",
+      "missable": false,
+      "online": false
+    },
+    "OnTheGo": {
+      "how": "Segure o botão de criação e produza munição especial 50 vezes. Flechas de fogo são as mais baratas. Dispare e crie de novo para liberar espaço.",
+      "missable": false,
+      "online": false
+    },
+    "Thanksgiving": {
+      "how": "Compre a habilidade Serpent's Glint, que libera cartuchos sinalizadores. Atire em um peru ao sul da igreja de San Juan, perto do acampamento Ruined Tower.",
+      "missable": false,
+      "online": false
+    },
+    "Completionist": {
+      "how": "Chegue a 100% em todas as regiões. O conteúdo das expansões não conta.",
+      "steps": [
+        "Compre os mapas de arquivista e as mochilas de explorador com os mercadores.",
+        "Use os Instintos de Sobrevivência em cada área, em dificuldade baixa.",
+        "Colete os 378 itens e feche as coleções de artefatos.",
+        "Conclua tumbas, criptas, missões secundárias e os 15 desafios."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "HeirBorn": {
+      "how": "Depois de conhecer Unuratu em Paititi, volte a Kuwaq Yaku e fale com Pilar, na casa rosa a leste da vila.",
+      "steps": [
+        "Encontre Abby na casa de Diego, a noroeste.",
+        "Investigue os locais marcados e reúna os pedaços da Chakana.",
+        "Volte à casa de Pilar.",
+        "Entre na tumba pelo extremo sul do vale, nos Hunting Grounds.",
+        "Conclua a tumba e volte a Pilar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "DestinysTrialed": {
+      "how": "Conclua a tumba dentro da missão Ecos do Passado ou pelo menu principal. Atire flechas de fogo nos jatos de gás para mover os pêndulos e examine a estela no fim.",
+      "missable": false,
+      "online": false
+    },
+    "BleedingEdge": {
+      "how": "Conclua a missão Ecos do Passado, que dá a habilidade e as versões de elite. Em um acampamento, equipe o fuzil Umbrage 3-80 Shade e a roupa Brocken Sombra.",
+      "missable": false,
+      "online": false
+    },
+    "EchoesOfTheFast": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Forja do Destino em Meta de Tempo. Chegue à estela o mais rápido possível, sem parar para coletar itens. O bronze serve.",
+      "missable": false,
+      "online": false
+    },
+    "EchoesOfTheFurious": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Forja do Destino em Meta de Pontos. Colete as luzes em sequência para manter o multiplicador. O bronze exige 250.000 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "GoWithTheFlow": {
+      "how": "Depois do Cenote, viaje ao acampamento Skull Cave, em Paititi, e fale com Q'orianka. Conclua a tumba e volte à cidade até o fim da missão.",
+      "missable": false,
+      "online": false
+    },
+    "ThatWasABreeze": {
+      "how": "Conclua a tumba dentro da missão Os Criadores da Era ou pelo menu principal. Espere as rajadas de vento passarem antes de saltar ou correr.",
+      "missable": false,
+      "online": false
+    },
+    "EyesOfTheStorm": {
+      "how": "Conclua a missão Os Criadores da Era, que dá a habilidade e as versões de elite. Em um acampamento, equipe o arco e a túnica dessas versões.",
+      "missable": false,
+      "online": false
+    },
+    "FloatLikeAButterfly": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Caminho de Huracán em Meta de Tempo. O bronze exige terminar em até 10 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "StingLikeABee": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Caminho de Huracán em Meta de Pontos. Colete as luzes e atire nas lanternas em sequência para manter o multiplicador. O bronze serve.",
+      "missable": false,
+      "online": false
+    },
+    "Harmony": {
+      "how": "Depois de chegar à Missão de San Juan, volte ao Skull Cave, em Paititi. Após a cena, entre no poço ao norte da caverna e siga os objetivos até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "MonkeyDo": {
+      "how": "Conclua a tumba dentro da missão Caminho do Medo ou pelo menu principal. Cuidado com as armadilhas de espinhos e as pontes que desabam.",
+      "missable": false,
+      "online": false
+    },
+    "CreatureComforts": {
+      "how": "Conclua a missão Caminho do Medo, que dá a habilidade e as versões de elite. Em um acampamento, equipe o machado White Knuckle e a roupa Feathered Serpent.",
+      "missable": false,
+      "online": false
+    },
+    "HowlLong": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Uivo dos Deuses Macacos em Meta de Tempo. O bronze exige terminar em até 10 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "OrganGrinder": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Uivo dos Deuses Macacos em Meta de Pontos. Colete as luzes ao correr, atire nas lanternas vermelhas e evite morrer. O bronze exige 250.000 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "HeAintHeavy": {
+      "how": "No Skull Cave, em Paititi, fale com o menino que segura um artefato, uma roda de cifras. Siga os objetivos, que incluem a tumba, até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "MushroomWithAView": {
+      "how": "Conclua a tumba dentro da missão O Dragão e o Príncipe ou pelo menu principal. Há um único quebra-cabeça principal.",
+      "missable": false,
+      "online": false
+    },
+    "DressedForSuccess": {
+      "how": "Conclua a missão O Dragão e o Príncipe para obter a habilidade e as versões de elite. Em um acampamento, equipe a pistola Silent Sting Scorpion e a roupa Hunter's Array Apex.",
+      "missable": false,
+      "online": false
+    },
+    "GoCart": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Sexto Selo em Meta de Tempo. O bronze exige terminar em até 10 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "Cannonized": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Sexto Selo em Meta de Pontos. Siga as luzes do caminho principal. O bronze exige 150.000 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "WholeWorldBlind": {
+      "how": "Em Paititi, procure no mapa o ícone da missão Dois Túmulos e siga os objetivos, que incluem a tumba, até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "HydroPower": {
+      "how": "Conclua a tumba dentro da missão Dois Túmulos ou pelo menu principal. Não há quebra-cabeça: abra os portões e evite as armadilhas.",
+      "missable": false,
+      "online": false
+    },
+    "SpoiledForChoice": {
+      "how": "Conclua a missão Dois Túmulos para obter a habilidade e as versões de elite. Em um acampamento, equipe o arco Serpent Lash Godslayer e a roupa Dragon Scales Legend.",
+      "missable": false,
+      "online": false
+    },
+    "Rapids": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha A Prova do Assassino em Meta de Tempo. O bronze exige terminar em até 12 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "GoFish": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha A Prova do Assassino em Meta de Pontos. Mantenha o multiplicador com as luzes. O bronze exige 200.000 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "LeapingLizards": {
+      "how": "Na Missão de San Juan, fale com Jonah sobre os tremores. Investigue a cripta por onde a Trindade passou, vença os soldados e conclua a tumba.",
+      "missable": false,
+      "online": false
+    },
+    "CaimanConquered": {
+      "how": "Conclua a tumba dentro da missão Deus Colérico ou pelo menu principal. O quebra-cabeça maior fica na caverna com a estátua do Grande Caimão.",
+      "missable": false,
+      "online": false
+    },
+    "ReadyToRumble": {
+      "how": "Conclua a missão Deus Colérico para obter a habilidade e as versões de elite. Em um acampamento, equipe a escopeta Whispering Scourge Pandemic e a roupa Reptile Hide Leviathan.",
+      "missable": false,
+      "online": false
+    },
+    "ZipIt": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Desejo de Zipacna em Meta de Tempo. O bronze exige terminar em até 14 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "OffshoreCount": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Desejo de Zipacna em Meta de Pontos. A tumba é longa, mas simples. O bronze exige 350.000 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "MoonlightSonata": {
+      "how": "Conclua a história principal e volte à Missão de San Juan para iniciar a missão. Siga os objetivos, que incluem a tumba, até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "PutHerselfTogether": {
+      "how": "Conclua a tumba dentro da missão Recompensa Eterna ou pelo menu principal.",
+      "missable": false,
+      "online": false
+    },
+    "MoonlitKnight": {
+      "how": "Conclua a missão Recompensa Eterna, que dá as recompensas. Em um acampamento, equipe o arco Silver Strike Moonbeam e a roupa Midnight Sentinel Farseer.",
+      "missable": false,
+      "online": false
+    },
+    "ChelGame": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Protetor da Mãe em Meta de Tempo. O bronze exige terminar em até 13 minutos.",
+      "missable": false,
+      "online": false
+    },
+    "ChelAttack": {
+      "how": "No menu principal, abra Tumbas de Desafio e escolha Protetor da Mãe em Meta de Pontos. Atire nas lanternas e colete as luzes em sequência. O bronze exige 200.000 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "AllDLCMissionsComplete": {
+      "how": "Conclua as sete missões das expansões: Ecos do Passado, Os Criadores da Era, Caminho do Medo, O Dragão e o Príncipe, Dois Túmulos, Deus Colérico e Recompensa Eterna.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/shadow-of-the-tomb-raider-trophy-guide-roadmap/",
+      "title": "PowerPyx: Shadow of the Tomb Raider Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.gamepressure.com/shadow-of-the-tomb-raider/list-of-trophies/zdb51e",
+      "title": "Gamepressure: Shadow of the Tomb Raider Trophy Guide"
+    },
+    {
+      "url": "https://ftp.tombraiders.net/stella/walks/TR11walk/details/forge-dlc.html",
+      "title": "Stella's Tomb Raider Site: The Forge DLC"
+    },
+    {
+      "url": "https://tombraiders.net/stella/walks/TR11walk/details/pillar-dlc.html",
+      "title": "Stella's Tomb Raider Site: The Pillar DLC"
+    },
+    {
+      "url": "https://tombraiders.net/stella/walks/TR11walk/details/nightmare-dlc.html",
+      "title": "Stella's Tomb Raider Site: The Nightmare DLC"
+    },
+    {
+      "url": "https://trophieshunter.com/games/shadow-of-the-tomb-raider-pc-xbox/achievements/offshore-count",
+      "title": "TrophiesHunter: medalhas das tumbas das expansões"
+    },
+    {
+      "url": "https://www.trueachievements.com/a263629/bleeding-edge-achievement",
+      "title": "TrueAchievements: Bleeding Edge"
+    },
+    {
+      "url": "https://raidingtheglobe.com/games/crystal-dynamics/shadow-of-the-tomb-raider/dlc-list",
+      "title": "Raiding the Globe: lista de expansões"
+    },
+    {
+      "url": "https://www.mobygames.com/game/124400/shadow-of-the-tomb-raider-the-grand-caiman/",
+      "title": "MobyGames: The Grand Caiman"
+    },
+    {
+      "url": "https://primagames.com/tips/shadow-tomb-raider-how-decipher-monoliths",
+      "title": "Prima Games: How to Decipher Monoliths"
+    },
+    {
+      "url": "https://www.powerpyx.com/shadow-of-the-tomb-raider-how-to-get-lockpick/",
+      "title": "PowerPyx: How to Get Lockpick"
+    },
+    {
+      "url": "https://tombraider.fandom.com/wiki/Challenges_(SOTTR)",
+      "title": "Lara Croft Wiki: Challenges"
+    },
+    {
+      "url": "https://acheev.net/game/123938211/s/shadow-of-the-tomb-raider",
+      "title": "Acheev: Shadow of the Tomb Raider"
+    }
+  ]
+}

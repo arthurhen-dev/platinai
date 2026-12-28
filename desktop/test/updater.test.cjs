@@ -4,6 +4,7 @@ const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
 const test = require("node:test");
+const { mapOf, readMap } = require("../src/partes.cjs");
 const { Updater, newer, readManifest, seal } = require("../src/updater.cjs");
 
 const pair = crypto.generateKeyPairSync("ed25519");
@@ -51,6 +52,8 @@ async function github(t, state) {
     const [from, to] = [Number(range[1]), Math.min(file.length - 1, Number(range[2]))];
     res.writeHead(206, { "content-range": `bytes ${from}-${to}/${file.length}` });
     const piece = file.subarray(from, to + 1);
+    state.sent = (state.sent ?? 0) + piece.length;
+    if (from > 0 && from < state.spoil) return res.end(Buffer.alloc(piece.length, 7));
     // A internet cai no meio do download, tantas vezes quanto pedido.
     if (state.drops && piece.length > 100_000) {
       state.drops--;
@@ -289,4 +292,110 @@ test("o GitHub pediu calma: para por 10 minutos, menos se a pessoa pedir", async
   assert.equal(state.asked.length, first);
   await u.olhar(true);
   assert.ok(state.asked.length > first);
+});
+
+/** Um programa de mentira: arquivos grandes que não mudam e um pequeno, no meio, que muda. */
+const still = crypto.randomBytes(3_000_000);
+const program = (changed) => Buffer.concat([still.subarray(0, 1_700_000), changed, still.subarray(1_700_000)]);
+const byParts = (version, exe) => {
+  const map = mapOf(exe);
+  return seal(exe, sign({ version, file: `Instalar Platify ${version}.exe`, sha256: sha(exe), size: exe.length, map: { size: map.length, sha256: sha(map) }, notes: ["Novo"] }), map);
+};
+const one = program(crypto.randomBytes(90_000));
+const two = program(crypto.randomBytes(140_000));
+/** O app já atualizou uma vez: o instalador da versão em uso está guardado. */
+const updated = (make, version, exe) => {
+  const u = make(version);
+  fs.mkdirSync(u.store, { recursive: true });
+  fs.writeFileSync(path.join(u.store, `Instalar Platify ${version}.exe`), exe);
+  return u;
+};
+
+test("a lista de partes acompanha o conteúdo, e não a posição", () => {
+  const [a, b] = [one, two].map((exe) => readMap(mapOf(exe), exe.length));
+  const known = new Set(a.map((p) => p.id));
+  const fresh = b.filter((p) => !known.has(p.id)).reduce((n, p) => n + p.length, 0);
+  assert.ok(fresh >= 140_000 && fresh < 140_000 + 300_000, String(fresh));
+  assert.equal(readMap(mapOf(one), one.length + 1), null);
+  assert.equal(readMap(Buffer.alloc(16), 0), null);
+});
+
+test("quem já atualizou uma vez baixa só o que mudou", async (t) => {
+  const state = { latest: "v0.11.0", releases: [{ tag: "v0.11.0", files: { [ASSET]: byParts("0.11.0", two) } }] };
+  const { make, seen, steps } = await github(t, state);
+  const u = updated(make, "0.10.0", one);
+  await u.olhar();
+  assert.deepEqual(seen, ["0.11.0"]);
+  assert.equal(steps.at(-2), 100);
+  assert.deepEqual(fs.readFileSync(u.ready.path), two);
+  assert.ok(state.sent < 700_000, `baixou ${state.sent} de ${two.length}`);
+  // O da versão em uso fica até a troca: outra versão pode sair antes disso.
+  assert.deepEqual(fs.readdirSync(u.store).sort(), ["Instalar Platify 0.10.0.exe", "Instalar Platify 0.11.0.exe"]);
+  // Depois de atualizar, só o da versão nova fica guardado.
+  const after = make("0.11.0", { store: u.store });
+  await after.olhar();
+  assert.deepEqual(fs.readdirSync(after.store), ["Instalar Platify 0.11.0.exe"]);
+});
+
+test("sem o instalador anterior, baixa tudo em trechos, e guarda igual", async (t) => {
+  const state = { latest: "v0.11.0", releases: [{ tag: "v0.11.0", files: { [ASSET]: byParts("0.11.0", two) } }] };
+  const { make } = await github(t, state);
+  const u = make("0.10.0");
+  await u.olhar();
+  assert.deepEqual(fs.readFileSync(u.ready.path), two);
+});
+
+test("por partes, a queda no meio não perde o que já chegou", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: 1_000_000_000 });
+  // Quase tudo muda: há bastante para baixar.
+  const other = Buffer.concat([crypto.randomBytes(9_000_000), still]);
+  const state = { latest: "v0.11.0", drops: 0, releases: [{ tag: "v0.11.0", files: { [ASSET]: byParts("0.11.0", other) } }] };
+  const { make, steps } = await github(t, state);
+  const u = updated(make, "0.10.0", one);
+  state.drops = 1;
+  await u.olhar();
+  assert.equal(steps.at(-1), "caiu");
+  assert.ok(fs.existsSync(path.join(u.store, "Instalar Platify 0.11.0.exe.partes")));
+  t.mock.timers.tick(31_000);
+  state.sent = 0;
+  await u.olhar();
+  assert.deepEqual(fs.readFileSync(u.ready.path), other);
+  assert.ok(state.sent < 9_100_000);
+});
+
+test("parte trocada no caminho ou instalador guardado estragado: baixa inteiro e confere a assinatura", async (t) => {
+  const state = { latest: "v0.11.0", spoil: 0, releases: [{ tag: "v0.11.0", files: { [ASSET]: byParts("0.11.0", two) } }] };
+  const { make } = await github(t, state);
+  const u = updated(make, "0.10.0", one);
+  const whole = u.piece.bind(u);
+  let failed = "";
+  u.piece = (...a) => {
+    state.spoil = two.length;
+    return whole(...a)
+      .catch((error) => {
+        failed = error.message;
+        throw error;
+      })
+      .finally(() => (state.spoil = 0));
+  };
+  await u.olhar();
+  assert.equal(failed, "Um trecho não é o que foi assinado");
+  assert.deepEqual(fs.readFileSync(u.ready.path), two);
+  assert.ok(!fs.existsSync(path.join(u.store, "Instalar Platify 0.11.0.exe.partes")));
+  const again = updated(make, "0.10.0", crypto.randomBytes(500_000));
+  await again.olhar();
+  assert.deepEqual(fs.readFileSync(again.ready.path), two);
+});
+
+test("servidor sem leitura por trechos: segue o caminho inteiro", async (t) => {
+  const state = { latest: "v0.11.0", releases: [{ tag: "v0.11.0", files: { [ASSET]: byParts("0.11.0", two) } }] };
+  const { make } = await github(t, state);
+  const u = updated(make, "0.10.0", one);
+  const whole = u.piece.bind(u);
+  u.piece = (...a) => {
+    state.whole = true;
+    return whole(...a);
+  };
+  await u.olhar();
+  assert.deepEqual(fs.readFileSync(u.ready.path), two);
 });

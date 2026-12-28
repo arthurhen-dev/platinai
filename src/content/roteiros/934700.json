@@ -1,0 +1,512 @@
+{
+  "appId": 934700,
+  "name": "Dead Island 2",
+  "updatedAt": "2026-12-28",
+  "summary": "O jogo base leva cerca de 25 horas, os DLCs Haus e SoLA somam de 5 a 7, e o Novo Jogo+, de 6 a 8. Nenhuma conquista é perdível: todas as áreas e missões seguem acessíveis após a história. Três exigem outro jogador. As mais demoradas são os desafios e as dez Aparições.",
+  "playthroughs": 2,
+  "estHours": 40,
+  "stages": [
+    {
+      "title": "História principal",
+      "body": "Conclua as 24 missões da história com qualquer personagem. Faça as secundárias do seu nível no caminho para acumular experiência. A viagem rápida é liberada após a 14ª missão.",
+      "achievements": [
+        "ach_welcome_to_hell_a",
+        "ach_hotel_california",
+        "ach_star_performance",
+        "ach_ammo_ran",
+        "ach_her_name_was_lola",
+        "ach_a_day_in_the_beach",
+        "ach_doctor_i_am_butcho",
+        "ach_fetch_me_a_tisha",
+        "ach_mind_over_monster",
+        "ach_salvation",
+        "ach_get_to_the_chopper",
+        "ach_metropolitan",
+        "ach_good_eyesight",
+        "ach_thesacrifice",
+        "ach_legendary"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Secundárias e colecionáveis",
+      "body": "Após a história, conclua ao menos 40 das 48 missões restantes, com prioridade para as de Amanda, Francesca, Bobcats e Achados e Perdidos. Abra 10 cofres no caminho.",
+      "achievements": [
+        "ach_a_taste_of_stardom",
+        "ach_well_known_survivor",
+        "ach_big_name_in_town",
+        "ach_the_vcla",
+        "ach_ayeaye_captain_vixen",
+        "ach_magnum_opus",
+        "ach_internet_famous",
+        "ach_secrets_of_la",
+        "ach_investigator",
+        "ach_jumbo_keyring",
+        "ach_bookworm",
+        "ach_skilled_up",
+        "ach_survival_of_the_fittest",
+        "ach_knowledgeable"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Combate e contagens",
+      "body": "Alterne tipos de arma e de dano durante as missões para somar as contagens. Ao terminar as secundárias, veja o que falta e repita os pontos com mais zumbis.",
+      "achievements": [
+        "ach_anger_management",
+        "ach_this_is_my_weapon",
+        "ach_hazardous_materials",
+        "ach_break_a_leg",
+        "ach_finisher",
+        "ach_impressive_aim",
+        "ach_knock_down",
+        "ach_defensive"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios e modo cooperativo",
+      "body": "Abra o menu de desafios e conclua a primeira categoria de cada um. Os de esquemas exigem todas as categorias. Convide um amigo ou abra a sessão ao público para as cinco missões e as cinco reanimações.",
+      "achievements": [
+        "ach_contender",
+        "ach_weapon_wrangler",
+        "ach_well_trained",
+        "ach_explorer",
+        "ach_blueprinted",
+        "ach_doom_buddies",
+        "ach_revival_tour",
+        "ach_survival_expert"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC Haus",
+      "body": "Inicie pelo ícone laranja em frente à casa de Emma, em Bel-Air. São seis missões, de 2 a 3 horas. É possível voltar às áreas depois do final.",
+      "achievements": [
+        "ach_dark_magic",
+        "ach_gardening_tools",
+        "ach_this_is_deeper_v2",
+        "ach_pork_chops",
+        "ach_zombie_predator",
+        "ach_brink_of_success"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "DLC SoLA",
+      "body": "Inicie por um mapa de viagem rápida, após a missão Beach Offensive. São nove missões, de 3 a 4 horas. Deixe a conquista das serras para depois do final.",
+      "achievements": [
+        "ach_whoops_did_i_do_that",
+        "ach_strike",
+        "ach_im_doing_my_part",
+        "ach_helping_out",
+        "ach_that_was_close",
+        "ach_rippin_and_sawin"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+",
+      "body": "Repita a história com o personagem já evoluído e derrote a Aparição de cada região no caminho. O Novo Jogo+ começa em Bel-Air, com todo o seu equipamento.",
+      "achievements": [
+        "ach_revenant_slayer",
+        "ach_complete_ngplus"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ach_welcome_to_hell_a": {
+      "how": "Desbloqueada ao concluir a missão Bel-Air Brawl, quando a casa de Emma vira zona segura.",
+      "missable": false,
+      "online": false
+    },
+    "ach_hotel_california": {
+      "how": "Atravesse o Hotel Halperin, derrote Becki, a Noiva, e fale com as autoridades pelo rádio. Desbloqueada ao concluir a missão Call the Cavalry.",
+      "missable": false,
+      "online": false
+    },
+    "ach_star_performance": {
+      "how": "No Monarch Studios, derrote Alesis Hernandez e resgate Michael. Desbloqueada ao concluir Michael Anders and the Holy Grail.",
+      "missable": false,
+      "online": false
+    },
+    "ach_ammo_ran": {
+      "how": "Desbloqueada ao concluir a missão Justifiable Zombicide, em Beverly Hills, ao lado de Sam B.",
+      "missable": false,
+      "online": false
+    },
+    "ach_her_name_was_lola": {
+      "how": "Desbloqueada ao concluir The Red Mist, quando você conhece Lola Konradt.",
+      "missable": false,
+      "online": false
+    },
+    "ach_a_day_in_the_beach": {
+      "how": "Atravesse Venice Beach e entre no Hotel Serling, na Ocean Avenue. Desbloqueada ao concluir The Final Gauntlet.",
+      "missable": false,
+      "online": false
+    },
+    "ach_doctor_i_am_butcho": {
+      "how": "Derrote o palhaço Butcho no píer, na missão Boardwalking Dead, e entregue a amostra de sangue ao Dr. Reed.",
+      "missable": false,
+      "online": false
+    },
+    "ach_fetch_me_a_tisha": {
+      "how": "Desbloqueada ao concluir a missão The Search for Truth.",
+      "missable": false,
+      "online": false
+    },
+    "ach_mind_over_monster": {
+      "how": "Abra o menu de habilidades logo após vencer o chefe da missão The Search for Truth e equipe a carta de nume recebida. Se a conquista não vier, desequipe e equipe de novo.",
+      "missable": false,
+      "online": false
+    },
+    "ach_salvation": {
+      "how": "Após a missão The Search for Truth, equipe ao mesmo tempo três cartas com o ícone de caveira, as de autofagia.",
+      "missable": false,
+      "online": false
+    },
+    "ach_get_to_the_chopper": {
+      "how": "Desbloqueada ao concluir a missão Rage Quit, quando Patton aceita ajudar.",
+      "missable": false,
+      "online": false
+    },
+    "ach_metropolitan": {
+      "how": "Atravesse o metrô até a Hollywood Boulevard. Desbloqueada ao concluir The End of the Line.",
+      "missable": false,
+      "online": false
+    },
+    "ach_good_eyesight": {
+      "how": "O zumbi sem camisa no fim do metrô se transforma em Mutante. Atire na cabeça dele com um rifle à distância ou use a Fúria antes da transformação. Recarregue o jogo para ele voltar.",
+      "missable": false,
+      "online": false
+    },
+    "ach_thesacrifice": {
+      "how": "Desbloqueada ao concluir a última missão da história, a 24ª.",
+      "missable": false,
+      "online": false
+    },
+    "ach_legendary": {
+      "how": "Pegue o martelo Emma's Wrath, que a história entrega no final. Qualquer outra arma lendária também conta.",
+      "missable": false,
+      "online": false
+    },
+    "ach_a_taste_of_stardom": {
+      "how": "Conclua 10 missões secundárias ou de Achados e Perdidos.",
+      "missable": false,
+      "online": false
+    },
+    "ach_well_known_survivor": {
+      "how": "Conclua 20 missões secundárias ou de Achados e Perdidos.",
+      "missable": false,
+      "online": false
+    },
+    "ach_big_name_in_town": {
+      "how": "Conclua 40 das 48 missões que não são da história: 33 secundárias e 15 de Achados e Perdidos. Algumas só aparecem após o final da história.",
+      "missable": false,
+      "online": false
+    },
+    "ach_the_vcla": {
+      "how": "Após a história, ligue o rádio na Hollywood Boulevard e conclua Boz Makes a Bang e, em seguida, Dez and the Mother of Satan.",
+      "missable": false,
+      "online": false
+    },
+    "ach_ayeaye_captain_vixen": {
+      "how": "Após a história, conclua Beacon of Hope, na Hollywood Boulevard. Ela aparece no fim da lista de secundárias da região.",
+      "missable": false,
+      "online": false
+    },
+    "ach_magnum_opus": {
+      "how": "Conclua as sete missões Body Art de Francesca, em Beverly Hills, até The Unveiling. As partes de zumbi que ela pede começam a cair depois da 15ª missão da história.",
+      "missable": false,
+      "online": false
+    },
+    "ach_internet_famous": {
+      "how": "Conclua as três missões de Amanda: #Clickbait, em Bel-Air, Like and Follow e Going Viral. As duas últimas exigem a história concluída.",
+      "missable": false,
+      "online": false
+    },
+    "ach_secrets_of_la": {
+      "how": "Conclua 5 das 6 missões de armas de Achados e Perdidos. Elas são liberadas conforme você avança na história e nas secundárias.",
+      "missable": false,
+      "online": false
+    },
+    "ach_investigator": {
+      "how": "Pegue as nove cartas na parede perto dos elevadores do Hotel Serling, na Ocean Avenue, e conclua as nove missões. Parte delas só aparece após o final da história.",
+      "missable": false,
+      "online": false
+    },
+    "ach_jumbo_keyring": {
+      "how": "Mate zumbis com nome próprio, que carregam chaves, e abra os cofres indicados na descrição da chave. Há mais de 25 no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "ach_bookworm": {
+      "how": "Leia os diários encontrados nas missões. As missões da história e as secundárias entregam mais de 100.",
+      "missable": false,
+      "online": false
+    },
+    "ach_skilled_up": {
+      "how": "As cartas vêm de recompensas de missão e de novos níveis. Concluir as secundárias e chegar ao nível 30 entrega as 30 necessárias.",
+      "missable": false,
+      "online": false
+    },
+    "ach_survival_of_the_fittest": {
+      "how": "Conclua as missões da história e as secundárias até o nível 30. Elas dão experiência suficiente.",
+      "missable": false,
+      "online": false
+    },
+    "ach_knowledgeable": {
+      "how": "Mate pelo menos um de cada tipo: 20 comuns e 11 superpredadores. As missões mostram todos. Consulte a Zumbipédia no menu para ver o que falta.",
+      "missable": false,
+      "online": false
+    },
+    "ach_anger_management": {
+      "how": "A Fúria é liberada após a missão The Final Gauntlet. Encha a barra, ative-a perto de um grupo e mate com as mãos até o efeito acabar. Repita até somar 50.",
+      "missable": false,
+      "online": false
+    },
+    "ach_this_is_my_weapon": {
+      "how": "Em uma bancada, melhore uma arma superior (roxa) até o nível máximo e instale um modificador ou vantagem em cada espaço.",
+      "missable": false,
+      "online": false
+    },
+    "ach_hazardous_materials": {
+      "how": "Use armas com modificador de fogo, choque ou cáustico, bombas e o próprio cenário, como poças com eletricidade. O total vem ao longo da história.",
+      "missable": false,
+      "online": false
+    },
+    "ach_break_a_leg": {
+      "how": "Use armas de corte e mire em braços e pernas. O total vem ao longo da história.",
+      "missable": false,
+      "online": false
+    },
+    "ach_finisher": {
+      "how": "Chute ou golpeie um zumbi até ele cair e use o comando que aparece para pisar na cabeça dele. Repita 25 vezes.",
+      "missable": false,
+      "online": false
+    },
+    "ach_impressive_aim": {
+      "how": "Perto da casa de Emma, em Bel-Air, escolha um zumbi parado e coloque um marcador no mapa para medir 35 metros. Mire bem acima da cabeça e arremesse a arma.",
+      "missable": false,
+      "online": false
+    },
+    "ach_knock_down": {
+      "how": "Derrube 10 superpredadores, como Crushers, Butchers e Screamers, com golpes pesados ou chutes. O total vem ao longo da história.",
+      "missable": false,
+      "online": false
+    },
+    "ach_defensive": {
+      "how": "Esquive ou bloqueie no instante em que o golpe vai acertar. Faça isso com zumbis isolados, em que só há um golpe para observar.",
+      "missable": false,
+      "online": false
+    },
+    "ach_contender": {
+      "how": "Mate a quantidade inicial de cada tipo: 50 dos comuns (Walkers, Runners e Shamblers) e 10 dos especiais. Após a história, volte aos pontos em que cada especial aparece até completar a lista.",
+      "missable": false,
+      "online": false
+    },
+    "ach_weapon_wrangler": {
+      "how": "Mate 50 zumbis com cada categoria de arma e ative o que falta no menu de desafios.",
+      "steps": [
+        "Armas brancas: mutilação, caça-cabeças, demolição e frenesi.",
+        "Armas de fogo: rifles, pistolas e espingardas.",
+        "Arremessáveis: há relatos de que só shurikens e bombas de cano contam, com um abate por uso.",
+        "A primeira arma lendária vem da história."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_well_trained": {
+      "how": "Conclua a primeira categoria dos 26 desafios de combate. A maioria vem ao longo do jogo. Estes pedem atenção:",
+      "steps": [
+        "Mate 25 zumbis seguidos sem morrer e outros 25 no nível máximo de autofagia.",
+        "Interrompa 5 Screamers durante o grito e 5 Butchers durante a refeição.",
+        "Desmembre 3 zumbis com uma única shuriken, perto de um grupo do seu nível ou menor.",
+        "Derrube 3 zumbis com um chute aéreo.",
+        "Lance 25 zumbis ao ar com golpes pesados de armas de impacto."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_explorer": {
+      "how": "Conclua a primeira categoria dos 7 desafios de exploração.",
+      "steps": [
+        "Visite as 10 regiões, o que a história já faz.",
+        "Abra 5 cofres.",
+        "Conclua 5 coleções de diários e reúna 5 cartas de habilidade.",
+        "Conclua 3 missões de pessoas desaparecidas e 1 de armas perdidas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_blueprinted": {
+      "how": "Conclua todas as categorias de 5 dos 7 desafios de esquemas. A contagem só começa após a 15ª missão da história.",
+      "steps": [
+        "Dê 100 ataques pesados.",
+        "Mate 100 zumbis com armas brancas.",
+        "Derrube 100 zumbis com chutes ou empurrões.",
+        "Cause 50 sangramentos, 50 queimaduras ou 50 choques com modificadores.",
+        "Colete 200 partes de zumbis."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_doom_buddies": {
+      "how": "No menu, deixe a sessão pública ou só para amigos e conclua 5 missões com outra pessoa. Qualquer missão e qualquer parceiro contam.",
+      "missable": false,
+      "online": true
+    },
+    "ach_revival_tour": {
+      "how": "No modo cooperativo, reviva parceiros caídos 5 vezes. Um amigo pode cair de propósito para você revivê-lo. Também conta para o desafio de sobreviventes.",
+      "missable": false,
+      "online": true
+    },
+    "ach_survival_expert": {
+      "how": "Conclua a primeira categoria dos 10 desafios de sobreviventes. Dois não vêm sozinhos:",
+      "steps": [
+        "Some 1.000.000 em dinheiro ganho: compre armas de comerciantes e revenda-as para acelerar.",
+        "Reviva um jogador uma vez no modo cooperativo.",
+        "Fabrique 5 modificadores e 5 vantagens e desmonte 10 armas em uma bancada.",
+        "Use 10 kits médicos e reviste 100 recipientes."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ach_dark_magic": {
+      "how": "Na missão The Invitation, do DLC Haus, conclua os três ritos nas casas da área suburbana.",
+      "steps": [
+        "Primeira casa à direita: pegue a válvula no armário do 2º andar, encaixe-a no cano de gás do sótão e queime uma arma na fornalha.",
+        "Segunda casa à esquerda: no sótão, ligue o cabo rompido com água ou bomba química. Entre na piscina de sangue do porão e fique até o fim, usando kits médicos.",
+        "Siga pelo duto até a casa seguinte, limpe a área e confesse no microfone do sótão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_gardening_tools": {
+      "how": "Na missão The Invitation, do DLC Haus, pegue a pá atrás da segunda casa à esquerda. Fique na grama alta da rua sem saída, onde surgem zumbis, e corte as pernas de 10 deles.",
+      "missable": false,
+      "online": false
+    },
+    "ach_this_is_deeper_v2": {
+      "how": "Na missão The Deeper, do DLC Haus, vá à área de parede quebrada depois da cozinha. Atraia zumbis até a beira dos poços e chute-os. A carta Drop Kick empurra mais longe.",
+      "missable": false,
+      "online": false
+    },
+    "ach_pork_chops": {
+      "how": "Derrote Long Piglet no fim da missão Dinner Date, do DLC Haus. Ele é um Crusher com mais vida e imune a sangramento. Use dano de choque e mate os zumbis em volta.",
+      "missable": false,
+      "online": false
+    },
+    "ach_zombie_predator": {
+      "how": "Pegue a besta K-Prototype no início de Dinner Date, do DLC Haus. No estacionamento do Blue Crab, em Venice Beach, atraia zumbis até a cerca e acerte cinco cabeças seguidas do outro lado.",
+      "missable": false,
+      "online": false
+    },
+    "ach_brink_of_success": {
+      "how": "Desbloqueada ao concluir The Ark of Ascension, última missão do DLC Haus. Destrua os Dark Brains, use a Fúria nas últimas ondas e interaja com o portão da arca.",
+      "missable": false,
+      "online": false
+    },
+    "ach_whoops_did_i_do_that": {
+      "how": "Derrote os dois Coaguladores no fim da terceira missão do DLC SoLA, Shit Hits the Fan. Mantenha distância e use fogo, granadas e armas automáticas.",
+      "missable": false,
+      "online": false
+    },
+    "ach_strike": {
+      "how": "Na missão Dance for Me, do DLC SoLA, pegue a carta do aríete ao lado de um corpo no caminho do palco principal. Equipe-a, reúna zumbis em fila em uma área aberta e avance contra cinco de uma vez.",
+      "missable": false,
+      "online": false
+    },
+    "ach_im_doing_my_part": {
+      "how": "Em Utopia, no DLC SoLA, leia o bilhete no portão da área cercada com Caustic-X.",
+      "steps": [
+        "Pegue galões de água e jogue-os sobre o ácido.",
+        "Feche a válvula do barril no canto esquerdo ao fundo e derrote os dois zumbis de traje químico.",
+        "Jogue água na última poça, no canto oposto."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_helping_out": {
+      "how": "Desbloqueada ao concluir Saving Grace, oitava missão do DLC SoLA. Vença as duas ondas diante do palco principal, com os lança-chamas do palco a seu favor, e fale com Grace.",
+      "missable": false,
+      "online": false
+    },
+    "ach_that_was_close": {
+      "how": "Na missão final do DLC SoLA, The Sound of Violence, derrote The Dirge na boate Eclipse. Mate os zumbis junto às caixas de som, pegue a Esfera de Orgônio e jogue-a nele. Repita em cada caixa e fale com Grace no fim.",
+      "missable": false,
+      "online": false
+    },
+    "ach_rippin_and_sawin": {
+      "how": "Exige a história do DLC SoLA concluída, porque o Lançador de Serras é a recompensa final.",
+      "steps": [
+        "Compre o Estraçalhador na máquina do porão do abrigo de Grace, por cerca de 34 mil.",
+        "Ataque sem parar para acelerar a lâmina. Com ela sobrecarregada, mate 5 zumbis.",
+        "Com o Lançador de Serras, segure o disparo para lançar três discos e corte 5 zumbis ao meio."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_revenant_slayer": {
+      "how": "Em Novo Jogo+, derrote uma Aparição em cada região, a qualquer momento. Jogue como anfitrião e, após a décima, viaje para outra região para a conquista ser registrada.",
+      "steps": [
+        "Bel-Air: garagem do início. Hotel Halperin: estacionamento subterrâneo.",
+        "Beverly Hills: perto dos portões, ao voltar à casa de Emma depois do Monarch Studios.",
+        "Monarch Studios: área dos trailers. Esgoto de Brentwood: junto ao portão grande.",
+        "Venice Beach: zona de quarentena. Ocean Avenue: buraco à direita do hotel.",
+        "Píer: praia, depois do centro médico. Metrô: à esquerda, ao descer do vagão após o reencontro.",
+        "Hollywood Boulevard: ao lado da área do helicóptero."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ach_complete_ngplus": {
+      "how": "Conclua a história e inicie o Novo Jogo+ com o mesmo personagem. Ele começa em Bel-Air, sem o prólogo. Faça somente as missões da história. Se a conquista não vier, mude de região ou recarregue o jogo.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/dead-island-2-trophy-guide-roadmap",
+      "title": "PowerPyx: Dead Island 2 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/dead-island-2-all-challenges-guide/",
+      "title": "PowerPyx: All Challenges Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/dead-island-2-haus-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: Haus DLC Trophy Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/dead-island-2-sola-dlc-trophy-guide-roadmap/",
+      "title": "PowerPyx: SoLA DLC Trophy Guide"
+    },
+    {
+      "url": "https://gamingbolt.com/dead-island-2-complete-trophy-and-achievement-guide",
+      "title": "GamingBolt: Complete Trophy and Achievement Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/app/934700/discussions/0/4694532143495276218",
+      "title": "Comunidade da Steam: Revenant locations"
+    },
+    {
+      "url": "https://www.gamerguides.com/dead-island-2/guide/trophies-and-achievements-guide/roadmap/trophy-achievement-roadmap",
+      "title": "Gamer Guides: Trophy/Achievement Roadmap"
+    },
+    {
+      "url": "https://store.epicgames.com/news/dead-island-2-sola---how-to-get-the-ripper-and-sawblade-launcher-legendary-weapons?lang=da",
+      "title": "Epic Games: Ripper and Sawblade Launcher"
+    },
+    {
+      "url": "https://platget.com/guides/dead-island-2-trophy-guide/",
+      "title": "PlatGet: Dead Island 2 Trophy Guide"
+    },
+    {
+      "url": "https://www.trueachievements.com/a453108/shoulda-stayed-dead-achievement",
+      "title": "TrueAchievements: Shoulda Stayed Dead"
+    }
+  ]
+}

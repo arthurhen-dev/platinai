@@ -28,6 +28,9 @@ export function kindOf(data: Uint8Array): string | null {
 type Miss = "sem" | "depois";
 const running = new Map<string, Promise<Buffer | Miss>>();
 const gone = new Map<string, number>();
+/** A loja não respondeu por estes agora há pouco: a fila tenta os outros antes, em vez de parar neles. */
+const LATER = 5 * 60 * 1000;
+const later = new Map<string, number>();
 let full = false;
 
 async function download(game: SceneGame, screen: Screen): Promise<Buffer | Miss> {
@@ -88,14 +91,19 @@ export async function saveMore(root: string, games: SceneGame[], screen: Screen,
   const files = new Set(await readdir(folder).catch(() => []));
   const wanted = games.map((game) => ({ game, name: nameOf(game, screen) }));
   const missing = wanted.filter((w) => !files.has(w.name) && Date.now() - (gone.get(w.name) ?? 0) >= GONE);
+  const turn = missing.filter((w) => Date.now() - (later.get(w.name) ?? 0) >= LATER).slice(0, count);
+  if (missing.length && !turn.length) return { left: missing.length, wait: true };
   if (!missing.length) {
     const keep = new Set(wanted.map((w) => w.name));
     if (games.length) await Promise.all([...files].filter((f) => !keep.has(f)).map((f) => rm(path.join(folder, f), { force: true }).catch(() => {})));
     return { left: 0, wait: false };
   }
-  const got = await Promise.all(missing.slice(0, count).map((w) => background(root, w.game, screen)));
+  const got = await Promise.all(turn.map((w) => background(root, w.game, screen)));
   if (full) return { left: 0, wait: false };
-  return { left: missing.length - got.filter((g) => g !== "depois").length, wait: got.includes("depois") };
+  const none = got.every((g) => g === "depois");
+  // Nenhum respondeu: é a internet, e não um jogo. Na volta, a ordem continua a mesma.
+  if (!none) turn.forEach((w, i) => got[i] === "depois" && later.set(w.name, Date.now()));
+  return { left: missing.length - got.filter((g) => g !== "depois").length, wait: none };
 }
 
 export const forget = (root: string) => rm(path.join(root, FOLDER), { recursive: true, force: true });

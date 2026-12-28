@@ -1,0 +1,1321 @@
+{
+  "appId": 686810,
+  "name": "Hell Let Loose",
+  "updatedAt": "2026-12-28",
+  "summary": "São 195 conquistas, quase todas em partidas on-line de 50 contra 50. Nenhuma é perdível, porque as contagens somam entre partidas, mas todas dependem de servidores ativos. A mais demorada é o nível 500 de carreira, com mais de 62 milhões de pontos de experiência. As mais difíceis são 100 eliminações sem morrer e 64 reanimações.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeiras partidas",
+      "body": "Comece pelo Campo de Treino e pelos créditos, que não dependem de resultado. Depois, jogue algumas partidas de Guerra dos dois lados para obter as conquistas básicas.",
+      "achievements": [
+        "ACH_Level10",
+        "ACH_Level20",
+        "ACH_Level30",
+        "ACH_Revive1",
+        "ACH_Streak5",
+        "ACH_KillVehicle1",
+        "ACH_WinMatchAllies",
+        "ACH_WinMatchAxis",
+        "ACH_KillFirstEnemy",
+        "ACH_PlaceOPGarrison",
+        "ACH_SelfGrenadeKill",
+        "ACH_LostMatch",
+        "ACH_StayingAlive",
+        "ACH_UnlockCosmetic2",
+        "ACH_GetBurned",
+        "ACH_ThrowMolotovs_1",
+        "ACH_ScrollCreditsToEnd",
+        "ACH_PlayPracticeRange",
+        "ACH_PracticeRangeEveryRole"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Funções e ações de equipe",
+      "body": "Suba as 14 funções ao nível 5 e, depois, ao 10. Reserve as conquistas de cada função para a fase em que ela for a principal, com um esquadrão que use o chat.",
+      "achievements": [
+        "ACH_LEVEL_5_Rifleman",
+        "ACH_LEVEL_5_Assault",
+        "ACH_LEVEL_5_AutomaticRifleman",
+        "ACH_LEVEL_5_Medic",
+        "ACH_LEVEL_5_Spotter",
+        "ACH_LEVEL_5_Support",
+        "ACH_LEVEL_5_HeavyMachineGunner",
+        "ACH_LEVEL_5_AntiTank",
+        "ACH_LEVEL_5_Sniper",
+        "ACH_LEVEL_5_Crewman",
+        "ACH_LEVEL_5_TankCommander",
+        "ACH_LEVEL_5_ArmyCommander",
+        "ACH_LEVEL_10_Rifleman",
+        "ACH_LEVEL_10_Assault",
+        "ACH_LEVEL_10_AutomaticRifleman",
+        "ACH_LEVEL_10_Medic",
+        "ACH_LEVEL_10_Spotter",
+        "ACH_LEVEL_10_Support",
+        "ACH_LEVEL_10_HeavyMachineGunner",
+        "ACH_LEVEL_10_AntiTank",
+        "ACH_LEVEL_10_Engineer",
+        "ACH_LEVEL_10_Officer",
+        "ACH_LEVEL_10_Sniper",
+        "ACH_LEVEL_10_Crewman",
+        "ACH_LEVEL_10_TankCommander",
+        "ACH_LEVEL_10_ArmyCommander",
+        "ACH_Revive10",
+        "ACH_Revive25",
+        "ACH_Revive50",
+        "ACH_LEVEL_5_Engineer",
+        "ACH_LEVEL_5_Officer",
+        "ACH_CommanderKillEnemyCommander",
+        "ACH_HighestUnitScore",
+        "ACH_HighestTeamScore",
+        "ACH_CommendMatch3",
+        "ACH_CommendRecv250",
+        "ACH_CommendGive250",
+        "ACH_ReconReveal20",
+        "ACH_MedicKillMedic",
+        "ACH_OfficerKillOfficer",
+        "ACH_SniperKillSniper",
+        "ACH_SpotterKillSpotter",
+        "ACH_KillMedicDuringRevive",
+        "ACH_KatyushaKillstreak10",
+        "ACH_Revive64",
+        "ACH_FlareGunScan200",
+        "ACH_DestroyGarrisons6",
+        "ACH_HitMovingTargetPrecision",
+        "ACH_DestroyOutposts5"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Suprimentos e construções",
+      "body": "Alterne entre Suporte e Engenheiro na mesma partida: solte os suprimentos, volte como Engenheiro e construa. Os nodos têm limite por equipe, então coloque-os no começo.",
+      "achievements": [
+        "ACH_Ammo100",
+        "ACH_Ammo500",
+        "ACH_Ammo2500",
+        "ACH_Supply1000",
+        "ACH_Supply5000",
+        "ACH_Supply10000",
+        "ACH_BuildBelgianGates",
+        "ACH_BuildBarbedWire",
+        "ACH_BuildBarricades",
+        "ACH_BuildBunkers",
+        "ACH_BuildRepairStations",
+        "ACH_BuildNode_Fuel",
+        "ACH_BuildNode_Manpower",
+        "ACH_BuildNode_Munitions",
+        "ACH_Build30",
+        "ACH_OneMillionSupplies",
+        "ACH_TruckSupplies"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Combate, veículos e fogo",
+      "body": "Use tanques, lança-chamas e armas brancas conforme a facção do mapa. A artilharia é exclusiva do esquadrão de Artilharia, com até dois por equipe. As conquistas em uma só vida pedem posição protegida e munição por perto.",
+      "achievements": [
+        "ACH_Streak10",
+        "ACH_Streak25",
+        "ACH_Streak50",
+        "ACH_Streak75",
+        "ACH_Streak100",
+        "ACH_KillVehicle10",
+        "ACH_KillVehicle20",
+        "ACH_KillVehicle50",
+        "ACH_KillVehicle100",
+        "ACH_Artillery500",
+        "ACH_Headshots100",
+        "ACH_KillVehicleWithMine",
+        "ACH_KillVehicleWithArtillery",
+        "ACH_KnifeKills10",
+        "ACH_SpadeKills10",
+        "ACH_KnifeKills100",
+        "ACH_SpadeKills100",
+        "ACH_KillSniperWithPistol",
+        "ACH_KillInfantryPTRS",
+        "ACH_DestroyTanks1000",
+        "ACH_FirstBlood",
+        "ACH_HalfTrackMGKills20",
+        "ACH_SpawnHalftrack100",
+        "ACH_DestroyFullHalftrack",
+        "ACH_Burn5",
+        "ACH_Burn20",
+        "ACH_KillFlamethrowerWithFlamethrower",
+        "ACH_FlamethrowerKills100",
+        "ACH_FlamethrowerKills500",
+        "ACH_FlamethrowerKills1000",
+        "ACH_ThrowMolotovs_100",
+        "ACH_DestroyJeeps100",
+        "ACH_DestroyFullJeep",
+        "ACH_JeepSupplyDrops_50",
+        "ACH_FlamethrowerPerLifeKills_10",
+        "ACH_MolotovPerLifetimeKills_10",
+        "ACH_JeepTotalImpactKills_250",
+        "ACH_JeepMatchImpactKills_15"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Escaramuça e mapas com tarefas próprias",
+      "body": "Filtre a lista de servidores pelo mapa. Mortain, Montanhas de Elsenborn, Tobruk e Smolensk têm tarefas que só contam neles, e a Escaramuça tem contagens próprias.",
+      "achievements": [
+        "ACH_PlaySkirmish_5",
+        "ACH_WinMatchSkirmish",
+        "ACH_WinMatch_Skirmish_100",
+        "ACH_PlayMap_Driel_Skirmish_50",
+        "ACH_PlayMap_ElAlamein_Skirmish_50",
+        "ACH_BuildForwardPosition",
+        "ACH_TankKillSkirmish",
+        "ACH_FillArmour_Skirmish",
+        "ACH_Kill20BombingRun_Skirmish",
+        "ACH_SpawnAirheadSkirmish",
+        "ACH_Complete15SkMor",
+        "ACH_Complete10Mor",
+        "ACH_Complete1Mor",
+        "ACH_Win1Mor",
+        "ACH_Win10SkMor",
+        "ACH_Flamethrowerkill_EBR",
+        "ACH_RideOrDrive_EBR_1h",
+        "ACH_SatchelGarrison_EBR",
+        "ACH_DropSupplyBoxes_EBR_25",
+        "ACH_RevivePlayers_EBR_50",
+        "ACH_KilledInFreelook_EBR",
+        "ACH_Win1WarDak_TBK",
+        "ACH_Win1OffB8_TBK",
+        "ACH_MinesPlaced_TBK",
+        "ACH_DestroyTanks_TBK",
+        "ACH_B8Repair_TBK",
+        "ACH_UpgradeBunker_TBK",
+        "ACH_Kill150SPA_SLK",
+        "ACH_KillStaticArt_SLK",
+        "ACH_GermanFlammenwerferKills_SLK",
+        "ACH_SovietScopedRifleKills_SLK",
+        "ACH_GermanDayVictory_SLK",
+        "ACH_SovietNightVictory_SLK"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Contagens longas",
+      "body": "Restam os totais: 50 partidas por mapa, 250 vitórias por modo, eliminações por facção e nível de carreira. Escolha os servidores pelo mapa que falta.",
+      "achievements": [
+        "ACH_Level40",
+        "ACH_Level50",
+        "ACH_Level60",
+        "ACH_Level70",
+        "ACH_Level80",
+        "ACH_Level90",
+        "ACH_Level100",
+        "ACH_Level150",
+        "ACH_Level200",
+        "ACH_Level250",
+        "ACH_Level300",
+        "ACH_Level350",
+        "ACH_Level400",
+        "ACH_Level450",
+        "ACH_Level500",
+        "ACH_PlaySMDM",
+        "ACH_PlayFOY",
+        "ACH_PlayHURTGEN",
+        "ACH_PlaySME",
+        "ACH_PlayUTAH",
+        "ACH_PlayOMAHA",
+        "ACH_PlayPHL",
+        "ACH_PlayH400",
+        "ACH_PlayCARENTAN",
+        "ACH_WarfareWins",
+        "ACH_OffensiveWins",
+        "ACH_Sectors1000",
+        "ACH_PlayKursk",
+        "ACH_PlayStalin",
+        "ACH_EnemyKills_GER2000",
+        "ACH_EnemyKills_USA2000",
+        "ACH_EnemyKills_RUS2000",
+        "ACH_EnemyKills2001",
+        "ACH_UnlockCosmetic20",
+        "ACH_PlayREMAGEN",
+        "ACH_PlayNightMaps25",
+        "ACH_PlayKHARKOV",
+        "ACH_PlayElAlamein",
+        "ACH_PlayDriel"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_Level10": {
+      "how": "Alcance o nível 10 de carreira. Jogue partidas completas em qualquer função. Reanimar, construir e capturar pontos também rende experiência.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level20": {
+      "how": "Alcance o nível 20 de carreira. Permaneça em um esquadrão e lute dentro do ponto disputado, pois a captura e a defesa rendem experiência.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level30": {
+      "how": "Alcance o nível 30 de carreira. Marque inimigos e veículos no mapa: as marcações corretas rendem experiência desde a atualização 17.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level40": {
+      "how": "Alcance o nível 40 de carreira. Destrua guarnições e postos inimigos sempre que os encontrar, porque a experiência por eles foi aumentada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level50": {
+      "how": "Alcance o nível 50 de carreira. Alterne entre Médico, Suporte e Engenheiro, que pontuam mesmo sem eliminações.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level60": {
+      "how": "Alcance o nível 60 de carreira. Continue até o fim de cada partida e evite trocar de servidor no meio.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level70": {
+      "how": "Alcance o nível 70 de carreira. Suba ao mesmo tempo as funções que faltam para o nível 5, pois a experiência conta para as duas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level80": {
+      "how": "Alcance o nível 80 de carreira. Avance com as funções que ainda estão abaixo do nível 10, pois a experiência conta para as duas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level90": {
+      "how": "Alcance o nível 90 de carreira. Use partidas de Guerra e Ofensiva em mapas que ainda não têm as 50 partidas pedidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level100": {
+      "how": "Alcance o nível 100 de carreira. Mantenha a troca de funções e de mapas para avançar também nas outras contagens.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level150": {
+      "how": "Alcance o nível 150 de carreira. Resulta das contagens de 50 partidas por mapa e dos níveis 10 de função. Não exige tarefa própria.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level200": {
+      "how": "Exige um total de 10.049.500 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level250": {
+      "how": "Exige um total de 15.687.000 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level300": {
+      "how": "Exige um total de 22.574.500 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level350": {
+      "how": "Exige um total de 30.712.000 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level400": {
+      "how": "Exige um total de 40.099.500 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level450": {
+      "how": "Exige um total de 50.737.000 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Level500": {
+      "how": "Exige um total de 62.624.500 pontos de experiência de carreira. Todas as funções, facções e modos contam para o mesmo total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Rifleman": {
+      "how": "Some 28.000 pontos de experiência como Atirador. Fique com o esquadrão, marque inimigos e entregue caixas de munição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Assault": {
+      "how": "Some 28.000 pontos de experiência como Assalto. Entre nos pontos disputados com submetralhadora, granadas e fumaça.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_AutomaticRifleman": {
+      "how": "Some 28.000 pontos de experiência como Atirador Automático. Dê cobertura ao esquadrão com fogo constante. A supressão rende experiência.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Medic": {
+      "how": "Some 28.000 pontos de experiência como Médico. Reanime aliados de qualquer esquadrão e use fumaça antes de se aproximar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Spotter": {
+      "how": "Some 28.000 pontos de experiência como Vigia. Coloque postos atrás das linhas inimigas e marque alvos com o binóculo. Exige o esquadrão de Reconhecimento, de dois jogadores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Support": {
+      "how": "Some 28.000 pontos de experiência como Suporte. Entregue a caixa de suprimentos junto do Oficial e repita a cada recarga, de cerca de cinco minutos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_HeavyMachineGunner": {
+      "how": "Some 28.000 pontos de experiência como Atirador de Metralhadora. Apoie a metralhadora em posição protegida e cubra o acesso ao ponto. Mude de lugar após ser localizado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_AntiTank": {
+      "how": "Some 28.000 pontos de experiência como Antitanque. Ataque os tanques pela traseira ou pelas esteiras, mude de posição após cada disparo e peça munição ao Atirador.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Sniper": {
+      "how": "Some 28.000 pontos de experiência como Franco-atirador. Elimine alvos valiosos, como oficiais e metralhadoras, e destrua guarnições e postos. Exige o esquadrão de Reconhecimento, de dois jogadores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Crewman": {
+      "how": "Some 28.000 pontos de experiência como Tripulante. Entre em um esquadrão Blindado, de três jogadores, e dirija ou opere o canhão do tanque.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_TankCommander": {
+      "how": "Some 28.000 pontos de experiência como Comandante de Tanque. Lidere um esquadrão Blindado: localize alvos e oriente o motorista e o artilheiro.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_ArmyCommander": {
+      "how": "Some 28.000 pontos de experiência como Comandante. Peça suprimentos, veículos e bombardeios pelo mapa e mantenha contato com os oficiais. Há somente um por equipe.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Rifleman": {
+      "how": "Some 153.000 pontos de experiência como Atirador. Fique com o esquadrão, marque inimigos e entregue caixas de munição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Assault": {
+      "how": "Some 153.000 pontos de experiência como Assalto. Entre nos pontos disputados com submetralhadora, granadas e fumaça.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_AutomaticRifleman": {
+      "how": "Some 153.000 pontos de experiência como Atirador Automático. Dê cobertura ao esquadrão com fogo constante. A supressão rende experiência.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Medic": {
+      "how": "Some 153.000 pontos de experiência como Médico. Reanime aliados de qualquer esquadrão e use fumaça antes de se aproximar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Spotter": {
+      "how": "Some 153.000 pontos de experiência como Vigia. Coloque postos atrás das linhas inimigas e marque alvos com o binóculo. Exige o esquadrão de Reconhecimento, de dois jogadores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Support": {
+      "how": "Some 153.000 pontos de experiência como Suporte. Entregue a caixa de suprimentos junto do Oficial e repita a cada recarga, de cerca de cinco minutos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_HeavyMachineGunner": {
+      "how": "Some 153.000 pontos de experiência como Atirador de Metralhadora. Apoie a metralhadora em posição protegida e cubra o acesso ao ponto. Mude de lugar após ser localizado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_AntiTank": {
+      "how": "Some 153.000 pontos de experiência como Antitanque. Ataque os tanques pela traseira ou pelas esteiras, mude de posição após cada disparo e peça munição ao Atirador.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Engineer": {
+      "how": "Some 153.000 pontos de experiência como Engenheiro. Construa nodos e defesas, coloque minas e repare veículos com o maçarico.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Officer": {
+      "how": "Some 153.000 pontos de experiência como Oficial. Mantenha um posto ativo para o esquadrão e coloque guarnições. Elas custam 50 suprimentos em território aliado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Sniper": {
+      "how": "Some 153.000 pontos de experiência como Franco-atirador. Elimine alvos valiosos, como oficiais e metralhadoras, e destrua guarnições e postos. Exige o esquadrão de Reconhecimento, de dois jogadores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_Crewman": {
+      "how": "Some 153.000 pontos de experiência como Tripulante. Entre em um esquadrão Blindado, de três jogadores, e dirija ou opere o canhão do tanque.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_TankCommander": {
+      "how": "Some 153.000 pontos de experiência como Comandante de Tanque. Lidere um esquadrão Blindado: localize alvos e oriente o motorista e o artilheiro.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_10_ArmyCommander": {
+      "how": "Some 153.000 pontos de experiência como Comandante. Peça suprimentos, veículos e bombardeios pelo mapa e mantenha contato com os oficiais. Há somente um por equipe.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Revive1": {
+      "how": "Jogue como Médico, aproxime-se de um aliado caído e segure o comando de reanimar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Revive10": {
+      "how": "Jogue como Médico e siga o grupo que ataca o ponto. Jogue fumaça antes de chegar aos feridos e atenda também outros esquadrões.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Revive25": {
+      "how": "Jogue como Médico em uma partida longa de Guerra, perto do ponto central. Avise pelo chat de proximidade que está chegando, para que os feridos esperem.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Revive50": {
+      "how": "Jogue como Médico do início ao fim de uma partida cheia, no trecho com mais combates. Use fumaça em cada grupo de feridos e evite lutar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Streak5": {
+      "how": "São 5 eliminações na mesma vida. Defenda um ponto a partir de uma posição protegida e recue para recarregar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Streak10": {
+      "how": "São 10 eliminações na mesma vida. Use uma metralhadora apoiada ou um fuzil de precisão e mude de posição após alguns disparos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Streak25": {
+      "how": "São 25 eliminações na mesma vida. A contagem volta a zero quando você morre. Atire de uma posição protegida e recue para se curar e recarregar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Streak50": {
+      "how": "São 50 eliminações na mesma vida. A contagem volta a zero quando você morre.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Streak75": {
+      "how": "São 75 eliminações na mesma vida. A contagem volta a zero quando você morre.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Streak100": {
+      "how": "São 100 eliminações na mesma vida. A contagem volta a zero quando você morre.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicle1": {
+      "how": "Jogue como Antitanque e acerte a traseira ou as laterais de um veículo. Caminhões e jipes são os alvos mais frágeis.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicle10": {
+      "how": "Total acumulado de 10 veículos. Com o Antitanque, espere o veículo passar e atire na traseira.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicle20": {
+      "how": "Total acumulado de 20 veículos. Como Engenheiro, coloque minas antitanque nas estradas mais usadas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicle50": {
+      "how": "Total acumulado de 50 veículos. Jogue em um esquadrão Blindado e mantenha tanques inimigos sob ataque com o canhão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicle100": {
+      "how": "Total acumulado de 100 veículos. Alterne entre tanque, Antitanque e minas. A contagem é a soma de todas as partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WinMatchAllies": {
+      "how": "Entre em um servidor pelo lado dos Estados Unidos, do Reino Unido ou da União Soviética e permaneça até a vitória.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WinMatchAxis": {
+      "how": "Entre em um servidor pelo lado da Alemanha e permaneça até a vitória.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlaySMDM": {
+      "how": "São 50 partidas no mapa Sainte-Marie-du-Mont. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayFOY": {
+      "how": "São 50 partidas no mapa Foy. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayHURTGEN": {
+      "how": "São 50 partidas no mapa Hürtgen. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlaySME": {
+      "how": "São 50 partidas no mapa Sainte-Mère-Église. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayUTAH": {
+      "how": "São 50 partidas no mapa Praia de Utah. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayOMAHA": {
+      "how": "São 50 partidas no mapa Praia de Omaha. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayPHL": {
+      "how": "São 50 partidas no mapa Via Purple Heart. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayH400": {
+      "how": "São 50 partidas no mapa Colina 400. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayCARENTAN": {
+      "how": "São 50 partidas no mapa Carentan. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WarfareWins": {
+      "how": "No modo Guerra, as equipes disputam cinco setores. Vence quem captura todos ou tem mais setores ao fim do tempo. São 250 vitórias, então jogue com um grupo que se comunique.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_OffensiveWins": {
+      "how": "No modo Ofensiva, o atacante precisa capturar todos os pontos, e o defensor vence se segurar um deles. São 250 vitórias.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Ammo100": {
+      "how": "Jogue como Atirador ou Vigia e solte a caixa de munição sempre que ela recarregar. São 100 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Ammo500": {
+      "how": "Continue com o Atirador e solte a caixa perto de metralhadoras e antitanques aliados. São 500 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Ammo2500": {
+      "how": "Total de 2.500 caixas. Mantenha uma função com caixa de munição durante as contagens de mapas e solte-a a cada recarga.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Supply1000": {
+      "how": "Jogue como Suporte e solte a caixa de suprimentos. Cada uma vale 50, portanto são 20 caixas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Supply5000": {
+      "how": "Cada caixa do Suporte vale 50, portanto são 100. A recarga, de cinco minutos, cai pela metade a menos de 50 metros de um Nodo de Pessoal.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Supply10000": {
+      "how": "Cada caixa do Suporte vale 50, portanto são 200. Fique perto de um Nodo de Pessoal para reduzir a recarga.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildBelgianGates": {
+      "how": "Como Engenheiro, marque a planta de Portões Belgas com a chave e construa com o martelo, a até 50 metros de suprimentos. São 250 no total. Coloque-os em estradas e aberturas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildBarbedWire": {
+      "how": "Como Engenheiro, marque a planta de Arames Farpados com a chave e construa com o martelo, a até 50 metros de suprimentos. São 250 no total. Cerque o ponto defendido e as guarnições.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildBarricades": {
+      "how": "Como Engenheiro, marque a planta de Barricadas com a chave e construa com o martelo, a até 50 metros de suprimentos. São 250 no total. Use-as nas ruas e em volta do ponto defendido.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildBunkers": {
+      "how": "Como Engenheiro, marque a planta de Bunkers com a chave e construa com o martelo, a até 50 metros de suprimentos. São 250 no total. Coloque-os em campo aberto, onde a infantaria não tem proteção contra a artilharia.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildRepairStations": {
+      "how": "Como Engenheiro, marque a planta de Estações de Reparos com a chave e construa com o martelo, a até 50 metros de suprimentos. São 250 no total. Deixe 100 metros entre uma e outra, perto da rota dos tanques.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildNode_Fuel": {
+      "how": "Como Engenheiro, coloque Nodos de Combustível em território aliado. Cada um custa 50 suprimentos. Há um limite por equipe, então construa logo no início. São 250 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildNode_Manpower": {
+      "how": "Como Engenheiro, coloque Nodos de Pessoal em território aliado. Cada um custa 50 suprimentos. Há um limite por equipe, então construa logo no início. São 250 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildNode_Munitions": {
+      "how": "Como Engenheiro, coloque Nodos de Munição em território aliado. Cada um custa 50 suprimentos. Há um limite por equipe, então construa logo no início. São 250 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Build30": {
+      "how": "Jogue como Engenheiro em uma defesa no modo Ofensiva. Peça suprimentos ao Comandante e construa estruturas baratas em sequência, como arame farpado, até somar 30.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Sectors1000": {
+      "how": "Fique dentro do ponto quando ele for capturado. O modo Guerra troca de setores várias vezes por partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Artillery500": {
+      "how": "Entre no esquadrão de Artilharia, o único que usa a peça fixa e os veículos de artilharia. Os abates contam para todo o esquadrão. São 500 no total. Ele não existe na Escaramuça nem no lado atacante da Ofensiva.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Headshots100": {
+      "how": "Use fuzis de tiro único a média distância e mire na cabeça de inimigos parados em janelas e trincheiras. São 100 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_OneMillionSupplies": {
+      "how": "Resulta das outras contagens do Engenheiro. Peça caminhões e lançamentos de suprimentos ao Comandante e melhore bunkers e barricadas até o nível máximo, que consome mais.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillFirstEnemy": {
+      "how": "Obtida na primeira eliminação de um jogador inimigo, com qualquer arma.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlaceOPGarrison": {
+      "how": "Jogue como Oficial, pegue o relógio e coloque um posto. Ele não custa suprimentos e pode ficar em território neutro ou inimigo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SelfGrenadeKill": {
+      "how": "Jogue uma granada nos próprios pés e fique ao lado dela até a explosão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LostMatch": {
+      "how": "Permaneça até o fim de uma partida que a sua equipe perca.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_StayingAlive": {
+      "how": "Quando os colegas de esquadrão caírem, afaste-se do combate e sobreviva enquanto eles esperam para voltar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicleWithMine": {
+      "how": "Como Engenheiro ou Antitanque com o equipamento de minas, coloque a mina antitanque perto de uma ponte ou em uma estrada na saída de uma cidade. Na Ofensiva, faça isso na defesa, antes do ataque inimigo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillVehicleWithArtillery": {
+      "how": "No esquadrão de Artilharia, monte a peça fixa com 50 suprimentos em um dos dois primeiros setores, com visão livre. Atire em um veículo parado, na posição marcada pelo líder do esquadrão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_TruckSupplies": {
+      "how": "Dirija o Caminhão de Suprimentos até a frente e solte as duas caixas. Volte à base para recarregar e repita até somar 250.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Engineer": {
+      "how": "Some 28.000 pontos de experiência como Engenheiro. Construa nodos e defesas, coloque minas e repare veículos com o maçarico.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_LEVEL_5_Officer": {
+      "how": "Some 28.000 pontos de experiência como Oficial. Mantenha um posto ativo para o esquadrão e coloque guarnições. Elas custam 50 suprimentos em território aliado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayKursk": {
+      "how": "São 50 partidas no mapa Kursk. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayStalin": {
+      "how": "São 50 partidas no mapa Stalingrado. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KnifeKills10": {
+      "how": "Jogue pelos Estados Unidos, que usam a faca M3. Ataque pelos flancos, onde o combate corpo a corpo é mais útil. As 10 eliminações precisam ocorrer na mesma vida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SpadeKills10": {
+      "how": "Jogue pela Alemanha ou pela União Soviética, que usam pás. Ataque pelos flancos, onde o combate corpo a corpo é mais útil. As 10 eliminações precisam ocorrer na mesma vida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KnifeKills100": {
+      "how": "Jogue pelos Estados Unidos, que usam a faca M3, e ataque pelos flancos. São 100 eliminações somadas entre partidas, sem exigir a mesma vida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SpadeKills100": {
+      "how": "Jogue pela Alemanha ou pela União Soviética, que usam pás, e ataque pelos flancos. São 100 eliminações somadas entre partidas, sem exigir a mesma vida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillSniperWithPistol": {
+      "how": "Jogue com uma função que tenha pistola, como o próprio Franco-atirador. Procure o atirador inimigo em torres e bordas de mata, aproxime-se por trás e use somente a pistola.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CommanderKillEnemyCommander": {
+      "how": "Jogue como Comandante e elimine você mesmo o Comandante inimigo. A eliminação feita por um colega não conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HighestUnitScore": {
+      "how": "Termine a partida com a maior pontuação do esquadrão. Funções de apoio pontuam sem parar: reanime, construa e coloque guarnições.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HighestTeamScore": {
+      "how": "Termine a partida com a maior pontuação da equipe. Jogue desde o início em uma partida cheia e combine capturas, construções e destruição de guarnições.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CommendMatch3": {
+      "how": "Ao fim da partida, três jogadores precisam honrar você. Use o chat, ajude o esquadrão e peça a honraria na tela final.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CommendRecv250": {
+      "how": "Some 250 honrarias recebidas em todas as partidas. Jogar como Oficial, Comandante ou Médico com chat ativo aumenta as chances.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CommendGive250": {
+      "how": "Na tela final de cada partida, honre outros jogadores antes de sair. Some 250 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_EnemyKills_GER2000": {
+      "how": "Total de 2.000 eliminações pela facção dos Estados Unidos. Escolha esse lado nos mapas da frente ocidental.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_EnemyKills_USA2000": {
+      "how": "Total de 2.000 eliminações pela facção da Alemanha, presente em todos os mapas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_EnemyKills_RUS2000": {
+      "how": "Total de 2.000 eliminações pela facção da União Soviética. Escolha esse lado em Kursk, Stalingrado, Kharkov e Smolensk.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ReconReveal20": {
+      "how": "Como Comandante, use o avião de Reconhecimento sobre o ponto mais disputado, quando a maior parte da equipe inimiga estiver reunida nele. É necessário revelar 20 soldados de uma vez.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillInfantryPTRS": {
+      "how": "Jogue pela União Soviética como Antitanque. A PTRS-41 faz parte do equipamento dele. Apoie a arma, mire no corpo de um soldado parado e atire.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_MedicKillMedic": {
+      "how": "Jogue como Médico e elimine um médico inimigo, que costuma ir até os corpos caídos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_OfficerKillOfficer": {
+      "how": "Jogue como Oficial e elimine um oficial inimigo. Ataque perto de postos e guarnições, onde eles costumam agir.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SniperKillSniper": {
+      "how": "Jogue como Franco-atirador e procure o atirador inimigo em pontos altos, com a ajuda do binóculo do Vigia.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SpotterKillSpotter": {
+      "how": "Jogue como Vigia e procure o Vigia inimigo atrás das suas linhas, perto da artilharia e dos nodos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillMedicDuringRevive": {
+      "how": "Deixe um inimigo caído em lugar visível, espere o médico iniciar a reanimação e atire nele antes que termine.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_EnemyKills2001": {
+      "how": "Total de 2.001 eliminações, com qualquer facção e função.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UnlockCosmetic2": {
+      "how": "Suba o nível da carreira e das funções, que liberam uniformes e capacetes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UnlockCosmetic20": {
+      "how": "Continue a subir a carreira e várias funções até liberar 20 visuais, entre uniformes, gorros e capacetes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyTanks1000": {
+      "how": "Total acumulado de 1.000 tanques. Jogue como artilheiro em um esquadrão Blindado e use Antitanque nas demais partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FirstBlood": {
+      "how": "Entre no servidor antes do início da partida. A primeira eliminação entre todos os jogadores precisa ser sua. Se outra pessoa conseguir antes, tente na partida seguinte.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KatyushaKillstreak10": {
+      "how": "Como Comandante da União Soviética, use a Katyusha logo após um avião de Reconhecimento, sobre um ponto ou uma guarnição com muitos inimigos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Revive64": {
+      "how": "Repita a estratégia de Desmond Doss e chegue a 64 reanimações em uma partida. Quem é atingido por artilharia, tanque ou bombardeio não pode ser reanimado, então prefira áreas de combate de infantaria.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayREMAGEN": {
+      "how": "São 50 partidas no mapa Remagen. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayNightMaps25": {
+      "how": "Procure na lista de servidores os mapas com a versão noturna no nome, como Remagen e Smolensk. São 25 partidas no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FlareGunScan200": {
+      "how": "Jogue como Vigia no nível 3 ou superior e escolha o equipamento Scout, que tem o sinalizador. Dispare-o sobre o ponto disputado. A recarga é de cinco minutos e continua após a morte. São 200 inimigos no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HalfTrackMGKills20": {
+      "how": "Suba na metralhadora de uma semilagarta americana ou alemã e estacione com visão para o ponto disputado. A contagem é acumulada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayKHARKOV": {
+      "how": "São 50 partidas no mapa Kharkov. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyGarrisons6": {
+      "how": "Entre no esquadrão de Reconhecimento, coloque um posto atrás das linhas inimigas e procure as guarnições em volta de cada setor. Desmonte-as de perto ou use uma carga explosiva.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SpawnHalftrack100": {
+      "how": "Escolha a semilagarta aliada no mapa ao voltar para a partida. São 100 vezes no total. Combine com o Comandante para manter uma sempre disponível.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyFullHalftrack": {
+      "how": "Como Antitanque ou Engenheiro, destrua uma semilagarta com todos os lugares ocupados. Use o lança-foguetes ou coloque minas antitanque em pontes e estradas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HitMovingTargetPrecision": {
+      "how": "Como Comandante, escolha um tanque que siga por uma estrada reta e marque o ataque de precisão à frente dele, para que o impacto coincida com a passagem.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_GetBurned": {
+      "how": "Seja atingido por lança-chamas, molotov ou sinalizador. É mais comum em combates de curta distância contra a União Soviética, que usa molotovs.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Burn5": {
+      "how": "Queime cinco inimigos em uma partida. Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Entre pelas laterais do ponto e ataque quem estiver em prédios.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Burn20": {
+      "how": "Queime 20 inimigos em uma partida. Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Fique perto de um Atirador com munição e ataque pontos com prédios e trincheiras.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillFlamethrowerWithFlamethrower": {
+      "how": "Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Elimine um inimigo com o mesmo equipamento, reconhecível pelo tanque nas costas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FlamethrowerKills100": {
+      "how": "Total de 100 eliminações. Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. O alcance efetivo é de até 35 metros.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FlamethrowerKills500": {
+      "how": "Total de 500 eliminações. Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Prefira mapas com cidades, onde o alcance de 35 metros é suficiente.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FlamethrowerKills1000": {
+      "how": "Total de 1.000 eliminações. Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Mantenha-o como equipamento principal enquanto conclui as contagens de mapas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ThrowMolotovs_100": {
+      "how": "Jogue pela União Soviética com uma função que tenha molotovs: Atirador Automático no nível 3, Atirador ou Suporte no 6, Assalto no 9. Arremesse todos a cada vida até somar 100.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ThrowMolotovs_1": {
+      "how": "Jogue pela União Soviética com uma função que tenha molotovs: Atirador Automático no nível 3, Atirador ou Suporte no 6, Assalto no 9. Arremesse um.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyJeeps100": {
+      "how": "Total acumulado de 100 jipes. Coloque minas antitanque em pontes e estradas usadas pelo inimigo ou atire com o canhão de um tanque.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyFullJeep": {
+      "how": "Destrua um jipe com todos os lugares ocupados. Use o lança-foguetes do Antitanque ou minas antitanque em pontes e estradas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_JeepSupplyDrops_50": {
+      "how": "Leve um jipe da sua equipe para perto da frente e solte a caixa de munição dele. São 50 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ScrollCreditsToEnd": {
+      "how": "Abra os créditos no menu principal e deixe a tela correr até o fim, sem sair nem pular.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_FlamethrowerPerLifeKills_10": {
+      "how": "Dez eliminações na mesma vida. Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Espere o esquadrão entrar no ponto, ataque um grupo reunido e recue para recarregar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_MolotovPerLifetimeKills_10": {
+      "how": "Dez eliminações na mesma vida. Jogue pela União Soviética com uma função que tenha molotovs: Atirador Automático no nível 3, Atirador ou Suporte no 6, Assalto no 9. Jogue-os em salas e trincheiras cheias e fique perto de caixas de munição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_JeepTotalImpactKills_250": {
+      "how": "Dirija um jipe por áreas abertas e atinja a infantaria em movimento. São 250 no total, somando todas as partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_JeepMatchImpactKills_15": {
+      "how": "Em uma partida, atropele 15 inimigos. Escolha um mapa com campos abertos e circule pelas rotas entre a guarnição inimiga e o ponto.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyOutposts5": {
+      "how": "Destrua cinco postos na mesma vida. Siga o caminho de onde os inimigos surgem, aproxime-se do posto e mude logo de lugar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayElAlamein": {
+      "how": "São 50 partidas no mapa El Alamein. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayDriel": {
+      "how": "São 50 partidas no mapa Driel. Procure-o na lista de servidores, de preferência no início, e fique até o fim. Use o tempo para subir uma função atrasada.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayPracticeRange": {
+      "how": "No menu principal, entre no Campo de Treino.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PracticeRangeEveryRole": {
+      "how": "No Campo de Treino, escolha uma função, entre em campo e repita até percorrer a lista inteira.",
+      "steps": [
+        "Infantaria: Oficial, Atirador, Assalto, Atirador Automático, Médico, Suporte, Atirador de Metralhadora, Antitanque e Engenheiro",
+        "Blindados: Comandante de Tanque e Tripulante",
+        "Reconhecimento: Vigia e Franco-atirador",
+        "Comando: Comandante",
+        "Artilharia: Observer, Operator e Gunner, se aparecerem na lista"
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlaySkirmish_5": {
+      "how": "Procure servidores do modo Escaramuça, como os oficiais HLL Official Skirmish. Jogue cinco partidas até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WinMatchSkirmish": {
+      "how": "Na Escaramuça há um único ponto, no centro. Vence a equipe que o controla ao fim do tempo, então concentre-se nele nos últimos minutos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WinMatch_Skirmish_100": {
+      "how": "São 100 vitórias em Escaramuça. O texto em português diz para jogar, mas o original em inglês pede vitórias. Jogue com um esquadrão que defenda o ponto central.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayMap_Driel_Skirmish_50": {
+      "how": "Conclua 50 partidas de Escaramuça em Driel, disputadas em torno do ponto Underpass. Elas ajudam na contagem de 100 vitórias.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PlayMap_ElAlamein_Skirmish_50": {
+      "how": "Conclua 50 partidas de Escaramuça em El Alamein, disputadas em torno do ponto Oasis. Elas ajudam na contagem de 100 vitórias.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BuildForwardPosition": {
+      "how": "Em Escaramuça, coloque uma Posição Ofensiva, a guarnição própria desse modo. Deixe 140 metros entre uma e outra: o mapa tático mostra o raio. Nos demais modos, quem coloca guarnições é o Oficial, com o relógio.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_TankKillSkirmish": {
+      "how": "Em Escaramuça, jogue como Antitanque e ataque o tanque pela traseira. Cada equipe tem um único esquadrão Blindado, e os tanques são no máximo médios.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FillArmour_Skirmish": {
+      "how": "Em Escaramuça, entre no esquadrão Blindado da sua equipe e complete os três lugares. Há somente um por equipe, então entre no início com dois amigos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Kill20BombingRun_Skirmish": {
+      "how": "Como Comandante em Escaramuça, use o Reconhecimento e, em seguida, o bombardeio sobre o ponto central, quando ele estiver cheio de inimigos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SpawnAirheadSkirmish": {
+      "how": "Em Escaramuça, surja na Base Aérea criada pelo Comandante. Ela dura pouco tempo, então escolha-a no mapa logo que aparecer. Como Comandante, você também pode criá-la.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Complete15SkMor": {
+      "how": "Procure servidores de Escaramuça em Mortain e conclua 15 partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Complete10Mor": {
+      "how": "Conclua 10 partidas em Mortain nos modos Guerra ou Ofensiva. As de Escaramuça não contam.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Complete1Mor": {
+      "how": "Permaneça até o fim de uma partida em Mortain, em qualquer modo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Win1Mor": {
+      "how": "Vença uma partida em Mortain, em qualquer modo e com qualquer lado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Win10SkMor": {
+      "how": "Vença 10 partidas de Escaramuça em Mortain. Elas contam junto com Verão francês. Defenda o ponto central nos minutos finais.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Flamethrowerkill_EBR": {
+      "how": "Nas Montanhas de Elsenborn, use o Suporte dos Estados Unidos ou da Alemanha no nível 8, que tem o lança-chamas. Leve dano, não use a bandagem e elimine um inimigo com ele enquanto estiver ferido.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_RideOrDrive_EBR_1h": {
+      "how": "Nas Montanhas de Elsenborn, some uma hora em veículos. O jeito mais simples é jogar em um esquadrão Blindado ou dirigir o Caminhão de Suprimentos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SatchelGarrison_EBR": {
+      "how": "Nas Montanhas de Elsenborn, use a carga explosiva do Antitanque ou do Engenheiro, liberada ao subir a função. Coloque-a ao lado da guarnição e afaste-se antes da explosão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DropSupplyBoxes_EBR_25": {
+      "how": "Nas Montanhas de Elsenborn, jogue como Suporte e solte a caixa a cada recarga. Ficar a menos de 50 metros de um Nodo de Pessoal reduz a espera pela metade.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_RevivePlayers_EBR_50": {
+      "how": "Jogue como Médico nas Montanhas de Elsenborn. O total de 50 pode ser somado em várias partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KilledInFreelook_EBR": {
+      "how": "Nas Montanhas de Elsenborn, segure a tecla de câmera livre, Alt no PC, em um lugar exposto até ser abatido.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Win1WarDak_TBK": {
+      "how": "Em Tobruk, entre no modo Guerra pelo lado do DAK, o Afrika Korps alemão, e vença a partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Win1OffB8_TBK": {
+      "how": "Em Tobruk, entre no modo Ofensiva pelo lado do 8º Exército Britânico e vença a partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_MinesPlaced_TBK": {
+      "how": "Em Tobruk, jogue como Engenheiro e coloque minas antipessoais e antitanque. Reabasteça em caixas de munição até somar 15.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DestroyTanks_TBK": {
+      "how": "Em Tobruk, jogue em um esquadrão Blindado e destrua 25 tanques no total. O mapa pode ter tempestades de areia, que reduzem a visão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_B8Repair_TBK": {
+      "how": "Em Tobruk, jogue pelo lado britânico como Engenheiro ou Tripulante e use o maçarico em oito veículos aliados danificados. Fique perto dos tanques.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UpgradeBunker_TBK": {
+      "how": "Em Tobruk, jogue como Engenheiro. Construa um bunker e melhore-o com o martelo até o nível 3. Peça suprimentos antes, porque cada nível tem um custo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_Kill150SPA_SLK": {
+      "how": "Entre no esquadrão de Artilharia, o único que usa a artilharia autopropulsada. O Comandante gasta munição para trazê-la, com até duas por equipe. Os abates contam para todo o esquadrão. São 150 no total, em qualquer mapa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KillStaticArt_SLK": {
+      "how": "A peça inimiga fica nos dois primeiros setores do lado adversário. Desmonte-a de perto, o que leva 30 segundos, ou destrua-a. Há uma por equipe, e ela pode ser reconstruída após cinco minutos. São 10 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_GermanFlammenwerferKills_SLK": {
+      "how": "Em Smolensk, jogue como Suporte alemão no nível 8, com o lança-chamas, e some 25 baixas, em qualquer modo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SovietScopedRifleKills_SLK": {
+      "how": "Em Smolensk, jogue como Franco-atirador soviético e some 25 baixas com o fuzil de precisão, em qualquer modo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_GermanDayVictory_SLK": {
+      "how": "Vença uma partida em Smolensk na versão diurna pelo lado alemão. Confira o horário do mapa na lista de servidores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SovietNightVictory_SLK": {
+      "how": "Vença uma partida em Smolensk na versão noturna pelo lado soviético. Confira o horário do mapa na lista de servidores.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.windowscentral.com/hell-let-loose-guide",
+      "title": "Windows Central: Hell Let Loose Guide"
+    },
+    {
+      "url": "https://steelseries.com/en-ca/blog/hell-let-loose-roles-guide-979",
+      "title": "SteelSeries: Roles Guide"
+    },
+    {
+      "url": "https://screenrant.com/how-to-build-defenses-engineer-hell-let-loose/",
+      "title": "Screen Rant: Engineer Defenses"
+    },
+    {
+      "url": "https://progameguides.com/hell-let-loose/how-to-get-supplies-in-hell-let-loose",
+      "title": "Pro Game Guides: How to Get Supplies"
+    },
+    {
+      "url": "https://www.gameskinny.com/tips/hell-let-loose-supplies-support-trucks-and-airdrops-explained/",
+      "title": "GameSkinny: Supplies Explained"
+    },
+    {
+      "url": "https://gamepretty.com/?p=31829",
+      "title": "GamePretty: Resources and Nodes Guide"
+    },
+    {
+      "url": "https://www.thegamer.com/hell-let-loose-anti-tank-guide/",
+      "title": "TheGamer: Anti-Tank Guide"
+    },
+    {
+      "url": "https://devtrackers.gg/hell-let-loose/p/e5108ba2-developer-briefing-177-update-13-burning-snow-out-now",
+      "title": "Dev Tracker: Update 13 Burning Snow"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/13532439",
+      "title": "SteamDB: Patch 14.8, Skirmish"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/16477056",
+      "title": "SteamDB: Update 16, Elsenborn Ridge"
+    },
+    {
+      "url": "https://steamdb.info/patchnotes/17817252",
+      "title": "SteamDB: Update 17, Tobruk"
+    },
+    {
+      "url": "https://mp1st.com/title-updates-and-patches/hell-let-loose-update-19-released-as-patch-1-050",
+      "title": "MP1st: Update 19, Smolensk"
+    },
+    {
+      "url": "https://steamcommunity.com/id/cucamonster15/stats/686810/achievements",
+      "title": "Steam: metas de experiência por nível"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/19026-hell-let-loose-basic-training-dlc-trophy-guide",
+      "title": "PSNProfiles: Basic Training Trophy Guide"
+    },
+    {
+      "url": "https://patched.gg/games/hell-let-loose/update-19-changelog-smolensk-spas-artillery-updates",
+      "title": "Patched: Update 19 Changelog"
+    },
+    {
+      "url": "https://patched.gg/games/hell-let-loose/patch-191-changelog-remagen-refresh",
+      "title": "Patched: Patch 19.1 Changelog"
+    },
+    {
+      "url": "https://patched.gg/games/hell-let-loose/update-21-full-changelog",
+      "title": "Patched: Update 21 Changelog"
+    },
+    {
+      "url": "https://patched.gg/games/hell-let-loose/update-22-full-changelog-live-now",
+      "title": "Patched: Update 22 Changelog"
+    },
+    {
+      "url": "https://devtrackers.gg/hell-let-loose/p/d26c891f-public-testing-for-skirmish-mode-is-live-for-24hrs",
+      "title": "Dev Tracker: Skirmish Public Testing"
+    },
+    {
+      "url": "https://www.trueachievements.com/a337218/death-from-below-achievement",
+      "title": "TrueAchievements: Death From Below"
+    },
+    {
+      "url": "https://gameskeys.net/all-weapons-in-hell-let-loose/",
+      "title": "Games Keys: All Weapons"
+    },
+    {
+      "url": "https://www.wargamer.com/hell-let-loose/update-melee",
+      "title": "Wargamer: Melee Combat Update"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { Readable } = require("node:stream");
 const { pipeline } = require("node:stream/promises");
+const { idOf, indexOf, readMap } = require("./partes.cjs");
 
 /** Só vale o que foi assinado com a chave particular correspondente, que nunca vai no programa. */
 const PUBLIC_KEY = "MCowBQYDK2VwAyEAuyz/ZZZ5gyJbvwkZdUTN4STFYNotoiK9wauX4M9C5xM=";
@@ -27,6 +28,10 @@ const ASSET = "Instalar.Platify.exe";
 const MARK = Buffer.from("PLATINAI-AVISO-1");
 const TAIL = 64 * 1024;
 const FILE = /^Instalar Platify \d+\.\d+\.\d+\.exe$/;
+/** Quantos trechos baixar ao mesmo tempo, o tamanho máximo de cada um e o buraco que não vale um pedido separado. */
+const LANES = 6;
+const STRETCH = 4 * 1024 * 1024;
+const GAP = 64 * 1024;
 
 /** "0.10.0" vem depois de "0.9.3". */
 function newer(a, b) {
@@ -44,18 +49,20 @@ function readManifest(text, publicKey = PUBLIC_KEY) {
     const m = JSON.parse(dados);
     if (!/^\d+\.\d+\.\d+$/.test(m.version) || m.file !== `Instalar Platify ${m.version}.exe` || !FILE.test(m.file) || !/^[0-9a-f]{64}$/.test(m.sha256)) return null;
     const size = Number.isSafeInteger(m.size) && m.size > 0 ? m.size : null;
-    return { version: m.version, file: m.file, sha256: m.sha256, size, notes: Array.isArray(m.notes) ? m.notes.filter((n) => typeof n === "string").slice(0, 8) : [] };
+    // A lista de partes fica logo depois do programa. As versões antigas do app não a conhecem e baixam tudo.
+    const map = size && Number.isSafeInteger(m.map?.size) && m.map.size > 0 && m.map.size < 4 * 1024 * 1024 && /^[0-9a-f]{64}$/.test(m.map.sha256) ? { size: m.map.size, sha256: m.map.sha256 } : null;
+    return { version: m.version, file: m.file, sha256: m.sha256, size, map, notes: Array.isArray(m.notes) ? m.notes.filter((n) => typeof n === "string").slice(0, 8) : [] };
   } catch {
     return null;
   }
 }
 
-/** Junta o aviso assinado ao fim do instalador. O Windows ignora o que vem depois do programa. */
-const seal = (exe, manifest) => {
+/** Junta a lista de partes e o aviso assinado ao fim do instalador. O Windows ignora o que vem depois do programa. */
+const seal = (exe, manifest, map = Buffer.alloc(0)) => {
   const text = Buffer.from(manifest);
   const length = Buffer.alloc(4);
   length.writeUInt32LE(text.length);
-  return Buffer.concat([exe, text, MARK, length]);
+  return Buffer.concat([exe, map, text, MARK, length]);
 };
 /** Acha o aviso no fim de um instalador. */
 function readSeal(tail, publicKey) {
@@ -155,8 +162,16 @@ class Updater {
     }
     if (found) this.pending = found;
     if (this.pending) return this.bring(this.pending);
-    // Depois de atualizar, o instalador guardado não serve mais. Se ainda estiver em uso, fica para a próxima.
-    if (!this.ready) await fs.promises.rm(this.store, { recursive: true, force: true }).catch(() => {});
+    if (!this.ready) await this.tidy([]);
+  }
+
+  /**
+   * Limpa a pasta, menos o que é para ficar. O instalador da versão em uso sempre fica: a próxima atualização copia dele o que não mudou.
+   * O que ainda estiver aberto sai na próxima vez.
+   */
+  async tidy(keep) {
+    const stay = new Set([...keep, `Instalar Platify ${this.current}.exe`]);
+    for (const name of await fs.promises.readdir(this.store).catch(() => [])) if (!stay.has(name)) await fs.promises.rm(path.join(this.store, name), { recursive: true, force: true }).catch(() => {});
   }
 
   wanted(notice) {
@@ -257,16 +272,20 @@ class Updater {
     await fs.promises.mkdir(this.store, { recursive: true });
     // Baixada da última vez que o app abriu, e a pessoa ainda não atualizou.
     if ((await fs.promises.stat(to).catch(() => null))?.size === found.size && (await digest(to)) === found.sha256) return to;
+    if (found.map && this.whole !== found.version) {
+      try {
+        return await this.piece(found, url, to, onPercent);
+      } catch (error) {
+        // Sem internet, tenta de novo do mesmo jeito. Qualquer outra coisa: baixa inteiro, como sempre foi.
+        if (!error.odd) throw error;
+        console.error("Atualização por partes não serviu", error.message);
+        this.whole = found.version;
+      }
+    }
     const hash = crypto.createHash("sha256");
     let have = (await fs.promises.stat(part).catch(() => null))?.size ?? 0;
     if (have > found.size) have = 0;
-    this.abort = new AbortController();
-    let alarm;
-    const alive = () => {
-      clearTimeout(alarm);
-      alarm = setTimeout(() => this.abort.abort(new Error("A internet parou")), STALL);
-    };
-    alive();
+    const { alive, rest } = this.watch();
     try {
       if (have < found.size) {
         const res = await this.get(url, { signal: this.abort.signal, headers: { range: `bytes=${have}-${found.size - 1}` } });
@@ -297,7 +316,7 @@ class Updater {
         for await (const chunk of chunks) hash.update(chunk);
       });
     } finally {
-      clearTimeout(alarm);
+      rest();
     }
     if (hash.digest("hex") !== found.sha256) {
       await fs.promises.rm(part, { force: true });
@@ -305,8 +324,137 @@ class Updater {
     }
     await fs.promises.rename(part, to);
     // A versão pronta anterior só sai depois que a nova já pode tomar o lugar.
-    for (const name of await fs.promises.readdir(this.store)) if (name !== found.file) await fs.promises.rm(path.join(this.store, name), { recursive: true, force: true }).catch(() => {});
+    await this.tidy([found.file]);
     return to;
+  }
+
+  /** Internet parada no meio do download não fica esperando para sempre. */
+  watch() {
+    this.abort = new AbortController();
+    const { abort } = this;
+    let alarm;
+    const alive = () => {
+      clearTimeout(alarm);
+      alarm = setTimeout(() => abort.abort(new Error("A internet parou")), STALL);
+    };
+    alive();
+    return { signal: abort.signal, alive, rest: () => clearTimeout(alarm) };
+  }
+
+  /**
+   * Monta a versão nova com as partes que este PC já tem, do instalador anterior, e baixa só as que faltam, várias ao mesmo tempo.
+   * Se cair no meio, as que já chegaram valem na próxima vez. No fim, o arquivo inteiro precisa ser exatamente o assinado.
+   */
+  async piece(found, url, to, onPercent) {
+    const odd = (message) => Object.assign(new Error(message), { odd: true });
+    const part = `${to}.partes`;
+    const { signal, alive, rest } = this.watch();
+    let file = null;
+    try {
+      const list = await this.get(url, { signal, headers: { range: `bytes=${found.size}-${found.size + found.map.size - 1}` } });
+      if (list.status === 200 || list.status === 416) throw odd("O servidor não entrega trechos");
+      if (list.status !== 206) throw Error(`O GitHub respondeu ${list.status}`);
+      const map = Buffer.from(await list.arrayBuffer());
+      if (crypto.createHash("sha256").update(map).digest("hex") !== found.map.sha256) throw odd("A lista de partes não é a assinada");
+      const parts = readMap(map, found.size);
+      if (!parts) throw odd("A lista de partes não fecha com o arquivo");
+      // O GitHub manda para outro endereço. Ir direto a ele poupa uma ida e volta por trecho.
+      let direct = list.url || url;
+
+      const index = new Map();
+      for (const name of await fs.promises.readdir(this.store)) if (FILE.test(name) && name !== found.file) await indexOf(path.join(this.store, name), index).catch(() => {});
+      const begun = (await fs.promises.stat(part).catch(() => null))?.size === found.size;
+      file = await fs.promises.open(part, begun ? "r+" : "w+", 0o700);
+      if (!begun) await file.truncate(found.size);
+      const open = new Map();
+      const read = async (handle, at, length) => {
+        const bytes = Buffer.alloc(length);
+        const { bytesRead } = await handle.read(bytes, 0, length, at);
+        return bytesRead === length ? bytes : null;
+      };
+      const missing = [];
+      try {
+        for (const p of parts) {
+          if (signal.aborted) throw signal.reason;
+          if (begun) {
+            const own = await read(file, p.at, p.length);
+            if (own && idOf(own) === p.id) continue;
+          }
+          const old = index.get(p.id);
+          if (old && !open.has(old.file)) open.set(old.file, await fs.promises.open(old.file, "r"));
+          const bytes = old && (await read(open.get(old.file), old.at, p.length));
+          if (bytes && idOf(bytes) === p.id) await file.write(bytes, 0, p.length, p.at);
+          else missing.push(p);
+          alive();
+        }
+      } finally {
+        for (const handle of open.values()) await handle.close().catch(() => {});
+      }
+
+      const stretches = [];
+      for (const p of missing) {
+        const last = stretches.at(-1);
+        if (last && p.at - last.end <= GAP && p.at + p.length - last.from <= STRETCH) {
+          last.end = p.at + p.length;
+          last.parts.push(p);
+        } else stretches.push({ from: p.at, end: p.at + p.length, parts: [p] });
+      }
+      const total = stretches.reduce((n, s) => n + s.end - s.from, 0);
+      let done = 0;
+      let shown = -1;
+      const more = (n) => {
+        done += n;
+        alive();
+        const percent = Math.min(100, Math.floor((done / total) * 100));
+        if (percent !== shown) onPercent((shown = percent));
+      };
+      const lane = async () => {
+        for (let s = stretches.shift(); s; s = stretches.shift()) {
+          const ask = (address) => this.get(address, { signal, headers: { range: `bytes=${s.from}-${s.end - 1}` } });
+          let res = await ask(direct);
+          // O endereço direto vence depois de alguns minutos.
+          if (res.status === 403 || res.status === 404) {
+            await res.body?.cancel();
+            res = await ask(url);
+            direct = res.url || url;
+          }
+          if (res.status !== 206 || !res.body) {
+            await res.body?.cancel();
+            throw res.status === 200 ? odd("O servidor não entrega trechos") : Error(`O GitHub respondeu ${res.status}`);
+          }
+          const got = [];
+          for await (const bytes of Readable.fromWeb(res.body)) {
+            got.push(bytes);
+            more(bytes.length);
+          }
+          const bytes = Buffer.concat(got);
+          for (const p of s.parts) {
+            const own = bytes.subarray(p.at - s.from, p.at - s.from + p.length);
+            if (own.length !== p.length) throw Error("O trecho veio incompleto");
+            if (idOf(own) !== p.id) throw odd("Um trecho não é o que foi assinado");
+            await file.write(own, 0, own.length, p.at);
+          }
+        }
+      };
+      this.spared = found.size - total;
+      await Promise.all(Array.from({ length: LANES }, lane)).catch((error) => {
+        // Uma fila que falha para as outras, senão elas escreveriam em um arquivo já fechado.
+        this.abort.abort(error);
+        throw error;
+      });
+      await file.close();
+      file = null;
+      if ((await digest(part)) !== found.sha256) throw odd("O arquivo montado não é o que foi assinado");
+      await fs.promises.rename(part, to);
+      await this.tidy([found.file]);
+      return to;
+    } catch (error) {
+      await file?.close().catch(() => {});
+      if (error.odd) await fs.promises.rm(part, { force: true }).catch(() => {});
+      throw error;
+    } finally {
+      rest();
+    }
   }
 
   /** Confere de novo logo antes de executar. */

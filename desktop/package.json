@@ -1,7 +1,7 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.ai",
-  "version": "1.7.3",
+  "version": "1.7.5",
   "description": "Conquistas da Steam, com roteiros e overlay.",
   "author": "Platify",
   "private": true,
@@ -42,7 +42,11 @@
       "enableNodeCliInspectArguments": false,
       "enableEmbeddedAsarIntegrityValidation": true,
       "onlyLoadAppFromAsar": true
-    }
+    },
+    "electronLanguages": [
+      "pt-BR",
+      "en-US"
+    ]
   },
   "devDependencies": {
     "@anylang/bergamot-wasm": "1.0.0",

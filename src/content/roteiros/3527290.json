@@ -1,0 +1,507 @@
+{
+  "appId": 3527290,
+  "name": "PEAK",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% levam de 30 a 35 horas em várias expedições curtas. Não há conquistas perdíveis, porque cada expedição começa do zero, mas muitas dependem do bioma do dia. Cerca de dez pedem outros jogadores. As mais difíceis são as fugas com regras e o final secreto.",
+  "playthroughs": null,
+  "estHours": 33,
+  "stages": [
+    {
+      "title": "Primeiras subidas",
+      "body": "Jogue em Tenderfoot, que aceita quase todas as conquistas, e aprenda o caminho até o PICO. A ilha muda todo dia às 14h de Brasília. Partidas personalizadas não liberam conquistas.",
+      "achievements": [
+        "BeachcomberBadge",
+        "TrailblazerBadge",
+        "AlpinistBadge",
+        "VolcanologyBadge",
+        "PeakBadge",
+        "AscenderBadge",
+        "CookingBadge",
+        "BoulderingBadge",
+        "ToxicologyBadge",
+        "EsotericaBadge",
+        "BookwormBadge",
+        "ArboristBadge",
+        "AnimalSerenadingBadge",
+        "EnduranceBadge"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Uma expedição para cada coleta",
+      "body": "Dedique expedições a itens e comidas. Estas contagens valem somente dentro da mesma expedição, então combine duas ou três por subida.",
+      "achievements": [
+        "KnotTyingBadge",
+        "PlundererBadge",
+        "ForagingBadge",
+        "MycologyBadge",
+        "GourmandBadge",
+        "CalciumIntakeBadge",
+        "CompetitiveEatingBadge",
+        "AeronauticsBadge",
+        "HangGlidingBadge",
+        "JesterBadge",
+        "MentorshipBadge"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Em grupo",
+      "body": "Reúna de 2 a 4 jogadores. Abra as bagagens para achar a Garra de Resgate, o Livro dos Ossos, a Adaga de Ritual e os itens de cura.",
+      "achievements": [
+        "HappyCamperBadge",
+        "TriedYourBestBadge",
+        "ClutchBadge",
+        "FirstAidBadge",
+        "EmergencyPreparednessBadge",
+        "UltimateBadge",
+        "ResourcefulnessBadge",
+        "DisasterResponseBadge",
+        "AppliedEsotericaBadge",
+        "LastResortBadge"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dias de CHAPADA e ALPES",
+      "body": "O terceiro bioma alterna entre CHAPADA e ALPES. Confira a ilha do dia antes de começar e faça as conquistas do bioma que estiver ativo.",
+      "achievements": [
+        "NomadBadge",
+        "NeedlepointBadge",
+        "AstronomyBadge",
+        "MegaentomologyBadge",
+        "DaredevilBadge",
+        "CoolCucumberBadge",
+        "BundledUpBadge",
+        "TwentyFourKaratBadge"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dias de RAÍZES e MARASMO",
+      "body": "O segundo bioma alterna entre TRÓPICO e RAÍZES. O quarto alterna entre CALDEIRA e MARASMO, que sempre leva à CIDADELA.",
+      "achievements": [
+        "ForestryBadge",
+        "TreadLightlyBadge",
+        "WebSecurityBadge",
+        "UndeadEncounterBadge",
+        "AdvancedMycologyBadge",
+        "MycoacrobaticsBadge",
+        "CryptogastronomyBadge",
+        "WandererBadge",
+        "BellringerBadge",
+        "WellRestedBadge",
+        "ExorcistBadge",
+        "ArcheryBadge",
+        "MedievalHistoryBadge"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fugas com regras e final secreto",
+      "body": "Jogue sozinho em Tenderfoot e combine regras na mesma fuga, como não desmaiar, não cair e não colocar nada. Deixe o final secreto para quando você conhecer bem a ilha do dia.",
+      "achievements": [
+        "BingBongBadge",
+        "LoneWolfBadge",
+        "SpeedClimberBadge",
+        "SurvivalistBadge",
+        "BalloonBadge",
+        "NaturalistBadge",
+        "LeaveNoTraceBadge",
+        "RuleZeroBadge"
+      ],
+      "warnings": [
+        "Quebrar uma regra de fuga invalida a tentativa atual, mas não as próximas."
+      ]
+    }
+  ],
+  "achievements": {
+    "BeachcomberBadge": {
+      "how": "Suba a COSTA, sempre o primeiro bioma, e acenda a fogueira do topo. A dificuldade Tenderfoot facilita.",
+      "missable": false,
+      "online": false
+    },
+    "TrailblazerBadge": {
+      "how": "Em um dia com TRÓPICO na ilha, suba o segundo bioma e acenda a fogueira do topo.",
+      "missable": false,
+      "online": false
+    },
+    "AlpinistBadge": {
+      "how": "Em um dia com ALPES na ilha, suba o terceiro bioma e acenda a fogueira do topo. Leve uma lanterna contra o frio.",
+      "missable": false,
+      "online": false
+    },
+    "VolcanologyBadge": {
+      "how": "Em um dia com CALDEIRA na ilha, atravesse o quarto bioma e acenda a fogueira do fim.",
+      "missable": false,
+      "online": false
+    },
+    "NomadBadge": {
+      "how": "Em um dia com CHAPADA na ilha, suba o terceiro bioma até a fogueira do topo.",
+      "missable": false,
+      "online": false
+    },
+    "ForestryBadge": {
+      "how": "Em um dia com RAÍZES na ilha, suba o segundo bioma até a fogueira do topo.",
+      "missable": false,
+      "online": false
+    },
+    "WandererBadge": {
+      "how": "Em um dia com MARASMO na ilha, chegue ao fim do bioma e acenda a fogueira que leva à CIDADELA. Todo o grupo recebe.",
+      "missable": false,
+      "online": false
+    },
+    "PeakBadge": {
+      "how": "Passe pelo último bioma, chegue vivo ao PICO e escape da ilha.",
+      "missable": false,
+      "online": false
+    },
+    "AscenderBadge": {
+      "how": "Some 5.000 metros de subida em todas as expedições. Uma subida completa tem cerca de 1.900 metros, então três são suficientes.",
+      "missable": false,
+      "online": false
+    },
+    "CookingBadge": {
+      "how": "Asse 20 alimentos em fogueiras, somando todas as expedições. Asse os marshmallows e tudo o que encontrar a cada parada.",
+      "missable": false,
+      "online": false
+    },
+    "BoulderingBadge": {
+      "how": "Pegue pitões nas bagagens e fixe 10 em paredes. Com o pitão na mão, segure o botão direito do mouse. A contagem soma entre expedições.",
+      "missable": false,
+      "online": false
+    },
+    "ToxicologyBadge": {
+      "how": "Cure 200 pontos de veneno, somando todas as expedições. Use antídoto, cura-tudo, raiz medicinal ou kit de primeiros socorros sempre que estiver envenenado.",
+      "missable": false,
+      "online": false
+    },
+    "HappyCamperBadge": {
+      "how": "Em grupo, interaja com 5 fogueiras com outro jogador por perto. São necessárias pelo menos duas expedições.",
+      "missable": false,
+      "online": true
+    },
+    "EsotericaBadge": {
+      "how": "Abra uma bagagem antiga, que tem um coração vermelho e fere quem a abre, ou use a estátua antiga sem ninguém para reviver. As duas dão um item místico.",
+      "missable": false,
+      "online": false
+    },
+    "KnotTyingBadge": {
+      "how": "Em uma única expedição, recolha e coloque 100 metros de corda. Rolos, lançadores de corda e cordas invertidas contam.",
+      "missable": false,
+      "online": false
+    },
+    "PlundererBadge": {
+      "how": "Em uma expedição, abra 15 bagagens. Explore cada bioma antes de subir. Os dias de CHAPADA têm mais bagagens.",
+      "missable": false,
+      "online": false
+    },
+    "ForagingBadge": {
+      "how": "Em uma expedição, coma 5 tipos diferentes de baga. As venenosas contam, mas cores diferentes do mesmo tipo não contam em separado.",
+      "missable": false,
+      "online": false
+    },
+    "MycologyBadge": {
+      "how": "Em uma expedição, coma os 4 cogumelos seguros: Bugle, Button, Chubby e Cluster. Compare a forma antes de comer, porque três das sete variedades são venenosas.",
+      "missable": false,
+      "online": false
+    },
+    "ArboristBadge": {
+      "how": "No TRÓPICO, escale uma das árvores enormes em forma de guarda-chuva até a copa mais alta. As sequoias das RAÍZES também contam. Leve itens de energia.",
+      "missable": false,
+      "online": false
+    },
+    "EnduranceBadge": {
+      "how": "Suba 50 metros seguidos sem pisar no chão. Segurar em pitões e em outros itens de escalada conta como tocar o chão, mas os cipós podem ser usados. Leve pirulito grande ou bebida energética para a energia.",
+      "missable": false,
+      "online": false
+    },
+    "AnimalSerenadingBadge": {
+      "how": "Pegue o cornetim perto do avião caído, na COSTA. Toque-o ao lado de uma capivara, que aparece nas fontes termais dos ALPES e também na CHAPADA.",
+      "missable": false,
+      "online": false
+    },
+    "BookwormBadge": {
+      "how": "Leia os pergaminhos do diário que surgem perto das fogueiras, em várias expedições. Algumas páginas só aparecem em uma região específica. A conquista vem com a última.",
+      "missable": false,
+      "online": false
+    },
+    "MentorshipBadge": {
+      "how": "Faça o Chefe Escoteiro aparecer: afaste-se mais de 200 metros do grupo ou toque o cornetim dele, encontrado em bagagem antiga. Não funciona em Tenderfoot.",
+      "missable": false,
+      "online": false
+    },
+    "TriedYourBestBadge": {
+      "how": "Em grupo, morra e fique como fantasma enquanto um amigo chega ao PICO e escapa.",
+      "missable": false,
+      "online": true
+    },
+    "ClutchBadge": {
+      "how": "Em uma expedição, reviva amigos 3 vezes. Reviver o mesmo jogador mais de uma vez também conta. Com 4 jogadores, os outros três podem morrer perto do topo para que você os reviva de uma vez na estátua antiga.",
+      "missable": false,
+      "online": true
+    },
+    "FirstAidBadge": {
+      "how": "Em uma expedição, cure 100 pontos de lesão dos amigos com bandagens, kits de primeiros socorros, raízes ou gelabagas amarelas.",
+      "missable": false,
+      "online": true
+    },
+    "EmergencyPreparednessBadge": {
+      "how": "Quando um amigo desmaiar, use nele o item que trata a causa: kit ou bandagem para lesão, comida para fome, antídoto para veneno.",
+      "missable": false,
+      "online": true
+    },
+    "BingBongBadge": {
+      "how": "Pegue o boneco Bing Bong nos destroços do avião, na COSTA, e leve-o até o helicóptero. Um jogador com ele é suficiente para todos os que estiverem vivos.",
+      "missable": false,
+      "online": false
+    },
+    "LoneWolfBadge": {
+      "how": "Inicie uma expedição sozinho, no modo offline, e escape de helicóptero. A dificuldade Tenderfoot é aceita.",
+      "missable": false,
+      "online": false
+    },
+    "SpeedClimberBadge": {
+      "how": "Escape em menos de 1 hora. Repita a ilha do dia para conhecer o caminho, ignore as bagagens fora da rota e use itens de energia.",
+      "missable": false,
+      "online": false
+    },
+    "SurvivalistBadge": {
+      "how": "Escape sem desmaiar nenhuma vez. Trate fome, veneno, frio e lesões cedo e evite quedas altas. Tenderfoot ajuda.",
+      "missable": false,
+      "online": false
+    },
+    "BalloonBadge": {
+      "how": "Escape sem sofrer dano de queda. Desça escalando em vez de saltar e segure-se em cipós ou correntes se cair.",
+      "missable": false,
+      "online": false
+    },
+    "NaturalistBadge": {
+      "how": "Escape comendo somente frutas, cogumelos e marshmallows de fogueira. Não consuma barras, biscoitos, pirulitos, bebidas, mistura de castanhas nem comida de avião.",
+      "missable": false,
+      "online": false
+    },
+    "LeaveNoTraceBadge": {
+      "how": "Escape sem colocar pitões, cordas, correntes, fogareiro, bandeira nem canhão de escoteiro na montanha. Em grupo, todos precisam seguir a regra, então jogue sozinho.",
+      "missable": false,
+      "online": false
+    },
+    "GourmandBadge": {
+      "how": "Em uma expedição, asse e coma os quatro alimentos e depois escape. Comer cru não conta.",
+      "steps": [
+        "Meio coco.",
+        "Favo de mel.",
+        "Gelabaga amarela.",
+        "Ovo.",
+        "Asse cada um em uma fogueira ou fogareiro antes de comer."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NeedlepointBadge": {
+      "how": "Na CHAPADA, encoste em cactos pequenos até ficar com 5 presos em você. Depois retire-os.",
+      "missable": false,
+      "online": false
+    },
+    "AstronomyBadge": {
+      "how": "Na CHAPADA, olhe diretamente para o sol com os binóculos.",
+      "missable": false,
+      "online": false
+    },
+    "MegaentomologyBadge": {
+      "how": "Na CHAPADA, entre em uma cova de formiga-leão, leve uma mordida e saia vivo. Um amigo pode puxar você. Sozinho, deixe uma corda pronta.",
+      "missable": false,
+      "online": false
+    },
+    "DaredevilBadge": {
+      "how": "Coloque o canhão de escoteiro na beira do cânion, no fim da CHAPADA, entre nele e atravesse para o outro lado com o disparo.",
+      "missable": false,
+      "online": false
+    },
+    "CoolCucumberBadge": {
+      "how": "Chegue à fogueira do topo da CHAPADA com o Calor sempre em 10% ou menos. Ande à noite, fique na sombra durante o dia e use protetor solar.",
+      "missable": false,
+      "online": false
+    },
+    "BundledUpBadge": {
+      "how": "Chegue à fogueira do topo dos ALPES com o Frio sempre em 20% ou menos. Leve uma lanterna, que ajuda contra o frio, e trate o Frio antes que ele se aproxime do limite.",
+      "missable": false,
+      "online": false
+    },
+    "AeronauticsBadge": {
+      "how": "Junte balões e segure 6 ao mesmo tempo. Um maço conta como 3, então dois maços são suficientes.",
+      "missable": false,
+      "online": false
+    },
+    "TwentyFourKaratBadge": {
+      "how": "Em um dia de CHAPADA com a tumba aberta, pegue o ídolo dourado lá dentro e jogue-o na lava do FORNO. A lava da CIDADELA também serve.",
+      "missable": false,
+      "online": false
+    },
+    "UltimateBadge": {
+      "how": "Peça a um amigo que arremesse o disco a pelo menos 100 metros de distância e pegue-o.",
+      "missable": false,
+      "online": true
+    },
+    "ResourcefulnessBadge": {
+      "how": "Em grupo, fique com muita fome até os amigos parecerem comida e use o comando de interação para comer um deles. Com o canibalismo desativado nas opções, comer uma ave assada também libera a conquista.",
+      "missable": false,
+      "online": true
+    },
+    "TreadLightlyBadge": {
+      "how": "Chegue à fogueira do topo das RAÍZES com os esporos sempre em 25% ou menos. Baixar depois de passar do limite não conta.",
+      "steps": [
+        "Desvie das nuvens de esporos, dos cogumelos explosivos e dos zumbis.",
+        "Não coma bagamelos nessa tentativa.",
+        "Use Tenderfoot, que não tem zumbis.",
+        "Leve antídoto ou raiz medicinal."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "WebSecurityBadge": {
+      "how": "Nas RAÍZES, passe embaixo de uma aranha até ser preso. Aperte a barra de espaço várias vezes logo no início e afaste-se depois de se soltar.",
+      "missable": false,
+      "online": false
+    },
+    "UndeadEncounterBadge": {
+      "how": "Nas RAÍZES, deixe um zumbi morder você e use antídoto, raiz medicinal ou kit de primeiros socorros até zerar os esporos. Não há zumbis em Tenderfoot.",
+      "missable": false,
+      "online": false
+    },
+    "AdvancedMycologyBadge": {
+      "how": "Nas RAÍZES, coma em uma expedição um bagamelo de cada cor: vermelho, amarelo, verde, azul e roxo. Os efeitos mudam a cada dia, então coma-os em lugar seguro.",
+      "missable": false,
+      "online": false
+    },
+    "DisasterResponseBadge": {
+      "how": "Pegue a Garra de Resgate em uma bagagem. Com um amigo desmaiado, use-a para puxá-lo até somar 30 metros.",
+      "missable": false,
+      "online": true
+    },
+    "CalciumIntakeBadge": {
+      "how": "Beba o Leite Fortificado e receba dano enquanto a proteção durar, por exemplo em uma fogueira. Assado, ele protege por mais tempo. Os 100 pontos somam entre expedições.",
+      "missable": false,
+      "online": false
+    },
+    "CompetitiveEatingBadge": {
+      "how": "Junte 3 cachorros-quentes, que surgem perto das fogueiras no lugar dos marshmallows. Ponha-os em espaços seguidos e coma um após o outro.",
+      "missable": false,
+      "online": false
+    },
+    "AppliedEsotericaBadge": {
+      "how": "Encontre o Livro dos Ossos em bagagem ou estátua antiga. Chegue perto do corpo de um amigo morto e use o comando de interação para revivê-lo.",
+      "missable": false,
+      "online": true
+    },
+    "MycoacrobaticsBadge": {
+      "how": "Nas RAÍZES, suba em uma árvore alta e salte sobre um cogumelo grande, vermelho e branco, para ser lançado a 40 metros. Leve cura, pois o impacto fere.",
+      "missable": false,
+      "online": false
+    },
+    "CryptogastronomyBadge": {
+      "how": "Nas RAÍZES, arranque uma mandrágora, que parece uma raiz medicinal e grita. Guarde-a na mochila, asse-a em fogueira ou fogareiro e coma.",
+      "missable": false,
+      "online": false
+    },
+    "BellringerBadge": {
+      "how": "No MARASMO, toque 5 torres de sino na mesma expedição, perto das áreas de água. Os toques de todo o grupo contam.",
+      "missable": false,
+      "online": false
+    },
+    "WellRestedBadge": {
+      "how": "No MARASMO, procure no chão, perto da água, uma pequena minhoca rosa, a Larva Matutina. Pegue-a e coma.",
+      "missable": false,
+      "online": false
+    },
+    "ExorcistBadge": {
+      "how": "No MARASMO, ponha fogo no Fantasma Grande com castiçal, lanterna ou fogareiro. Tocar um sino perto dele também o queima.",
+      "missable": false,
+      "online": false
+    },
+    "JesterBadge": {
+      "how": "Na mesma expedição, abra você mesmo 2 bagagens com cara de palhaço. Elas aparecem em qualquer bioma, em posições fixas durante o dia.",
+      "missable": false,
+      "online": false
+    },
+    "HangGlidingBadge": {
+      "how": "Pegue o planador em uma bagagem, suba em um penhasco alto e recupere toda a energia. Salte e voe 100 metros sem tocar em nada.",
+      "missable": false,
+      "online": false
+    },
+    "ArcheryBadge": {
+      "how": "Na CIDADELA, acione armadilhas de flecha e retire as flechas presas em você com o comando de interação. Some 10 na mesma expedição e leve cura.",
+      "missable": false,
+      "online": false
+    },
+    "MedievalHistoryBadge": {
+      "how": "Atravesse a CIDADELA sem ser atingido por nenhuma armadilha. Ande devagar, observe paredes e piso e não abra bagagens, porque a armadilha delas também conta. Em grupo, deixe um amigo ir à frente.",
+      "missable": false,
+      "online": false
+    },
+    "LastResortBadge": {
+      "how": "Em grupo, pegue a Adaga de Ritual em bagagem ou estátua antiga. Fique com menos de 25% de vida e sacrifique um amigo com ela para se curar.",
+      "missable": false,
+      "online": true
+    },
+    "RuleZeroBadge": {
+      "how": "Final secreto. Em uma única expedição, leve os quatro amuletos de escoteiro ao PICO e abra o bioma NADIR.",
+      "steps": [
+        "Siga o feixe de luz azul em cada um dos quatro primeiros biomas e pegue o amuleto da estátua. Leve uma mochila e não ative os poderes deles.",
+        "No PICO, não acenda o sinalizador. Desça até a estátua de pedra e pegue a gema rosa.",
+        "Entregue os quatro amuletos à estátua e depois a gema.",
+        "Use a gema transformada para entrar em NADIR.",
+        "Quebre o orbe na mão gigante para soltar a alma.",
+        "Suba até o portão, volte ao PICO e escape."
+      ],
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.destructoid.com/all-peak-badges-and-how-to-get-them/",
+      "title": "Destructoid: All PEAK badges"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/peak-trophy-guide/",
+      "title": "Nerd Burglars: PEAK Trophy Guide"
+    },
+    {
+      "url": "https://gamerblurb.com/articles/peak-achievements-trophy-guide-game",
+      "title": "GamerBlurb: PEAK Achievements & Trophy Guide"
+    },
+    {
+      "url": "https://peakmaptoday.org/guides/badges/",
+      "title": "PEAK Map Today: All 64 PEAK Badges"
+    },
+    {
+      "url": "https://peakmaptoday.org/guides/how-the-daily-map-works/",
+      "title": "PEAK Map Today: How the Daily Map Works"
+    },
+    {
+      "url": "https://www.fdaytalk.com/peak-the-roots-update-badges/",
+      "title": "FdayTalk: The Roots Update Badges"
+    },
+    {
+      "url": "https://gamerant.com/peak-how-get-all-achievements/",
+      "title": "GameRant: How to Get All Achievements in PEAK"
+    },
+    {
+      "url": "https://allthings.how/?p=109990",
+      "title": "AllThings.How: The Final Ascent Badges"
+    },
+    {
+      "url": "https://allthings.how/peak-secret-ending-how-to-unlock-the-rule-zero-badge/",
+      "title": "AllThings.How: Rule Zero Badge"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Peak/completiontime",
+      "title": "TrueAchievements: tempo para completar PEAK"
+    },
+    {
+      "url": "https://peak.wiki.gg/wiki/Badge",
+      "title": "PEAK Wiki: Badges"
+    }
+  ]
+}

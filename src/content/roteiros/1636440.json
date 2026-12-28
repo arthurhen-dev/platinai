@@ -1,0 +1,371 @@
+{
+  "appId": 1636440,
+  "name": "SILENT HILL: Townfall",
+  "updatedAt": "2026-12-28",
+  "summary": "São necessárias ao menos duas campanhas completas e partes de outras, entre 15 e 25 horas. Há 17 conquistas perdíveis, porque o jogo não tem seleção de capítulo. As mais difíceis são o final \"Eternidade\" e terminar em menos de 4 horas.",
+  "playthroughs": 2,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Primeira campanha: história",
+      "body": "Jogue no modo História com os enigmas no nível mais fácil, porque a dificuldade não afeta as conquistas. Mate todos os inimigos para o final \"Abandono\" e não salve por telefone. Use as sete armas pedidas antes do fim da parte de Richard.",
+      "achievements": [
+        "ACH_1",
+        "ACH_2",
+        "ACH_3",
+        "ACH_4",
+        "ACH_5",
+        "ACH_6",
+        "ACH_7",
+        "ACH_8",
+        "ACH_9",
+        "ACH_13",
+        "ACH_34",
+        "ACH_25"
+      ],
+      "warnings": [
+        "Não há seleção de capítulo. Salvar por telefone após encontrar Richard anula Rejeitando ajuda."
+      ]
+    },
+    {
+      "title": "Primeira campanha: colecionáveis",
+      "body": "Na mesma campanha, colete tudo antes de avançar: 85 documentos e pistas, 15 cartões-postais, 13 telefones, 7 caixas de recursos e todos os sinais da CRTV. O progresso passa para a campanha seguinte.",
+      "achievements": [
+        "ACH_17",
+        "ACH_18",
+        "ACH_19",
+        "ACH_20",
+        "ACH_21",
+        "ACH_35"
+      ],
+      "warnings": [
+        "As áreas fecham conforme a história avança. Verifique cada uma antes de sair."
+      ]
+    },
+    {
+      "title": "Contagens entre campanhas",
+      "body": "Some estas ações nas duas campanhas: combine itens, distraia inimigos com rádios e garrafas e mate as Viúvas na Torre CEG. O total não é zerado em Novo Jogo+.",
+      "achievements": [
+        "ACH_24",
+        "ACH_28",
+        "ACH_30",
+        "ACH_31",
+        "ACH_32",
+        "ACH_33"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Novo Jogo+ com saves manuais",
+      "body": "Pegue o Machado no capítulo 1 e use saves manuais antes dos arremessos e tiros de precisão. Com Zoe, não use cura nos capítulos 5 e 7. Reúna todos os documentos e evite matar inimigos com Simon para o final \"Justiça\".",
+      "achievements": [
+        "ACH_23",
+        "ACH_29",
+        "ACH_36",
+        "ACH_26",
+        "ACH_27",
+        "ACH_11",
+        "ACH_10"
+      ],
+      "warnings": [
+        "Usar cura com Zoe nos capítulos 5 ou 7 anula Guardando para os Pacientes."
+      ]
+    },
+    {
+      "title": "Finais alternativos",
+      "body": "Em Novo Jogo+, reúna as três moedas, os três livros e o Cartão de Acesso Estranho. Faça um save manual no fim do capítulo 10 e outro no capítulo 15, e recarregue para ver \"Eternidade\", \"Cachorro\" e \"Sci-fi\".",
+      "achievements": [
+        "ACH_12",
+        "ACH_14",
+        "ACH_15"
+      ],
+      "warnings": [
+        "Perder uma moeda, um livro ou o cartão exige recarregar um save anterior ou outra campanha."
+      ]
+    },
+    {
+      "title": "Campanha em menos de 4 horas",
+      "body": "Após o final \"Sci-fi\", inicie outro Novo Jogo+ e pegue a Pistola-3000 no capítulo 1. Com ela e os enigmas já conhecidos, conclua o jogo em menos de 4 horas.",
+      "achievements": [
+        "ACH_22",
+        "ACH_16"
+      ],
+      "warnings": [
+        "Ao recarregar, volte antes ao menu principal: recarregar dentro do jogo não desfaz o tempo contado."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACH_1": {
+      "how": "Obtida ao concluir o capítulo 2, Escape: saia do mundo alternativo do hotel e volte para a praça.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_2": {
+      "how": "Com Simon, resolva o enigma da balança na Clínica Familiar Litorânea, no fim do capítulo 4.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_3": {
+      "how": "Com Zoe, entre no Centro Médico no fim do capítulo 5, \"Turnos\".",
+      "missable": false,
+      "online": false
+    },
+    "ACH_4": {
+      "how": "Com Zoe, resolva todos os enigmas do Centro Médico. Desbloqueada no fim do capítulo 7, \"O Paciente\".",
+      "missable": false,
+      "online": false
+    },
+    "ACH_5": {
+      "how": "Com Simon, resolva o enigma da transfusão no Centro Médico Alternativo, no fim do capítulo 8.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_6": {
+      "how": "Com Simon, monte o dispositivo mecânico no capítulo 10, em Clara Woods, e abra o portão da Torre CEG.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_7": {
+      "how": "Com Richard, pegue o cartão de acesso do CEO no fim do capítulo 13.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_8": {
+      "how": "Com Simon, conclua o último enigma da Instalação Alternativa, no fim do capítulo 15.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_9": {
+      "how": "Com Simon, derrote o Peso, o chefe final, no capítulo 16. O final Sci-fi pula essa luta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_13": {
+      "how": "Na primeira campanha, mate todos os inimigos possíveis com Simon. Cada documento ou pista soma 1 ponto e cada abate de Simon tira 2: termine com menos de 0. Com os 85 documentos e pistas, são pelo menos 43 abates dele.",
+      "missable": true,
+      "when": "Definida na chegada ao final. Fica indisponível na campanha se a pontuação terminar em 0 ou mais.",
+      "online": false
+    },
+    "ACH_34": {
+      "how": "Depois de encontrar Richard e fazer o primeiro save obrigatório, conclua a campanha sem ligar para 100. Os saves automáticos são permitidos. No modo História fica mais simples.",
+      "missable": true,
+      "when": "Fica indisponível na campanha se você salvar por telefone após encontrar Richard.",
+      "online": false
+    },
+    "ACH_25": {
+      "how": "Na mesma campanha, mate um inimigo com cada item da lista. A Espingarda só aparece na parte de Richard, na Torre CEG, por isso use os outros seis antes.",
+      "missable": true,
+      "when": "As sete mortes precisam ocorrer na mesma campanha. Fica indisponível se faltar alguma no fim da parte 5.",
+      "online": false
+    },
+    "ACH_17": {
+      "how": "Ligue para os 13 números assim que encontrá-los e ouça cada chamada até o fim. Nenhum aparece depois da parte 4.",
+      "steps": [
+        "Capítulo 1, praça: 900, 010, 100 e 496 0496 (no mapa turístico).",
+        "Capítulo 3: 496 0244, ao sair do hotel, e 496 0842, após ligar para 946 na praça.",
+        "Capítulo 5, com Zoe: 0163 296 0595 no telefone da casa dela e 496 0103 na casa do Sr. Stewart.",
+        "Capítulo 5: 496 0556, no aviso em frente ao Centro Médico.",
+        "Capítulo 7: 5353, no telefone da recepção.",
+        "Capítulo 10: 946, 496 0112 e 496 0993 (nas pistas do armário), em Clara Woods."
+      ],
+      "missable": true,
+      "when": "Cada número só funciona na área e com o personagem certos. O último aparece no capítulo 10.",
+      "online": false
+    },
+    "ACH_18": {
+      "how": "Obtida no caminho para a coleção completa, ao reunir cerca de 42 dos 85 documentos e pistas. O progresso passa de uma campanha para outra.",
+      "missable": true,
+      "when": "Somente até deixar cada área. O que faltar exige recarregar um save ou outra campanha.",
+      "online": false
+    },
+    "ACH_19": {
+      "how": "Reúna os 85 documentos e pistas das seis partes. Examine mesas, paredes e gavetas antes de cada mudança de capítulo. O jogo não mostra o que falta, então marque cada um em um guia de colecionáveis.",
+      "missable": true,
+      "when": "Somente até deixar cada área. O que faltar exige recarregar um save ou outra campanha.",
+      "online": false
+    },
+    "ACH_20": {
+      "how": "Com Simon, colete os 15 cartões-postais: 4 na parte 1, 2 na parte 2, 3 no Centro Médico Alternativo, 5 em Clara Woods e 1 na sede da CEG, na parte 6.",
+      "missable": true,
+      "when": "Somente até deixar cada área. Colete os 15 na primeira campanha.",
+      "online": false
+    },
+    "ACH_21": {
+      "how": "Com Simon, abra a CRTV sempre que houver interferência e ajuste o canal até a imagem aparecer. Os sinais vão do capítulo 2 ao 15, e o capítulo 10 concentra a maior parte deles.",
+      "missable": true,
+      "when": "Somente até deixar cada área. O último sinal fica no capítulo 15.",
+      "online": false
+    },
+    "ACH_35": {
+      "how": "Abra as 7 caixas azuis. A chave de cada uma fica por perto.",
+      "steps": [
+        "Capítulo 4: apartamento 0/1. Chave na gaveta da cozinha de Jess.",
+        "Capítulo 6: 4º andar do prédio ao sul do Centro Médico. Chave no apartamento 1/1.",
+        "Capítulo 8: Ala S, sala 01. Chave na sala 11 da Ala W.",
+        "Capítulo 10: prédio a nordeste da Atlas Square. Chave no caixa do correio.",
+        "Capítulo 10: escritório dos armários da CEG. Chave na lavanderia.",
+        "Capítulo 15: sala de controle (chave na sala oeste) e sala da porta 621 (chave no canto noroeste do andar inferior)."
+      ],
+      "missable": true,
+      "when": "Somente até deixar cada área. As duas últimas caixas ficam no capítulo 15.",
+      "online": false
+    },
+    "ACH_24": {
+      "how": "Combine itens no inventário 20 vezes. A gaze esterilizada (gaze e álcool) e as bolsas de soro de Simon somam a maior parte. O total passa de uma campanha para outra.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_28": {
+      "how": "Mate todas as Viúvas da parte de Richard, na Torre CEG. Uma campanha tem menos de 30, mas o total é somado entre campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_30": {
+      "how": "Com Simon, entre em um esconderijo, como uma porta na rua ou um armário, e fique nele por 60 segundos seguidos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_31": {
+      "how": "Ligue rádios perto de inimigos 10 vezes. Eles aparecem a partir do capítulo 5: há dois na casa do Sr. Stewart. O total passa de uma campanha para outra.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_32": {
+      "how": "Arremesse garrafas perto de inimigos que ainda não viram você, 20 vezes no total. Comece no capítulo 5, com Zoe. O total passa de uma campanha para outra.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_33": {
+      "how": "No capítulo 5, com um inimigo por perto, bata em um carro com uma arma branca ou jogue nele uma garrafa ou um tijolo. Vans não têm alarme.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_23": {
+      "how": "Em Novo Jogo+, no capítulo 1, passe pelas casas à venda e entre no penúltimo depósito à direita. Com Zoe, há outro no quintal antes da casa do Sr. Stewart, no capítulo 5.",
+      "missable": true,
+      "when": "Somente em Novo Jogo+, no capítulo 1 com Simon ou no capítulo 5 com Zoe.",
+      "online": false
+    },
+    "ACH_29": {
+      "how": "Com Simon, pegue a pistola, salve dentro da loja Pharmacy e use a garrafa que fica depois do portão ao lado. Jogue-a para cima, avance um passo com a mira erguida e atire antes que ela caia. Recarregue se errar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_36": {
+      "how": "Com Zoe, conclua os capítulos 5 e 7 sem usar gaze nem outro item de cura. Em Novo Jogo+, o Machado do quintal antes da casa do Sr. Stewart ajuda nos combates.",
+      "missable": true,
+      "when": "Fica indisponível na campanha se você usar um item de cura nos capítulos 5 ou 7.",
+      "online": false
+    },
+    "ACH_26": {
+      "how": "No capítulo 10, em Clara Woods, faça um save manual e pegue o tijolo perto da cabine telefônica. Da rua depois da Atlas Computers, mire no cadáver parado e use a luz do toldo como referência. Recarregue se errar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_27": {
+      "how": "No capítulo 10, entre no prédio dos armários da CEG e vá ao parquinho. Faça um save manual, fique ao lado do brinquedo e atire com a Sinalizadora na cabeça do cadáver pendurado na luz.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_11": {
+      "how": "Termine com mais de 20 pontos. Cada documento ou pista soma 1, e cada abate de Simon tira 2. Reúna os 85 e evite matar com ele. Não use a cânula para reviver (tira 4) nem cometa erros com o paciente no capítulo 7 (tira 3 cada).",
+      "missable": true,
+      "when": "Definida na chegada ao final. Fica indisponível na campanha com muitos abates de Simon ou poucos documentos.",
+      "online": false
+    },
+    "ACH_10": {
+      "how": "Conclua uma campanha em Novo Jogo+, liberado após os créditos. Qualquer final e qualquer dificuldade servem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_12": {
+      "how": "Termine com 0 a 19 pontos: cada documento ou pista soma 1, e cada abate de Simon tira 2. O jogo não mostra a conta. Com os 85 reunidos, sem reviver nem errar com o paciente, são de 33 a 42 abates.",
+      "steps": [
+        "Conte só os abates de Simon: os de Zoe e Richard aparecem no total, mas não tiram pontos.",
+        "Faça um save manual no fim do capítulo 10, antes do portão da Torre CEG.",
+        "Faça outro no capítulo 15.",
+        "Se sair \"Justiça\", recarregue e mate mais inimigos. Se sair \"Abandono\", recarregue e mate menos."
+      ],
+      "missable": true,
+      "when": "Definida na chegada ao final. Exige pontuação entre 0 e 19.",
+      "online": false
+    },
+    "ACH_14": {
+      "how": "Em Novo Jogo+, coloque as três moedas nos três cofres em forma de cachorro e derrote o chefe final.",
+      "steps": [
+        "Capítulo 1: pegue a Moeda de Bronze nos fundos da loja Video Star e deposite-a na Main Street, antes da loja Pharmacy.",
+        "Capítulo 9: em Clara Woods, vire à direita no cruzamento e pegue a Moeda de Prata no quintal.",
+        "Capítulo 10: com o alicate, entre na lavanderia atrás do correio e deposite a Moeda de Prata.",
+        "Capítulo 15: abra a porta 793 e pegue a Moeda de Ouro no console.",
+        "Deposite-a no fim do corredor após a bifurcação de luzes vermelhas."
+      ],
+      "missable": true,
+      "when": "Somente em Novo Jogo+. Fica indisponível na campanha se você deixar uma das três moedas para trás.",
+      "online": false
+    },
+    "ACH_15": {
+      "how": "Em Novo Jogo+, examine os três Livros Estranhos e use o Cartão de Acesso Estranho no capítulo 15. Este final pula o chefe.",
+      "steps": [
+        "Capítulo 3: livro no quarto da casa de Zoe, à esquerda da cama.",
+        "Capítulo 6: no andar de cima do hotel, aperte os botões da porta, contados da esquerda para a direita e de cima para baixo: 21, 17, 9, 21, 12, 24, 24, 5, 3, 9, 1, 14. Pegue o cartão ao lado da estátua de elefante.",
+        "Capítulo 10: livro na loja a sudoeste da Atlas Square, após a ligação de Richard.",
+        "Capítulo 15: livro na sala atrás da porta 621.",
+        "Após os corredores vermelhos, use o cartão no teclado antes da cena em que Simon arranca o soro."
+      ],
+      "missable": true,
+      "when": "Somente em Novo Jogo+. Fica indisponível na campanha se você perder um livro ou o cartão.",
+      "online": false
+    },
+    "ACH_22": {
+      "how": "Conclua o final Sci-fi e inicie outro Novo Jogo+. No capítulo 1, com Simon, passe pelas casas à venda e pelo portão branco: a arma está sobre a mesa do segundo depósito à direita.",
+      "missable": true,
+      "when": "Somente em um Novo Jogo+ iniciado após o final Sci-fi, no capítulo 1 ou na sala de reuniões com Richard.",
+      "online": false
+    },
+    "ACH_16": {
+      "how": "Em Novo Jogo+, no modo História e com enigmas no nível mais fácil, siga direto aos objetivos. Ative Mostrar Tempo de Jogo nas opções. O relógio para no menu de pausa.",
+      "missable": true,
+      "when": "Fica indisponível na campanha se o tempo de jogo passar de 4 horas.",
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/silent-hill-townfall-trophy-guide-roadmap/",
+      "title": "PowerPyx: Silent Hill Townfall Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/silent-hill-townfall-all-endings-guide/",
+      "title": "PowerPyx: All Endings Guide"
+    },
+    {
+      "url": "https://www.powerpyx.com/silent-hill-townfall-all-phone-number-locations/",
+      "title": "PowerPyx: All Phone Number Locations"
+    },
+    {
+      "url": "https://www.powerpyx.com/silent-hill-townfall-all-resource-container-locations/",
+      "title": "PowerPyx: All Resource Container Locations"
+    },
+    {
+      "url": "https://www.powerpyx.com/silent-hill-townfall-new-game-plus-collectible-locations/",
+      "title": "PowerPyx: New Game Plus Collectible Locations"
+    },
+    {
+      "url": "https://www.keengamer.com/articles/guides/silent-hill-townfall-trophy-list-and-achievements-guide/",
+      "title": "KeenGamer: Trophy List and Achievements Guide"
+    },
+    {
+      "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-every-trophy-and-achievement/",
+      "title": "AllThings.How: How to Unlock Every Trophy and Achievement"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/silent-hill-townfall/",
+      "title": "Nerd Burglars: Silent Hill: Townfall Trophy Guide"
+    },
+    {
+      "url": "https://allthings.how/silent-hill-townfall-how-to-unlock-all-5-endings/",
+      "title": "AllThings.How: All 5 Endings"
+    }
+  ]
+}

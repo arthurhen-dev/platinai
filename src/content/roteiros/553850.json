@@ -1,0 +1,374 @@
+{
+  "appId": 553850,
+  "name": "HELLDIVERS 2",
+  "updatedAt": "2026-12-28",
+  "summary": "São 38 conquistas em 40 a 50 horas, todas em um jogo que exige internet. Não há conquistas perdíveis: qualquer missão pode ser repetida. As mais difíceis são terminar uma missão Extremo sem baixas e extrair de uma missão relâmpago em menos de 6 minutos.",
+  "playthroughs": null,
+  "estHours": 50,
+  "stages": [
+    {
+      "title": "Treino e primeiras missões",
+      "body": "Conclua o treinamento, troque o visual no arsenal e jogue missões curtas contra Insetos e Robôs. Escolha também um planeta em campanha de defesa. Recolha todas as amostras do caminho.",
+      "achievements": [
+        "32",
+        "30",
+        "23",
+        "22",
+        "24",
+        "18",
+        "36",
+        "37",
+        "33",
+        "27",
+        "21"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Esquadrão e extração",
+      "body": "Jogue com pelo menos um amigo para as ações de equipe e para controlar quem embarca na nave. Deixe um jogador fora da nave quando a conquista pedir falha na extração.",
+      "achievements": [
+        "28",
+        "29",
+        "4",
+        "35",
+        "31",
+        "26",
+        "20",
+        "12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Ninhos de Insetos em grande número",
+      "body": "Vá a missões longas contra Insetos, a partir da dificuldade 4 (Challenging). Troque o equipamento conforme a meta: fogo, metralhadora ou bombas de fragmentação.",
+      "achievements": [
+        "34",
+        "17",
+        "5",
+        "10",
+        "11",
+        "13",
+        "38"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Robôs e Hulks",
+      "body": "Em missões Difícil contra Robôs, leve o Autocannon com a mochila de munição. Derrote um Hulk e deixe outro vivo sem os dois braços antes de extrair.",
+      "achievements": [
+        "16",
+        "19"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios em Difícil e Extremo",
+      "body": "Reúna um grupo com comunicação. Use missões de erradicação para a regra sem armas e missões relâmpago contra Robôs para o tempo e para a missão sem baixas.",
+      "achievements": [
+        "2",
+        "1",
+        "3",
+        "8",
+        "6"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Módulos da nave e contagens",
+      "body": "Compre o primeiro nível de cada módulo, complete uma linha inteira e siga jogando até fechar os totais de missões e abates.",
+      "achievements": [
+        "15",
+        "14",
+        "25",
+        "7",
+        "9"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "32": {
+      "how": "Desbloqueada ao terminar o treinamento básico, logo no início do jogo.",
+      "missable": false,
+      "online": true
+    },
+    "30": {
+      "how": "No arsenal, equipe capa, armadura e capacete diferentes dos iniciais. O Warbond gratuito tem peças para isso.",
+      "missable": false,
+      "online": true
+    },
+    "23": {
+      "how": "Escolha um planeta ocupado pelos Insetos no mapa galáctico e jogue uma missão até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "22": {
+      "how": "Escolha um planeta ocupado pelos Robôs no mapa galáctico e jogue uma missão até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "24": {
+      "how": "No mapa galáctico, escolha um planeta com ícone de escudo, que indica campanha de defesa. Jogue uma missão e fique até a tela de resultados.",
+      "missable": false,
+      "online": true
+    },
+    "18": {
+      "how": "Conclua 10 objetivos secundários, marcados em azul no mapa, como estações de radar e torres de transmissão. Eles não aparecem na dificuldade Trivial.",
+      "missable": false,
+      "online": true
+    },
+    "36": {
+      "how": "Recolha 15 amostras comuns, as verdes, e sobreviva até a extração. A quantidade necessária aparece a partir da dificuldade Fácil.",
+      "missable": false,
+      "online": true
+    },
+    "37": {
+      "how": "Escolha um local de pouso no lado escuro do planeta: o cursor mostra uma lua crescente azul. Extraia enquanto ainda for noite.",
+      "missable": false,
+      "online": true
+    },
+    "33": {
+      "how": "Use um rifle com luneta ou o Anti-Materiel Rifle em terreno aberto. Marque o inimigo para ver a distância e atire acima de 100 metros.",
+      "missable": false,
+      "online": true
+    },
+    "27": {
+      "how": "Isole um guerreiro Inseto, não um Scavenger. Deixe-o encostar e atire com a espingarda. Se ele resistir ao primeiro disparo, enfraqueça-o antes.",
+      "missable": false,
+      "online": true
+    },
+    "21": {
+      "how": "Em missão contra Robôs, espere a infantaria lançar uma granada perto de você. Pressione o botão que aparece na tela e lance para longe dos colegas.",
+      "missable": false,
+      "online": true
+    },
+    "28": {
+      "how": "Fique ao lado de um colega ferido e use o estimulante nele quando o comando aparecer. Quem está sem estimulantes avisa por voz.",
+      "missable": false,
+      "online": true
+    },
+    "29": {
+      "how": "Vista a mochila de munição da arma que o colega usa, como o Autocannon ou o Recoilless Rifle. Fique ao lado dele e use o comando de recarga.",
+      "missable": false,
+      "online": true
+    },
+    "4": {
+      "how": "Em Difícil (5) ou acima, leve quatro jogadores à mesma nave. A partida ocorre 20 segundos após o primeiro embarque, então espere todos na rampa.",
+      "missable": false,
+      "online": true
+    },
+    "35": {
+      "how": "Conclua o objetivo principal e fique fora da nave até ela partir com um amigo. Sozinho, deixe o tempo da missão acabar. Não saia pelo menu.",
+      "missable": false,
+      "online": true
+    },
+    "31": {
+      "how": "Em uma missão relâmpago, conclua o objetivo e não chame a nave. Espere o tempo da missão zerar perto do ponto de extração e embarque na nave de emergência.",
+      "steps": [
+        "Reabasteça perto da plataforma.",
+        "Fique atrás de cobertura até 0:00.",
+        "Embarque assim que a nave pousar."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "26": {
+      "how": "Com o propulsor (Jump Pack), salte perto de uma rocha e atire nela com o Grenade Launcher durante a subida. A explosão derruba você. Um golpe corpo a corpo de um colega antes do pouso também funciona.",
+      "missable": false,
+      "online": true
+    },
+    "20": {
+      "how": "Ache um grupo de cogumelos explosivos (Moor Mushrooms) no alto de uma encosta. Fique do lado da descida, de frente para eles, e atire: a explosão arremessa você morro abaixo.",
+      "missable": false,
+      "online": true
+    },
+    "12": {
+      "how": "Vista a armadura DP-40 Hero of the Federation, que dá 50% de chance de sobreviver a dano fatal, e receba um pod em cima de você.",
+      "steps": [
+        "Em uma missão tranquila, chame um Reabastecimento ou arma de apoio em terreno aberto.",
+        "Deite-se sob o ponto de queda.",
+        "Se sobreviver, os quatro membros ficam feridos.",
+        "Use o estimulante somente depois da conquista."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "34": {
+      "how": "A partir da dificuldade 4, siga um Perseguidor até o ninho e feche cada buraco com granadas. Matar o Perseguidor não conta: espere o aviso de objetivo concluído.",
+      "missable": false,
+      "online": true
+    },
+    "17": {
+      "how": "Procure uma operação de Insetos na dificuldade 4 que peça a morte de um Titã Ácido. Leve o Recoilless Rifle, desvie do jato de ácido e mire na cabeça.",
+      "missable": false,
+      "online": true
+    },
+    "5": {
+      "how": "Chame o Reabastecimento sobre um Atropelador comum. A esfera da estratégia gruda no inimigo e o pod segue a posição dele.",
+      "steps": [
+        "Em terreno aberto, deixe o Atropelador passar por você.",
+        "Atordoe o inimigo ou espere ele parar.",
+        "Jogue a esfera nele ou sob as patas.",
+        "Pare de atirar até o pod cair."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "10": {
+      "how": "Em uma missão longa contra Insetos, use o Flamethrower, granadas incendiárias e o Eagle Napalm Airstrike. Queime os inimigos que saem das brechas até somar 100.",
+      "missable": false,
+      "online": true
+    },
+    "11": {
+      "how": "Use a M-105 Stalwart, que tem carregador de 250 balas. Reúna Insetos pequenos em um só caminho e mantenha o gatilho pressionado por pelo menos 150 disparos.",
+      "missable": false,
+      "online": true
+    },
+    "13": {
+      "how": "Contra Insetos, lance a Eagle Cluster Bomb sobre um grupo denso que sai de uma brecha. Os 25 abates precisam vir de um único uso da estratégia.",
+      "missable": false,
+      "online": true
+    },
+    "38": {
+      "how": "Faça 150 abates próprios em uma missão longa contra Insetos. Jogar sozinho evita que colegas fiquem com os abates. Confira o seu número na tela de resultados.",
+      "missable": false,
+      "online": true
+    },
+    "16": {
+      "how": "Contra Robôs, acerte o olho vermelho do Hulk com arma antiblindagem. Outra opção é um colega atrair o Hulk enquanto você atira nas saídas de calor das costas.",
+      "missable": false,
+      "online": true
+    },
+    "19": {
+      "how": "Em Difícil contra Robôs, arranque os dois braços de um Hulk com o Autocannon e extraia sem matá-lo. Combine com o grupo para ninguém atirar nele.",
+      "steps": [
+        "Conclua primeiro o objetivo principal.",
+        "Um colega atrai o Hulk enquanto você mira nos ombros.",
+        "Evite o olho e as costas, que causam a morte.",
+        "Quebre a linha de visão e embarque."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "2": {
+      "how": "Em Difícil (5), escolha a missão de erradicar Insetos com um grupo de amigos. Use somente pistola, granadas, sentinelas e ataques orbitais.",
+      "steps": [
+        "Leve Gatling Sentry, EMS Mortar Sentry, Autocannon Sentry e Orbital Laser.",
+        "Coloque o morteiro atrás de uma cobertura.",
+        "Troque para a pistola a cada reforço, pois o jogo volta à arma principal.",
+        "Um único disparo de arma principal ou de apoio, de qualquer jogador, invalida a missão."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "1": {
+      "how": "Hospede uma missão relâmpago em Extremo (6) contra Robôs com um amigo. Qualquer baixa invalida a tentativa, mesmo com reforço.",
+      "steps": [
+        "Leve Recoilless Rifle, Eagle Airstrike e Orbital Laser.",
+        "Pouse fora do complexo, em ponto alto.",
+        "Um jogador atira e o outro cobre.",
+        "Reabasteça antes de chamar a nave.",
+        "Se alguém morrer, abandone e recomece."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "3": {
+      "how": "Com quatro jogadores, faça uma missão relâmpago de busca e destruição contra Robôs em Extremo (6). O relógio de 12 minutos precisa mostrar mais de 6:00 na decolagem.",
+      "steps": [
+        "Escolha um mapa com bases perto da extração.",
+        "Leve dois Recoilless Rifles com mochila, Eagle Airstrike e Orbital Laser.",
+        "Destrua as fábricas entre 12:00 e 10:00.",
+        "Um jogador chama a nave por volta de 9:00.",
+        "Todos devem estar no ponto de extração até 7:00."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "8": {
+      "how": "Lance seis barragens orbitais no mesmo ponto quase ao mesmo tempo. Três jogadores com duas barragens cada completam a conta. Não é preciso haver inimigos.",
+      "steps": [
+        "Valem as barragens Gatling, Napalm, Walking, 120 mm e 380 mm.",
+        "Cada jogador escolhe duas, como 120 mm e 380 mm.",
+        "Marquem o ponto no mapa e afastem-se.",
+        "Lancem primeiro a de 380 mm e, em seguida, a de 120 mm."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "6": {
+      "how": "Em Difícil (5) ou acima, extraia com 15 amostras raras somadas entre o grupo. Reúna as amostras com quem tem mais chance de sobreviver.",
+      "steps": [
+        "Abra o mapa após o pouso e confira o total de raras.",
+        "Procure os pontos marcados com losango e os contêineres caídos.",
+        "O reforço de amostras aumenta a quantidade encontrada."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "15": {
+      "how": "No terminal de melhorias da nave, compre o primeiro nível de cada módulo. Completar uma linha não conta para as outras.",
+      "missable": false,
+      "online": true
+    },
+    "14": {
+      "how": "Compre todos os níveis de uma única linha de módulos. O Patriotic Administration Center é o mais barato. As superamostras aparecem em Extremo (6) ou acima.",
+      "missable": false,
+      "online": true
+    },
+    "25": {
+      "how": "Jogue 50 missões. A contagem avança junto com a das 100 missões.",
+      "missable": false,
+      "online": true
+    },
+    "7": {
+      "how": "Conclua 100 missões em qualquer dificuldade. As missões relâmpago são as mais curtas.",
+      "missable": false,
+      "online": true
+    },
+    "9": {
+      "how": "Acumule 5.000 abates somando todas as missões. Missões de erradicação e brechas de Insetos concentram mais inimigos.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://nerdburglars.net/trophy-guides/helldivers-2/",
+      "title": "NerdBurglars: Helldivers 2 Trophy Guide"
+    },
+    {
+      "url": "https://helldivers.wiki.gg/wiki/Achievements",
+      "title": "Helldivers Wiki: Achievements"
+    },
+    {
+      "url": "https://gamerguides.com/helldivers-2/guide/trophies-and-achievements/guides/how-to-get-the-that-which-does-not-kill-you-achievement-helldivers-2",
+      "title": "Gamer Guides: That Which Does Not Kill You"
+    },
+    {
+      "url": "https://taserver21.truesteamachievements.com/a2663371/lets-call-it-a-draw-achievement",
+      "title": "TrueSteamAchievements: Let's call it a draw"
+    },
+    {
+      "url": "https://steamcommunity.com/app/553850/discussions/0/4327475551415055884",
+      "title": "Steam: It's the only way to be sure"
+    },
+    {
+      "url": "https://games.gg/helldivers-2/guides/helldivers-2-trophy-guide-full-list-unlock-requirements/",
+      "title": "GAMES.GG: Helldivers 2 Trophy Guide"
+    },
+    {
+      "url": "https://platget.com/guides/helldivers-2-trophy-guide",
+      "title": "PlatGet: Helldivers 2 Trophy Guide"
+    },
+    {
+      "url": "https://knoef.info/trophy-guides/ps5/helldivers-2-trophy-guide/",
+      "title": "Knoef: Helldivers 2 Trophy Guide"
+    },
+    {
+      "url": "https://helldivers.wiki.gg/Bile_Titan",
+      "title": "Helldivers Wiki: Bile Titan"
+    }
+  ]
+}

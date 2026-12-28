@@ -1,0 +1,1009 @@
+{
+  "appId": 240,
+  "name": "Counter-Strike: Source",
+  "updatedAt": "2026-12-28",
+  "summary": "São 147 conquistas, e quase todas podem ser feitas em servidor local com bots. Só uma tem prazo: a dos presentes, disponível apenas em dezembro. As mais demoradas são as 5.000 vitórias, os $50.000.000 e os 1.000 abates por arma. A de clã exige 10 jogadores.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Servidor local com bots",
+      "body": "Crie um servidor local com bots na dificuldade fácil e a Steam conectada. Quase todas as conquistas liberam assim. Os comandos bot_knives_only, bot_pistols_only e bot_snipers_only limitam as armas dos bots e não dependem de sv_cheats. Comece pelas ações simples.",
+      "achievements": [
+        "KILL_ENEMY_LOW",
+        "WIN_ROUNDS_LOW",
+        "GIVE_DAMAGE_LOW",
+        "EARN_MONEY_LOW",
+        "BREAK_WINDOWS",
+        "BREAK_PROPS",
+        "DECAL_SPRAYS",
+        "DONATE_WEAPONS",
+        "NIGHTVISION_DAMAGE",
+        "SURVIVED_HEADSHOT_DUE_TO_HELMET"
+      ],
+      "warnings": [
+        "Não ative sv_cheats: ele bloqueia as conquistas até o servidor ser reiniciado.",
+        "Com a Steam em modo offline, as conquistas não são registradas."
+      ]
+    },
+    {
+      "title": "Bomba e reféns",
+      "body": "Jogue mapas de_ para a bomba e cs_ para os reféns. Alterne as equipes: armar e proteger é tarefa dos Terroristas; desarmar e resgatar, dos Contraterroristas.",
+      "achievements": [
+        "WIN_BOMB_PLANT",
+        "BOMB_PLANT_LOW",
+        "BOMB_DEFUSE_LOW",
+        "BOMB_DEFUSE_CLOSE_CALL",
+        "BOMB_DEFUSE_NEEDED_KIT",
+        "KILL_BOMB_DEFUSER",
+        "WIN_BOMB_DEFUSE",
+        "BOMB_PLANT_IN_25_SECONDS",
+        "RESCUE_HOSTAGES_LOW",
+        "RESCUE_HOSTAGES_MED",
+        "RESCUE_ALL_HOSTAGES",
+        "FAST_HOSTAGE_RESCUE",
+        "KILL_HOSTAGE_RESCUER",
+        "KILLED_DEFUSER_WITH_GRENADE",
+        "BOMB_MULTIKILL",
+        "GOOSE_CHASE",
+        "WIN_BOMB_PLANT_AFTER_RECOVERY",
+        "DEFUSE_DEFENSE",
+        "KILL_BOMB_PICKUP"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Abates especiais",
+      "body": "Faça uma por vez, escolhendo a arma e o ponto do mapa indicados. Corredores longos servem para rifles de precisão; portas e esquinas, para escopeta, faca e granada.",
+      "achievements": [
+        "KILLING_SPREE",
+        "KILL_WITH_OWN_GUN",
+        "KILL_TWO_WITH_ONE_SHOT",
+        "DEAD_GRENADE_KILL",
+        "KILL_ENEMY_LAST_BULLET",
+        "KILLING_SPREE_ENDER",
+        "DAMAGE_NO_KILL",
+        "KILL_LOW_DAMAGE",
+        "KILL_ENEMY_RELOADING",
+        "KILL_ENEMY_BLINDED",
+        "KILL_ENEMIES_WHILE_BLIND",
+        "KILLS_ENEMY_WEAPON",
+        "WIN_KNIFE_FIGHTS_LOW",
+        "WIN_KNIFE_FIGHTS_HIGH",
+        "HIP_SHOT",
+        "KILL_SNIPER_WITH_SNIPER",
+        "KILL_SNIPER_WITH_KNIFE",
+        "KILL_SNIPERS",
+        "KILL_WHEN_AT_LOW_HEALTH",
+        "GRENADE_MULTIKILL",
+        "PISTOL_ROUND_KNIFE_KILL",
+        "KILL_WHILE_IN_AIR",
+        "KILL_ENEMY_IN_AIR",
+        "KILLER_AND_ENEMY_IN_AIR",
+        "KILL_ENEMIES_WHILE_BLIND_HARD",
+        "CAUSE_FRIENDLY_FIRE_WITH_FLASHBANG",
+        "SNIPE_TWO_FROM_SAME_SPOT",
+        "WIN_DUAL_DUEL"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Rodadas e dominação",
+      "body": "Permaneça na mesma partida contra os mesmos bots. Quatro abates seguidos no mesmo inimigo, sem morrer para ele, criam um domínio. As rodadas perfeitas ficam mais simples com poucos adversários.",
+      "achievements": [
+        "DOMINATIONS_LOW",
+        "DOMINATIONS_HIGH",
+        "DOMINATION_OVERKILLS_LOW",
+        "DOMINATION_OVERKILLS_HIGH",
+        "DOMINATION_OVERKILLS_MATCH",
+        "EXTENDED_DOMINATION",
+        "CONCURRENT_DOMINATIONS",
+        "REVENGES_LOW",
+        "REVENGES_HIGH",
+        "WIN_PISTOLROUNDS_LOW",
+        "WIN_PISTOLROUNDS_MED",
+        "WIN_PISTOLROUNDS_HIGH",
+        "LOSSLESS_EXTERMINATION",
+        "FLAWLESS_VICTORY",
+        "FAST_ROUND_WIN",
+        "BLOODLESS_VICTORY",
+        "SILENT_WIN",
+        "WIN_ROUNDS_WITHOUT_BUYING",
+        "KILL_ENEMY_TEAM",
+        "UNSTOPPABLE_FORCE",
+        "LAST_PLAYER_ALIVE",
+        "SURVIVE_MANY_ATTACKS",
+        "SURVIVE_GRENADE",
+        "HEADSHOTS_IN_ROUND",
+        "KILLS_WITH_MULTIPLE_GUNS"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Com amigos e em dezembro",
+      "body": "Reúna amigos da lista da Steam para as conquistas de uniforme, vingança e clã. A dos presentes só libera em dezembro.",
+      "achievements": [
+        "FRIENDS_SAME_UNIFORM",
+        "SAME_UNIFORM",
+        "AVENGE_FRIEND",
+        "WIN_CLAN_MATCH",
+        "IMMOVABLE_OBJECT",
+        "COLLECT_GIFTS"
+      ],
+      "warnings": [
+        "Os presentes só aparecem em dezembro. Fora desse mês, é preciso esperar o ano seguinte."
+      ]
+    },
+    {
+      "title": "100 rodadas em cada mapa",
+      "body": "São 18 mapas e 1.800 vitórias. Complete um mapa por vez e use, em cada um, a arma cuja contagem ainda está aberta.",
+      "achievements": [
+        "WIN_MAP_CS_ASSAULT",
+        "WIN_MAP_CS_COMPOUND",
+        "WIN_MAP_CS_HAVANA",
+        "WIN_MAP_CS_ITALY",
+        "WIN_MAP_CS_MILITIA",
+        "WIN_MAP_CS_OFFICE",
+        "WIN_MAP_DE_AZTEC",
+        "WIN_MAP_DE_CBBLE",
+        "WIN_MAP_DE_CHATEAU",
+        "WIN_MAP_DE_DUST",
+        "WIN_MAP_DE_DUST2",
+        "WIN_MAP_DE_INFERNO",
+        "WIN_MAP_DE_NUKE",
+        "WIN_MAP_DE_PIRANESI",
+        "WIN_MAP_DE_PORT",
+        "WIN_MAP_DE_PRODIGY",
+        "WIN_MAP_DE_TIDES",
+        "WIN_MAP_DE_TRAIN"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Armas e contagens longas",
+      "body": "Feche as armas restantes, alternando as equipes por causa das exclusivas. Depois, continue vencendo rodadas até completar as 5.000 vitórias e os $50.000.000.",
+      "achievements": [
+        "KILL_ENEMY_MED",
+        "KILL_ENEMY_HIGH",
+        "WIN_ROUNDS_MED",
+        "WIN_ROUNDS_HIGH",
+        "GIVE_DAMAGE_MED",
+        "GIVE_DAMAGE_HIGH",
+        "EARN_MONEY_MED",
+        "EARN_MONEY_HIGH",
+        "KILL_ENEMY_DEAGLE",
+        "KILL_ENEMY_USP",
+        "KILL_ENEMY_GLOCK",
+        "KILL_ENEMY_P228",
+        "KILL_ENEMY_ELITE",
+        "KILL_ENEMY_FIVESEVEN",
+        "META_PISTOL",
+        "KILL_ENEMY_AWP",
+        "KILL_ENEMY_AK47",
+        "KILL_ENEMY_M4A1",
+        "KILL_ENEMY_AUG",
+        "KILL_ENEMY_SG552",
+        "KILL_ENEMY_SG550",
+        "KILL_ENEMY_GALIL",
+        "KILL_ENEMY_FAMAS",
+        "KILL_ENEMY_SCOUT",
+        "KILL_ENEMY_G3SG1",
+        "META_RIFLE",
+        "KILL_ENEMY_P90",
+        "KILL_ENEMY_MP5NAVY",
+        "KILL_ENEMY_TMP",
+        "KILL_ENEMY_MAC10",
+        "KILL_ENEMY_UMP45",
+        "META_SMG",
+        "KILL_ENEMY_M3",
+        "KILL_ENEMY_XM1014",
+        "META_SHOTGUN",
+        "KILL_ENEMY_HEGRENADE",
+        "KILL_ENEMY_KNIFE",
+        "KILL_ENEMY_M249",
+        "META_WEAPONMASTER",
+        "HEADSHOTS",
+        "KILL_WITH_EVERY_WEAPON"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "KILL_ENEMY_LOW": {
+      "how": "Mate 25 inimigos em qualquer mapa. Vem nas primeiras partidas.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_ROUNDS_LOW": {
+      "how": "Vença 10 rodadas com qualquer equipe e em qualquer mapa.",
+      "missable": false,
+      "online": false
+    },
+    "GIVE_DAMAGE_LOW": {
+      "how": "Cause 2.500 de dano a inimigos. São cerca de 25 abates.",
+      "missable": false,
+      "online": false
+    },
+    "EARN_MONEY_LOW": {
+      "how": "Some $125.000 ganhos. Abates, objetivos e fim de rodada pagam, e gastar não reduz a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "BREAK_WINDOWS": {
+      "how": "Em cs_office, atire em 14 janelas na mesma rodada. Deixe um bot inimigo vivo para a rodada não acabar e percorra os escritórios.",
+      "missable": false,
+      "online": false
+    },
+    "BREAK_PROPS": {
+      "how": "Em cs_office, use uma escopeta para quebrar 15 objetos na mesma rodada: computadores, telefones, lixeiras, xícaras e vasos contam. Deixe um inimigo vivo para a rodada não acabar.",
+      "missable": false,
+      "online": false
+    },
+    "DECAL_SPRAYS": {
+      "how": "Aplique o spray 100 vezes em paredes ou no chão. Há um intervalo entre os usos, então repita durante as outras contagens.",
+      "missable": false,
+      "online": false
+    },
+    "DONATE_WEAPONS": {
+      "how": "No início da rodada, compre uma arma e largue-a para um aliado recolher. Com dinheiro cheio, repita mais de uma vez por rodada, até 100 doações.",
+      "missable": false,
+      "online": false
+    },
+    "NIGHTVISION_DAMAGE": {
+      "how": "Compre a visão noturna, mantenha-a ligada e cause 5.000 de dano. São cerca de 50 abates. Recompre se morrer.",
+      "missable": false,
+      "online": false
+    },
+    "SURVIVED_HEADSHOT_DUE_TO_HELMET": {
+      "how": "Compre colete com capacete em toda rodada. Desbloqueada quando você sobrevive a um tiro na cabeça por causa do capacete.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_BOMB_PLANT": {
+      "how": "Como Terrorista, arme a bomba em um dos locais marcados e proteja-a até explodir.",
+      "missable": false,
+      "online": false
+    },
+    "BOMB_PLANT_LOW": {
+      "how": "Como Terrorista, arme 100 bombas. A bomba não precisa explodir: o ato de armar já conta.",
+      "missable": false,
+      "online": false
+    },
+    "BOMB_DEFUSE_LOW": {
+      "how": "Como Contraterrorista, compre o kit de desarme em toda rodada e desarme 100 bombas. Contra bots, deixe que armem antes de eliminar o último.",
+      "missable": false,
+      "online": false
+    },
+    "BOMB_DEFUSE_CLOSE_CALL": {
+      "how": "Compre o kit, que reduz o desarme de 10 para 5 segundos, e elimine todos os Terroristas. Comece a desarmar quando faltarem entre 5 e 6 segundos para a explosão.",
+      "missable": false,
+      "online": false
+    },
+    "BOMB_DEFUSE_NEEDED_KIT": {
+      "how": "Compre o kit e elimine os Terroristas. Sem kit, o desarme leva 10 segundos; com ele, 5. Comece quando faltarem de 6 a 9 segundos para a explosão.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_BOMB_DEFUSER": {
+      "how": "Como Terrorista, arme a bomba e esconda-se com visão para ela. Atire no CT que se abaixar para desarmar.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_BOMB_DEFUSE": {
+      "how": "Como Contraterrorista, desarme a bomba até o fim. Elimine os Terroristas próximos antes de começar.",
+      "missable": false,
+      "online": false
+    },
+    "BOMB_PLANT_IN_25_SECONDS": {
+      "how": "Receba a bomba no início da rodada e corra direto ao local mais próximo com a faca na mão. O mapa de_chateau é indicado para isso.",
+      "missable": false,
+      "online": false
+    },
+    "RESCUE_HOSTAGES_LOW": {
+      "how": "Como Contraterrorista, leve 100 reféns à zona de resgate, em mapas com o prefixo cs_. O cs_havana tem mais de uma zona e reduz o trajeto.",
+      "missable": false,
+      "online": false
+    },
+    "RESCUE_HOSTAGES_MED": {
+      "how": "Continue a contagem até 500 reféns. Contra bots, elimine quase toda a equipe inimiga e leve todos os reféns antes do fim da rodada.",
+      "missable": false,
+      "online": false
+    },
+    "RESCUE_ALL_HOSTAGES": {
+      "how": "Elimine os Terroristas, chame todos os reféns e leve-os juntos à zona de resgate. Se um parar no caminho, volte e chame de novo.",
+      "missable": false,
+      "online": false
+    },
+    "FAST_HOSTAGE_RESCUE": {
+      "how": "Corra até os reféns no início da rodada e leve todos à zona de resgate em 90 segundos. Uma rodada de pistolas contra bots fáceis é a melhor chance.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_HOSTAGE_RESCUER": {
+      "how": "Como Terrorista, vigie a zona de resgate com um rifle de precisão e mate o CT que chega com os reféns. Não use granada, para não ferir nenhum.",
+      "missable": false,
+      "online": false
+    },
+    "KILLED_DEFUSER_WITH_GRENADE": {
+      "how": "Como Terrorista, esconda-se perto da bomba com uma Granada Explosiva. Jogue-a quando o CT começar a desarmar. Um inimigo já ferido facilita.",
+      "missable": false,
+      "online": false
+    },
+    "BOMB_MULTIKILL": {
+      "how": "Como Terrorista, arme a bomba e segure o local com um rifle de precisão contra bots fáceis. Deixe cinco inimigos perto dela na hora da explosão.",
+      "missable": false,
+      "online": false
+    },
+    "GOOSE_CHASE": {
+      "how": "Seja o último Terrorista vivo, com a bomba armada. Atire e esconda-se para interromper o CT que desarma, sem matá-lo, até a explosão.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_BOMB_PLANT_AFTER_RECOVERY": {
+      "how": "Espere o Terrorista que leva a bomba morrer, recolha-a, arme-a e proteja até explodir.",
+      "missable": false,
+      "online": false
+    },
+    "DEFUSE_DEFENSE": {
+      "how": "Comece a desarmar com um Terrorista vivo por perto. Quando ele aparecer, pare, mate-o e termine o desarme. Leve o kit para ganhar tempo.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_BOMB_PICKUP": {
+      "how": "Como Contraterrorista, mate quem leva a bomba e vigie o local da queda. Atire em até 3 segundos quando outro Terrorista a recolher.",
+      "missable": false,
+      "online": false
+    },
+    "KILLING_SPREE": {
+      "how": "Contra bots fáceis, espere na saída da área deles com uma M249, uma ES C90 ou um rifle semiautomático. Mate cinco em 15 segundos.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_WITH_OWN_GUN": {
+      "how": "Recolha uma arma que um inimigo largou nesta rodada e mate esse mesmo inimigo com ela. É mais comum na rodada das pistolas, quando a pistola inicial fica no chão.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_TWO_WITH_ONE_SHOT": {
+      "how": "Com o Rifle de Precisão Magnum, espere dois inimigos alinhados em um corredor e acerte ambos com o mesmo tiro.",
+      "missable": false,
+      "online": false
+    },
+    "DEAD_GRENADE_KILL": {
+      "how": "Com pouca vida, jogue uma Granada Explosiva em um grupo já ferido quando estiver prestes a morrer. O abate precisa ocorrer depois da sua morte.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_LAST_BULLET": {
+      "how": "Gaste o carregador até a última bala e mate com ela. A Night Hawk, de 7 tiros, facilita a conta. Rifles de precisão não valem.",
+      "missable": false,
+      "online": false
+    },
+    "KILLING_SPREE_ENDER": {
+      "how": "Mate um inimigo que acabou de eliminar vários dos seus companheiros em sequência. Deixe os bots aliados irem à frente e enfrente quem os derrotou.",
+      "missable": false,
+      "online": false
+    },
+    "DAMAGE_NO_KILL": {
+      "how": "Deixe o inimigo quase morto, com pelo menos 95% de dano, e pare de atirar. Um aliado próximo precisa terminar o abate.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_LOW_DAMAGE": {
+      "how": "Siga seus aliados e atire no inimigo que eles já deixaram quase morto, com menos de 5% de vida.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_RELOADING": {
+      "how": "Espere o inimigo parar de atirar e começar a recarregar, e então ataque. De perto, o som da recarga avisa.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_BLINDED": {
+      "how": "Compre duas granadas de luz por rodada, jogue no grupo inimigo, vire o rosto e atire enquanto estão cegos. São 25 abates no total.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMIES_WHILE_BLIND": {
+      "how": "Jogue uma granada de luz perto de você e de um inimigo e atire na direção dele com a tela branca. Cegueira parcial também conta.",
+      "missable": false,
+      "online": false
+    },
+    "KILLS_ENEMY_WEAPON": {
+      "how": "Mate 100 inimigos com armas recolhidas do chão que pertenciam à outra equipe. Troque a sua pela do primeiro inimigo morto em cada rodada.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_KNIFE_FIGHTS_LOW": {
+      "how": "Mate com a faca um inimigo que também esteja com a faca na mão. Em servidor local, digite bot_knives_only no console para os bots usarem só facas.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_KNIFE_FIGHTS_HIGH": {
+      "how": "Vença 100 duelos em que os dois usam faca. Em servidor local, digite bot_knives_only no console e enfrente uma equipe de bots fáceis. Os abates também contam para Knife Expert.",
+      "missable": false,
+      "online": false
+    },
+    "HIP_SHOT": {
+      "how": "Com um rifle de precisão, encoste em um inimigo e atire sem usar a mira.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_SNIPER_WITH_SNIPER": {
+      "how": "Use um rifle de precisão contra um inimigo que esteja com a mira aberta. Corredores longos, como o meio de Dust2, reúnem esses duelos.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_SNIPER_WITH_KNIFE": {
+      "how": "Localize um inimigo parado com a mira aberta, dê a volta e ataque com a faca pelas costas.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_SNIPERS": {
+      "how": "Mate 100 inimigos com a mira aberta. Em servidor local, digite bot_snipers_only no console para os bots usarem só rifles de precisão e jogue em mapas de corredores longos.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_WHEN_AT_LOW_HEALTH": {
+      "how": "Em servidor local, contra um bot só com faca, use as suas próprias Granadas Explosivas para baixar a vida até 1. Depois, mate o bot de longe.",
+      "missable": false,
+      "online": false
+    },
+    "GRENADE_MULTIKILL": {
+      "how": "Jogue uma Granada Explosiva em três ou mais inimigos juntos e já feridos. A saída da área inicial deles, no começo da rodada, é o melhor ponto.",
+      "missable": false,
+      "online": false
+    },
+    "PISTOL_ROUND_KNIFE_KILL": {
+      "how": "Na primeira rodada da partida, quando todos têm só pistolas, esconda-se atrás de um objeto e ataque com a faca quem estiver armando ou desarmando a bomba.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_WHILE_IN_AIR": {
+      "how": "Pule de uma caixa ou varanda e mate um inimigo próximo antes de tocar o chão. Uma escopeta facilita.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_IN_AIR": {
+      "how": "Mate um inimigo enquanto ele pula ou cai. Vigie pontos em que os bots precisam saltar ou descer de um nível.",
+      "missable": false,
+      "online": false
+    },
+    "KILLER_AND_ENEMY_IN_AIR": {
+      "how": "Pule de um ponto alto quando o inimigo também estiver no ar e atire com uma escopeta. Outra opção é cegar o alvo com uma granada de luz e mirar na cabeça durante o salto.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMIES_WHILE_BLIND_HARD": {
+      "how": "Cegue a si mesmo diante de dois inimigos próximos e use uma arma de carregador grande, como a ES C90 ou a M249, na direção deles.",
+      "missable": false,
+      "online": false
+    },
+    "CAUSE_FRIENDLY_FIRE_WITH_FLASHBANG": {
+      "how": "Crie um servidor local com fogo amigo ativado e muitos bots só com facas (bot_knives_only). Quando as equipes se encontrarem, jogue uma granada de luz: um inimigo cego precisa matar um companheiro dele.",
+      "missable": false,
+      "online": false
+    },
+    "SNIPE_TWO_FROM_SAME_SPOT": {
+      "how": "Escolha um ponto com visão longa, como o meio de Dust2, abra a mira do rifle de precisão e mate dois inimigos sem sair do lugar.",
+      "missable": false,
+      "online": false
+    },
+    "DOMINATIONS_LOW": {
+      "how": "Mate o mesmo inimigo quatro vezes sem que ele mate você. Em partidas com um só bot inimigo, isso leva quatro rodadas.",
+      "missable": false,
+      "online": false
+    },
+    "DOMINATIONS_HIGH": {
+      "how": "Domine 10 inimigos no total. Cada domínio exige quatro abates seguidos no mesmo jogador. O total soma várias partidas.",
+      "missable": false,
+      "online": false
+    },
+    "DOMINATION_OVERKILLS_LOW": {
+      "how": "Depois de dominar um inimigo, mate-o mais uma vez sem morrer para ele.",
+      "missable": false,
+      "online": false
+    },
+    "DOMINATION_OVERKILLS_HIGH": {
+      "how": "Some 100 abates em inimigos que você já domina. Fique muito tempo no mesmo servidor contra os mesmos bots fáceis.",
+      "missable": false,
+      "online": false
+    },
+    "DOMINATION_OVERKILLS_MATCH": {
+      "how": "Na mesma partida, some 10 abates em inimigos já dominados. Aumente o tempo de partida no servidor local e enfrente os mesmos bots.",
+      "missable": false,
+      "online": false
+    },
+    "EXTENDED_DOMINATION": {
+      "how": "Domine um inimigo e mate-o mais quatro vezes sem morrer para ele. São oito abates seguidos no mesmo jogador.",
+      "missable": false,
+      "online": false
+    },
+    "CONCURRENT_DOMINATIONS": {
+      "how": "Mantenha três inimigos dominados ao mesmo tempo, na mesma partida. Jogue contra três ou mais bots fáceis e evite morrer para os já dominados.",
+      "missable": false,
+      "online": false
+    },
+    "REVENGES_LOW": {
+      "how": "Deixe um inimigo matar você quatro vezes seguidas, até aparecer como seu nêmesis, e então mate-o.",
+      "missable": false,
+      "online": false
+    },
+    "REVENGES_HIGH": {
+      "how": "Repita 20 vezes: deixe um inimigo dominar você com quatro abates e mate-o em seguida.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_PISTOLROUNDS_LOW": {
+      "how": "Vença 5 rodadas de pistolas, que são as primeiras de cada partida ou de cada troca de lado.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_PISTOLROUNDS_MED": {
+      "how": "Vença 25 rodadas de pistolas. Configure partidas curtas no servidor local para que a primeira rodada se repita mais vezes.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_PISTOLROUNDS_HIGH": {
+      "how": "Vença 250 rodadas de pistolas. Mantenha partidas curtas no servidor local e troque de mapa sempre para avançar também as vitórias por mapa.",
+      "missable": false,
+      "online": false
+    },
+    "LOSSLESS_EXTERMINATION": {
+      "how": "Mate toda a equipe inimiga sem perder nenhum aliado. Jogue com uma equipe pequena, ou sozinho, contra bots fáceis.",
+      "missable": false,
+      "online": false
+    },
+    "FLAWLESS_VICTORY": {
+      "how": "Mate toda a equipe inimiga sem que ninguém do seu lado perca vida. Jogue sozinho contra poucos bots fáceis e use um rifle de precisão à distância.",
+      "missable": false,
+      "online": false
+    },
+    "FAST_ROUND_WIN": {
+      "how": "Contra 5 ou mais bots fáceis, corra até a área deles em um mapa pequeno e elimine todos em menos de 30 segundos. Compre armas automáticas para a equipe.",
+      "missable": false,
+      "online": false
+    },
+    "BLOODLESS_VICTORY": {
+      "how": "Vença sem que a sua equipe mate ninguém: resgate os reféns, exploda a bomba ou deixe o tempo acabar como Contraterrorista em um mapa de bomba.",
+      "missable": false,
+      "online": false
+    },
+    "SILENT_WIN": {
+      "how": "Contra um único bot fácil, passe a rodada inteira andando com Shift ou agachado com Ctrl, sem correr nem cair de lugares altos. Mate o bot e vença.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_ROUNDS_WITHOUT_BUYING": {
+      "how": "Vença 10 rodadas sem morrer e sem comprar nada. Use a pistola inicial e recolha armas dos inimigos mortos.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_TEAM": {
+      "how": "Contra uma equipe de pelo menos 5 bots fáceis, mate todos sozinho na mesma rodada. Jogue sem bots aliados, se possível.",
+      "missable": false,
+      "online": false
+    },
+    "UNSTOPPABLE_FORCE": {
+      "how": "Crie um servidor local com 10 ou mais bots inimigos na dificuldade fácil e mate 10 na mesma rodada. Uma M249 ou um rifle semiautomático reduz as recargas.",
+      "missable": false,
+      "online": false
+    },
+    "LAST_PLAYER_ALIVE": {
+      "how": "Em uma equipe de 5 ou mais jogadores, fique na área inicial e deixe os bots aliados avançarem. Seja o último da equipe com vida.",
+      "missable": false,
+      "online": false
+    },
+    "SURVIVE_MANY_ATTACKS": {
+      "how": "Com colete e capacete, receba dano de cinco inimigos diferentes na mesma rodada sem morrer. Bots fáceis com pistolas causam pouco dano.",
+      "missable": false,
+      "online": false
+    },
+    "SURVIVE_GRENADE": {
+      "how": "Com colete e vida cheia, receba 80 de dano de granadas inimigas na mesma rodada. Depois, esconda-se até o fim dela.",
+      "missable": false,
+      "online": false
+    },
+    "HEADSHOTS_IN_ROUND": {
+      "how": "Em uma rodada com pelo menos 5 bots fáceis, mate cinco com tiros na cabeça. Use tiros isolados e evite granadas.",
+      "missable": false,
+      "online": false
+    },
+    "KILLS_WITH_MULTIPLE_GUNS": {
+      "how": "Mate cinco inimigos na mesma rodada, cada um com uma arma diferente. Use a principal e a pistola e recolha as armas dos mortos.",
+      "missable": false,
+      "online": false
+    },
+    "FRIENDS_SAME_UNIFORM": {
+      "how": "Entre na mesma equipe com 4 amigos da sua lista da Steam. Todos escolhem o mesmo uniforme e começam uma rodada juntos. Sem mais ninguém na equipe, libera também Dressed to Kill.",
+      "missable": false,
+      "online": true
+    },
+    "SAME_UNIFORM": {
+      "how": "Em uma equipe de pelo menos 5 jogadores, todos escolhem o mesmo uniforme na tela de seleção. Combine com o grupo antes do início da rodada.",
+      "missable": false,
+      "online": false
+    },
+    "AVENGE_FRIEND": {
+      "how": "Jogue na mesma equipe de um amigo da sua lista da Steam. Quando um inimigo matar esse amigo, mate-o antes do fim da rodada.",
+      "missable": false,
+      "online": true
+    },
+    "WIN_CLAN_MATCH": {
+      "how": "Junte 10 jogadores em dois grupos da Steam, um por equipe, e vença a partida. Todos devem usar a etiqueta do seu grupo.",
+      "steps": [
+        "Use grupos da Steam antigos: jogadores relatam que os criados depois de 2015 não funcionam.",
+        "Cada um escolhe a etiqueta em Opções, Multijogador, Avançado.",
+        "Separem as equipes por grupo, sem misturar.",
+        "Joguem até o fim da partida."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "IMMOVABLE_OBJECT": {
+      "how": "Crie um servidor com 10 bots na sua equipe e um amigo na equipe adversária. Ele mata os 10 na mesma rodada, e você o mata em seguida.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_DUAL_DUEL": {
+      "how": "Em servidor local, digite bot_pistols_only no console e jogue como Contraterrorista. Mate um Terrorista com Elites Duplas .40, recolha o par e use-o contra outro que também as tenha. Só os Terroristas compram essa arma.",
+      "missable": false,
+      "online": false
+    },
+    "COLLECT_GIFTS": {
+      "how": "Em dezembro, crie um servidor local com bots no Windows, mate inimigos e recolha três presentes. Cada morte tem 20% de chance de largar um. Servidores Linux não liberam os presentes.",
+      "missable": true,
+      "when": "Somente em dezembro de cada ano, quando os inimigos largam presentes.",
+      "online": false
+    },
+    "WIN_MAP_CS_ASSAULT": {
+      "how": "Crie um servidor local em cs_assault com bots fáceis e vença 100 rodadas. Em cada uma, resgate os reféns como Contraterrorista ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_CS_COMPOUND": {
+      "how": "Crie um servidor local em cs_compound com bots fáceis e vença 100 rodadas. Em cada uma, resgate os reféns como Contraterrorista ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_CS_HAVANA": {
+      "how": "Crie um servidor local em cs_havana com bots fáceis e vença 100 rodadas. Em cada uma, resgate os reféns como Contraterrorista ou elimine a equipe inimiga. Tem mais de uma zona de resgate, bom para somar reféns.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_CS_ITALY": {
+      "how": "Crie um servidor local em cs_italy com bots fáceis e vença 100 rodadas. Em cada uma, resgate os reféns como Contraterrorista ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_CS_MILITIA": {
+      "how": "Crie um servidor local em cs_militia com bots fáceis e vença 100 rodadas. Em cada uma, resgate os reféns como Contraterrorista ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_CS_OFFICE": {
+      "how": "Crie um servidor local em cs_office com bots fáceis e vença 100 rodadas. Em cada uma, resgate os reféns como Contraterrorista ou elimine a equipe inimiga. Quebre aqui também as 14 janelas de Haja Nelas.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_AZTEC": {
+      "how": "Crie um servidor local em de_aztec com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_CBBLE": {
+      "how": "Crie um servidor local em de_cbble com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_CHATEAU": {
+      "how": "Crie um servidor local em de_chateau com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga. É também o mapa indicado para Armação Precoce.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_DUST": {
+      "how": "Crie um servidor local em de_dust com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_DUST2": {
+      "how": "Crie um servidor local em de_dust2 com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga. O corredor do meio serve para as contagens de rifle de precisão.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_INFERNO": {
+      "how": "Crie um servidor local em de_inferno com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_NUKE": {
+      "how": "Crie um servidor local em de_nuke com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_PIRANESI": {
+      "how": "Crie um servidor local em de_piranesi com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_PORT": {
+      "how": "Crie um servidor local em de_port com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_PRODIGY": {
+      "how": "Crie um servidor local em de_prodigy com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_TIDES": {
+      "how": "Crie um servidor local em de_tides com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_MAP_DE_TRAIN": {
+      "how": "Crie um servidor local em de_train com bots fáceis e vença 100 rodadas. Em cada uma, arme ou desarme a bomba, ou elimine a equipe inimiga.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_MED": {
+      "how": "Mate 500 inimigos. Vem durante as contagens de armas.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_HIGH": {
+      "how": "Mate 10.000 inimigos. As contagens de armas somam mais que isso, então esta vem junto com Mestre das Armas.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_ROUNDS_MED": {
+      "how": "Vença 200 rodadas. Vem ao completar os primeiros mapas de 100 rodadas.",
+      "missable": false,
+      "online": false
+    },
+    "WIN_ROUNDS_HIGH": {
+      "how": "Vença 5.000 rodadas. Os 18 mapas somam 1.800; complete o restante enquanto acumula dinheiro e abates.",
+      "missable": false,
+      "online": false
+    },
+    "GIVE_DAMAGE_MED": {
+      "how": "Cause 50.000 de dano a inimigos. Vem durante as contagens de armas.",
+      "missable": false,
+      "online": false
+    },
+    "GIVE_DAMAGE_HIGH": {
+      "how": "Cause 1.000.000 de dano a inimigos, o equivalente a cerca de 10.000 abates. Vem perto de Deus da Guerra.",
+      "missable": false,
+      "online": false
+    },
+    "EARN_MONEY_MED": {
+      "how": "Some $2.500.000 ganhos. Vem durante as vitórias em cada mapa.",
+      "missable": false,
+      "online": false
+    },
+    "EARN_MONEY_HIGH": {
+      "how": "Some $50.000.000 ganhos. É a contagem mais longa: depois das outras, continue vencendo rodadas e cumprindo objetivos, que pagam mais.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_DEAGLE": {
+      "how": "Some 200 abates com a Night Hawk .50c (Desert Eagle). As duas equipes podem comprar. São 7 tiros muito fortes: atire com pausa e mire na cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_USP": {
+      "how": "Some 200 abates com a KM Tactical .45 (USP). É a pistola inicial dos Contraterroristas: use-a na rodada das pistolas e mire na cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_GLOCK": {
+      "how": "Some 200 abates com a 9x19 Sidearm (Glock). É a pistola inicial dos Terroristas. O dano é baixo: chegue perto e atire na cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_P228": {
+      "how": "Some 200 abates com a 228 Compacta (P228). As duas equipes podem comprar. Tem 13 tiros e funciona melhor a média distância.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_ELITE": {
+      "how": "Some 100 abates com as Elites Duplas .40. Só os Terroristas compram. São 30 tiros sem recarregar, bons contra grupos a média distância.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_FIVESEVEN": {
+      "how": "Some 100 abates com a ES Five-Seven. Só os Contraterroristas compram. Tem 20 tiros e boa precisão, mas dano baixo: mire na cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "META_PISTOL": {
+      "how": "Desbloqueada ao completar as 6 conquistas de pistola: Night Hawk, KM Tactical, 9x19 Sidearm, 228 Compacta, Elites Duplas e Five-Seven.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_AWP": {
+      "how": "Some 1.000 abates com o Rifle de Precisão Magnum (AWP). As duas equipes podem comprar. Fique parado em um corredor longo, como o meio de Dust2. É a arma mais forte do jogo.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_AK47": {
+      "how": "Some 1.000 abates com a CV-47 (AK-47). Só os Terroristas compram. De longe, dispare um tiro por vez; a rajada longa espalha muito.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_M4A1": {
+      "how": "Some 1.000 abates com a Maverick M4A1. Só os Contraterroristas compram. Tem dano e precisão altos: use rajadas curtas.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_AUG": {
+      "how": "Some 500 abates com a Bullpup (AUG). Só os Contraterroristas compram. Use a mira para inimigos distantes.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_SG552": {
+      "how": "Some 500 abates com a Krieg 552 (SG 552). Só os Terroristas compram. Use a mira e tiros isolados a longa distância.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_SG550": {
+      "how": "Some 500 abates com a Krieg 550 Commando (SG 550). Só os Contraterroristas compram. É um rifle de precisão semiautomático: vigie a rota dos bots e dispare em sequência.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_GALIL": {
+      "how": "Some 500 abates com a IDF Defender (Galil). Só os Terroristas compram. Tem 35 tiros e preço baixo, boa opção nas rodadas com pouco dinheiro.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_FAMAS": {
+      "how": "Some 500 abates com a Clarion 5.56 (FAMAS). Só os Contraterroristas compram. É barata e tem modo de rajada de 3 tiros, útil à distância.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_SCOUT": {
+      "how": "Some 1.000 abates com a Schmidt Scout. As duas equipes podem comprar. É o rifle de precisão mais barato. Mire na cabeça e evite combate de perto.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_G3SG1": {
+      "how": "Some 500 abates com a D3/AU-1 (G3SG/1). Só os Terroristas compram. É um rifle de precisão semiautomático de 20 tiros: vigie a rota dos bots e dispare em sequência.",
+      "missable": false,
+      "online": false
+    },
+    "META_RIFLE": {
+      "how": "Desbloqueada ao completar as 10 conquistas de rifle, incluindo os quatro rifles de precisão.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_P90": {
+      "how": "Some 1.000 abates com a ES C90 (P90). As duas equipes podem comprar. Tem 50 tiros e rende mais de perto, contra grupos.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_MP5NAVY": {
+      "how": "Some 1.000 abates com a Submetralhadora K&M (MP5). As duas equipes podem comprar. Recarrega rápido e tem boa precisão a curta e média distância.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_TMP": {
+      "how": "Some 500 abates com a Pistola-Metralhadora Schmidt (TMP). Só os Contraterroristas compram. É silenciosa e fraca: ataque de perto e por trás.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_MAC10": {
+      "how": "Some 500 abates com a Ingram Mac-10. Só os Terroristas compram. Dispara rápido e com pouca precisão: use a curta distância.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_UMP45": {
+      "how": "Some 1.000 abates com a K&M UMP45. As duas equipes podem comprar. Tem 25 tiros, boa precisão e cadência lenta: controle a recarga.",
+      "missable": false,
+      "online": false
+    },
+    "META_SMG": {
+      "how": "Desbloqueada ao completar as 5 conquistas de submetralhadora: ES C90, K&M MP5, Schmidt TMP, Mac-10 e UMP45.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_M3": {
+      "how": "Some 200 abates com a Leone Calibre 12 Super (M3). As duas equipes podem comprar. Espere em esquinas e portas: de perto, mata com um ou dois disparos.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_XM1014": {
+      "how": "Some 200 abates com a Leone YG1265 (XM1014). As duas equipes podem comprar. É semiautomática: avance por corredores curtos e dispare em sequência.",
+      "missable": false,
+      "online": false
+    },
+    "META_SHOTGUN": {
+      "how": "Desbloqueada ao completar as conquistas da Leone Calibre 12 Super e da Leone YG1265.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_HEGRENADE": {
+      "how": "Some 500 abates com a Granada Explosiva. Compre uma por rodada e jogue em grupos já feridos ou na saída da área inicial dos bots.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_KNIFE": {
+      "how": "Some 100 abates com a faca. Vem junto com The Bleeding Edge, em servidor local com bots que só usam facas (comando bot_knives_only).",
+      "missable": false,
+      "online": false
+    },
+    "KILL_ENEMY_M249": {
+      "how": "Some 500 abates com a M249. As duas equipes podem comprar. É a arma mais cara e tem 100 tiros. Guarde dinheiro e segure uma entrada, pois ela deixa você lento.",
+      "missable": false,
+      "online": false
+    },
+    "META_WEAPONMASTER": {
+      "how": "Desbloqueada ao completar as conquistas de todas as armas, incluindo M249, Granada Explosiva e faca. Troque de arma assim que cada contagem fechar.",
+      "missable": false,
+      "online": false
+    },
+    "HEADSHOTS": {
+      "how": "Mate 250 inimigos com tiros na cabeça. Mantenha a mira na altura da cabeça e dispare um tiro por vez com a CV-47 ou a Night Hawk.",
+      "missable": false,
+      "online": false
+    },
+    "KILL_WITH_EVERY_WEAPON": {
+      "how": "Mate um inimigo com cada arma do jogo, incluindo faca e granada. Jogue nas duas equipes, pois algumas armas são exclusivas. Vem no caminho de Mestre das Armas.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://counterstrike.fandom.com/wiki/Counter-Strike:_Source_Achievements/Obtaining_tips",
+      "title": "Counter-Strike Wiki: Source Achievements, Obtaining tips"
+    },
+    {
+      "url": "https://counterstrike.fandom.com/wiki/Domination",
+      "title": "Counter-Strike Wiki: Domination"
+    },
+    {
+      "url": "https://strategywiki.org/wiki/Counter-Strike:_Source/Achievements",
+      "title": "StrategyWiki: Counter-Strike: Source Achievements"
+    },
+    {
+      "url": "https://imfdb.org/wiki/Counter-Strike:_Source",
+      "title": "IMFDB: armas de Counter-Strike: Source"
+    },
+    {
+      "url": "https://developer.valvesoftware.com/wiki/Counter-Strike_Source",
+      "title": "Valve Developer Community: Counter-Strike: Source"
+    },
+    {
+      "url": "https://steamcommunity.com/app/240/discussions/0/1867245621476439169",
+      "title": "Steam: CS Source Clan Tag"
+    },
+    {
+      "url": "https://store.steampowered.com/news/4114",
+      "title": "Steam: atualização de 23 de julho de 2010 (Clan Warfare)"
+    },
+    {
+      "url": "https://www.chaptercheats.com/cheats/pc/13445/CounterStrike-Source-Cheats.htm",
+      "title": "ChapterCheats: dicas de conquistas de Counter-Strike: Source"
+    },
+    {
+      "url": "https://www.chaptercheats.com/cheat/pc/13445/counterstrike-source/hint/145028",
+      "title": "ChapterCheats: The Immovable Object"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=239865243",
+      "title": "Guia da comunidade Steam: conquistas com bots"
+    },
+    {
+      "url": "https://en.namu.wiki/w/%EC%B9%B4%EC%9A%B4%ED%84%B0%20%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%81%AC:%20%EC%86%8C%EC%8A%A4/%EB%8F%84%EC%A0%84%20%EA%B3%BC%EC%A0%9C",
+      "title": "NamuWiki: conquistas de Counter-Strike: Source"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3430433039",
+      "title": "Guia da comunidade Steam: Gift Grab"
+    },
+    {
+      "url": "https://forums.alliedmods.net/showthread.php?p=2214349",
+      "title": "AlliedModders: comandos de bots"
+    }
+  ]
+}

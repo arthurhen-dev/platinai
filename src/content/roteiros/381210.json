@@ -1,0 +1,2175 @@
+{
+  "appId": 381210,
+  "name": "Dead by Daylight",
+  "updatedAt": "2026-12-28",
+  "summary": "São 318 conquistas, todas em partidas públicas online. Os Adeptos exigem ter 93 personagens, muitos vendidos em capítulos à parte. Só o jogo base leva de 200 a 300 horas, e as contagens dos capítulos somam centenas a mais. Há uma perdível, Boas Festas, ligada a eventos sazonais. A mais demorada é a de 250 golpes de proteção.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Primeiras partidas e Teia de Sangue",
+      "body": "Escolha um sobrevivente e um Assassino principais e gaste neles os pontos de sangue. As divisões reiniciam todo dia 13, por isso comece a busca por Iridescente I logo depois. Partidas personalizadas com amigos não liberam conquistas.",
+      "achievements": [
+        "ACH_BLOODWEB_LVL10",
+        "ACH_BLOODWEB_LVL50",
+        "ACH_BLOODWEB_1M_PTS",
+        "ACH_CAMPER_RANK10",
+        "ACH_CAMPER_RANK05",
+        "ACH_CAMPER_RANK01",
+        "ACH_RANKING",
+        "ACH_SLASHER_RANK10",
+        "ACH_SLASHER_RANK05",
+        "ACH_SLASHER_RANK01",
+        "ACH_BURN_ULTRARARE_OFFERING",
+        "ACH_FULLLOADOUT_CAMPER",
+        "ACH_FULLLOADOUT_SLASHER",
+        "ACH_PERK_LVL3",
+        "ACH_PRESTIGE_LVL1",
+        "ACH_PRESTIGE_LVL2",
+        "ACH_PRESTIGE_LVL3",
+        "ACH_PRESTIGE_LVL3_100",
+        "ACH_WE2017_3"
+      ],
+      "warnings": [
+        "Boas Festas depende das Caixas Misteriosas, que só aparecem na Teia de Sangue durante eventos sazonais."
+      ]
+    },
+    {
+      "title": "Adeptos: sobreviventes",
+      "body": "Use as três vantagens exclusivas de cada personagem, citadas aqui pelo nome em inglês, e nenhuma outra. Itens, complementos e oferendas são permitidos. Vale sair pelo portão ou pela escotilha. Compre os personagens que faltarem.",
+      "achievements": [
+        "ACH_UNLOCK_JACK_PERKS",
+        "ACH_UNLOCK_DWIGHT_PERKS",
+        "ACH_UNLOCK_CLAUDETTE_PERKS",
+        "ACH_UNLOCK_MEG_PERKS",
+        "ACH_USE_NEA_PERKS",
+        "ACH_DLC3_SURVIVOR_3",
+        "SURVIVOR7_ACHIEVEMENT_3",
+        "ACH_DLC4_SURVIVOR_3",
+        "ACH_DLC5_SURVIVOR_3",
+        "ACH_DLC7_SURVIVOR_3",
+        "ACH_DLC8_SURVIVOR_3",
+        "ACH_DLC9_SURVIVOR_3",
+        "ACH_CHAPTER9_SURVIVOR_3",
+        "ACH_CHAPTER10_SURVIVOR_3",
+        "ACH_CHAPTER11_SURVIVOR_3",
+        "ACH_CHAPTER12_SURVIVOR_3",
+        "ACH_CHAPTER14_SURVIVOR_3",
+        "NEW_ACHIEVEMENT_146_31",
+        "ACH_CHAPTER16_SURVIVOR_3",
+        "ACH_CHAPTER17_SURVIVOR_3",
+        "ACH_CHAPTER18_SURVIVOR_3",
+        "ACH_CHAPTER19_SURVIVOR_3",
+        "ACH_CHAPTER20_SURVIVOR_2",
+        "ACH_CHAPTER20_SURVIVOR_3",
+        "NEW_ACHIEVEMENT_211_3",
+        "ACH_CHAPTER22_SURVIVOR_3",
+        "NEW_ACHIEVEMENT_211_15",
+        "NEW_ACHIEVEMENT_211_21",
+        "NEW_ACHIEVEMENT_211_26_NAME",
+        "NEW_ACHIEVEMENT_211_27_NAME",
+        "NEW_ACHIEVEMENT_245_1",
+        "NEW_ACHIEVEMENT_245_6",
+        "NEW_ACHIEVEMENT_245_7",
+        "NEW_ACHIEVEMENT_245_13",
+        "NEW_ACHIEVEMENT_245_17",
+        "NEW_ACHIEVEMENT_245_23",
+        "NEW_ACHIEVEMENT_245_29",
+        "NEW_ACHIEVEMENT_280_3",
+        "NEW_ACHIEVEMENT_280_10",
+        "NEW_ACHIEVEMENT_280_13",
+        "NEW_ACHIEVEMENT_280_19",
+        "NEW_ACHIEVEMENT_280_25",
+        "NEW_ACHIEVEMENT_280_31",
+        "NEW_ACHIEVEMENT_312_4",
+        "NEW_ACHIEVEMENT_312_5",
+        "NEW_ACHIEVEMENT_312_11",
+        "NEW_ACHIEVEMENT_312_22",
+        "NEW_ACHIEVEMENT_312_23",
+        "NEW_ACHIEVEMENT_312_26",
+        "NEW_ACHIEVEMENT_334_1",
+        "NEW_ACHIEVEMENT_334_8",
+        "NEW_ACHIEVEMENT_334_15"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Adeptos: Assassinos",
+      "body": "Sacrifique os quatro em ganchos usando somente as três vantagens exclusivas. Complementos e oferendas são permitidos. Ninguém pode sair, nem pela escotilha: com dois vivos, deixe um no chão até achar o outro. Evite mortes por sangramento, porque há relatos de que não contam.",
+      "achievements": [
+        "ACH_UNLOCK_CHUCKLES_PERKS",
+        "ACH_UNLOCKBANSHEE_PERKS",
+        "ACH_UNLOCKHILLBILY_PERKS",
+        "ACH_DLC1_KILLER_3",
+        "ACH_DLC3_KILLER_3",
+        "ACH_DLC4_KILLER_3",
+        "ACH_DLC5_KILLER_3",
+        "ACH_DLC6_KILLER_3",
+        "ACH_DLC7_KILLER_3",
+        "ACH_DLC8_KILLER_3",
+        "ACH_DLC9_KILLER_3",
+        "ACH_CHAPTER9_KILLER_3",
+        "ACH_CHAPTER10_KILLER_3",
+        "ACH_CHAPTER11_KILLER_3",
+        "ACH_CHAPTER12_KILLER_3",
+        "ACH_CHAPTER14_KILLER_3",
+        "NEW_ACHIEVEMENT_146_28",
+        "ACH_CHAPTER16_KILLER_3",
+        "ACH_CHAPTER17_KILLER_3",
+        "ACH_CHAPTER18_KILLER_3",
+        "ACH_CHAPTER19_KILLER_3",
+        "ACH_CHAPTER20_KILLER_3",
+        "ACH_CHAPTER22_KILLER_3",
+        "NEW_ACHIEVEMENT_211_12",
+        "NEW_ACHIEVEMENT_211_18",
+        "NEW_ACHIEVEMENT_211_24_NAME",
+        "NEW_ACHIEVEMENT_211_30",
+        "NEW_ACHIEVEMENT_245_4",
+        "NEW_ACHIEVEMENT_245_10",
+        "NEW_ACHIEVEMENT_245_20",
+        "NEW_ACHIEVEMENT_280_0",
+        "NEW_ACHIEVEMENT_280_7",
+        "NEW_ACHIEVEMENT_280_16",
+        "NEW_ACHIEVEMENT_280_22",
+        "NEW_ACHIEVEMENT_280_28",
+        "NEW_ACHIEVEMENT_312_2",
+        "NEW_ACHIEVEMENT_312_8",
+        "NEW_ACHIEVEMENT_312_20",
+        "NEW_ACHIEVEMENT_312_29",
+        "NEW_ACHIEVEMENT_334_4",
+        "NEW_ACHIEVEMENT_334_12"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Geradores de cada mapa",
+      "body": "Queime a oferenda do mapa desejado e procure o gerador indicado logo no início. Se outra pessoa estiver nele, ajude a terminar. Saia de preferência pelo portão.",
+      "achievements": [
+        "ACH_NOBLOOD_ASYLUM",
+        "ACH_2NDFLOORREPAIR_ASYLUM",
+        "ACH_DLC3_SURVIVOR_1",
+        "ACH_DLC5_SURVIVOR_1",
+        "ACH_DLC8_SURVIVOR_2",
+        "ACH_DLC9_SURVIVOR_1",
+        "ACH_CHAPTER9_SURVIVOR_1",
+        "ACH_CHAPTER10_SURVIVOR_2",
+        "ACH_CHAPTER11_SURVIVOR_2",
+        "ACH_CHAPTER13_SURVIVOR_1",
+        "ACH_CHAPTER14_SURVIVOR_1",
+        "NEW_ACHIEVEMENT_146_29",
+        "ACH_CHAPTER16_SURVIVOR_1",
+        "ACH_CHAPTER20_SURVIVOR_1",
+        "ACH_CHAPTER22_SURVIVOR_2",
+        "NEW_ACHIEVEMENT_211_19",
+        "NEW_ACHIEVEMENT_211_25_NAME",
+        "NEW_ACHIEVEMENT_211_31",
+        "NEW_ACHIEVEMENT_245_5",
+        "NEW_ACHIEVEMENT_245_11",
+        "NEW_ACHIEVEMENT_245_21",
+        "NEW_ACHIEVEMENT_280_1",
+        "NEW_ACHIEVEMENT_280_4",
+        "NEW_ACHIEVEMENT_280_8",
+        "NEW_ACHIEVEMENT_312_3"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Sobrevivente: feitos e contagens",
+      "body": "Agrupe conquistas por conjunto de vantagens: um para resgates, um para cura e outro para perseguição. As contagens somam entre partidas públicas.",
+      "achievements": [
+        "ACH_HOOKED_ESCAPE",
+        "ACH_50_ESCAPES",
+        "ACH_ESCAPE_KO",
+        "ACH_HATCH_ESCAPE",
+        "ACH_4CAMPERS_ESCAPE",
+        "ACH_HEALDYING_OR_UNHOOK",
+        "ACH_HEALDYING_OR_UNHOOK_POSTEXIT",
+        "ACH_HEAL",
+        "ACH_REPAIR",
+        "ACH_SKILL_CHECK",
+        "ACH_CAMPER_MAXSCORE_BYCAT",
+        "ACH_EQUIPANDESCAPE_ULTRARARE",
+        "ACH_ESCAPE_WITH_ITEM",
+        "ACH_ESCAPE_WITH_ITEM_FROM",
+        "ACH_DLC2_SURVIVOR_1",
+        "ACH_DLC2_SURVIVOR_2",
+        "ACH_DLC2_SURVIVOR_3",
+        "ACH_DLC3_SURVIVOR_2",
+        "SURVIVOR7_ACHIEVEMENT_1",
+        "SURVIVOR7_ACHIEVEMENT_2",
+        "ACH_DLC4_SURVIVOR_1",
+        "ACH_DLC4_SURVIVOR_2",
+        "ACH_DLC5_SURVIVOR_2",
+        "ACH_DLC7_SURVIVOR_1",
+        "ACH_DLC7_SURVIVOR_2",
+        "ACH_WE2017_2",
+        "ACH_DLC8_SURVIVOR_1",
+        "ACH_DLC9_SURVIVOR_2",
+        "ACH_CHAPTER9_SURVIVOR_2",
+        "ACH_CHAPTER10_SURVIVOR_1",
+        "ACH_CHAPTER11_SURVIVOR_1",
+        "ACH_CHAPTER12_SURVIVOR_1",
+        "ACH_CHAPTER12_SURVIVOR_2",
+        "ACH_CHAPTER13_SURVIVOR_2",
+        "ACH_CHAPTER13_SURVIVOR_3",
+        "ACH_CHAPTER14_SURVIVOR_2",
+        "NEW_ACHIEVEMENT_146_30",
+        "ACH_CHAPTER16_SURVIVOR_2",
+        "ACH_CHAPTER17_SURVIVOR_1",
+        "ACH_CHAPTER17_SURVIVOR_2",
+        "ACH_CHAPTER18_SURVIVOR_1",
+        "ACH_CHAPTER18_SURVIVOR_2",
+        "ACH_CHAPTER19_SURVIVOR_1",
+        "ACH_CHAPTER19_SURVIVOR_2",
+        "NEW_ACHIEVEMENT_211_1",
+        "NEW_ACHIEVEMENT_211_2",
+        "ACH_CHAPTER22_SURVIVOR_1",
+        "NEW_ACHIEVEMENT_211_13",
+        "NEW_ACHIEVEMENT_211_14",
+        "NEW_ACHIEVEMENT_211_20",
+        "NEW_ACHIEVEMENT_245_0",
+        "NEW_ACHIEVEMENT_245_12",
+        "NEW_ACHIEVEMENT_245_15",
+        "NEW_ACHIEVEMENT_245_16",
+        "NEW_ACHIEVEMENT_245_22",
+        "NEW_ACHIEVEMENT_245_27",
+        "NEW_ACHIEVEMENT_245_28",
+        "NEW_ACHIEVEMENT_280_2",
+        "NEW_ACHIEVEMENT_280_9",
+        "NEW_ACHIEVEMENT_280_11",
+        "NEW_ACHIEVEMENT_280_12",
+        "NEW_ACHIEVEMENT_280_17",
+        "NEW_ACHIEVEMENT_280_18",
+        "NEW_ACHIEVEMENT_280_23",
+        "NEW_ACHIEVEMENT_280_24",
+        "NEW_ACHIEVEMENT_280_29",
+        "NEW_ACHIEVEMENT_280_30",
+        "NEW_ACHIEVEMENT_312_9",
+        "NEW_ACHIEVEMENT_312_10",
+        "NEW_ACHIEVEMENT_312_21",
+        "NEW_ACHIEVEMENT_312_24",
+        "NEW_ACHIEVEMENT_312_25",
+        "NEW_ACHIEVEMENT_312_31",
+        "NEW_ACHIEVEMENT_334_6",
+        "NEW_ACHIEVEMENT_334_7",
+        "NEW_ACHIEVEMENT_334_9",
+        "NEW_ACHIEVEMENT_334_13",
+        "NEW_ACHIEVEMENT_334_14",
+        "NEW_ACHIEVEMENT_334_16"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Assassino: poderes",
+      "body": "Jogue algumas partidas seguidas com o mesmo Assassino até fechar a contagem do poder dele. Faça junto o Adepto, quando os números permitirem.",
+      "achievements": [
+        "ACH_100_PICKUP_TRAPPED",
+        "ACH_100_CHASE_INVISIBLE",
+        "ACH_100_CHAINSAW",
+        "ACH_DLC1_KILLER_1",
+        "ACH_DLC1_KILLER_2",
+        "ACH_DLC3_KILLER_1",
+        "ACH_DLC3_KILLER_2",
+        "ACH_DLC4_KILLER_1",
+        "ACH_DLC4_KILLER_2",
+        "ACH_DLC5_KILLER_1",
+        "ACH_DLC5_KILLER_2",
+        "ACH_DLC6_KILLER_1",
+        "ACH_DLC7_KILLER_1",
+        "ACH_DLC8_KILLER_1",
+        "ACH_DLC9_KILLER_2",
+        "ACH_CHAPTER9_KILLER_2",
+        "ACH_CHAPTER10_KILLER_2",
+        "ACH_CHAPTER11_KILLER_2",
+        "ACH_CHAPTER12_KILLER_2",
+        "ACH_CHAPTER14_KILLER_2",
+        "NEW_ACHIEVEMENT_146_26",
+        "ACH_CHAPTER16_KILLER_1",
+        "ACH_CHAPTER17_KILLER_1",
+        "ACH_CHAPTER18_KILLER_1",
+        "ACH_CHAPTER19_KILLER_1",
+        "ACH_CHAPTER20_KILLER_1",
+        "ACH_CHAPTER22_KILLER_1",
+        "NEW_ACHIEVEMENT_211_10",
+        "NEW_ACHIEVEMENT_211_16",
+        "NEW_ACHIEVEMENT_211_22_NAME",
+        "NEW_ACHIEVEMENT_211_28",
+        "NEW_ACHIEVEMENT_245_2",
+        "NEW_ACHIEVEMENT_245_8",
+        "NEW_ACHIEVEMENT_245_18",
+        "NEW_ACHIEVEMENT_245_30",
+        "NEW_ACHIEVEMENT_280_5",
+        "NEW_ACHIEVEMENT_280_6",
+        "NEW_ACHIEVEMENT_280_15",
+        "NEW_ACHIEVEMENT_280_21",
+        "NEW_ACHIEVEMENT_280_26",
+        "NEW_ACHIEVEMENT_312_0",
+        "NEW_ACHIEVEMENT_312_6",
+        "NEW_ACHIEVEMENT_312_18",
+        "NEW_ACHIEVEMENT_312_27",
+        "NEW_ACHIEVEMENT_334_2",
+        "NEW_ACHIEVEMENT_334_5",
+        "NEW_ACHIEVEMENT_334_10"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Assassino: feitos e contagens",
+      "body": "Estas valem com qualquer Assassino. Monte as vantagens em torno de uma ou duas metas por vez e deixe os 1.000 sacrifícios se acumularem.",
+      "achievements": [
+        "ACH_SACRIFICE_4_SURVIVORS_IAM",
+        "ACH_SACRIFICE_100_CAMPERS",
+        "ACH_SACRIFICE_1000_CAMPERS",
+        "ACH_KILL_1_CAMPER",
+        "ACH_KILL_4_CAMPERS_IAM",
+        "ACH_KILL_25_CAMPERS",
+        "ACH_SLASHER_MAXSCORE_BYCAT",
+        "ACH_10K_POINTS_ONECATEGORY",
+        "ACH_DLC2_KILLER_1",
+        "ACH_DLC2_KILLER_2",
+        "ACH_DLC2_KILLER_3",
+        "ACH_DLC6_KILLER_2",
+        "ACH_DLC7_KILLER_2",
+        "ACH_WE2017_1",
+        "ACH_DLC8_KILLER_2",
+        "ACH_DLC9_KILLER_1",
+        "ACH_CHAPTER9_KILLER_1",
+        "ACH_CHAPTER10_KILLER_1",
+        "ACH_CHAPTER11_KILLER_1",
+        "ACH_CHAPTER12_KILLER_1",
+        "ACH_CHAPTER13_KILLER_1",
+        "ACH_CHAPTER13_KILLER_2",
+        "ACH_CHAPTER13_KILLER_3",
+        "ACH_CHAPTER14_KILLER_1",
+        "NEW_ACHIEVEMENT_146_27",
+        "ACH_CHAPTER16_KILLER_2",
+        "ACH_CHAPTER17_KILLER_2",
+        "ACH_CHAPTER18_KILLER_2",
+        "ACH_CHAPTER19_KILLER_2",
+        "ACH_CHAPTER20_KILLER_2",
+        "ACH_CHAPTER21_KILLER_1",
+        "ACH_CHAPTER21_KILLER_2",
+        "ACH_CHAPTER21_KILLER_3",
+        "ACH_CHAPTER22_KILLER_2",
+        "NEW_ACHIEVEMENT_211_11",
+        "NEW_ACHIEVEMENT_211_17",
+        "NEW_ACHIEVEMENT_211_23_NAME",
+        "NEW_ACHIEVEMENT_211_29",
+        "NEW_ACHIEVEMENT_245_3",
+        "NEW_ACHIEVEMENT_245_9",
+        "NEW_ACHIEVEMENT_245_19",
+        "NEW_ACHIEVEMENT_245_24",
+        "NEW_ACHIEVEMENT_245_25",
+        "NEW_ACHIEVEMENT_245_26",
+        "NEW_ACHIEVEMENT_245_31",
+        "NEW_ACHIEVEMENT_280_14",
+        "NEW_ACHIEVEMENT_280_20",
+        "NEW_ACHIEVEMENT_280_27",
+        "NEW_ACHIEVEMENT_312_1",
+        "NEW_ACHIEVEMENT_312_7",
+        "NEW_ACHIEVEMENT_312_19",
+        "NEW_ACHIEVEMENT_312_28",
+        "NEW_ACHIEVEMENT_312_30",
+        "NEW_ACHIEVEMENT_334_3",
+        "NEW_ACHIEVEMENT_334_11"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_SACRIFICE_4_SURVIVORS_IAM": {
+      "how": "Sacrifique os quatro em ganchos na mesma partida. Com dois vivos, deixe um no chão enquanto procura o outro, para que a escotilha não apareça.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SACRIFICE_100_CAMPERS": {
+      "how": "Some 100 sacrifícios em ganchos. As vitórias dos Adeptos, com quatro cada, já cobrem o total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SACRIFICE_1000_CAMPERS": {
+      "how": "Some 1.000 sacrifícios em ganchos. Com dois por partida, são cerca de 500 partidas, por isso deixe acumular enquanto faz as outras.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KILL_1_CAMPER": {
+      "how": "Sacrifício em gancho não conta: a morte precisa ser pelas suas mãos. Derrube o último sobrevivente da partida e execute-o no chão. Essa execução é liberada para todos os Assassinos, sem oferenda.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_KILL_4_CAMPERS_IAM": {
+      "how": "Mate os quatro com as próprias mãos na mesma partida, com a oferenda Ebony Memento Mori.",
+      "steps": [
+        "Queime a Ebony Memento Mori; a Ivory só vale para uma pessoa.",
+        "Enganche cada sobrevivente duas vezes.",
+        "Na terceira queda, execute no chão em vez de enganchar.",
+        "Com dois vivos, deixe um caído até achar o outro.",
+        "O último pode ser executado mesmo sem os dois ganchos."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_KILL_25_CAMPERS": {
+      "how": "Some 25 execuções com as próprias mãos. Execute o último sobrevivente de cada partida, o que não exige oferenda. Ebony Memento Mori e poderes com execução própria, como os do Carrasco e da Onryō, aceleram.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_100_PICKUP_TRAPPED": {
+      "how": "Com o Caçador, esconda armadilhas em grama alta, atrás de janelas e ao lado de barricadas. Pegue no colo quem ficar preso, em vez de atacar, 100 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_100_CHASE_INVISIBLE": {
+      "how": "Com o Espectro, chegue camuflado, toque o sino ao lado do alvo e ataque assim que reaparecer. Conta 100 ataques surpresa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_100_CHAINSAW": {
+      "how": "Com o Caipira, acerte 100 investidas da motosserra. Ligue-a em linha reta, longe de obstáculos, ou quando o alvo estiver preso no pulo de uma janela.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HOOKED_ESCAPE": {
+      "how": "Solte-se sozinho do gancho e escape pelo portão na mesma partida. Deliverance, de Adam, garante a soltura se você já tiver salvado alguém.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_50_ESCAPES": {
+      "how": "Escape 100 vezes, pelo portão ou pela escotilha. As conquistas de Adeptos e de mapas já somam dezenas de fugas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ESCAPE_KO": {
+      "how": "Com o portão aberto, fique perto da linha de saída e leve o golpe que derruba você ali. Rasteje até o lado de fora antes que o Assassino o pegue.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HATCH_ESCAPE": {
+      "how": "A escotilha se abre quando você é o último sobrevivente. Procure o ruído de vento com vozes e entre antes que o Assassino a feche.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_4CAMPERS_ESCAPE": {
+      "how": "A escotilha só aparece, já aberta, quando resta um sobrevivente. A chave serve para reabri-la depois que o Assassino a fecha.",
+      "steps": [
+        "Equipe uma Skeleton Key ou Dull Key e guarde as cargas.",
+        "Seja o último sobrevivente vivo.",
+        "Siga o ruído de vento com vozes; Left Behind, de Bill, mostra a escotilha a até 32 metros.",
+        "Espere escondido até o Assassino fechá-la e se afastar.",
+        "Use a chave ao lado dela por cerca de 2,5 segundos e entre."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_HEALDYING_OR_UNHOOK": {
+      "how": "Tire do gancho 50 sobreviventes, com o Assassino longe para o resgate ser seguro. Borrowed Time, de Bill, protege a pessoa por mais tempo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HEALDYING_OR_UNHOOK_POSTEXIT": {
+      "how": "Com o último gerador pronto e um portão já aberto, salve alguém do gancho. Leve Borrowed Time para proteger a pessoa na fuga.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_HEAL": {
+      "how": "Leve um kit médico em todas as partidas e cure quem estiver ferido. Botany Knowledge, de Claudette, deixa a cura 50% mais rápida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_REPAIR": {
+      "how": "O progresso soma frações: dois geradores reparados pela metade valem um. Repare em dupla com Prove Thyself, de Dwight.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SKILL_CHECK": {
+      "how": "Acerte 500 testes, que surgem ao reparar, curar e se soltar do Assassino. Hyperfocus, de Rebecca, aumenta a frequência deles.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CAMPER_MAXSCORE_BYCAT": {
+      "how": "Faça um pouco de tudo na mesma partida para passar de 5.000 em cada categoria.",
+      "steps": [
+        "Repare pelo menos dois geradores.",
+        "Cure e desenganche colegas.",
+        "Seja perseguido, pule janelas e atordoe o Assassino.",
+        "Escape no final."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_SLASHER_MAXSCORE_BYCAT": {
+      "how": "Passe de 5.000 em todas as categorias na mesma partida, sem terminar cedo demais.",
+      "steps": [
+        "Fira e derrube todos.",
+        "Use o poder do Assassino o tempo todo.",
+        "Persiga e encontre alvos diferentes.",
+        "Enganche cada um mais de uma vez e chute geradores."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_10K_POINTS_ONECATEGORY": {
+      "how": "Passe de 8.000 pontos em uma categoria. Como sobrevivente, repare geradores sem parar; como Assassino, fira e enganche muitas vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BLOODWEB_LVL10": {
+      "how": "Gaste pontos de sangue na Teia de Sangue de um único personagem até o nível 10. Concentre tudo nele em vez de dividir.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BLOODWEB_LVL50": {
+      "how": "Continue na Teia de Sangue do mesmo personagem até o nível 25. Oferendas que aumentam os pontos de sangue aceleram o processo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BLOODWEB_1M_PTS": {
+      "how": "Conta todo ponto de sangue recebido, mesmo o já gasto. Partidas, missões e a recompensa mensal de divisão somam.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CAMPER_RANK10": {
+      "how": "Ganhe insígnias (pips) como sobrevivente: reparar, curar, resgatar e fugir na mesma partida rende mais. As divisões reiniciam todo dia 13.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CAMPER_RANK05": {
+      "how": "Continue somando insígnias até Ouro I. De Prata em diante, cada divisão pede 5. Comece logo após o dia 13, quando tudo reinicia.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CAMPER_RANK01": {
+      "how": "Chegue a Iridescente I antes do dia 13, quando as divisões reiniciam. Partidas completas, com reparos, resgates e perseguições, podem dar 2 insígnias de uma vez.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_RANKING": {
+      "how": "Ganhe insígnias (pips) em partidas públicas até subir de divisão. A primeira subida pede somente 3.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SLASHER_RANK10": {
+      "how": "Ganhe insígnias (pips) como Assassino: fira, enganche todos ao menos uma vez e atrase os geradores. As divisões reiniciam todo dia 13.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SLASHER_RANK05": {
+      "how": "Continue somando insígnias até Ouro I. Enganchar pessoas diferentes rende mais do que eliminar uma só cedo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_SLASHER_RANK01": {
+      "how": "Chegue a Iridescente I antes do dia 13, quando as divisões reiniciam. Partidas longas, com muitos ganchos e poucos geradores concluídos, podem dar 2 insígnias.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_BURN_ULTRARARE_OFFERING": {
+      "how": "Compre uma oferenda Visceral, a raridade mais alta, na Teia de Sangue e equipe-a em uma partida pública. Desbloqueada quando ela queima no carregamento.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_FULLLOADOUT_CAMPER": {
+      "how": "Preencha tudo antes de iniciar uma partida pública como sobrevivente.",
+      "steps": [
+        "4 vantagens.",
+        "1 item com 2 complementos.",
+        "1 oferenda."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_FULLLOADOUT_SLASHER": {
+      "how": "Preencha tudo antes de iniciar uma partida pública como Assassino.",
+      "steps": [
+        "4 vantagens.",
+        "2 complementos do poder.",
+        "1 oferenda."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_EQUIPANDESCAPE_ULTRARARE": {
+      "how": "Equipe um item Visceral, ou um item com complemento Visceral, sem queimar a oferenda que protege o item em caso de morte. Escape com ele.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ESCAPE_WITH_ITEM": {
+      "how": "Entre sem item, abra um baú e escape com o que encontrar. O item vai para o seu inventário.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_ESCAPE_WITH_ITEM_FROM": {
+      "how": "Pegue um item que outra pessoa trouxe e escape com ele. O mais fácil é recolher o que um colega eliminado deixou no chão ou trocar itens com alguém do grupo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCK_JACK_PERKS": {
+      "how": "Equipe somente Iron Will, Calm Spirit e Saboteur, com o quarto espaço vazio, e escape. Sabote o gancho quando o Assassino estiver carregando alguém; cada gancho quebrado também conta para Desmantelar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCK_DWIGHT_PERKS": {
+      "how": "Equipe somente Bond, Prove Thyself e Leader, com o quarto espaço vazio, e escape. Ache os colegas com Bond e repare ao lado deles, porque Prove Thyself acelera o gerador.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCK_CLAUDETTE_PERKS": {
+      "how": "Equipe somente Empathy, Botany Knowledge e Self-Care, com o quarto espaço vazio, e escape. Cure-se sozinha com Self-Care e use Empathy para ver quem está ferido e para que lado vai a perseguição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCK_MEG_PERKS": {
+      "how": "Equipe somente Quick & Quiet, Sprint Burst e Adrenaline, com o quarto espaço vazio, e escape. Ande enquanto repara a área e corra somente ao ver o Assassino, para guardar Sprint Burst. Adrenaline cura um estado quando os portões recebem energia.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCK_CHUCKLES_PERKS": {
+      "how": "Equipe somente Unnerving Presence, Brutal Strength e Agitation, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Cerque com armadilhas três geradores próximos entre si e defenda essa área até o fim.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCKBANSHEE_PERKS": {
+      "how": "Equipe somente Predator, Bloodhound e Shadowborn, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chegue camuflado, ataque e siga o sangue com Bloodhound. Predator mostra por 4 segundos quem escapou da perseguição.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_UNLOCKHILLBILY_PERKS": {
+      "how": "Equipe somente Enduring, Lightborn e Tinkerer, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Tinkerer avisa quando um gerador chega a 70%. Atravesse o mapa com a motosserra para interromper o reparo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PERK_LVL3": {
+      "how": "Compre a mesma vantagem três vezes na Teia de Sangue. Cada compra sobe um nível, por isso escolha uma que apareça com frequência.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PRESTIGE_LVL1": {
+      "how": "Leve um personagem ao nível 50 e conclua a última Teia de Sangue para subir ao Prestígio I.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PRESTIGE_LVL2": {
+      "how": "Repita com o mesmo personagem: após o Prestígio I, volte ao nível 50 e suba de novo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PRESTIGE_LVL3": {
+      "how": "Suba o mesmo personagem do Prestígio II ao III, mais uma vez pelo nível 50.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_PRESTIGE_LVL3_100": {
+      "how": "Depois do Prestígio III, leve o mesmo personagem ao nível 50 da Teia de Sangue.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_NOBLOOD_ASYLUM": {
+      "how": "Na Enfermaria Conturbada, escape sem ser ferido nenhuma vez. Repare longe do prédio central, esconda-se cedo e saia pelo portão sem esperar os outros.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_2NDFLOORREPAIR_ASYLUM": {
+      "how": "No Hospício Crotus Prenn, versão Enfermaria Conturbada, repare o gerador do segundo andar do prédio que fica no centro do mapa e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_USE_NEA_PERKS": {
+      "how": "Equipe somente Balanced Landing, Urban Evasion e Streetwise, com o quarto espaço vazio, e escape. Ande agachada com Urban Evasion para passar sem ser vista e salte de lugares altos para ganhar velocidade na fuga.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC1_KILLER_1": {
+      "how": "Com a Enfermeira, teleporte-se para perto do alvo e ataque antes da fadiga. São 500 acertos; mire no lugar para onde a pessoa corre.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC1_KILLER_2": {
+      "how": "Com a Enfermeira, encadeie três teleportes e agarre alguém que esteja reparando, pulando ou curando um colega.",
+      "steps": [
+        "Equipe o complemento Torn Bookmark, que dá mais um teleporte.",
+        "Escolha um alvo parado em um gerador, a boa distância.",
+        "Faça os três teleportes seguidos.",
+        "Ataque colado nas costas do alvo para agarrá-lo."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC1_KILLER_3": {
+      "how": "Equipe somente Stridor, Thanatophobia e A Nurse's Calling, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Fira todos cedo, porque Thanatophobia atrasa os reparos, e use A Nurse's Calling para achar quem está se curando.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC2_KILLER_1": {
+      "how": "Fira os quatro sem derrubar ninguém: depois do primeiro golpe, largue o alvo e procure outro. A Legião e a Praga ferem o grupo com mais rapidez.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC2_SURVIVOR_1": {
+      "how": "Equipe uma chave, vá até um baú fechado e escolha abri-lo com ela, em vez de forçar a tampa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC2_KILLER_2": {
+      "how": "A Obsessão aparece marcada na interface. Equipe uma vantagem que crie uma, como Nemesis, do Oni, e enganche essa pessoa até três vezes por partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC2_KILLER_3": {
+      "how": "Equipe duas ou mais vantagens Enfeitiçadas (Hex), como Ruin e Huntress Lullaby, e termine a partida com pelo menos um desses totens de pé.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC2_SURVIVOR_2": {
+      "how": "Repare por 300 segundos somados na mesma partida, o equivalente a pouco mais de três geradores feitos sozinho. Troque de gerador quando o Assassino chegar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC2_SURVIVOR_3": {
+      "how": "Exige três condições na mesma partida: ser a Obsessão, não levar golpe e sair por último pelo portão.",
+      "steps": [
+        "Equipe Will to Live (antiga Decisive Strike) para ter mais chance de ser a Obsessão.",
+        "Repare longe das perseguições e esconda-se cedo.",
+        "Espere os outros saírem ou serem eliminados.",
+        "Escape pelo portão sem ter sido ferido."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC3_KILLER_1": {
+      "how": "Com a Bruxa, desenhe armadilhas em corredores, portas e em volta dos ganchos, por onde é obrigatório passar. São 300 ativações.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC3_KILLER_3": {
+      "how": "Equipe somente Hex: The Third Seal, Hex: Ruin e Hex: Devour Hope, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Proteja os totens com armadilhas. Devour Hope ganha força quando alguém é salvo longe de você e passa a deixar todos Expostos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC3_SURVIVOR_1": {
+      "how": "No Pântano, versão Rosa Lívida, repare o gerador do segundo andar do barco a vapor maior. A buzina toca ao concluir; depois, escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC3_SURVIVOR_2": {
+      "how": "Procure totens com chama acesa, que são os Enfeitiçados. Counterforce, de Jill, mostra o totem mais distante depois da primeira purificação.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC3_SURVIVOR_3": {
+      "how": "Equipe somente Open-Handed, Up the Ante e Ace in the Hole, com o quarto espaço vazio, e escape. Abra os baús do mapa: os itens vêm com complementos. Prefira um kit médico para se curar antes de ir ao portão.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC3_KILLER_2": {
+      "how": "Com a Bruxa, teleporte-se para uma armadilha ativada e acerte quem estiver nela. Faça isso com os quatro na mesma partida, trocando de alvo após o primeiro golpe.",
+      "missable": false,
+      "online": true
+    },
+    "SURVIVOR7_ACHIEVEMENT_1": {
+      "how": "Leve um golpe a até 10 metros do gancho, logo depois que alguém for solto, sem que essa pessoa seja atingida.",
+      "steps": [
+        "Espere o Assassino voltar ao gancho.",
+        "Fique entre ele e o colega recém-solto.",
+        "Leve o golpe com a vida cheia e fuja.",
+        "Use Borrowed Time para o colega aguentar mais."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "SURVIVOR7_ACHIEVEMENT_2": {
+      "how": "Você precisa ser o último vivo e concluir o gerador final antes que o Assassino feche a escotilha.",
+      "steps": [
+        "Perto do fim, deixe o último gerador em cerca de 99%.",
+        "Aguarde o terceiro colega sair da partida.",
+        "Conclua o gerador imediatamente.",
+        "Abra um portão e saia por ele."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "SURVIVOR7_ACHIEVEMENT_3": {
+      "how": "Equipe somente Left Behind, Borrowed Time e Unbreakable, com o quarto espaço vazio, e escape. Se for derrubado, levante-se sozinho com Unbreakable. Se for o último vivo, Left Behind mostra a escotilha a até 32 metros.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC4_SURVIVOR_1": {
+      "how": "Geradores chutados soltam faíscas e perdem progresso. Repare 50 deles, um registro por gerador. Rookie Spirit, de Leon, mostra os que estão regredindo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC4_SURVIVOR_2": {
+      "how": "Durante a perseguição, dê voltas entre uma janela e uma barricada derrubada. Cada pulo conta, e o total é 200.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC4_SURVIVOR_3": {
+      "how": "Equipe somente Technician, Lithe e Alert, com o quarto espaço vazio, e escape. Pule janelas e barricadas correndo para ativar Lithe e abrir distância. Alert mostra o Assassino quando ele quebra algo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC4_KILLER_1": {
+      "how": "Com o Médico, dispare o choque em linha durante a perseguição, de preferência antes de janelas e barricadas. São 500 acertos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC4_KILLER_2": {
+      "how": "Com o Médico, leve os quatro à Insanidade Nível 3 na mesma partida. Não precisa ser ao mesmo tempo.",
+      "steps": [
+        "Use o choque em área sempre que recarregar.",
+        "Dê vários choques seguidos no mesmo alvo até ele gritar no nível 3.",
+        "Troque de alvo e repita com os outros.",
+        "Evite eliminar alguém antes de completar."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC4_KILLER_3": {
+      "how": "Equipe somente Overwhelming Presence, Monitor & Abuse e Overcharge, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Use o choque em área para achar quem se esconde e chute os geradores, que regridem mais rápido com Overcharge.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC5_SURVIVOR_1": {
+      "how": "Na Floresta Vermelha, versão Casa da Mamãe, repare o gerador da plataforma do segundo andar da casa grande no centro e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC5_SURVIVOR_2": {
+      "how": "Leve um golpe cedo, fique sem se curar por mais da metade da partida e escape. No Mither, de David, mantém você ferido desde o início, mas um guia afirma que ela não conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC5_SURVIVOR_3": {
+      "how": "Equipe somente We're Gonna Live Forever, Dead Hard e No Mither, com o quarto espaço vazio, e escape. No Mither deixa David ferido a partida inteira, sem cura. Fique longe das perseguições e guarde Dead Hard para aguentar um golpe.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC5_KILLER_1": {
+      "how": "Com a Caçadora, arremesse 1.000 machadinhas; errar também conta. Recarregue nos armários sempre que acabar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC5_KILLER_2": {
+      "how": "Com a Caçadora, derrube 20 pessoas já feridas com arremessos de mais de 24 metros. Mire em quem estiver parado em geradores ou curando, com a carga completa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC5_KILLER_3": {
+      "how": "Equipe somente Beast of Prey, Territorial Imperative e Hex: Huntress Lullaby, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Enganche cedo: cada gancho torna os testes de perícia mais difíceis com Huntress Lullaby. Recarregue as machadinhas nos armários.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC6_KILLER_1": {
+      "how": "Com o Canibal, acerte 100 golpes de motosserra. Atingir mais de uma pessoa no mesmo ataque soma mais, então procure grupos em ganchos e geradores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC6_KILLER_2": {
+      "how": "Leve os sobreviventes caídos aos ganchos do porão. Cada pessoa conta uma vez por partida. Agitation, do Caçador, aumenta a velocidade ao carregar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC6_KILLER_3": {
+      "how": "Equipe somente Knock Out, Barbecue & Chilli e Franklin's Demise, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Depois de cada gancho, Barbecue & Chilli mostra quem está longe. Vá direto ao próximo, sem rondar o gancho.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC7_SURVIVOR_1": {
+      "how": "Abra baús no início das partidas até somar 100. Pharmacy, de Quentin, acelera a abertura.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC7_SURVIVOR_2": {
+      "how": "Seja a pessoa que segura a alavanca do portão, 35 vezes. Vá para perto de um portão quando faltar pouco para o último gerador.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC7_SURVIVOR_3": {
+      "how": "Equipe somente Wake Up, Pharmacy e Vigil, com o quarto espaço vazio, e escape. Abra um baú no começo para receber um kit médico. No fim, vá ao portão, que abre mais rápido com Wake Up.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC7_KILLER_1": {
+      "how": "Com o Pesadelo, atinja sobreviventes acordados com o poder ou espere que adormeçam com o tempo. Cada entrada no Mundo dos Sonhos conta, até 200.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC7_KILLER_2": {
+      "how": "Leve a Obsessão até o sacrifício, 30 vezes. Vantagens como Nemesis e Furtive Chase criam ou trocam a Obsessão durante a partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC7_KILLER_3": {
+      "how": "Equipe somente Fire Up, Remember Me e Blood Warden, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Se restarem sobreviventes no fim, enganche alguém com o portão aberto: Blood Warden bloqueia as saídas uma vez por partida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WE2017_1": {
+      "how": "Enganche três pessoas nos ganchos do porão ao mesmo tempo. Com o primeiro lá embaixo, defenda a escada: quem descer para salvar tende a ser o próximo. Agitation ajuda no caminho.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WE2017_2": {
+      "how": "Pegue o item do baú do porão em 30 partidas. O porão fica no barraco ou na construção principal; vá até ele no começo, com o Assassino longe.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_WE2017_3": {
+      "how": "Durante os eventos sazonais, Caixas Misteriosas aparecem na Teia de Sangue. Guarde pontos de sangue antes do evento e compre as caixas com vários personagens.",
+      "missable": true,
+      "when": "Somente nos eventos de aniversário, verão, Halloween e inverno. Se um evento acabar, espere o próximo.",
+      "online": true
+    },
+    "ACH_DLC8_SURVIVOR_1": {
+      "how": "Escape 25 vezes caindo no máximo uma vez em cada partida. Depois da primeira queda, evite riscos e fique nos geradores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC8_SURVIVOR_2": {
+      "how": "No mapa O Jogo, repare o gerador do banheiro de azulejos brancos, no andar de baixo, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC8_SURVIVOR_3": {
+      "how": "Equipe somente Tenacity, Detective's Hunch e Stake Out, com o quarto espaço vazio, e escape. A cada gerador concluído, Detective's Hunch mostra geradores, baús e totens próximos. Use essa informação para escolher o próximo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC8_KILLER_1": {
+      "how": "Com a Porca, coloque a armadilha de urso reversa em quem estiver no chão, antes de pegar no colo. Use todas as disponíveis em cada partida até somar 125.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC8_KILLER_2": {
+      "how": "Elimine 30 sobreviventes depois que o último gerador for concluído. No Way Out, do Trapaça, e Blood Warden, do Pesadelo, seguram os portões.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC8_KILLER_3": {
+      "how": "Equipe somente Scourge Hook: Hangman's Trick, Surveillance e Make Your Choice, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Coloque as armadilhas de urso reversas logo no início para atrasar os reparos. Surveillance mostra os geradores que voltaram a ser consertados.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC9_SURVIVOR_1": {
+      "how": "No Hospício Crotus Prenn, versão Capela do Padre Campbell, repare o gerador do andar de cima da capela, no meio do mapa, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC9_SURVIVOR_2": {
+      "how": "Na perseguição, corra até uma janela ou barricada e pule no instante em que o Assassino atacar. O golpe no ar logo antes do pulo conta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC9_SURVIVOR_3": {
+      "how": "Equipe somente Dance With Me, Windows of Opportunity e Boil Over, com o quarto espaço vazio, e escape. Windows of Opportunity mostra as janelas próximas. Siga de uma a outra na perseguição e, depois do pulo, mude de direção, porque os rastros somem.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC9_KILLER_1": {
+      "how": "Enganche alguém e chute um gerador próximo antes da próxima perseguição. Pop Goes the Weasel, do Palhaço, recompensa essa ordem. São 100 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC9_KILLER_2": {
+      "how": "Com o Palhaço, jogue a garrafa roxa na frente do alvo ferido e derrube-o enquanto estiver intoxicado, 100 vezes. O gás também deixa a pessoa mais lenta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_DLC9_KILLER_3": {
+      "how": "Equipe somente Bamboozle, Coulrophobia e Pop Goes the Weasel, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Após cada gancho, chute um gerador adiantado com Pop Goes the Weasel. Bamboozle bloqueia a janela que você pular.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER9_SURVIVOR_1": {
+      "how": "Na Propriedade Yamaoka, versão Residência da Família, repare o gerador dentro da casa grande iluminada, em uma das pontas do mapa, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER9_SURVIVOR_2": {
+      "how": "Use Deliverance, de Adam: salve alguém antes de ser pego, e a sua primeira soltura é garantida. Uma por partida. Sem ela, a chance por tentativa é de cerca de 4%.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER9_SURVIVOR_3": {
+      "how": "Equipe somente Diversion, Deliverance e Autodidact, com o quarto espaço vazio, e escape. Desenganche alguém antes de ser pego: com Deliverance, você se solta sozinho na primeira vez, o que também conta para Hoje Não.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER9_KILLER_1": {
+      "how": "Ataque quem derrubar uma barricada durante a perseguição, no momento da queda ou logo depois, 100 vezes. Enduring, do Caipira, reduz o atordoamento e ajuda a alcançar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER9_KILLER_2": {
+      "how": "Com o Espírito, entre em fase, siga os rastros e os gemidos e derrube o alvo logo ao reaparecer. São 30 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER9_KILLER_3": {
+      "how": "Equipe somente Spirit Fury, Hex: Haunted Ground e Rancor, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Quebre quatro barricadas: a próxima que atordoar você é destruída na hora. Haunted Ground deixa todos Expostos se alguém mexer no totem.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER10_SURVIVOR_1": {
+      "how": "Quebre ganchos com uma caixa de ferramentas ou com Saboteur, de Jake. Os ganchos do porão não quebram, e os outros voltam depois de um tempo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER10_SURVIVOR_2": {
+      "how": "No Monte Ormond, repare o gerador do andar de baixo do chalé central e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER10_SURVIVOR_3": {
+      "how": "Equipe somente Breakdown, Aftercare e Distortion, com o quarto espaço vazio, e escape. Ajude os colegas para vê-los com Aftercare. Breakdown quebra o gancho quando você é salvo, o que ajuda em Desmantelar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER10_KILLER_1": {
+      "how": "Carregando alguém, acerte outro sobrevivente que venha atrapalhar. São 25 no total. Mad Grit, da Legião, elimina a pausa após ataques errados.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER10_KILLER_2": {
+      "how": "Com a Legião, fira o alvo com o poder ativo para aplicar Ferida Profunda. Depois saia do poder e derrube-o com um ataque comum, 25 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER10_KILLER_3": {
+      "how": "Equipe somente Discordance, Mad Grit e Iron Maiden, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Discordance marca os geradores com duas ou mais pessoas. Vá até eles com o poder ativo e fira o grupo todo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER11_SURVIVOR_1": {
+      "how": "Continue ferido e cure os colegas, até 50 estados de saúde. Um kit médico acelera, e o grupo pode curar você por último.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER11_SURVIVOR_2": {
+      "how": "Na Floresta Vermelha, versão Templo, repare o gerador do porão do templo, no meio do mapa, e escape. Prefira o começo da partida, porque há poucas saídas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER11_SURVIVOR_3": {
+      "how": "Equipe somente Solidarity, Poised e Head On, com o quarto espaço vazio, e escape. Entre em um armário, espere 3 segundos e saia correndo quando o Assassino passar na frente: Head On o atordoa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER11_KILLER_1": {
+      "how": "Sacrifique os quatro antes que o quinto gerador fique pronto, 15 vezes. Corrupt Intervention, da Praga, e Pain Resonance, da Artista, dão mais tempo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER11_KILLER_2": {
+      "how": "Com a Praga, vomite no mesmo alvo até a infecção chegar ao máximo e derrube-o, 50 vezes. Contaminar geradores e janelas infecta outros sem gastar tempo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER11_KILLER_3": {
+      "how": "Equipe somente Corrupt Intervention, Infectious Fright e Dark Devotion, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. No início, Corrupt Intervention bloqueia os três geradores mais distantes. Patrulhe os outros e infecte quem aparecer.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER12_SURVIVOR_1": {
+      "how": "Solte-se do ombro do Assassino 10 vezes. Flip-Flop, de Ash, e Tenacity, de Tapp, encurtam a barra; cair longe dos ganchos também ajuda.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER12_SURVIVOR_2": {
+      "how": "Seja o último sobrevivente e ache a escotilha aberta. Já ferido, receba o golpe ao lado dela e rasteje para dentro antes de ser pego.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER12_SURVIVOR_3": {
+      "how": "Equipe somente Flip-Flop, Buckle Up e Mettle of Man, com o quarto espaço vazio, e escape. No chão, recupere-se o máximo possível antes de ser carregado, porque Flip-Flop passa metade desse progresso para a soltura.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER12_KILLER_1": {
+      "how": "Chegue pelas costas de quem repara e ataque colado, para agarrar em vez de ferir. São 25. Assassinos furtivos, como Ghost Face e Espectro, facilitam.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER12_KILLER_2": {
+      "how": "Com o Ghost Face, observe o alvo escondido, inclinando-se atrás de uma quina, até marcá-lo. Marcado, ele cai com um golpe. São 50 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER12_KILLER_3": {
+      "how": "Equipe somente I'm All Ears, Thrilling Tremors e Furtive Chase, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Marque o alvo por completo antes do golpe para derrubá-lo de uma vez. Ao pegar alguém, Thrilling Tremors bloqueia os geradores sem reparo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER13_KILLER_1": {
+      "how": "Quando restar um sobrevivente, ache a escotilha antes dele e feche-a. São 30 vezes. Guarde na memória onde ela costuma aparecer em cada mapa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER13_KILLER_2": {
+      "how": "Derrube 30 pessoas a até 8 metros de uma barricada ainda de pé. Ataque quando o alvo hesitar ao lado dela.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER13_KILLER_3": {
+      "how": "Equipe exatamente 3 vantagens universais, as que não pertencem a nenhum Assassino, e elimine os quatro. Repita em 5 partidas com qualquer Assassino.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER13_SURVIVOR_1": {
+      "how": "No Centro de Tratamento, repare o gerador da sala de cirurgia, no centro do mapa, cercado de cadeiras e monitores, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER13_SURVIVOR_2": {
+      "how": "Equipe exatamente 2 vantagens universais, as que não pertencem a nenhum personagem. Repare o equivalente a um gerador inteiro e escape. Repita em 8 partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER13_SURVIVOR_3": {
+      "how": "Equipe exatamente 3 vantagens universais, as que não pertencem a nenhum personagem. Repare o equivalente a um gerador inteiro e escape. Repita em 8 partidas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER14_KILLER_1": {
+      "how": "Enganche alguém enquanto os outros três estiverem feridos, 10 vezes. Fira todos primeiro e deixe o gancho para o último. Legião e Praga facilitam.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER14_KILLER_2": {
+      "how": "Com o Oni, fira alguém, absorva as esferas de sangue até encher o poder e ative a Fúria Sanguinária. Derrube 75 pessoas com ela ativa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER14_KILLER_3": {
+      "how": "Equipe somente Zanshin Tactics, Blood Echo e Nemesis, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Fira todos no início, colete as esferas de sangue e ative a Fúria Sanguinária para derrubar vários em sequência.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER14_SURVIVOR_1": {
+      "how": "Na Propriedade Yamaoka, versão Santuário da Ira, repare o gerador do nível superior do santuário, sobre a base de pedra no centro, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER14_SURVIVOR_2": {
+      "how": "Quando o Assassino estiver carregando alguém, fique no caminho até o gancho com a vida cheia e leve o golpe. São 30 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER14_SURVIVOR_3": {
+      "how": "Equipe somente Lucky Break, Any Means Necessary e Breakout, com o quarto espaço vazio, e escape. Ferida, Yui não deixa sangue nem rastros por até 60 segundos com Lucky Break. Use esse tempo para sair da perseguição.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_146_26": {
+      "how": "Com o Mercenário, acerte o arpão em alguém já ferido, puxe a corrente e ataque antes que ela se rompa. São 30 no total. Evite obstáculos entre vocês.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_146_27": {
+      "how": "Agarre pelas costas quem estiver mexendo em um totem, 10 vezes. Leve uma vantagem Enfeitiçada (Hex) e volte ao totem quando alguém começar a purificá-lo.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_146_28": {
+      "how": "Equipe somente Gearhead, Dead Man's Switch e Hex: Retribution, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Depois de um gancho, ameace os geradores: Dead Man's Switch bloqueia por até 40 segundos aquele que for abandonado.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_146_29": {
+      "how": "Em Dead Dawg Saloon, repare o gerador do andar de cima do saloon, no fim da rua principal, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_146_30": {
+      "how": "Cure 30 sobreviventes que estejam no chão até ficarem de pé. A descrição em português cita uma partida, mas a original soma várias.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_146_31": {
+      "how": "Equipe somente Off the Record, Red Herring e For the People, com o quarto espaço vazio, e escape. Ao sair do gancho, Off the Record dá Resistência e esconde a aura. Afaste-se e cure-se antes de voltar aos geradores.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER16_KILLER_1": {
+      "how": "Com o Carrasco, faça o alvo passar pelas trilhas para ficar Atormentado. Quando ele cair, envie-o à Jaula de Expiação em vez de usar um gancho, 30 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER16_KILLER_2": {
+      "how": "Derrube 15 pessoas com o efeito Alheio. Hysteria, do Nemesis, aplica o efeito a todos os feridos quando você fere alguém com a vida cheia.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER16_KILLER_3": {
+      "how": "Equipe somente Forced Penance, Trail of Torment e Deathbound, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chute um gerador para ficar Indetectável com Trail of Torment e surpreenda o próximo alvo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER16_SURVIVOR_1": {
+      "how": "Na Escola de Midwich, repare o gerador da sala de música ou o do laboratório de química, ambos no segundo andar, e escape. Um dos dois é suficiente.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER16_SURVIVOR_2": {
+      "how": "A Obsessão aparece marcada na interface ao lado do retrato. Cure essa pessoa sempre que estiver ferida, até somar 10 estados de saúde.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER16_SURVIVOR_3": {
+      "how": "Equipe somente Soul Guard, Blood Pact e Repressed Alliance, com o quarto espaço vazio, e escape. Quando o Assassino vier chutar o gerador, bloqueie-o por 15 segundos com Repressed Alliance e saia de perto.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER17_KILLER_1": {
+      "how": "Com o Flagelo, avance contra uma parede ou pedra e, após bater, avance de novo e ataque. Conta 30 acertos com a Arremetida Letal.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER17_KILLER_2": {
+      "how": "Derrube 30 pessoas Expostas. Dragon's Grip, do Flagelo, Starstruck, do Trapaça, e Ravenous, da Krasue, aplicam o efeito.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER17_KILLER_3": {
+      "how": "Equipe somente Dragon's Grip, Hex: Blood Favour e Hex: Undying, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chute geradores com Dragon's Grip: a primeira pessoa que voltar a consertar grita, é revelada e fica Exposta.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER17_SURVIVOR_1": {
+      "how": "Use lanternas, kits médicos e caixas de ferramentas até a carga acabar, 30 vezes. Itens comuns, com menos carga, são os mais rápidos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER17_SURVIVOR_2": {
+      "how": "Espere até que pelo menos três sobreviventes estejam feridos, caídos ou enganchados e então cure alguém. São 10 estados de saúde no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER17_SURVIVOR_3": {
+      "how": "Equipe somente Visionary, Desperate Measures e Built to Last, com o quarto espaço vazio, e escape. Visionary mostra geradores a até 32 metros. Leve um item e recarregue-o dentro de um armário com Built to Last.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER18_KILLER_1": {
+      "how": "Com os Gêmeos, solte Victor sobre alguém com a vida cheia para que ele se agarre. Depois, com Charlotte, derrube a pessoa antes que ela o solte, em cerca de 8 segundos. Em alguém já ferido, Victor derruba sem se agarrar. São 10 no total.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER18_KILLER_2": {
+      "how": "O Colapso começa quando um portão é aberto ou a escotilha é fechada. Enganche alguém depois disso, 15 vezes. Blood Warden, do Pesadelo, ajuda a segurar os últimos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER18_KILLER_3": {
+      "how": "Equipe somente Hoarder, Oppression e Coup de Grâce, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chute um gerador com Oppression para que outros regridam junto. Use Victor para segurar um alvo e Charlotte para derrubá-lo.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER18_SURVIVOR_1": {
+      "how": "Derrube uma barricada sobre o Assassino enquanto ele passa carregando alguém. Sozinho, use Power Struggle, de Élodie, quando for você o carregado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER18_SURVIVOR_2": {
+      "how": "Entre sem nenhuma vantagem, repare o equivalente a um gerador inteiro e escape. Repita em 8 partidas. Itens e oferendas são permitidos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER18_SURVIVOR_3": {
+      "how": "Equipe somente Appraisal, Deception e Power Struggle, com o quarto espaço vazio, e escape. Procure itens nos baús com Appraisal. Se for carregada perto de uma barricada erguida, derrube-a com Power Struggle para se soltar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER19_KILLER_1": {
+      "how": "Com o Trapaça, acerte lâminas no mesmo alvo até encher a barra de Laceração, que tira um estado de saúde. São 50 vezes; o Evento Principal permite arremessar sem parar.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER19_KILLER_2": {
+      "how": "Derrube alguém enquanto carrega outra pessoa, 30 vezes. Deixe todos feridos antes e use Mad Grit, da Legião, com Agitation, do Caçador, ou Starstruck, do Trapaça.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER19_KILLER_3": {
+      "how": "Equipe somente Starstruck, Hex: Crowd Control e No Way Out, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Ao carregar alguém, passe perto dos outros: Starstruck deixa Expostos os que estiverem no seu raio de terror.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER19_SURVIVOR_1": {
+      "how": "Atordoe o Assassino com a barricada, continue correndo e termine a perseguição sem ser derrubado. Repita 50 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER19_SURVIVOR_2": {
+      "how": "Mude de direção no instante em que o Assassino avançar ou arremessar algo. Dar voltas em pedras e carros faz os golpes errarem.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER19_SURVIVOR_3": {
+      "how": "Equipe somente Fast Track, Smash Hit e Self-Preservation, com o quarto espaço vazio, e escape. Atordoe o Assassino com uma barricada: Smash Hit dá velocidade para fugir em seguida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER20_KILLER_1": {
+      "how": "Com o Nemesis, o primeiro golpe de tentáculo contamina. Os seguintes ferem e derrubam. Use o tentáculo também no golpe final, 65 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER20_KILLER_2": {
+      "how": "Vá direto a um sobrevivente no início e enganche-o antes do primeiro gerador. Lethal Pursuer, do Nemesis, mostra todos no começo, e Corrupt Intervention, da Praga, atrasa os reparos.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER20_KILLER_3": {
+      "how": "Equipe somente Lethal Pursuer, Hysteria e Eruption, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Lethal Pursuer mostra todos no começo. Chute geradores antes de derrubar alguém: Eruption faz os marcados explodirem.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER20_SURVIVOR_1": {
+      "how": "Na delegacia de Raccoon City, repare o gerador do térreo do saguão principal, no centro do prédio, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER20_SURVIVOR_2": {
+      "how": "Equipe somente Bite the Bullet, Flashbang e Rookie Spirit, com o quarto espaço vazio, e escape. Repare metade de um gerador, fabrique a granada dentro de um armário e use-a para cegar o Assassino na fuga.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER20_SURVIVOR_3": {
+      "how": "Equipe somente Counterforce, Resurgence e Blast Mine, com o quarto espaço vazio, e escape. Repare parte de um gerador e instale Blast Mine: quando o Assassino o chutar, a explosão o atordoa.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER21_KILLER_1": {
+      "how": "Fira com ataque básico quem estiver Quebrado, 50 vezes. Forced Penance, do Carrasco, aplica o efeito em quem leva golpe de proteção, e o machado do Animatrônico também.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER21_KILLER_2": {
+      "how": "Aplique o efeito Alheio 30 vezes. Hysteria, do Nemesis, atinge todos os feridos de uma vez, e Alien Instinct, do Xenomorfo, funciona a cada gancho.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER21_KILLER_3": {
+      "how": "Com um portão aberto, espere perto dele e derrube quem estiver na área entre a porta e a linha de saída.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_1": {
+      "how": "Exige uma vantagem Dádiva (Boon), como Circle of Healing, de Mikaela. Ache um totem com chama do Assassino e escolha abençoar em vez de purificar.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_2": {
+      "how": "Use vantagens que dão bônus aos colegas, como Boon: Dark Theory, de Yoichi, ou Blood Pact, de Cheryl. Cada pessoa afetada soma até chegar a 50.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_3": {
+      "how": "Equipe somente Clairvoyance, Boon: Circle of Healing e Boon: Shadow Step, com o quarto espaço vazio, e escape. Abençoe um totem perto dos geradores e cure a equipe dentro do alcance. Abençoar um totem Enfeitiçado também conta para Abençoado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER22_KILLER_1": {
+      "how": "Com a Artista, posicione os corvos em linha com o alvo ferido e solte-os para derrubá-lo, 50 vezes. Prenda a pessoa atrás de uma barricada com um corvo de cada lado.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER22_KILLER_2": {
+      "how": "Detecte 100 sobreviventes com o Instinto Assassino, o símbolo de coração vermelho. A Legião mostra outros alvos a cada golpe com o poder ativo, por isso é a opção mais rápida.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER22_KILLER_3": {
+      "how": "Equipe somente Grim Embrace, Scourge Hook: Pain Resonance e Hex: Pentimento, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Enganche os quatro ao menos uma vez para Grim Embrace bloquear os geradores. Prefira os ganchos marcados por Pain Resonance, que danificam um gerador.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER22_SURVIVOR_1": {
+      "how": "Comece a perseguição com a vida cheia, leve um golpe e fuja sem ser derrubado. Lucky Break, de Yui, esconde os rastros depois do golpe.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER22_SURVIVOR_2": {
+      "how": "No Ninho dos Corvos, repare o gerador do térreo da estrutura gigante no centro do mapa e escape.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_CHAPTER22_SURVIVOR_3": {
+      "how": "Equipe somente Overcome, Corrective Action e Boon: Exponential, com o quarto espaço vazio, e escape. Abençoe um totem perto da área em que a equipe mais cai, porque Exponential permite que os caídos se levantem sozinhos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_10": {
+      "how": "Com a Onryō, projete-se pelas TVs próximas dos geradores: quem estiver perto recebe Condenado. São 30 aplicações, várias por partida.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_11": {
+      "how": "Chute 50 geradores com o efeito Indetectável. Trail of Torment, do Carrasco, e Unforeseen, do Desconhecido, aplicam o efeito ao chutar; vá então a outro gerador.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_12": {
+      "how": "Equipe somente Scourge Hook: Floods of Rage, Call of Brine e Merciless Storm, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chute os geradores com Call of Brine e volte quando o aviso de teste de perícia aparecer. Viaje pelas TVs para chegar rápido.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_13": {
+      "how": "Use Blood Pact, de Cheryl: curar a Obsessão, ou ser curado por ela, dá velocidade aos dois. Boon: Dark Theory, de Yoichi, também conta.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_14": {
+      "how": "Fique perto do seu gerador e espere quem foi ferido longe vir até você. Cure essa pessoa sem ter andado mais de 16 metros desde o ferimento.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_15": {
+      "how": "Equipe somente Parental Guidance, Empathic Connection e Boon: Dark Theory, com o quarto espaço vazio, e escape. Cure os colegas: Empathic Connection acelera a cura em até 40%, e os feridos enxergam a sua aura para vir até você.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_16": {
+      "how": "Com a Draga, ferir e enganchar enche a barra do Anoitecer, que deixa o mapa quase todo escuro. Guarde os alvos feridos para derrubá-los nesse período, 50 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_17": {
+      "how": "Abra armários perto de geradores e no fim de perseguições que somem de repente. Há 25 agarrões a fazer. Darkness Revealed, da Draga, mostra quem está perto de armários.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_18": {
+      "how": "Equipe somente Dissolution, Darkness Revealed e Septic Touch, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Abra um armário com Darkness Revealed para ver quem está perto de outros armários e use o poder para surgir ali.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_19": {
+      "how": "No Jardim da Alegria, repare o gerador da casa grande no centro do mapa e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_20": {
+      "how": "Saia do campo de visão do Assassino, ande os últimos passos e entre em um armário sem correr. Conta quando a perseguição termina com você dentro.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_21": {
+      "how": "Equipe somente Inner Focus, Residual Manifest e Overzealous, com o quarto espaço vazio, e escape. Purifique um totem para reparar mais rápido com Overzealous e evite ser ferida, porque o bônus acaba com o dano.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_22_NAME": {
+      "how": "Com o Vilão, use a investida em alguém que tenha outro sobrevivente logo atrás, na mesma linha. Ganchos, geradores e o portão reúnem duplas. São 10 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_23_NAME": {
+      "how": "Pule janelas atrás de sobreviventes, 50 vezes. Superior Anatomy, do Vilão, e Dark Arrogance, do Lich, aceleram o pulo.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_24_NAME": {
+      "how": "Equipe somente Superior Anatomy, Awakened Awareness e Terminus, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Ao carregar alguém, Awakened Awareness mostra quem está por perto. Enganche e vá direto atrás dessa pessoa.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_25_NAME": {
+      "how": "Na delegacia de Raccoon City, abra você mesmo um portão de saída e escape, 20 vezes no total. As alas Leste e Oeste contam. Fique perto da alavanca quando o último gerador estiver no fim.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_26_NAME": {
+      "how": "Equipe somente Wiretap, Reactive Healing e Low Profile, com o quarto espaço vazio, e escape. Instale Wiretap em um gerador disputado para ver o Assassino quando ele se aproximar e sair antes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_27_NAME": {
+      "how": "Equipe somente Better than New, Reassurance e Hyperfocus, com o quarto espaço vazio, e escape. Cure os colegas para acelerar as ações deles e use Reassurance perto do gancho para pausar o sacrifício por 30 segundos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_28": {
+      "how": "Com o Cavaleiro, mande um guarda patrulhar perto do alvo para que ele inicie a caçada. Enquanto o guarda persegue, corte o caminho e ataque, 50 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_29": {
+      "how": "O alvo é que precisa estar com Celeridade. Ataque quem acabou de sair do gancho ou de usar uma vantagem de corrida, como Sprint Burst, 8 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_30": {
+      "how": "Equipe somente Nowhere to Hide, Hex: Face the Darkness e Hubris, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chute um gerador com Nowhere to Hide para ver quem se escondeu por perto e mande um guarda atrás.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_211_31": {
+      "how": "Na Praça Arrasada, repare o gerador da casa principal, não o do barraco, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_0": {
+      "how": "Vantagens como Alert, de Min, e Fogwise, de Vittorio, mostram o Assassino várias vezes por partida. Kindred também mostra quando ele ronda um gancho.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_1": {
+      "how": "Equipe somente Potential Energy, Fogwise e Quick Gambit, com o quarto espaço vazio, e escape. Acerte Ótimos Testes de Perícia no gerador para ver o Assassino com Fogwise, o que também conta para Levantando a Névoa.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_2": {
+      "how": "Com a Negociante de Crânios, deixe drones em geradores e barricadas até que alguém receba a Armadilha de Garra. Siga-o pelo radar e derrube-o, 10 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_3": {
+      "how": "Faça 30 pessoas diferentes gritarem. O choque em área do Médico atinge várias por vez, e Infectious Fright, da Praga, faz gritar quem estiver perto da queda.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_4": {
+      "how": "Equipe somente THWACK, Leverage e Game Afoot, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Deixe drones vigiando os geradores e quebre barricadas com THWACK para revelar quem está perto.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_5": {
+      "how": "No Abrigo Florestal, repare o gerador mais próximo da central de comando, o prédio com manequins e computadores no centro, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_6": {
+      "how": "Equipe somente Friendly Competition, Teamwork: Power of Two e Cut Loose, com o quarto espaço vazio, e escape. Repare sempre em dupla: Friendly Competition acelera o gerador seguinte por até 90 segundos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_7": {
+      "how": "Equipe somente Blood Rush, Teamwork: Collective Stealth e Background Player, com o quarto espaço vazio, e escape. Quando o Assassino pegar alguém no colo, corra com Background Player para abrir distância ou chegar ao gancho.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_9": {
+      "how": "Fira ou derrube 3 pessoas com Lentidão. Knock Out, do Canibal, aplica em quem se afasta da barricada, e o gás do Palhaço também atrasa o alvo.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_10": {
+      "how": "Equipe somente Genetic Limits, Forced Hesitation e Machine Learning, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Instale biopods com vista para os geradores, marque os sobreviventes e teletransporte-se até eles.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_11": {
+      "how": "No Pouso do Lago Toba, repare o gerador do andar de cima da base central, a grande nave no meio do mapa, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_12": {
+      "how": "A Resistência vem ao sair do gancho e com Off the Record, de Zarina. Leve um golpe enquanto o efeito estiver ativo, 10 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_13": {
+      "how": "Equipe somente Troubleshooter, Made for This e Scavenger, com o quarto espaço vazio, e escape. Leve uma caixa de ferramentas, que Scavenger recarrega com Ótimos Testes de Perícia. Na perseguição, Troubleshooter mostra o gerador mais adiantado.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_8": {
+      "how": "Com a Singularidade, marque o alvo por um biopod, teletransporte-se até ele e ataque em seguida, com a velocidade extra. São 30 acertos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_15": {
+      "how": "Depois de ser derrubado, volte a ficar de pé com a ajuda de um colega ou com Unbreakable, de Bill. São 10 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_16": {
+      "how": "Use Scene Partner, de Nicolas Cage: olhar para o Assassino dentro do raio de terror faz você gritar. Jogar contra o Médico também acelera.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_17": {
+      "how": "Equipe somente Dramaturgy, Scene Partner e Plot Twist, com o quarto espaço vazio, e escape. Use Dramaturgy longe do Assassino, porque ela pode dar um item raro ou deixar você Exposto. Os gritos de Scene Partner contam para Fazendo Barulho.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_18": {
+      "how": "Com o Xenomorfo, saia de um túnel para entrar no modo Rastejante e use o Ataque de Cauda, que tem mais alcance que o golpe comum. São 30 acertos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_19": {
+      "how": "Acerte 50 pessoas que estejam com um Item Especial. Jogue com o Vilão, o Nemesis, a Singularidade ou o Xenomorfo, cujas partidas espalham esses itens pelo mapa.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_20": {
+      "how": "Equipe somente Rapid Brutality, Alien Instinct e Ultimate Weapon, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Chegue pelos túneis e abra um armário com Ultimate Weapon: quem estiver perto grita e é revelado.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_21": {
+      "how": "Nos Destroços da Nostromo, a nave grande tem dois geradores. Repare o do refeitório, perto da mesa grande e do meio do mapa, e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_22": {
+      "how": "Itens Especiais dependem do Assassino ou do mapa. Use um na primeira oportunidade de cada partida.",
+      "steps": [
+        "Vilão: spray de primeiros socorros.",
+        "Nemesis: vacina.",
+        "Singularidade: EMP.",
+        "Xenomorfo: torreta de chamas.",
+        "Flashbang, de Leon, também cria um item desse tipo."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_23": {
+      "how": "Equipe somente Chemical Trap, Light-Footed e Lucky Star, com o quarto espaço vazio, e escape. Instale Chemical Trap em uma barricada derrubada: o Assassino perde velocidade ao quebrá-la, e você ganha tempo para sumir.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_24": {
+      "how": "Ataque alguém em até 10 segundos depois que a cura terminar, 10 vezes. A Nurse's Calling, da Enfermeira, mostra quem está se curando; espere escondido e ataque.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_25": {
+      "how": "Acerte 40 ataques básicos com o efeito Indetectável. Trail of Torment, do Carrasco, e Silent Shadow, do Matador, aplicam o efeito em qualquer Assassino.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_26": {
+      "how": "Derrube dois sobreviventes próximos um do outro e enganche-os em seguida, com menos de 45 segundos entre os dois. Deixe o segundo caído enquanto carrega o primeiro.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_27": {
+      "how": "Não se cure e repare geradores: cada Ótimo Teste de Perícia, na faixa branca, conta enquanto você estiver ferido.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_28": {
+      "how": "Mire a lanterna no rosto do Assassino enquanto ele quebra uma barricada, chuta um gerador ou pega alguém, porque ele não pode desviar.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_29": {
+      "how": "Equipe somente Champion of Light, Boon: Illumination e Deadline, com o quarto espaço vazio, e escape. Leve uma lanterna: Champion of Light aumenta a sua velocidade durante o uso e atrasa o Assassino cegado.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_30": {
+      "how": "Com o Desconhecido, acerte o primeiro projétil UVX para enfraquecer o alvo. Enquanto o efeito durar, um segundo acerto tira um estado de saúde. Derrube 20 assim.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_245_31": {
+      "how": "Fira 25 pessoas dentro do porão. Enganche alguém lá e espere na escada por quem vier salvar.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_0": {
+      "how": "Equipe somente Unbound, Unforeseen e Undone, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Junte fichas de Undone com os ganchos e gaste-as ao chutar um gerador, que perde progresso e fica bloqueado.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_1": {
+      "how": "Na Praça de Greenville, entre no cinema, repare o gerador que fica dentro dele e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_2": {
+      "how": "Cure 25 estados de saúde dentro do porão. Strength in Shadows, de Sable, permite se curar ali sem kit médico.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_3": {
+      "how": "Equipe somente Invocation: Weaving Spiders, Strength in Shadows e Wicked, com o quarto espaço vazio, e escape. Cure-se no porão com Strength in Shadows. A invocação leva 60 segundos e deixa Sable Quebrada, por isso só a faça com o porão livre.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_4": {
+      "how": "Procure a estatueta de tanuki, parecida com um guaxinim, perto dos muros da Propriedade Yamaoka. Fique ao lado dela por um momento, até que se quebre.",
+      "steps": [
+        "Queime a oferenda da Propriedade Yamaoka para jogar em um dos dois mapas.",
+        "Percorra as bordas do mapa, sobretudo perto do barraco.",
+        "Chegue antes dos outros: somente uma pessoa por partida consegue."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_5": {
+      "how": "Com o Lich, conjure qualquer feitiço e acerte um ataque básico em até 15 segundos, 25 vezes. Use o de voo para alcançar o alvo e ataque ao pousar.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_6": {
+      "how": "Com o Lich, depende de um sobrevivente achar a Mão ou o Olho de Vecna em um baú.",
+      "steps": [
+        "Deixe que os sobreviventes abram os baús.",
+        "Persiga quem estiver com o artefato e derrube-o.",
+        "Recupere a peça desse sobrevivente, já no último estágio de gancho.",
+        "Elimine os quatro na mesma partida."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_7": {
+      "how": "Equipe somente Weave Attunement, Languid Touch e Dark Arrogance, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Use o feitiço de voo para alcançar os geradores e a mão mágica contra barricadas. Dark Arrogance acelera os seus pulos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_8": {
+      "how": "Nas Ruínas Esquecidas, entre no prédio principal, repare o gerador da sala com aparelhos de tortura e uma cadeira e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_9": {
+      "how": "Somente contra o Lich. Um dos baús da partida contém a Mão ou o Olho de Vecna.",
+      "steps": [
+        "Abra os baús até achar um dos dois artefatos.",
+        "Alguns baús são mímicos e atacam quem os abre.",
+        "Use o artefato pelo menos uma vez.",
+        "Escape da partida."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_10": {
+      "how": "Equipe somente Mirrored Illusion, Bardic Inspiration e Still Sight, com o quarto espaço vazio, e escape. Fique parado por alguns segundos antes de escolher o caminho: Still Sight mostra o Assassino, baús e geradores a até 24 metros.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_11": {
+      "how": "Logo após levar o golpe, use o impulso de velocidade para pular correndo a janela ou a barricada mais próxima, em até 3 segundos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_12": {
+      "how": "Entre com um item qualquer, abra um baú e troque o seu pelo que está dentro. Cada baú conta uma vez.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_13": {
+      "how": "Equipe somente Finesse, Hardened e Specialist, com o quarto espaço vazio, e escape. Abra baús para juntar fichas de Specialist e gaste-as no gerador. Com a vida cheia, Finesse acelera os pulos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_14": {
+      "how": "Ataque colado em quem está no meio de um pulo lento de janela ou barricada, para agarrar. São 10. Chegue sem ser notado, porque o pulo rápido dá menos tempo.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_15": {
+      "how": "Com o Senhor das Trevas na forma de vampiro, lance o Fogo do Inferno, uma linha de chamas que atravessa janelas e barricadas. Mire em quem estiver pulando. São 20 acertos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_16": {
+      "how": "Equipe somente Hex: Wretched Fate, Human Greed e Dominance, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Atravesse o mapa como morcego, siga rastros como lobo e ataque à distância com o Fogo do Inferno na forma de vampiro.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_17": {
+      "how": "Some 60 segundos vendo a aura do Assassino em uma única partida. Combine Kindred com Alert e Wiretap; Eyes of Belmont, de Trevor, prolonga cada visão.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_18": {
+      "how": "Mantenha na mão um item comum, incomum ou raro e atordoe o Assassino com barricadas, 10 vezes. Itens muito raros não contam.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_19": {
+      "how": "Equipe somente Exultation, Moment of Glory e Eyes of Belmont, com o quarto espaço vazio, e escape. Leve um item e atordoe o Assassino com barricadas: Exultation recarrega e melhora o item. Eyes of Belmont mostra o Assassino a cada gerador concluído.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_20": {
+      "how": "Pule de colinas, andares e telhados sempre que houver um, até somar 1.000 metros. Mapas com prédios altos rendem mais. A soma vale entre partidas.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_21": {
+      "how": "Com a Mestra da Matilha, dê a ordem de ataque ao cão em linha reta. Quando ele segurar alguém, aproxime-se e ataque antes que se solte, 25 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_22": {
+      "how": "Equipe somente All-Shaking Thunder, Scourge Hook: Jagged Compass e No Quarter, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Mande o cão segurar o alvo e ataque em seguida. Cair de um lugar alto aumenta o alcance do golpe com All-Shaking Thunder.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_23": {
+      "how": "Escape com o estado Quebrado ativo, 5 vezes. No Mither, de David, mantém o efeito a partida inteira.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_24": {
+      "how": "Com o estado Quebrado ativo, tire colegas do gancho sem que sejam atingidos em seguida, 10 vezes. No Mither, de David, mantém o efeito o tempo todo.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_25": {
+      "how": "Equipe somente Invocation: Treacherous Crows, Clean Break e Shoulder the Burden, com o quarto espaço vazio, e escape. Clean Break deixa Taurie Quebrada por um tempo e depois a cura sozinha. Use longe do Assassino e volte aos geradores enquanto isso.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_26": {
+      "how": "Com o Ghoul, faça um segundo salto em direção a um sobrevivente. Quando o ícone de ataque aparecer na tela, aperte o botão de ataque na hora. São 30 agarrões certos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_27": {
+      "how": "Depois de ser cegado por lanterna ou granada, fira a mesma pessoa em até 30 segundos. Lightborn, do Caipira, revela quem tenta cegar você, mas impede a cegueira, então não a equipe.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_28": {
+      "how": "Equipe somente Hex: Nothing but Misery, Forever Entwined e None Are Free, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Encadeie dois saltos, o segundo em um sobrevivente, para feri-lo e entrar no modo Enfurecido. Com ele ativo, persiga os demais.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_29": {
+      "how": "O Colapso da Reta Final começa quando um portão é aberto ou a escotilha é fechada. Fique entre o Assassino e um colega ferido e leve o golpe, 10 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_30": {
+      "how": "Com os cinco geradores prontos, cure os colegas perto do portão antes de sair. São 20 curas no total.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_280_31": {
+      "how": "Equipe somente Do No Harm, Duty of Care e Rapid Response, com o quarto espaço vazio, e escape. Cuide da equipe: Do No Harm cura mais rápido quem já foi enganchado mais vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_0": {
+      "how": "Com o Animatrônico, entre nas Portas de Segurança quando um sobrevivente estiver viajando por elas: o encontro dentro do escritório vira um agarrão. São 15 no total.",
+      "steps": [
+        "Fique perto de uma porta que tenha gerador ao lado.",
+        "Quando alguém entrar para fugir, entre logo atrás.",
+        "Repita em várias partidas, porque poucos usam as portas."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_1": {
+      "how": "Acerte 5 pessoas com o efeito Alheio. Hysteria, do Nemesis, ou o machado do Animatrônico, que aplica o efeito enquanto estiver cravado, resolvem em uma ou duas partidas.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_2": {
+      "how": "Equipe somente Help Wanted, Phantom Fear e Haywire, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Viaje entre os geradores pelas Portas de Segurança e arremesse o machado em quem estiver fora de alcance.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_3": {
+      "how": "No Refúgio Destruído, repare o gerador da torre da prisão e escape.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_4": {
+      "how": "Equipe somente Apocalyptic Ingenuity, Come and Get Me e Teamwork: Toughen Up, com o quarto espaço vazio, e escape. Apocalyptic Ingenuity mostra barricadas quebradas e reconstrói uma delas. Faça isso perto do último gerador.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_5": {
+      "how": "Equipe somente Conviction, Last Stand e Teamwork: Throw Down, com o quarto espaço vazio, e escape. No chão, recupere 25% e levante-se sozinha com Conviction. Você fica Quebrada depois disso, então se afaste do Assassino.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_6": {
+      "how": "Com a Krasue, infecte o alvo com o projétil na forma de corpo. Depois mude para a forma de cabeça e derrube-o com o Chicote Intestinal, que só fere os infectados. São 20.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_7": {
+      "how": "Pule uma janela ou barricada na perseguição e fira o alvo logo depois, 20 vezes. Unbound, do Desconhecido, dá velocidade após o pulo.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_8": {
+      "how": "Equipe somente Ravenous, Wandering Eye e Hex: Overture of Doom, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Enganche cada sobrevivente uma vez: com quatro fichas, Ravenous deixa todos Expostos por até 60 segundos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_9": {
+      "how": "Continue ferido e esteja no gerador quando ele for concluído, 10 vezes. Terminar um gerador adiantado por outra pessoa também conta.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_10": {
+      "how": "Acerte 100 testes de perícia de cura ou reparo. Vem junto com Nervos de Aço, que pede 500.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_11": {
+      "how": "Equipe somente Road Life, One-Two-Three-Four e Ghost Notes, com o quarto espaço vazio, e escape. Ferida, acerte testes de perícia no gerador para juntar as fichas de Road Life e se curar mais rápido.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_18": {
+      "how": "Com o Primeiro, os ataques de Vinha e por Baixo só ferem durante o Quebra-Mundo (Worldbreaker).",
+      "steps": [
+        "Acerte Vinhas para dar fichas aos sobreviventes.",
+        "Com 2 ou 4 fichas em alguém, o Worldbreaker começa.",
+        "Enquanto ele durar, use Vinhas e saia do Mundo Invertido embaixo dos alvos.",
+        "Some 50 acertos com dano."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_19": {
+      "how": "Acerte 5 pessoas que ainda estejam reparando ou curando alguém. Chegue furtivo e ataque de lado, a certa distância, para ferir em vez de agarrar.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_20": {
+      "how": "Equipe somente Turn Back the Clock, Secret Project e Hex: Hive Mind, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Após cada gancho, faça um gerador à vista explodir com Turn Back the Clock. Cruze o mapa pelo Mundo Invertido.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_21": {
+      "how": "Veja a aura do Assassino 11 vezes na mesma partida. Fogwise, de Vittorio, ativa a cada Ótimo Teste de Perícia no gerador e é o caminho mais rápido.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_22": {
+      "how": "Equipe somente Bada Bada Boom, Change of Plan e Teamwork: Full Circuit, com o quarto espaço vazio, e escape. Leve uma caixa de ferramentas: Change of Plan a transforma em kit médico quando você precisar. Repare em grupo para usar Full Circuit.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_23": {
+      "how": "Equipe somente Extrasensory Perception, We See You e Teamwork: Soft-Spoken, com o quarto espaço vazio, e escape. Agache por 4 segundos para ver o que há por perto com Extrasensory Perception. Faça isso longe do Assassino, porque você também fica Alheia.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_24": {
+      "how": "Some 90 segundos de perseguição em uma partida. Use Windows of Opportunity, de Kate, para seguir de janela em janela.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_25": {
+      "how": "Cure a Obsessão 3 vezes na mesma partida. Blood Pact, de Cheryl, mostra a aura dela quando uma das duas está ferida.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_26": {
+      "how": "Equipe somente Flow State, A Place For Us e Five Moves Ahead, com o quarto espaço vazio, e escape. Derrube barricadas durante a perseguição: Five Moves Ahead libera você mais cedo e mostra as cinco mais próximas.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_27": {
+      "how": "Com o Matador, arremesse uma Estaca em alguém já ferido que tenha uma parede logo atrás. O empurrão prende a pessoa por 8 segundos. São 13 vezes.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_28": {
+      "how": "Quebre a barricada ou a parede e derrube o alvo em até 30 segundos, 13 vezes. Persiga alguém já ferido. Brutal Strength, do Caçador, acelera a quebra.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_29": {
+      "how": "Equipe somente Hex: Scared to Death, Silent Shadow e Rampage, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Depois de cada gancho, Silent Shadow deixa você Indetectável por um tempo. Use-o para chegar ao próximo gerador sem aviso.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_30": {
+      "how": "Use uma vantagem que faça a Entidade bloquear barricadas. Hex: Blood Favour, do Flagelo, bloqueia as de pé a até 32 metros quando um golpe básico fere alguém com a vida cheia.",
+      "steps": [
+        "Lute sempre em volta da mesma barricada de pé.",
+        "Fira três pessoas com a vida cheia nessa área.",
+        "Espere os 15 segundos do bloqueio terminarem entre um golpe e outro.",
+        "Proteja o totem de Blood Favour."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_312_31": {
+      "how": "Use Lend a Hand, de Shane: purificar ou abençoar um totem permite doar cargas de cura permanentes, uma vez para cada colega. Some 16.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_1": {
+      "how": "Equipe somente Wide Open Throttle, Lend a Hand e Cross-Examination, com o quarto espaço vazio, e escape. Pule barricadas correndo para ativar Wide Open Throttle. Purifique totens para liberar a cura de Lend a Hand.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_2": {
+      "how": "Com o Julgamento, conduza a Luz Divina por até 3 segundos e dispare em alguém a 16 metros ou mais. Mire em geradores distantes. São 15 acertos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_3": {
+      "how": "Some 300 segundos vendo a aura da Obsessão. Celestial Witness, do Julgamento, mostra a aura a cada 30 segundos e soma sozinha durante a partida.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_4": {
+      "how": "Equipe somente Hex: Under Your Thumb, Celestial Witness e Lay Waste, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. O Exílio funciona como um gancho. Depois de exilar alguém, vigie os altares ativos, porque é neles que os outros fazem o resgate.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_5": {
+      "how": "Com o Julgamento, espere que alguém provoque você, agachando várias vezes, gesticulando ou demorando na saída, e receba Heresia por isso. Derrube essa pessoa e exile-a em vez de enganchar.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_6": {
+      "how": "Somente contra o Julgamento. No Exílio, desvie de todas as Sementes da Punição até que um colega reze em um altar ativo e resgate você.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_7": {
+      "how": "Deixe um gerador quase pronto, comece a se curar e peça ao grupo que o conclua quando a sua cura estiver no fim. O intervalo é de 10 segundos. Adrenaline, de Meg, cura um estado exatamente quando o último fica pronto.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_8": {
+      "how": "Equipe somente Fruits of Your Labor, Salvation's Cry e Boon: Steadfast, com o quarto espaço vazio, e escape. Abençoe um totem perto de dois ou três geradores: Steadfast acelera os reparos em 10% e reduz a regressão pela metade.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_9": {
+      "how": "Somente contra o Julgamento. À vista dele, agache repetidamente, use gestos ou permaneça na área de saída até receber Heresia.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_10": {
+      "how": "Com o Terrifier, torture o alvo ferido com um Brinquedo e derrube-o com outro diferente para deixá-lo Aterrorizado. Provoque-o a até 6 metros, com o botão secundário, antes de enganchar. São 12.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_11": {
+      "how": "Mate alguém com as próprias mãos enquanto a pessoa estiver na área entre o portão aberto e a linha de saída. Kill Spree, do Terrifier, permite matar quem já foi enganchado duas vezes, com os geradores prontos.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_12": {
+      "how": "Equipe somente Laughingstock, Kill Spree e Funny Business, com o quarto espaço vazio, e sacrifique os 4 sobreviventes. Alterne dois Brinquedos: um fere e tortura, e outro diferente derruba. Provocar ou enganchar os Aterrorizados fortalece todos eles.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_13": {
+      "how": "Na mesma partida, some 90 segundos de perseguição e atordoe o Assassino 3 vezes com barricadas. Guarde as barricadas para quando ele estiver colado em você.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_14": {
+      "how": "Leve um golpe para proteger cada um dos outros três sobreviventes na mesma partida. Faça isso quando estiverem feridos, no gancho ou no portão, e cure-se entre um golpe e outro.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_15": {
+      "how": "Equipe somente Valkyrie's Rage, Shared Trauma e Best Gift Ever, com o quarto espaço vazio, e escape. Largue itens de tipos diferentes para ganhar os bônus de Best Gift Ever. Após uma perseguição longa, use uma barricada: Valkyrie's Rage prolonga o atordoamento.",
+      "missable": false,
+      "online": true
+    },
+    "NEW_ACHIEVEMENT_334_16": {
+      "how": "Exige Best Gift Ever, de Sienna, no nível 3, que dá 6 fichas. Largue um item de cada tipo e gaste uma ficha em cada um.",
+      "steps": [
+        "Lanterna, Frasco de Névoa e chave.",
+        "Mapa, kit médico e caixa de ferramentas.",
+        "Entre com um deles e busque os outros nos baús ou com os colegas.",
+        "Escape da partida."
+      ],
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Achievements",
+      "title": "Dead by Daylight Wiki: Achievements"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Module:Datatable/Achievements",
+      "title": "Dead by Daylight Wiki: dados das conquistas"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Survivors",
+      "title": "Dead by Daylight Wiki: Survivors e vantagens"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Killer",
+      "title": "Dead by Daylight Wiki: Killers e vantagens"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Dead-by-Daylight/walkthrough/8",
+      "title": "TrueAchievements: Non-Specific Survivor Achievements"
+    },
+    {
+      "url": "https://www.trueachievements.com/a428127/adept-unknown-achievement",
+      "title": "TrueAchievements: Adept Unknown"
+    },
+    {
+      "url": "https://steamcommunity.com/app/381210/discussions/0/4637115050041039830",
+      "title": "Comunidade Steam: requisitos dos Adeptos de Assassino"
+    },
+    {
+      "url": "https://www.ginx.tv/en/?p=41705",
+      "title": "GINX: How To Get Merciless Killer"
+    },
+    {
+      "url": "https://www.ginx.tv/en/?p=35540",
+      "title": "GINX: How To Get Fleet Of Foot Achievement"
+    },
+    {
+      "url": "https://deadbydaylight.fandom.com/wiki/Powers",
+      "title": "Dead by Daylight Fandom: Powers"
+    },
+    {
+      "url": "https://bloxodes.com/wiki/dead-by-daylight/survivor-perks",
+      "title": "Bloxodes: Survivor Perks"
+    },
+    {
+      "url": "https://bloxodes.com/wiki/dead-by-daylight/killer-perks",
+      "title": "Bloxodes: Killer Perks"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Terrifier_(Chapter)",
+      "title": "Dead by Daylight Wiki: Terrifier"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Henry_Creel",
+      "title": "Dead by Daylight Wiki: The First"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/The_Slasher",
+      "title": "Dead by Daylight Wiki: The Slasher"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Grades",
+      "title": "Dead by Daylight Wiki: Grades"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Mystery_Box",
+      "title": "Dead by Daylight Wiki: Mystery Boxes"
+    },
+    {
+      "url": "https://gamepressure.com/newsroom/how-to-find-tanuki-in-dbd/z36cc7",
+      "title": "Gamepressure: How to Find Tanuki in DBD"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Black_Lock",
+      "title": "Dead by Daylight Wiki: Hatch"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/Killing",
+      "title": "Dead by Daylight Wiki: Killing"
+    },
+    {
+      "url": "https://deadbydaylight.wiki.gg/wiki/The_Twins",
+      "title": "Dead by Daylight Wiki: The Twins"
+    },
+    {
+      "url": "https://steamcommunity.com/app/381210/discussions/0/4637113991126058961",
+      "title": "Comunidade Steam: Adept Achievement"
+    }
+  ]
+}

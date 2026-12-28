@@ -1,0 +1,525 @@
+{
+  "appId": 3035570,
+  "name": "Assassin's Creed Mirage",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem uma campanha, em qualquer dificuldade. São de 20 a 30 horas no jogo base e de 6 a 8 na expansão gratuita Valley of Memory. Há duas conquistas perdíveis: Piscou, Já Era, que depende de guardas que não reaparecem, e Mestre dos Disfarces. A mais demorada é Reprodução, com 93 desafios.",
+  "playthroughs": 1,
+  "estHours": 35,
+  "stages": [
+    {
+      "title": "História de Bagdá",
+      "body": "Siga as investigações na ordem do quadro. Sincronize os pontos de observação ao entrar em cada distrito e compre primeiro as habilidades de furtividade e de facas.",
+      "achievements": [
+        "ACMirage_Ach_1",
+        "ACMirage_Ach_2",
+        "ACMirage_Ach_3",
+        "ACMirage_Ach_4",
+        "ACMirage_Ach_14",
+        "ACMirage_Ach_5",
+        "ACMirage_Ach_6",
+        "ACMirage_Ach_7",
+        "ACMirage_Ach_8",
+        "ACMirage_Ach_9",
+        "ACMirage_Ach_32"
+      ],
+      "warnings": [
+        "Use o dardo tranquilizante em um guarda com chave logo na primeira oportunidade. Eles são poucos e não reaparecem.",
+        "Em The Great Symposium, faça um save manual e pegue o traje de paciente antes de matar Fazil."
+      ]
+    },
+    {
+      "title": "Expansão Valley of Memory",
+      "body": "Disponível no escritório de Harbiyah quando a missão The Head of the Snake estiver ativa, ou após o fim do jogo. Conclua a história curta e depois os itens de cada território de AlUla.",
+      "achievements": [
+        "ACMirage_Ach_59",
+        "ACMirage_Ach_61",
+        "ACMirage_Ach_60",
+        "ACMirage_Ach_52",
+        "ACMirage_Ach_53",
+        "ACMirage_Ach_51",
+        "ACMirage_Ach_57",
+        "ACMirage_Ach_58"
+      ],
+      "warnings": [
+        "Faça um save manual antes de The Heart of Corruption para tentar a fuga sem ser detectado."
+      ]
+    },
+    {
+      "title": "Mapa de Bagdá e contratos",
+      "body": "Com todas as áreas abertas, conclua os colecionáveis por distrito e os contratos do escritório dos Ocultos. As recompensas pagam as melhorias de arma, traje e ferramentas.",
+      "achievements": [
+        "ACMirage_Ach_17",
+        "ACMirage_Ach_19",
+        "ACMirage_Ach_22",
+        "ACMirage_Ach_23",
+        "ACMirage_Ach_21",
+        "ACMirage_Ach_33",
+        "ACMirage_Ach_20",
+        "ACMirage_Ach_10",
+        "ACMirage_Ach_11",
+        "ACMirage_Ach_12",
+        "ACMirage_Ach_13",
+        "ACMirage_Ach_24"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Furtividade e ferramentas",
+      "body": "Use a Prisão do Portão de Damasco e a Great Garrison, que têm muitos guardas. A viagem rápida para um ponto de observação próximo faz os inimigos reaparecerem.",
+      "achievements": [
+        "ACMirage_Ach_25",
+        "ACMirage_Ach_26",
+        "ACMirage_Ach_27",
+        "ACMirage_Ach_28",
+        "ACMirage_Ach_29",
+        "ACMirage_Ach_30",
+        "ACMirage_Ach_39",
+        "ACMirage_Ach_40",
+        "ACMirage_Ach_49",
+        "ACMirage_Ach_50",
+        "ACMirage_Ach_46",
+        "ACMirage_Ach_18",
+        "ACMirage_Ach_42"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Notoriedade e combate",
+      "body": "Suba a notoriedade ao máximo uma única vez e siga esta ordem: 10 minutos em um telhado, Shakiriyya e, por fim, os cartazes.",
+      "achievements": [
+        "ACMirage_Ach_43",
+        "ACMirage_Ach_41",
+        "ACMirage_Ach_44",
+        "ACMirage_Ach_45",
+        "ACMirage_Ach_47",
+        "ACMirage_Ach_48"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Dinheiro e favores",
+      "body": "Junte fichas com furtos e contratos e gaste-as com cada tipo de grupo. Faça a conquista de 2.007 dirrãs antes de comprar os últimos materiais.",
+      "achievements": [
+        "ACMirage_Ach_31",
+        "ACMirage_Ach_34",
+        "ACMirage_Ach_35",
+        "ACMirage_Ach_36",
+        "ACMirage_Ach_37",
+        "ACMirage_Ach_38",
+        "ACMirage_Ach_15",
+        "ACMirage_Ach_16"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Sequências do Animus",
+      "body": "Repita missões e contratos pelo quadro de investigação e cumpra os desafios até a última recompensa. Deixe para o fim, com todas as ferramentas melhoradas.",
+      "achievements": [
+        "ACMirage_Ach_54",
+        "ACMirage_Ach_55",
+        "ACMirage_Ach_56"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACMirage_Ach_1": {
+      "how": "Obtida ao concluir o prólogo em Anbar, depois do roubo no Palácio de Inverno e da fuga.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_2": {
+      "how": "Obtida ao concluir a missão Taking Flight, em Alamut, com a cerimônia de iniciação de Basim.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_3": {
+      "how": "Conclua a investigação de Harbiyah e elimine Al-Ghul no Caravanserai, na missão First Order.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_4": {
+      "how": "Conclua a investigação de Abbasiyah e elimine Al-Rabisu na missão The Great Symposium. Pegue o traje de paciente antes do assassinato, para a conquista Mestre dos Disfarces.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_5": {
+      "how": "Conclua a investigação de Karkh e elimine Al-Pairika no Bazar, na missão Gilded Butterflies.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_6": {
+      "how": "Conclua a investigação da Great Garrison e elimine Al-Mardikhwar na missão Den of the Beast.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_7": {
+      "how": "Depois dos quatro alvos anteriores, siga a história até o Palácio da Cúpula Verde e conclua The Serpent's Nest.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_8": {
+      "how": "Obtida no epílogo em Alamut, ao concluir In Pursuit of Truth, a missão final da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_9": {
+      "how": "Os ranques sobem com os assassinatos da história. O último é concedido por Roshan ao fim de The Serpent's Nest.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_10": {
+      "how": "Compre 23 habilidades. Os pontos vêm das missões principais, dos contratos, dos Livros Perdidos e dos contos de Bagdá. Se faltarem pontos, conclua mais contratos e desafios das Sequências do Animus.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_11": {
+      "how": "Escolha uma arma e encontre os dois esquemas de melhoria dela nos baús de equipamento. Depois, pague as melhorias em um ferreiro com lingotes de aço e couro.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_12": {
+      "how": "Escolha um traje e encontre os dois esquemas de melhoria dele nos baús de equipamento. Depois, pague as melhorias em um alfaiate com lingotes de aço e couro.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_13": {
+      "how": "Compre uma tintura de um mercador ou obtenha uma ao resolver um enigma. Aplique-a no inventário. Cada tintura serve em um único traje.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_14": {
+      "how": "Os dois disfarces são obtidos em missões principais. O segundo faz parte da história, mas o primeiro pode passar despercebido. Faça um save manual antes de The Great Symposium.",
+      "steps": [
+        "The Great Symposium: pegue o traje White Patient Robe na primeira cela à direita da masmorra, antes de matar Fazil, e vista-o",
+        "The Servant and the Impostor: ouça a conversa fora do harém e pegue o Eunuch Tunic no telhado do alfaiate",
+        "Confira os dois trajes no inventário antes de concluir cada missão"
+      ],
+      "missable": true,
+      "when": "O White Patient Robe só pode ser pego antes de matar Fazil, na missão The Great Symposium.",
+      "online": false
+    },
+    "ACMirage_Ach_15": {
+      "how": "Abra um baú de fichas com uma ficha de favor de mercador. Há um em um telhado do Scriptorium, em Abbasiyah.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_16": {
+      "how": "Obtenha 10 elixires no total, comprados de mercadores ou encontrados em baús de ferramentas. O limite é de 3 por vez, então use-os para poder comprar mais.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_17": {
+      "how": "Sincronize os 21 pontos de observação de Bagdá e do deserto ao redor. Faça isso assim que entrar em cada distrito, pois eles servem de viagem rápida.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_18": {
+      "how": "Chame Enkidu e marque guardas em áreas com muitos inimigos, como a Prisão do Portão de Damasco e o Palácio da Cúpula Verde.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_19": {
+      "how": "Conclua todas as categorias do mapa nos quatro distritos e no deserto. Termine a história antes, porque algumas áreas e um dos livros só ficam acessíveis no final.",
+      "steps": [
+        "Baús de equipamento",
+        "Livros Perdidos e enigmas",
+        "Locais históricos",
+        "Fragmentos misteriosos, furtados de guardas",
+        "Artefatos de Dervis",
+        "Contos de Bagdá"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_20": {
+      "how": "Aceite contratos no quadro do escritório dos Ocultos, disponível após a missão Zeroing In. Conclua 10. Eles também dão componentes e pontos de habilidade.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_21": {
+      "how": "Conclua um dos contos marcados no mapa. Um deles fica no mosteiro nestoriano, ao norte de Harbiyah: encontre o túmulo com inscrição em grego usando a Visão de Águia e leve o monge até lá.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_22": {
+      "how": "Encontre os sete Livros Perdidos e entregue-os a Al-Jahiz, na House of Wisdom. O último só aparece depois do fim da história.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_23": {
+      "how": "Encontre um pergaminho de enigma, leia-o no inventário e desenterre o tesouro no lugar desenhado. O mais simples é A Holy Hoard.",
+      "steps": [
+        "Pegue o pergaminho em uma casa a sudoeste do Portão do Príncipe, em Harbiyah",
+        "Vá ao mosteiro nestoriano",
+        "Procure o ponto brilhante sob a árvore do lado leste, perto da água"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_24": {
+      "how": "Fale com Banu Musa no escritório dos Ocultos, após a missão Branching Out, e compre os três níveis das cinco ferramentas. O custo total é de 1.460 componentes, 675 lingotes de aço e 675 couros. Contratos e mercadores são as principais fontes de componentes.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_25": {
+      "how": "Mate 75 guardas com facas arremessáveis. A habilidade Knife Recovery permite recuperar as facas, e a melhoria Sharp Blade aumenta o dano em 50%.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_26": {
+      "how": "Mire na cabeça de guardas sem capacete e arremesse a faca. São 20 abates, que também contam para Olho de Águia.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_27": {
+      "how": "Depois de Branching Out, equipe os dardos tranquilizantes e acerte 10 guardas. Reabasteça com mercadores e em baús de ferramentas.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_28": {
+      "how": "Coloque a armadilha no caminho de patrulha ou jogue-a diante dos inimigos durante o combate. São necessários 10 guardas.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_29": {
+      "how": "Inicie um combate, espere os guardas cercarem você e jogue a bomba no chão. São 20 guardas no total, em quantas bombas forem necessárias.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_30": {
+      "how": "Sem ser visto, jogue o criador de ruídos perto de grupos de guardas. São necessários 10 guardas atraídos.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_31": {
+      "how": "Furte 50 pessoas. O Bazar de Karkh, a sudoeste, reúne muitos alvos. Ative o furto garantido nas opções para não falhar.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_32": {
+      "how": "Ponha para dormir um guarda que ainda possa ser furtado, com o ícone laranja de chave ou com um fragmento misterioso, e furte-o no chão. Guardas comuns e civis não contam.",
+      "steps": [
+        "Karkh: guarda no telhado do Bazar",
+        "Missões Follow the Fiery Trail e Den of the Beast",
+        "Contrato The Trade Delegate",
+        "Guardas que carregam fragmentos misteriosos"
+      ],
+      "missable": true,
+      "when": "Fica indisponível se você matar ou furtar sem o dardo todos os guardas com chave ou fragmento.",
+      "online": false
+    },
+    "ACMirage_Ach_33": {
+      "how": "Furte os 18 artefatos dos civis marcados no mapa e entregue-os a Dervis, em Harbiyah. A conquista é desbloqueada na última entrega.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_34": {
+      "how": "Tenha 2.007 dirrãs ao mesmo tempo. Furte pessoas no Bazar de Karkh, venda os objetos aos mercadores e não compre nada até atingir o valor.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_35": {
+      "how": "Sente-se em um banco, escolha passar o tempo e repita cinco vezes. O mesmo banco pode ser usado.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_36": {
+      "how": "Entregue uma ficha de favor de estudioso a um grupo de músicos, perto de áreas restritas. Repita cinco vezes, com grupos diferentes ou com o mesmo depois que ele reaparecer.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_37": {
+      "how": "Entregue uma ficha de favor de poder a um grupo de mercenários. Repita cinco vezes, com grupos diferentes ou com o mesmo depois que ele reaparecer.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_38": {
+      "how": "Entregue uma ficha de favor de mercador a um grupo de comerciantes. Repita cinco vezes, usando a viagem rápida para que eles reapareçam.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_39": {
+      "how": "Entre em um grupo de três ou mais pessoas até Basim ficar camuflado, assobie e assassine o guarda que se aproximar. São necessários 10 abates.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_40": {
+      "how": "Esconda-se em feno, em folhagem ou em um banco, assobie e assassine o guarda que vier verificar. São 10 abates. A viagem rápida faz os inimigos reaparecerem.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_41": {
+      "how": "Suba a notoriedade ao nível 3 e espere o Shakiriyya aparecer. Use bombas de fumaça para acertá-lo pelas costas e facas nas partes sem armadura.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_42": {
+      "how": "Procure um guarda com um chifre na cintura, destaque-o com Enkidu ou com a Visão de Águia e acerte o chifre com uma faca. Na fábrica de metal de Harbiyah há um que pode ser atingido por trás.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_43": {
+      "how": "Encha os três segmentos da notoriedade e fique 10 minutos seguidos sem reduzi-la. Espere em um telhado isolado. Não arranque cartazes, não pague um Munadi e não derrote o Shakiriyya.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_44": {
+      "how": "Encha os três segmentos da notoriedade e arranque três cartazes de procurado, marcados na bússola. Não use um Munadi, pois a redução precisa vir somente dos cartazes.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_45": {
+      "how": "Aumente a notoriedade e pague um Munadi com uma ficha de favor de poder para reduzi-la. Repita três vezes.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_46": {
+      "how": "Compre as habilidades que aumentam a capacidade do Foco e encha as cinco barras com assassinatos furtivos. Na Great Garrison, a sudeste de Karkh, marque os cinco guardas da entrada e confirme.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_47": {
+      "how": "Inicie um combate, derrote todos menos um guarda e esquive por 10 minutos. Não saia do combate e não mate o último inimigo.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_48": {
+      "how": "Interaja com os andaimes para derrubá-los durante uma fuga ou fora dela. São 20. Perto da Prisão do Portão de Damasco, use a viagem rápida para que eles reapareçam.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_49": {
+      "how": "Assassine 10 guardas seguidos sem iniciar um combate. A Prisão do Portão de Damasco tem guardas isolados: assobie de um esconderijo e ataque um por vez.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_50": {
+      "how": "Carregue um corpo até um monte de feno e use o comando para escondê-lo. São necessários cinco corpos, e podem ser usados montes diferentes.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_51": {
+      "how": "Fale com Hind em AlUla, siga as pistas do quadro de investigação e entregue os oito itens a ela. Conclua a história da expansão antes, para ter a viagem rápida em toda a região.",
+      "steps": [
+        "Northern Wilds: raízes de uma árvore e chão perto da Tomb of Hayyan",
+        "Ramm Valley: arco de pedra nos penhascos do nordeste",
+        "Hegra: parede de pedra em Al-Banat",
+        "Southern Wilds: ponte de madeira ao sul do cemitério",
+        "Cidade de AlUla: duas casas, ao norte e abaixo do mercado",
+        "AlUla Oasis: clareira perto da propriedade de Nimlot"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_52": {
+      "how": "Sente-se no banco com pano azul perto de cada contador de histórias e ouça até o fim. São cinco contos em AlUla.",
+      "steps": [
+        "Cidade de AlUla: a oeste do fim da missão The Ones Who Remain",
+        "AlUla Oasis: ao norte do bairro dos agricultores",
+        "Northern Wilds: fogueira no extremo norte",
+        "Divisa de Northern Wilds com Ramm Valley",
+        "Hegra: caverna no leste, perto das montanhas Ithlib"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_53": {
+      "how": "Aprenda a canção de Is'haq durante a história e pegue as partituras de AlUla, AlUla Oasis, Northern Wilds e Hegra, que tem duas. Elas voam: siga o percurso até alcançá-las. Se escaparem, volte ao início.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_54": {
+      "how": "No quadro de investigação, abra as Sequências do Animus e repita qualquer missão principal ou contrato já concluído.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_55": {
+      "how": "Cumpra os quatro desafios de uma mesma sequência em uma só repetição. O contrato The Informant é curto. Leia os desafios antes e reinicie se falhar em algum.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_56": {
+      "how": "Conclua 93 dos 108 desafios das Sequências do Animus para chegar à última recompensa. Cada sequência tem quatro, e o progresso se soma entre repetições. Comece pelos contratos curtos e use as modificações do Animus já desbloqueadas.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_57": {
+      "how": "Com Banu Musa, aplique a melhoria de veneno às facas arremessáveis. Em uma área restrita de AlUla, marque um guarda Envenenador e acerte-o com a faca. Há dois deles lado a lado na pedreira.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_58": {
+      "how": "Conclua a lista de cada território no mapa de AlUla: pontos de observação, baús, contos, melodias, locais históricos, missões de moradores e itens roubados de Hind.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_59": {
+      "how": "Obtida na missão principal The Heart of Corruption. Ouça os guardas, consiga a chave da cela com Enkidu ou com a cozinheira e siga até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_60": {
+      "how": "Obtida ao concluir a história da expansão Valley of Memory, na despedida de Is'haq.",
+      "missable": false,
+      "online": false
+    },
+    "ACMirage_Ach_61": {
+      "how": "Em The Heart of Corruption, saia da prisão sem que nenhum guarda detecte Basim por completo. Faça um save manual antes da missão e recarregue se for visto. A missão também pode ser repetida nas Sequências do Animus.",
+      "steps": [
+        "Em The Ones Who Remain, salve a criada de Hind: ela põe para dormir o guarda da cela",
+        "Use a Visão de Águia antes de cada esquina",
+        "Prefira as vigas e as bordas altas",
+        "Guarde os dois dardos encontrados no caminho para os guardas parados"
+      ],
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/assassins-creed-mirage-trophy-guide-roadmap/",
+      "title": "PowerPyx: Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://knoef.info/trophy-guides/ps5/assassins-creed-mirage-trophy-guide/",
+      "title": "Knoef: Trophy Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/assassins-creed-mirage/",
+      "title": "Nerd Burglars: Trophy Guide"
+    },
+    {
+      "url": "https://www.dtgre.com/2025/11/ac-mirage-valley-of-memory-trophy-achievement-guide.html",
+      "title": "DTGRE: Valley of Memory Trophy Guide"
+    },
+    {
+      "url": "https://www.trueachievements.com/a604259/playback-achievement",
+      "title": "TrueAchievements: Playback"
+    },
+    {
+      "url": "https://www.trueachievements.com/a604258/perfect-memory-achievement",
+      "title": "TrueAchievements: Perfect Memory"
+    },
+    {
+      "url": "https://www.trueachievements.com/a407252/masquerader-achievement",
+      "title": "TrueAchievements: Masquerader"
+    },
+    {
+      "url": "https://widgets.sportskeeda.com/esports/all-stolen-goods-locations-assassin-s-creed-mirage-valley-memory",
+      "title": "Sportskeeda: All Stolen Goods"
+    },
+    {
+      "url": "https://widgets.sportskeeda.com/esports/all-folktale-locations-assassin-s-creed-mirage-valley-memory",
+      "title": "Sportskeeda: All Folktale Locations"
+    },
+    {
+      "url": "https://game8.co/games/Assassins-Creed-Mirage/archives/429657",
+      "title": "Game8: Missables and One Time Events"
+    },
+    {
+      "url": "https://news.ubisoft.com/en-gb/article/6u1EdX9NzTVqxke0bfIZw1/assassins-creed-mirage-valley-of-memory--everything-you-need-to-know",
+      "title": "Ubisoft: Valley of Memory"
+    }
+  ]
+}

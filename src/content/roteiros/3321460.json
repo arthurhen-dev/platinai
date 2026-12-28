@@ -1,0 +1,585 @@
+{
+  "appId": 3321460,
+  "name": "Crimson Desert",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% levam de 200 a 300 horas no jogo base, em uma campanha, mais a expansão Charting the Unknown. Quase tudo depende de desafios liberados por 141 artefatos selados. Quatro conquistas podem ser perdidas por causa de inimigos que somem ou de equipamentos únicos. As mais demoradas são as de exploração e de vida.",
+  "playthroughs": 1,
+  "estHours": 250,
+  "stages": [
+    {
+      "title": "Mapa e artefatos selados",
+      "body": "Toque os sinos escondidos para revelar o mapa e recolha os Sealed Abyss Artifacts, ao lado das estradas. Cada um libera um desafio, e quase nenhum progresso conta antes disso. São 141 no jogo base.",
+      "achievements": [
+        "NoviceAdventurer",
+        "MasterCamper",
+        "SceneryPilgrim",
+        "PuzzleSolver",
+        "MazeHunter"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "História principal",
+      "body": "Avance pelos 12 capítulos e conclua as missões de facção de cada região. Elas liberam recrutas, chefes e áreas de outros desafios. Mantenha um save manual por capítulo, porque não há seleção de capítulo.",
+      "achievements": [
+        "PailuneseGuardian",
+        "BattlefieldWarlord",
+        "BrilliantTactician",
+        "ExpertStoryteller"
+      ],
+      "warnings": [
+        "No capítulo 8, faça um save manual antes de Rebel Suppression e derrote 5 inimigos com um tiro de canhão.",
+        "Conclua o desafio Disruption antes de libertar todos os acampamentos dos Jackals em Pailune."
+      ]
+    },
+    {
+      "title": "Maestria de armas",
+      "body": "Use grupos de bandidos fracos em Hernand e troque de personagem conforme a arma. Quase todos os desafios pedem vários inimigos juntos em pouco tempo.",
+      "achievements": [
+        "Swordmaster",
+        "Shieldmaster",
+        "Bowmaster",
+        "Spearmaster",
+        "GreatWeaponMaster",
+        "SiegeMaster",
+        "RapierMaster",
+        "Gunmaster",
+        "UnbreakableFighter",
+        "LegendaryTrainer",
+        "UltimateWeaponCollector",
+        "TheUltimateWarrior"
+      ],
+      "warnings": [
+        "Guarde o Marni Laser Helm e o Vessel of Dark Pursuit originais. O elmo não tem substituto conhecido. Se perder a espada, procure-a na oficina da bruxa Elowen, em Hernand."
+      ]
+    },
+    {
+      "title": "Exploração",
+      "body": "Depois da história, todos os pináculos e Abismos ficam acessíveis. Resolva uma região por vez e deixe os animais lendários para quando estiver de passagem.",
+      "achievements": [
+        "TowerBreaker",
+        "StarpathNavigator",
+        "LightLeader",
+        "BeastButcherer",
+        "ConqueroroftheAbysses",
+        "ExpertExplorer"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Vida, comércio e minijogos",
+      "body": "Alterne estas tarefas com as demais, pois várias dependem de tempo ou de sorte. A mudança para Pailune exige muitos recursos: mantenha expedições ativas desde o capítulo 7.",
+      "achievements": [
+        "UltimateHunter",
+        "NaturalGatherer",
+        "GoldenMerchant",
+        "ShadowRuler",
+        "HonorarySovereign",
+        "GameConqueror",
+        "ConfidentReturnee"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Expansão Charting the Unknown",
+      "body": "As três histórias pessoais e o Jardim das Provações abrem após Journey's End. O navio pode ser obtido antes, com a ampliação da Colina Uivante. Os desafios do mar também dependem de artefatos selados, espalhados pelas ilhas.",
+      "achievements": [
+        "36",
+        "35",
+        "37",
+        "41",
+        "38",
+        "39",
+        "40"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "NoviceAdventurer": {
+      "how": "Obtida durante o capítulo 1 da história, na sequência em que você fala com a mulher de branco.",
+      "missable": false,
+      "online": false
+    },
+    "MasterCamper": {
+      "how": "Obtida no capítulo 3, ao concluir a missão que ativa o acampamento dos Greymanes na Colina Uivante.",
+      "missable": false,
+      "online": false
+    },
+    "MazeHunter": {
+      "how": "Conclua os quatro labirintos. Três ficam na região Crimson Desert e um, no norte de Hernand.",
+      "steps": [
+        "Burhum: aperte os botões das torres com Force Palm, junte três pedras gravadas e encaixe-as no topo da torre mais alta",
+        "Dawnreach: erga as três torres inclinadas com Force Palm no nível máximo e encaixe duas pedras nas paredes do leste",
+        "Ancient Rift: use Focus Light nos pilares certos. Se errar, use a viagem rápida para reiniciar",
+        "Smoking Lands: vire as portas de sol e lua até repetirem o desenho do mapa no chão"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "TowerBreaker": {
+      "how": "Conclua os oito pináculos. Quatro fazem parte da história e quatro são opcionais.",
+      "steps": [
+        "História: Stars (capítulo 4), Soaring (5), Sun e Jijeong Temple Pagoda (9)",
+        "Insight: Steel Mountain, em Hernand",
+        "Ringing Truth: Wayward Woods, em Pailune",
+        "Frost: Deadfire Mountain, em Demeniss",
+        "Clockwork: Breezeblown Knoll, em Demeniss, com a chave obtida no capítulo 8"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "StarpathNavigator": {
+      "how": "Consiga o Constellation Helm nas missões do Scholastone Institute, em Hernand. Depois, vá aos 13 pontos, olhe para o céu com o elmo e alinhe o desenho até surgir um anel.",
+      "steps": [
+        "Conclua a maioria das missões de facção de Hernand",
+        "Leia o diário de pesquisa na biblioteca do Scholastone Institute",
+        "Conclua as missões dos trolls de Kharonso: a última dá o elmo e a primeira constelação",
+        "Visite os outros pontos em Hernand, Demeniss, Pailune, Delesyia e Crimson Desert"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Swordmaster": {
+      "how": "Conclua os seis desafios de espada com Kliff, em grupos de bandidos fracos de Hernand. A Turning Slash carregada resolve os que pedem três inimigos de uma vez.",
+      "steps": [
+        "3 inimigos em 30 segundos e 3 de uma só vez",
+        "3 inimigos sem levar dano",
+        "3 de uma vez com Turning Slash",
+        "3 seguidos somente com a estocada",
+        "5 em 15 segundos com Forward Slash"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Shieldmaster": {
+      "how": "Conclua os seis desafios de escudo. Cinco podem ser feitos com Kliff, e um exige o arremesso de escudo de Damiane.",
+      "steps": [
+        "Derrote 3 inimigos com o golpe de escudo e, depois, 5 sem levar dano",
+        "Bloqueie 10 flechas",
+        "Acerte 3 inimigos de uma vez",
+        "Com Damiane, arremesse o escudo em 5 inimigos",
+        "Acerte 10 inimigos diferentes em 1 minuto com a investida"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Bowmaster": {
+      "how": "Conclua os seis desafios de arco. Focused Shot, que marca vários alvos, facilita a maior parte deles.",
+      "steps": [
+        "5 inimigos em 60 segundos e 7 seguidos somente com flechas comuns",
+        "3 inimigos atingidos enquanto você está no ar",
+        "3 aves a mais de 15 metros: use os abutres da região Crimson Desert",
+        "5 inimigos de uma vez a mais de 20 metros: use os insetos mecânicos de Delesyia",
+        "5 inimigos diferentes com Focused Shot"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Spearmaster": {
+      "how": "Conclua os cinco desafios de lança com Kliff, em acampamentos com muitos inimigos fracos.",
+      "steps": [
+        "15 contra-ataques em 30 segundos: os aparos contam",
+        "50 acertos em 30 segundos com o ataque básico",
+        "5 inimigos em 15 segundos com a estocada",
+        "3 inimigos em 1 minuto com o ataque aéreo",
+        "5 inimigos seguidos com a vida cheia: elimine antes os arqueiros"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "GreatWeaponMaster": {
+      "how": "Conclua os seis desafios: três de espada longa, com Kliff, e três de clava ou machado de duas mãos, com Oongka, disponível no fim do capítulo 7.",
+      "steps": [
+        "Espada longa: acerte 3 de uma vez com menos de 50% de vida",
+        "Espada longa: finalize 3 sem levar dano e empurre 10 em 30 segundos",
+        "Machado: 30 acertos em 30 segundos, correndo contra o grupo",
+        "Machado: derrote 10 sem levar dano",
+        "Machado: lance 5 inimigos ao ar de uma vez"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "SiegeMaster": {
+      "how": "Conclua os cinco desafios de canhão de mão, exclusivos de Oongka. Um deles exige os quatro elementos, e o do vento só é liberado a partir do capítulo 9.",
+      "steps": [
+        "Acerte 3 inimigos com um disparo",
+        "Derrote 3 inimigos com o tiro normal e com cada elemento",
+        "Derrote 10 em 30 segundos sem quebrar objetos em volta",
+        "Derrote um inimigo montado a mais de 30 metros",
+        "Destrua 2 torres de vigia em 10 segundos, no acampamento ao norte de Pailune"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "RapierMaster": {
+      "how": "Conclua os cinco desafios com Damiane, a única que usa rapieira.",
+      "steps": [
+        "5 inimigos em 60 segundos",
+        "10 estocadas sem levar dano",
+        "5 acertos em inimigos caídos",
+        "3 inimigos de uma vez a mais de 10 metros, com Smiting Bolt no máximo",
+        "9 inimigos em 15 segundos com o arremesso de escudo"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Gunmaster": {
+      "how": "Conclua os cinco desafios com Damiane, a única que usa armas de fogo. Ela fica disponível de forma permanente a partir do capítulo 9.",
+      "steps": [
+        "5 inimigos a mais de 30 metros: use os insetos mecânicos voadores de Delesyia",
+        "Vários inimigos em 5 segundos, marcados com Focused Shot",
+        "Mesmo alvo 3 vezes em 1 segundo com a pistola",
+        "7 inimigos a cavalo: há soldados montados em Thornbriar Fortress",
+        "3 inimigos com cada tipo de disparo: normal, em esquiva e no ar"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "UnbreakableFighter": {
+      "how": "Conclua os 10 desafios de treinamento, quase todos com Kliff.",
+      "steps": [
+        "Nocauteie 3 inimigos em 1 minuto com golpes de luta e apare 7 vezes sem levar dano",
+        "Suba 10 metros com Force Palm no ar e acerte duas Diving Force Palm sem tocar o chão",
+        "Deslize 50 metros ladeira abaixo e ande 10 metros em uma superfície estreita",
+        "Salte 5 vezes com a lança de estandarte em 30 segundos",
+        "Acerte 6 vezes a Turning Slash normal e com cada elemento",
+        "Nade 100 metros em velocidade máxima e agarre-se a um urso por 10 segundos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BattlefieldWarlord": {
+      "how": "Conclua os 10 desafios de batalha. O mais arriscado é derrotar 5 inimigos com um disparo de canhão: faça-o na missão Rebel Suppression, no capítulo 8, com um save manual antes.",
+      "steps": [
+        "30 acertos com Meteor Kick em 3 minutos e 9 com Force Palm em 5 segundos",
+        "5 alvos com um Blinding Flash e 7 com Giant Swing em 30 segundos",
+        "3 torres de vigia em 20 segundos, no acampamento ao norte de Pailune",
+        "7 inimigos com uma explosão e 5 com um tiro de canhão",
+        "Cure aliados 3 vezes e ataque 5 vezes inimigos adormecidos, com a ajuda de flechas do sono",
+        "Derrote 3 inimigos com os punhos em 60 segundos"
+      ],
+      "missable": true,
+      "when": "O tiro de canhão é mais seguro no cerco do capítulo 8. Depois, depende de fortes ainda ocupados, como Fort Windridge, em Delesyia.",
+      "online": false
+    },
+    "BrilliantTactician": {
+      "how": "Conclua os 10 desafios de operação. Faça cedo o Disruption: após o capítulo 7, compre o Black Bear's Leather Helm no alfaiate da cidade de Pailune, vista-o e derrote 10 Jackals em Whispering Forest Dock antes de libertar esse cais.",
+      "steps": [
+        "10 robôs de uma vez com o Disruptor e 10 porta-estandartes em Demeniss em 30 minutos",
+        "5 assassinatos à noite e 3 em 1 minuto",
+        "30 inimigos em 1 minuto, em um acampamento cheio",
+        "Um crime em Delesyia com armadura de Varnia e outro em Varnia com armadura de Delesyia",
+        "Um inimigo de elite somente com armas de fogo, com Damiane",
+        "2 portões de paliçada à noite e um guarda assassinado com Storm Veil"
+      ],
+      "missable": true,
+      "when": "Faça Disruption antes de libertar todos os acampamentos dos Jackals em Pailune. Depois, eles só voltam por rebloqueio.",
+      "online": false
+    },
+    "GoldenMerchant": {
+      "how": "Conclua os cinco desafios de negociação.",
+      "steps": [
+        "Fale com os donos das oito tavernas das cidades principais",
+        "Fale com os vendedores das sete tinturarias",
+        "Visite as oficinas das quatro bruxas",
+        "Entregue mercadorias nas quatro cortes reais",
+        "Ganhe 300.000 de fundos do acampamento com comércio"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BeastButcherer": {
+      "how": "Derrote os sete chefes de Novo Poder. A categoria aparece no capítulo 12, mas conta os que você já derrotou.",
+      "steps": [
+        "Skevald: Hyena Den, a sudeste de Tashkalp",
+        "Black Fang: Howling Hollow, após as missões de facção de Hernand",
+        "White Horn e Karanda: Pailune, após as missões da milícia",
+        "Queen Spider: Arboria Castle, em Hernand",
+        "Queen Stoneback Crab: ao norte de Redfox Trading Post, em Delesyia",
+        "Queen Bismuth Oreback Crab: ao sul de Well of Enlightenment"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ShadowRuler": {
+      "how": "Conclua os 10 desafios de Acima da Lei. Use uma máscara das Back Alley Shops nos furtos. Desde a atualização 1.16, a entrega de criminosos conta mesmo que todos já tenham sido presos.",
+      "steps": [
+        "Destrua 10 estandartes à noite sem ser visto",
+        "Venda 3 cabras ao Bram e, a receptadores, 3 carroças e 10 porcos",
+        "Entregue 3 criminosos vivos e furte pessoas em Hernand, Demeniss e Delesyia",
+        "Roube 5 objetos em 10 segundos e abra 20 portas trancadas",
+        "Roube as velas das igrejas de Demeniss",
+        "Seja preso com recompensa de 100 pratas"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "HonorarySovereign": {
+      "how": "Conclua os nove desafios da categoria Desafios e Mudanças.",
+      "steps": [
+        "Salte de um Abismo e chegue ao chão em 30 segundos",
+        "Visite os 12 santuários dos Greymanes e recrute 20 deles",
+        "Conclua a segunda ampliação da Colina Uivante",
+        "Percorra 2 km sem andar, no trem Ironcrawler",
+        "Compre os quatro selos regionais, com contribuição no nível 65",
+        "Duo: vença 3 rodadas seguidas, vença uma mesa de 4 em Tashkalp e acuse um trapaceiro"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ConfidentReturnee": {
+      "how": "Depois do capítulo 7, conclua Reconstructing Pailune, a história principal e as missões Scattered Embers. Em seguida, transfira o acampamento.",
+      "steps": [
+        "Na Colina Uivante, envie as seis expedições de reconstrução com o Ross",
+        "Recrute companheiros nas missões Grounds of the Sunrise",
+        "Libere uma pedreira, como Karin Quarry, e a oficina Warspike Spearmaker",
+        "Junte cerca de 24.900 armaduras, 23.500 pedras, 30.000 madeiras, 47.300 alimentos e 517.000 moedas",
+        "Faça a mudança para Pailune"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "SceneryPilgrim": {
+      "how": "Alcance os 60 pontos chamados Abyss Cresset. Eles ficam em lugares altos ou de difícil acesso, marcados como áreas de busca com um ponto de interrogação. O lampião e a Guiding Light mostram a posição.",
+      "steps": [
+        "Hernand: 12",
+        "Demeniss: 11",
+        "Pailune: 9",
+        "Delesyia: 7",
+        "Crimson Desert: 21"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PuzzleSolver": {
+      "how": "Resolva os enigmas das 37 Ruínas Antigas. Se um enigma travar, use a viagem rápida para outra região e volte: isso costuma reiniciá-lo.",
+      "steps": [
+        "Hernand: 15",
+        "Demeniss: 7",
+        "Pailune: 5",
+        "Delesyia: 8",
+        "Crimson Desert: 2"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "LightLeader": {
+      "how": "Purifique os 16 sacrários. Elimine os inimigos, recoloque a peça do pilar com Axiom Force e Force Palm e encaixe o núcleo de energia no reator.",
+      "steps": [
+        "Encontre as quatro bruxas: Elowen, Bari, Lyselia e Areciel. Cada uma libera de 3 a 4 sacrários",
+        "Leve o Kuku Pot, obtido no capítulo 4, para transportar núcleos presos em lugares inacessíveis",
+        "Mortification só pode ser concluído na história, no capítulo 9"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "UltimateWeaponCollector": {
+      "how": "Obtenha e use os 10 equipamentos especiais. Somente as versões originais contam, e não as versões Kuku. Não venda, doe nem melhore o Marni Laser Helm e o Vessel of Dark Pursuit antes de concluir.",
+      "steps": [
+        "Flamespitter, Propeller Spear, Gale Shield, Shotgun Shield e Lightning Spear: pesquisas e expedições dos capítulos 11 e 12",
+        "Knuckledrill: missão em Hernand. Bismuth Spear: Well of Enlightenment",
+        "Lightning Bolt Plate Armor: missões do clã Stjar, em Pailune",
+        "Marni Laser Helm: atinja 5 inimigos com o laser",
+        "Vessel of Dark Pursuit: missão Antumbra's Sword. Derrote 100 inimigos com ele"
+      ],
+      "missable": true,
+      "when": "Fica indisponível se você vender, doar ou converter o Marni Laser Helm original antes de concluir o desafio dele.",
+      "online": false
+    },
+    "LegendaryTrainer": {
+      "how": "Conclua os 10 desafios de cavalo. Dome primeiro o Royler, o cavalo lendário mais rápido, e use-o nos percursos com tempo.",
+      "steps": [
+        "Dome 2 cavalos selvagens e os lendários Royler, Rokade e Camora",
+        "Montado, mate 5 animais e derrote 20 inimigos, 5 minutos para cada",
+        "Atropele 30 inimigos em 5 minutos com a investida",
+        "Monte no cavalo 3 vezes caindo do ar",
+        "Percursos: Sunset Valley a Varnia, Silvermoon Tradehouse a Vellua e Delesyia a Pailune à noite",
+        "Cavalgue 100 metros em um Priden, um Brianto, um Numont e um Elantrima"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "GameConqueror": {
+      "how": "Conclua os 15 desafios de minijogo. Quase todos pedem três vitórias seguidas e, depois, a vitória sobre o campeão. Faça um save manual antes de cada sequência.",
+      "steps": [
+        "Tiro: arco com Kliff e arma de fogo com Damiane, perto de Lioncrest Manor",
+        "Queda de braço: Hernand, Calphade, Pailune e, em pé, ao sul de Delesyia",
+        "Duelos: um na arena do capítulo 4, um na arena de Tommaso, um em Tashkalp, um no Scholastone Institute e um de lança em Hernand",
+        "Corrida: pista de Demeniss, a partir do capítulo 10",
+        "Jogos de mente: três vitórias em pedra, papel e tesoura, sequência em Duo e em Five-Card na mesa da tribo Odeck"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PailuneseGuardian": {
+      "how": "Obtida ao concluir o capítulo 7 da história, na missão Time to Face Justice.",
+      "missable": false,
+      "online": false
+    },
+    "UltimateHunter": {
+      "how": "Conclua os 11 desafios de caça.",
+      "steps": [
+        "Carregue 5 aves, 5 animais da família da doninha e 3 Choppies",
+        "Derrote 3 lobos desarmado e 3 hienas sem se afastar mais de 20 metros",
+        "Derrote 10 Stoneback Crabs nos penhascos perto de Equinsher Saddlery",
+        "Domine 3 herbívoros, 3 predadores e 3 onívoros",
+        "Agarre-se a um lobo e apunhale-o 6 vezes. Vença um urso somente com uma vassoura",
+        "Cace e esfole os quatro animais lendários pedidos e obtenha os cinco tipos de pele"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "NaturalGatherer": {
+      "how": "Conclua os 12 desafios de vida. O item Memory of Ancient Nature, do chefe Praevus the Ancient, revela de uma vez ervas, minerais, carnes, grãos e materiais raros.",
+      "steps": [
+        "Conhecimentos: ervas, 18 minerais, 8 carnes, 17 grãos, 37 vegetais e 8 materiais raros",
+        "Registre os 76 insetos e os peixes de água doce, salgada e lendários",
+        "Obtenha 5 madeiras de cada tipo. A melhor exige uma motosserra, do capítulo 12",
+        "Cozinhe 3 pratos na fogueira e 3 na bancada. Crie uma espada de uma mão e um arco",
+        "Dome 30 animais de estimação de aparências diferentes",
+        "Explore 100 das 133 cavernas"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ExpertStoryteller": {
+      "how": "Obtida ao concluir os 12 capítulos e a primeira missão do epílogo, A New Beginning. A dificuldade fácil não impede nenhuma conquista.",
+      "missable": false,
+      "online": false
+    },
+    "ConqueroroftheAbysses": {
+      "how": "Conclua os 40 enigmas dos Abismos. Termine a história e os oito pináculos antes, porque cada pináculo dá acesso a um grupo de ilhas no céu.",
+      "steps": [
+        "Sete são concluídos na história principal",
+        "Abra o mapa do céu para ver as ilhas ligadas a cada pináculo",
+        "Gire os pilares azuis com Axiom Force para criar as pontes",
+        "Courtyard of Precision, Path of Trials, Tree of Slumber e Riddle Square também liberam os quatro elementos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ExpertExplorer": {
+      "how": "Conclua as nove categorias de exploração. É a soma de outras conquistas mais os 22 animais lendários.",
+      "steps": [
+        "Abismos, lugares escondidos e Ruínas Antigas",
+        "Labirintos, sacrários, pináculos e constelações",
+        "Chefes de Novo Poder",
+        "22 animais lendários, entre cavalos, peixes e caças. O Silver Fang aparece após derrotar Black Fang"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "TheUltimateWarrior": {
+      "how": "Conclua as 10 categorias de maestria. Ela é obtida junto com a última conquista de arma, de equipamento especial ou de cavalo.",
+      "steps": [
+        "Espada, escudo, arco e lança",
+        "Armas de duas mãos, canhão, rapieira e arma de tiro",
+        "Equipamento especial",
+        "Cavalo"
+      ],
+      "missable": true,
+      "when": "Depende de Grande Colecionador de Armas. Fica indisponível se você perder um dos equipamentos especiais únicos.",
+      "online": false
+    },
+    "35": {
+      "how": "Na expansão Charting the Unknown, conclua antes Journey's End, na história principal. Com Damiane, inicie Reclaimed and Remaining em Demeniss e siga até Path of the Politician.",
+      "missable": false,
+      "online": false
+    },
+    "36": {
+      "how": "Na expansão Charting the Unknown, conclua antes Journey's End, na história principal. Com Kliff, inicie A Moment's Respite na taverna de Pailune e siga até Path of the Mapmaker.",
+      "missable": false,
+      "online": false
+    },
+    "37": {
+      "how": "Na expansão Charting the Unknown, conclua antes Journey's End. Com Oongka, inicie A New Path na oficina a noroeste de Pailune. No fim, derrote a Scrap Metal Queen Stoneback Crab e Iron Tyrant Harkan.",
+      "missable": false,
+      "online": false
+    },
+    "38": {
+      "how": "Conclua os oito desafios de navegação. Antes, amplie a Colina Uivante e envie a expedição Small Shipbuilding, que entrega o navio nas docas de Vellua.",
+      "steps": [
+        "Pesque 30 peixes no oceano",
+        "Vá de navio de Samora a Ocula em 10 minutos e, em montaria voadora, de Iliya a Estra em 10 minutos",
+        "Descubra 10 ilhas",
+        "Afunde 5 navios piratas em 3 minutos e abalroe 3 em 1 minuto",
+        "Venda mercadorias ao comerciante de uma ilha",
+        "Tenha 10 navios diferentes, comprados ou construídos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "39": {
+      "how": "Conclua os 10 desafios de natação da expansão. Consiga o traje subaquático e a Harpoon Gun na missão Where the Wind Blows e melhore os dois antes de começar.",
+      "steps": [
+        "Fique 5 minutos debaixo d'água e desça a 300 metros",
+        "Agarre-se a um Megalodon por 2 minutos, entre Samora e Ocula. Force Palm o imobiliza",
+        "Arpão: pesque 3 espécies em 1 minuto e mate um tubarão",
+        "Dome um tubarão ou uma orca e percorra 500 metros em uma tartaruga em 2 minutos",
+        "Corra sobre a água por 1 minuto e extraia 3 minérios submersos em 20 segundos",
+        "Cozinhe 10 pratos de frutos do mar"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "40": {
+      "how": "Conclua os seis desafios de gestão. Libere uma região, faça a missão da facção local e alugue um negócio na seção Facilities do mapa. Comece por Renewed Vitality, no aviso da Timberham Sawmill.",
+      "steps": [
+        "Alcance o nível 5 de popularidade e tenha uma instalação de categoria superior",
+        "Atenda 100 clientes satisfeitos e 3 clientes especiais",
+        "Registre 30 conhecimentos de instalações",
+        "Venda um produto com cinco efeitos ativos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "41": {
+      "how": "Conclua os 10 grupos do Jardim das Provações, liberado após Journey's End. Ele fica no anexo à direita da escadaria do Axiom Archive, no Abismo. Leve Kliff, Oongka e Damiane e escolha a ordem, pois comida não recupera vida lá dentro.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/crimson-desert-trophy-guide-roadmap/",
+      "title": "PowerPyx: Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.powerpyx.com/crimson-desert-all-challenges-guide/",
+      "title": "PowerPyx: All Challenges Guide"
+    },
+    {
+      "url": "https://consolepulse.com/multiplatform/crimson-desert/guides/crimson-desert-missables-one-time-events",
+      "title": "ConsolePulse: Missables and One-Time Events"
+    },
+    {
+      "url": "https://consolepulse.com/multiplatform/crimson-desert/guides/hardest-crimson-desert-challenges-troubleshooting-guide",
+      "title": "ConsolePulse: Hardest Challenges"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/crimson-desert/",
+      "title": "Nerd Burglars: Trophy Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/crimson-desert-missable-challenges-and-recovery/",
+      "title": "Nerd Burglars: Missable Challenges and Recovery"
+    },
+    {
+      "url": "https://nerdburglars.net/gameguides/how-to-start-charting-the-unknown-in-crimson-desert/",
+      "title": "Nerd Burglars: How to Start Charting the Unknown"
+    },
+    {
+      "url": "https://vulkk.com/2026/11/22/crimson-desert-voyage-challenges-guide/",
+      "title": "VULKK: Voyage Challenges Guide"
+    },
+    {
+      "url": "https://vulkk.com/2026/11/19/crimson-desert-swimming-challenges-guide/",
+      "title": "VULKK: Swimming Challenges Guide"
+    },
+    {
+      "url": "https://vulkk.com/2026/07/29/crimson-desert-operation-challenges-guide/",
+      "title": "VULKK: Operation Challenges Guide"
+    }
+  ]
+}

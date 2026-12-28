@@ -1,0 +1,498 @@
+{
+  "appId": 3280350,
+  "name": "DEATH STRANDING 2: ON THE BEACH",
+  "updatedAt": "2026-12-28",
+  "summary": "Uma única campanha cobre as 55 conquistas, em 70 a 100 horas. Não há conquistas perdíveis: depois dos créditos, o Episódio 17 deixa tudo aberto. O mais demorado é levar as 42 instalações ao nível 5 e alcançar nota 40 nas cinco categorias.",
+  "playthroughs": 1,
+  "estHours": 90,
+  "stages": [
+    {
+      "title": "México e chegada à Austrália",
+      "body": "Jogue em Casual ou superior e fique online. Siga a história até o Episódio 3 e, após conectar o Observatório Ambiental Oeste, faça as ações de primeira vez: pedido padrão, placa, treino, foto e troca com outro portador.",
+      "achievements": [
+        "trophy_001",
+        "trophy_002",
+        "trophy_003",
+        "trophy_023",
+        "trophy_017",
+        "trophy_021",
+        "trophy_027",
+        "trophy_031",
+        "trophy_030",
+        "trophy_026",
+        "trophy_041",
+        "trophy_019",
+        "trophy_020",
+        "trophy_032"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Episódios 4 a 7",
+      "body": "Avance até o Laboratório do Heartman e conecte as instalações do caminho. Use as viagens para restaurar a primeira estrada, entregar animais e liberar as fontes termais.",
+      "achievements": [
+        "trophy_004",
+        "trophy_005",
+        "trophy_006",
+        "trophy_007",
+        "trophy_033",
+        "trophy_034",
+        "trophy_035",
+        "trophy_038",
+        "trophy_039",
+        "trophy_040",
+        "trophy_042"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Episódios 8 a 16",
+      "body": "Com as granadas EX Capture, capture uma EP grande. Siga a história até o fim. Tudo permanece aberto depois dos créditos, então as instalações opcionais podem esperar.",
+      "achievements": [
+        "trophy_008",
+        "trophy_009",
+        "trophy_010",
+        "trophy_011",
+        "trophy_012",
+        "trophy_013",
+        "trophy_014",
+        "trophy_015",
+        "trophy_016",
+        "trophy_049",
+        "trophy_050"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Estruturas, minas e monotrilho",
+      "body": "No Episódio 17, restaure as minas da linha oeste e reabra o monotrilho. Construa um exemplar de cada estrutura com os seus próprios materiais.",
+      "achievements": [
+        "trophy_036",
+        "trophy_037",
+        "trophy_022"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Segredos das instalações opcionais",
+      "body": "Faça as cadeias de pedidos do Pizzaiolo, do Pescador, do Aventureiro e do Caça-Fantasmas. Elas dão conquistas próprias e também liberam o nível máximo dessas instalações.",
+      "achievements": [
+        "trophy_043",
+        "trophy_044",
+        "trophy_047",
+        "trophy_045",
+        "trophy_046",
+        "trophy_048"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Rede completa e nível máximo",
+      "body": "Conecte as 42 instalações e leve todas ao nível 5 com pedidos, cargas perdidas e pedidos de ajuda. As contagens de carga, peso, distância e Curtidas avançam junto.",
+      "achievements": [
+        "trophy_024",
+        "trophy_025",
+        "trophy_028",
+        "trophy_029",
+        "trophy_052",
+        "trophy_053",
+        "trophy_054"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Classificação S e notas de portador",
+      "body": "Complete os 30 pedidos com classificação S e confira no perfil do SCS qual das cinco notas ainda está abaixo de 40.",
+      "achievements": [
+        "trophy_018",
+        "trophy_051",
+        "trophy_000"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "trophy_001": {
+      "how": "Desbloqueada ao voltar para o abrigo do Sam e entregar o pedido principal nº 7.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_002": {
+      "how": "Desbloqueada após as cenas que seguem o fim do Episódio 1. Não há entrega neste episódio.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_003": {
+      "how": "Desbloqueada ao entregar o pedido principal nº 14 em Rainbow Valley, já na Austrália.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_023": {
+      "how": "Desbloqueada na história, ao conectar a primeira instalação com o Q-pid.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_017": {
+      "how": "No Episódio 3, conecte o Observatório Ambiental Oeste para liberar os pedidos padrão. Aceite qualquer um no terminal e entregue.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_021": {
+      "how": "Coloque qualquer estrutura: uma escada, uma âncora de escalada ou uma placa já contam.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_027": {
+      "how": "Aproxime-se de uma estrutura ou placa e envie uma Curtida com o comando indicado na tela.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_031": {
+      "how": "No terminal de anel (Ring Terminal), abra o SCS e leia uma postagem.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_030": {
+      "how": "No quarto privado, abra o treino em RV e conclua qualquer programa.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_026": {
+      "how": "A partir do Episódio 3, abra o menu do APAS e ative qualquer aprimoramento.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_041": {
+      "how": "Após o pedido principal nº 12, encontre um portador no caminho e largue um item perto dele para iniciar a troca.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_019": {
+      "how": "Abra os Pedidos de Ajuda no menu de pausa e entregue o item solicitado por uma instalação ou por outro jogador. Os que pedem um item fácil de fabricar são os mais curtos.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_020": {
+      "how": "Conectado à internet, segure para baixo no direcional, escolha a placa de pedido de ajuda online e coloque-a no chão.",
+      "missable": false,
+      "online": true
+    },
+    "trophy_032": {
+      "how": "Tire uma captura no Modo Foto. Depois, no quarto privado de uma instalação, e não no do Magellan, aplique a imagem à parede.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_004": {
+      "how": "Desbloqueada ao entregar o pedido principal nº 16 no Observatório Ambiental Norte.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_005": {
+      "how": "Desbloqueada na tela de resultados do pedido principal nº 17, após a sequência de combate.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_006": {
+      "how": "Desbloqueada ao entregar o pedido principal nº 23 no Laboratório do Heartman. A carga é frágil: evite quedas.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_007": {
+      "how": "Desbloqueada ao entregar o pedido principal nº 30 em East Fort Knot (F4).",
+      "missable": false,
+      "online": false
+    },
+    "trophy_033": {
+      "how": "Capture um animal solto, como o coala perto de Rainbow Valley, e entregue no Abrigo de Animais. Os animais de pedidos não contam.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_034": {
+      "how": "Capture o canguru branco no deserto ao norte da Cientista de Dados e leve ao Abrigo de Animais. Um único animal albino é suficiente.",
+      "steps": [
+        "Após o pedido principal nº 15, vá ao deserto de areia vermelha.",
+        "Localize o canguru com o Odradek.",
+        "Aproxime-se e use o comando de captura.",
+        "Faça um save manual e leve em um veículo com espaço."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_035": {
+      "how": "Entregue metais, cerâmica e cristais quirais a um Auto-Paver até completar uma seção da estrada.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_038": {
+      "how": "Leve materiais a uma estrutura danificada, marcada com um martelo amarelo no mapa. O pedido principal nº 19 traz uma dessas situações.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_039": {
+      "how": "Obtenha o perfurador de fonte termal com a Hidrologista e escave uma fonte. A mais próxima fica no monte a oeste do Laboratório do Heartman.",
+      "steps": [
+        "No Episódio 7, chegue à Maternidade, entre na fonte termal do lado de fora e ponha o balde na cabeça.",
+        "Vá ao Laboratório do Heartman e fale com a Hidrologista.",
+        "Construa o perfurador com um PCC de nível 2 ou superior.",
+        "Ative-o onde o sinal estiver forte."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_040": {
+      "how": "À noite e com o céu limpo, entre em uma fonte termal e use a opção de olhar as estrelas. A Fonte Milagrosa, na Maternidade, é a mais acessível. Para avançar o horário, descanse.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_042": {
+      "how": "No quarto do DHV Magellan, toque a música Horizon Dreamer no reprodutor e aceite a apresentação do Dollman.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_008": {
+      "how": "Resgate o Aventureiro nas montanhas nevadas, no pedido principal nº 37, e volte ao DHV Magellan.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_009": {
+      "how": "Destrua os bloqueadores marcados e entregue o pedido principal nº 43 no Observatório Ambiental Sul.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_010": {
+      "how": "Desbloqueada ao entregar o pedido principal nº 44 no Centro de Distribuição Norte F7.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_011": {
+      "how": "Desbloqueada ao concluir o pedido principal nº 45, após o confronto e a fuga.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_012": {
+      "how": "Desbloqueada ao entregar o pedido principal nº 46 em Terminal Fort Knot (F8).",
+      "missable": false,
+      "online": false
+    },
+    "trophy_013": {
+      "how": "Desbloqueada após as cenas que seguem o pedido principal nº 46. Continue a história até o fim do episódio.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_014": {
+      "how": "No pedido principal nº 47, volte ao Magellan e siga até o abrigo do Sam.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_015": {
+      "how": "Desbloqueada ao vencer o chefe da Praia.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_016": {
+      "how": "Desbloqueada ao concluir o pedido principal nº 48 e a sequência final da história.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_049": {
+      "how": "Após o pedido principal nº 33, no Episódio 8, fabrique granadas EX Capture. Reduza a vida de uma EP grande até o vermelho e jogue a granada na boca dela.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_050": {
+      "how": "Atire na pequena criatura quiral dourada dos poços de alcatrão a leste da mina ao norte de F1. Se ela não estiver lá, procure a sudeste do Abrigo de Animais.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_036": {
+      "how": "Entregue cristais quirais e materiais ao terminal de três minas. As mais baratas são Smoke Hill, Twin Valley, Savanna e South Edge.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_037": {
+      "how": "Restaure a linha oeste: reabra as minas ligadas a ela, perto de F1, F2 Sul e da cratera de F3, e entregue os materiais de cada trecho do monotrilho.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_022": {
+      "how": "Construa os 18 tipos no mesmo save. A Ponte e a Casa Segura só contam se você colocar a base e entregar os materiais.",
+      "steps": [
+        "Com o PCC: Torre de Vigia, Caixa Postal, Abrigo de Chuva Temporal, Gerador, Ponte e Rampa.",
+        "Também com o PCC: Tirolesa, Transponder, Ponte Quiral, Casa Segura, Catapulta de Carga e perfurador de fonte termal.",
+        "Ferramentas: escada, âncora de escalada e Guidepost, liberado pelo Observatório Ambiental Norte.",
+        "Armadilha Elétrica, liberada no nível 2 do Arquiteto.",
+        "Escudo implantável, liberado ao conectar o Pioneiro.",
+        "Uma placa de qualquer tipo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_043": {
+      "how": "Conecte o Pizzaiolo e entregue o amuleto perdido dele para abrir a porta atrás do terminal.",
+      "steps": [
+        "Conecte o Pizzaiolo no pedido principal nº 24 e entregue até a conexão parar perto do nível 2.",
+        "Após o pedido nº 29, procure o Pizza Chef's Misanga nos acampamentos inimigos a nordeste dele e a leste da Cientista de Dados.",
+        "Entregue o amuleto e passe pela porta atrás do terminal.",
+        "Derrote os Ghost Mechs e abra a porta dos fundos."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_044": {
+      "how": "Capture o Delphis no pedido nº 117 do Pescador e invoque-o no lago de alcatrão ao lado de F5 Leste. O chefe aparece para devorá-lo.",
+      "steps": [
+        "Conecte o Pescador com o pedido nº 116, de F5 Leste, e suba a conexão até o nível 4.",
+        "No nº 117, deixe o Delphis com a vida vermelha e jogue uma granada EX Capture na boca dele.",
+        "Se o matar, abandone o pedido e aceite de novo.",
+        "No lago, invoque o Delphis e ataque o chefe com lança-mísseis.",
+        "Invoque outra EP para atrair os ataques."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_047": {
+      "how": "Conclua os pedidos nº 118 a 121 do Aventureiro. O último leva à cratera de F3, ao norte do Laboratório do Heartman. Antes disso, atravessar o alcatrão com a Coffin Board também leva ao local.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_045": {
+      "how": "Resolva o caso com os pedidos nº 109, do Cronobiólogo, e nº 110, do Caça-Fantasmas.",
+      "steps": [
+        "Pegue um Tri-Cruiser em East Fort Knot.",
+        "À noite, vá à área marcada a leste do Caça-Fantasmas.",
+        "Siga até o Auto-Paver com luzes vermelhas.",
+        "Derrote todas as motos, inclusive a maior, e volte ao Caça-Fantasmas.",
+        "Se for dia, descanse até anoitecer."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_046": {
+      "how": "Derrote o Gigas na costa perto de F8, no pedido nº 114 do Caça-Fantasmas, disponível no Episódio 17.",
+      "steps": [
+        "Conclua os pedidos nº 111 a 113 e suba a conexão até quase o nível 5.",
+        "Aceite o nº 114. Se o terminal recusar você, desative o Q-pid da Drawbridge.",
+        "Leve armas pesadas à costa de F8 e siga o marcador.",
+        "Desvie dos projéteis teleguiados e ataque nas pausas.",
+        "Volte ao Caça-Fantasmas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_048": {
+      "how": "Depois da história, ative o Q-pid da Drawbridge e tente fazer uma entrega no terminal do Caça-Fantasmas. Desative-o em seguida para voltar a entregar lá.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_024": {
+      "how": "Conecte as 42 instalações do México e da Austrália. As principais vêm da história; as opcionais aparecem como abrigos no mapa e pedem uma entrega antes de aceitar o Q-pid.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_025": {
+      "how": "Leve as 42 instalações ao nível 5. Pedidos, cargas perdidas e pedidos de ajuda aumentam a conexão. Deixe para o Episódio 17, com estradas e tirolesas prontas.",
+      "steps": [
+        "A cada viagem, leve vários pedidos e cargas perdidas para o mesmo destino.",
+        "Se uma instalação parar de subir, procure um pedido secundário novo ou uma mensagem no SCS.",
+        "Caça-Fantasmas: pedidos nº 111 a 114.",
+        "Pescador: nº 117. Aventureiro: nº 118 a 121.",
+        "Mr. Impossible: nº 123 e 124.",
+        "Se o Caça-Fantasmas recusar entregas, desative o Q-pid da Drawbridge."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_028": {
+      "how": "Some 2.400 Curtidas na tela de resultados dos pedidos. Vem durante a história.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_029": {
+      "how": "Some 50.000 Curtidas com pedidos. O total vem ao elevar as instalações ao nível 5; entregas grandes e intactas rendem mais.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_052": {
+      "how": "Some 500 unidades entregues. Leve muitos volumes pequenos por viagem, incluindo cargas perdidas.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_053": {
+      "how": "Some 2.000 kg entregues. Use veículos para levar cargas pesadas. Vem antes do fim da história.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_054": {
+      "how": "Percorra 80 km no total, a pé ou em veículo. A conquista só aparece ao concluir um pedido depois de atingir a distância.",
+      "missable": false,
+      "online": false
+    },
+    "trophy_018": {
+      "how": "Obtenha classificação S em 30 pedidos padrão: 10 entregas, 10 recuperações e 10 de eliminação ou destruição. Na dificuldade História, a classificação não conta.",
+      "steps": [
+        "Defina a dificuldade como Casual antes de aceitar o pedido.",
+        "Escolha entregas curtas e leves e chegue com a carga intacta.",
+        "Os de eliminação ou destruição incluem os nº 202, 227, 253, 287, 293, 340, 360 e 366.",
+        "Aceite o de eliminação só quando estiver pronto para lutar, pois o dano conta desde a aceitação.",
+        "Repita o pedido se a nota vier abaixo de S."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "trophy_051": {
+      "how": "Alcance nota 40 nas cinco categorias. A nota de ligação com outros jogadores (Bridge Link) exige jogar online.",
+      "steps": [
+        "Portador: conclua pedidos.",
+        "Combate: faça pedidos de eliminação e enfrente acampamentos.",
+        "Furtividade: use abates silenciosos e atravesse áreas inimigas sem ser visto.",
+        "Serviço: atenda pedidos de ajuda e contribua com estradas, minas e trilhos.",
+        "Bridge Link: coloque placas, contribua com estradas e entregue cargas perdidas de outros jogadores."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "trophy_000": {
+      "how": "Desbloqueada ao obter as outras 54 conquistas.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/death-stranding-2-on-the-beach-trophy-guide-roadmap/",
+      "title": "PowerPyx: Death Stranding 2 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/death-stranding-2-on-the-beach/",
+      "title": "NerdBurglars: Death Stranding 2 Trophy Guide"
+    },
+    {
+      "url": "https://game8.co/games/Death-Stranding-2-On-the-Beach/archives/533647",
+      "title": "Game8: Are There Missable Trophies?"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/death-stranding-2-guia-da-platina/",
+      "title": "Critical Hits: Guia da Platina"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/death-stranding-2-on-the-beach-localizacao-de-todas-as-minas/",
+      "title": "Critical Hits: Localização de todas as minas"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/death-stranding-2-localizacao-de-todas-as-fontes-termais/",
+      "title": "Critical Hits: Localização de todas as fontes termais"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/death-stranding-2-on-the-beach-como-derrotar-o-rei-do-alcatrao/",
+      "title": "Critical Hits: Como derrotar o Rei do Alcatrão"
+    },
+    {
+      "url": "https://insider-gaming.com/br/?p=10239",
+      "title": "Insider Gaming: Resgatador de Espécimes Raras"
+    },
+    {
+      "url": "https://gmtreks.com/death-stranding-2-on-the-beach/orders/67",
+      "title": "GameTrek: Sub Order 117, Lord of the Tar Lake"
+    }
+  ]
+}

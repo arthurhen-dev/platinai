@@ -1,0 +1,831 @@
+{
+  "appId": 1272160,
+  "name": "The Life and Suffering of Sir Brante",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem no mínimo três campanhas (nobre, sacerdote e Lotless) e várias repetições dos capítulos 4 e 5. A primeira leva cerca de 15 horas. Das 89 conquistas, 84 podem ser perdidas, porque dependem de escolhas, atributos ou finais que se excluem. Reiniciar o capítulo permite tentar de novo. O mais difícil é chegar com os atributos exigidos em cada final.",
+  "playthroughs": 3,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Infância e adolescência (capítulos 1 e 2)",
+      "body": "Reúna Determination 4 e Perception 4 no capítulo 1 e mantenha Willpower em 0 ou mais. No capítulo 2, salve Sophia, devolva o lenço e aceite a revelação da árvore. Repita estes capítulos para a relação 5 com Gregor.",
+      "achievements": [
+        "ACH_CHILDHOOD_CHILD",
+        "ACH_CHILDHOOD_CURIOSITY",
+        "ACH_CHILDHOOD_ACTIVITY",
+        "ACH_CHILDHOOD_WILL",
+        "ACH_CHILDHOOD_TEEN",
+        "ACH_TEENAGER_SAFE_SOFJA",
+        "ACH_TEENAGER_HEART_BUSSINESS",
+        "ACH_TEENAGER_HEART_WHITE_TREE_REVELATION",
+        "ACH_TEENAGER_RIVER_OF_BLOOD",
+        "ACH_TEENAGER_YOUTH",
+        "ACH_RELATIONS_GREGOR"
+      ],
+      "warnings": [
+        "Reiniciar um capítulo apaga o que veio depois dele. Conclua a campanha atual antes de voltar."
+      ]
+    },
+    {
+      "title": "Campanha de nobre",
+      "body": "Chegue ao capítulo 3 com Diplomacy ou Valor 10. No 4, siga primeiro a linha da justiça e depois repita o capítulo pela linha da carreira, para ver os outros finais. Leve Diplomacy 20 para a Revolta.",
+      "achievements": [
+        "ACH_YOUTH_NOBLE",
+        "ACH_YOUTH_TOURNOMENT_VIRCTORY",
+        "ACH_PEACE_PREFECT_COURT_FORBIDDEN",
+        "ACH_PEACE_PREFECT_RITUAL_LATARI",
+        "ACH_PEACE_PREFECT_OCTAVIA_OFFENDED",
+        "ACH_PEACE_PREFECT_OCTAVIA_INTIMACY",
+        "ACH_PEACE_PREFECT_OTTON_SENTENCE",
+        "ACH_PEACE_PREFECT_COURT_OF_HONOR_OTTON",
+        "ACH_PEACE_PREFECT_NIGHT_OF_SNAKES",
+        "ACH_PEACE_PREFECT_CHAINS_OFF",
+        "ACH_PEACE_PREFECT_BLOOD_LESSON",
+        "ACH_INSURRECTION_OTTON_PEACE",
+        "ACH_INSURRECTION_OTTON_KILLED",
+        "ACH_INSURRECTION_OTTON_TRUE_DEATH",
+        "ACH_INSURRECTION_OCTAVIA_STEP"
+      ],
+      "warnings": [
+        "Os finais do capítulo 4 se excluem. Reinicie o capítulo para cada um."
+      ]
+    },
+    {
+      "title": "Campanha de sacerdote",
+      "body": "Chegue ao capítulo 3 com Theology ou Eloquence 10. No 4, faça uma passagem com Lennart e a New Faith e outra com Ulrich e a Inquisição. Na Revolta, alterne o patriarca escolhido.",
+      "achievements": [
+        "ACH_YOUTH_CLERIC",
+        "ACH_PEACE_INQUISITOR_RIGHT_TO_ARMS",
+        "ACH_PEACE_INQUISITOR_MARK_FREE",
+        "ACH_PEACE_INQUISITOR_ULRIKCH_DEAD_TWO",
+        "ACH_PEACE_INQUISITOR_JEANNE_INTIMACY",
+        "ACH_PEACE_INQUISITOR_POWER_OF_ULRIKCH",
+        "ACH_PEACE_INQUISITOR_FIRE_NEW_FAITH",
+        "ACH_PEACE_INQUISITOR_TRIBUNAL",
+        "ACH_PEACE_INQUISITOR_FALLING_OF_KASSIY",
+        "ACH_PEACE_INQUISITOR_VOLECRAT",
+        "ACH_PEACE_INQUISITOR_WRATH_OF_GODS",
+        "ACH_PEACE_INQUISITOR_GOD_FIGHTER",
+        "ACH_INSURRECTION_PATRIARCH_BRANTE",
+        "ACH_INSURRECTION_PATRIARCH_LENNART",
+        "ACH_INSURRECTION_JEANE_NEW_FAITH",
+        "ACH_INSURRECTION_NATAN_PREACHER"
+      ],
+      "warnings": [
+        "Ulrich só abre os finais dele com a força da Inquisição em 10."
+      ]
+    },
+    {
+      "title": "Campanha Lotless",
+      "body": "Faça esta campanha por último. Reúna Scheming e Manipulation nos capítulos 1 a 3. No 4, há um final para cada aliado: Sophia, Egmont, El Verman, Felipe e a família.",
+      "achievements": [
+        "ACH_YOUTH_COMMONER",
+        "ACH_YOUTH_BEZUDEL_SAVE",
+        "ACH_PEACE_UNDERGROUND_CACHE",
+        "ACH_PEACE_UNDERGROUND_ARSENAL",
+        "ACH_PEACE_UNDERGROUND_WEB_OF_LIE",
+        "ACH_PEACE_UNDERGROUND_SOFJA_INTIMACY",
+        "ACH_PEACE_UNDERGROUND_FELIPPE_FIDELITY",
+        "ACH_PEACE_UNDERGROUND_LAST_DROP",
+        "ACH_PEACE_UNDERGROUND_GOODBYE_ADVISOR",
+        "ACH_PEACE_UNDERGROUND_FREE_CITY",
+        "ACH_PEACE_UNDERGROUND_MASTER_OF_ANIZOTTI",
+        "ACH_PEACE_UNDERGROUND_FREE_MAN",
+        "ACH_PEACE_UNDERGROUND_VIVA_LA_EMPIRE",
+        "ACH_PEACE_UNDERGROUND_NO_ESCAPE",
+        "ACH_INSURRECTION_SOFJA_HOPE",
+        "ACH_INSURRECTION_SOFJA_PRISON"
+      ],
+      "warnings": [
+        "Salve Sophia no capítulo 2. Sem isso, o romance e Peacemaker ficam mais difíceis."
+      ]
+    },
+    {
+      "title": "Objetivos da família",
+      "body": "Servem para qualquer campanha. Em uma, busque reputação e case Gloria. Em outra, busque união e adote Gloria. Deixe a riqueza para a campanha Lotless.",
+      "achievements": [
+        "ACH_YOUTH_FRIENDSHIP_BREAK",
+        "ACH_PEACE_FAMILY_NOBLE_SWORD",
+        "ACH_PEACE_FAMILY_APPROXIMATE_OFFICER",
+        "ACH_PEACE_FAMILY_GLORIOUS_FAMILY",
+        "ACH_PEACE_FAMILY_RICH_FAMILY",
+        "ACH_PEACE_FAMILY_MOTHER_IS_GOOD",
+        "ACH_PEACE_FAMILY_HEIR",
+        "ACH_PEACE_FAMILY_PEACE_IN_FAMILY",
+        "ACH_PEACE_FAMILY_GLORIA_FROM_BRANTE",
+        "ACH_PEACE_FAMILY_NEW_LIFE_OF_TOMMAS"
+      ],
+      "warnings": [
+        "Adotar Gloria zera Reputation. Não combine com Noble by the Sword."
+      ]
+    },
+    {
+      "title": "Finais da Revolta (capítulo 5)",
+      "body": "Ao fim de cada campanha, repita o capítulo 5 para ver os dois lados e o destino da família. Os finais rebeldes pedem apoio dos grupos sociais; os do Império pedem Power.",
+      "achievements": [
+        "ACH_INSURRECTION_REBEL",
+        "ACH_INSURRECTION_DEFENDER_OF_THE_EMPIRE",
+        "ACH_INSURRECTION_LEADER_OF_INSURRECTION",
+        "ACH_INSURRECTION_LEGION_LOSE",
+        "ACH_INSURRECTION_CITY_SAVED",
+        "ACH_INSURRECTION_PEACE_WITH_REFEREE",
+        "ACH_INSURRECTION_MASSACRE_IN_ANIZOTTI",
+        "ACH_INSURRECTION_LOSE_OF_INSURRECTION",
+        "ACH_INSURRECTION_GIVEN",
+        "ACH_INSURRECTION_THE_TIME_OF_TROUBLES",
+        "ACH_INSURRECTION_FAMILY_ESCAPE",
+        "ACH_INSURRECTION_FAMILY_SAVED",
+        "ACH_INSURRECTION_FAMILY_DIED",
+        "ACH_INSURRECTION_ESCAPE",
+        "ACH_INSURRECTION_NEW_DAY_MORINING"
+      ],
+      "warnings": [
+        "Cada passagem pelo capítulo 5 dá um só final e um só destino para a família."
+      ]
+    },
+    {
+      "title": "Mortes, Iron Man e Pilar",
+      "body": "Faça uma campanha com o Iron Man ligado e sem mortes menores. Depois, provoque a morte verdadeira duas vezes para escolher o topo e o pé do Pilar.",
+      "achievements": [
+        "ACH_YOUTH_ADULTHOOD",
+        "ACH_DEATH_TRUE_DEATH",
+        "ACH_DEATH_NO_DEATH",
+        "ACH_DEATH_IRONMAN_ON",
+        "ACH_INSURRECTION_BASE",
+        "ACH_INSURRECTION_PEAK"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_CHILDHOOD_CHILD": {
+      "how": "Desbloqueada ao concluir o nascimento, primeiro evento do capítulo 1.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHILDHOOD_CURIOSITY": {
+      "how": "No capítulo 1, chegue ao evento do formigueiro com Perception 4 ou mais e continue a brincar com a mãe.",
+      "missable": true,
+      "when": "Somente no capítulo 1. Fica indisponível se Perception estiver abaixo de 4 nesse evento.",
+      "online": false
+    },
+    "ACH_CHILDHOOD_ACTIVITY": {
+      "how": "Com Determination 4 ou mais, o evento Father's Sword aparece no capítulo 1. Peça ao pai que ensine o básico da esgrima. A opção gasta Willpower.",
+      "missable": true,
+      "when": "Somente no capítulo 1. Fica indisponível se Determination estiver abaixo de 4 ou se você recusar a aula.",
+      "online": false
+    },
+    "ACH_CHILDHOOD_WILL": {
+      "how": "No evento The Sacrament, fim do capítulo 1, beije a espada em vez de aceitar o destino de plebeu. Chegue com Determination 4 e Willpower em 0 ou mais.",
+      "missable": true,
+      "when": "Somente no evento The Sacrament, no fim do capítulo 1.",
+      "online": false
+    },
+    "ACH_CHILDHOOD_TEEN": {
+      "how": "Desbloqueada ao concluir o capítulo 1.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_TEENAGER_SAFE_SOFJA": {
+      "how": "No capítulo 2, em Riders on the Road, proteja Sophia dos cavalos. Exige Willpower em 0 ou mais e causa uma morte menor.",
+      "missable": true,
+      "when": "Somente no evento Riders on the Road, no capítulo 2.",
+      "online": false
+    },
+    "ACH_TEENAGER_HEART_BUSSINESS": {
+      "how": "No capítulo 2, em A Dropped Handkerchief, devolva o lenço a Octavia em vez de guardá-lo.",
+      "missable": true,
+      "when": "Somente no evento A Dropped Handkerchief, no capítulo 2.",
+      "online": false
+    },
+    "ACH_TEENAGER_HEART_WHITE_TREE_REVELATION": {
+      "how": "No capítulo 2, em The Silver Tree, aceite a revelação da árvore. A opção depende da visão obtida no evento do formigueiro, no capítulo 1, e de Willpower em 0 ou mais.",
+      "missable": true,
+      "when": "Somente no evento The Silver Tree. Fica indisponível sem a visão do capítulo 1.",
+      "online": false
+    },
+    "ACH_TEENAGER_RIVER_OF_BLOOD": {
+      "how": "No capítulo 2, cumpra uma destas condições até Last Respects: beijar a espada no Sacramento, ter relação 2 ou mais com Gregor ou ter Nobility 6.",
+      "missable": true,
+      "when": "Somente até o evento Last Respects, no capítulo 2.",
+      "online": false
+    },
+    "ACH_TEENAGER_YOUTH": {
+      "how": "Desbloqueada ao concluir o capítulo 2.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_RELATIONS_GREGOR": {
+      "how": "Eleve a relação com o avô Gregor a 5. Tome o lado dele nos eventos dos capítulos 1 e 2 e aceite as tradições dos nobres. Não o golpeie em The Intrusion.",
+      "missable": true,
+      "when": "Somente até a morte de Gregor, no capítulo 2.",
+      "online": false
+    },
+    "ACH_YOUTH_NOBLE": {
+      "how": "No capítulo 3, em The Three Lots, rompa o cordão e entre no Imperial College. Exige Diplomacy 10 ou Valor 10.",
+      "missable": true,
+      "when": "Somente no evento The Three Lots. A escolha de um caminho bloqueia os outros dois.",
+      "online": false
+    },
+    "ACH_YOUTH_TOURNOMENT_VIRCTORY": {
+      "how": "No capítulo 3 da campanha de nobre, vença o torneio do Imperial College. Faça a aula de esgrima na infância, invista em Valor e lute em nome do pai.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, durante o torneio do capítulo 3.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_COURT_FORBIDDEN": {
+      "how": "No capítulo 4, siga a linha da justiça e proponha a proibição dos tribunais de honra. Exige Justice 6 e Diplomacy 15.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no capítulo 4. Fica indisponível sem Justice 6 e Diplomacy 15.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_RITUAL_LATARI": {
+      "how": "No capítulo 4, acompanhe os eventos de Octavia e do culto e participe do ritual. Na campanha de sacerdote, também é possível se infiltrar no culto, com Theology 13.",
+      "missable": true,
+      "when": "Somente no capítulo 4, durante a história do culto de Octavia.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_OCTAVIA_OFFENDED": {
+      "how": "No capítulo 4, quando Octavia exigir que você seja dela, recuse. A família perde reputação.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no pedido de Octavia. Exclui a conquista Soulmate na mesma campanha.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_OCTAVIA_INTIMACY": {
+      "how": "Devolva o lenço a Octavia no capítulo 2 e fique ao lado dela no capítulo 4. Com relação 2 ou mais, exija ser tratado como igual.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no pedido de Octavia. Fica indisponível se você a recusar.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_OTTON_SENTENCE": {
+      "how": "No capítulo 4, reúna provas contra Dorius Otton em todos os eventos da investigação e condene-o no julgamento final. Com Reputation 6, Tempest ajuda nas buscas.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no fim do capítulo 4. Exclui os outros desfechos de Otton.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_COURT_OF_HONOR_OTTON": {
+      "how": "No fim do capítulo 4, espalhe a notícia entre os nobres e leve Otton ao tribunal de honra. Exige Career 9 e Diplomacy 15, e obriga você a trair El Borne.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no fim do capítulo 4. Fica indisponível se você proibir os tribunais de honra.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_NIGHT_OF_SNAKES": {
+      "how": "No capítulo 4, aceite o acordo com Remy El Verman, espione El Borne e não o avise do golpe.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no fim do capítulo 4. Fica indisponível se você avisar El Borne.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_CHAINS_OFF": {
+      "how": "Encerre o capítulo 4 com os rebeldes no controle de Anizotte. Siga a linha da justiça, defenda os plebeus nos julgamentos e recuse o acordo com El Verman.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no fim do capítulo 4. Exclui os outros finais do capítulo.",
+      "online": false
+    },
+    "ACH_PEACE_PREFECT_BLOOD_LESSON": {
+      "how": "No fim do capítulo 4, não apresente o caso contra Otton: escolha queimar os documentos e aceite a morte pelas mãos dele. Reinicie o capítulo depois.",
+      "missable": true,
+      "when": "Somente na campanha de nobre, no fim do capítulo 4. A morte verdadeira encerra a campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_OTTON_PEACE": {
+      "how": "Na Revolta, fique do lado do Império e reconcilie Otton e El Borne. Exige Diplomacy 20, Reputation 6 e o capítulo 4 encerrado com Night of the Serpents ou Unchained.",
+      "missable": true,
+      "when": "Somente na campanha de nobre. Fica indisponível se você se unir aos rebeldes ou chegar com Diplomacy abaixo de 20.",
+      "online": false
+    },
+    "ACH_INSURRECTION_OTTON_KILLED": {
+      "how": "Na Revolta, desafie Dorius Otton para um duelo e vença. Leve Valor alto e o apoio de pelo menos 1 ponto dos nobres.",
+      "missable": true,
+      "when": "Somente no confronto com Otton, no capítulo 5. Exclui a sentença contra ele.",
+      "online": false
+    },
+    "ACH_INSURRECTION_OTTON_TRUE_DEATH": {
+      "how": "Na Revolta, em vez de duelar, sentencie Otton à morte verdadeira. Os próprios soldados dele cumprem a ordem. Chegue como juiz, com a linha da justiça completa.",
+      "missable": true,
+      "when": "Somente no confronto com Otton, no capítulo 5. Exclui o duelo.",
+      "online": false
+    },
+    "ACH_INSURRECTION_OCTAVIA_STEP": {
+      "how": "Na Revolta, ajude Octavia a preservar os ensinamentos dos La-Tari. Mantenha a boa relação com ela e a história do culto concluída no capítulo 4.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Fica indisponível se Octavia tiver morrido ou rompido com você.",
+      "online": false
+    },
+    "ACH_YOUTH_CLERIC": {
+      "how": "No capítulo 3, em The Three Lots, entre no seminário. Exige Theology 10 ou Eloquence 10.",
+      "missable": true,
+      "when": "Somente no evento The Three Lots. A escolha de um caminho bloqueia os outros dois.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_RIGHT_TO_ARMS": {
+      "how": "No capítulo 4, apoie o padre Lennart e os fiéis da New Faith e permita que eles se armem.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no capítulo 4. Fica indisponível se você reprimir a New Faith.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_MARK_FREE": {
+      "how": "No capítulo 4, depois que o padre Mark for capturado, resgate-o da prisão. Exige Theology 15 ou Manipulation 10.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, após a captura de Mark, no capítulo 4.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_ULRIKCH_DEAD_TWO": {
+      "how": "Aceite Ulrich como mestre e leve a força da Inquisição a 10. No evento final dele, enfrente-o e mate-o.",
+      "steps": [
+        "Opção 1: renuncie a Ulrich, com Valor 12 e Willpower 10.",
+        "Opção 2: vença a vontade dele, com Willpower 20 e a habilidade pedida em 12."
+      ],
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no evento final de Ulrich. Exclui as conquistas Willpower e Theomachist.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_JEANNE_INTIMACY": {
+      "how": "No capítulo 4, apoie Jeanne nos eventos dela e corresponda quando ela confessar os sentimentos. Não escolha o meio-termo.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, na confissão de Jeanne, no capítulo 4.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_POWER_OF_ULRIKCH": {
+      "how": "No capítulo 4, fortaleça a Inquisição e apoie Ulrich até ele dominar a cidade.",
+      "steps": [
+        "Recuse os pedidos do padre Lennart.",
+        "Apoie Ulrich e mande capturar o mago.",
+        "Instrua a multidão revoltada.",
+        "Prenda Mark em uma armadilha.",
+        "Restaure o templo."
+      ],
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no fim do capítulo 4. Exclui os outros finais do capítulo.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_FIRE_NEW_FAITH": {
+      "how": "No capítulo 4, eleve a tolerância à New Faith ao máximo e, no fim, não interfira no ataque dos fanáticos.",
+      "steps": [
+        "Ajude o padre Lennart e apoie os textos dele.",
+        "Reconheça os milagres.",
+        "Conte com os novos fiéis.",
+        "Resgate Mark da prisão.",
+        "No final, deixe os fanáticos agirem."
+      ],
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no fim do capítulo 4. Fica indisponível se você conter os fanáticos.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_TRIBUNAL": {
+      "how": "No capítulo 4, reúna provas contra o patriarca Cassius. Ofereça a Mark a liberdade em troca de testemunho e nomes, mantenha a Inquisição forte e leve Cassius a julgamento.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no fim do capítulo 4. Fica indisponível sem provas contra Cassius.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_FALLING_OF_KASSIY": {
+      "how": "Chegue ao fim do capítulo 4 com a tolerância religiosa acima do normal, mas abaixo de 10, e com provas contra Cassius. Escolha depor o patriarca.",
+      "steps": [
+        "Ajude o padre Lennart e apoie Jeanne.",
+        "Conte com os novos fiéis.",
+        "Negocie com Mark.",
+        "No conclave, deponha Cassius."
+      ],
+      "missable": true,
+      "when": "Somente na campanha de sacerdote. Fica indisponível se a tolerância chegar a 10 ou se faltarem provas.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_VOLECRAT": {
+      "how": "Aceite Ulrich como mestre, leve a força da Inquisição a 10 e chegue ao evento final dele com no máximo duas mortes menores. Submeta-se à vontade dele.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote. Fica indisponível com três mortes menores ou se você trair Ulrich.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_WRATH_OF_GODS": {
+      "how": "Termine o capítulo 4 sem força suficiente da Inquisição nem da New Faith e sem acusar Cassius. No conclave, deixe que ele continue patriarca.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no conclave. Fica indisponível se você acusar ou depuser Cassius.",
+      "online": false
+    },
+    "ACH_PEACE_INQUISITOR_GOD_FIGHTER": {
+      "how": "Siga o caminho de Ulrich até o fim com Theology 20 e Willpower 30. Submeta-se à vontade dele e depois se revolte contra os Twins.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no evento final de Ulrich. Exige Theology 20 e Willpower 30.",
+      "online": false
+    },
+    "ACH_INSURRECTION_PATRIARCH_BRANTE": {
+      "how": "Afaste Cassius no capítulo 4 e, na Revolta, assuma você mesmo o cargo de patriarca de Magra. Mantenha alta a influência da Igreja.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no capítulo 5. Exclui a conquista Patriarch Lennart.",
+      "online": false
+    },
+    "ACH_INSURRECTION_PATRIARCH_LENNART": {
+      "how": "Ajude o padre Lennart durante o capítulo 4 e deponha Cassius. Depois, apoie Lennart para o cargo de patriarca de Magra.",
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no capítulo 5. Exclui a conquista Patriarch Brante.",
+      "online": false
+    },
+    "ACH_INSURRECTION_JEANE_NEW_FAITH": {
+      "how": "Na Revolta, convença Jeanne a aceitar a New Faith. A opção surge com Lennart como patriarca ou se a Old Faith cair e Jeanne sobreviver.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Fica indisponível se Jeanne morrer na defesa do templo.",
+      "online": false
+    },
+    "ACH_INSURRECTION_NATAN_PREACHER": {
+      "how": "Oriente Nathan na fé em todos os capítulos e, na Revolta, deixe que ele pergunte ao Elder.",
+      "steps": [
+        "Capítulo 2: aceite a revelação em The Silver Tree.",
+        "Capítulo 4: instrua Nathan e, na crise dele, chame a mãe (relação 3 com Nathan).",
+        "Capítulo 5: deixe que ele pergunte ao Elder."
+      ],
+      "missable": true,
+      "when": "Somente na campanha de sacerdote, no capítulo 5. Fica indisponível se Nathan morrer no capítulo 4.",
+      "online": false
+    },
+    "ACH_YOUTH_COMMONER": {
+      "how": "No capítulo 3, em The Three Lots, siga os Lotless. Não exige nenhum atributo.",
+      "missable": true,
+      "when": "Somente no evento The Three Lots. A escolha de um caminho bloqueia os outros dois.",
+      "online": false
+    },
+    "ACH_YOUTH_BEZUDEL_SAVE": {
+      "how": "No fim do capítulo 3, em Recruitment, engane Felipe para salvar os Lotless. Exige Manipulation 13.",
+      "steps": [
+        "Aumente Manipulation no discurso de Arkwright.",
+        "Imprima os panfletos.",
+        "Mobilize nobres e clero.",
+        "Contenha Sophia durante a marcha."
+      ],
+      "missable": true,
+      "when": "Somente na campanha Lotless, no evento Recruitment. Fica indisponível se você entregar os Lotless.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_CACHE": {
+      "how": "No capítulo 4, em The Gunpowder Plot, roube a pólvora em vez de recusar a ideia. Exige Scheming 14 ou relação 2 com Sophia.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no evento The Gunpowder Plot, no capítulo 4.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_ARSENAL": {
+      "how": "No capítulo 4, com a pólvora já obtida, use o carregamento de armas para equipar os rebeldes. Exige Scheming 15.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no evento do carregamento de armas. Exige a pólvora obtida antes.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_WEB_OF_LIE": {
+      "how": "No capítulo 4, jure lealdade a Felipe, a Mayer Egmont e a El Verman. Se a conquista não aparecer, reinicie o capítulo e repita.",
+      "steps": [
+        "Mantenha em segredo a conversa com Egmont.",
+        "Aceite o acordo de El Verman.",
+        "Confirme a lealdade a Felipe, com Spy Network 6 e relação 2."
+      ],
+      "missable": true,
+      "when": "Somente na campanha Lotless, no capítulo 4. Fica indisponível se você denunciar Egmont ou recusar El Verman.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_SOFJA_INTIMACY": {
+      "how": "Salve Sophia dos cavalos no capítulo 2 e ajude-a no capítulo 3. No 4, convide-a para o jantar da família e confesse o que sente em The Hard Goodbye.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, até o evento The Hard Goodbye, no capítulo 4.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_FELIPPE_FIDELITY": {
+      "how": "No capítulo 4, concorde com Felipe, repasse as conversas que ele pede e jure lealdade quando ele cobrar.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no juramento a Felipe, no capítulo 4.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_LAST_DROP": {
+      "how": "No fim do capítulo 4, inicie a rebelião com Sophia. Apoie os rebeldes, mantenha o romance com ela e aceite o plano para matar Felipe.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no fim do capítulo 4. Exclui os outros finais do capítulo.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_GOODBYE_ADVISOR": {
+      "how": "Trabalhe para Felipe no capítulo 4 e, no final, conclua o plano dele para receber o perdão.",
+      "steps": [
+        "Concorde com Felipe em The Last Straw.",
+        "Abra mão da pólvora.",
+        "Descubra o traidor.",
+        "Negue a culpa em Usual Suspects.",
+        "Conclua o plano de Felipe."
+      ],
+      "missable": true,
+      "when": "Somente na campanha Lotless, no fim do capítulo 4. Exclui os outros finais do capítulo.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_FREE_CITY": {
+      "how": "Aproxime-se dos rebeldes e do magistrado Egmont no capítulo 4 e apoie os dois no final.",
+      "steps": [
+        "Recrute rebeldes e apoie Sophia.",
+        "Guarde o segredo de Egmont.",
+        "Peça abrigo a Egmont.",
+        "No final, alie-se a ele."
+      ],
+      "missable": true,
+      "when": "Somente na campanha Lotless, no fim do capítulo 4. Fica indisponível se você denunciar Egmont.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_MASTER_OF_ANIZOTTI": {
+      "how": "Aceite o acordo de El Verman no capítulo 4, mantenha a rede de espiões forte e, no final, ajude-o a retomar a cidade em troca da liberdade.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no fim do capítulo 4. Exclui os outros finais do capítulo.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_FREE_MAN": {
+      "how": "Mantenha Unity e Reputation altas no capítulo 4. Em Masks Off, no final, peça ajuda à família.",
+      "steps": [
+        "Invista na gráfica e venda as joias.",
+        "Fique ao lado do pai em The Call of the Ancestors.",
+        "Convença Gloria a aceitar o destino em The Rebel.",
+        "Entre para a comitiva do Overseer em A Family Matter.",
+        "Esconda-se em A Sleepless Night e peça ajuda à família."
+      ],
+      "missable": true,
+      "when": "Somente na campanha Lotless, no evento Masks Off. Fica indisponível se a família estiver desunida ou sem prestígio.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_VIVA_LA_EMPIRE": {
+      "how": "Seja leal a Felipe durante todo o capítulo 4 e, no final, mate Sophia por ordem dele.",
+      "steps": [
+        "Contrate espiões e denuncie as conversas a Felipe.",
+        "Descubra o traidor entre os seus.",
+        "Ganhe a confiança de Sophia no jantar.",
+        "No final, elimine Sophia."
+      ],
+      "missable": true,
+      "when": "Somente na campanha Lotless, no fim do capítulo 4. Exclui os outros finais do capítulo.",
+      "online": false
+    },
+    "ACH_PEACE_UNDERGROUND_NO_ESCAPE": {
+      "how": "No fim do capítulo 4, esconda-se e depois tente fugir da cidade. Os agentes matam você. Reinicie o capítulo em seguida.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no fim do capítulo 4. A morte verdadeira encerra a campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_SOFJA_HOPE": {
+      "how": "Na Revolta, convença Sophia a desistir da vingança. Exige ter arriscado a vida por ela três vezes, manter o romance e chegar com Manipulation 20.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no capítulo 5. Fica indisponível sem o romance ou com Manipulation abaixo de 20.",
+      "online": false
+    },
+    "ACH_INSURRECTION_SOFJA_PRISON": {
+      "how": "Na Revolta, tire Sophia do comando e entregue-a a Otton. Exige Scheming 20 e 1 ponto de tropas.",
+      "missable": true,
+      "when": "Somente na campanha Lotless, no capítulo 5. Exclui a conquista Peacemaker na mesma campanha.",
+      "online": false
+    },
+    "ACH_YOUTH_FRIENDSHIP_BREAK": {
+      "how": "No capítulo 3, em Bonds of Friendship, encerre a amizade com Tommas.",
+      "missable": true,
+      "when": "Somente no evento Bonds of Friendship, no capítulo 3. Prejudica a conquista A Soldier's New Life.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_NOBLE_SWORD": {
+      "how": "Leve Reputation perto de 10 no capítulo 4 e confirme o título em A Noble Bloodline. Case Gloria: se ela for adotada, Reputation cai a 0.",
+      "steps": [
+        "Ganhe reputação em todos os eventos da família.",
+        "Com Wealth 10, use a decisão que converte riqueza em reputação.",
+        "Aceite o plano de Stephan e convença Gloria a se casar.",
+        "Acompanhe Stephan em A Noble Bloodline."
+      ],
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se Gloria for adotada, porque Reputation cai a 0.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_APPROXIMATE_OFFICER": {
+      "how": "No capítulo 4, chegue ao evento A Family Matter com prestígio alto e escolha entrar para a comitiva do Overseer.",
+      "missable": true,
+      "when": "Somente no capítulo 4, no evento A Family Matter.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_GLORIOUS_FAMILY": {
+      "how": "Leve Reputation ao máximo no capítulo 4. Na campanha de nobre, a vitória no torneio dá 2 pontos e a amizade com Octavia, até 3.",
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se Gloria for adotada, porque Reputation cai a 0.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_RICH_FAMILY": {
+      "how": "Leve Wealth a 10 no capítulo 4. A campanha Lotless é a melhor para isso: invista na gráfica e venda as joias do presente.",
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se você gastar a riqueza antes de chegar a 10.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_MOTHER_IS_GOOD": {
+      "how": "Chegue ao evento Deathbed, no capítulo 4, com Unity 7 ou 8 e Willpower em 0 ou mais. Una a família ou dê a sua força à mãe.",
+      "missable": true,
+      "when": "Somente no capítulo 4, no evento Deathbed. Fica indisponível com Unity abaixo de 7.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_HEIR": {
+      "how": "Entre no Blood Tide no capítulo 2. No 4, participe do plano de Stephan para casar Gloria, convença-a e depois vença Stephan em duelo.",
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se Stephan continuar como herdeiro.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_PEACE_IN_FAMILY": {
+      "how": "Leve Unity a 10 no capítulo 4. Aceite Gloria no capítulo 2, apoie Nathan, recuse os planos de Stephan e de Gloria e peça ajuda à mãe.",
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se Unity não chegar a 10.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_GLORIA_FROM_BRANTE": {
+      "how": "Aceite Gloria como irmã no capítulo 2. No 4, una a família na doença da mãe com Unity 7 ou mais, ou convença o pai a adotá-la.",
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se Gloria se casar ou fugir de casa.",
+      "online": false
+    },
+    "ACH_PEACE_FAMILY_NEW_LIFE_OF_TOMMAS": {
+      "how": "Mantenha a amizade com Tommas e, em The Hunt for Tommas, no capítulo 4, salve-o dos assassinos. A escolha custa Willpower e reputação.",
+      "missable": true,
+      "when": "Somente no capítulo 4. Fica indisponível se você não interferir em The Hunt for Tommas.",
+      "online": false
+    },
+    "ACH_INSURRECTION_REBEL": {
+      "how": "No início da Revolta, escolha o lado dos rebeldes.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Exclui Defender of the Empire na mesma campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_DEFENDER_OF_THE_EMPIRE": {
+      "how": "No início da Revolta, escolha defender o Império.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Exclui Insurgent na mesma campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_LEADER_OF_INSURRECTION": {
+      "how": "Do lado dos rebeldes, tire Sophia do comando e assuma a liderança. Exige Scheming ou Manipulation perto de 20 e pelo menos 1 ponto de tropas.",
+      "missable": true,
+      "when": "Somente no capítulo 5, do lado rebelde. Fica indisponível se Sophia continuar no comando.",
+      "online": false
+    },
+    "ACH_INSURRECTION_LEGION_LOSE": {
+      "how": "Lidere os rebeldes com 2 pontos de tropas e 3 de apoio dos plebeus e enfrente a Legião na batalha final.",
+      "steps": [
+        "Reúna os conspiradores e proteja o Prefect com a multidão.",
+        "Afaste Sophia, com Manipulation 20.",
+        "Assuma a liderança e reúna forças.",
+        "Escolha derrotar a Legião."
+      ],
+      "missable": true,
+      "when": "Somente no capítulo 5, na batalha final. Exclui os outros finais da Revolta.",
+      "online": false
+    },
+    "ACH_INSURRECTION_CITY_SAVED": {
+      "how": "Lidere os rebeldes com 2 pontos de tropas, 2 de apoio dos plebeus e Willpower 10. Na batalha final, escolha defender a cidade.",
+      "missable": true,
+      "when": "Somente no capítulo 5, na batalha final. Exclui os outros finais da Revolta.",
+      "online": false
+    },
+    "ACH_INSURRECTION_PEACE_WITH_REFEREE": {
+      "how": "Lidere os rebeldes e negocie com Gaius Tempest. Exige apoio de 1 ponto das tropas, 1 dos nobres, 2 do clero e 3 dos plebeus.",
+      "steps": [
+        "Prenda e julgue Sophia.",
+        "Salve os fiéis da New Faith.",
+        "Lidere a revolta e reúna tropas.",
+        "Escolha a paz."
+      ],
+      "missable": true,
+      "when": "Somente no capítulo 5, na batalha final. Fica indisponível se faltar apoio de algum grupo.",
+      "online": false
+    },
+    "ACH_INSURRECTION_MASSACRE_IN_ANIZOTTI": {
+      "how": "Fique do lado dos rebeldes, deixe Sophia no comando e leve a força da revolta a 6 ou mais.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Fica indisponível se você tirar Sophia do comando.",
+      "online": false
+    },
+    "ACH_INSURRECTION_LOSE_OF_INSURRECTION": {
+      "how": "Defenda o Império e, na batalha final, escolha derrotar os rebeldes. O capítulo 4 encerrado com Court of Honor facilita.",
+      "steps": [
+        "Entregue os hereges à Inquisição.",
+        "Enfrente e derrote Otton.",
+        "Lute ao lado dos defensores e disperse a multidão.",
+        "Escolha derrotar os rebeldes."
+      ],
+      "missable": true,
+      "when": "Somente no capítulo 5, do lado do Império. Exclui os outros finais da Revolta.",
+      "online": false
+    },
+    "ACH_INSURRECTION_GIVEN": {
+      "how": "Defenda o Império com Power em 3 ou 4 e mantenha Sophia viva. No final, escolha a rendição em vez do ataque.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Fica indisponível se Sophia morrer.",
+      "online": false
+    },
+    "ACH_INSURRECTION_THE_TIME_OF_TROUBLES": {
+      "how": "Encerre a Revolta sem que nenhum dos lados vença. Chegue à batalha final sem apoio nem tropas para garantir a vitória.",
+      "missable": true,
+      "when": "Somente no capítulo 5, na batalha final. Exclui os outros finais da Revolta.",
+      "online": false
+    },
+    "ACH_INSURRECTION_FAMILY_ESCAPE": {
+      "how": "No início da Revolta, convença o pai a tirar a família da cidade. Exige Unity 6 e relação 2 com Robert. Depois, suborne os guardas.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Exclui Family Rescued e Family Lost na mesma campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_FAMILY_SAVED": {
+      "how": "Mantenha a família em Anizotte e proteja a casa no ataque dos saqueadores, com a ajuda de Robert e Stephan.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Exclui Family Exodus e Family Lost na mesma campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_FAMILY_DIED": {
+      "how": "Mantenha a família em Anizotte e não a socorra durante o ataque. Faça em uma repetição do capítulo 5.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Exclui Family Exodus e Family Rescued na mesma campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_ESCAPE": {
+      "how": "Na Revolta, não escolha um lado: fuja da cidade quando a opção aparecer.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Encerra a campanha antes da batalha final.",
+      "online": false
+    },
+    "ACH_INSURRECTION_NEW_DAY_MORINING": {
+      "how": "Termine a Revolta vivo, em qualquer lado. Entre na batalha final com menos de três mortes menores.",
+      "missable": true,
+      "when": "Somente no capítulo 5. Fica indisponível se você sofrer a morte verdadeira.",
+      "online": false
+    },
+    "ACH_YOUTH_ADULTHOOD": {
+      "how": "Desbloqueada ao concluir o capítulo 3, em qualquer campanha.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DEATH_TRUE_DEATH": {
+      "how": "Sofra a morte verdadeira. Ela ocorre na quarta morte, depois de três mortes menores, ou em finais em que você é executado, como Lessons of Blood.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_DEATH_NO_DEATH": {
+      "how": "Conclua uma campanha sem nenhuma morte menor. Use a de sacerdote ou a Lotless, que exigem menos sacrifícios. Não proteja Sophia dos cavalos no capítulo 2.",
+      "missable": true,
+      "when": "Fica indisponível na primeira morte menor. Trampled exige uma, por isso faça em outra campanha.",
+      "online": false
+    },
+    "ACH_DEATH_IRONMAN_ON": {
+      "how": "Ligue o modo Iron Man no início e viva a vida inteira sem reiniciar nenhum capítulo.",
+      "missable": true,
+      "when": "Fica indisponível se você desligar o modo ou voltar a um capítulo anterior.",
+      "online": false
+    },
+    "ACH_INSURRECTION_BASE": {
+      "how": "Depois da morte verdadeira, na conversa do julgamento, escolha seguir para o pé do Pilar.",
+      "missable": true,
+      "when": "Somente no julgamento após a morte verdadeira. Exclui Peak of the Pillar na mesma campanha.",
+      "online": false
+    },
+    "ACH_INSURRECTION_PEAK": {
+      "how": "Depois da morte verdadeira, na conversa do julgamento, escolha seguir para o topo do Pilar.",
+      "missable": true,
+      "when": "Somente no julgamento após a morte verdadeira. Exclui Foot of the Pillar na mesma campanha.",
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://showgamer.com/en/prohozhdenie-the-life-and-suffering-of-sir-brante-gajd-po-igre",
+      "title": "ShowGamer: guia de eventos e finais"
+    },
+    {
+      "url": "https://yelzkizi.org/sir-brante-the-life-and-suffering-3-powerful-guide/",
+      "title": "Yelzkizi: Complete Guide To Lots"
+    },
+    {
+      "url": "https://yelzkizi.org/sir-brante-chapter-two-best-14-event-ultimate-guide/",
+      "title": "Yelzkizi: Chapter Two Walkthrough"
+    },
+    {
+      "url": "https://yelzkizi.org/sir-brante-chapter-three-youth-walkthrough/",
+      "title": "Yelzkizi: Chapter Three Walkthrough"
+    },
+    {
+      "url": "https://gamepretty.com/?p=31582",
+      "title": "GamePretty: All Choices Guide (Chapters 1-3)"
+    },
+    {
+      "url": "https://gameplay.tips/guides/the-life-and-suffering-of-sir-brante-free-man-achievement-guide.html",
+      "title": "Gameplay Tips: Free Man Achievement Guide"
+    },
+    {
+      "url": "https://steamah.com/the-life-and-suffering-of-sir-brante-tips-and-secrets/",
+      "title": "SteamAH: Tips and Secrets"
+    },
+    {
+      "url": "https://www.bilibili.com/opus/1138309136871587880",
+      "title": "Bilibili: rotas da rebelião e da cidade livre"
+    },
+    {
+      "url": "https://rutab.net/b/games/2026/07/23/polnyy-gayd-po-vsem-89-dostizheniyam-v-zhizn-i-stradaniya-gospodina-branta.html",
+      "title": "Rutab: guia das 89 conquistas"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1272160/discussions/0/3104642254776610770",
+      "title": "Steam: Hidden Achievements"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1272160/discussions/0/4768721792061687037",
+      "title": "Steam: Perfect Path"
+    },
+    {
+      "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/TheLifeAndSufferingOfSirBrante",
+      "title": "TV Tropes: personagens e desfechos"
+    }
+  ]
+}

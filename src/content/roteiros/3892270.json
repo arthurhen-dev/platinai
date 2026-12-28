@@ -1,0 +1,452 @@
+{
+  "appId": 3892270,
+  "name": "Gamble With Your Friends",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem várias campanhas de 2 a 3 horas, porque cada andar dura três dias e pede muitos desafios. Tudo pode ser feito sozinho. Só os três finais podem ser perdidos na mesma campanha, e recarregar o último dia resolve. O mais difícil é vencer 5x três vezes seguidas no Campo Minado do 4º andar.",
+  "playthroughs": null,
+  "estHours": null,
+  "stages": [
+    {
+      "title": "Menu e lobby",
+      "body": "Antes da primeira campanha, responda ao cara ou coroa da tela de título, abra a opção de ajuda e faça o percurso de saltos do lobby.",
+      "achievements": [
+        "ACH_MISC_NOTOGAMBLE",
+        "ACH_MISC_YESTOGAMBLEWIN",
+        "ACH_MISC_YESTOGAMBLELOSE",
+        "ACH_MISC_GETHELP",
+        "ACH_MISC_PEAK"
+      ],
+      "warnings": [
+        "Não crie o save no modo infinito (Endless): ele não tem finais e bloqueia as três conquistas de final."
+      ]
+    },
+    {
+      "title": "1º andar (dias 1 a 3)",
+      "body": "Fale com o agiota no lobby e aceite o desafio com o nome da conquista antes de subir. Se a oferta não servir, gaste um tíquete para trocar. O jogo salva quando você acorda: se o dia falhar, recomece-o.",
+      "achievements": [
+        "ACH_CHA_F1_BIGSPENDER",
+        "ACH_CHA_F1_HIGHROLLER",
+        "ACH_CHA_F1_LUCKYSTREAK",
+        "ACH_CHA_F1_ROULETTE",
+        "ACH_CHA_F1_SLOTS",
+        "ACH_CHA_F1_BLACKJACK",
+        "ACH_CHA_F1_BLACKJACK2",
+        "ACH_CHA_F1_CRAPS",
+        "ACH_CHA_F1_DUCKRACE",
+        "ACH_CHA_F1_WHEELOFFORTUNE",
+        "ACH_MONEY_10M"
+      ],
+      "warnings": [
+        "Segundo os guias, a conquista de um jogo só conta com o desafio correspondente aceito."
+      ]
+    },
+    {
+      "title": "2º andar (dias 4 a 6)",
+      "body": "Os valores sobem muito. Pague a cota do dia e depois busque uma conquista por vez, começando pelas que dependem de gasto. Deixe as de multiplicador alto para apostas mínimas.",
+      "achievements": [
+        "ACH_CHA_F2_BIGSPENDER2",
+        "ACH_CHA_F2_HIGHROLLER2",
+        "ACH_CHA_F2_LUCKYSTREAK2",
+        "ACH_CHA_F2_KENO",
+        "ACH_CHA_F2_CRASH",
+        "ACH_CHA_F2_CROSSYROAD",
+        "ACH_CHA_F2_DICE",
+        "ACH_CHA_F2_MONEYWHEEL",
+        "ACH_CHA_F2_PLINKO",
+        "ACH_MONEY_100M",
+        "ACH_MONEY_1B"
+      ],
+      "warnings": [
+        "Cada andar dura três dias. O que faltar fica para a próxima campanha."
+      ]
+    },
+    {
+      "title": "3º andar (dias 7 a 9)",
+      "body": "Escolha um só objetivo por dia. Faça a sequência de derrotas da Torre Dracônica em um dia separado e recarregue depois, se precisar do dinheiro.",
+      "achievements": [
+        "ACH_CHA_F3_BIGSPENDER3",
+        "ACH_CHA_F3_HIGHROLLER3",
+        "ACH_CHA_F3_LUCKYSTREAK3",
+        "ACH_CHA_F3_POKER",
+        "ACH_CHA_F3_CRAPS",
+        "ACH_CHA_F3_CROSSYROAD",
+        "ACH_CHA_F3_DICE",
+        "ACH_CHA_F3_DRAGONTOWER",
+        "ACH_CHA_F3_MINESWEEPER",
+        "ACH_CHA_F3_WHEELOFFORTUNE",
+        "ACH_MONEY_10B"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "4º andar (dias 10 a 12)",
+      "body": "Reúna aqui as sequências mais difíceis. Separe um dia para as derrotas no Plinko e na Roleta da Grana e outros para as sequências de vitórias. Repita a campanha até completar a lista.",
+      "achievements": [
+        "ACH_CHA_F4_BIGSPENDER4",
+        "ACH_CHA_F4_HIGHROLLER4",
+        "ACH_CHA_F4_LUCKYSTREAK4",
+        "ACH_CHA_F4_BLACKJACK",
+        "ACH_CHA_F4_CRASH",
+        "ACH_CHA_F4_CROSSYROAD",
+        "ACH_CHA_F4_DRAGONTOWER",
+        "ACH_CHA_F4_DUCKRACE",
+        "ACH_CHA_F4_KENO",
+        "ACH_CHA_F4_MINESWEEPER",
+        "ACH_CHA_F4_MONEYWHEEL",
+        "ACH_CHA_F4_PLINKO",
+        "ACH_CHA_F4_ROULETTE",
+        "ACH_MONEY_100B"
+      ],
+      "warnings": [
+        "Chegue ao último dia com dinheiro para pagar a dívida. Os três finais exigem isso."
+      ]
+    },
+    {
+      "title": "Os três finais",
+      "body": "No último dia, depois das 12 cotas, pague a dívida e saia assim que a conquista aparecer. Recarregue e escolha dobrar ou nada até ver a vitória e a derrota.",
+      "achievements": [
+        "ACH_ENDING_DEBT_PAID",
+        "ACH_ENDING_COINFLIP_WON",
+        "ACH_ENDING_COINFLIP_LOST"
+      ],
+      "warnings": [
+        "Se o dia terminar e o jogo salvar, os outros finais exigem uma nova campanha."
+      ]
+    }
+  ],
+  "achievements": {
+    "ACH_MISC_NOTOGAMBLE": {
+      "how": "Na tela de título, recuse a oferta de apostar no cara ou coroa.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MISC_YESTOGAMBLEWIN": {
+      "how": "Na tela de título, aceite o cara ou coroa e vença. Se perder, tente de novo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MISC_YESTOGAMBLELOSE": {
+      "how": "Na tela de título, aceite o cara ou coroa e perca. Repita até a moeda cair do outro lado.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MISC_GETHELP": {
+      "how": "No menu principal, abra a opção de ajuda (Get Help), que mostra os serviços de apoio a dependentes de jogo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MISC_PEAK": {
+      "how": "No lobby, complete o percurso de saltos até o ponto mais alto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_BIGSPENDER": {
+      "how": "Some US$ 3.000 em apostas no dia, em qualquer mesa. O valor acompanha o desafio exibido. Espalhe apostas médias para não esvaziar a conta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_HIGHROLLER": {
+      "how": "Faça uma única aposta de US$ 750 ou mais. Use a opção de metade ou máximo na Roleta, em vermelho ou preto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_LUCKYSTREAK": {
+      "how": "Vença 3 jogos seguidos, sem derrota no meio. Use apostas de 50% de chance, como vermelho ou preto na Roleta.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_ROULETTE": {
+      "how": "Aposte pelo menos US$ 300 na Roleta e saia com lucro. Escolha vermelho ou preto, que têm a maior chance.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_SLOTS": {
+      "how": "Jogue no Caça-níqueis com a aposta mínima até um resultado somar 10x. O prêmio depende da combinação de símbolos, e o de maior valor é a flor de lótus (3,5x).",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_BLACKJACK": {
+      "how": "Peça carta com 15 ou menos e pare com 16 ou mais até somar 4 vitórias seguidas. Em grupo, deixe só uma pessoa jogar na mesa.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_BLACKJACK2": {
+      "how": "Pare de pedir cartas com menos de 10 na mão. Você vence se a banca estourar os 21, por isso use a aposta mínima e repita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_CRAPS": {
+      "how": "Lance os dados você mesmo nos Dados de Rua e tire 7 na primeira rolagem. Aposte o mínimo e repita, porque depende só de sorte.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_DUCKRACE": {
+      "how": "Na Corrida dos Patos, aposte sempre um valor baixo no YARL até ele chegar em primeiro.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F1_WHEELOFFORTUNE": {
+      "how": "Vença 3 giros da Roleta da Riqueza com o valor mínimo indicado no desafio. O resultado é sorte: tente depois de garantir a cota do dia.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_BIGSPENDER2": {
+      "how": "Some o total de apostas indicado no desafio durante um dia no 2º andar. Distribua o valor entre mesas de 50% de chance.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_HIGHROLLER2": {
+      "how": "No 2º andar, faça uma única aposta no valor indicado pelo desafio, que cresce a cada andar. Use vermelho ou preto na Roleta e um item que reduza perdas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_LUCKYSTREAK2": {
+      "how": "Vença 4 jogos seguidos no 2º andar. Prefira mesas em que você retira o prêmio cedo, como o Cruzamento de Pinguim.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_KENO": {
+      "how": "No 2º andar, some US$ 1 bilhão em apostas no Keno. Mantenha as mesmas casas marcadas e divida o valor em várias rodadas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_CRASH": {
+      "how": "No Grande Voo, aposte o mínimo e só retire quando o multiplicador chegar a 10x. Repita até a rodada durar o suficiente.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_CROSSYROAD": {
+      "how": "No Cruzamento de Pinguim, atravesse quatro blocos de gelo e retire em 3x. Faça isso duas vezes seguidas, com apostas baixas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_DICE": {
+      "how": "Lucre US$ 2 bilhões no Hi Lo no 2º andar. Aposte alto com itens de proteção e pare assim que o desafio for concluído.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_MONEYWHEEL": {
+      "how": "Na Roleta da Grana, aposte pelo menos US$ 100 milhões no verde, a cor com maior chance, até vencer 3 vezes seguidas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F2_PLINKO": {
+      "how": "No Plinko, solte várias bolas de valor baixo de uma vez até uma delas cair na casa de 24x, na borda do painel.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_BIGSPENDER3": {
+      "how": "Some o total de apostas indicado no desafio durante um dia no 3º andar. Ele avança enquanto você busca as outras conquistas do andar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_HIGHROLLER3": {
+      "how": "No 3º andar, faça uma única aposta no valor indicado pelo desafio. Deixe para um dia em que a cota já esteja paga.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_LUCKYSTREAK3": {
+      "how": "Vença 5 jogos seguidos no 3º andar. Fique em uma só mesa conhecida e retire o prêmio cedo no Cruzamento de Pinguim ou no Campo Minado.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_POKER": {
+      "how": "No Pôquer Solo, não trave nenhuma carta e espere sair um par ou mão melhor. Use a aposta mínima e repita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_CRAPS": {
+      "how": "Nos Dados de Rua, passe da primeira rolagem sem ganhar nem perder. Isso abre a fase do ponto. Repita o número do ponto antes de sair um 7.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_CROSSYROAD": {
+      "how": "No Cruzamento de Pinguim, siga em frente até 4x e retire. Use a aposta mínima até conseguir.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_DICE": {
+      "how": "No Hi Lo, acumule acertos com a aposta mínima e retire em 10x. Se o desafio exibir um multiplicador maior, siga o valor do desafio.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_DRAGONTOWER": {
+      "how": "Na Torre Dracônica, perca 4 vezes seguidas com pelo menos US$ 650 milhões por aposta. Reserve um dia só para isso, com a cota garantida ou com a intenção de recarregar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_MINESWEEPER": {
+      "how": "No Campo Minado, configure 2 minas, abra 19 casas seguras e retire em 20x ou mais. Use a aposta mínima.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F3_WHEELOFFORTUNE": {
+      "how": "Some US$ 6,5 bilhões em apostas na Roleta da Riqueza no 3º andar. Divida em várias apostas para recuperar parte do valor.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_BIGSPENDER4": {
+      "how": "Some o total de apostas indicado no desafio durante um dia no 4º andar. Os gastos na Roleta e no Cruzamento de Pinguim também contam.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_HIGHROLLER4": {
+      "how": "No 4º andar, faça uma única aposta no valor indicado pelo desafio, em uma mesa de 50% de chance.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_LUCKYSTREAK4": {
+      "how": "Vença 5 jogos seguidos no 4º andar. O Cruzamento de Pinguim ajuda, porque permite retirar o prêmio antes de perder.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_BLACKJACK": {
+      "how": "No Vinte-e-um do 4º andar, aposte o máximo e pare com 16 ou mais até somar o ganho indicado no desafio.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_CRASH": {
+      "how": "No Grande Voo, retire o prêmio logo no início da rodada, com multiplicador baixo, 4 vezes seguidas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_CROSSYROAD": {
+      "how": "Some o total de apostas indicado no desafio no Cruzamento de Pinguim. Atravesse poucos blocos e retire cedo para recuperar o dinheiro.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_DRAGONTOWER": {
+      "how": "Na Torre Dracônica, suba até 3x e retire. Repita 3 vezes seguidas, com aposta baixa.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_DUCKRACE": {
+      "how": "Vença 2 corridas seguidas na Corrida dos Patos. O resultado é sorte, por isso use apostas baixas e corra várias vezes no mesmo dia.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_KENO": {
+      "how": "No Keno do 4º andar, some o lucro indicado no desafio. Mantenha as mesmas casas marcadas e pare quando estiver no lucro.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_MINESWEEPER": {
+      "how": "No Campo Minado, retire em 5x por 3 vezes seguidas. Mantenha poucas minas, abra as casas devagar e pare no 5x.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_MONEYWHEEL": {
+      "how": "Na Roleta da Grana, aposte o mínimo em uma cor de baixa chance até perder 5 vezes seguidas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_PLINKO": {
+      "how": "No Plinko, solte uma bola de cada vez com a aposta mínima até perder 7 vezes seguidas. Qualquer ganho reinicia a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_CHA_F4_ROULETTE": {
+      "how": "Some o total de apostas indicado no desafio na Roleta do 4º andar, sempre em vermelho ou preto.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MONEY_10M": {
+      "how": "Acumule US$ 10 milhões em ganhos. O total soma todas as campanhas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MONEY_100M": {
+      "how": "Acumule US$ 100 milhões em ganhos. O total soma todas as campanhas e costuma sair no 2º andar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MONEY_1B": {
+      "how": "Acumule US$ 1 bilhão em ganhos, somando todas as campanhas. O valor das apostas cresce a partir do 2º andar.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MONEY_10B": {
+      "how": "Acumule US$ 10 bilhões em ganhos, somando todas as campanhas. Avance até o 3º andar, onde as apostas são maiores.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_MONEY_100B": {
+      "how": "Acumule US$ 100 bilhões em ganhos, somando todas as campanhas. Busque no 4º andar, com itens que aumentam o lucro.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_ENDING_DEBT_PAID": {
+      "how": "No último dia, com dinheiro suficiente, escolha pagar a dívida.",
+      "steps": [
+        "Faça este final primeiro.",
+        "Saia para o menu assim que a conquista aparecer, antes de o jogo salvar."
+      ],
+      "missable": true,
+      "when": "Somente no último dia, antes de o jogo salvar. Depois disso, cada final que faltar exige outra campanha.",
+      "online": false
+    },
+    "ACH_ENDING_COINFLIP_WON": {
+      "how": "No último dia, com dinheiro para a dívida, escolha dobrar ou nada e vença o cara ou coroa.",
+      "steps": [
+        "Recarregue a manhã do último dia.",
+        "Se a moeda der derrota, saia e recarregue.",
+        "Antes de repetir a escolha, compre um item ou renove a loja, porque isso muda o resultado."
+      ],
+      "missable": true,
+      "when": "Somente no último dia, antes de o jogo salvar. Depois disso, cada final que faltar exige outra campanha.",
+      "online": false
+    },
+    "ACH_ENDING_COINFLIP_LOST": {
+      "how": "No último dia, com dinheiro para a dívida, escolha dobrar ou nada e perca o cara ou coroa. Se vencer, recarregue o dia, compre um item e tente de novo.",
+      "missable": true,
+      "when": "Somente no último dia, antes de o jogo salvar. Depois disso, cada final que faltar exige outra campanha.",
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.destructoid.com/all-achievements-in-gamble-with-your-friends-and-how-to-complete-them/",
+      "title": "Destructoid: All achievements in Gamble with your Friends"
+    },
+    {
+      "url": "https://www.destructoid.com/all-challenges-in-gamble-with-your-friends-and-how-to-complete-them/",
+      "title": "Destructoid: All challenges in Gamble with your Friends"
+    },
+    {
+      "url": "https://www.destructoid.com/all-casino-games-in-gamble-with-your-friends-and-how-to-win/",
+      "title": "Destructoid: All casino games and how to win"
+    },
+    {
+      "url": "https://www.neonlightsmedia.com/blog/gamble-with-your-friends-all-challenges-guide",
+      "title": "Neon Lights Media: Complete Loan Shark Challenge Guide"
+    },
+    {
+      "url": "https://www.treyexgaming.com/?p=13625",
+      "title": "Treyex Gaming: 100% Achievement Guide"
+    },
+    {
+      "url": "https://gamerblurb.com/articles/gamble-with-your-friends-achievements-guide",
+      "title": "GamerBlurb: Achievements Guide"
+    },
+    {
+      "url": "https://www.gamebrief.net/blog/gamble-with-your-friends-achievements-guide-2026",
+      "title": "GameBrief: Achievements Guide"
+    },
+    {
+      "url": "https://rutab.net/b/games/2026/05/07/polnoe-rukovodstvo-po-dostizheniyam-v-gamble-with-your-friends-kak-otkryt-vse-55-trofeev.html",
+      "title": "Rutab: guia das 55 conquistas"
+    },
+    {
+      "url": "https://vgtimes.ru/guides/168801-vse-koncovki-gamble-with-your-friends-kak-poluchit-kazhduyu-koncovku.html",
+      "title": "VGTimes: todos os finais"
+    },
+    {
+      "url": "https://www.gamebrief.net/blog/gamble-with-your-friends-ending-how-many-days",
+      "title": "GameBrief: How Many Days and How It Ends"
+    },
+    {
+      "url": "https://gamble-with-your-friends.pages.dev/endings",
+      "title": "Gamble With Your Friends Guide: Endings"
+    }
+  ]
+}

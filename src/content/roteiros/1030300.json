@@ -1,0 +1,616 @@
+{
+  "appId": 1030300,
+  "name": "Hollow Knight: Silksong",
+  "updatedAt": "2026-12-28",
+  "summary": "Exige uma campanha completa, com os três atos e a expansão, uma campanha em menos de 5 horas e outra no modo Alma de Aço até 100%. Leva mais de 100 horas. Há três conquistas perdíveis: a primeira luta contra Tessela e dois finais do Ato 2. A mais difícil é Coração de Aço.",
+  "playthroughs": 3,
+  "estHours": 100,
+  "stages": [
+    {
+      "title": "Ato 1: de Bone Bottom a Bellhart",
+      "body": "Siga a história por The Marrow, Docas Profundas, Far Fields, Greymoor e Bellhart. Compre os mapas da Shakra, resgate as pulgas do caminho e aceite todos os Desejos. Fale com Nuu na Halfway Home assim que chegar a Greymoor.",
+      "achievements": [
+        "FIRST_TOOL",
+        "FIRST_SILK_SKILL",
+        "FIRST_WISH",
+        "DEFEATED_BELLBEAST",
+        "DEFEATED_LACE_1",
+        "DEFEATED_SONG_GOLEM",
+        "FIRST_CREST",
+        "FIRST_MASK",
+        "FIRST_SILK_SPOOL",
+        "DEFEATED_WIDOW",
+        "JOURNAL_HALF",
+        "DEFEATED_LAST_JUDGE_1",
+        "DEFEATED_PHANTOM_1"
+      ],
+      "warnings": [
+        "Enfrente Tessela nas Docas Profundas antes de entrar em Blasted Steps ou em Sinner's Road."
+      ]
+    },
+    {
+      "title": "Ato 2: a Cidadela",
+      "body": "Aprenda as três melodias, abra as Estações Ventrículas e enfrente os chefes da área. Volte às regiões do Ato 1 com a Clawline e o pulo duplo para concluir os Desejos pendentes. Liberte o Green Prince em Sinner's Road e fale com ele na Cidadela.",
+      "achievements": [
+        "DEFEATED_COGWORK_DANCERS",
+        "DEFEATED_TROBBIO",
+        "CITADEL_SONG",
+        "TUBES_FULL",
+        "BELLHOME",
+        "GOURMAND_WISH",
+        "SHAKRA_FINAL_QUEST",
+        "DEFEATED_FIRST_SINNER",
+        "ALL_SILK_HEARTS",
+        "FLEAS_HALF",
+        "DEFEATED_LACE_2"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Ato 2: os três finais",
+      "body": "Todos dependem da mesma luta contra a Grande Mãe Seda. Faça primeiro o final comum e o final com a maldição. Depois cure-se com Yarnaby, conclua Silk and Soul e use o Needolin para abrir o Ato 3.",
+      "achievements": [
+        "ENDING_A",
+        "ENDING_D",
+        "ENDING_C"
+      ],
+      "warnings": [
+        "O final com o Needolin inicia o Ato 3 e encerra o acesso aos outros dois neste save.",
+        "Não procure Yarnaby antes de vencer a luta com a maldição."
+      ]
+    },
+    {
+      "title": "Expansão Mar da Mágoa",
+      "body": "Pode ser feita no Ato 2 ou no Ato 3. A entrada fica atrás de uma parede quebrável a leste do Pale Lake, em Putrified Ducts. Siga a história até a Hatchery Rock e pesque os reelbugs ao longo do caminho.",
+      "achievements": [
+        "BAY_GET_SUB",
+        "BAY_DEFEAT_BLUEBLOOD",
+        "BAY_DEFEAT_ANGEL",
+        "BAY_GET_MEMENTO"
+      ],
+      "warnings": [
+        "Pegue o mapa do Dauntilus antes de destruir os motores do navio. Depois da fuga, não há como voltar."
+      ]
+    },
+    {
+      "title": "Ato 3: Old Hearts e finais",
+      "body": "Obtenha a Silk Soar no Abyss, aprenda a Elegy of the Deep com os Snail Shamans e reúna os corações. Conclua os Desejos de Bellhart e o pedido do Arauto antes da luta contra a Tessela Perdida.",
+      "achievements": [
+        "BELLWAY_MELODY",
+        "DEFEATED_CORAL_KING",
+        "DEFEATED_FLOWER_QUEEN",
+        "DEFEATED_HUNTER_QUEEN",
+        "DEFEATED_GREEN_PRINCE",
+        "WHITE_FLOWER_GAINED",
+        "GARMOND_FINAL_QUEST",
+        "PINSTRESS_WISH",
+        "HERALD_WISH",
+        "ENDING_E"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Colecionáveis e 100%",
+      "body": "Com todas as habilidades, percorra o mapa e complete o que falta. O diário de Nuu não conta para os 100%, então faça-o nesta campanha, em que a morte não encerra o save.",
+      "achievements": [
+        "ALL_TOOLS",
+        "ALL_SILK_SKILLS",
+        "ALL_CRESTS",
+        "ALL_MASKS",
+        "ALL_SILK_SPOOLS",
+        "ALL_MAPS",
+        "BELLWAYS_FULL",
+        "FLEAS_ALL",
+        "EVA_FINAL_QUEST",
+        "JOURNAL_FULL",
+        "COMPLETION"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Campanhas de tempo e Alma de Aço",
+      "body": "Faça uma campanha curta, de menos de 5 horas, e outra no modo Alma de Aço até 100% em menos de 30 horas. Quem domina o jogo pode reunir as quatro conquistas em um único save do Alma de Aço.",
+      "achievements": [
+        "SPEEDRUN_1",
+        "STEEL_SOUL",
+        "SPEED_COMPLETION",
+        "STEEL_SOUL_FULL"
+      ],
+      "warnings": [
+        "No modo Alma de Aço, uma única morte encerra o save."
+      ]
+    }
+  ],
+  "achievements": {
+    "FIRST_TOOL": {
+      "how": "Obtenha qualquer Ferramenta. As primeiras costumam ser o Shard Pendant ou a Compass, vendida pela Shakra em The Marrow.",
+      "missable": false,
+      "online": false
+    },
+    "ALL_TOOLS": {
+      "how": "Reúna 56 Ferramentas: 51 do jogo base e cinco da expansão. Muitas vêm de lojas, Desejos e chefes, e algumas só aparecem no Ato 3, como a Pin Badge, da Alfinistra.",
+      "steps": [
+        "Conclua os quadros de Desejos e compre as Ferramentas de todos os vendedores",
+        "Conclua o Desejo da Shakra para receber o Throwing Ring",
+        "Resgate as 30 pulgas para receber o Egg of Flealia",
+        "No Ato 3, conclua Fatal Resolve e derrote o Trobbio atormentado",
+        "Expansão: Linecaster, Trextant (loja do Squill, 350 rosários) e Salt Satchel (Desejo Retrieve Squib Jigs)",
+        "Expansão: Saltpillo (Scourer's Fort) e Deep Pearl (derrote Plasmídia)"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FIRST_SILK_SKILL": {
+      "how": "Vincule a Silkspear, na estrutura do lado leste de Mosshome, perto da casa do druida. Ela também é necessária para alcançar a Besta dos Sinos.",
+      "missable": false,
+      "online": false
+    },
+    "ALL_SILK_SKILLS": {
+      "how": "Vincule as seis Habilidades de Seda. A Pale Nails só pode ser obtida no Ato 3.",
+      "steps": [
+        "Silkspear: Mosshome",
+        "Thread Storm: topo do lado leste de Greymoor, pelos balões",
+        "Sharpdart: Weavenest Karn, a oeste de Wormways, com o Needolin",
+        "Cross Stitch: derrote a Fantasma no Exhaust Organ",
+        "Rune Rage: derrote a Primeira Pecadora em The Slab",
+        "Pale Nails: topo do Berço, no Ato 3, com a Silk Soar"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FIRST_CREST": {
+      "how": "Vá à Chapel of the Reaper, a oeste de Greymoor. A partir da Halfway Home, siga para a esquerda, suba até o topo da capela e vença a sequência de inimigos.",
+      "missable": false,
+      "online": false
+    },
+    "ALL_CRESTS": {
+      "how": "Obtenha os oito Brasões. O Hunter já vem com você, e o Seafarer pertence à expansão.",
+      "steps": [
+        "Reaper: capela a oeste de Greymoor. Wanderer: Bonegrave, com a Simple Key vendida em Bone Bottom",
+        "Beast: capela de Hunter's March, após vencer a Savage Beastfly",
+        "Architect: Underworks, com a chave vendida pelo Twelfth Architect (exige 25 Ferramentas)",
+        "Witch: aceite a maldição de Greyroot e cure-se com Yarnaby",
+        "Shaman: acima da Ruined Chapel, em Moss Grotto, com a Silk Soar",
+        "Seafarer: Chapel of the Seafarer, no topo do Scourer's Fort, na expansão"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FIRST_MASK": {
+      "how": "Junte 4 Fragmentos de Máscara. Eles ficam em salas escondidas, em lojas e em recompensas de Desejos do Ato 1.",
+      "missable": false,
+      "online": false
+    },
+    "ALL_MASKS": {
+      "how": "Junte os 20 Fragmentos de Máscara. Alguns vêm de Desejos, como Savage Beastfly e Dark Hearts. O mais difícil fica em Brightvein, no Mount Fay, e exige a Silk Soar, do Ato 3.",
+      "missable": false,
+      "online": false
+    },
+    "FIRST_SILK_SPOOL": {
+      "how": "Junte 2 Fragmentos de Carretel. Procure em salas laterais e nas lojas durante o Ato 1.",
+      "missable": false,
+      "online": false
+    },
+    "ALL_SILK_SPOOLS": {
+      "how": "Junte os 18 Fragmentos de Carretel, espalhados pelas áreas, lojas e Desejos. Um deles é a recompensa de Balm for the Wounded, em Songclave.",
+      "missable": false,
+      "online": false
+    },
+    "ALL_SILK_HEARTS": {
+      "how": "Obtenha os três Corações de Seda. Dois vêm de chefes da história e um fica em uma área opcional da Cidadela.",
+      "steps": [
+        "The Marrow: derrote a Besta dos Sinos",
+        "Whiteward: use a Surgeon's Key e derrote The Unravelled",
+        "Berço: derrote Tessela"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ALL_MAPS": {
+      "how": "Obtenha os 28 mapas do jogo base. A Shakra vende os das regiões externas, e as máquinas da Cidadela, os demais. Pegue também os seis da expansão: os guias não confirmam se eles contam, e o do Dauntilus some quando o navio afunda.",
+      "steps": [
+        "Compre da Shakra os mapas das regiões fora da Cidadela. Os que faltarem ficam à venda em Bellhart",
+        "Procure as máquinas e as maquetes de cada área da Cidadela",
+        "No Ato 3: The Abyss, acima do banco inferior, e Verdania, ao lado do banco da área",
+        "Expansão: compre Pharloom Bay e Island Maps do Squill",
+        "Expansão: pegue os de Gamorga, Scourer's Fort e Drowned Depths dentro de cada área",
+        "Expansão: pegue o do Dauntilus antes de destruir os motores do navio"
+      ],
+      "missable": null,
+      "online": false
+    },
+    "BELLWAYS_FULL": {
+      "how": "Pague o pedágio de todas as Vias Campanárias. Só conta quando a estação é aberta, não quando é encontrada.",
+      "steps": [
+        "The Marrow e Bone Bottom: abertas com a Besta dos Sinos",
+        "Deep Docks, Far Fields, Greymoor e Shellwood",
+        "Bellhart e Blasted Steps",
+        "Bilewater, The Slab e Putrified Ducts",
+        "Grand Bellway, na Cidadela"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BELLWAY_MELODY": {
+      "how": "No Ato 3, obtenha a Silk Soar no Abyss e chame a Besta dos Sinos em uma Via Campanária. Entre no túnel e derrote o Bell Eater para aprender o Chamado dos Bestiotes.",
+      "missable": false,
+      "online": false
+    },
+    "TUBES_FULL": {
+      "how": "Pague 80 rosários em cada estação da Cidadela. A do Memorium exige o pulo duplo, e a dos High Halls, a Clawline. O Terminus não cobra pedágio.",
+      "steps": [
+        "Grand Bellway: canto inferior direito dos Choral Chambers",
+        "Choral Chambers: perto da entrada do Grand Gate",
+        "First Shrine: parte superior direita de Songclave",
+        "Underworks: à esquerda, depois do Cauldron",
+        "Memorium: lado esquerdo da área",
+        "High Halls: lado direito da área"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "JOURNAL_HALF": {
+      "how": "Fale com Nuu na Halfway Home, em Greymoor, e aceite Bugs of Pharloom. Registre 100 inimigos derrotados no diário e volte a falar com Nuu.",
+      "missable": false,
+      "online": false
+    },
+    "JOURNAL_FULL": {
+      "how": "Complete o diário e fale com Nuu na Halfway Home. São 230 registros obrigatórios no jogo base e mais 28 da expansão. A maioria pede cerca de 15 abates, e alguns inimigos comuns, até 35.",
+      "steps": [
+        "Derrote os inimigos durante a exploração, sem pular salas",
+        "Confira no diário quantos abates faltam em cada registro",
+        "Enfrente também os chefes opcionais",
+        "Volte à Halfway Home e fale com Nuu"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FLEAS_HALF": {
+      "how": "Resgate 15 das 30 pulgas. Comece o Desejo The Lost Fleas com a Mooshka, em The Marrow, e abra as gaiolas que encontrar nas áreas.",
+      "missable": false,
+      "online": false
+    },
+    "FLEAS_ALL": {
+      "how": "Resgate as 30 pulgas, leve a caravana até o Pale Lake, em Putrified Ducts, e fale com a Mooshka para receber o Egg of Flealia. O Vog, depois de resgatado, vende marcadores de mapa das que faltam.",
+      "steps": [
+        "Kratt: Greymoor, perto da Halfway Home",
+        "Vog: percurso de plataformas em Putrified Ducts",
+        "Pulga gigante: vença-a no topo do Memorium",
+        "Descubra o Pale Lake e avise a Mooshka"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_BELLBEAST": {
+      "how": "Em The Marrow, no Ato 1. Obtenha a Silkspear antes, pois ela é necessária para chegar à arena.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_LACE_1": {
+      "how": "Obtenha o Swift Step nas Docas Profundas e siga pela área até a arena de Tessela. A Simple Key abre rotas que contornam a luta, então vença Tessela antes de usá-las.",
+      "missable": true,
+      "when": "Fica indisponível se você entrar em Blasted Steps ou em Sinner's Road sem ter enfrentado Tessela.",
+      "online": false
+    },
+    "DEFEATED_SONG_GOLEM": {
+      "how": "Em Far Fields, depois de obter a Drifter's Cloak, recompensa do Desejo Flexile Spines. A luta faz parte da história.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_WIDOW": {
+      "how": "No fundo de Bellhart, no Ato 1. A vitória libera a cidade e concede o Needolin.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_LAST_JUDGE_1": {
+      "how": "No canto superior direito de Blasted Steps, diante do portão da Cidadela. Se você entrou na Cidadela pelo Exhaust Organ, volte a Blasted Steps para enfrentá-la.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_COGWORK_DANCERS": {
+      "how": "No Cogwork Core, no centro da Cidadela. É uma luta obrigatória do Ato 2.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_TROBBIO": {
+      "how": "No palco The Stage, no lado oeste dos Whispering Vaults. Descanse no banco da Grand Bellway antes, pois é o mais próximo.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_LACE_2": {
+      "how": "No Berço, no topo da Cidadela, no fim do Ato 2. Aprenda antes as três melodias da canção Tríplice para subir até lá.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_PHANTOM_1": {
+      "how": "No Exhaust Organ, depois de The Mist. Entre pelo caminho oeste de Sinner's Road ou por Bilewater e use o Needolin para achar a saída do labirinto. Vencer a Última Juíza não impede esta luta.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_FIRST_SINNER": {
+      "how": "Em The Slab, atrás da porta que exige as chaves Indolent, Heretic e Apostate. Derrote a Primeira Pecadora e vincule o poder dela para aprender a Rune Rage.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_CORAL_KING": {
+      "how": "No Ato 3, na Coral Tower, em Sands of Karak. Toque a Elegy of the Deep no selo, vença as ondas de inimigos da torre e enfrente o Rei Khann no topo.",
+      "steps": [
+        "Suba o poço à direita de Sands of Karak com a Silk Soar",
+        "Entre na cúpula de concha e toque a Elegy of the Deep",
+        "Vença a Raging Conchfly",
+        "Suba a torre, com cerca de 30 ondas de inimigos"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_FLOWER_QUEEN": {
+      "how": "No Ato 3, em uma passagem oculta sob o Grand Gate. Entre no poço do elevador por cima, quebre a parede esquerda na metade da descida, toque a Elegy of the Deep no selo e vença Seth e, depois, Nyleth.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_HUNTER_QUEEN": {
+      "how": "No Ato 3, use a Silk Soar perto da estátua de Hunter's March para abrir a passagem até Far Fields. Toque a Elegy of the Deep no selo, vença o percurso e enfrente Carmelita.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEATED_GREEN_PRINCE": {
+      "how": "Liberte o Green Prince da gaiola em Sinner's Road com uma Simple Key e acompanhe a história dele. Se o Ato 3 já começou, ele continua preso na gaiola. No Ato 3, use a Elegy of the Deep nele para entrar em Lost Verdania.",
+      "steps": [
+        "Abra a gaiola em Sinner's Road",
+        "No Ato 2, fale com ele nos Choral Chambers, à esquerda do Citadel Spa",
+        "Fale com ele no Cogwork Core, após os Dançarinos Mecânicos",
+        "No Ato 3, encontre-o em Greymoor, perto de Craw Lake",
+        "Em Lost Verdania, colete as esferas de luz e vença os Dançarinos do Trevo"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "FIRST_WISH": {
+      "how": "Conclua qualquer pedido do quadro de Bone Bottom, como a doação de Bone Bottom Repairs, ou o Berry Picking, em Mosshome.",
+      "missable": false,
+      "online": false
+    },
+    "GOURMAND_WISH": {
+      "how": "Aceite The Great Taste of Pharloom com Mergwin, nos Choral Chambers, e entregue os cinco ingredientes. Deixe o Courier's Rasher por último, porque ele tem limite de tempo.",
+      "steps": [
+        "Mossberry Stew: Moss Druid, em Mosshome, após Berry Picking",
+        "Vintage Nectar: pague 480 rosários ao Creig, em Greymoor, e vença as ondas do porão",
+        "Crustnut: Sands of Karak, com o pulo duplo e a Clawline",
+        "Pickled Muckmaggot: derrote o chef Lugoli em Sinner's Road",
+        "Courier's Rasher: conclua os Desejos dos dois mensageiros em Bellhart",
+        "Leve o Rasher a pé de Bellhart aos Choral Chambers, sem morrer e sem levar golpes"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "SHAKRA_FINAL_QUEST": {
+      "how": "Compre todos os mapas da Shakra. O Desejo Trail's End aparece no quadro de Bellhart. Aceite e encontre-a no canto superior direito de Bilewater, por uma passagem escondida.",
+      "missable": false,
+      "online": false
+    },
+    "GARMOND_FINAL_QUEST": {
+      "how": "No Ato 3, fale com Garmond e Zaza três vezes, descansando em um banco entre os encontros, ou obtenha a Flor-da-Eternidade. Aceite Hero's Call em Bellhart e siga Zaza a partir da Via Campanária de Blasted Steps.",
+      "missable": false,
+      "online": false
+    },
+    "PINSTRESS_WISH": {
+      "how": "Aprenda o Needle Strike com a Alfinistra na casa dela, em Blasted Steps. No Ato 3, aceite Fatal Resolve no quadro de Bellhart, suba o Mount Fay com a Silk Soar e fale com ela para iniciar a luta.",
+      "missable": false,
+      "online": false
+    },
+    "EVA_FINAL_QUEST": {
+      "how": "Em Weavenest Atla, à direita do banco, use Memory Lockets com Eva até somar 32 espaços de Ferramenta nos seus Brasões. Fale com Eva de novo e aceite vinculá-la.",
+      "missable": false,
+      "online": false
+    },
+    "BELLHOME": {
+      "how": "Em Bellhart, conclua duas doações e fale com Pavo para receber a Bellhome Key. O Campalar fica suspenso acima da loja da Scrounge.",
+      "steps": [
+        "Derrote a Viúva",
+        "Restoration of Bellhart: doe 250 rosários",
+        "Bellhart's Glory: doe 400 rosários",
+        "Fale com Pavo e abra o Campalar"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "CITADEL_SONG": {
+      "how": "Aprenda as três melodias da Cidadela no Ato 2. Elas também abrem o caminho até o Berço.",
+      "steps": [
+        "Conductor's Melody: High Halls",
+        "Architect's Melody: Cogwork Core",
+        "Vaultkeeper's Melody: Whispering Vaults"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "WHITE_FLOWER_GAINED": {
+      "how": "No Ato 3, reúna três Old Hearts e volte aos Snail Shamans, na Ruined Chapel. Conclua a Red Memory para receber a Flor-da-Eternidade. O Conjoined Heart, de Verdania, substitui um dos três.",
+      "missable": false,
+      "online": false
+    },
+    "ENDING_A": {
+      "how": "No Ato 2, derrote a Grande Mãe Seda no topo do Berço e escolha vinculá-la.",
+      "missable": true,
+      "when": "Somente no Ato 2. Conclua este final antes de prender a Grande Mãe Seda com o Needolin.",
+      "online": false
+    },
+    "ENDING_C": {
+      "how": "Conclua o Desejo Silk and Soul, derrote a Grande Mãe Seda e toque o Needolin em vez de vinculá-la. Este final abre o Ato 3.",
+      "steps": [
+        "Conclua os Desejos de Bone Bottom, Bellhart e Songclave",
+        "Conclua Trail's End e leve a caravana de pulgas ao Pale Lake",
+        "Aceite Silk and Soul com o Caretaker, em Songclave",
+        "Reúna as três almas e a Snare Setter",
+        "Volte ao Berço e use o Needolin no fim da luta"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ENDING_D": {
+      "how": "No Ato 2, conclua Rite of the Pollip para Greyroot, em Shellwood. Pegue o Twisted Bud em Bilewater e entregue-o a Greyroot. Com a maldição ativa, derrote a Grande Mãe Seda. Só depois procure Yarnaby para se curar.",
+      "missable": true,
+      "when": "Somente no Ato 2 e com a maldição ativa. Fica indisponível se Yarnaby curar você antes da luta.",
+      "online": false
+    },
+    "ENDING_E": {
+      "how": "No Ato 3, obtenha a Flor-da-Eternidade, desça ao Abyss e derrote a Tessela Perdida.",
+      "missable": false,
+      "online": false
+    },
+    "HERALD_WISH": {
+      "how": "No Ato 3, leia a placa a leste do Pale Lake, em Putrified Ducts, com a Silk Soar. Visite os sete lugares em ordem, tocando o Needolin junto aos cogumelos azuis, e depois derrote a Tessela Perdida.",
+      "steps": [
+        "1: abaixo da Ruined Chapel. 2: acima das ruínas de Bone Bottom",
+        "3: extremo leste de Far Fields",
+        "4: Greymoor, abaixo do Wisp Thicket",
+        "5: The Slab, fora da arena da Primeira Pecadora",
+        "6: Mount Fay, onde se obtém a Faydown Cloak",
+        "7: acima do Berço, abaixo da Nameless Town"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "COMPLETION": {
+      "how": "Chegue a 100% e derrote o chefe final. A expansão eleva o limite para 107%, mas a conquista continua pedindo 100%. No Ato 3, construa o Farsight no Campalar para ver a porcentagem no inventário.",
+      "missable": false,
+      "online": false
+    },
+    "SPEEDRUN_1": {
+      "how": "Inicie uma campanha nova e termine com o final da Grande Mãe Seda, no Ato 2, em menos de 5 horas. Faça somente a rota obrigatória e ignore Desejos e colecionáveis.",
+      "missable": false,
+      "online": false
+    },
+    "SPEED_COMPLETION": {
+      "how": "Chegue a 100% e termine em menos de 30 horas. Faça depois de uma campanha completa, com uma lista de itens por área, e abra cedo as Vias Campanárias.",
+      "missable": false,
+      "online": false
+    },
+    "STEEL_SOUL": {
+      "how": "O modo Alma de Aço é liberado ao terminar o jogo uma vez. Conclua a campanha sem morrer. O final da Grande Mãe Seda, no Ato 2, já conta.",
+      "missable": false,
+      "online": false
+    },
+    "STEEL_SOUL_FULL": {
+      "how": "Continue o save do modo Alma de Aço até 100% e conclua o jogo. Uma única morte encerra o save, então deixe o diário e os chefes opcionais para a campanha normal.",
+      "missable": false,
+      "online": false
+    },
+    "BAY_DEFEAT_BLUEBLOOD": {
+      "how": "Na expansão, conclua o Desejo Sea of Sorrow. A luta final contra o Capitão Sangrezul ocorre no topo da Hatchery Rock, depois da fuga do navio Dauntilus.",
+      "steps": [
+        "Obtenha o Subnadador e vença o Capitão em Pharloom Bay",
+        "Aceite o Desejo Sea of Sorrow",
+        "Pegue a Lodestone em Drowned Depths e leve-a a Meego, no Scourer's Fort",
+        "Destrua os motores do Dauntilus e escape",
+        "Suba a Hatchery Rock e vença a luta"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BAY_DEFEAT_ANGEL": {
+      "how": "Capture 36 espécies de reelbugs, abra o quarto trancado de Saltbreak Manor e pegue a Lifeblood Lure. Use-a na piscina escondida de Drowned Depths para chamar Plasmídia.",
+      "steps": [
+        "Aceite Reeler's Rite com Scratch, em Saltbreak Manor, para receber a Linecaster",
+        "Entregue 36 espécies a Scratch e receba a Bedchamber Key",
+        "Pegue a Lifeblood Lure no quarto do andar superior",
+        "Quebre a parede no canto inferior esquerdo de Drowned Depths",
+        "Lance a linha na piscina com brilho azul e vença a luta"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BAY_GET_SUB": {
+      "how": "Na expansão, vá à ilha Gamorga, abra o laboratório e derrote Plasmalax. O Subnadador fica na câmara à esquerda, ao fim da fuga.",
+      "steps": [
+        "Conclua Bugs Adrift e pague 70 rosários à Boatbug para ir a Gamorga",
+        "Ative as três rodas de energia e pegue a Researcher's Key",
+        "Desça ao laboratório e examine o último painel de pesquisa",
+        "Derrote Plasmalax e fuja pela esquerda"
+      ],
+      "missable": false,
+      "online": false
+    },
+    "BAY_GET_MEMENTO": {
+      "how": "Capture as 60 espécies de reelbugs com a Linecaster e entregue-as a Scratch, em Saltbreak Manor. Duas delas, em Far Fields e no Mount Fay, exigem o Ato 3 e a Silk Soar.",
+      "steps": [
+        "12 espécies: conclui o Desejo Reeler's Rite",
+        "22 espécies: Lava Lure, para as nove da lava",
+        "36 espécies: Bedchamber Key, que dá acesso à Lifeblood Lure",
+        "60 espécies: Memento do Linheiro"
+      ],
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://allthings.how/silksong-achievements-and-trophies-what-they-are-whats-missable-and-how-to-plan-your-runs/",
+      "title": "All Things How: Achievements and what is missable"
+    },
+    {
+      "url": "https://www.nintendolife.com/guides/hollow-knight-silksong-all-achievements",
+      "title": "Nintendo Life: All Achievements"
+    },
+    {
+      "url": "https://www.nintendolife.com/guides/hollow-knight-silksong-all-bosses-in-order-locations-and-rewards",
+      "title": "Nintendo Life: All Bosses"
+    },
+    {
+      "url": "https://game-checklists.com/silksong/guides/how-to-get-all-achievements.html",
+      "title": "Game Checklists: How to Get All Achievements"
+    },
+    {
+      "url": "https://game-checklists.com/silksong/all-wishes.html",
+      "title": "Game Checklists: All Wishes"
+    },
+    {
+      "url": "https://game8.co/games/Hollow-Knight-Silksong/archives/551220",
+      "title": "Game8: How to Get All Endings"
+    },
+    {
+      "url": "https://game8.co/games/Hollow-Knight-Silksong/archives/553685",
+      "title": "Game8: Lost Verdania"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/action/silksong-how-long-to-beat-length-time",
+      "title": "GamesRadar: How long does it take to beat Silksong"
+    },
+    {
+      "url": "https://www.fdaytalk.com/silksong-trophy-guide/",
+      "title": "FdayTalk: Silksong Trophy Guide"
+    },
+    {
+      "url": "https://hollowknight.wiki/w/Passing_of_the_Age_%28Wish%29",
+      "title": "Hollow Knight Wiki: Passing of the Age"
+    },
+    {
+      "url": "https://www.keengamer.com/articles/guides/silksong-sea-of-sorrow-dlc-complete-walkthrough/",
+      "title": "KeenGamer: Sea of Sorrow Walkthrough"
+    },
+    {
+      "url": "https://games.gg/hollow-knight-silksong/guides/silksong-sea-of-sorrow-100-completion-checklist-and-achievements/",
+      "title": "GAMES.GG: Sea of Sorrow Achievements"
+    },
+    {
+      "url": "https://hollowknight.wiki/w/Lace",
+      "title": "Hollow Knight Wiki: Lace"
+    },
+    {
+      "url": "https://www.hollowknight.wiki/w/Green_Prince",
+      "title": "Hollow Knight Wiki: Green Prince"
+    },
+    {
+      "url": "https://hollowknight.wiki/w/Hunter's_Memento",
+      "title": "Hollow Knight Wiki: Hunter's Memento"
+    },
+    {
+      "url": "https://www.oslink.io/blog/guide/hollow-knight-silksong-dlc-collectible-guide.html",
+      "title": "OSLink: Sea of Sorrow Collectibles Guide"
+    },
+    {
+      "url": "https://www.keengamer.com/articles/guides/hollow-knight-silksong-sea-of-sorrow-dlc-all-map-locations/",
+      "title": "KeenGamer: Sea of Sorrow Map Locations"
+    }
+  ]
+}

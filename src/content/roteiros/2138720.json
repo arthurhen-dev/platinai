@@ -1,0 +1,331 @@
+{
+  "appId": 2138720,
+  "name": "REMATCH",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem partidas online, cinco workshops com ouro e contagens longas, como 100 gols, 100 defesas, 100 assistências e 170 km corridos. Um jogador com 100% registrou 43 horas. Não há conquistas perdíveis enquanto os servidores estiverem ativos. Os ouros nos workshops e as 100 assistências são o mais difícil.",
+  "playthroughs": null,
+  "estHours": 43,
+  "stages": [
+    {
+      "title": "Prólogo e primeiras partidas",
+      "body": "Conclua o prólogo, personalize o personagem e jogue partidas rápidas. Gol, assistência, defesa, vitória e primeiro item saem nas primeiras partidas.",
+      "achievements": [
+        "Prologue",
+        "Customization",
+        "Goal_01",
+        "Assist_01",
+        "Save_01",
+        "Match_FirstWin",
+        "Shop_01",
+        "Match_MVP"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Workshops do menu Practice",
+      "body": "Faça os workshops cedo, porque eles ensinam os movimentos usados nas partidas. Comece por cinco medalhas de bronze e depois repita os mais simples até o ouro.",
+      "achievements": [
+        "Workshop_Intro",
+        "Workshops_Bronze",
+        "Workshops_Gold"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Lances específicos em grupo",
+      "body": "Chame um ou mais amigos e combine os lances: rebote na parede, passe de costas, assistência do goleiro e bicicleta. Com colegas que sabem o plano, cada um sai em poucas partidas.",
+      "achievements": [
+        "Party",
+        "Assist_Rebound",
+        "Assist_NoLook",
+        "Assist_Goalkeeper",
+        "Assist_Equalizer",
+        "Goal_VolleyShoot",
+        "Goal_Pinball",
+        "Goal_HatTrick",
+        "Polyvalent",
+        "Save_Overtime"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Vitórias e ranqueadas",
+      "body": "Mantenha o grupo para vencer três partidas seguidas e uma sem levar gols. Chegue ao contrato Amateur e vença uma ranqueada.",
+      "achievements": [
+        "Match_CleanSheet",
+        "Match_ConsecutiveWins",
+        "Match_Ranked"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Contagens longas",
+      "body": "Alterne entre ataque e gol para completar as contagens de gols, defesas e assistências juntas. Distância, vitórias, itens e nível avançam ao mesmo tempo.",
+      "achievements": [
+        "Match_Wins",
+        "Goal_30",
+        "Save_30",
+        "Assist_30",
+        "Marathon",
+        "Shop_15",
+        "Progression_10",
+        "Goal_100",
+        "Save_100",
+        "Assist_100",
+        "UltraTrail",
+        "Progression_30",
+        "Rematch_AllTrophies"
+      ],
+      "warnings": [
+        "Ao atingir o nível máximo de um contrato, aperte Upgrade contract. Sem isso, as partidas não dão experiência."
+      ]
+    }
+  ],
+  "achievements": {
+    "Prologue": {
+      "how": "Complete o tutorial que abre na primeira vez que o jogo é iniciado.",
+      "missable": false,
+      "online": false
+    },
+    "Goal_01": {
+      "how": "Marque um gol em qualquer partida online. No teclado e mouse, chute com o botão esquerdo; no controle, com RT ou R2.",
+      "missable": false,
+      "online": true
+    },
+    "Goal_30": {
+      "how": "Marque 30 gols somando todas as partidas. As partidas 3v3 têm menos jogadores em campo, por isso a bola chega mais vezes a você.",
+      "missable": false,
+      "online": true
+    },
+    "Goal_100": {
+      "how": "Marque 100 gols somando todas as partidas. Continue nas partidas 3v3 e fique perto da área adversária para completar rebotes da parede.",
+      "missable": false,
+      "online": true
+    },
+    "Goal_VolleyShoot": {
+      "how": "Finalize de bicicleta uma bola alta que venha de cruzamento ou da parede do fundo.",
+      "steps": [
+        "Pare perto do gol e espere a bola subir.",
+        "Vire a câmera para o gol e mantenha o personagem de costas para ele.",
+        "Chute enquanto a bola estiver no ar."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Goal_Pinball": {
+      "how": "Mire rente à trave ou ao travessão. A bola precisa bater na trave e entrar no mesmo lance.",
+      "missable": false,
+      "online": true
+    },
+    "Goal_HatTrick": {
+      "how": "Marque 3 gols na mesma partida. Prefira o 3v3 e jogue adiantado, com colegas que passem a bola.",
+      "missable": false,
+      "online": true
+    },
+    "Marathon": {
+      "how": "Corra 42,195 km no total. A distância se acumula em todas as partidas, em qualquer posição.",
+      "missable": false,
+      "online": true
+    },
+    "UltraTrail": {
+      "how": "Corra 170 km no total. São mais de 10 horas em campo, e a distância continua somando depois de Maratonista.",
+      "missable": false,
+      "online": true
+    },
+    "Save_01": {
+      "how": "Jogue como goleiro e pare um chute que iria para o gol. Segure LT, L2 ou Ctrl esquerdo para a postura de defesa e pule com a barra de espaço nos chutes longe do corpo.",
+      "missable": false,
+      "online": true
+    },
+    "Save_30": {
+      "how": "Faça 30 defesas como goleiro, somando todas as partidas. Assuma o gol no início de cada partida.",
+      "missable": false,
+      "online": true
+    },
+    "Save_100": {
+      "how": "Faça 100 defesas como goleiro, somando todas as partidas. O gol também dá bastante experiência, por isso adianta as conquistas de nível.",
+      "missable": false,
+      "online": true
+    },
+    "Save_Overtime": {
+      "how": "Em uma partida empatada no fim do tempo, assuma o gol e defenda um chute na direção dele antes que alguém marque. O próximo gol encerra a partida.",
+      "missable": false,
+      "online": true
+    },
+    "Assist_01": {
+      "how": "Passe a bola para um colega que faça o gol. O chute não precisa ser imediato: o jogo aceita alguns segundos entre o passe e o gol.",
+      "missable": false,
+      "online": true
+    },
+    "Assist_30": {
+      "how": "Dê 30 assistências no total. Alterne passes rasteiros, bolas altas e chutes na parede do fundo que deixem a sobra para um colega.",
+      "missable": false,
+      "online": true
+    },
+    "Assist_100": {
+      "how": "Dê 100 assistências no total. Jogue em grupo com amigos e procure sempre o colega livre perto do gol em vez de finalizar.",
+      "missable": false,
+      "online": true
+    },
+    "Assist_Equalizer": {
+      "how": "Com a sua equipe perdendo por um gol, passe a bola para quem marcar o empate.",
+      "missable": false,
+      "online": true
+    },
+    "Assist_Goalkeeper": {
+      "how": "Como goleiro, defenda a bola e lance logo para um colega adiantado, que precisa marcar.",
+      "missable": false,
+      "online": true
+    },
+    "Assist_NoLook": {
+      "how": "Passe de costas para um colega que marque o gol.",
+      "steps": [
+        "Leve a bola até o canto do campo adversário.",
+        "Sem virar o personagem, mire para trás, na direção da área.",
+        "Cruze de calcanhar para um colega finalizar. Combine o lance com um amigo."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Assist_Rebound": {
+      "how": "Dê uma assistência em que a bola bata na parede antes de chegar ao colega.",
+      "steps": [
+        "Opção 1: segure o botão de passe e jogue a bola com força na parede lateral, guiando-se pelo minimapa.",
+        "Opção 2: chute de propósito por cima ou ao lado do gol e deixe o rebote para um colega marcar."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Polyvalent": {
+      "how": "Na mesma partida, defenda uma bola como goleiro, marque um gol e dê uma assistência. Faça primeiro a defesa e depois troque de posição com um colega.",
+      "missable": false,
+      "online": true
+    },
+    "Customization": {
+      "how": "No menu de personalização, troque uma peça de roupa do personagem.",
+      "missable": false,
+      "online": false
+    },
+    "Shop_01": {
+      "how": "Resgate um item gratuito do passe no menu Progression ou compre um na loja com Blocks, a moeda azul ganha ao subir de nível.",
+      "missable": false,
+      "online": true
+    },
+    "Shop_15": {
+      "how": "Junte 15 itens. Resgate os gratuitos do passe no menu Progression e gaste os Blocks na loja ou no menu de personalização.",
+      "missable": false,
+      "online": true
+    },
+    "Match_FirstWin": {
+      "how": "Vença uma partida em qualquer modo.",
+      "missable": false,
+      "online": true
+    },
+    "Match_CleanSheet": {
+      "how": "Vença uma partida sem levar gols. Assuma o gol ou peça a um colega experiente que fique nele, e defenda depois de abrir o placar.",
+      "missable": false,
+      "online": true
+    },
+    "Match_Ranked": {
+      "how": "Vença uma partida ranqueada. O modo exige o contrato Amateur, obtido ao jogar partidas online e apertar Upgrade contract em cada nível máximo. Quem já tinha nível 5 antes da temporada 6 recebeu o contrato.",
+      "missable": false,
+      "online": true
+    },
+    "Match_Wins": {
+      "how": "Vença 30 partidas, somando todos os modos. A contagem avança enquanto você busca as outras conquistas.",
+      "missable": false,
+      "online": true
+    },
+    "Match_MVP": {
+      "how": "Termine uma partida com a maior pontuação. Gols, assistências e defesas somam pontos, por isso participe do ataque e da defesa.",
+      "missable": false,
+      "online": true
+    },
+    "Match_ConsecutiveWins": {
+      "how": "Vença 3 partidas seguidas em qualquer modo. Entre com um grupo fixo de amigos e continue com ele até fechar a sequência.",
+      "missable": false,
+      "online": true
+    },
+    "Progression_10": {
+      "how": "Suba até o nível 10 com partidas online. Desde a temporada 6, o nível avança por contratos: ao atingir o máximo de um, aperte Upgrade contract, senão a experiência para de contar.",
+      "missable": false,
+      "online": true
+    },
+    "Progression_30": {
+      "how": "Suba até o nível 30 com partidas online. A partir do quarto contrato, a melhoria também pede três emblemas no nível indicado. Evolua os emblemas das ações que você mais faz.",
+      "missable": false,
+      "online": true
+    },
+    "Party": {
+      "how": "Convide um amigo para o seu grupo e terminem uma partida juntos.",
+      "missable": false,
+      "online": true
+    },
+    "Workshop_Intro": {
+      "how": "Abra o menu Practice e conclua qualquer workshop.",
+      "missable": false,
+      "online": false
+    },
+    "Workshops_Bronze": {
+      "how": "No menu Practice, obtenha pelo menos bronze em cinco workshops diferentes. Gates Track é um dos mais simples.",
+      "missable": false,
+      "online": false
+    },
+    "Workshops_Gold": {
+      "how": "No menu Practice, obtenha ouro em cinco workshops. Não é preciso ter ouro em todos.",
+      "steps": [
+        "Tente primeiro The Wall, Shooting Range, Whack a Mole, Hoops e Protect Ball.",
+        "Deixe o Toro de fora: ele depende de sorte e é um dos mais difíceis."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Rematch_AllTrophies": {
+      "how": "Desbloqueada ao obter as outras 36 conquistas.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://bo3.gg/games/articles/rematch-achievementtrophy-guide",
+      "title": "bo3.gg: Rematch Achievement/Trophy Guide"
+    },
+    {
+      "url": "https://www.gamesradar.com/games/sports/rematch-alley-oop-skills",
+      "title": "GamesRadar: How to do the Rematch Alley Oop and other skills"
+    },
+    {
+      "url": "https://deltiasgaming.com/?p=268487",
+      "title": "Deltia's Gaming: Eyes Closed Achievement"
+    },
+    {
+      "url": "https://deltiasgaming.com/?p=269106",
+      "title": "Deltia's Gaming: Acrobat Achievement"
+    },
+    {
+      "url": "https://xboxplay.games/rematch/how-to-get-a-gold-medal-in-toro-in-rematch-65062",
+      "title": "XboxPlay: Gold Medal in Toro"
+    },
+    {
+      "url": "https://realsport101.com/article/rematch-ranked-explained-tiers-divisions-progression",
+      "title": "RealSport101: Rematch Ranked System Explained"
+    },
+    {
+      "url": "https://patchbot.io/games/rematch/articles/1902-s60-patch-notes-1206000",
+      "title": "PatchBot: Rematch S6.0 Patch Notes"
+    },
+    {
+      "url": "https://patchbot.io/games/rematch/articles/2014-hotfix-s602-1206003",
+      "title": "PatchBot: Rematch Hotfix S6.02"
+    },
+    {
+      "url": "https://platpursuit.com/games/NPWR44732_00/blikkoko/",
+      "title": "PlatPursuit: Rematch, perfil com 100%"
+    },
+    {
+      "url": "https://mixed-news.com/en/rematch-season-6-player-contracts-ranked-access/",
+      "title": "MIXED: Rematch Season 6 Player Contracts"
+    }
+  ]
+}

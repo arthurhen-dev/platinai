@@ -95,6 +95,39 @@ export function unlight(el: Element) {
   if (card) setTimeout(() => !card.contains(document.activeElement) && delete card.dataset.luz, 400);
 }
 
+/** Folga em volta de texto solto, em pontos: sem ela a luz encostaria nas letras. */
+const ROOM = { x: 10, y: 4 };
+/**
+ * Prepara o que recebeu o foco para crescer e irradiar luz (globals.css, "Escolhido com o controle").
+ * Coisa pequena cresce mais, e linha larga cresce só uns pontos: na tela, o salto parece o mesmo.
+ */
+export function lift(el: Element) {
+  // Capas e jogos do Início têm o próprio destaque.
+  if (!(el instanceof HTMLElement) || el.closest("[data-jogo], [data-i]")) return;
+  const box = (el.matches("input.sr-only") ? el.closest("label") : el.dataset.estica !== undefined ? el.closest<HTMLElement>("[data-linha]") : el) ?? el;
+  if (box.dataset.vez) return;
+  const style = getComputedStyle(box);
+  const px = (name: string) => parseFloat(style.getPropertyValue(name)) || 0;
+  const bare = px("padding-left") < 6 && px("border-left-width") === 0 && style.backgroundColor === "rgba(0, 0, 0, 0)" && !box.querySelector(":scope > :is(img, svg):only-child");
+  if (bare) {
+    const room = { top: ROOM.y, bottom: ROOM.y, left: ROOM.x, right: ROOM.x };
+    for (const side of ["top", "right", "bottom", "left"] as const) {
+      const extra = Math.max(0, room[side] - px(`padding-${side}`));
+      box.style.setProperty(`--p-${side}`, `${px(`padding-${side}`) + extra}px`);
+      box.style.setProperty(`--m-${side}`, `${px(`margin-${side}`) - extra}px`);
+    }
+  }
+  const inline = style.display === "inline" && box.getClientRects().length === 1;
+  box.style.setProperty("--cresce", String(1 + Math.min(0.1, Math.max(0.01, 13 / Math.max(1, box.offsetWidth)))));
+  box.toggleAttribute("data-reta", style.borderRadius === "0px" && box.offsetWidth > 200);
+  box.dataset.vez = bare ? (inline ? "texto" : "solta") : "caixa";
+}
+/** Depois de encolher, volta a ser como era. */
+export function drop(el: Element) {
+  const box = el.closest<HTMLElement>("[data-vez]");
+  if (box) setTimeout(() => !box.contains(document.activeElement) && delete box.dataset.vez, 260);
+}
+
 export function land(el: HTMLElement, direction?: Direction) {
   light(el, direction);
   el.focus({ preventScroll: true });
@@ -171,6 +204,8 @@ export function move(direction: Direction): boolean {
   const side = bars.filter((o) => o.el.closest(SIDE));
   // Com menu lateral, só ele fica ao lado do conteúdo, e só a barra superior fica acima.
   const across = side.length ? (vertical ? bars.filter((o) => !side.includes(o)) : side) : bars;
+  // Subindo até as abas, cai na que está aberta, e não no logotipo ao lado delas.
+  const cross = () => (direction === "up" && go(across.filter((o) => o.el.ariaCurrent === "page"))) || go(across);
   if (from.closest(SIDE) && !window) {
     if (vertical) return go(side);
     return direction === "right" && (go(content.filter((o) => onScreen(o.el))) || go(content) || go(bars));
@@ -191,8 +226,8 @@ export function move(direction: Direction): boolean {
       const edge = a.bottom < TOP ? TOP : innerHeight;
       a = { left: a.left, right: a.right, top: edge, bottom: edge };
     }
-    if (vertical) return go(content, innerHeight * REACH) || roll(sign) || go(content) || go(across);
+    if (vertical) return go(content, innerHeight * REACH) || roll(sign) || go(content) || cross();
   }
   // Na ponta de uma fila de capas, seguir para o lado não leva ao topo da tela: a fila acaba ali.
-  return go(content) || ((vertical || !from.closest("[data-fila]")) && go(across));
+  return go(content) || ((vertical || !from.closest("[data-fila]")) && cross());
 }

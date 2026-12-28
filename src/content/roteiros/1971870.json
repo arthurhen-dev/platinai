@@ -1,0 +1,397 @@
+{
+  "appId": 1971870,
+  "name": "Mortal Kombat 1",
+  "updatedAt": "2026-12-28",
+  "summary": "São cerca de 30 horas, metade delas na Maestria de 5 personagens de parceria. O jogo precisa estar conectado para registrar o progresso. Duas conquistas podem ser perdidas, ambas ligadas ao fim da temporada de Invasões: o chefe final e a Batalha Titã. As temporadas se repetem desde janeiro de 2025.",
+  "playthroughs": 1,
+  "estHours": 30,
+  "stages": [
+    {
+      "title": "História e tutorial",
+      "body": "Mantenha o jogo conectado, porque o progresso é registrado no servidor. Termine o tutorial, a história na dificuldade Muito Fácil e repita o Capítulo 15.",
+      "achievements": [
+        "08DC9D95",
+        "968797EF",
+        "FD51A4B8",
+        "6054139B",
+        "5BE04C6D",
+        "31F43485",
+        "66FFB3DB"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Mansão Cage",
+      "body": "Entre no modo Invasões e siga o tutorial. Ele apresenta chaves, relíquias, talismãs e a Forja.",
+      "achievements": [
+        "C7E206E8",
+        "CED753D4",
+        "7F452FCB",
+        "3860DC56",
+        "92963123",
+        "E9EC214C",
+        "2D2A1BCC",
+        "C500AC22",
+        "02BF389A"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Temporada de Invasões",
+      "body": "Vença as mesas em ordem com o mesmo lutador até o nível 20. Troque o personagem de parceria até usar 10 e compre itens nas duas lojas.",
+      "achievements": [
+        "4A34C442",
+        "AD3C819A",
+        "C97F8DBD",
+        "F9F3E277",
+        "3BFFE5C8",
+        "AA5B83E5",
+        "F0F609FE",
+        "E5E57ED0",
+        "DA30DFAB",
+        "3F5D5C9C",
+        "F8F2646E",
+        "B1DD915B",
+        "1B67450A",
+        "7A28A4B6",
+        "A51459F2",
+        "D26A387E",
+        "2E7840DA"
+      ],
+      "warnings": [
+        "Confira a data de encerramento da temporada antes de começar. O progresso das mesas não passa para a seguinte.",
+        "A Batalha Titã aparece somente nos últimos dias da temporada."
+      ]
+    },
+    {
+      "title": "Finalizações e torres",
+      "body": "Termine a torre Novato com 10 personagens e feche as listas de Fatalities e Brutalities.",
+      "achievements": [
+        "EB0D4578",
+        "1A4D8C3E",
+        "EDC10C55",
+        "180FA847",
+        "14F35B3B",
+        "1741C06F"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Moedas, missões e pontuação",
+      "body": "Gaste as moedas acumuladas no Santuário e os kréditos na loja sazonal. Confira as Torres do Tempo disponíveis no dia.",
+      "achievements": [
+        "20745379",
+        "1E981181",
+        "739F481A",
+        "6F78FB2F",
+        "602D8B93",
+        "6E240A1A"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Lutas online",
+      "body": "Jogue as séries da Liga de Kombate e use uma sala privada com um amigo para as outras duas.",
+      "achievements": [
+        "A9467ADA",
+        "8E211095",
+        "3ED79833"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Maestria das parcerias",
+      "body": "Deixe para o fim a repetição da torre sazonal, com um personagem de parceria por vez.",
+      "achievements": [
+        "5386188E",
+        "B697C705"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "08DC9D95": {
+      "how": "No menu Aprender, abra Tutorial, escolha Básico e termine os 5 blocos de lições.",
+      "missable": false,
+      "online": false
+    },
+    "968797EF": {
+      "how": "No menu Aprender, abra Treino e some 1 hora. O tempo parado conta, e as sessões são somadas.",
+      "missable": false,
+      "online": false
+    },
+    "FD51A4B8": {
+      "how": "Desbloqueada ao terminar o Capítulo 9 da história.",
+      "missable": false,
+      "online": false
+    },
+    "6054139B": {
+      "how": "Desbloqueada ao terminar os 15 capítulos da história. A dificuldade Muito Fácil serve.",
+      "missable": false,
+      "online": false
+    },
+    "5BE04C6D": {
+      "how": "Termine a história e repita o Capítulo 15 pela seleção de capítulo, com outro personagem. A conquista aparece antes do último chefe.",
+      "missable": false,
+      "online": false
+    },
+    "31F43485": {
+      "how": "Desbloqueada ao somar 10.000 de dano. São cerca de 10 lutas, porque cada oponente tem perto de 1.000 de vida.",
+      "missable": false,
+      "online": false
+    },
+    "66FFB3DB": {
+      "how": "Desbloqueada com o acúmulo de lutas. Acompanhe a contagem de sangue nas estatísticas de carreira do perfil.",
+      "missable": false,
+      "online": false
+    },
+    "EB0D4578": {
+      "how": "No menu Aprender, abra Fatalities e execute a de 20 personagens diferentes. A lista de comandos aparece na tela.",
+      "missable": false,
+      "online": false
+    },
+    "1A4D8C3E": {
+      "how": "Vença com a Brutality básica usando 10 personagens diferentes: no golpe final, pressione Baixo e Y (triângulo no PlayStation) e mantenha os dois, antes do aviso de finalização.",
+      "missable": false,
+      "online": false
+    },
+    "EDC10C55": {
+      "how": "Finalize com a Fatality de 10 personagens de parceria diferentes. Consulte na lista de golpes o comando e a distância: perto, média ou longe.",
+      "missable": false,
+      "online": false
+    },
+    "2E7840DA": {
+      "how": "Termine uma luta com cada um de 10 personagens de parceria. As lutas curtas do modo Invasões são as mais rápidas.",
+      "missable": false,
+      "online": false
+    },
+    "180FA847": {
+      "how": "Termine a torre Novato, de 6 lutas, na dificuldade Muito Fácil, com 5 personagens diferentes.",
+      "missable": false,
+      "online": false
+    },
+    "14F35B3B": {
+      "how": "Termine a torre Novato, de 6 lutas, na dificuldade Muito Fácil, com 10 personagens diferentes. Cada um libera o próprio final.",
+      "missable": false,
+      "online": false
+    },
+    "1741C06F": {
+      "how": "Assista aos créditos inteiros, cerca de 14 minutos, sem pular. Eles ficam disponíveis após a primeira torre concluída.",
+      "missable": false,
+      "online": false
+    },
+    "5386188E": {
+      "how": "Leve um personagem de parceria ao nível máximo de Maestria (15). Use sempre o mesmo e vença com Brutalities, que dão mais experiência.",
+      "missable": false,
+      "online": false
+    },
+    "B697C705": {
+      "how": "Leve 5 personagens de parceria ao nível 15 de Maestria, um de cada vez. É a conquista mais longa, com cerca de 15 horas.",
+      "steps": [
+        "Escolha um lutador de dano alto, como Baraka, com os pontos em Ataque.",
+        "No modo Invasões, repita a torre sazonal do Portal, que fica mais forte a cada conclusão.",
+        "Vença com Brutalities e troque de parceria somente ao chegar ao nível 15."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "C7E206E8": {
+      "how": "No modo Invasões, siga as lutas da Mansão Cage e atravesse o portal de fogo no fim.",
+      "missable": false,
+      "online": true
+    },
+    "CED753D4": {
+      "how": "No tutorial da Mansão Cage, pegue a chave da primeira luta e abra a porta da mansão.",
+      "missable": false,
+      "online": true
+    },
+    "7F452FCB": {
+      "how": "Equipe a primeira relíquia, obtida no início da Mansão Cage, no menu de equipamento do modo Invasões.",
+      "missable": false,
+      "online": true
+    },
+    "3860DC56": {
+      "how": "Equipe 3 relíquias diferentes no modo Invasões. Confira se o personagem atende aos atributos exigidos. A conquista pode demorar 1 ou 2 minutos.",
+      "missable": false,
+      "online": true
+    },
+    "92963123": {
+      "how": "Equipe o talismã recebido na Mansão Cage e ative-o durante uma luta do modo Invasões.",
+      "missable": false,
+      "online": true
+    },
+    "E9EC214C": {
+      "how": "Ative talismãs 10 vezes em lutas do modo Invasões. Recarregue na Forja quando as cargas acabarem.",
+      "missable": false,
+      "online": true
+    },
+    "2D2A1BCC": {
+      "how": "Gaste as cargas do talismã e recarregue-o na Forja, no modo Invasões.",
+      "missable": false,
+      "online": true
+    },
+    "C500AC22": {
+      "how": "Melhore um talismã na Forja. O tutorial do modo Invasões leva a isso.",
+      "missable": false,
+      "online": true
+    },
+    "02BF389A": {
+      "how": "Desbloqueada ao vencer 5 casas de luta diferentes no mapa do modo Invasões.",
+      "missable": false,
+      "online": true
+    },
+    "4A34C442": {
+      "how": "Desbloqueada ao vencer 25 casas de luta diferentes no modo Invasões. Repetir a mesma casa não conta. Leva de 1 a 2 horas.",
+      "missable": false,
+      "online": true
+    },
+    "AD3C819A": {
+      "how": "No modo Invasões, vença 5 casas diferentes de Teste Seu Poder. Se a conquista não aparecer, continue com outras casas do mesmo tipo.",
+      "missable": false,
+      "online": true
+    },
+    "C97F8DBD": {
+      "how": "Vença uma casa de sobrevivência no mapa do modo Invasões. O caminho principal passa por uma.",
+      "missable": false,
+      "online": true
+    },
+    "F9F3E277": {
+      "how": "Avance pelo caminho principal do modo Invasões e vença a luta que remove o bloqueio da passagem.",
+      "missable": false,
+      "online": true
+    },
+    "3BFFE5C8": {
+      "how": "Cumpra a condição de uma luta secreta no modo Invasões. Iniciar a luta já libera a conquista. A condição muda por temporada: na 2ª, por exemplo, era vencer o chefe final com Sub-Zero e aplicar uma Fatality.",
+      "missable": false,
+      "online": true
+    },
+    "AA5B83E5": {
+      "how": "Ande pelo mapa do modo Invasões até surgir uma emboscada, que é aleatória, e vença a luta. Em algumas temporadas ela é rara.",
+      "missable": false,
+      "online": true
+    },
+    "F0F609FE": {
+      "how": "Desbloqueada ao chegar ao nível 5 com um personagem no modo Invasões. Use sempre o mesmo lutador.",
+      "missable": false,
+      "online": true
+    },
+    "E5E57ED0": {
+      "how": "Desbloqueada ao chegar ao nível 10 no modo Invasões. Continue com o mesmo lutador.",
+      "missable": false,
+      "online": true
+    },
+    "DA30DFAB": {
+      "how": "Chegue ao nível 20 no modo Invasões, em cerca de 6 horas. Mantenha o mesmo lutador e equipe relíquias que aumentam a experiência.",
+      "missable": false,
+      "online": true
+    },
+    "3F5D5C9C": {
+      "how": "Desbloqueada ao vencer um dos minichefes do caminho principal do modo Invasões.",
+      "missable": false,
+      "online": true
+    },
+    "F8F2646E": {
+      "how": "Derrote o chefe no fim de uma mesa, como são chamados os mapas do modo Invasões. A luta é obrigatória para seguir.",
+      "missable": false,
+      "online": true
+    },
+    "B1DD915B": {
+      "how": "Termine todas as mesas da temporada, em cerca de 10 horas, e vença as três etapas do chefe final.",
+      "missable": true,
+      "when": "O progresso é apagado quando a temporada termina. Derrote o chefe final antes disso ou recomece na seguinte.",
+      "online": true
+    },
+    "1B67450A": {
+      "how": "Nos últimos dias da temporada, procure uma mesa nova em forma de pirâmide no mapa do modo Invasões. Suba de nível antes e equipe talismãs de ataque ou armadura.",
+      "missable": true,
+      "when": "Somente em um evento de 3 a 4 dias, perto do fim da temporada. Depois, é preciso esperar outra temporada.",
+      "online": true
+    },
+    "7A28A4B6": {
+      "how": "No modo Invasões, compre um item na loja da Exoterra, atendida pelo vendedor azul de quatro braços.",
+      "missable": false,
+      "online": true
+    },
+    "A51459F2": {
+      "how": "No modo Invasões, compre um item na loja do Plano Terreno, que fica no Portal de entrada.",
+      "missable": false,
+      "online": true
+    },
+    "D26A387E": {
+      "how": "Compre consumíveis baratos nas lojas do modo Invasões e use 10 deles.",
+      "missable": false,
+      "online": true
+    },
+    "20745379": {
+      "how": "Abra o Santuário e faça 10 oferendas de 1.000 moedas. A conquista pode demorar de 2 a 4 minutos.",
+      "missable": false,
+      "online": true
+    },
+    "1E981181": {
+      "how": "Gaste 10.000 kréditos da temporada na loja sazonal. As torres são a forma mais rápida de consegui-los.",
+      "missable": false,
+      "online": true
+    },
+    "739F481A": {
+      "how": "Desbloqueada ao concluir 3 missões diárias. Consulte as tarefas do dia no menu e jogue os modos pedidos.",
+      "missable": false,
+      "online": true
+    },
+    "6F78FB2F": {
+      "how": "Desbloqueada ao concluir uma missão semanal. Consulte a tarefa no menu e termine-a antes da troca da semana.",
+      "missable": false,
+      "online": true
+    },
+    "602D8B93": {
+      "how": "Nas Torres do Tempo, some os 5.000.000 em uma única torre. Escolha uma de 7 ou 8 andares e termine todas as lutas com Brutality, que multiplica a pontuação. As torres sazonais não contam.",
+      "missable": false,
+      "online": true
+    },
+    "6E240A1A": {
+      "how": "Abra o Kartão de Kombate no perfil e troque o fundo ou o primeiro plano. Chegar ao nível 1 com um personagem libera a primeira opção.",
+      "missable": false,
+      "online": false
+    },
+    "A9467ADA": {
+      "how": "Jogue 5 séries completas na Liga de Kombate, com revanche até alguém vencer 3 partidas. Sair antes do fim não conta.",
+      "missable": false,
+      "online": true
+    },
+    "8E211095": {
+      "how": "No modo Rei da Colina, entre em uma sala e vença o rei atual. Uma sala privada com um amigo permite combinar a ordem das lutas.",
+      "missable": false,
+      "online": true
+    },
+    "3ED79833": {
+      "how": "Em uma luta online, derrube o oponente e pressione para baixo 4 vezes seguidas. A provocação precisa terminar sem interrupção.",
+      "missable": false,
+      "online": true
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/mortal-kombat-1-trophy-guide-roadmap/",
+      "title": "PowerPyx: Mortal Kombat 1 Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://exputer.com/guides/mortal-kombat-1-trophy-guide/",
+      "title": "eXputer: Mortal Kombat 1 Trophy Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1971870/discussions/0/5992658048669424138",
+      "title": "Comunidade da Steam: Titan Battle Achievement"
+    },
+    {
+      "url": "https://www.trueachievements.com/a404867/vanquished-achievement",
+      "title": "TrueAchievements: Vanquished"
+    },
+    {
+      "url": "https://coda.io/@jupiteroom1984/mortal-kombat-1-database",
+      "title": "Mortal Kombat 1 Collectables Database: temporadas"
+    },
+    {
+      "url": "https://steamcommunity.com/app/1971870/discussions/0/4038101970211809359",
+      "title": "Comunidade Steam: Titan Battles por temporada"
+    }
+  ]
+}

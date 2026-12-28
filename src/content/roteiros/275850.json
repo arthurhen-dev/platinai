@@ -1,0 +1,309 @@
+{
+  "appId": 275850,
+  "name": "No Man's Sky",
+  "updatedAt": "2026-12-28",
+  "summary": "São 27 conquistas, quase todas ligadas aos marcos do jogo, em cerca de 100 horas. Só as duas do centro da galáxia podem ser perdidas dentro de um save, por morte ou mudança de dificuldade. As mais demoradas são sobreviver 32 sóis em planetas extremos e completar a fauna de 10 planetas.",
+  "playthroughs": 2,
+  "estHours": 100,
+  "stages": [
+    {
+      "title": "Primeiros sistemas",
+      "body": "Siga o tutorial em qualquer dificuldade. Construa a primeira base, escaneie animais e plantas para ganhar unidades e converse com todos os alienígenas da estação espacial. Os três primeiros saltos também vêm da história.",
+      "achievements": [
+        "CRADLE",
+        "TRAILBLAZER",
+        "LIMITEDFUNDS",
+        "CONFUSED",
+        "TAXONOMIST"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Exoveículo, Anomalia e idiomas",
+      "body": "Avance até liberar a Anomalia Espacial. Nela, compre o projeto de um exoveículo e use o teletransporte para visitar a base de outro jogador. A cada salto, fale com os alienígenas da estação e peça uma palavra nova.",
+      "achievements": [
+        "NAVIGATORS",
+        "REUNION",
+        "ALMOSTTHERE",
+        "BABELFISH",
+        "ARCHIVIST",
+        "ATTENBORG",
+        "SPACETRUCKER",
+        "SHIPPINGMAGNATE"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Saltos e combate espacial",
+      "body": "Viaje de sistema em sistema e aceite missões de caça a piratas nas estações. Os saltos e as naves destruídas avançam juntos.",
+      "achievements": [
+        "PIONEER",
+        "DISCOVERER",
+        "THUG",
+        "WARCRIME",
+        "GENOCIDAL"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fauna de 10 planetas",
+      "body": "Procure planetas exóticos, que têm uma única espécie de animal. Envie o registro de cada planeta concluído. Explore a pé para avançar a distância percorrida.",
+      "achievements": [
+        "NATURALIST",
+        "CLASSIFIER",
+        "ENCYCLOPAEDIA",
+        "PIONEER2",
+        "THEEVERLASTING"
+      ],
+      "warnings": [
+        "O planeta só conta depois que você envia o registro completo da fauna."
+      ]
+    },
+    {
+      "title": "Planetas extremos",
+      "body": "Instale proteção contra o perigo do planeta e permaneça em clima extremo. O contador avança cerca de um minuto do jogo por segundo real.",
+      "achievements": [
+        "GETTINGON",
+        "METHUSELAH"
+      ],
+      "warnings": [
+        "Morrer zera ou trava o contador de sobrevivência."
+      ]
+    },
+    {
+      "title": "Centro da galáxia com morte permanente",
+      "body": "Crie um save novo em Sobrevivência com morte permanente e siga direto para o centro. Ao chegar, as duas conquistas são liberadas juntas.",
+      "achievements": [
+        "TAKEADEEPBREATH",
+        "TOLIVEFOREVER"
+      ],
+      "warnings": [
+        "O save é apagado se o personagem morrer.",
+        "Não altere a dificuldade desse save em nenhum momento."
+      ]
+    }
+  ],
+  "achievements": {
+    "CRADLE": {
+      "how": "No início da história, construa o Computador de Base em um planeta e reivindique a área. A compra de uma nave cargueira também vale, mas custa muito mais.",
+      "missable": false,
+      "online": false
+    },
+    "TRAILBLAZER": {
+      "how": "Use o hiperpropulsor 3 vezes para mudar de sistema. As primeiras Warp Cells vêm do tutorial.",
+      "missable": false,
+      "online": false
+    },
+    "LIMITEDFUNDS": {
+      "how": "Junte 150.000 unidades sem gastar. Guias antigos citam 250.000. Escaneie animais e plantas com o Visor de Análise e venda minérios no terminal da estação espacial.",
+      "missable": false,
+      "online": false
+    },
+    "CONFUSED": {
+      "how": "Aprenda 10 palavras. Interaja com as Knowledge Stones, pedras com inscrições nos planetas, e peça palavras aos alienígenas da estação espacial.",
+      "missable": false,
+      "online": false
+    },
+    "TAXONOMIST": {
+      "how": "Converse com alienígenas diferentes na estação espacial até completar 10. Repetir a conversa com o mesmo não conta.",
+      "missable": false,
+      "online": false
+    },
+    "NAVIGATORS": {
+      "how": "Construa o Geobay de qualquer exoveículo. O Roamer é o mais barato: 4 Salvaged Data pelo projeto.",
+      "steps": [
+        "Escave módulos enterrados nos planetas para obter Salvaged Data.",
+        "Compre o projeto na Construction Research Station, na base ou na Anomalia Espacial.",
+        "Reúna 5 Metal Plating, 2 Ion Battery e 50 Paraffinium.",
+        "Construa o Geobay em qualquer planeta."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "REUNION": {
+      "how": "Use o teletransporte da Anomalia Espacial para ir à base de outro jogador. Chegar ao local não é suficiente: interaja com o Computador de Base dele.",
+      "steps": [
+        "Invoque a Anomalia Espacial e entre nela.",
+        "Abra o teletransporte no fundo do hangar.",
+        "Escolha uma base na aba da Anomalia.",
+        "No destino, interaja com o Computador de Base até aparecer o aviso de visitante."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ALMOSTTHERE": {
+      "how": "Aprenda 50 palavras, somando todos os idiomas. Em cada estação nova, peça uma palavra a cada alienígena do andar de cima.",
+      "missable": false,
+      "online": false
+    },
+    "BABELFISH": {
+      "how": "Aprenda 150 palavras, somando todos os idiomas. Os monólitos dos planetas e as esferas das Estações Atlas são as fontes mais rápidas.",
+      "missable": false,
+      "online": false
+    },
+    "ARCHIVIST": {
+      "how": "Converse com 50 alienígenas diferentes. Guias antigos citam 20; o total em vigor aparece na tela de marcos. Estações, postos comerciais e a Anomalia reúnem vários.",
+      "missable": false,
+      "online": false
+    },
+    "ATTENBORG": {
+      "how": "Converse com 80 alienígenas diferentes. Guias antigos citam 40. Fale com todos os da estação a cada sistema novo.",
+      "missable": false,
+      "online": false
+    },
+    "SPACETRUCKER": {
+      "how": "Tenha 1.000.000 de unidades ao mesmo tempo. Adie a compra de naves e espaços de traje até alcançar o valor.",
+      "missable": false,
+      "online": false
+    },
+    "SHIPPINGMAGNATE": {
+      "how": "Tenha 2.000.000 de unidades ao mesmo tempo. Recuperar naves caídas pelos sinais de socorro e desmontá-las na estação rende milhões por nave.",
+      "missable": false,
+      "online": false
+    },
+    "PIONEER": {
+      "how": "Faça 40 saltos de hiperpropulsor. Guias antigos citam 30; o total em vigor aparece na tela de marcos.",
+      "missable": false,
+      "online": false
+    },
+    "DISCOVERER": {
+      "how": "Faça 75 saltos de hiperpropulsor. Guias antigos citam 60. Melhore o alcance do hiperpropulsor e fabrique Warp Cells em quantidade.",
+      "missable": false,
+      "online": false
+    },
+    "THUG": {
+      "how": "Destrua 5 naves piratas. Elas atacam durante o voo espacial, em especial se você leva carga valiosa. Guias antigos citam um só abate.",
+      "missable": false,
+      "online": false
+    },
+    "WARCRIME": {
+      "how": "Destrua 50 naves. Aceite missões de caça a piratas com o agente de missões da estação ou no Nexus da Anomalia.",
+      "missable": false,
+      "online": false
+    },
+    "GENOCIDAL": {
+      "how": "Destrua 80 naves. Troque de estação até encontrar missões de caça a piratas e voe com carga valiosa em sistemas de conflito alto para atrair ataques.",
+      "missable": false,
+      "online": false
+    },
+    "NATURALIST": {
+      "how": "Escaneie todas as espécies de animais de um planeta com o Visor de Análise e envie o registro completo.",
+      "steps": [
+        "Abra Descobertas e veja quantas espécies o planeta tem.",
+        "Procure os pontos vermelhos no visor: verde indica espécie já registrada.",
+        "Verifique também o céu, as cavernas e o fundo da água.",
+        "Com a fauna completa, selecione a barra acima da lista para enviar e receber nanites."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "CLASSIFIER": {
+      "how": "Complete e envie a fauna de 7 planetas. Dê preferência a planetas exóticos, que têm uma única espécie.",
+      "missable": false,
+      "online": false
+    },
+    "ENCYCLOPAEDIA": {
+      "how": "Complete e envie a fauna de 10 planetas. Os exóticos têm só uma espécie, que costuma aparecer em um ou dois minutos de caminhada.",
+      "steps": [
+        "Procure exóticos em sistemas com cinco ou mais planetas.",
+        "Reconheça pelo nome em inglês: Anomaly, Bladed, Broken, Columned, Contoured, Fractured, Hexagonal, Plated ou Rattling.",
+        "Escaneie o animal e envie o registro em Descobertas.",
+        "Bases compartilhadas na Anomalia mostram o tipo do planeta e ajudam a achar outros."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "PIONEER2": {
+      "how": "Percorra 40.000 u a pé. A distância feita em exoveículo ou nave não conta.",
+      "missable": false,
+      "online": false
+    },
+    "THEEVERLASTING": {
+      "how": "Percorra 100.000 u a pé. Caminhar dentro da estação espacial também conta e não gasta proteção.",
+      "missable": false,
+      "online": false
+    },
+    "GETTINGON": {
+      "how": "Sobreviva 20 sóis em planetas extremos, cerca de 7 horas e meia reais. Fique fora da nave, com a palavra Extremo sobre a barra de proteção e a proteção em queda.",
+      "missable": false,
+      "online": false
+    },
+    "METHUSELAH": {
+      "how": "Sobreviva 32 sóis em planetas extremos, cerca de 12 horas reais. Ficar parado dentro do Roamer conta; dentro da nave ou do Minotaur, não.",
+      "steps": [
+        "Vá a um planeta com clima extremo e invoque o Roamer.",
+        "Instale nele a proteção contra o perigo do local.",
+        "Fixe o marco na tela para confirmar que o número sobe.",
+        "Mantenha o jogo em primeiro plano: em segundo plano o contador para."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "TAKEADEEPBREATH": {
+      "how": "Chegue ao centro da galáxia em um save de Sobrevivência e faça o salto final. Em um save de Sobrevivência com morte permanente, libera junto com Viver para sempre.",
+      "missable": true,
+      "when": "Fica indisponível no save em que a dificuldade foi reduzida, mesmo que você volte ao valor anterior.",
+      "online": false
+    },
+    "TOLIVEFOREVER": {
+      "how": "Chegue ao centro em um save de morte permanente. O portal com o mesmo glifo repetido 12 vezes deixa você a poucos saltos do destino.",
+      "steps": [
+        "Crie o save em Sobrevivência com morte permanente e siga a missão até liberar o exoveículo.",
+        "Fale com o Viajante de uma estação, pague os nanites e obtenha o primeiro glifo no túmulo.",
+        "Ache um monólito com o radar do exoveículo, responda ao enigma e peça a localização de um portal.",
+        "Carregue o portal com carbono, sódio, cobalto e cobre.",
+        "Insira o mesmo glifo 12 vezes e atravesse.",
+        "Melhore o hiperpropulsor e salte até o centro com o tanque cheio."
+      ],
+      "missable": true,
+      "when": "O save é apagado se o personagem morrer. Será necessário recomeçar em outro save.",
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://nomanssky.fandom.com/wiki/Journey_Milestones",
+      "title": "No Man's Sky Wiki: Journey Milestones"
+    },
+    {
+      "url": "https://nomanssky.fandom.com/wiki/Resolute",
+      "title": "No Man's Sky Wiki: Extreme Survival"
+    },
+    {
+      "url": "https://www.powerpyx.com/no-mans-sky-trophy-guide-roadmap/",
+      "title": "PowerPyx: No Man's Sky Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.gamepressure.com/nomanssky/list-of-trophies/z8b2ca",
+      "title": "Gamepressure: No Man's Sky, List of Trophies"
+    },
+    {
+      "url": "https://www.trueachievements.com/a256039/galapagos-achievement",
+      "title": "TrueAchievements: Galapagos"
+    },
+    {
+      "url": "https://www.trueachievements.com/a256049/reunion-achievement",
+      "title": "TrueAchievements: Reunion"
+    },
+    {
+      "url": "https://steamcommunity.com/app/275850/discussions/0/5824898961056701119",
+      "title": "Steam: To Live Forever and Take a Deep Breath guide"
+    },
+    {
+      "url": "https://trophieshunter.com/games/no-man-s-sky-gog/achievements/to-live-forever",
+      "title": "TrophiesHunter: To Live Forever"
+    },
+    {
+      "url": "https://gamerguides.com/no-mans-sky/guide/walkthrough/tips-and-tricks/how-to-get-all-exocraft-and-how-to-use-them",
+      "title": "Gamer Guides: How to Get All Exocraft"
+    },
+    {
+      "url": "https://steamcommunity.com/app/275850/discussions/0/4362372998096001214",
+      "title": "Steam: Survival and Permadeath Achievements"
+    },
+    {
+      "url": "https://steamcommunity.com/app/275850/discussions/0/4511002848511148773",
+      "title": "Steam: Last achievement (permadeath)"
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "appId": 1790600,
+  "name": "DRAGON BALL: Sparking! ZERO",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem as 8 sagas da Batalha de Episódio com os 13 caminhos alternativos, 30 Batalhas Adicionais, os torneios e 100 batalhas online, em cerca de 15 a 20 horas. Não há conquistas perdíveis, porque todo episódio pode ser repetido. A parte mais demorada é reunir as 7 Esferas de Namekusei.",
+  "playthroughs": 1,
+  "estHours": 20,
+  "stages": [
+    {
+      "title": "Caminhos principais",
+      "body": "Conclua o caminho principal das 8 sagas da Batalha de Episódio, começando por Goku, que libera as Super Esferas do Dragão e as sagas de Trunks do Futuro e Jiren. A dificuldade reduzida é aceita aqui.",
+      "achievements": [
+        "ACH_0001",
+        "ACH_0013",
+        "ACH_0017",
+        "ACH_0020",
+        "ACH_0022",
+        "ACH_0024",
+        "ACH_0028",
+        "ACH_0030",
+        "ACH_0032",
+        "ACH_0038",
+        "ACH_0039"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Caminhos alternativos",
+      "body": "Volte ao mapa de episódios e faça os 13 caminhos alternativos na dificuldade normal. Se a condição falhar, reinicie o episódio.",
+      "achievements": [
+        "ACH_0014",
+        "ACH_0015",
+        "ACH_0016",
+        "ACH_0018",
+        "ACH_0019",
+        "ACH_0021",
+        "ACH_0023",
+        "ACH_0025",
+        "ACH_0026",
+        "ACH_0027",
+        "ACH_0029",
+        "ACH_0031",
+        "ACH_0033",
+        "ACH_0034",
+        "ACH_0006",
+        "ACH_0040"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Torneios e Batalhas Adicionais",
+      "body": "Vença os cinco torneios offline com a CPU na força mínima e conclua 30 Batalhas Adicionais. Os prêmios em zeni cobrem as compras da loja.",
+      "achievements": [
+        "ACH_0008",
+        "ACH_0009",
+        "ACH_0010",
+        "ACH_0011",
+        "ACH_0012",
+        "ACH_0035",
+        "ACH_0002"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Loja, títulos e Shenlong",
+      "body": "Gaste o zeni em personagens e itens de habilidade, edite o Cartão de Jogador, resgate os títulos e conclua os desafios de Whis para invocar Shenlong.",
+      "achievements": [
+        "ACH_0005",
+        "ACH_0047",
+        "ACH_0048",
+        "ACH_0049",
+        "ACH_0041",
+        "ACH_0042",
+        "ACH_0043",
+        "ACH_0044",
+        "ACH_0045",
+        "ACH_0046",
+        "ACH_0036"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Lutas repetidas contra a CPU",
+      "body": "Em P1 vs. CPU, faça os 20 finalizadores especiais e, em seguida, repita lutas curtas até reunir as 7 Esferas de Namekusei.",
+      "achievements": [
+        "ACH_0007",
+        "ACH_0037"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Online e fechamento",
+      "body": "Conclua 100 batalhas online, de preferência em sala privada com um amigo. A última conquista é liberada quando todas as outras estiverem prontas.",
+      "achievements": [
+        "ACH_0003",
+        "ACH_0004",
+        "ACH_0000"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "ACH_0001": {
+      "how": "Desbloqueada ao somar 10 vitórias em qualquer modo. As primeiras lutas da Saga de Goku já chegam a esse total.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0002": {
+      "how": "As vitórias da Batalha de Episódio, dos torneios e das Batalhas Adicionais contam. Se faltar, repita lutas curtas contra a CPU fraca no modo offline.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0003": {
+      "how": "Conclua 3 batalhas online. Perder também conta, e salas privadas com amigos são aceitas.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_0004": {
+      "how": "Conclua 100 batalhas online, em qualquer resultado. O modo mais rápido é uma sala privada para 2 pessoas, repetindo a revanche. Acompanhe o total em Galeria, no registro dos seus dados.",
+      "missable": false,
+      "online": true
+    },
+    "ACH_0005": {
+      "how": "No menu de loja e personalização, abra Personalizar, escolha qualquer personagem e altere um item, como a roupa ou a emote.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0006": {
+      "how": "São os diálogos antes da luta entre personagens com ligação na história. Concluir as 21 sagas com os caminhos alternativos costuma somar 20. Se faltar, repita Gohan (Jovem) Super Saiyajin 2 contra Cell Super Perfeito em P1 vs. CPU.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0007": {
+      "how": "Finalize 20 lutas com um dos três ataques supremos que têm cena própria. O golpe precisa tirar o último resto de vida do oponente; repita com a revanche.",
+      "steps": [
+        "Vá em Batalha, Offline, P1 vs. CPU, com a CPU na força mínima.",
+        "Escolha Goku (Z - Meio) Super Saiyajin, Mestre Kame ou Goku (Z - Fim) Super Saiyajin 3.",
+        "Reduza a vida do oponente e ative o Modo Sparking.",
+        "Finalize com Angry Kamehameha, Evil Containment Wave ou Dragon Fist, conforme o personagem."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0008": {
+      "how": "No menu de torneios offline, escolha o Torneio Mundial com a CPU na força mínima. São três lutas seguidas, com qualquer personagem, e é preciso vencer todas.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0009": {
+      "how": "No menu de torneios offline, escolha o Torneio de Cell com a CPU na força mínima. Vença as três lutas seguidas com o personagem de sua preferência.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0010": {
+      "how": "No menu de torneios offline, escolha o Torneio do Outro Mundo com a CPU na força mínima. Vença as três lutas seguidas. Se perder uma, comece o torneio de novo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0011": {
+      "how": "No menu de torneios offline, escolha o Torneio dos Destruidores com a CPU na força mínima. As lutas são em equipe: preencha as 5 vagas com personagens fortes e vença os três confrontos.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0012": {
+      "how": "No menu de torneios offline, escolha o Torneio do Poder com a CPU na força mínima. As lutas são em equipe de 5, e a vida não se recupera entre elas. Troque de personagem antes que alguém seja derrotado.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0013": {
+      "how": "Conclua o caminho principal da Saga de Goku na Batalha de Episódio, até o arco da Sobrevivência do Universo. A dificuldade reduzida é aceita. Ao terminar, você recebe as 7 Super Esferas do Dragão.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0014": {
+      "how": "No arco dos Saiyajins, no episódio The Earth's Mightiest Duo, escolha ir sozinho em vez de lutar com Piccolo.",
+      "steps": [
+        "Vença Raditz antes que Piccolo termine de carregar o ataque.",
+        "Siga o caminho novo: treino, Nappa, Vegeta e Vegeta Oozaru.",
+        "Já em Namekusei, vença Dodoria, Zarbon e Guldo ao lado de Vegeta.",
+        "Vença as cinco lutas seguidas contra a Força Ginyu.",
+        "Derrote Freeza na primeira forma e na luta final do capítulo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0015": {
+      "how": "No arco dos Saiyajins, aceite lutar com Piccolo e, em Rematch and Result, derrote Raditz em cerca de um minuto depois que Piccolo começar a preparar o ataque. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Comece com o Modo Sparking e combos pelas costas de Raditz.",
+        "Se abrir Temporary Peace, o caminho está certo.",
+        "Vença Nappa, Vegeta Oozaru e Vegeta Super Saiyajin nas lutas seguintes.",
+        "Conclua o episódio Pushing the Limit, contra Vegeta Super Saiyajin."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0016": {
+      "how": "No arco dos Androides e Cell, em Hyperbolic Time Chamber, escolha ir ajudar. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Derrote Cell sem ser atingido pelo Taiyoken (Solar Flare).",
+        "Vença a Androide 18 e o Androide 17 nos episódios seguintes.",
+        "Derrote o Androide 16 no episódio final do caminho."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0017": {
+      "how": "Conclua o caminho principal da Saga de Vegeta na Batalha de Episódio, até o episódio Vegeta's Inspiration. A dificuldade reduzida é aceita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0018": {
+      "how": "Na Saga de Vegeta, em Wind-Up Doll, esvazie a vida da Androide 18 em cerca de dois minutos, antes que a luta se encerre sozinha. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Em Vegeta & Trunks, vença Trunks rápido, inclusive na forma Super Trunks.",
+        "Vença Cell nos dois episódios seguintes.",
+        "Derrote Cell Super Perfeito em Parental Bond, com defesa e contra-ataques."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0019": {
+      "how": "Na Saga de Vegeta, em Vegeta's Wicked Heart, escolha resistir à lavagem cerebral de Babidi. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Se a opção não aparecer, repita a luta contra Trunks de Parental Bond, vencendo rápido e com pouco dano.",
+        "Vença Dabura e depois Babidi.",
+        "Derrote Goku no Torneio Mundial e veja o episódio Number One Spot."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0020": {
+      "how": "Conclua o caminho principal da Saga de Gohan na Batalha de Episódio, até o episódio Astonishing Team. A dificuldade reduzida é aceita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0021": {
+      "how": "Na Saga de Gohan, em Defend Earth from the Frieza Force, derrote o soldado e tire a vida de Freeza rápido, sofrendo pouco dano. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Vença Freeza e Freeza Dourado.",
+        "Vença Gohan Black e sobreviva a Zamasu até o fim do tempo.",
+        "Derrote Gohan Black de novo.",
+        "Vença as duas lutas contra Zamasu Fundido."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0022": {
+      "how": "Conclua o caminho principal da Saga de Piccolo na Batalha de Episódio, até a luta contra o Androide 17. A dificuldade reduzida é aceita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0023": {
+      "how": "Na Saga de Piccolo, em Faint Unease, escolha ajudar Goku. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Vença os Androides 19 e 18 e, depois, Cell.",
+        "No treino com Gohan, escolha treinar o corpo e vença a luta.",
+        "Reduza a vida de Cell Perfeito até a cena seguinte.",
+        "Derrote Cell Super Perfeito em A Mentor's Guidance."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0024": {
+      "how": "Conclua o caminho principal da Saga de Trunks do Futuro. Ela é liberada depois da Saga de Goku e aceita a dificuldade reduzida.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0025": {
+      "how": "Na Saga de Trunks do Futuro, em Twisted World, derrote Zamasu em cerca de 1min40. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Concentre os ataques em Zamasu e deixe Goku Black de lado.",
+        "Se Trunks pedir que Vegeta leve Goku de volta, o caminho está certo.",
+        "Vença Zamasu e depois Goku Black, sempre com Trunks."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0026": {
+      "how": "Na Saga de Trunks do Futuro, em Trunks's Choice, escolha ficar e treinar. Mais adiante, em Father or Teamwork?, siga Vegeta. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Em To Become Strongest in the Universe, vença Vegeta, Piccolo e Gohan em até 3 minutos no total.",
+        "Em Father or Teamwork?, escolha seguir Vegeta.",
+        "Vença Cabba e depois Kale e Caulifla.",
+        "Derrote Toppo, de preferência com ataques à distância."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0027": {
+      "how": "Siga o mesmo caminho de Orgulho Herdado, mas escolha ir com Gohan em Father or Teamwork?. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Em Trunks's Choice, escolha ficar e treinar.",
+        "Vença Vegeta, Piccolo e Gohan em até 3 minutos no total.",
+        "Escolha ir com Gohan e vença Kale.",
+        "Vença Dyspo e Toppo com os Androides 17 e 18.",
+        "Derrote Jiren com Poder Total, usando ataques especiais e supremos."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0028": {
+      "how": "Conclua o caminho principal da Saga de Freeza na Batalha de Episódio, até a luta decisiva no Torneio do Poder. A dificuldade reduzida é aceita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0029": {
+      "how": "Na Saga de Freeza, em Frieza Revived, derrote Goku e Vegeta Super Saiyajin Blue rápido. Jogue na dificuldade normal, porque a reduzida não abre esse caminho. Depois conclua as quatro opções de Frieza's Philosophy.",
+      "steps": [
+        "Reviva Cooler e vença Hit.",
+        "Reviva Rei Cold e vença Caulifla e Kale; depois, Kale sozinha.",
+        "Reviva a Força Ginyu e vença Ribrianne e Toppo.",
+        "Reviva Dodoria e Zarbon e vença Bergamo, Kakunsa e Frost."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0030": {
+      "how": "Conclua o caminho principal da Saga de Goku Black na Batalha de Episódio, até o episódio Sins, Gods, and Punishment. A dificuldade reduzida é aceita.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0031": {
+      "how": "Na Saga de Goku Black, em Act Three Begins, derrote Vegeta e Goku em cerca de 2 minutos em vez de apenas sobreviver. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Se o personagem falar em presságio (omen), o caminho está certo.",
+        "Vença Trunks e Vegeta em Danger Posed by Zamasu.",
+        "Em Their Choice, vença sem se fundir com Zamasu.",
+        "Derrote Goku e Vegeta em Proof of Justice."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0032": {
+      "how": "Conclua o caminho principal da Saga de Jiren, liberada depois da Saga de Goku. O último episódio é Ultimate Climactic Battle.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0033": {
+      "how": "Na Saga de Jiren, em Saiyan Rampage, escolha esperar para ver o que acontece com Kale. Jogue na dificuldade normal, porque a reduzida não abre esse caminho.",
+      "steps": [
+        "Vença as lutas contra o Universo 7 e o Mestre Kame.",
+        "Em Ultimate Climactic Battle, derrote Freeza, Androide 17 e Goku antes do fim do tempo.",
+        "Mude para Jiren com Poder Total apenas se restarem alguns minutos.",
+        "Veja o episódio True Strength."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0034": {
+      "how": "As 21 sagas são as 8 principais e os 13 caminhos alternativos com conquista própria. Ao obter as outras conquistas de história, esta também é liberada.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0035": {
+      "how": "Em Batalha Personalizada, abra as Batalhas Adicionais e conclua 30 das 37. Várias são liberadas pelos episódios. Comece pelas mais fáceis e deixe até 7 para trás.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0036": {
+      "how": "Reúna as 7 Esferas da Terra com os desafios do Livro de Carimbos de Whis, resgate os prêmios e chame Shenlong no menu de invocação.",
+      "steps": [
+        "Conclua 5 treinos de batalha e 3 lutas offline contra a CPU.",
+        "Edite o Cartão de Jogador.",
+        "Crie uma Batalha Personalizada e conclua uma Batalha Adicional.",
+        "Use 10 ataques supremos no Modo Sparking.",
+        "Vença 10 lutas da Saga de Goku.",
+        "Invoque Shenlong e escolha um desejo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0037": {
+      "how": "As 7 Esferas de Namekusei caem ao acaso em vitórias de P1 vs. CPU, com chance de cerca de 5% por luta. Repita lutas rápidas e, com as 7, invoque Porunga e escolha os três desejos.",
+      "steps": [
+        "Na seleção de personagem, deixe um lutador de cada lado e a CPU na força mínima.",
+        "Escolha Mr. Satan como oponente, no palco do Torneio Mundial.",
+        "Ative a derrota por sair da arena e lance o oponente para fora.",
+        "Repita a revanche até juntar as 7 esferas."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0038": {
+      "how": "Conclua a Saga de Goku para receber as 7 Super Esferas do Dragão de uma vez. Depois invoque Super Shenlong no menu de invocação e escolha um desejo.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0039": {
+      "how": "Desbloqueada ao chegar ao nível 5 de jogador. A experiência vem de qualquer luta, e as primeiras da Batalha de Episódio são suficientes.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0040": {
+      "how": "Desbloqueada ao chegar ao nível 20 de jogador. Concluir a Batalha de Episódio com os caminhos alternativos leva a esse nível.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0041": {
+      "how": "O zeni vem dos episódios, das Batalhas Adicionais e dos torneios, que pagam cerca de 160.000 por vitória. Um desejo a Shenlong também rende 300.000.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0042": {
+      "how": "Gaste 1.000.000 de zeni na loja. Priorize 40 personagens e 50 itens de habilidade, que têm conquistas próprias.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0043": {
+      "how": "Compre 10 itens de habilidade na loja, começando pelos mais baratos. Alguns também vêm dos episódios e das Batalhas Adicionais.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0044": {
+      "how": "Complete 50 itens de habilidade diferentes na loja. Compre os de menor preço primeiro; repetidos não contam.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0045": {
+      "how": "Compre personagens na loja. Cada compra pode liberar também as transformações do personagem, e cada uma conta. Os episódios e torneios liberam outros.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0046": {
+      "how": "Continue comprando personagens na loja até 40, com preferência pelos mais baratos e pelos que têm várias transformações. Os de conteúdo adicional não contam.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0047": {
+      "how": "No Cartão de Jogador, altere todos os sete campos.",
+      "steps": [
+        "Mude personagem favorito, horário de jogo e modo favorito.",
+        "Mude a trilha e a música favoritas.",
+        "Na tela de títulos, mude o ícone e também o texto do título.",
+        "Troque o fundo; os fundos são vendidos na loja."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ACH_0048": {
+      "how": "Conclua qualquer tarefa das Ordens de Zen-Oh, no menu de desafios e missões, e resgate o prêmio que inclui um título.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0049": {
+      "how": "Resgate os prêmios das Ordens de Zen-Oh conforme avança, porque os títulos só contam depois do resgate. Terminar a Batalha de Episódio costuma render mais de 100. Confira o total nos seus registros.",
+      "missable": false,
+      "online": false
+    },
+    "ACH_0000": {
+      "how": "Desbloqueada ao obter as outras 49 conquistas do jogo. Nenhum conteúdo adicional é necessário.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.powerpyx.com/dragon-ball-sparking-zero-trophy-guide-roadmap/",
+      "title": "PowerPyx: Dragon Ball Sparking! Zero Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://game8.co/games/Dragon-Ball-Sparking-Zero/archives/481963",
+      "title": "Game8: Trophy Guide and List of Achievements"
+    },
+    {
+      "url": "https://game8.co/games/Dragon-Ball-Sparking-Zero/archives/481079",
+      "title": "Game8: All Episode Battles and Story Branches"
+    },
+    {
+      "url": "https://game8.co/games/Dragon-Ball-Sparking-Zero/archives/481198",
+      "title": "Game8: How to Get Earth Dragon Balls"
+    },
+    {
+      "url": "https://www.sportskeeda.com/esports/how-unlock-sparking-episodes-dragon-ball-sparking-zero",
+      "title": "Sportskeeda: How to unlock all Sparking Episodes"
+    },
+    {
+      "url": "https://www.pcgamesn.com/dragon-ball-sparking-zero/episodes",
+      "title": "PCGamesN: Dragon Ball Sparking Zero episodes"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/dragon-ball-sparking-zero-guia-da-platina/",
+      "title": "Critical Hits: Guia da Platina"
+    },
+    {
+      "url": "https://criticalhits.com.br/dicas/dragon-ball-sparking-zero-como-desbloquear-todos-os-episodios-sparking/",
+      "title": "Critical Hits: Como desbloquear todos os Episódios Sparking"
+    }
+  ]
+}

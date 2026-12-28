@@ -1,0 +1,907 @@
+{
+  "appId": 311210,
+  "name": "Call of Duty: Black Ops III",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem a campanha em Realista, missões em Veterano sem morrer, nível 55 no multijogador e as missões principais dos mapas de Zombies, incluindo as DLCs. São cerca de 150 horas. Não há conquistas perdíveis. As de grupo pedem de 2 a 4 jogadores.",
+  "playthroughs": 2,
+  "estHours": 150,
+  "stages": [
+    {
+      "title": "Campanha em Realista",
+      "body": "Conclua as 11 missões em Realista: uma única campanha cobre todas as conquistas de dificuldade. Avance missão por missão e não troque de perfil entre online e local, porque o progresso é separado.",
+      "achievements": [
+        "CP_COMPLETE_PROLOGUE",
+        "CP_COMPLETE_NEWWORLD",
+        "CP_COMPLETE_BLACKSTATION",
+        "CP_COMPLETE_BIODOMES",
+        "CP_COMPLETE_SGEN",
+        "CP_COMPLETE_VENGEANCE",
+        "CP_COMPLETE_RAMSES",
+        "CP_COMPLETE_INFECTION",
+        "CP_COMPLETE_AQUIFER",
+        "CP_COMPLETE_LOTUS",
+        "CP_CAMPAIGN_COMPLETE",
+        "CP_HARD_COMPLETE",
+        "CP_REALISTIC_COMPLETE",
+        "CP_OBSTRUCTED_KILL",
+        "CP_COMPLETE_WALL_RUN"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Campanha: combate e coleta",
+      "body": "Repita as missões em Recruta para as conquistas de combate. Depois jogue cada uma em Veterano, sem morrer, para as decorações, e pegue os itens colecionáveis que faltarem.",
+      "achievements": [
+        "CP_FIREFLIES_KILL",
+        "CP_UNSTOPPABLE_KILL",
+        "CP_FLYING_WASP_KILL",
+        "CP_TIMED_KILL",
+        "CP_ALL_COLLECTIBLES",
+        "CP_DIFFERENT_GUN_KILL",
+        "CP_ALL_DECORATIONS",
+        "CP_ALL_WEAPON_CAMOS",
+        "CP_CONTROL_QUAD",
+        "CP_MISSION_COLLECTIBLES",
+        "CP_DISTANCE_KILL",
+        "CP_MELEE_COMBO_KILL",
+        "CP_TRAINING_GOLD",
+        "CP_COMBAT_ROBOT_KILL",
+        "CP_KILL_WASPS",
+        "CP_CYBERCORE_UPGRADE",
+        "CP_ALL_WEAPON_ATTACHMENTS",
+        "CP_TIMED_STUNNED_KILL",
+        "CP_UNLOCK_DOA"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Multijogador e Shadows of Evil",
+      "body": "No multijogador, chegue ao nível 55 e use os especialistas em modos de objetivo. Em Shadows of Evil, faça os rituais em uma partida e as conquistas restantes em outra.",
+      "achievements": [
+        "MP_REACH_SERGEANT",
+        "MP_REACH_ARENA",
+        "MP_SPECIALIST_MEDALS",
+        "MP_MULTI_KILL_MEDALS",
+        "ZM_COMPLETE_RITUALS",
+        "ZM_SPOT_SHADOWMAN",
+        "ZM_GOBBLE_GUM",
+        "ZM_STORE_KILL",
+        "ZM_ROCKET_SHIELD_KILL",
+        "ZM_CIVIL_PROTECTOR",
+        "ZM_WINE_GRENADE_KILL",
+        "ZM_MARGWA_KILL",
+        "ZM_PARASITE_KILL"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Der Eisendrache",
+      "body": "Obtenha o arco, aprimore o de raio e monte o Ragnarok DG-4. Combine a missão principal com as conquistas de arma. Reviver dois jogadores exige mais duas pessoas.",
+      "achievements": [
+        "ZM_CASTLE_EE",
+        "ZM_CASTLE_ALL_BOWS",
+        "ZM_CASTLE_MINIGUN_MURDER",
+        "ZM_CASTLE_UPGRADED_BOW",
+        "ZM_CASTLE_MECH_TRAPPER",
+        "ZM_CASTLE_SPIKE_REVIVE",
+        "ZM_CASTLE_WALL_RUNNER",
+        "ZM_CASTLE_ELECTROCUTIONER",
+        "ZM_CASTLE_WUNDER_TOURIST",
+        "ZM_CASTLE_WUNDER_SNIPER"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Zetsubou No Shima",
+      "body": "Ligue a energia, monte a KT-4 e carregue os crânios nas primeiras rodadas. Regue as plantas a cada rodada para adiantar as conquistas de cultivo.",
+      "achievements": [
+        "ZM_ISLAND_COMPLETE_EE",
+        "ZM_ISLAND_DRINK_WINE",
+        "ZM_ISLAND_CLONE_REVIVE",
+        "ZM_ISLAND_OBTAIN_SKULL",
+        "ZM_ISLAND_WONDER_KILL",
+        "ZM_ISLAND_STAY_UNDERWATER",
+        "ZM_ISLAND_THRASHER_RESCUE",
+        "ZM_ISLAND_ELECTRIC_SHIELD",
+        "ZM_ISLAND_DESTROY_WEBS",
+        "ZM_ISLAND_EAT_FRUIT"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Gorod Krovi",
+      "body": "Faça Ataque Relâmpago em uma partida só para isso. Em outra, siga dragão, bloqueio, luvas e missão principal, que se completam.",
+      "achievements": [
+        "ZM_STALINGRAD_NIKOLAI",
+        "ZM_STALINGRAD_WIELD_DRAGON",
+        "ZM_STALINGRAD_TWENTY_ROUNDS",
+        "ZM_STALINGRAD_RIDE_DRAGON",
+        "ZM_STALINGRAD_LOCKDOWN",
+        "ZM_STALINGRAD_SOLO_TRIALS",
+        "ZM_STALINGRAD_BEAM_KILL",
+        "ZM_STALINGRAD_STRIKE_DRAGON",
+        "ZM_STALINGRAD_FAFNIR_KILL",
+        "ZM_STALINGRAD_AIR_ZOMBIES"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Revelations e Zombies Chronicles",
+      "body": "Deixe Revelations para o fim, porque Um futuro melhor exige as missões principais dos cinco mapas anteriores, incluindo The Giant. Reúna quatro jogadores para Shadows of Evil e, em Zombies Chronicles, para Shangri-La.",
+      "achievements": [
+        "ZM_GENESIS_EE",
+        "ZM_GENESIS_SUPER_EE",
+        "ZM_GENESIS_PACKECTOMY",
+        "ZM_GENESIS_KEEPER_ASSIST",
+        "ZM_GENESIS_DEATH_RAY",
+        "ZM_GENESIS_GRAND_TOUR",
+        "ZM_GENESIS_WARDROBE_CHANGE",
+        "ZM_GENESIS_WONDERFUL",
+        "ZM_GENESIS_CONTROLLED_CHAOS",
+        "DLC2_ZOMBIE_ALL_TRAPS",
+        "DLC2_ZOM_LUNARLANDERS",
+        "DLC2_ZOM_FIREMONKEY",
+        "DLC4_ZOM_TEMPLE_SIDEQUEST",
+        "DLC4_ZOM_SMALL_CONSOLATION",
+        "DLC5_ZOM_CRYOGENIC_PARTY",
+        "DLC5_ZOM_GROUND_CONTROL",
+        "ZM_DLC4_TOMB_SIDEQUEST",
+        "ZM_DLC4_OVERACHIEVER",
+        "ZM_PROTOTYPE_I_SAID_WERE_CLOSED",
+        "ZM_ASYLUM_ACTED_ALONE",
+        "ZM_THEATER_IVE_SEEN_SOME_THINGS"
+      ],
+      "warnings": [
+        "Em Moon, Controle Terrestre e Festa do Pijama Criogênico não cabem na mesma partida."
+      ]
+    }
+  ],
+  "achievements": {
+    "CP_COMPLETE_PROLOGUE": {
+      "how": "Resgate o ministro no aeródromo e fuja no blindado. No trecho dos robôs, avance rápido até a garagem. Na defesa da cápsula, deite-se atrás de cobertura e recue assim que a história permitir.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_NEWWORLD": {
+      "how": "Use as habilidades cibernéticas contra os robôs do metrô e do trem. Na perseguição, avance devagar, porque as torres soltam Talons. No trecho final com Taylor, atire de longe e de trás de cobertura.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_BLACKSTATION": {
+      "how": "Na primeira rua, avance de porta em porta e nunca pelo meio. Contra os inimigos blindados, solte vaga-lumes para distraí-los e mire na cabeça com um fuzil de precisão.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_BIODOMES": {
+      "how": "Encontre os servidores dos 54i e escape pela Super Árvore. Os trechos mais duros são a torreta da vila, os corredores de contêineres e a fuga pelas docas. Use o arsenal móvel para trocar de arma.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_SGEN": {
+      "how": "Destrua o tanque A.S.P., invada a sede da Coalescence e derrote Diaz. Limpe inimigos e torretas antes de cruzar cada porta. Debaixo d'água, siga os marcadores sem desviar.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_VENGEANCE": {
+      "how": "Elimine os atiradores sem ser visto, atravesse o templo e encontre Kane. Enfrente um grupo por vez antes de chegar ao esconderijo.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_RAMSES": {
+      "how": "Contra o A.S.P. grande, use a arma pesada nos pontos fracos quando ficarem expostos. O A.S.P. menor, que desce no fim, pode ser invadido com Sequestro Remoto.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_INFECTION": {
+      "how": "Limpe o campo de batalha por partes e vigie as laterais. Nas sequências de ilusão, fique em cobertura e guarde munição para as últimas ondas.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_AQUIFER": {
+      "how": "Na abertura com o VTOL, ataque a base inimiga de longe. Depois conclua os objetivos da plataforma e o trecho submerso.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_LOTUS": {
+      "how": "Na subida da torre, elimine os inimigos à distância antes de cruzar as passarelas. Contra as máquinas grandes, volte à cobertura entre um ataque e outro.",
+      "missable": false,
+      "online": false
+    },
+    "CP_HARD_COMPLETE": {
+      "how": "Conclua as 11 missões em Casca-grossa ou acima, no mesmo perfil. Se a conquista não aparecer, veja na seleção de missões qual ficou em dificuldade menor e repita essa missão.",
+      "missable": false,
+      "online": false
+    },
+    "CP_REALISTIC_COMPLETE": {
+      "how": "Conclua as 11 missões em Realista, em que um tiro mata. Morrer e voltar ao ponto de controle é permitido, e a campanha aceita jogo cooperativo.",
+      "steps": [
+        "Use o fuzil Drakon com munição FMJ e fique longe dos inimigos.",
+        "Equipe a reserva de emergência, que permite se levantar uma vez.",
+        "Solte o enxame cegante contra humanos e a imolação contra robôs.",
+        "Ative a visão tática completa para ver as áreas de risco.",
+        "Em cooperativo, deixe um jogador atrás para reviver o outro."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "CP_CAMPAIGN_COMPLETE": {
+      "how": "Desbloqueada ao concluir a missão Life, em qualquer dificuldade.",
+      "missable": false,
+      "online": false
+    },
+    "CP_FIREFLIES_KILL": {
+      "how": "Em Provocação, na dificuldade Recruta, solte um único enxame sobre um grupo e mate os 6 afetados antes do fim do efeito. Melhore a habilidade antes, para atingir mais alvos.",
+      "missable": false,
+      "online": false
+    },
+    "CP_UNSTOPPABLE_KILL": {
+      "how": "No fim de Novo Mundo, na sala em que os robôs cercam você, espere que fiquem em linha e use Força Irrefreável uma vez contra 5 deles. Provocação também tem robôs alinhados.",
+      "missable": false,
+      "online": false
+    },
+    "CP_FLYING_WASP_KILL": {
+      "how": "Em Novo Mundo, invada um Talon quando o tutorial pedir e mate 20 inimigos na sala seguinte. Destrua primeiro os outros Talons, porque perder o drone zera a contagem.",
+      "missable": false,
+      "online": false
+    },
+    "CP_TIMED_KILL": {
+      "how": "No fim de Black Ops, em Recruta, use a torreta do caminhão de fuga contra o grupo de robôs que corre para a pista. Se falhar, volte ao último ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "CP_ALL_COLLECTIBLES": {
+      "how": "Encontre os 56 itens da campanha. A seleção de missões mostra o que falta, e um ícone branco surge ao chegar perto de cada item.",
+      "steps": [
+        "Black Ops: 5. Novo Mundo: 5.",
+        "Na Escuridão: 6. Provocação: 6.",
+        "Hipocentro: 6. Vingança: 4.",
+        "Ascensão e Queda: 6. Demônio Interior: 6.",
+        "Castelo de Areia: 2. Torres Lotus: 6.",
+        "Life: 4."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "CP_DIFFERENT_GUN_KILL": {
+      "how": "Na emboscada dos contêineres, em Provocação, use o arsenal móvel. Monte antes 3 classes sem armas repetidas e mate um inimigo com cada arma, trocando de classe no arsenal.",
+      "missable": false,
+      "online": false
+    },
+    "CP_ALL_DECORATIONS": {
+      "how": "Obtenha as 12 decorações, listadas no armário do Abrigo. Elas somam campanhas, façanhas, colecionáveis, armas e o simulador.",
+      "steps": [
+        "Conclua todas as missões em Realista.",
+        "Conclua cada missão em Veterano desde o início, sem morrer nem voltar ao ponto de controle.",
+        "Complete as 176 façanhas das missões, os 56 colecionáveis e 2.000 abates.",
+        "Gaste kits de fabricação em armas, equipamentos e nos três núcleos cibernéticos.",
+        "Libere a camuflagem máxima e os acessórios das armas.",
+        "No simulador, faça 35.000 pontos e vença sozinho as 16 ondas em Realista."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "CP_ALL_WEAPON_CAMOS": {
+      "how": "Libere todas as camuflagens de uma única arma na campanha. As pistolas pedem 150 abates, os lançadores 300 e as armas principais 650. As camuflagens do multijogador não contam.",
+      "missable": false,
+      "online": false
+    },
+    "CP_CONTROL_QUAD": {
+      "how": "No fim de Ascensão e Queda, use Sequestro Remoto no A.S.P. menor que é baixado no campo de batalha.",
+      "missable": false,
+      "online": false
+    },
+    "CP_MISSION_COLLECTIBLES": {
+      "how": "Repita Castelo de Areia, que tem somente 2 itens colecionáveis, e pegue os dois. A maioria das outras missões tem de 4 a 6.",
+      "missable": false,
+      "online": false
+    },
+    "CP_DISTANCE_KILL": {
+      "how": "No início de Castelo de Areia, afaste o VTOL a mais de 100 metros da base e mate 5 inimigos com a metralhadora.",
+      "missable": false,
+      "online": false
+    },
+    "CP_OBSTRUCTED_KILL": {
+      "how": "Atire com um fuzil através de madeira ou chapa fina em um inimigo escondido atrás dela. A maioria das armas atravessa coberturas finas.",
+      "missable": false,
+      "online": false
+    },
+    "CP_MELEE_COMBO_KILL": {
+      "how": "Libere e melhore o golpe corpo a corpo do núcleo Marcial. No começo de Vingança, use-o nos 3 primeiros inimigos, que ficam juntos.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMPLETE_WALL_RUN": {
+      "how": "Some 250 metros de corrida pela parede ao longo da campanha. Repita Novo Mundo, que tem muitas paredes livres, se a conquista não vier na primeira campanha.",
+      "missable": false,
+      "online": false
+    },
+    "CP_TRAINING_GOLD": {
+      "how": "No simulador de treino do Abrigo, faça 27.500 pontos em Recruta sem morrer. Se faltar pouco, tente uma dificuldade maior, que dá mais bônus. Com 35.000 você também adianta uma decoração.",
+      "missable": false,
+      "online": false
+    },
+    "CP_COMBAT_ROBOT_KILL": {
+      "how": "Em Novo Mundo, em Recruta, tome o controle de um robô com a habilidade de invasão e mate 10 inimigos com ele. Destrua antes os alvos que podem derrubá-lo.",
+      "missable": false,
+      "online": false
+    },
+    "CP_KILL_WASPS": {
+      "how": "Na perseguição de Novo Mundo, segure uma granada de fragmentação acesa e lance-a no meio de 3 Talons parados no ar. A demolição da rua em Ascensão e Queda também tem muitos Talons.",
+      "missable": false,
+      "online": false
+    },
+    "CP_CYBERCORE_UPGRADE": {
+      "how": "Gaste os pontos em um único núcleo cibernético até comprar todas as habilidades e o segundo nível das que têm melhoria.",
+      "missable": false,
+      "online": false
+    },
+    "CP_ALL_WEAPON_ATTACHMENTS": {
+      "how": "Use a mesma arma até o nível máximo para liberar todos os acessórios. Os requisitos aparecem no arsenal do Abrigo.",
+      "missable": false,
+      "online": false
+    },
+    "CP_TIMED_STUNNED_KILL": {
+      "how": "Repita Na Escuridão em Recruta, com escopeta e granadas de luz. Atordoe o primeiro grupo de humanos e mate 5 deles em 3 segundos.",
+      "missable": false,
+      "online": false
+    },
+    "CP_UNLOCK_DOA": {
+      "how": "Conclua Novo Mundo e abra o terminal do cofre de dados no Abrigo. Leve o cursor ao ícone escondido no canto superior esquerdo, ative-o e assista à abertura do Dead Ops Arcade II.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_COMPLETE_RITUALS": {
+      "how": "Faça os quatro rituais dos personagens na mesma partida. É possível concluir sozinho até a rodada 6.",
+      "steps": [
+        "Vire a Fera e quebre a caixa da rua inicial para pegar a Chave de Invocação.",
+        "Pegue a caneta em Junction, o distintivo em Canal, a peruca em Footlight e o cinturão em Waterfront.",
+        "Coloque a chave e o item na mesa de ritual de cada distrito.",
+        "Defenda a mesa até o ritual terminar e recolha a chave."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_SPOT_SHADOWMAN": {
+      "how": "Olhe para o Shadowman em cinco pontos diferentes na mesma partida. Ele surge ao longo do caminho dos rituais, em sacadas e beirais. Costuma ser desbloqueada junto com os rituais.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_GOBBLE_GUM": {
+      "how": "Monte um pacote com 5 GobbleGums diferentes. Em uma partida, compre nas máquinas e use cada um até ter provado os cinco tipos.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STORE_KILL": {
+      "how": "Abra o primeiro portão para Junction. Mate 10 zumbis dentro das quatro lojas do distrito e conserte as barreiras entre as ondas.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_ROCKET_SHIELD_KILL": {
+      "how": "Monte o escudo foguete com as três peças, uma no andar de cima de Canal, uma em Footlight e uma em Waterfront. Junte mais de 10 zumbis em fila e use o ataque de foguete.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_CIVIL_PROTECTOR": {
+      "how": "Chame o protetor civil uma vez em cada um dos 4 distritos, por 2.000 pontos cada. Em grupo, você mesmo precisa pagar todos.",
+      "steps": [
+        "Pegue os três fusíveis azuis nos andares de cima de Canal, Footlight e Waterfront.",
+        "Instale-os na caixa da área subterrânea, pelo portal de Canal.",
+        "Chame o robô no primeiro distrito e espere de 2 a 3 rodadas até ele explodir.",
+        "Repita nos outros três distritos."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_WINE_GRENADE_KILL": {
+      "how": "Como Fera, abra a porta de Canal que leva ao portal e ligue a máquina de Vinho da Viúva. Compre a vantagem por 4.000 pontos, jogue as granadas em grupos e mate 10 zumbis presos.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_MARGWA_KILL": {
+      "how": "Deixe um zumbi vivo para a rodada não acabar. Na mesma rodada, faça o ritual de Waterfront ou de Footlight e o da sala do Soco em Lata: cada um traz um Margwa.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_PARASITE_KILL": {
+      "how": "Abra uma estação de trem cedo e guarde 500 pontos para a passagem. Na rodada 5, com os parasitas, suba no trem e mate 5 durante o trajeto.",
+      "missable": false,
+      "online": false
+    },
+    "MP_REACH_SERGEANT": {
+      "how": "Jogue partidas públicas online até o nível 10. Termine as partidas e complete desafios para ganhar mais experiência.",
+      "missable": false,
+      "online": true
+    },
+    "MP_REACH_ARENA": {
+      "how": "Jogue partidas públicas online até o nível 55. Não é preciso entrar no Prestígio.",
+      "missable": false,
+      "online": true
+    },
+    "MP_SPECIALIST_MEDALS": {
+      "how": "Use a Armadura Cinética da Battery em Dominação, ou mate inimigos marcados pelo Pulso de Visão da Outrider. Obtenha 5 medalhas de habilidade na mesma partida.",
+      "missable": false,
+      "online": true
+    },
+    "MP_MULTI_KILL_MEDALS": {
+      "how": "Em um modo de objetivo, use a War Machine da Battery ou a Tempest do Prophet sobre o ponto disputado e mate 3 inimigos em sequência rápida.",
+      "missable": false,
+      "online": true
+    },
+    "ZM_CASTLE_EE": {
+      "how": "Missão principal do mapa. Sozinho, em uma partida online, um arco aprimorado é suficiente. Em grupo, cada jogador precisa de um arco diferente.",
+      "steps": [
+        "Ligue a energia, ative a pirâmide, aprimore um arco e monte o Ragnarok DG-4.",
+        "Com o arco comum, atire nas esferas do teletransportador e nas faíscas pelo mapa. Entre no teletransporte roxo e pegue o recipiente e o fusível.",
+        "Memorize o código que Groph digita. Ponha o fusível no Raio da Morte e use o código no terminal da torre do relógio.",
+        "Pegue os itens do cofre e vença o jogo de memória nos dois terminais. Derrube o foguete com o Raio da Morte.",
+        "Volte ao passado para pegar a placa, invoque o Guardião e carregue os círculos com o arco indicado.",
+        "Vença o chefe prendendo-o com o DG-4 e atirando no peito aberto. Leve a chave ao terminal da torre."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_ALL_BOWS": {
+      "how": "Aprimore os quatro arcos (raio, lobo, fogo e vazio) na mesma partida e pegue cada um na base da pirâmide. Cada missão começa por um símbolo ou objeto diferente.",
+      "steps": [
+        "Raio: atire no cata-vento ao lado do Raio da Morte e siga as fogueiras.",
+        "Lobo: interaja com os quatro quadros na ordem rei no trono, rei a cavalo, castelo em chamas e rei derrotado.",
+        "Fogo: atire no círculo vermelho da torre do relógio.",
+        "Vazio: atire no símbolo roxo do segundo andar do pátio e recolha os seis crânios.",
+        "No fim de cada missão, ponha a flecha no baú da pirâmide e mate zumbis perto dele."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_MINIGUN_MURDER": {
+      "how": "A partir da rodada 12, mate com a minigun um zumbi comum, um eletrizado, um em chamas e o Panzersoldat. Os cães não são necessários.",
+      "steps": [
+        "Na sala da pirâmide, atraia o Panzersoldat para que os ataques dele eletrizem e queimem alguns zumbis.",
+        "Fique alguns segundos em cada uma das quatro placas para ativar a antigravidade.",
+        "Corra sobre a placa azul perto da Juggernog para liberar a minigun na bancada.",
+        "Mate todos os tipos antes que a arma acabe."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_UPGRADED_BOW": {
+      "how": "Alimente os três dragões de pedra com zumbis e pegue a Fúria dos Antigos na tumba do cavaleiro. O arco de raio é o aprimoramento mais simples.",
+      "steps": [
+        "Ligue a armadilha Raio da Morte, atire no cata-vento e pegue a flecha que cai.",
+        "Acenda as três fogueiras do mapa com tiros do arco.",
+        "Na antigravidade da pirâmide, corra pela parede sobre os cinco símbolos azuis.",
+        "Mate zumbis perto das três urnas. Depois carregue a flecha em cada urna e atire de novo nas fogueiras.",
+        "Volte ao cata-vento, pegue a flecha nova, ponha-a na pirâmide e mate cerca de 15 zumbis ao lado."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_MECH_TRAPPER": {
+      "how": "Enfraqueça o Panzersoldat com cerca de 10 flechas, finque o Ragnarok DG-4 perto dele e mate-o enquanto estiver suspenso no ar. Se ele tocar o chão antes, não conta.",
+      "steps": [
+        "Primeira peça do DG-4: mate o primeiro Panzersoldat, na rodada 12.",
+        "Segunda: ligue o Raio da Morte e use a Wundersphere que leva ao objeto brilhante no céu.",
+        "Terceira: após o teste do foguete, aperte o botão verde sob ele e o do painel de três luzes.",
+        "Monte a arma em uma bancada e espere o próximo Panzersoldat, por volta da rodada 17."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_SPIKE_REVIVE": {
+      "how": "Precisa de dois parceiros. Eles devem cair juntos em um lugar seguro. Finque o Ragnarok DG-4 ao lado e reviva os dois enquanto a armadilha estiver ativa.",
+      "missable": false,
+      "online": true
+    },
+    "ZM_CASTLE_WALL_RUNNER": {
+      "how": "Na sala da pirâmide, ative a antigravidade pelas quatro placas. Corra pela parede sobre as seis placas azuis, em uma ou mais tentativas. A BRM aparece na parede por 1.800 pontos.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_ELECTROCUTIONER": {
+      "how": "Aprimore o arco de raio e mate 121 zumbis com ele. As mortes por armadilha elétrica também contam.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_WUNDER_TOURIST": {
+      "how": "Ative as quatro plataformas de pouso e use duas vezes cada uma das quatro Wunderspheres, por 500 pontos cada viagem.",
+      "steps": [
+        "Plataforma 1: área inicial. Plataforma 2: andar de cima do primeiro pátio.",
+        "Plataforma 3: muralha do bastião. Plataforma 4: área do foguete.",
+        "As esferas ficam na área do foguete, no primeiro pátio, no pátio após a muralha e na muralha."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_CASTLE_WUNDER_SNIPER": {
+      "how": "Atraia zumbis até uma Wundersphere, entre nela e atire neles com um arco durante o voo. Com um arco aprimorado, atire carregado antes de subir, para que o efeito mate no ar.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_COMPLETE_EE": {
+      "how": "Missão principal do mapa. É possível concluir sozinho. Em grupo, cada jogador precisa terminar os próprios testes. Leve o GobbleGum Anywhere But Here.",
+      "steps": [
+        "Ligue os geradores com baldes de água, monte o escudo e a KT-4 e recupere o Crânio de Nan Sapwe.",
+        "Com o crânio, escaneie a parede da água roxa e a do elevador secreto no bunker.",
+        "Mate a aranha gigante e aprimore a KT-4 para Masamune na bancada do laboratório.",
+        "Engrenagem 1: use Anywhere But Here na área da aranha. Engrenagem 2: use o escudo eletrizado no painel das docas e desça pela tirolesa.",
+        "Engrenagem 3: cultive a planta que dá a munição antiaérea, atire no avião e procure nos destroços.",
+        "Ponha as três engrenagens no elevador, desça e destrua os esporos dos braços do chefe com a Masamune."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_DRINK_WINE": {
+      "how": "Destrua com a KT-4 a teia à esquerda da poça azul e mate a aranha gigante atirando na boca dela. No fundo da caverna, beba o Vinho da Viúva. É preciso ter um espaço de vantagem livre.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_CLONE_REVIVE": {
+      "how": "Cultive uma planta que copia você e deixe-se morrer. Você renasce dentro dela, com armas e vantagens. A chance é de cerca de 10% por planta, então repita se necessário.",
+      "steps": [
+        "Plante três sementes e regue-as com água azul.",
+        "Atire nelas com a KT-4 na mesma rodada.",
+        "Repita por três rodadas seguidas, com a mesma cor de água.",
+        "Se a planta do clone surgir, ative-a e caia em combate."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_OBTAIN_SKULL": {
+      "how": "Leve os quatro crânios aos altares certos e defenda cada um até carregar.",
+      "steps": [
+        "Veja o símbolo do altar e pegue o crânio com o mesmo símbolo, à direita da área inicial.",
+        "Os altares ficam na área inicial, no avião caído, no laboratório do bunker e perto da tirolesa das docas.",
+        "Devolva cada crânio carregado ao lugar de origem.",
+        "O terceiro ritual traz dois Thrashers: guarde munição.",
+        "Com os quatro prontos, conclua o ritual final na sala dos crânios."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_WONDER_KILL": {
+      "how": "Monte a KT-4, junte mais de 10 zumbis em círculo e atire uma única carga completa no chão, à frente deles.",
+      "steps": [
+        "Frasco verde: solto por um zumbi que brilha em verde, depois de ligar a energia do bunker.",
+        "Veneno: prenda uma aranha na gaiola perto do laboratório.",
+        "Planta: nade pela caverna alagada do laboratório até o fundo.",
+        "Monte a arma na bancada do laboratório do bunker."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_STAY_UNDERWATER": {
+      "how": "No túnel alagado do laboratório do bunker, com a energia ligada, atire nos três esporos laranja para recuperar o ar. Gaste cada um só depois da terceira respiração ofegante. A máscara de gás dobra o fôlego.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_THRASHER_RESCUE": {
+      "how": "Precisa de um parceiro. Isole um Thrasher, caia perto dele e deixe que ele engula você. O parceiro mata o Thrasher e revive você.",
+      "missable": false,
+      "online": true
+    },
+    "ZM_ISLAND_ELECTRIC_SHIELD": {
+      "how": "Monte o escudo com as três peças, conclua os três testes do pilar e carregue o escudo com o raio que cai no altar dos crânios. Depois bata em um zumbi.",
+      "steps": [
+        "Peças: sala do gerador esquerdo, sala de artilharia do bunker e árvore abaixo do gerador direito.",
+        "Monte-o em uma bancada perto dos geradores.",
+        "Veja e conclua os três testes no pilar perto dos crânios.",
+        "Fique no altar com o escudo equipado até o raio atingi-lo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_DESTROY_WEBS": {
+      "how": "Na mesma partida, destrua teias de aranha com sete meios diferentes. Uma teia para cada um é suficiente.",
+      "steps": [
+        "Faca inicial e granada de fragmentação.",
+        "Faca Bowie, por 3.000 pontos na parede.",
+        "KT-4.",
+        "Granada de Vinho da Viúva.",
+        "XM-53 e Ray Gun, da caixa misteriosa."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_ISLAND_EAT_FRUIT": {
+      "how": "Tenha as quatro vantagens e coma a fruta de uma planta: sem espaço para outra, o personagem vomita.",
+      "steps": [
+        "Plante três sementes e regue com água azul.",
+        "Na rodada seguinte, regue com água roxa. Na outra, com água verde.",
+        "Termine a rodada sem tocar nas plantas.",
+        "Compre as quatro vantagens e coma a fruta. Se não nascer fruta, repita."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_NIKOLAI": {
+      "how": "Missão principal do mapa e a mais longa. É possível concluir sozinho, mas o desarme das bombas fica mais fácil em grupo.",
+      "steps": [
+        "Ligue a energia, entregue os três cilindros, defenda as cápsulas e voe no dragão.",
+        "Conclua o bloqueio, choque o ovo e obtenha as Luvas de Siegfried.",
+        "Resolva as válvulas e leve o cilindro à S.O.P.H.I.A. A senha é KRONOS.",
+        "Recolha as seis estatuetas do mapa e coloque-as no terminal em frente a ela.",
+        "Vença os seis testes: escoltas, cápsula, orbe, cartão e bombas em ordem, com 2 minutos.",
+        "Envie o núcleo a Nikolai com as Luvas, entre no esgoto e derrote o dragão e o robô."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_WIELD_DRAGON": {
+      "how": "Choque um ovo de dragão, conclua os três desafios dele e retire as luvas no quadro da área inicial.",
+      "steps": [
+        "Após o bloqueio, atire no ovo acima da entrada do esgoto e pegue-o.",
+        "Ponha o ovo em um ninho da área inicial e espere um dragão cuspir fogo nele.",
+        "Quando esfriar, em 1 ou 2 rodadas, pegue-o e veja os desafios na lápide.",
+        "Mate zumbis de napalm, faça mortes múltiplas com tiro perfurante e mortes corpo a corpo.",
+        "Leve o ovo à incubadora abaixo do Soco em Lata, mate zumbis perto e espere esfriar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_TWENTY_ROUNDS": {
+      "how": "Chegue à rodada 21 em menos de 32 minutos. Jogue sozinho e fique no andar de cima do Arsenal, perto da armadilha da ponte.",
+      "steps": [
+        "Compre cedo uma arma de parede, como a Kuda ou a Argus, e a vantagem Double Tap.",
+        "Compre Juggernog, Quick Revive e Speed Cola entre as rodadas.",
+        "Não gaste tempo com a caixa misteriosa.",
+        "Confira o tempo na tela de itens."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_RIDE_DRAGON": {
+      "how": "Ligue a energia e recolha os três cilindros coloridos que os zumbis soltam. Ponha cada um no console da mesma cor e defenda a cápsula que cai. Leve os três circuitos ao bunker e pague 500 pontos em uma plataforma.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_LOCKDOWN": {
+      "how": "Voe no dragão até a área do Soco em Lata, melhore uma arma e pegue o cristal do andar de cima. Sobreviva às ondas do bloqueio. Leve munição e 5.000 pontos, porque as compras ficam fechadas.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_SOLO_TRIALS": {
+      "how": "Jogue sozinho. Leia na lápide da área inicial os três testes sorteados, conclua todos na mesma partida e retire as recompensas no quadro.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_BEAM_KILL": {
+      "how": "Com a energia ligada, vá ao Depósito de Suprimentos. Junte mais de 20 zumbis, passe para trás do raio do Gigant e ative-o por 1.500 pontos. Se falhar, espere uma rodada e repita.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_STRIKE_DRAGON": {
+      "how": "Conclua o bloqueio e pegue o controle do Ataque do Dragão no cristal. Do lado de fora, junte uma fila de zumbis e marque o ataque no chão, no caminho deles.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_FAFNIR_KILL": {
+      "how": "Ache as três peças da Guarda de Fafnir no Arsenal, na Enfermaria e no Bunker de Operações e monte-a na bancada do bunker. Junte mais de 10 zumbis e use o ataque de fogo do escudo.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_STALINGRAD_AIR_ZOMBIES": {
+      "how": "Na armadilha de lançamento perto da alavanca de energia, junte mais de 10 zumbis. Prenda-os sobre a placa com um macaco-bomba, a GKZ-45 ou o Ataque do Dragão e ative a armadilha.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_EE": {
+      "how": "Missão principal do mapa. É possível concluir sozinho.",
+      "steps": [
+        "Ative os quatro motores de corrupção. Atire nas lápides da área inicial na ordem 2, 3, 1 e 4, da esquerda para a direita.",
+        "Monte o altar e compre o Guardião. Aprimore o Estulla Astoth no Soco em Lata.",
+        "Reúna e toque os três rolos de áudio: ritual do Guardião, buracos dentro do Apothicon com Li'l Arnies e corpo da S.O.P.H.I.A.",
+        "Alinhe as torretas com a S.O.P.H.I.A., pegue o livro na casa de Samantha e ponha-o no palco de Kino.",
+        "Choque os quatro ovos dentro do Apothicon e desenterre as quatro runas. Vença a sala do chefe e pegue a chave.",
+        "Arremesse a chave nos sete pontos do mapa e derrote o Shadow Man."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_SUPER_EE": {
+      "how": "Conclua antes, na sua conta, as missões principais dos cinco mapas anteriores. Depois conclua a de Revelations, mesmo que já a tenha feito.",
+      "steps": [
+        "Shadows of Evil: exige quatro jogadores.",
+        "The Giant: missão Fly Trap.",
+        "Der Eisendrache, Zetsubou No Shima e Gorod Krovi: as missões principais deste roteiro.",
+        "Na seleção de mapas, confira se os cinco ícones estão acesos.",
+        "Hospede online a missão principal de Revelations e fique até o fim."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "ZM_GENESIS_PACKECTOMY": {
+      "how": "Ative os quatro motores de corrupção. Use o terminal perto da Juggernog, em Nacht, quando o Apothicon estiver diante dele. Entre na boca e atire nos pontos amarelos em volta do coração.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_KEEPER_ASSIST": {
+      "how": "Invoque o Guardião por 5.000 pontos. Acerte um tiro fraco em cada tipo de inimigo e deixe que ele mate. A contagem soma mais de uma invocação.",
+      "steps": [
+        "Na superfície: zumbi comum, Guardião corrompido e fúria (nos motores de corrupção).",
+        "Dentro do Apothicon: zumbi podre, aranha e parasita.",
+        "Margwa: por volta das rodadas 11 e 12.",
+        "Panzersoldat: entre as rodadas 18 e 20 ou 26 e 28."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_DEATH_RAY": {
+      "how": "A partir da rodada 35, junte uma onda grande em Der Eisendrache, onde os inimigos vêm de um só lado. Pague 2.000 pontos pela torreta e mate 40 nos 20 segundos de uso. Desligue antes a gravidade baixa.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_GRAND_TOUR": {
+      "how": "Abra antes todas as portas e ative os motores, para liberar os portais. Depois dê uma volta completa no mapa em 2 minutos, usando as plataformas de salto e passando por Nacht. O interior do Apothicon não conta.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_WARDROBE_CHANGE": {
+      "how": "Use três chapéus na mesma partida. Os dois últimos aparecem nos manequins de Kino der Toten.",
+      "steps": [
+        "Chapéu do Al: pegue-o na área de Mob of the Dead.",
+        "Lobo: em Der Eisendrache, ative as quatro placas, lance uma granada na abertura da parede perto da pirâmide e mate zumbis ao lado do crânio que cai.",
+        "Guardião: invoque-o e deixe que ele mate mais de 20 zumbis."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_WONDERFUL": {
+      "how": "Na mesma partida, consiga a Thundergun e o Estulla Astoth na caixa misteriosa. Mate 10 inimigos com um só tiro de cada. Jogue sozinho, porque um parceiro com a arma impede você de recebê-la.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_GENESIS_CONTROLLED_CHAOS": {
+      "how": "Junte pontos com faca e pistola e gaste somente em portas, uma escopeta e nos motores, a 500 pontos cada. Ative os quatro até a rodada 5: Spawn, Der Eisendrache, Mob of the Dead e Verrückt.",
+      "missable": false,
+      "online": false
+    },
+    "DLC2_ZOMBIE_ALL_TRAPS": {
+      "how": "Abra os caminhos até a Fishing Hut e a Comm Room. Em uma rodada, ative as duas armadilhas elétricas e o Flogger e passe zumbis por cada uma até matar pelo menos um.",
+      "missable": false,
+      "online": false
+    },
+    "DLC2_ZOM_LUNARLANDERS": {
+      "how": "Ligue a energia. Em cada uma das três plataformas externas, chame o módulo lunar e volte com ele ao centro do mapa.",
+      "missable": false,
+      "online": false
+    },
+    "DLC2_ZOM_FIREMONKEY": {
+      "how": "Ligue a energia e compre uma vantagem, para que as rodadas de macacos apareçam. Guarde 1.000 pontos, deixe um macaco vivo e ative a armadilha de fogo quando ele chegar à porta.",
+      "missable": false,
+      "online": false
+    },
+    "DLC4_ZOM_TEMPLE_SIDEQUEST": {
+      "how": "Missão principal de Shangri-La. Exige quatro jogadores.",
+      "steps": [
+        "Ative os dois interruptores do subsolo para iniciar o eclipse. Combine os 12 pares de placas do piso.",
+        "Encolha o cristal do escorregador com o 31-79 JGb215 e empurre-o. Queime os quatro vazamentos de gás com um zumbi de napalm.",
+        "Tampe os quatro buracos do túnel com minas e corte as 12 placas da parede em um eclipse.",
+        "Ajuste os quatro rádios do carrinho. Aprimore o 31-79 JGb215 com os quatro jogadores nas placas.",
+        "Toque os quatro gongos certos em ordem, pegue a dinamite e abra o templo."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "DLC4_ZOM_SMALL_CONSOLATION": {
+      "how": "Consiga o 31-79 JGb215 na caixa misteriosa. Na mesma partida, atire em um zumbi comum, um zumbi de napalm, um Shrieker e um macaco ladrão.",
+      "missable": false,
+      "online": false
+    },
+    "DLC5_ZOM_CRYOGENIC_PARTY": {
+      "how": "Missão principal de Moon. Deixe a escavadeira Pi romper o Túnel 6 e não tente Controle Terrestre na mesma partida.",
+      "steps": [
+        "Pegue o traje e a Wave Gun. Repita a sequência de cores dos quatro computadores.",
+        "Com o Hacker, ative os quatro botões do segundo andar, da esquerda para a direita, antes do fim do tempo.",
+        "Após a ruptura do Túnel 6, invada o console Pi na área inicial para recolher a lâmina.",
+        "Leve a esfera preta até a pirâmide com golpes de faca. Solte-a da antena com a Wave Gun.",
+        "Mate 25 zumbis ao lado do tubo de vidro e puxe a alavanca."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "DLC5_ZOM_GROUND_CONTROL": {
+      "how": "Pegue o Hacker na área inicial da base. Ao ouvir cada aviso, invada o painel aceso da escavadeira antes da ruptura: Pi no Túnel 6, Omicron no Túnel 11 e Epsilon no Biodomo.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_DLC4_TOMB_SIDEQUEST": {
+      "how": "Missão principal de Origins. É longa e fica mais fácil em grupo.",
+      "steps": [
+        "Capture os seis geradores e pegue as peças e os discos dos quatro cajados.",
+        "Resolva os enigmas de gelo, fogo, vento e raio na Crazy Place e no mapa principal.",
+        "Alinhe os anéis da escavação com a cor de cada cajado, atire na esfera e carregue-o na Crazy Place.",
+        "Encha os quatro baús de almas para obter o Punho do Trovão e monte o Drone Maxis.",
+        "Use os ataques aéreos nos robôs, solte o drone na abertura da escavação e termine com os cajados no feixe."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_DLC4_OVERACHIEVER": {
+      "how": "Em uma partida, cumpra os quatro desafios do painel e retire as recompensas nas caixas. Confira o painel entre as rodadas.",
+      "steps": [
+        "Capture os seis geradores.",
+        "Faça 115 mortes por tiro na cabeça. As mortes com Insta-Kill não contam.",
+        "Gaste 30.000 pontos.",
+        "Encha os quatro baús de almas da área externa, matando zumbis perto deles. Comece logo após a passagem do robô gigante."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "ZM_PROTOTYPE_I_SAID_WERE_CLOSED": {
+      "how": "Não abra portas. Vigie as janelas nas três primeiras rodadas, mate os zumbis do lado de fora e conserte as tábuas entre os grupos. Em grupo, divida os lados.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_ASYLUM_ACTED_ALONE": {
+      "how": "Suba ao andar de cima e, pela sacada ou janela voltada para o pátio, acerte a cabeça de 20 zumbis que ainda estejam no pátio. Os que já chegaram às janelas de cima não contam.",
+      "missable": false,
+      "online": false
+    },
+    "ZM_THEATER_IVE_SEEN_SOME_THINGS": {
+      "how": "Conecte o teletransportador do palco à base do saguão. Na mesma partida, repita a viagem até passar pelo Soco em Lata, pelas duas versões do quarto da Samantha, pelo consultório e pela sala de reunião.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/guides/call-of-duty-black-ops-3-trophy-guide.html",
+      "title": "PowerPyx: Black Ops 3 Trophy Guide"
+    },
+    {
+      "url": "https://nerdburglars.net/trophy-guides/call-of-duty-black-ops-iii/",
+      "title": "Nerd Burglars: Black Ops III Trophy Guide"
+    },
+    {
+      "url": "https://achievement-scouts.com/apps/311210",
+      "title": "Achievement Scouts: Black Ops III"
+    },
+    {
+      "url": "https://primagames.com/eguides/call-of-duty-black-ops-iii-eguide/extras/achievements-trophies",
+      "title": "Prima Games: Achievements & Trophies"
+    },
+    {
+      "url": "https://www.gamesradar.com/call-of-duty-black-ops-3-collectibles-guide",
+      "title": "GamesRadar: Collectibles Guide"
+    },
+    {
+      "url": "https://brand-andrew.github.io/BO3/DE.html",
+      "title": "BO3 Zombies Hub: Der Eisendrache"
+    },
+    {
+      "url": "https://brand-andrew.github.io/BO3/GK.html",
+      "title": "BO3 Zombies Hub: Gorod Krovi"
+    },
+    {
+      "url": "https://brand-andrew.github.io/BO3/R.html",
+      "title": "BO3 Zombies Hub: Revelations"
+    },
+    {
+      "url": "https://segmentnext.com/black-ops-3-zombies-zetsubou-no-shima-easter-eggs-steps-guide",
+      "title": "SegmentNext: Zetsubou No Shima"
+    },
+    {
+      "url": "https://segmentnext.com/black-ops-3-zombies-der-eisendrache-ancient-bow-upgrades",
+      "title": "SegmentNext: Ancient Bow Upgrades"
+    },
+    {
+      "url": "https://www.bilibili.com/opus/926955308036653104",
+      "title": "Bilibili: guia de conquistas da campanha, parte 1"
+    },
+    {
+      "url": "https://callofduty.fandom.com/wiki/Super_Easter_Egg",
+      "title": "Call of Duty Wiki: Super Easter Egg"
+    },
+    {
+      "url": "https://www.accelerated-ideas.com/news/zombies-shadows-of-evil--all-easter-egg-steps.aspx",
+      "title": "Accelerated Ideas: Shadows of Evil Easter Egg"
+    },
+    {
+      "url": "https://www.accelerated-ideas.com/news/shangrila-easter-egg-steps-zombies-chronicles-dlc-5.aspx",
+      "title": "Accelerated Ideas: Shangri-La Easter Egg"
+    },
+    {
+      "url": "https://gameranx.com/features/id/64115/article/black-ops-3-gorod-krovi-complete-achievements-trophies-guide/",
+      "title": "Gameranx: Gorod Krovi Achievements Guide"
+    }
+  ]
+}

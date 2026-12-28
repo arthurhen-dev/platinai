@@ -84,6 +84,16 @@ describe("fundos guardados no PC", () => {
     expect(calls).toHaveLength(3);
   });
 
+  it("um jogo que a loja não entrega não segura a fila dos outros", async () => {
+    const bad = `${MS}.fora`;
+    store((url) => (url.includes(".fora") ? new Response(null, { status: 503 }) : new Response(JPG)));
+    const list = [game({ wideUrl: bad }), game(), game({ wideUrl: bad }), game(), game(), game()];
+    expect(await saveMore(root, list, 2560, 3)).toEqual({ left: 5, wait: false });
+    expect(await saveMore(root, list, 2560, 3)).toEqual({ left: 2, wait: false });
+    expect(await files()).toHaveLength(4);
+    expect(await saveMore(root, list, 2560, 3)).toEqual({ left: 2, wait: true });
+  });
+
   it("disco cheio: mostra a imagem e para de guardar", async () => {
     store(() => new Response(JPG));
     await writeFile(path.join(root, FOLDER), "um arquivo no lugar da pasta");

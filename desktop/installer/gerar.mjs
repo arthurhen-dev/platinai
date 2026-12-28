@@ -17,6 +17,7 @@ import path from "node:path";
 
 const { cleanUrl } = createRequire(import.meta.url)("../src/config.cjs");
 const { readSeal, seal } = createRequire(import.meta.url)("../src/updater.cjs");
+const { mapOf } = createRequire(import.meta.url)("../src/partes.cjs");
 const args = process.argv.slice(2);
 const address = args.find((a) => !a.startsWith("--"));
 const server = address ? cleanUrl(address) : "interno";
@@ -44,7 +45,9 @@ function signInstaller() {
     return JSON.stringify({ dados, assinatura: sign(null, Buffer.from(dados), readFileSync(signingKey, "utf8")).toString("base64") }, null, 2);
   };
   const exe = readFileSync(out);
-  const whole = seal(exe, signed({ version, file, sha256: sha256(exe), size: exe.length, notes }));
+  // Com a lista de partes, quem já tem a versão anterior baixa só o que mudou.
+  const map = mapOf(exe);
+  const whole = seal(exe, signed({ version, file, sha256: sha256(exe), size: exe.length, map: { size: map.length, sha256: sha256(map) }, notes }), map);
   // Com outra chave, os programas já instalados recusariam a versão nova sem avisar ninguém.
   if (readSeal(whole)?.version !== version) throw new Error("Esta chave não é a que os programas instalados aceitam");
   writeFileSync(out, whole);

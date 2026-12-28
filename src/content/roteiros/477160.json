@@ -1,0 +1,1242 @@
+{
+  "appId": 477160,
+  "name": "Human Fall Flat",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% exigem concluir todos os níveis, cumprir três objetivos em quase todos eles e terminar a campanha em uma só sessão. Quem completou o jogo levou cerca de 45 horas. Não há conquistas perdíveis, porque todos os níveis podem ser repetidos. As mais difíceis são Movimentos suaves, Corte a Laser e os objetivos com tempo.",
+  "playthroughs": 2,
+  "estHours": 45,
+  "stages": [
+    {
+      "title": "Mansão, Trem, Carregar e Montanha",
+      "body": "Jogue na ordem e conclua os objetivos de cada fase antes de sair. Para agarrar bordas, corra, salte com os braços erguidos e olhe para cima. Todos os níveis podem ser repetidos pelo menu de seleção.",
+      "achievements": [
+        "Achievement010",
+        "Achievement012",
+        "Achievement011",
+        "Achievement000",
+        "Achievement013",
+        "Achievement014",
+        "Achievement001",
+        "Achievement015",
+        "Achievement016",
+        "Achievement002",
+        "Achievement018",
+        "Achievement017",
+        "Achievement019",
+        "Achievement003"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Demolição, Castelo, Água e Usina",
+      "body": "No Castelo, faça na ordem Movimentos suaves, Por quem os sinos dobram e Tirolesa. A Água precisa ser concluída duas vezes, uma com os pés e outra de cabeça. Complete também as contagens de barco e de afogamento nessa fase.",
+      "achievements": [
+        "Achievement020",
+        "Achievement021",
+        "Achievement022",
+        "Achievement004",
+        "Achievement026",
+        "Achievement024",
+        "Achievement025",
+        "Achievement023",
+        "Achievement005",
+        "Achievement030",
+        "Achievement027",
+        "Achievement028",
+        "Achievement029",
+        "Achievement031",
+        "Achievement006",
+        "Achievement007",
+        "Achievement032",
+        "Achievement033",
+        "Achievement034",
+        "Achievement035",
+        "Achievement008"
+      ],
+      "warnings": [
+        "Em Surfista, encostar na água anula a descida. Recarregue antes de alcançar o próximo ponto de controle."
+      ]
+    },
+    {
+      "title": "Asteca, Sombrio, Vapor, Gelo e lobbies",
+      "body": "Conclua os quatro níveis que encerram a campanha. Os lobbies de Natal e Lunar têm quatro conquistas cada e não contam como níveis. No Lunar, comece por Zodíaco, porque ela libera a Carpa da Sorte.",
+      "achievements": [
+        "Achievement1111",
+        "Achievement1112",
+        "Achievement1113",
+        "Achievement1008",
+        "Achievement1121",
+        "Achievement1123",
+        "Achievement1122",
+        "Achievement1009",
+        "Achievement1134",
+        "Achievement1132",
+        "Achievement1133",
+        "Achievement1010",
+        "Achievement1142",
+        "Achievement1143",
+        "Achievement1144",
+        "Achievement1011",
+        "Achievement1145",
+        "Achievement1146",
+        "Achievement1147",
+        "Achievement1148",
+        "Achievement1166",
+        "Achievement1165",
+        "Achievement1167",
+        "Achievement1168"
+      ],
+      "warnings": [
+        "Em Pranchas? Não obrigado!, mover uma única tábua exige reiniciar o Sombrio."
+      ]
+    },
+    {
+      "title": "Da Térmica ao Laboratório",
+      "body": "Estes níveis ficam em Sonhos Extras. Cada um tem uma conquista de conclusão e três objetivos. Na Fábrica, faça Horas Extras e Silêncio de Rádio na mesma tentativa. Na Cidade, deixe duas pistas e dois bonecos para a área dos drones.",
+      "achievements": [
+        "Achievement1151",
+        "Achievement1152",
+        "Achievement1150",
+        "Achievement1149",
+        "Achievement1155",
+        "Achievement1154",
+        "Achievement1156",
+        "Achievement1153",
+        "Achievement1158",
+        "Achievement1159",
+        "Achievement1160",
+        "Achievement1157",
+        "Achievement1163",
+        "Achievement1162",
+        "Achievement1164",
+        "Achievement1161",
+        "Achievement1170",
+        "Achievement1169",
+        "Achievement1171",
+        "Achievement1172",
+        "Achievement1176",
+        "Achievement1174",
+        "Achievement1175",
+        "Achievement1173"
+      ],
+      "warnings": [
+        "Na Fábrica, recarregar um ponto de controle pode devolver os rádios já jogados."
+      ]
+    },
+    {
+      "title": "Da Madeira ao Mundo do Cobre",
+      "body": "Procure os objetos espalhados desde o começo da fase: cinco lanternas em Madeira e quatro moedas no Mundo do Cobre. Na Torre, as conquistas podem demorar a aparecer.",
+      "achievements": [
+        "Achievement1179",
+        "Achievement1178",
+        "Achievement1180",
+        "Achievement1177",
+        "Achievement1182",
+        "Achievement1183",
+        "Achievement1181",
+        "Achievement1184",
+        "Achievement1185",
+        "Achievement1186",
+        "Achievement1187",
+        "Achievement1188",
+        "Achievement1190",
+        "Achievement1191",
+        "Achievement1192",
+        "Achievement1189",
+        "Achievement1193",
+        "Achievement1194",
+        "Achievement1195",
+        "Achievement1196"
+      ],
+      "warnings": [
+        "Recarregar um ponto de controle devolve as lanternas de Madeira e as moedas do Mundo do Cobre já jogadas."
+      ]
+    },
+    {
+      "title": "Do Porto à Prisão",
+      "body": "São os níveis mais recentes. No Museu, resolva lasers e olhos em uma tentativa sem mortes, de preferência sozinho. Na Câmara de Testes, há relatos de conquistas que só apareceram horas depois.",
+      "achievements": [
+        "Achievement1199",
+        "Achievement1198",
+        "Achievement1200",
+        "Achievement1197",
+        "Achievement1204",
+        "Achievement1202",
+        "Achievement1203",
+        "Achievement1201",
+        "Achievement1206",
+        "Achievement1207",
+        "Achievement1208",
+        "Achievement1205",
+        "Achievement1210",
+        "Achievement1211",
+        "Achievement1212",
+        "Achievement1209",
+        "Achievement1216",
+        "Achievement1214",
+        "Achievement1215",
+        "Achievement1213",
+        "Achievement1218",
+        "Achievement1219",
+        "Achievement1220",
+        "Achievement1217",
+        "Achievement1222",
+        "Achievement1223",
+        "Achievement1224",
+        "Achievement1221",
+        "Achievement1227",
+        "Achievement1228",
+        "Achievement1226",
+        "Achievement1225",
+        "Achievement1231",
+        "Achievement1232",
+        "Achievement1230",
+        "Achievement1229",
+        "Achievement1234",
+        "Achievement1235",
+        "Achievement1236",
+        "Achievement1233"
+      ],
+      "warnings": [
+        "Não recarregue pontos de controle antes de concluir os vidros das Docas, os olhos do Museu, os dutos da Câmara de Testes e as válvulas da Festa Steampunk."
+      ]
+    },
+    {
+      "title": "Contagens e SpeedRun",
+      "body": "As contagens avançam em todas as fases. Complete no fim o que faltar. Deixe SpeedRun para depois de conhecer os níveis e não busque outros objetivos nessa tentativa.",
+      "achievements": [
+        "IncAchievement000",
+        "IncAchievement001",
+        "IncAchievement002",
+        "IncAchievement003",
+        "IncAchievement004",
+        "IncAchievement005",
+        "IncAchievement006",
+        "IncAchievement007",
+        "IncAchievement008",
+        "IncAchievement009",
+        "IncAchievement010",
+        "Achievement009"
+      ],
+      "warnings": [
+        "Fechar o jogo no meio de SpeedRun obriga a recomeçar da Mansão."
+      ]
+    }
+  ],
+  "achievements": {
+    "Achievement010": {
+      "how": "Na Mansão, caminhe para fora da borda do mapa. O personagem cai e renasce no mesmo nível.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement012": {
+      "how": "Na Mansão, logo após nascer, passe pelas portas e suba a escada. Alinhe-se com o vão, corra com os braços estendidos, salte no último instante e olhe para cima para se agarrar ao outro lado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement011": {
+      "how": "Na Mansão, suba a escada até ficar atrás da estátua da introdução. Escale o corrimão, salte com os braços para cima, agarre a cabeça e puxe o corpo. A estátua do lobby não conta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement000": {
+      "how": "Siga a Mansão até a última porta. Ela abre quando você pressiona os dois botões ao mesmo tempo, um com cada mão. Atravesse e caia na saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement013": {
+      "how": "No Trem, procure os entulhos cor-de-rosa à direita do vagão tombado. Puxe a lixeira para perto e coloque cinco deles dentro. Prefira os menores.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement014": {
+      "how": "No Trem, passe pela porta que a lixeira bloqueava. Ignore o primeiro banco, desvire o que está de cabeça para baixo à direita e encoste-o alinhado à parede.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement001": {
+      "how": "No Trem, use caixas sobre os interruptores para manter as portas abertas. Depois, empurre o vagão para a esquerda, libere a porta e siga até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement015": {
+      "how": "Em Carregar, abra uma porta com o botão, deixe uma caixa no vão para que ela não feche e passe pela abertura.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement016": {
+      "how": "Em Carregar, resolva as três primeiras salas sem pular nenhuma e leve as caixas com você. Reúna as quatro na mesma sala e use o elevador para empilhar uma sobre a outra.",
+      "steps": [
+        "Leve cada caixa para a sala seguinte. Uma caixa jogada para fora do mapa reaparece na próxima sala.",
+        "Reúna as quatro caixas na sala do elevador.",
+        "Suba com o elevador para ganhar altura e solte cada caixa em cima da anterior."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement002": {
+      "how": "Em Carregar, leve caixas até os botões do chão para manter as portas abertas e use o elevador da última sala para chegar à saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement018": {
+      "how": "Na Montanha, encontre a caixa de som, agarre-a e jogue-a para fora do nível.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement017": {
+      "how": "Na Montanha, passe pelo primeiro vagão, deslize-o para a direita e suba pelo lado direito. Agarre a corda ao pé da árvore com as duas mãos, salte e balance para a frente e para trás até cruzar o abismo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement019": {
+      "how": "Na Montanha, depois do primeiro vagão, termine o trecho de saltos à direita e entre na caverna. Há uma lanterna à esquerda. Junte as sete joias verdes em uma pilha ao lado dela.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement003": {
+      "how": "Na Montanha, escale as rochas, arraste o vagão até a beirada para alcançar a parte alta, cruze o vão balançando na corda e escale o penhasco final até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement020": {
+      "how": "Na Demolição, alterne a alavanca entre esquerda e direita até o cesto balançar. No embalo, salte para a janela à esquerda em vez de derrubar a parede.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement021": {
+      "how": "Na Demolição, solte o portão que prende as pedras e deixe que elas rolem.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement022": {
+      "how": "Na Demolição, derrube quatro paredes só com o corpo. Corra ou caia contra elas, sem usar a bola de demolição, o extintor nem outros objetos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement004": {
+      "how": "Na Demolição, use a bola de demolição, quebre o vidro com o extintor, solte a pedra sobre a parede e leve a prancha vermelha à empilhadeira. Quebre o último vidro com a viga amarela e puxe a alavanca da porta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement026": {
+      "how": "No Castelo, leve a carroça até a frente da casa e suba no telhado. Siga pelas lanternas sem pisar no chão.",
+      "steps": [
+        "Salte do telhado para a primeira lanterna e passe de uma para a outra no balanço.",
+        "Na última lanterna, que gira, contorne a esquina e alcance o telhado do outro lado.",
+        "Siga pelos telhados até o ferreiro em cerca de um minuto.",
+        "Evite encostar nas paredes e na ponte, porque o jogo pode contar como chão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement024": {
+      "how": "No Castelo, depois das lanternas, arraste a carroça até a ponte, suba no telhado e salte para a muralha, onde há uma catapulta. Atire pedras no sino e ajuste a distância. O próprio corpo não serve como munição aqui.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement025": {
+      "how": "No Castelo, passe da primeira carroça, suba a escada da esquerda, o corrimão e o telhado e escale a torre da igreja. Pegue o gancho no topo com as duas mãos, encaixe-o no cabo e salte.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement023": {
+      "how": "No Castelo, sente-se no cesto da catapulta e puxe a alavanca para ser lançado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement005": {
+      "how": "No Castelo, abra a trava com uma tábua, derrube os muros com a catapulta e siga pelas lanternas e pelo moinho. Pendure-se na ponte levadiça para baixá-la e use a última catapulta para entrar pelo buraco do portão.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement030": {
+      "how": "Na Água, afunde e conte as bolhas que estouram. Perto da 16ª, salte para fora. O afogamento ocorre por volta da 18ª. Repita até acertar o momento.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement027": {
+      "how": "Na Água, entre no barco a remo e reme até encostar no navio cargueiro. Não use outro barco nem nade até ele.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement028": {
+      "how": "Na Água, leve o navio até o espaço entre as boias vermelha e verde. Puxe a alavanca direita para trás e gire até a traseira apontar para o canal das docas. Entre de ré até o fim.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement029": {
+      "how": "Na Água, chegue à represa, leve a balsa laranja ao alto do morro e desça até perto do farol. Suba a escada interna até o topo e puxe a alavanca da luz. Aumente o brilho da tela para enxergar os degraus.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement031": {
+      "how": "Na Água, no alto da montanha, quebre a barreira, suba na balsa e desça sobre ela sem encostar na água. Se você se molhar, recarregue o último ponto de controle antes de chegar ao fim da descida.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement006": {
+      "how": "Na Água, prenda a corrente da represa ao elevador, rompa a barragem, desça a montanha e use a lancha até a saída. Entre no buraco final em pé, para cair com os pés para baixo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement007": {
+      "how": "Repita a Água até a saída. Na beira do buraco final, use o botão de se fingir de morto para o corpo se inclinar para a frente e cair de cabeça.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement032": {
+      "how": "Na Usina de energia, use uma bateria com um fio ligado. Solte uma ponta do fio e encaixe-a na outra entrada da mesma bateria para causar o curto-circuito.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement033": {
+      "how": "Na Usina de energia, junte três baterias e dois pares de fios. Ligue as baterias em série, uma na outra, e conecte as pontas livres a um só aparelho.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement034": {
+      "how": "Na Usina de energia, leve dez pedaços de carvão até a ilha principal enquanto enche os três tanques.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement035": {
+      "how": "Na Usina de energia, use a primeira esteira para alcançar a estátua que segura a bateria.",
+      "steps": [
+        "Coloque uma caixa perto da parede, com um quarto dela para fora da beirada.",
+        "Suba na caixa e salte para a parede da esquerda.",
+        "Escale até a plataforma e salte para o fio.",
+        "Balance até a estátua e arranque a bateria da mão dela."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement008": {
+      "how": "Na Usina de energia, leve os cabos de uma sala à outra e ligue a bateria ao interruptor. Com a empilhadeira, encha os três tanques de carvão. Os ventiladores ligam e lançam você até o pilar da saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1111": {
+      "how": "No Asteca, escale a árvore que tem o ninho de pássaros e pise dentro do ninho.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1112": {
+      "how": "No Asteca, siga o caminho de pilares à direita da árvore do ninho. Solte a bola, suba nela e caminhe para manter o equilíbrio. No fim, salte e agarre a rocha.",
+      "steps": [
+        "Passe uma tábua pela abertura da ilha da esquerda e puxe o cubo.",
+        "Use a mesma tábua para tirar o segundo cubo, ao lado da bola.",
+        "A bola começa a rolar. Suba nela e acompanhe o movimento até o fim."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1113": {
+      "how": "No Asteca, atravesse o percurso de pêndulos em até 60 segundos. Se cair ou atrasar, recarregue o último ponto de controle para zerar o tempo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1008": {
+      "how": "No Asteca, faça uma ponte com a vara, use a vara no buraco da porta, passe pelas gaiolas e caia na abertura do alto do templo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1121": {
+      "how": "No Sombrio, comece pela parte inferior direita da Torre do Relógio e suba até a borda mais alta em 40 segundos. Recarregue o ponto de controle anterior à torre se falhar. Para criar esse ponto, gire as duas manivelas no sentido anti-horário e derrube o sino.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1123": {
+      "how": "No Sombrio, não encoste em nenhuma tábua que bloqueia portas, do começo ao fim. Procure o caminho alternativo de cada casa e mantenha distância delas. Se uma tábua se mover, reinicie a fase.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1122": {
+      "how": "No fim do Sombrio, conecte os dois cabos, puxe o interruptor e agarre a tampa da SAÍDA no momento em que ela é lançada. Não solte até ela descer de volta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1009": {
+      "how": "No Sombrio, acenda a tocha, use a fornalha para derreter o pedaço do sino e obter a chave, suba a Torre do Relógio e ligue os cabos que abrem a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1134": {
+      "how": "No Vapor, suba a rampa ao lado da cerca azul e passe para o outro lado da cerca. Vire-se e tente subir a escada encostada na parede. Ela se desmonta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1132": {
+      "how": "No Vapor, não toque nos controles do guindaste. Siga pela esquerda depois do portão.",
+      "steps": [
+        "Encontre os dois barris vermelhos e empurre o que está deitado contra o vidro.",
+        "Suba até a área elevada com a árvore.",
+        "Agarre a ponta da corrente e caminhe para fora da borda, em direção à roda grande."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1133": {
+      "how": "No fim do Vapor, encaixe no lugar o cano solto da pequena estrutura cinza e vermelha. Com a roda grande em movimento, agarre a parte de fora dela e segure por três voltas.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1010": {
+      "how": "No Vapor, encaixe os canos para levar o vapor às máquinas, use o guindaste até a roda grande e ligue a roda para alcançar a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1142": {
+      "how": "No Gelo, ponha um snowboard deitado no chão e pise nas tiras pretas até o pé prender. Repita com outro no segundo pé. Desça a rampa e salte o vão. Se a conquista não aparecer, suba e repita com outro snowboard.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1143": {
+      "how": "No Gelo, no quebra-cabeça do pêndulo, não use nenhum cubo de gelo como peso. Escale pela lateral para alcançar o outro lado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1144": {
+      "how": "No Gelo, sente-se em uma cadeira do teleférico, ou segure-se nela, e permaneça até completar uma volta inteira.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1011": {
+      "how": "No Gelo, leve o bloco de gelo ao sol para diminuir o tamanho e volte à sombra antes que derreta. Passe-o pela abertura, use-o no pêndulo, siga pelo teleférico e salte a rampa até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1145": {
+      "how": "No lobby de Natal, suba a montanha. As bengalas doces ficam perto do topo. Encaixe uma no cabo da tirolesa e desça até a casa próxima do ponto inicial.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1146": {
+      "how": "No lobby de Natal, suba a encosta com a ajuda da catapulta e pegue um snowboard. Alinhe a descida para desviar da árvore e da rampa do meio, salte no fim da encosta e caia dentro do forte de neve. A conquista pode falhar. Se não aparecer, repita a descida.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1147": {
+      "how": "No lobby de Natal, ative os fogos de artifício com o comando /bang. Chegue perto do anjo no topo da árvore, mire nele e pressione E para disparar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1148": {
+      "how": "No lobby de Natal, vire a catapulta para o boneco de neve gigante. Lance-se com a força um nível abaixo da máxima e fique em pé sobre o chapéu.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1166": {
+      "how": "No lobby Lunar, leve as cabeças que faltam aos pedestais em volta do ponto inicial.",
+      "steps": [
+        "Pegue as quatro cabeças caídas no ponto inicial.",
+        "Lebre: portão da direita, dentro do lago da área nevada.",
+        "Dragão: ao lado da montanha-russa.",
+        "Boi: portão da esquerda, no fim da feira de fogos.",
+        "Macaco: cruze a ponte atrás do ponto inicial, suba as plataformas e desça de parapente."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1165": {
+      "how": "No lobby Lunar, conclua antes a conquista Zodíaco. Ela abre o templo.",
+      "steps": [
+        "Suba a escada do templo e acenda as duas velas vermelhas com a tocha.",
+        "Pressione o botão da estátua de lanterna para criar a esfera amarela.",
+        "Leve a esfera pela escada e pelo portão da esquerda até o aparelho vermelho e amarelo.",
+        "Pressione o botão ao lado da montanha-russa e siga nela até o palácio."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1167": {
+      "how": "No lobby Lunar, entre no palácio celestial, no fim da montanha-russa. A fornalha dourada fica à esquerda, e as prateleiras, à direita. Coloque os itens da prateleira na fornalha, um de cada, até produzir três diferentes.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1168": {
+      "how": "No lobby Lunar, siga por um dos portões até a área nevada e a árvore ao lado do lago. Arranque todos os sycees dourados e coloque-os no recipiente marrom próximo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1151": {
+      "how": "Na Térmica, contorne o portão pelo alto com o gancho da cabana vermelha.",
+      "steps": [
+        "Pegue o gancho na cabana vermelha de porta azul.",
+        "Suba a escada de madeira e cubra o vão.",
+        "Prenda o gancho na corda grande e use-a para alcançar o telhado da cabana.",
+        "Salte pela janela aberta da cabana vermelha seguinte e saia pela porta azul."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1152": {
+      "how": "Na Térmica, deixe cada cabo ao lado da entrada da mesma cor antes de começar. Conecte todos em até 35 segundos: vermelho e azul, verde e amarelo. Se passar do tempo, desconecte tudo e tente outra vez.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1150": {
+      "how": "Na cabana final da Térmica, quebre o piso sem sair de perto da porta. Passe para o lado das barras de ouro, agarre uma e caia na saída com ela na mão.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1149": {
+      "how": "Na Térmica, feche a janela para o vento não apagar a tocha, derreta a parede de gelo, ligue os cabos coloridos e quebre o piso da cabana final. A saída fica embaixo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1155": {
+      "how": "Na primeira metade da Fábrica, não encoste em nenhum dos cinco interruptores de luz. Aumente o brilho da tela para enxergá-los e mantenha distância.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1154": {
+      "how": "Na Fábrica, jogue os quatro rádios para fora do nível.",
+      "steps": [
+        "1º: em cima das máquinas, depois de encaixar a engrenagem.",
+        "2º: embaixo da escada pequena, perto do portal azul, na sala das luzes.",
+        "3º: plataforma da segunda sala, alcançada com o balanço do braço da máquina.",
+        "4º: no alto, do lado direito da sala final."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1156": {
+      "how": "Na sala final da Fábrica, jogue no fogo central um objeto de cada tipo: barra de ouro, roda dourada, lâmpada e engrenagem.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1153": {
+      "how": "Na sala final da Fábrica, coloque três caixas sobre os três quadrados pretos do lado oposto. A plataforma sobe até a ponte. Atravesse o portal.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1158": {
+      "how": "No Golfe, use somente o taco para bater na bola e acerte o buraco em até três tacadas. Não empurre a bola com o corpo. Se passar de três, recomece.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1159": {
+      "how": "No Golfe, passe do buraco gigante e solte-se no fim dele até a borda com a plataforma de madeira. Siga por ela, por cima da caverna.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1160": {
+      "how": "No Golfe, sente-se no carrinho de golfe, empurre a alavanca vermelha para a frente e siga até cair da borda do nível.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1157": {
+      "how": "No Golfe, passe pela caverna, posicione o carrinho vermelho entre os marrons para completar a passagem e siga até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1163": {
+      "how": "Na Cidade, logo no início, salte sobre um carro que passa na rua e fique em cima dele por dez segundos. Os drones não contam como veículo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1162": {
+      "how": "Na Cidade, derrube todos os pinos das quatro pistas. Se sobrar algum, recarregue o ponto de controle.",
+      "steps": [
+        "1ª: perto do início. Solte a bola quando o obstáculo sair da frente. É obrigatória.",
+        "2ª: último prédio antes dos drones. Tire a tábua, centralize a bola e pise no interruptor do martelo. É obrigatória.",
+        "3ª: com um drone, dois prédios à direita do núcleo laranja. Use a catapulta alinhada ao poste escuro.",
+        "4ª: com um drone, abaixo e à direita do núcleo roxo. Atire com o canhão, reto."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1164": {
+      "how": "Na Cidade, jogue os três bonecos para fora dos prédios.",
+      "steps": [
+        "Amarelo: no prédio das colunas com alavancas azuis, depois do tiro ao alvo, atrás de um pilar preto.",
+        "Vermelho: dentro do túnel de luz azul, alcançado com um drone.",
+        "Verde: na ponta da torre com antena, na área final. Voe acima dela e desça aos poucos."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1161": {
+      "how": "Na Cidade, complete as duas primeiras pistas de boliche, o tiro ao alvo e as cestas de basquete giratórias. O último trecho é percorrido com drones, entre os prédios dos núcleos coloridos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1170": {
+      "how": "Na Floresta, puxe o carrinho até o trilho inclinado perto da fumaça e suba. Pegue um espeto com marshmallow e coloque-o no fogo até queimar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1169": {
+      "how": "Na Floresta, abra o portão da mina e desça até a área de areia. Suba no guindaste e empurre a alavanca para a esquerda. A bola atinge a estátua.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1171": {
+      "how": "Na Floresta, na área do bloco de gelo, atravesse o trecho de sol antes que ele derreta.",
+      "steps": [
+        "Pegue a tábua quadrada do poste, ao lado do galpão.",
+        "Coloque-a sobre o bloco enquanto ele está na sombra.",
+        "Arraste o bloco até a borda em frente à casa.",
+        "Suba na tábua e na primeira borda. Espere alguns segundos antes de subir mais."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1172": {
+      "how": "Na Floresta, chegue ao alto da casa laranja, passe pelo ventilador, abra a porta da frente e caia no buraco da saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1176": {
+      "how": "No Laboratório, leve um orbe até a sala da plataforma de lançamento. Lance-se a partir da parte de trás da plataforma, com o orbe nas mãos, e fique alguns segundos ao lado da porta de saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1174": {
+      "how": "No Laboratório, acerte os quatro botões laranja com o canhão sem errar nenhum tiro. Recarregue o ponto de controle se errar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1175": {
+      "how": "Na sala final do Laboratório, pegue o orbe de tamanho normal à esquerda e solte-o na lava ao lado do orbe gigante.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1173": {
+      "how": "Na sala final do Laboratório, encaixe os cinco orbes nos suportes, pressione o botão do meio e caia no buraco que se abre.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1179": {
+      "how": "Em Madeira, empurre a cama para fora da cabana, passe pela ponte de tábuas e jogue-a no rio, do lado direito, onde é mais fundo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1178": {
+      "how": "Em Madeira, na tirolesa do abismo, segure um gancho em cada mão, encaixe os dois no cabo e não solte nenhum até parar por completo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1180": {
+      "how": "Em Madeira, jogue para fora do mapa as cinco lanternas espalhadas pela fase. Leve cada uma à borda mais próxima e confirme a queda.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1177": {
+      "how": "Em Madeira, cruze o rio sobre as tábuas, suba os degraus da ilha, ligue os cabos à bateria da tirolesa e use o elevador da torre para alcançar o trecho final.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1182": {
+      "how": "No ferro-velho da Pedra Vermelha, ignore a engrenagem e procure a grade de esgoto coberta por pedras.",
+      "steps": [
+        "Tire as pedras de cima da grade.",
+        "Troque a garra do guindaste pela corrente.",
+        "Prenda a peça em C na grade e na argola do guindaste.",
+        "Levante a grade, entre no cano e siga até o fim."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1183": {
+      "how": "Na Pedra Vermelha, pegue a cartola pendurada à esquerda na sala de controle. Saia pela porta vermelha, siga para a direita, suba a rocha com o chapéu e coloque-o no cacto.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1181": {
+      "how": "Na Pedra Vermelha, depois de cruzar o vão com a antena parabólica, contorne a rocha grande pela esquerda e suba até o topo. Gire o painel solar da jukebox até ele ficar de frente para o sol.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1184": {
+      "how": "Na última área da Pedra Vermelha, reúna todas as células de energia e abasteça o gerador. Conecte o ímã, ligue-o e siga para a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1185": {
+      "how": "Na Torre, cruze a primeira plataforma, vire à esquerda e siga até o fim das rochas. Pegue a vara de pesca encostada no pilar, mexa-a na lava e puxe até sair um orbe.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1186": {
+      "how": "Na Torre, na ponte com correntes, suba pela corrente da direita até a plataforma. Salte até a válvula, gire-a e desça sobre o cano que cruza a lava. O ventilador leva você à próxima área.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1187": {
+      "how": "Na Torre, na sala circular das duas baterias, abra a porta redonda com uma delas. Trave a porta com uma pedra ou um cano, tire as baterias rapidamente e saia com elas pela abertura.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1188": {
+      "how": "No fim da Torre, quebre as máquinas dos dois lados da sala para abrir o cano. Use o jato para alcançar as duas últimas baterias, ative a saída e pare um instante diante dela antes de entrar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1190": {
+      "how": "Na Miniatura, use a lata ao lado da rampa da furadeira para manter o interruptor vermelho pressionado. Suba na furadeira ligada e deixe que ela lance você até a plataforma mais alta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1191": {
+      "how": "Na Miniatura, chegue ao topo do aspirador pela cozinha, ligue-o e aspire as três pilhas de cinzas com o bocal.",
+      "steps": [
+        "Use a espátula como rampa e suba pelas bandejas.",
+        "Passe pelo armário e saia pela abertura de cima.",
+        "Ligue o aspirador e leve o bocal a cada pilha."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1192": {
+      "how": "Na Miniatura, comece em cima do saco de terra. Monte um caminho com os blocos triangulares e compridos até a rampa da caixa preta e suba sem pisar nas peças vermelhas. A conquista pode demorar a aparecer.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1189": {
+      "how": "Na Miniatura, encha o balão da gaiola azul com a bomba e pegue o foguete amarelo. Lance-o da plataforma central contra a parede quebrada do castelo. Tampe a bomba, salte sobre ela e entre pela porta do castelo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1193": {
+      "how": "No Mundo do Cobre, passe dos trituradores de lixo e pegue uma caixa na esteira da esquerda.",
+      "steps": [
+        "Coloque a caixa no buraco direito da máquina de baterias.",
+        "Gire a roda até a luz ficar verde e pressione o botão.",
+        "Leve a bateria quadrada ao encaixe redondo da área dos trituradores e ajuste a posição até a conquista aparecer."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1194": {
+      "how": "Na última área do Mundo do Cobre, gire as torres para que o laser passe de uma para a outra em círculo fechado. Deixe de fora a torre que não desliga e, com o círculo pronto, vire-a para outro lado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1195": {
+      "how": "No Mundo do Cobre, jogue as quatro moedas para fora do nível. Há uma por área.",
+      "steps": [
+        "1ª: sala inicial, no chão, ao lado da cadeira e da parede quebrável.",
+        "2ª: no alto do primeiro elevador, em uma plataforma abaixo da borda.",
+        "3ª: depois da sala do incinerador, no topo do elevador.",
+        "4ª: perto da porta de saída. Balance na lanterna até o outro lado da parede."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1196": {
+      "how": "No Mundo do Cobre, abra a primeira porta com a bateria e passe pelos trituradores e pelo incinerador. Na última área, gire as torres até o laser atingir o mecanismo da saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1199": {
+      "how": "No Porto, a tirolesa sobre a roda d'água termina na varanda de uma casa. Jogue todos os objetos do cômodo para fora. Se algum cair na água, ele pode voltar ao cômodo. Nesse caso, recarregue o ponto de controle e repita.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1198": {
+      "how": "No Porto, depois do corredor inclinado dos barris, pegue a tocha da parede. Suba a escada em espiral do lado de fora da torre e acenda a pilha de lenha no topo. Uma fogueira é suficiente.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1200": {
+      "how": "No fim do Porto, depois da balsa manual, use um barco. Ignore a ilha da saída e siga ao longo do paredão até a ilha pequena e distante. No barco a vapor, saia de ré e procure a ilha à direita. Depois, recarregue o ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1197": {
+      "how": "No Porto, passe pela caverna, pela tirolesa e pelo corredor dos barris. Lance-se com a catapulta até a ilha, use a balsa manual e siga de barco até o arco de pedra. A saída fica logo depois.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1204": {
+      "how": "Na Submersão, depois do trecho do canhão, desça até o começo das minas. Salte para a primeira, gire com ela e solte antes do fim do balanço para cair ao lado da lancha.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1202": {
+      "how": "Na Submersão, logo após o primeiro salto com as minas vermelhas, não entre na caverna. Escale por fora e passe por cima dela.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1203": {
+      "how": "Na Submersão, depois do túnel, use as conchas como trampolim para cruzar o abismo.",
+      "steps": [
+        "Suba na concha ao lado do caminho das minas e salte para a segunda.",
+        "Fique no centro da segunda, encostado na parede.",
+        "Salte, agarre a mina e balance até o outro lado."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1201": {
+      "how": "Na Submersão, balance nas minas até a caverna, use os cartões de acesso nas portas, remova as pedras com a mangueira e cruze o último abismo até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1206": {
+      "how": "Nas Docas, no segundo ponto de controle, há um hangar com duas correntes. Use a segunda para balançar direto até a janela.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1207": {
+      "how": "Nas Docas, quebre os seis vidros da fase.",
+      "steps": [
+        "1º: logo após o primeiro transporte de ganchos. Empurre uma lixeira contra ele.",
+        "2º, 3º e 4º: mesma parede. Role o barril pela rampa até quebrar os três.",
+        "5º: vidro pequeno no hangar entre o barco e a ponte. Não é necessário para avançar.",
+        "6º: no fundo da sala da balança, depois da empilhadeira. Não é necessário para avançar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1208": {
+      "how": "Nas Docas, na metade da fase, depois do elevador automático de paletes, vá para o outro lado do guindaste. Salte da doca para o barco escondido.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1205": {
+      "how": "Nas Docas, siga pelos ganchos, pelo hangar das correntes e pela sala da balança com a empilhadeira. Leve a lancha à água, posicione o guindaste entre os contêineres e continue até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1210": {
+      "how": "No Museu, coloque as cinco balas no canhão antes de disparar e mire na parede entre os dois alvos. Acenda um bastão na fogueira próxima e leve o fogo ao pavio.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1211": {
+      "how": "No Museu, passe pelas três seções de lasers sem encostar em nenhum. Outra opção é escalar a primeira parede e seguir por cima até a porta. Faça sem morrer e sem recarregar. Se falhar, reinicie a fase.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1212": {
+      "how": "No Museu, encoste nos três olhos na mesma tentativa, sem morrer.",
+      "steps": [
+        "1º: na área da fonte, desça pelo bueiro, passe pelo buraco da parede e vire à esquerda.",
+        "2º: no duto depois do canhão. Salte o vão em vez de descer.",
+        "3º: na sala final, no segundo andar, entre os baús. Vá até ele antes de pressionar os botões."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1209": {
+      "how": "No cofre final do Museu, pressione todos os botões e prenda os ganchos do helicóptero ao pedestal. Quando ele levantar voo, caia no buraco que se abre.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1216": {
+      "how": "No início da Trilha, leve para o porão o barril que está do lado de fora da casa.",
+      "steps": [
+        "Pegue a marreta da prateleira, no corredor amarelo.",
+        "Salte o buraco do piso para entrar no porão.",
+        "Afaste os barris e arranque a tábua que tranca a porta por dentro.",
+        "Role o barril de fora até o pé da escada."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1214": {
+      "how": "Na Trilha, depois da ponte de tábuas, pegue a tocha da fogueira e suba até a caverna. Siga o riacho até o bloco de gelo com o boneco de papelão e derreta-o. Mantenha a tocha alta para que a água não a apague.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1215": {
+      "how": "No fim da Trilha, depois da tirolesa, há uma casa. O gelo fica embaixo da escada, à esquerda. Dê três voltas em até 60 segundos sem cair. A conquista aparece junto à escada, na terceira volta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1213": {
+      "how": "Na Trilha, monte a ponte com as tábuas, atravesse a caverna, desça pela tirolesa e passe pela casa do gelo até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1218": {
+      "how": "No Mundo Açucarado, siga até o pátio do castelo, perto do início. Derrube um marshmallow da árvore com as mãos ou solte a bola vermelha do escorregador, à esquerda dela.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1219": {
+      "how": "No Mundo Açucarado, conduza o barco pelo rio de chocolate sem tocar em nenhuma rosquinha. A conquista aparece no ponto de controle do desembarque. Não morra nem recarregue durante o trecho.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1220": {
+      "how": "No Mundo Açucarado, no corredor inclinado depois do rio, passe sem encostar nas bolas. Siga até o arco cinza, que salva o jogo e libera a conquista. Se uma bola atingir você, recarregue o ponto de controle.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1217": {
+      "how": "No Mundo Açucarado, passe pelo castelo, pelo rio de chocolate, pelas engrenagens e pelo corredor das bolas. Nas engrenagens, espere o portão abrir por completo antes de passar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1222": {
+      "how": "No início da Câmara de Testes, leve o cubo da sala 2 para a sala 3. Com os dois cubos, você abre a porta lateral onde fica o bolo.",
+      "steps": [
+        "Use o cubo da sala 2 no interruptor que abre a sala 3.",
+        "Calce a porta com a cama para passar com esse cubo.",
+        "Na sala 3, siga a ponte de luz até o lado oposto e abra a porta ao lado."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1223": {
+      "how": "Na Câmara de Testes, atravesse todos os dutos de ventilação, de uma ponta à outra. Abrir a grade não conta. São de cinco a seis entradas, e algumas levam ao mesmo duto. Não recarregue pontos de controle.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1224": {
+      "how": "Na última sala da Câmara de Testes, suba na máquina de quatro botões, no canto esquerdo do fundo, e pegue os projetos. Leve-os à plataforma do outro lado da sala e pressione os dois botões ao lado dela.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1221": {
+      "how": "Na Câmara de Testes, use os cubos e as pontes de luz para abrir cada sala e siga até a porta da última, à esquerda. Dois trechos podem ser pulados pelos dutos de ventilação.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1227": {
+      "how": "Na Festa Steampunk, gire as três válvulas sem recarregar pontos de controle.",
+      "steps": [
+        "1ª: no começo, no telhado. Use o vapor dos canos laterais para subir.",
+        "2ª: onde o trem para. Use o vapor da frente do trem.",
+        "3ª: antes do último ponto de controle. Espere a plataforma passar perto do cano e salte."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1228": {
+      "how": "Na Festa Steampunk, durante o trajeto de trem, salte do trem em movimento para a plataforma do sino e toque-o.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1226": {
+      "how": "No fim da Festa Steampunk, comece a festa na sala com porta de madeira, à direita do incinerador.",
+      "steps": [
+        "Na máquina de garra, pegue também uma bola cinza.",
+        "Acenda o incinerador com quatro carvões e jogue a bola no fogo.",
+        "Coloque a bola dourada que sai no tubo sobre o pedestal ao lado da porta.",
+        "Entre e puxe a alavanca para a esquerda."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement1225": {
+      "how": "Na Festa Steampunk, siga pelos jatos de vapor e pelo trem. No fim, tire a bola dourada da máquina de garra e solte-a no tubo à esquerda para erguer a ponte até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1231": {
+      "how": "No Viking, pegue uma espada e acerte os cinco bonecos de treino. Os três primeiros ficam juntos, perto da entrada da vila. Os outros dois ficam dentro da vila, no ponto de controle seguinte.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1232": {
+      "how": "No Viking, forje o machado na saída da vila e não o solte. Conserte a ponte e derrube a parede com o aríete. Anote a ordem das runas do pilar, usada no piso de 15 placas, e quebre o pilar com o machado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1230": {
+      "how": "No Viking, depois do quebra-cabeça das tochas e do espelho giratório, entre em um dos barris do rio. Não tente desviar. O barril costuma encalhar na ilha. Saia dele e pise na ilha.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1229": {
+      "how": "No Viking, invada a vila, suba a montanha com a catapulta e use o aríete. Pise somente nas placas indicadas pelas runas, resolva o espelho das tochas e desça o rio de barril até a saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1234": {
+      "how": "No início da Prisão, fique dentro da cela por três minutos contados no relógio. Depois, saia. A conquista aparece após a fuga da cela.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1235": {
+      "how": "Na Prisão, o interruptor que abre o caminho também liga as câmeras. Observe quando cada uma sobe ou desce e passe fora da visão dela. A segunda câmera precisa ser empurrada para o lado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1236": {
+      "how": "Na Prisão, ao chegar à cesta de basquete, salte e passe por dentro do aro.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement1233": {
+      "how": "Na Prisão, saia da solitária, passe pelas câmeras e pelas passarelas frágeis e cruze o piso de lava com saltos curtos. A fase termina no helicóptero, depois dos portões.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement000": {
+      "how": "Desbloqueada ao somar 1 km de deslocamento, em qualquer nível.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement001": {
+      "how": "Some 10 km de deslocamento em qualquer nível. A distância das quedas conta. Na Mansão, siga em frente para fora da borda repetidas vezes.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement002": {
+      "how": "Some 25 km de deslocamento. Se faltar distância no fim, repita as quedas da borda da Mansão, que também contam para Deixa chover.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement003": {
+      "how": "Caia e renasça 100 vezes. A forma mais rápida é ficar de frente para a borda da Mansão e segurar o comando de andar.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement004": {
+      "how": "Salte 1.000 vezes, em qualquer nível. A contagem avança ao longo das fases. No fim, complete o que faltar parado no mesmo lugar.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement005": {
+      "how": "Some 100 m de escalada. Desbloqueada ao longo da campanha. Se faltar, escale paredes repetidamente.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement006": {
+      "how": "Some 1.000 m com objetos nas mãos. A contagem costuma terminar perto da Água. Se faltar, segure um objeto leve enquanto anda.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement007": {
+      "how": "Na Água, deixe-se afogar dez vezes logo no início da fase. Faça junto com Exercício de respiração.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement008": {
+      "how": "Na Água, some 1 km em qualquer barco: a remo, navio ou lancha. O trajeto de navio para Marcha à ré também conta.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement009": {
+      "how": "Some 1 km em veículos terrestres, como a empilhadeira da Usina de energia. Se faltar distância, dirija de um lado para o outro.",
+      "missable": false,
+      "online": false
+    },
+    "IncAchievement010": {
+      "how": "No Trem, esvazie a lixeira e suba nela. Segure as laterais, mantenha o botão de salto pressionado e mova-se em várias direções até somar 50 m.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement009": {
+      "how": "Jogue da Mansão até o Gelo em uma só sessão, sem fechar o jogo. Contam os oito níveis iniciais e também Asteca, Sombrio, Vapor e Gelo. Os Sonhos Extras ficam de fora. Leva de duas a três horas.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://gameplay.tips/guides/1583-human-fall-flat.html",
+      "title": "Gameplay Tips: 100% Achievement Guide"
+    },
+    {
+      "url": "https://gameplay.tips/guides/9806-human-fall-flat.html",
+      "title": "Gameplay Tips: lobby Lunar"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/1",
+      "title": "TrueAchievements: Walkthrough"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/12",
+      "title": "TrueAchievements: Dark"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/14",
+      "title": "TrueAchievements: Ice"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/15",
+      "title": "TrueAchievements: Thermal"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/16",
+      "title": "TrueAchievements: Factory"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/18",
+      "title": "TrueAchievements: City"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/19",
+      "title": "TrueAchievements: Forest"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/20",
+      "title": "TrueAchievements: Laboratory"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/21",
+      "title": "TrueAchievements: Lumber"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/23",
+      "title": "TrueAchievements: Tower"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Human-Fall-Flat/walkthrough/24",
+      "title": "TrueAchievements: Miniature"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3246543535",
+      "title": "Steam: ALL achievements in Human Fall Flat"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3373035279",
+      "title": "Steam: Achievements guide for Hike"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3596351556",
+      "title": "Steam: Steampunk Party"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3261741097",
+      "title": "Steam: Dockyard Achievements"
+    },
+    {
+      "url": "https://steamah.com/human-fall-flat-red-rock-100-achievements-guide/",
+      "title": "SteamAH: Red Rock"
+    },
+    {
+      "url": "https://gamepretty.com/human-fall-flat-new-copper-world-achievements-guide/",
+      "title": "GamePretty: Copper World"
+    },
+    {
+      "url": "https://kosguides.com/5579-human-fall-flat-4-new-achievements-guide-for-the-museum-map/",
+      "title": "KosGuides: Museum"
+    },
+    {
+      "url": "https://trophieshunter.com/games/human-fall-flat-steam/achievements/tip-top-ten-pin",
+      "title": "TrophiesHunter: pistas de boliche"
+    },
+    {
+      "url": "https://www.yekbot.com/human-fall-flat-christmas-workshop-achievements/",
+      "title": "Yekbot: Christmas"
+    },
+    {
+      "url": "https://www.trueachievements.com/a654326/hope-that-wasnt-important-achievement",
+      "title": "TrueAchievements: Test Chamber"
+    },
+    {
+      "url": "https://truesteamachievements.com/a3414194/cheaters-never-prosper-achievement",
+      "title": "TrueSteamAchievements: Viking"
+    },
+    {
+      "url": "https://voxelupdates.com/articles/human-fall-flat-jail-level/",
+      "title": "Voxel Updates: Jail"
+    },
+    {
+      "url": "https://steamvault.dev/games/477160",
+      "title": "SteamVault: tempo até os 100%"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/9536-human-fall-flat-trophy-guide",
+      "title": "PSNProfiles: conquistas perdíveis"
+    }
+  ]
+}

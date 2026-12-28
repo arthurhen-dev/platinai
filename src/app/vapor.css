@@ -566,38 +566,22 @@ html:has([data-mesa]) {
 }
 
 /* ───── Controle ───── */
-/* Sem capa saltando nem luz: o escolhido ganha a borda azul. */
+/* Sem capa saltando nem reflexo: o escolhido cresce e ganha uma luz azul discreta. */
 [data-theme="vapor"] .salta::before,
 [data-theme="vapor"] .shine::after {
   content: none;
 }
+[data-theme="vapor"] {
+  --luz-perto: rgb(102 192 244 / 0.6);
+  --luz-longe: rgb(102 192 244 / 0.28);
+  --luz-sobre: rgb(102 192 244 / 0.16);
+}
+/* No menu lateral, o item cresce para o lado de dentro da janela. */
+.desk-side [data-vez] {
+  transform-origin: left center;
+}
 [data-theme="vapor"][data-pad] {
-  & :focus,
-  & label:has(> input.sr-only:focus),
-  & [data-linha]:has([data-estica]:focus) {
-    outline: 2px solid #66c0f4;
-    outline-offset: 1px;
-    animation: none;
-  }
-  & [data-estica]:focus {
-    outline: none;
-  }
-  & .desk-card:focus {
-    border-color: #66c0f4;
-    background: #263d50;
-  }
-  & .desk-row:focus,
-  & .desk-item:focus {
-    outline-offset: -2px;
-    background: #263d50;
-  }
-  /* Dentro de uma faixa que rola, o contorno de fora seria cortado. */
-  & .chip:focus {
-    outline-offset: -2px;
-  }
-  & :is([data-linha], [data-linha="jogo"]):has([data-estica]:focus) {
-    translate: none;
-    outline-offset: -2px;
+  & [data-linha="jogo"]:has([data-estica]:focus) {
     background: #263d50;
     & .salta {
       scale: none;

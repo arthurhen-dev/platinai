@@ -1,0 +1,439 @@
+{
+  "appId": 920210,
+  "name": "LEGO Star Wars: The Skywalker Saga",
+  "updatedAt": "2026-12-28",
+  "summary": "Os 100% pedem os nove episódios, as 45 fases repetidas em Jogo Livre e todos os planetas completos, em 70 a 90 horas. Não há conquistas perdíveis, porque fases e planetas podem ser revisitados. O mais demorado é fechar os 1.166 Blocos Kyber e os 380 personagens.",
+  "playthroughs": 1,
+  "estHours": 80,
+  "stages": [
+    {
+      "title": "História dos nove episódios",
+      "body": "Conclua as 45 fases no modo história e não pare para os colecionáveis, porque muitos exigem classes que você ainda não tem. Tente as conquistas de voo e de combate no caminho.",
+      "achievements": [
+        "COMPLETE_EPISODE_1",
+        "COMPLETE_EPISODE_2",
+        "COMPLETE_EPISODE_3",
+        "COMPLETE_EPISODE_4",
+        "COMPLETE_EPISODE_5",
+        "COMPLETE_EPISODE_6",
+        "COMPLETE_EPISODE_7",
+        "COMPLETE_EPISODE_8",
+        "COMPLETE_EPISODE_9",
+        "COMPLETE_SKYWALKER_SAGA",
+        "EARN_17K_STUDS",
+        "COMBAT_MULTIPLIER_OF_30",
+        "COMPLETE_FLIGHT_LEVEL_WITHOUT_DYING",
+        "DEFEAT_3_ENEMIES_WITH_ONE_FORCE",
+        "SHOOT_50_ENEMIES_HATS",
+        "DESTROY_100_TIE_FIGHTERS"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Cartões de dados e multiplicadores",
+      "body": "Colete os 19 cartões nos planetas e use os primeiros para comprar multiplicadores de peças. Com todos ativos, acumule os 10 bilhões na Cidade das Nuvens.",
+      "achievements": [
+        "COLLECT_EVERY_DATACARD",
+        "EARN_10B_STUDS"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Fases em Jogo Livre",
+      "body": "Repita as 45 fases em Jogo Livre e, em cada uma, pegue os 5 minikits, cumpra os 3 desafios e encha a barra de Verdadeiro Jedi. Compre antes o detector de colecionáveis.",
+      "achievements": [
+        "TRUE_JEDI_ONE_LEVEL",
+        "LEVEL_CHALLENGES_ONE_LEVEL",
+        "MINIKITS_ONE_LEVEL",
+        "TRUE_JEDI_ALL_LEVELS",
+        "LEVEL_CHALLENGES_ALL_LEVELS",
+        "MINIKITS_ALL_LEVELS"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Séries de missões e desafios",
+      "body": "Nos planetas, resolva as séries que somam várias conquistas: droides defeituosos, escoltas dos GNK, cantina, criaturas, corridas e desafios da galáxia.",
+      "achievements": [
+        "COMPLETE_FAULTYDROID_ON_TATOOINE",
+        "COMPLETE_ALL_GNK",
+        "JEDI_MIND_TRICKS_CANTINA",
+        "CREATE_25_REBEL_DISGUISES",
+        "RIDE_ALL_CREATURES",
+        "COMPLETE_ALL_HUB_RACES",
+        "COMPLETE_ALL_GALAXY_CHALLENGES",
+        "FULLY_UPGRADE_ONE_CHAR_CLASS"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Planeta por planeta",
+      "body": "Escolha um setor e feche os planetas dele, na superfície e no espaço, antes de ir ao próximo. Colete Blocos Kyber, cartões de dados, personagens e naves, e compre rumores para ver no mapa o que falta. Os guias divergem sobre corridas e provas: conclua-as também se a conquista não vier.",
+      "achievements": [
+        "COMPLETE_KAMINO",
+        "COMPLETE_KASHYYYK_KIJIMI",
+        "COMPLETE_GEONOSIS_TATOOINE",
+        "COMPLETE_BESPIN_CRAIT_HOTH",
+        "COMPLETE_CANTONICA_YAVIN_AJAN",
+        "COMPLETE_CORUSCANT_JAKKU_TAKODANA",
+        "COMPLETE_DQAR_NABOO_PASAANA",
+        "COMPLETE_AHCHTO_ENDOR_KEF_EXEGOL",
+        "COMPLETE_DAGOBAH_MUSTAFAR_UTAPAU"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Totais da galáxia",
+      "body": "Gaste os Blocos Kyber nas melhorias das 9 classes, compre os personagens que faltam e feche os últimos blocos nas naves capitais e no espaço.",
+      "achievements": [
+        "COLLECT_ALL_KYBERBRICKS",
+        "FULLY_UPGRADE_ALL_CHAR_CLASSES",
+        "COLLECT_ALL_CHARACTERS",
+        "COMPLETE_ALL_GALAXY_EVENTS"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "COMPLETE_EPISODE_1": {
+      "how": "Conclua as 5 fases do Episódio I no modo história. Ele já fica disponível no início e libera os primeiros planetas para exploração.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_2": {
+      "how": "Conclua as 5 fases do Episódio II. Ele abre depois do Episódio I. Na fase Petranaki Panic, monte no orray e no reek, que contam para a conquista de criaturas.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_3": {
+      "how": "Conclua as 5 fases do Episódio III, liberado depois do Episódio II. O fim dele já traz inimigos de capacete para a conquista dos 50 tiros.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_4": {
+      "how": "Conclua as 5 fases do Episódio IV, disponível desde o início. Em Stay on Target, a última fase, destrua o máximo de caças TIE.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_5": {
+      "how": "Conclua as 5 fases do Episódio V, liberado depois do Episódio IV. Ele abre Hoth, Dagobah e a Cidade das Nuvens, em Bespin.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_6": {
+      "how": "Conclua as 5 fases do Episódio VI, liberado depois do Episódio V. A primeira fase libera a compra do Rancor por 500.000 peças, útil para acumular peças.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_7": {
+      "how": "Conclua as 5 fases do Episódio VII, disponível desde o início. Ele abre Jakku, onde começa a série de missões dos droides defeituosos.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_8": {
+      "how": "Conclua as 5 fases do Episódio VIII, liberado depois do Episódio VII. Ele abre Cantonica, onde fica a criatura fathier.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_EPISODE_9": {
+      "how": "Conclua as 5 fases do Episódio IX, liberado depois do Episódio VIII. A primeira fase, A Skip and a Jump, também serve para acumular peças.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_SKYWALKER_SAGA": {
+      "how": "Conclua as 45 fases dos nove episódios, em cerca de 20 horas. Cada trilogia pode ser começada pelo primeiro episódio dela, em qualquer ordem.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_GEONOSIS_TATOOINE": {
+      "how": "Complete tudo na colmeia Stalgasin, em Geonosis, e em Mos Eisley, Mos Espa e Jundland Wastes, em Tatooine. Procure também no espaço dos dois planetas.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_BESPIN_CRAIT_HOTH": {
+      "how": "Complete tudo na Cidade das Nuvens, no posto avançado de Crait e na Base Echo, em Hoth. O desafio Frosty Rebels pede para soltar 10 rebeldes congelados em Hoth.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_CANTONICA_YAVIN_AJAN": {
+      "how": "Complete tudo em Canto Bight, no Grande Templo de Yavin 4 e no acampamento de Ajan Kloss, onde é preciso achar 10 Zymods.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_KAMINO": {
+      "how": "Complete tudo na Cidade de Tipoca e no espaço de Kamino, o único planeta desta conquista.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_CORUSCANT_JAKKU_TAKODANA": {
+      "how": "Complete tudo nos distritos Federal e Uscru, em Coruscant, em Niima Outpost e Tuanul Village, em Jakku, e no castelo de Maz, em Takodana.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_KASHYYYK_KIJIMI": {
+      "how": "Complete tudo em Kachirho e no espaço de Kashyyyk. Kijimi não tem eventos, portanto só o primeiro planeta exige trabalho.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_DQAR_NABOO_PASAANA": {
+      "how": "Complete tudo na base da Resistência, em D'Qar, em Theed e na cidade gungan, em Naboo, e no Forbidden Valley, em Pasaana.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_AHCHTO_ENDOR_KEF_EXEGOL": {
+      "how": "Complete tudo em Ahch-To, Endor, Kef Bir e Exegol. Inclui soltar 5 rebeldes presos em redes na vila ewok e ler as 10 placas da cidadela Sith.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_DAGOBAH_MUSTAFAR_UTAPAU": {
+      "how": "Complete tudo no Dragonsnake Bog, em Dagobah, no complexo de mineração de Mustafar e em Pau City, em Utapau. A última escolta dos GNK acontece no espaço de Mustafar.",
+      "missable": false,
+      "online": false
+    },
+    "TRUE_JEDI_ONE_LEVEL": {
+      "how": "Colete peças até encher as três partes da barra no alto da tela, em qualquer fase. Quebre todos os objetos do cenário pelo caminho.",
+      "missable": false,
+      "online": false
+    },
+    "TRUE_JEDI_ALL_LEVELS": {
+      "how": "Compre os multiplicadores de peças e só depois repita as 45 fases em Jogo Livre. Com eles ativos, cada peça vale mais e a barra enche bem antes do fim da fase.",
+      "missable": false,
+      "online": false
+    },
+    "LEVEL_CHALLENGES_ONE_LEVEL": {
+      "how": "Cada fase tem 3 desafios. Veja a lista em Missões > Fases no holoprojetor e repita a fase em Jogo Livre com as classes pedidas.",
+      "missable": false,
+      "online": false
+    },
+    "LEVEL_CHALLENGES_ALL_LEVELS": {
+      "how": "São 135 desafios, 3 por fase. Faça junto com os minikits ao repetir cada fase em Jogo Livre e confira os pendentes no holoprojetor.",
+      "missable": false,
+      "online": false
+    },
+    "MINIKITS_ONE_LEVEL": {
+      "how": "Cada fase tem 5 minikits. Use o Jogo Livre, que permite trocar de classe, e compre a melhoria de detector de colecionáveis para marcar a posição deles.",
+      "missable": false,
+      "online": false
+    },
+    "MINIKITS_ALL_LEVELS": {
+      "how": "São 225 minikits, 5 por fase. A maioria exige classes que não aparecem no modo história, portanto conclua a saga antes e repita tudo em Jogo Livre.",
+      "missable": false,
+      "online": false
+    },
+    "FULLY_UPGRADE_ONE_CHAR_CLASS": {
+      "how": "No menu de melhorias, compre todos os níveis de uma das 9 classes. Os três níveis de cada melhoria custam 4, 8 e 12 Blocos Kyber. As melhorias gerais não contam.",
+      "missable": false,
+      "online": false
+    },
+    "FULLY_UPGRADE_ALL_CHAR_CLASSES": {
+      "how": "Compre as 4 melhorias de cada uma das 9 classes. Cada melhoria custa, nos três níveis, 24 Blocos Kyber e 85.000 peças. As melhorias gerais não contam, mas o detector de colecionáveis ajuda a achar os blocos.",
+      "missable": false,
+      "online": false
+    },
+    "COLLECT_EVERY_DATACARD": {
+      "how": "São 19 cartões, só nos planetas. Leve um herói com gancho, um Jedi e um personagem da classe Scavenger. O holoprojetor mostra os que faltam em Extras.",
+      "steps": [
+        "Tatooine: Mos Espa, Mos Eisley e a montanha ao lado da casa de Ben Kenobi.",
+        "Coruscant: Distrito Federal e Distrito Uscru. Jakku: nave cravada na areia de Niima Outpost.",
+        "Mustafar, Geonosis, Kashyyyk e Takodana: um em cada.",
+        "Hoth: vigas do hangar principal. Yavin 4: vigas do hangar do templo. Dagobah: galho a sudeste.",
+        "Bespin: praça central. Endor: setor mais baixo da vila ewok. Crait: escadas à esquerda do pouso.",
+        "Cantonica: sacada na cidade velha. Exegol: escada à esquerda do elevador. Kef Bir: atrás da cabana a oeste."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "COLLECT_ALL_KYBERBRICKS": {
+      "how": "O jogo tem 1.166 blocos: 6 por fase, e o restante em planetas, no espaço e nas naves capitais. Compre rumores com peças para marcar os que faltam no mapa.",
+      "missable": false,
+      "online": false
+    },
+    "COLLECT_ALL_CHARACTERS": {
+      "how": "São 380 personagens. Libere cada um em fases, missões secundárias e desafios e compre com peças no holoprojetor. Deixe para o fim, com os multiplicadores ativos.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_ALL_GALAXY_EVENTS": {
+      "how": "Feche todos os setores, com os Blocos Kyber, personagens, naves e cartões de cada planeta e do espaço. Se a conquista não vier, procure as naves capitais e conclua as provas, porque os guias divergem sobre elas.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_ALL_HUB_RACES": {
+      "how": "São 38 corridas, parte delas no espaço, e todas pedem o tempo de ouro. Acompanhe em Missões > Provas no holoprojetor e repita as que ficaram com prata ou bronze.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_ALL_GALAXY_CHALLENGES": {
+      "how": "São 10 desafios, listados em Missões > Desafios no holoprojetor.",
+      "steps": [
+        "Frosty Rebels, em Hoth; Rebel Net Work, em Endor; Reptile Revealer, em Ajan Kloss.",
+        "Contingency Curioso: leia as 10 placas da cidadela Sith, em Exegol.",
+        "Porg Patrol: 20 porgs. Mouse Droid Hunt: 20 droides de capacete. Where's the Wookiee?: 33 wookiees.",
+        "Space Chaser: destrua 10 naves douradas, em 10 órbitas diferentes.",
+        "The Anti-Trooper: conclua as 12 galerias de tiro.",
+        "Dance in the Cantina: faça 5 pessoas dançarem com o truque mental, após Baba Bar Brawl."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "JEDI_MIND_TRICKS_CANTINA": {
+      "how": "Na cantina de Mos Eisley, em Tatooine, conclua duas missões para encher o salão. Depois, use o truque mental Pânico em uma mesa com cinco pessoas, sem pausa entre elas.",
+      "steps": [
+        "Fale com o Doutor Evazan e conclua No Arm in Asking, que passa por Kashyyyk e Hoth.",
+        "Fale com Ponda Baba e conclua Baba Bar Brawl.",
+        "Troque para um personagem que use a Força.",
+        "Aplique Pânico em todos da mesa; se eles forem derrotados antes, tente a outra mesa."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "RIDE_ALL_CREATURES": {
+      "how": "São 10 criaturas. Aproxime-se e monte quando o ícone aparecer; droides e veículos não contam.",
+      "steps": [
+        "Tatooine: bantha em Jundland Wastes, dewback fora da cantina e ronto no pouso de Mos Eisley.",
+        "Naboo: kaadu na cidade gungan. Cantonica: fathier na praia. Hoth: tauntaun na Base Echo.",
+        "Jakku: luggabeast em Niima Outpost, após a missão secundária de Tuanul Village.",
+        "Episódio II, Petranaki Panic: derrote um geonosiano montado e suba no orray.",
+        "Episódio II, Petranaki Panic: monte no reek depois de vencer as três feras da arena.",
+        "Kef Bir: orbak, durante a missão Untitled Orbak Game, ou na fase Be With Me do Episódio IX."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "EARN_17K_STUDS": {
+      "how": "Obtida ao jogar as primeiras fases de qualquer episódio. Quebre os objetos do cenário para chegar às 17.000 peças mais cedo.",
+      "missable": false,
+      "online": false
+    },
+    "EARN_10B_STUDS": {
+      "how": "Compre os multiplicadores no menu Extras com cartões de dados e ative todos juntos. Depois, destrua os objetos da Cidade das Nuvens montado no Rancor; eles reaparecem quando você volta ao início.",
+      "steps": [
+        "Preços: x2, 1 milhão; x4, 2 milhões; x6, 8 milhões; x8, 48 milhões; x10, 384 milhões.",
+        "Para juntar o primeiro milhão, repita A Bigger Fish, do Episódio I, em Jogo Livre.",
+        "Compre também a melhoria que atrai peças."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "DESTROY_100_TIE_FIGHTERS": {
+      "how": "Repita Stay on Target, última fase do Episódio IV, e atire em todos os caças antes de avançar. As batalhas no espaço livre dos Episódios IV a IX também contam.",
+      "missable": false,
+      "online": false
+    },
+    "DEFEAT_3_ENEMIES_WITH_ONE_FORCE": {
+      "how": "Escolha um vilão com granada, como o General Grievous, e jogue em um grupo de três inimigos. Atirar em recipientes explosivos perto deles também serve.",
+      "missable": false,
+      "online": false
+    },
+    "SHOOT_50_ENEMIES_HATS": {
+      "how": "Com um personagem de blaster, mire na cabeça de clones e stormtroopers. A partir do fim do Episódio III, quase todo inimigo usa capacete.",
+      "missable": false,
+      "online": false
+    },
+    "CREATE_25_REBEL_DISGUISES": {
+      "how": "No hangar de Theed, em Naboo, vista um personagem da classe Herói com as três peças do uniforme. Troque para outro Herói, pegue as peças que caíram e repita 25 vezes.",
+      "steps": [
+        "Vá à sala pequena entre o hangar e a parte externa.",
+        "Quebre os dois cabideiros e o suporte de chapéus: cada um solta uma peça.",
+        "Vista capacete, tronco e pernas com um Herói.",
+        "Troque de Herói pelo menu de personagens e vista as peças de novo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "COMBAT_MULTIPLIER_OF_30": {
+      "how": "Na luta contra Darth Maul, na fase Better Call Maul do Episódio I, acerte golpes em sequência sem parar. Atirar sem pausa nos stormtroopers da primeira fase do Episódio IV também serve.",
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_FAULTYDROID_ON_TATOOINE": {
+      "how": "São 8 missões na aldeia Jawa de Jundland Wastes, e a maioria exige um droide de protocolo, como o C-3PO. Antes, abra a série em Tuanul Village, em Jakku.",
+      "steps": [
+        "Em Tuanul Village, resolva o quebra-cabeça Dodgy Dwellings e conclua Dodginess Manifest.",
+        "Volte à aldeia Jawa e siga a ordem: Probes and Cons, Rodent Retrieval, That Droid is the Pits.",
+        "Continue com Protocol Recall, For OOM the Bell Tolls e Don't Be Afraid of the Dark-Eye.",
+        "Termine com Droids Have Magnitude e Battle Droid Royale."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_ALL_GNK": {
+      "how": "Acompanhe o droide GNK e derrote os inimigos do caminho. Se ele for destruído, a missão recomeça. O General Grievous ajuda nas escoltas com muitos inimigos. Knights of Gonk não conta.",
+      "steps": [
+        "Utapau: Gonk with the Hyperwind. Concluída, libera Geonosis: For the Greater Gonk.",
+        "Kashyyyk: Forest Gonk. Tatooine: Going, Going, Gonk.",
+        "Cantonica: Gonk-stores Paradise. Kef Bir: Gonkwards and Upwards.",
+        "Espaço de Mustafar: The Final Gonk, após as outras seis."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "COMPLETE_FLIGHT_LEVEL_WITHOUT_DYING": {
+      "how": "Jogue Now This is Podracing, do Episódio I, sem bater nos obstáculos indestrutíveis. Se perder a nave, reinicie a fase.",
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://powerpyx.com/lego-star-wars-the-skywalker-saga-trophy-guide-roadmap",
+      "title": "PowerPyx: LEGO Star Wars The Skywalker Saga Trophy Guide & Roadmap"
+    },
+    {
+      "url": "https://www.gamepressure.com/lego-star-wars-the-skywalker-saga/trophiesachievements/z1fa55",
+      "title": "Gamepressure: Trophies / Achievements"
+    },
+    {
+      "url": "https://progameguides.com/lego-star-wars-the-skywalker-saga/what-missables-are-there-in-lego-star-wars-skywalker-saga/",
+      "title": "Pro Game Guides: What missables are there in LEGO Star Wars Skywalker Saga?"
+    },
+    {
+      "url": "https://progameguides.com/lego-star-wars-the-skywalker-saga/list-of-all-19-datacards-in-lego-star-wars-skywalker-saga/",
+      "title": "Pro Game Guides: List of all 19 Datacards"
+    },
+    {
+      "url": "https://progameguides.com/lego-star-wars-the-skywalker-saga/where-to-find-all-gonk-escort-missions-lego-star-wars-skywalker-saga/",
+      "title": "Pro Game Guides: Gonk Escort Missions"
+    },
+    {
+      "url": "https://progameguides.com/lego-star-wars-the-skywalker-saga/all-galaxy-challenges-in-lego-star-wars-skywalker-saga/",
+      "title": "Pro Game Guides: All Galaxy Challenges"
+    },
+    {
+      "url": "https://truesteamachievements.com/a2375981/jedi-business-achievement",
+      "title": "TrueSteamAchievements: Jedi Business"
+    },
+    {
+      "url": "https://truesteamachievements.com/a2375991/gonk-achievement",
+      "title": "TrueSteamAchievements: GONK!"
+    },
+    {
+      "url": "https://trophieshunter.com/games/lego-star-wars-the-skywalker-saga-ps5/achievements/a-little-short-for-a-stormtrooper",
+      "title": "TrophiesHunter: A little short for a Stormtrooper"
+    },
+    {
+      "url": "https://trophieshunter.com/games/lego-star-wars-the-skywalker-saga-ps5/achievements/hey-what-are-you-trying-to-push-on-us",
+      "title": "TrophiesHunter: Hey, what are you trying to push on us?"
+    },
+    {
+      "url": "https://gamingbolt.com/lego-star-wars-the-skywalker-saga-guide-all-datacard-locations-and-what-they-unlock",
+      "title": "GamingBolt: All Datacard Locations and What They Unlock"
+    },
+    {
+      "url": "https://screenrant.com/lego-star-wars-skywalker-saga-best-skills-unlock/",
+      "title": "Screen Rant: Best Skills to Unlock First"
+    },
+    {
+      "url": "https://platget.com/guides/lego-star-wars-the-skywalker-saga-trophy-guide",
+      "title": "PlatGet: LEGO Star Wars: The Skywalker Saga Trophy Guide"
+    },
+    {
+      "url": "https://trophieshunter.com/games/lego-star-wars-the-skywalker-saga-ps5/achievements/see-you-around-kid",
+      "title": "TrophiesHunter: See you around, kid"
+    },
+    {
+      "url": "https://www.gamepressure.com/lego-star-wars-the-skywalker-saga/list-of-all-secrets-and-collectibles/z5fa59",
+      "title": "Gamepressure: All secrets and collectibles"
+    }
+  ]
+}

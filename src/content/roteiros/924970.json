@@ -1,0 +1,764 @@
+{
+  "appId": 924970,
+  "name": "Back 4 Blood",
+  "updatedAt": "2026-12-28",
+  "summary": "São 93 conquistas, 38 delas ligadas às três expansões, em cerca de 115 horas. Não há conquistas perdíveis, porque qualquer missão pode ser repetida. O mais difícil é concluir os Atos 5 e 6 em Sem Esperança, e o mais demorado são os 53.600 abates.",
+  "playthroughs": null,
+  "estHours": 115,
+  "stages": [
+    {
+      "title": "Campanha em Recruta",
+      "body": "Jogue os Atos 1 a 4 em Recruta, sozinho com bots ou em grupo. Monte um baralho cedo e troque de sentinela a cada missão. Faça as ações de equipe conforme surgirem.",
+      "achievements": [
+        "Achievement_GrabBag_001",
+        "Achievement_GrabBag_016",
+        "Achievement_GrabBag_012",
+        "Achievement_Campaign_001",
+        "Achievement_Campaign_002",
+        "Achievement_Campaign_003",
+        "Achievement_Campaign_004",
+        "Achievement_Campaign_005",
+        "Achievement_Campaign_008",
+        "Achievement_Campaign_009",
+        "Achievement_Campaign_010",
+        "Achievement_Campaign_012",
+        "Achievement_Campaign_011",
+        "Achievement_Campaign_015",
+        "Achievement_Campaign_017",
+        "Achievement_Campaign_021",
+        "Achievement_GrabBag_003",
+        "Achievement_GrabBag_004",
+        "Achievement_GrabBag_005",
+        "Achievement_GrabBag_006"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Segredos dos Atos 1 a 4",
+      "body": "Procure a caveira dourada de cada capítulo e interaja com ela. São dez, uma por capítulo. A seleção de capítulo permite voltar a qualquer missão.",
+      "achievements": [
+        "Achievement_GrabBag_002",
+        "Achievement_GrabBag_028",
+        "Achievement_GrabBag_029",
+        "Achievement_GrabBag_030",
+        "Achievement_GrabBag_031",
+        "Achievement_GrabBag_032",
+        "Achievement_GrabBag_033",
+        "Achievement_GrabBag_034",
+        "Achievement_GrabBag_035",
+        "Achievement_GrabBag_036"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Desafios de combate",
+      "body": "Escolha a missão indicada em cada conquista e jogue em Recruta. As exceções são o destruidor com armadura e o obuseiro, que pedem dificuldade maior.",
+      "achievements": [
+        "Achievement_GrabBag_023",
+        "Achievement_GrabBag_018",
+        "Achievement_GrabBag_017",
+        "Achievement_GrabBag_010",
+        "Achievement_GrabBag_013",
+        "Achievement_GrabBag_020",
+        "Achievement_GrabBag_021",
+        "Achievement_Enemy_003",
+        "Achievement_Enemy_015",
+        "Achievement_Enemy_016",
+        "Achievement_Enemy_017",
+        "Achievement_Weapon_009",
+        "Achievement_Weapon_011",
+        "Achievement_Weapon_012",
+        "Achievement_Weapon_017",
+        "Achievement_PvP_004"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Veterano e Pesadelo",
+      "body": "Suba a dificuldade ato por ato. Em Pesadelo, cada missão concluída fica registrada, então repita somente a que falhou. No modo solo, os bots dividem o cobre com você. Jogadores relatam missões que não contaram: espere cerca de um minuto antes de sair e confira se ela ficou registrada.",
+      "achievements": [
+        "Achievement_Campaign_006",
+        "Achievement_Campaign_013",
+        "Achievement_Campaign_018",
+        "Achievement_Campaign_022",
+        "Achievement_Campaign_007",
+        "Achievement_Campaign_014",
+        "Achievement_Campaign_019",
+        "Achievement_Campaign_023"
+      ],
+      "warnings": [
+        "Conclua Recruta, Veterano e Pesadelo antes de jogar os Atos 1 a 4 em Sem Esperança. Jogadores relatam que essa dificuldade não libera as conquistas das menores."
+      ]
+    },
+    {
+      "title": "Túneis do Terror",
+      "body": "Ative as colmeias ao criar a campanha e repita a primeira missão do Ato 3 até aparecer uma entrada. O tipo de colmeia é aleatório.",
+      "achievements": [
+        "Achievement_DLC1_001",
+        "Achievement_DLC1_002",
+        "Achievement_DLC1_003",
+        "Achievement_DLC1_004",
+        "Achievement_DLC1_005",
+        "Achievement_DLC1_006",
+        "Achievement_DLC1_007",
+        "Achievement_DLC1_008",
+        "Achievement_DLC1_009",
+        "Achievement_DLC1_010",
+        "Achievement_DLC1_011",
+        "Achievement_DLC1_012"
+      ],
+      "warnings": [
+        "Nas colmeias não há como voltar depois de uma descida. Pegue o segredo antes de avançar."
+      ]
+    },
+    {
+      "title": "Atos 5 e 6",
+      "body": "Conclua cada ato em Recruta e obtenha os segredos e os abates especiais. Depois jogue os dois em Sem Esperança. Nestes atos, a dificuldade maior também libera as menores.",
+      "achievements": [
+        "Achievement_DLC2_001",
+        "Achievement_DLC2_002",
+        "Achievement_DLC2_003",
+        "Achievement_DLC2_004",
+        "Achievement_DLC2_005",
+        "Achievement_DLC2_006",
+        "Achievement_DLC2_007",
+        "Achievement_DLC2_008",
+        "Achievement_DLC2_009",
+        "Achievement_DLC2_011",
+        "Achievement_DLC2_012",
+        "Achievement_DLC2_013",
+        "Achievement_DLC2_014",
+        "Achievement_DLC3_001",
+        "Achievement_DLC3_002",
+        "Achievement_DLC3_003",
+        "Achievement_DLC3_004",
+        "Achievement_DLC3_005",
+        "Achievement_DLC3_006",
+        "Achievement_DLC3_007",
+        "Achievement_DLC3_011",
+        "Achievement_DLC3_012",
+        "Achievement_DLC3_013"
+      ],
+      "warnings": []
+    },
+    {
+      "title": "Julgamento do Verme e abates",
+      "body": "Jogue o modo Julgamento do Verme para a pontuação e o modificador. Feche a lista com os abates de carreira.",
+      "achievements": [
+        "Achievement_DLC3_008",
+        "Achievement_DLC3_009",
+        "Achievement_DLC3_010",
+        "Achievement_Enemy_001"
+      ],
+      "warnings": []
+    }
+  ],
+  "achievements": {
+    "Achievement_GrabBag_001": {
+      "how": "Desbloqueada logo no início, ao concluir a primeira missão da campanha.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_016": {
+      "how": "Em Forte Hope, convide um jogador para o seu grupo e espere ele aparecer no acampamento.",
+      "missable": false,
+      "online": true
+    },
+    "Achievement_GrabBag_012": {
+      "how": "Conclua uma missão para ganhar pontos de abastecimento. Em Forte Hope, gaste-os nas Linhas de Suprimento, com a Chenda.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_001": {
+      "how": "Conclua as missões do primeiro capítulo do Ato 1, de Resurgence até The Crossing.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_002": {
+      "how": "Conclua o segundo capítulo do Ato 1, que inclui A Clean Sweep, Book Worms e Bar Room Blitz.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_003": {
+      "how": "Conclua o terceiro capítulo do Ato 1, que inclui a missão Special Delivery.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_004": {
+      "how": "Conclua o último capítulo do Ato 1, que inclui Hell's Bells, Abandoned e The Sound of Thunder. Guarde bombas caseiras para as hordas sem fim.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_005": {
+      "how": "Conclua os quatro capítulos do Ato 1 em Recruta. As missões podem ser feitas em sessões separadas.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_008": {
+      "how": "Conclua o primeiro capítulo do Ato 2, que começa em A Call to Arms.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_009": {
+      "how": "Conclua o segundo capítulo do Ato 2, que inclui a missão Hinterland.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_010": {
+      "how": "Conclua o último capítulo do Ato 2, encerrado pela missão Grave Danger, no cemitério.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_012": {
+      "how": "Conclua os três capítulos do Ato 2 em Recruta: O Arsenal, Plano B e Jó 10:22.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_011": {
+      "how": "Conclua o primeiro capítulo do Ato 3, que começa em Farther Afield e inclui Garden Party e T-5.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_015": {
+      "how": "Conclua o segundo capítulo do Ato 3, que inclui Making the Grade, na escola.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_017": {
+      "how": "Conclua os dois capítulos do Ato 3 em Recruta: Vizinhança do Dr. Rogers e Remanescente.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_021": {
+      "how": "Derrote A Abominação, única missão do Ato 4, em Recruta.",
+      "steps": [
+        "Fase 1: espere cada tentáculo bater no chão e atire na boca aberta.",
+        "Fase 2: atire nos dois pontos fracos da boca enquanto ela ruge.",
+        "Fase 3: persiga o chefe e destrua os pontos do corpo antes do fim do tempo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_003": {
+      "how": "Fique ao lado de um companheiro caído e segure o comando de reviver. Com bots também surge a oportunidade.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_004": {
+      "how": "Use uma bandagem ou um kit médico em um companheiro ferido. A Doc também pode aplicar um curativo sem gastar item, uma vez por missão.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_005": {
+      "how": "Abra o inventário e largue munição de um tipo que o companheiro usa. Ele precisa recolher.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_006": {
+      "how": "Quando um contagiado prender um companheiro em um casulo, corra até ele e golpeie o casulo com ataque corpo a corpo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_002": {
+      "how": "Na missão The Crossing, chegue à balsa depois da ponte. Desça um nível pela escada mais próxima, siga pela parede direita e abra a maleta no contêiner avermelhado.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_028": {
+      "how": "Na missão Book Worms, entre no prédio Haven Apartments pelo porão e suba ao primeiro andar. A caveira está no escritório em frente à escada, sob a mesa com o laptop.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_029": {
+      "how": "Na missão Special Delivery, pare diante do refúgio final. Suba na caçamba ao lado do contêiner vermelho e pule pelas pilhas de paletes até a caveira.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_030": {
+      "how": "Na missão Hell's Bells, na floresta com névoa antes do galpão, suba o morro de pedra perto da cabana de madeira. A caveira está nos arbustos, junto à árvore mais alta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_031": {
+      "how": "Na missão A Call to Arms, saia do estacionamento pela extrema direita, desça para a rua e vire à esquerda. A caveira está no galinheiro ao lado da horta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_032": {
+      "how": "Na missão Hinterland, desça a cachoeira e vire-se para ela, na passagem com a ponte em arco. A caveira está dentro da queda d'água.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_033": {
+      "how": "Na missão Grave Danger, saia do refúgio e vá ao cemitério à direita. Entre na cripta aberta do canto direito, ao fundo. A caveira está à esquerda da porta, ao lado de uma tartaruga de pelúcia.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_034": {
+      "how": "Na missão Garden Party, atravesse o labirinto até a escada da mansão. Em vez de subir, siga pelo caminho curto de cerca viva ao lado. A caveira está em uma taça de pedra.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_035": {
+      "how": "Na missão Making the Grade, suba ao telhado da escola e siga pelo lado direito. Atrás dos dutos de metal há uma barraca azul e amarela com a caveira.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_036": {
+      "how": "Na fase 3 de A Abominação, cruze a ponte estreita de carne e pegue o primeiro caminho à direita. A caveira está em uma fenda da parede, no fim. Há limite de tempo, então vá direto.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_023": {
+      "how": "Na missão Resurgence, chegue à zona de construção e use o comando de interagir na escada. Desça segurando para a frente e não pule.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_018": {
+      "how": "Jogue Resurgence, a primeira missão, em Recruta e sem carta de corrupção que traga delatores. Corra até o refúgio sem tocar em aves, carros com alarme e portas com alarme.",
+      "steps": [
+        "Use um baralho com cartas de velocidade e vigor.",
+        "Contorne os bandos de aves e os carros piscando.",
+        "Não atire em fedidos perto de você.",
+        "Feche a porta do refúgio."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_017": {
+      "how": "Em Resurgence, em Recruta e modo offline, chegue ao refúgio sem matar ninguém. Os abates dos bots não contam.",
+      "steps": [
+        "Escolha cartas de vida e velocidade.",
+        "Não atire nem use ataque corpo a corpo.",
+        "Se for cercado, pare e deixe os bots limparem a área.",
+        "Feche a porta do refúgio."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_010": {
+      "how": "Escolha uma missão curta em Recruta, como Resurgence, e avance junto do grupo. Se alguém cair, reinicie a missão.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_013": {
+      "how": "Conclua uma missão com cada um dos oito: Holly, Evangelo, Mom, Walker, Hoffman, Doc, Jim e Karlee. Os quatro últimos são liberados na primeira metade do Ato 1. Use uma missão curta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_020": {
+      "how": "Tenha 25 cartas ativas na mesma campanha. O baralho completo de 15 já começa ativo, então faltam 10.",
+      "steps": [
+        "Monte um baralho que renda mais cobre.",
+        "Pegue as maletas de cartas espalhadas pelos mapas e compre as fechadas.",
+        "Começar em uma missão mais avançada dá escolhas extras de cartas.",
+        "Se não aparecer na hora, volte a Forte Hope."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_GrabBag_021": {
+      "how": "Na missão Bar Room Blitz, em Recruta, cerque a jukebox com arame farpado e defenda-a até o fim da música.",
+      "steps": [
+        "Compre arame farpado no refúgio.",
+        "Recolha munição e coquetéis Molotov antes de ligar a jukebox.",
+        "Fique perto dela, entre as entradas.",
+        "Mate primeiro os contagiados grandes e os que explodem."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Enemy_003": {
+      "how": "Em Recruta, elimine o delator com uma granada de fragmentação ou com arma silenciada antes do grito. Procure os de pescoço vermelho: os mutantes, de pescoço cinza, sempre alertam a horda.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Enemy_015": {
+      "how": "Em A Clean Sweep, no Ato 1, jogue em Pesadelo: um destruidor monstruoso surge perto do posto de gasolina, no começo da missão. Em dificuldades menores, ele só surge por sorteio.",
+      "steps": [
+        "Atire na placa do peito, no lado esquerdo superior.",
+        "Quebre as placas externas das duas coxas.",
+        "Quebre a placa das costas, no ombro direito.",
+        "Sem armadura, concentre o fogo até matá-lo."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Enemy_016": {
+      "how": "Atraia um destruidor para perto de barris vermelhos ou botijões e deixe que ele acerte o explosivo no ataque. Em A Clean Sweep, no Ato 1, faça isso junto à porta da garagem.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Enemy_017": {
+      "how": "Em The Sound of Thunder, no Ato 1, jogue em Veterano ou Pesadelo. Dispare o obuseiro quando o ogro sair da caverna. Vale para todo o grupo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Weapon_009": {
+      "how": "Deixe-se derrubar com um companheiro por perto e golpeie os contagiados que chegarem perto. Peça para ele atrair mais até você, até somar 15 abates.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Weapon_011": {
+      "how": "Jogue com a Holly ou o Evangelo e um baralho de corpo a corpo. Em uma missão com horda, elimine 50 contagiados com a arma branca e chegue ao refúgio.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Weapon_012": {
+      "how": "Mate um de cada: Snitcher, Sleeper, Bruiser, Tallboy, Crusher, Stinger, Stalker, Hocker, Reeker, Exploder e Retch. Os tipos variam por partida, então a lista se completa ao longo da campanha.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Weapon_017": {
+      "how": "Na missão A Handy Man, no Ato 2, recolha o braço do Bob e use-o como arma branca. Dispare o alarme de um carro para chamar uma horda e elimine 10. Um jogador por vez pode carregá-lo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_PvP_004": {
+      "how": "No modo Enxame, crie uma partida privada com um amigo, um contra um. Vence quem ganhar 2 de 3 rodadas, sobrevivendo mais tempo como sentinela.",
+      "steps": [
+        "Escolha Enxame e servidor privado.",
+        "Passe o código ao amigo.",
+        "Combinem que ele não resista nas suas rodadas."
+      ],
+      "missable": false,
+      "online": true
+    },
+    "Achievement_Campaign_006": {
+      "how": "Conclua todas as missões do Ato 1 em Veterano. Quem já tem um baralho pronto pode ir direto a Pesadelo, que também conta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_013": {
+      "how": "Conclua todas as missões do Ato 2 em Veterano ou Pesadelo. Leve kit de ferramentas para abrir as salas de suprimentos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_018": {
+      "how": "Conclua todas as missões do Ato 3 em Veterano ou Pesadelo. Priorize melhorias de equipe com o cobre.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_022": {
+      "how": "Derrote A Abominação em Veterano. Leve uma metralhadora leve ou fuzil com dano a pontos fracos e guarde bombas caseiras para a fase 3.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_007": {
+      "how": "Conclua o Ato 1 em Pesadelo. No modo solo, um baralho de corpo a corpo com a Holly é a opção mais segura.",
+      "steps": [
+        "Entre em cada missão com cerca de 1.000 de cobre.",
+        "Compre sempre o kit de ferramentas.",
+        "Marque os armários médicos para os bots se curarem.",
+        "Guarde bombas caseiras para Bad Seeds, Abandoned e The Sound of Thunder.",
+        "Se falhar, repita somente a missão perdida."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_014": {
+      "how": "Conclua o Ato 2 em Pesadelo. Mantenha o baralho do Ato 1 e troque as cartas de velocidade de uso por vigor e movimento.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_019": {
+      "how": "Conclua o Ato 3 em Pesadelo. Na missão T-5, continue em movimento e evite ficar cercado. Cartas de vigor e velocidade ajudam.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Campaign_023": {
+      "how": "Derrote A Abominação em Pesadelo com Walker ou Jim e um baralho de dano a pontos fracos e recarga.",
+      "steps": [
+        "Atire agachado e destrua os tentáculos quando abrirem a boca.",
+        "Jogue granadas na boca dos tentáculos para terminar antes.",
+        "Na fase 2, fique entre os tentáculos e longe da mordida.",
+        "Na fase 3, use bombas caseiras para afastar os contagiados e não encoste no chefe."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_001": {
+      "how": "Chegue à saída das 7 colmeias. Vale qualquer saída, mesmo que só um companheiro alcance.",
+      "steps": [
+        "São elas: Abaixo de 300, Fluxo Sanguíneo, Ninho da Prole, Fossa Cáustica, Passagens Submersas, O Corte e O Criadouro.",
+        "Anote cada uma ao ver a tela de conclusão.",
+        "O Criadouro fica dentro de outra colmeia, em uma entrada vermelha aleatória.",
+        "Se faltar uma, repita Farther Afield, no Ato 3."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_002": {
+      "how": "Abra os baús brancos das colmeias até encontrar uma arma lendária e mate um contagiado com ela. O Criadouro tem dois baús. Com a Tala, baús desse tipo surgem em todos os mapas.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_003": {
+      "how": "Em uma colmeia, pegue um Totem de Caveira, que ocupa o lugar da arma principal, e carregue-o até a saída. Trocar de arma derruba o totem.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_004": {
+      "how": "Pegue um Totem de Caveira na colmeia e golpeie 10 contagiados com ele na mão. Jogue em Recruta e cumpra esta junto com Mestre dos Totens.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_005": {
+      "how": "Dê o golpe final em um de cada contagiado deformado: Ripper, Urchin e Shredder, reconhecidos pelos espinhos. Podem surgir em qualquer mapa; cartas de corrupção aumentam a chance.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_006": {
+      "how": "O Criadouro só aparece dentro de outra colmeia. Na sala do coração vermelho, suba pelo tentáculo à esquerda, acima da pequena cachoeira. A caveira está no topo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_007": {
+      "how": "Na área central, agache e passe pela teia à esquerda. Na sala seguinte, suba a rampa à direita e pule para a borda acima da entrada.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_008": {
+      "how": "Perto do fim, depois das duas saídas, há uma sala com um buraco no centro. Suba a rampa em volta e olhe para baixo pela borda: a caveira está na lateral.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_009": {
+      "how": "Saia da área inicial e suba nos tentáculos acima da sala grande. A caveira está em um monte à direita do centro e exige alguns saltos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_010": {
+      "how": "Desça ao nível mais baixo, onde ficam as engrenagens grandes. A caveira está perto do carrinho de mina, sob o ninho opcional do andar de cima.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_011": {
+      "how": "Desça o primeiro escorregador de água e vire à esquerda. Suba pelas pedras até a área acima do escorregador. A caveira está na borda, ao lado do buraco.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC1_012": {
+      "how": "Desça o escorregador de água ao lado da primeira saída e vire à esquerda. Suba duas pedras, agache sob a teia vermelha e siga até a borda acima da saída.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_001": {
+      "how": "Conclua as seis missões do Ato 5 em Recruta. Atire de longe em armadilhas de urso e fios de disparo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_002": {
+      "how": "Conclua as seis missões do Ato 5 em Veterano ou superior. Concluir em Sem Esperança também libera esta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_003": {
+      "how": "Conclua as seis missões do Ato 5 em Pesadelo ou superior. Concluir em Sem Esperança também libera esta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_004": {
+      "how": "Conclua as seis missões do Ato 5 em Sem Esperança. O modo solo offline com baralho de corpo a corpo é o mais indicado.",
+      "steps": [
+        "Compre kit de ferramentas e granadas de luz em cada refúgio.",
+        "Procure cobre e cartas no mapa inteiro.",
+        "Mate Slashers e Tallboys à distância.",
+        "Use as colmeias para pular trechos difíceis.",
+        "Se o seu personagem morrer com um bot vivo, saia da partida: você volta à mesma missão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_005": {
+      "how": "Na missão In The Depths, perto do refúgio final, exploda o bloqueio dos trilhos com o carrinho de mina. A caveira está no beco sem saída da bifurcação à esquerda.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_006": {
+      "how": "Compre ou encontre um Chamariz (Bait Jar) e jogue-o direto em um Jorra-pus, inimigo comum no Ato 5. Acertar o chão ao lado não conta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_007": {
+      "how": "Na terceira missão do Ato 5, Where Me Flock's Chained, encontre as garras de ferro e mate um Esfolador antes dos bots.",
+      "steps": [
+        "Verifique a loja e as salas próximas ao refúgio.",
+        "Se não houver garras, recomece a missão.",
+        "Suba a escada e exploda a porta do topo, onde os Esfoladores costumam surgir."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_008": {
+      "how": "Na segunda missão do Ato 5, To The Den of Evil, pegue o fuzil de precisão no baú do barco. Os Atiradores atacam assim que você deixa a cabana.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_009": {
+      "how": "Na segunda missão do Ato 5, em Recruta, procure o arco nas construções com a carta Weapon Scavenger e um kit de ferramentas. Duas Anciãs aparecem sempre no fim da missão.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_011": {
+      "how": "No começo do Ato 5, em Recruta, compre uma granada de fumaça. Deixe os contagiados levarem sua vida ao estado crítico e jogue a granada nos próprios pés.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_012": {
+      "how": "Em To The Den of Evil, no Ato 5, jogue offline com a Karlee, que vê as armadilhas em vermelho. Pule por cima de uma armadilha de urso. Jogadores relatam que online pode falhar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_013": {
+      "how": "Repita a segunda missão do Ato 5 em Recruta, com cartas de velocidade, e leve as sacolas até o refúgio. São 11 no total, e vale também se outro membro do grupo carregar.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC2_014": {
+      "how": "Use a carta Food Scavenger e recolha cinco alimentos diferentes na mesma missão, como cereal, pêssego, vagem, pasta de amendoim e barra de proteína. A carta de corrupção Ravenous espalha comida pelo mapa.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_001": {
+      "how": "Conclua todas as missões do Ato 6 em Recruta. Na última, use os lançadores LAW espalhados pela arena contra O Arauto do Apocalipse.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_002": {
+      "how": "Conclua todas as missões do Ato 6 em Veterano ou superior. Concluir em Sem Esperança também libera esta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_003": {
+      "how": "Conclua todas as missões do Ato 6 em Pesadelo ou superior. Concluir em Sem Esperança também libera esta.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_004": {
+      "how": "Conclua todas as missões do Ato 6 em Sem Esperança. A opção mais citada é o modo solo com a Tala e o arco.",
+      "steps": [
+        "Use cartas de recarga, vigor e precisão.",
+        "Procure nos baús brancos o acessório Grim Reaper para o arco.",
+        "Recolha o cobre deixado pelos bots.",
+        "Contra o chefe final, fique longe e acerte o peito com o LAW.",
+        "Saia da partida antes da derrota total para repetir só a missão."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_005": {
+      "how": "Na missão Grim Discovery, chegue à exposição do dinossauro gigante. A caveira está entre as pedras atrás do T-Rex. Verifique também o lado esquerdo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_006": {
+      "how": "Na última missão do Ato 6, reduza a vida de O Arauto do Apocalipse até o terceiro segmento com qualquer arma e dê o último tiro com o LAW. Só vale para quem acerta o golpe final.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_007": {
+      "how": "Fique em chamas e acerte um contagiado com o lança-chamas ao mesmo tempo.",
+      "steps": [
+        "Procure o lança-chamas nas caixas laranja trancadas ou comece a missão com a carta de corrupção Razor Worms.",
+        "Compre um coquetel Molotov.",
+        "Perto de um contagiado, jogue o Molotov nos próprios pés e dispare."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_011": {
+      "how": "Mate um de cada variação de Viveiro (Sentinel): a comum, Lobber, Swarmer e Wailer. Elas surgem ao acaso, e o tiro final precisa ser seu.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_012": {
+      "how": "Na última missão do Ato 6, em Recruta, derrote O Arauto do Apocalipse só com as suas armas. Não recolha nem dispare nenhum LAW, e avise o grupo.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_013": {
+      "how": "Na última missão do Ato 6, em Recruta, use a carta Food Scavenger. Memorize onde há comida no caminho, pegue o primeiro LAW e volte para atirar em um dos alimentos.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_008": {
+      "how": "No menu de jogo, escolha Julgamento do Verme e inicie a primeira missão.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_009": {
+      "how": "Some 100.000 pontos em uma sequência de até quatro mapas. Aumente os modificadores de jogador, cumpra o objetivo opcional e recolha os colecionáveis que emitem risadas. Não é preciso terminar os quatro mapas.",
+      "missable": false,
+      "online": false
+    },
+    "Achievement_DLC3_010": {
+      "how": "Conclua um único mapa com modificador um pouco acima de x20. Há relatos de que o valor exato não libera.",
+      "steps": [
+        "Nos três primeiros mapas, use poucos modificadores e acumule cobre.",
+        "No quarto, suba Jogador e Contagiados ao máximo.",
+        "Complete com Horda e Dificuldade até passar de x20.",
+        "Você tem 90 segundos para configurar."
+      ],
+      "missable": false,
+      "online": false
+    },
+    "Achievement_Enemy_001": {
+      "how": "São 53.600 abates somando toda a carreira. Repita em Recruta uma missão com horda sem fim depois de terminar o resto.",
+      "steps": [
+        "The Road to Hell, no Ato 3: defenda o corredor da horda infinita.",
+        "T-5, no Ato 3: cerque a sala com arame farpado e segure a horda.",
+        "The Crossing, no Ato 1, também rende milhares por hora.",
+        "Não feche a porta do refúgio: isso encerra a missão."
+      ],
+      "missable": false,
+      "online": false
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.yekbot.com/game/back-4-blood/",
+      "title": "Yekbot: 100% Back 4 Blood Achievement Guide"
+    },
+    {
+      "url": "https://trophieshunter.com/games/back-4-blood-ps4",
+      "title": "TrophiesHunter: Back 4 Blood"
+    },
+    {
+      "url": "https://www.dbltap.com/posts/back-4-blood-secret-locations-guide-where-to-find-the-10-golden-skulls-01fj2xd5qh3m",
+      "title": "DBLTAP: Where to Find the 10 Golden Skulls"
+    },
+    {
+      "url": "https://attackofthefanboy.com/guides/back-4-blood-golden-skull-locations/",
+      "title": "Attack of the Fanboy: Golden Skull Locations"
+    },
+    {
+      "url": "https://www.gamepur.com/guides/all-secret-golden-skull-trophy-locations-in-back-4-blood",
+      "title": "Gamepur: All secret golden skull locations"
+    },
+    {
+      "url": "https://gamesfuze.com/locations/back-4-blood-tunnels-of-terror-all-secrets-locations/",
+      "title": "GamesFuze: Tunnels of Terror Secrets"
+    },
+    {
+      "url": "https://www.gamepur.com/guides/apocalypse-pacifist-achievement-trophy-guide-in-back-4-blood",
+      "title": "Gamepur: Apocalypse Pacifist guide"
+    },
+    {
+      "url": "https://www.trueachievements.com/game/Back-4-Blood/dlc",
+      "title": "TrueAchievements: Back 4 Blood DLC Achievements"
+    },
+    {
+      "url": "https://progameguides.com/back-4-blood/how-to-get-the-breakfest-achievement-in-back-4-blood/",
+      "title": "Pro Game Guides: Breakfest Achievement"
+    },
+    {
+      "url": "https://progameguides.com/back-4-blood/how-to-get-the-brute-force-achievement-in-back-4-blood/",
+      "title": "Pro Game Guides: Brute Force Achievement"
+    },
+    {
+      "url": "https://steamcommunity.com/app/924970/discussions/0/3765607455776059591",
+      "title": "Comunidade Steam: conquistas no modo offline"
+    }
+  ]
+}

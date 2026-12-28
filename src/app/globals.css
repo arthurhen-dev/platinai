@@ -697,36 +697,81 @@ html:has([data-overlay]) body::before {
 [data-theme="fliperama"] .nums .display {
   letter-spacing: 0.01em;
 }
-/* Com o controle ou as setas, o foco precisa aparecer do outro lado da sala. */
-[data-pad] :focus {
-  outline: 3px solid var(--color-cta);
-  outline-offset: 4px;
+/* ───── Escolhido com o controle ─────
+ * Sem contorno: o botão cresce um pouco, clareia e irradia luz, como nos consoles.
+ * `data-vez`, `--cresce` e as folgas vêm de `lift`, em focus.ts. `--luz-*` são as cores de cada tema.
+ * "caixa" já tem fundo ou espaço próprio. "solta" é linha ou texto sem nada em volta: ganha folga sem sair do lugar. "texto" é o mesmo, no meio de uma frase.
+ */
+:root {
+  /* Junto do botão, longe dele, e sobre ele. */
+  --luz-perto: color-mix(in srgb, var(--color-cta) 52%, transparent);
+  --luz-longe: color-mix(in srgb, var(--color-blue) 80%, transparent);
+  --luz-sobre: color-mix(in srgb, var(--color-blue) 38%, transparent);
 }
-/* Opção de tema ou de controle é um campo escondido: o contorno vai no cartão em volta dele. */
+[data-pad] :focus,
 [data-pad] label:has(> input.sr-only:focus) {
-  outline: 3px solid var(--color-cta);
-  outline-offset: 4px;
-}
-/* Link que ocupa a linha toda: o contorno também. */
-[data-pad] [data-estica]:focus {
   outline: none;
 }
-[data-pad] [data-linha]:has([data-estica]:focus) {
-  outline: 3px solid var(--color-cta);
-  outline-offset: -1px;
-  border-radius: var(--radius-md);
+[data-pad] [data-vez] {
+  transition:
+    scale 220ms var(--ease-arrive),
+    box-shadow 220ms ease-out,
+    background-color 150ms,
+    border-color 150ms,
+    color 150ms;
 }
-/* Contorno de botão, filtro e opção: chega de fora e se ajusta ao que foi escolhido. */
-@keyframes ring-in {
-  from {
-    outline-color: transparent;
-    outline-offset: 0.875rem;
+[data-pad] [data-vez]:is(:focus, :has(> input.sr-only:focus), :has([data-estica]:focus)) {
+  z-index: 5;
+  outline: none;
+  scale: var(--cresce);
+  border-color: transparent;
+  box-shadow:
+    inset 0 0 0 100vmax var(--luz-sobre),
+    0 0 0.75rem 0 var(--luz-perto),
+    0 0 2.25rem 0.375rem var(--luz-longe);
+  &:is([data-vez="solta"], [data-vez="texto"]) {
+    margin: var(--m-top) var(--m-right) var(--m-bottom) var(--m-left);
+    padding: var(--p-top) var(--p-right) var(--p-bottom) var(--p-left);
+    border-radius: var(--radius-md);
+    text-decoration-color: transparent;
+  }
+  &[data-vez="texto"] {
+    display: inline-block;
+  }
+  /* Linha de canto reto: acesa, arredonda como o resto. */
+  &[data-reta] {
+    border-radius: var(--radius-sm);
+  }
+  /* O que já é claro ou colorido não recebe outra cor por cima. */
+  &:is([data-botao="primary"], [aria-pressed="true"], [aria-current="page"], [role="switch"], :has(> input:checked), input, select, textarea) {
+    --luz-sobre: transparent;
+  }
+  &:is(a, button):not([data-botao="primary"], [data-botao="danger"], [aria-pressed="true"], [aria-current="page"]) {
+    color: var(--color-ink);
   }
 }
-[data-controle] :focus,
-[data-controle] label:has(> input.sr-only:focus),
-[data-controle] [data-linha]:has([data-estica]:focus) {
-  animation: ring-in 240ms var(--ease-arrive);
+/* O campo cresce por cima da lupa que fica dentro dele. */
+[data-pad] :has(> input[data-vez]:focus) > svg {
+  z-index: 6;
+}
+/* Gráfico: a moldura dele acende, e não o desenho. */
+[data-pad] figure > div:has(svg:focus) {
+  overflow: visible;
+  border-radius: var(--radius-md);
+  box-shadow:
+    0 0 0.75rem 0 var(--luz-perto),
+    0 0 2.25rem 0.375rem var(--luz-longe);
+}
+/* Painel de cantos redondos corta o que passa da borda. Com um item escolhido dentro dele, a luz pode sair. */
+[data-pad] :is(.overflow-hidden, .desk-panel):has(> * > [data-vez]:focus, > [data-vez]:focus, > * > * > [data-vez]:focus, summary[data-vez]:focus) {
+  overflow: visible;
+}
+/* Sem cores próprias, o Windows não mostra a luz. */
+@media (forced-colors: active) {
+  [data-pad] [data-vez]:is(:focus, :has(> input.sr-only:focus), :has([data-estica]:focus)) {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
 
 /* ───── Jogo escolhido com o controle ─────
@@ -964,18 +1009,13 @@ main:has([data-vazio]) [data-volta] {
 [data-linha="jogo"] {
   transition:
     opacity 320ms ease-out,
-    translate 260ms var(--ease-out),
+    scale 260ms var(--ease-arrive),
+    box-shadow 260ms ease-out,
     background-color 200ms;
 }
 [data-pad] [data-linha="jogo"]:has([data-estica]:focus) {
-  translate: 0.375rem 0;
-  outline: none;
   border-radius: var(--radius-lg);
-  border-color: transparent;
   background: var(--lit);
-  animation: none;
-  transition-duration: 420ms;
-  transition-timing-function: var(--ease-arrive);
   & .salta {
     scale: 1.3;
     transition-duration: 460ms;

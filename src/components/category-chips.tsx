@@ -13,7 +13,7 @@ export function CategoryChips({ items, active }: { items: { slug: string; name: 
   // A escolhida nunca some, mesmo quando está entre as guardadas.
   const shown = all ? items : items.filter((s, i) => i < FIRST || s.slug === active);
   return (
-    <nav aria-label="Categorias" className={cn("mt-6 flex gap-2 sm:flex-wrap", all ? "flex-wrap" : "scroll-hide -mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0")}>
+    <nav aria-label="Categorias" className={cn("mt-6 flex gap-2 sm:flex-wrap", all ? "flex-wrap" : "scroll-hide -mx-4 overflow-x-auto px-4 sm:mx-0 sm:overflow-visible sm:px-0")}>
       {shown.map((s) => (
         <Link key={s.slug} href={s.slug ? `/explorar?categoria=${s.slug}` : "/explorar"} aria-current={s.slug === active ? "page" : undefined} className="chip">
           {s.name}

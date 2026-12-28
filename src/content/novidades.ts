@@ -18,6 +18,13 @@ export interface News {
  * As outras mostram a lista de desktop/novidades.json, sem imagem.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.7.5": {
+    changes: [
+      { title: "40 roteiros novos", text: "Passo a passo de cada conquista, com as perdíveis e seus prazos.", image: "roteiros.webp" },
+      { title: "Seleção com o controle", text: "O item selecionado cresce e se ilumina, em todos os temas.", image: "controle.webp" },
+    ],
+    more: ["Atualizações mais rápidas: apenas o que mudou é baixado"],
+  },
   "1.7.2": {
     changes: [
       { title: "Tema Estação refeito", text: "A imagem do jogo selecionado ocupa a tela, com as capas na parte inferior.", image: "inicio.webp" },
