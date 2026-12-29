@@ -112,14 +112,14 @@ export default function PrivacyPage() {
       <Link href="/" aria-label="Platin.ai, início">
         <Logo />
       </Link>
-      <div className="mt-6">
+      <div className="mt-8">
         <BackFace />
       </div>
       <h1 className="display mt-6 text-3xl">Política de privacidade</h1>
       <p className="mt-2 text-ink-2">Última atualização: 25 de dezembro de 2026</p>
-      <p className="mt-4">O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>
+      <p className="mt-6">O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>
       {(local ? LOCAL : SERVER).map((p) => (
-        <section key={p.title} className="mt-10">
+        <section key={p.title} className="mt-12">
           <h2 className="display mb-4 text-xl">{p.title}</h2>
           {p.lead && <p className="mb-3">{p.lead}</p>}
           <ul className="grid list-disc gap-2 pl-5 marker:text-ink-3">
@@ -130,7 +130,7 @@ export default function PrivacyPage() {
         </section>
       ))}
       {!local && (
-      <section className="mt-10">
+      <section className="mt-12">
         <h2 className="display mb-4 text-xl">Contato</h2>
         <p>
           {contactEmail ? (

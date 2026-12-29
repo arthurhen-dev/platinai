@@ -18,13 +18,13 @@ export function DialogContent({ className, children, ...props }: React.Component
       <D.Content
         className={cn(
           "fixed inset-x-0 bottom-0 z-50 max-h-[88dvh] overflow-y-auto rounded-t-lg border border-edge bg-pop p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]",
-          "sm:inset-auto sm:left-1/2 sm:top-1/2 sm:w-[min(30rem,calc(100vw-2rem))] sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-lg sm:pb-5",
+          "sm:inset-auto sm:left-1/2 sm:top-1/2 sm:w-[min(30rem,calc(100vw-2rem))] sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-lg sm:p-6",
           className,
         )}
         {...props}
       >
         {children}
-        <D.Close className="absolute right-3 top-3 grid size-9 place-items-center rounded-md text-ink-2 hover:bg-raise hover:text-ink" aria-label="Fechar">
+        <D.Close className="absolute right-3 top-3 sm:right-4 sm:top-4 grid size-9 place-items-center rounded-md text-ink-2 hover:bg-raise hover:text-ink" aria-label="Fechar">
           <X className="size-4" />
         </D.Close>
       </D.Content>

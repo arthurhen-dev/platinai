@@ -128,7 +128,7 @@ export function PadSetup({ pad }: { pad: Pad }) {
           <DialogDescription className="mt-6 text-ink-2">Conecte o controle e pressione um botão.</DialogDescription>
         ) : (
           <>
-            <DialogDescription className="nums mt-1 text-sm text-ink-2">
+            <DialogDescription className="nums mt-2 text-sm text-ink-2">
               Botão {at + 1} de {steps.length}
             </DialogDescription>
             <div className="grid h-40 place-items-center">
@@ -144,7 +144,7 @@ export function PadSetup({ pad }: { pad: Pad }) {
             </div>
             <p className="text-center" aria-live="polite">
               <span className="block text-lg font-medium">Pressione {pad === "pc" ? place : pad.startsWith("xbox") ? xbox : sony}</span>
-              <span className="block min-h-[1.4em] text-sm text-ink-2">{repeated && "Este botão já foi utilizado"}</span>
+              <span className="mt-1 block min-h-[1.4em] text-sm text-ink-2">{repeated && "Este botão já foi utilizado"}</span>
             </p>
             <div className="mt-6 flex justify-end">
               <Button onClick={() => advance(picked, wrong)}>Pular</Button>

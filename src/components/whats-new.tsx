@@ -43,73 +43,91 @@ export function WhatsNew() {
     setNews([]);
   };
   const changes = news.flatMap((n) => n.changes.map((c) => ({ ...c, src: `/novidades/${n.version}/${c.image}` })));
-  const more = news.flatMap((n) => n.more);
+  // Quem pula versões não lê a mesma linha duas vezes.
+  const more = [...new Set(news.flatMap((n) => n.more))];
   const rest = more.length > 0 && (
     <section aria-labelledby="tambem">
       {changes.length > 0 && (
-        <h3 id="tambem" className="mb-2 font-semibold">
+        <h3 id="tambem" className="mb-3 font-semibold">
           Outras alterações
         </h3>
       )}
-      <ul className={cn("list-disc space-y-2 pl-4 text-ink-2 marker:text-blue-ink", changes.length > 0 ? "text-sm" : "text-lg")}>
+      <ul className={cn("list-disc space-y-2 pl-5 text-ink-2 marker:text-blue-ink", changes.length > 0 && "text-sm")}>
         {more.map((line) => (
           <li key={line}>{line}</li>
         ))}
       </ul>
     </section>
   );
+  const title = `Novidades da versão ${news[0].version.replace(/\.0$/, "")}`;
+  const invite = wasOff && (
+    <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-lg border border-line bg-panel p-5">
+      <p className="min-w-0" role="status">
+        <span className="block font-semibold">{toasts ? "Notificações de conquistas ativadas" : "Notificações de conquistas desativadas"}</span>
+        <span className="mt-1 block text-sm text-ink-2">{toasts ? "Exibidas na tela do jogo." : "Somente a notificação da Steam é exibida."}</span>
+      </p>
+      {!toasts && <Button onClick={() => setToasts(true)}>Ativar</Button>}
+    </div>
+  );
+  const enter = (
+    <Button ref={go} variant="primary" onClick={close} className="h-12 px-8 text-base outline-none">
+      Continuar
+    </Button>
+  );
+  const focus = (e: Event) => {
+    e.preventDefault();
+    go.current?.focus({ preventScroll: true });
+  };
+  // Só texto: uma janela do tamanho dele, no meio da tela. A tela cheia fica para quando há imagens.
+  if (!changes.length) {
+    return (
+      <D.Root open onOpenChange={(open) => !open && close()}>
+        <D.Portal>
+          <D.Overlay className="fade-in fixed inset-0 z-50 bg-black/70" />
+          <D.Content aria-describedby={undefined} onOpenAutoFocus={focus} className="fade-in fixed inset-0 z-[60] m-auto h-fit max-h-[80dvh] w-[min(32rem,calc(100vw-2rem))] overflow-y-auto rounded-lg border border-edge bg-pop p-6 shadow-[0_40px_90px_-40px_#000] sm:p-8">
+            <D.Title className="display text-2xl">{title}</D.Title>
+            {invite}
+            {/* Uma linha só não precisa de marcador. */}
+            {more.length === 1 ? <p className="mt-4 text-ink-2">{more[0]}</p> : <div className="mt-6">{rest}</div>}
+            <div className="mt-8 flex justify-end">{enter}</div>
+          </D.Content>
+        </D.Portal>
+      </D.Root>
+    );
+  }
   return (
     <D.Root open onOpenChange={(open) => !open && close()}>
       <D.Portal>
         <D.Content
           aria-describedby={undefined}
-          onOpenAutoFocus={(e) => {
-            e.preventDefault();
-            go.current?.focus({ preventScroll: true });
-          }}
+          onOpenAutoFocus={focus}
           className="news scroll-hide fade-in fixed inset-0 z-[60] overflow-y-auto"
         >
-          <div className={cn("mx-auto flex min-h-full flex-col px-5 pt-[calc(var(--top)+1rem)] sm:px-10", changes.length ? "max-w-[96rem]" : "max-w-[44rem] justify-center")}>
-            <D.Title className="brutal text-[clamp(2rem,3.6vw,3.25rem)]">Novidades da versão {news[0].version.replace(/\.0$/, "")}</D.Title>
-            {wasOff && (
-              <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-lg border border-line bg-panel p-4">
-                <p className="min-w-0" role="status">
-                  <span className="block font-semibold">{toasts ? "Notificações de conquistas ativadas" : "Notificações de conquistas desativadas"}</span>
-                  <span className="block text-sm text-ink-2">{toasts ? "Exibidas na tela do jogo." : "Somente a notificação da Steam é exibida."}</span>
-                </p>
-                {!toasts && <Button onClick={() => setToasts(true)}>Ativar</Button>}
+          <div className="mx-auto flex min-h-full max-w-[96rem] flex-col px-5 pt-[calc(max(var(--top),2.25rem)+1.5rem)] sm:px-12 lg:justify-center lg:pb-14">
+            <D.Title className="brutal text-[clamp(2rem,3.6vw,3.25rem)]">{title}</D.Title>
+            {invite}
+            <div className="mt-8 grid content-start gap-x-12 gap-y-6 lg:grid-cols-[minmax(17rem,22rem)_minmax(0,1fr)]">
+              {/* A imagem fica em uma camada só: trocar de item não mexe no resto da tela. */}
+              <div className="relative order-first aspect-[16/10] self-start max-lg:max-h-[48dvh] overflow-hidden rounded-lg border border-line bg-panel shadow-[0_40px_90px_-40px_#000] lg:order-last">
+                {changes.map((c, i) => (
+                  <Image key={c.src} src={c.src} alt={`Captura de tela: ${c.title}`} aria-hidden={i !== at} fill unoptimized priority={i === 0} className={cn("object-cover object-top transition-opacity duration-300", i === at ? "opacity-100" : "opacity-0")} />
+                ))}
               </div>
-            )}
-            {changes.length > 0 ? (
-              <div className="mt-6 grid flex-1 content-start gap-x-10 gap-y-6 lg:grid-cols-[minmax(17rem,22rem)_minmax(0,1fr)]">
-                {/* A imagem fica em uma camada só: trocar de item não mexe no resto da tela. */}
-                <div className="relative order-first aspect-[16/10] self-start max-lg:max-h-[48dvh] overflow-hidden rounded-lg border border-line bg-panel shadow-[0_40px_90px_-40px_#000] lg:order-last">
+              <div className="flex flex-col gap-8">
+                <ul className="-mx-4 space-y-1">
                   {changes.map((c, i) => (
-                    <Image key={c.src} src={c.src} alt={`Captura de tela: ${c.title}`} aria-hidden={i !== at} fill unoptimized priority={i === 0} className={cn("object-cover object-top transition-opacity duration-300", i === at ? "opacity-100" : "opacity-0")} />
+                    <li key={c.src}>
+                      <button type="button" aria-pressed={i === at} onClick={() => setAt(i)} onFocus={() => setAt(i)} className={cn("block w-full rounded-md px-4 py-3 text-left transition-colors duration-150", i === at ? "bg-raise" : "text-ink-2 hover:text-ink")}>
+                        <span className="block font-semibold">{c.title}</span>
+                        {i === at && <span className="mt-1 block text-sm text-ink-2">{c.text}</span>}
+                      </button>
+                    </li>
                   ))}
-                </div>
-                <div className="flex flex-col gap-6">
-                  <ul className="-mx-3 space-y-1">
-                    {changes.map((c, i) => (
-                      <li key={c.src}>
-                        <button type="button" aria-pressed={i === at} onClick={() => setAt(i)} onFocus={() => setAt(i)} className={cn("block w-full rounded-md px-3 py-2.5 text-left transition-colors duration-150", i === at ? "bg-raise" : "text-ink-2 hover:text-ink")}>
-                          <span className="block font-semibold">{c.title}</span>
-                          {i === at && <span className="mt-0.5 block text-sm text-ink-2">{c.text}</span>}
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                  {rest}
-                </div>
+                </ul>
+                {rest}
               </div>
-            ) : (
-              <div className="mt-6">{rest}</div>
-            )}
-            <div className={cn("sticky bottom-0 mt-auto flex pb-5 pt-4", changes.length > 0 && "max-lg:-mx-5 max-lg:bg-linear-to-t max-lg:from-bg max-lg:from-55% max-lg:px-5 lg:justify-end")}>
-              <Button ref={go} variant="primary" onClick={close} className="h-12 px-8 text-base">
-                Continuar
-              </Button>
             </div>
+            <div className="sticky bottom-0 mt-auto flex pb-5 pt-6 max-lg:-mx-5 max-lg:bg-linear-to-t max-lg:from-bg max-lg:from-55% max-lg:px-5 sm:max-lg:-mx-12 sm:max-lg:px-12 lg:static lg:mt-2 lg:justify-end lg:pb-0">{enter}</div>
           </div>
         </D.Content>
       </D.Portal>

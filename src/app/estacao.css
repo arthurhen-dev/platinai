@@ -864,7 +864,7 @@ html:not([data-pad]) .cine-cartao:is(:hover, :focus-visible),
   }
 }
 /* Janelas e menus: o vidro mais alto de todos. */
-[data-theme="estacao"] :is(.menu-in, [role="dialog"]) {
+[data-theme="estacao"] :is(.menu-in, [role="dialog"]:not(.news)) {
   border-color: var(--color-line);
   background: rgb(27 38 54 / 0.9);
   backdrop-filter: blur(24px);

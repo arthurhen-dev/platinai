@@ -109,9 +109,9 @@ export function DeleteAccount({ local }: { local?: boolean }) {
         </DialogTrigger>
         <DialogContent>
           <DialogTitle className="display pr-10 text-lg">{local ? "Excluir dados do Platin.ai?" : "Excluir sua conta?"}</DialogTitle>
-          <DialogDescription className="mt-1 text-sm text-ink-2">{local ? "Listas, metas e histórico serão apagados e a Steam será desconectada. As conquistas na Steam não serão alteradas." : "Conta, listas e histórico serão apagados. As conquistas na Steam não serão alteradas."} Esta ação não pode ser desfeita.</DialogDescription>
+          <DialogDescription className="mt-2 text-sm text-ink-2">{local ? "Listas, metas e histórico serão apagados e a Steam será desconectada. As conquistas na Steam não serão alteradas." : "Conta, listas e histórico serão apagados. As conquistas na Steam não serão alteradas."} Esta ação não pode ser desfeita.</DialogDescription>
           <form
-            className="mt-5 grid gap-4"
+            className="mt-6 grid gap-5"
             onSubmit={(e) => {
               e.preventDefault();
               run(

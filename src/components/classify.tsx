@@ -25,11 +25,11 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
       </DialogTrigger>
       <DialogContent>
         <DialogTitle className="display pr-10 text-lg">Alterar tipo</DialogTitle>
-        <DialogDescription className="mt-1 text-sm text-ink-2">
+        <DialogDescription className="mt-2 text-sm text-ink-2">
           {a.name}. Visível somente para você.
         </DialogDescription>
         <form
-          className="mt-6 grid gap-4"
+          className="mt-6 grid gap-5"
           onSubmit={(e) => {
             e.preventDefault();
             run(
@@ -57,7 +57,7 @@ export function ClassifyDialog({ a }: { a: Achievement }) {
               <option value="false">Não</option>
             </Select>
           </label>
-          <Button type="submit" variant="primary" disabled={pending}>
+          <Button type="submit" variant="primary" className="mt-1" disabled={pending}>
             Salvar
           </Button>
         </form>
