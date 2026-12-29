@@ -18,7 +18,7 @@ export function OptionList<T extends string>({
   onPick: (id: T) => void;
 }) {
   return (
-    <fieldset className="group-box grid gap-1 p-1">
+    <fieldset className="group-box grid gap-1 p-2">
       <legend className="sr-only">{legend}</legend>
       {options.map((o) => {
         const on = value === o.id;
@@ -26,7 +26,7 @@ export function OptionList<T extends string>({
           <label
             key={o.id}
             className={cn(
-              "flex min-h-12 cursor-pointer items-center gap-3 rounded-md px-3 py-2 has-focus-visible:outline-2 has-focus-visible:-outline-offset-2 has-focus-visible:outline-blue-ink",
+              "flex min-h-12 cursor-pointer items-center gap-3 rounded-md px-3 py-2 sm:px-4 has-focus-visible:outline-2 has-focus-visible:-outline-offset-2 has-focus-visible:outline-blue-ink",
               on ? "bg-cta text-on-cta" : "hover:bg-raise",
             )}
           >

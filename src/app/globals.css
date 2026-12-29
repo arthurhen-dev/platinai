@@ -34,7 +34,8 @@
   --font-sans: -apple-system, "Inter Variable", system-ui, sans-serif;
   /*
     Sete tamanhos de letra, e só eles: 13, 14, 16, 20, 28, 34 e 60. Título de seção é sempre 20; de página, 34.
-    Distâncias entre as coisas: 4, 8, 12, 16, 24 e 40. Do título ao conteúdo, 16; de uma seção à outra, 40.
+    Distâncias entre as coisas: 4, 8, 12, 16, 20, 24, 32 e 48.
+    Nome e descrição, 4. Botões e campos lado a lado, 12. Dentro de painel, 24 (20 no Vapor e no celular). Do título da seção ao conteúdo, 16; do título da página, 32; de uma seção à outra, 48.
   */
   --text-xs: 0.8125rem;
   --text-xs--line-height: 1.4;
@@ -246,7 +247,7 @@
     /* Página do jogo: o Voltar fica a um quarto da altura, no meio da arte... */
     --art-back: max(0px, 26dvh - var(--pad));
     /* ...e o título continua onde deixa os botões e as abas acima da barra de baixo. */
-    --art-head: calc(clamp(5rem, 100dvh - 39rem, 42dvh) - var(--art-back) - 2.5rem);
+    --art-head: max(1rem, clamp(5rem, 100dvh - 39rem, 42dvh) - var(--art-back) - 2.5rem);
   }
   :root[data-janela] {
     --top: 2.25rem;
@@ -384,7 +385,7 @@
   }
   @media (min-width: 64rem) {
     grid-template-columns: repeat(auto-fill, minmax(10.75rem, 1fr));
-    column-gap: 1rem;
+    gap: 2rem 1rem;
   }
 }
 @utility rounded-control {

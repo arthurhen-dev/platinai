@@ -10,15 +10,15 @@ export function DeskGameHeader({ game, mine = true, info, tags, actions }: { gam
   const done = game.total > 0 && game.unlocked >= game.total;
   const left = game.total - game.unlocked;
   return (
-    <header className="desk-panel grid gap-4 p-3 sm:grid-cols-[17rem_minmax(0,1fr)] sm:gap-5 sm:p-4 lg:grid-cols-[21rem_minmax(0,1fr)]">
+    <header className="desk-panel grid gap-4 p-4 sm:grid-cols-[17rem_minmax(0,1fr)] sm:gap-6 sm:p-5 lg:grid-cols-[21rem_minmax(0,1fr)]">
       <WideCover game={game} eager className="self-start rounded-sm" />
       <div className="flex min-w-0 flex-col">
         <h1 className="text-[1.5rem] font-bold leading-tight tracking-tight sm:text-[1.75rem]">{game.name}</h1>
-        <div className="text-sm [&>p]:mt-1.5">{info}</div>
+        <div className="text-sm [&>p]:mt-2">{info}</div>
         {tags}
         {mine && game.total > 0 && (
           <div className="mt-4">
-            <p className="nums mb-1.5 flex items-baseline justify-between gap-4 text-sm text-ink-2">
+            <p className="nums mb-2 flex items-baseline justify-between gap-4 text-sm text-ink-2">
               <span>
                 {game.unlocked} de {game.total} conquistas{!done && `, ${left === 1 ? "falta 1" : `faltam ${left}`}`}
               </span>
@@ -27,7 +27,7 @@ export function DeskGameHeader({ game, mine = true, info, tags, actions }: { gam
             <ProgressBar unlocked={game.unlocked} total={game.total} label="Progresso nas conquistas" />
           </div>
         )}
-        <div className="mt-4 flex flex-wrap gap-2 sm:mt-auto sm:pt-4">{actions}</div>
+        <div className="mt-5 flex flex-wrap gap-3 sm:mt-auto sm:pt-5">{actions}</div>
       </div>
     </header>
   );
@@ -36,8 +36,8 @@ export function DeskGameHeader({ game, mine = true, info, tags, actions }: { gam
 /** Conteúdo à esquerda e painéis à direita. Em tela menor, `first` sobe e `last` vai para o fim. */
 export function DeskColumns({ first, last, children }: { first?: React.ReactNode; last?: React.ReactNode; children: React.ReactNode }) {
   return (
-    <div className="mt-4 grid items-start gap-4 min-[84rem]:grid-cols-[minmax(0,1fr)_21rem] min-[84rem]:grid-rows-[auto_1fr]">
-      <div className="desk-panel order-2 min-w-0 px-4 pb-4 min-[84rem]:order-1 min-[84rem]:row-span-2">{children}</div>
+    <div className="mt-5 grid items-start gap-5 min-[84rem]:grid-cols-[minmax(0,1fr)_21rem] min-[84rem]:grid-rows-[auto_1fr]">
+      <div className="desk-panel order-2 min-w-0 px-5 pb-5 min-[84rem]:order-1 min-[84rem]:row-span-2">{children}</div>
       <div className="order-1 grid gap-4 empty:hidden min-[84rem]:order-2">{first}</div>
       <div className="order-3 empty:hidden">{last}</div>
     </div>
@@ -61,18 +61,18 @@ export function DeskGameStats({ game, achievements }: { game: Game; achievements
   ];
   return (
     <section className="desk-panel" aria-labelledby="estatisticas-jogo">
-      <h2 id="estatisticas-jogo" className="border-b border-line px-4 py-3 text-lg font-semibold">
+      <h2 id="estatisticas-jogo" className="border-b border-line px-5 py-4 text-lg font-semibold">
         Estatísticas
       </h2>
-      <dl className="nums px-4 text-sm">
+      <dl className="nums px-5 text-sm">
         {rows.map(([label, value]) => (
-          <div key={label} className="flex justify-between gap-4 border-b border-line py-2 last:border-b-0">
+          <div key={label} className="flex justify-between gap-4 border-b border-line py-2.5 last:border-b-0">
             <dt className="shrink-0 text-ink-3">{label}</dt>
             <dd className="text-right">{value}</dd>
           </div>
         ))}
         {rarest && (
-          <div className="border-t border-line py-2">
+          <div className="border-t border-line py-2.5">
             <dt className="text-ink-3">Mais rara desbloqueada</dt>
             <dd className="mt-0.5 flex justify-between gap-4">
               <span className="min-w-0 truncate">{rarest.name}</span>

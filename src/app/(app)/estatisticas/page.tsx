@@ -69,7 +69,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
         ]}
       />
 
-      <div data-solta className="mt-10">
+      <div data-solta className="mt-12">
         <ActivityPanel
           activity={buildActivity({ sessions, unlocks, now })}
           hoursNote={fortnight > 0 ? `Últimas duas semanas, segundo a Steam: ${hours(fortnight)}` : null}
@@ -78,7 +78,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
 
       <Section title="Todos os seus jogos">
         {average && (
-          <div className="mb-10 flex items-center gap-4">
+          <div className="mb-8 flex items-center gap-5">
             <Ring unlocked={average.percent} total={100} size={72} />
             <p className="max-w-[44ch] text-ink-2">
               <strong className="block font-semibold text-ink">{average.percent}% de conclusão média</strong>
@@ -147,7 +147,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
           <ul>
             {history.slice(0, PAGE).map((u) => (
               <li key={`${u.appId}/${u.apiName}`}>
-                <Link href={achievementHref(u.appId, u.apiName)} className="grid grid-cols-[2.25rem_minmax(0,1fr)_auto] items-center gap-3 border-b border-line py-2.5 hover:bg-panel sm:grid-cols-[2.25rem_minmax(0,1fr)_minmax(0,1fr)_4.5rem_10.5rem]">
+                <Link href={achievementHref(u.appId, u.apiName)} className="grid grid-cols-[2.25rem_minmax(0,1fr)_auto] items-center gap-3 border-b border-line py-3 hover:bg-panel sm:grid-cols-[2.25rem_minmax(0,1fr)_minmax(0,1fr)_4.5rem_10.5rem]">
                   <AchievementIcon achievement={u} className="size-9" />
                   <span className="min-w-0 truncate text-sm font-medium">
                     {u.name}
@@ -163,7 +163,7 @@ export default async function StatsPage({ searchParams }: PageProps<"/estatistic
         ) : (
           <p className="text-ink-2">Nenhuma conquista registrada.</p>
         )}
-        <div className="mt-6 flex gap-2">
+        <div className="mt-6 flex gap-3">
           {page > 1 && (
             <Button asChild>
               <Link href={`/estatisticas?pagina=${page - 1}#historico`}>Mais recentes</Link>
@@ -185,7 +185,7 @@ function Ladder({ title, reached, next, value, unit }: { title: string; reached:
   return (
     <div>
       <h3 className="font-medium">{title}</h3>
-      <p className="nums mb-3 text-sm text-ink-2">{next ? `Próximo marco: ${plural(next, ...unit)}. Faltam ${num(next - value)}.` : "Todos os marcos foram alcançados."}</p>
+      <p className="nums mb-4 mt-1 text-sm text-ink-2">{next ? `Próximo marco: ${plural(next, ...unit)}. Faltam ${num(next - value)}.` : "Todos os marcos foram alcançados."}</p>
       <ol className="border-t border-line">
         {steps.map((s) => (
           <li key={s} className={cn("nums flex h-12 items-center justify-between gap-4 border-b border-line", s > value && "text-ink-2")}>

@@ -27,7 +27,7 @@ export function Tag({ children, tone = "plain", title }: { children: React.React
 /** Até quando dá para fazer uma conquista que se perde. */
 export function Deadline({ children }: { children: React.ReactNode }) {
   return (
-    <span className="mt-2 flex leitura gap-2 text-sm text-rose">
+    <span className="mt-3 flex leitura gap-2 text-sm text-rose">
       <Hourglass className="mt-[0.2rem] size-3.5 shrink-0" aria-hidden="true" />
       <span>{children}</span>
     </span>

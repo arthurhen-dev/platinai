@@ -72,10 +72,10 @@ export function ThemePicker({ initial }: { initial: Theme }) {
 export function MotionToggle({ initial }: { initial: boolean }) {
   const [on, setOn] = useState(initial);
   return (
-    <div className="group-box mt-4 flex items-center justify-between gap-6 px-4 py-4">
+    <div className="group-box mt-6 flex items-center justify-between gap-6 px-5 py-4 sm:px-6">
       <label htmlFor="animacoes" className="min-w-0">
         Animações
-        <span className="block text-sm text-ink-2">Desative para melhor desempenho</span>
+        <span className="mt-1 block text-sm text-ink-2">Desative para melhor desempenho</span>
       </label>
       <Switch
         id="animacoes"

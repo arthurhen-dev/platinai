@@ -111,7 +111,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
   return (
     <>
       {order.length > 0 && (
-        <div className="mb-6 flex flex-wrap gap-2">
+        <div className="mb-6 flex flex-wrap gap-3">
           <Button size="sm" disabled={pending} onClick={() => compact(order.map((i) => i.game.appId), !allCompact)}>
             {allCompact ? <ChevronsUpDown /> : <ChevronsDownUp />} {allCompact ? "Abrir todos" : "Minimizar todos"}
           </Button>
@@ -123,7 +123,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
         </div>
       )}
       {order.length === 0 && <p className="text-ink-2">Nenhum jogo ativo na lista.</p>}
-      <ol className={cn("grid items-start gap-3", drag && "cursor-grabbing select-none")}>
+      <ol className={cn("grid items-start", allCompact ? "gap-3" : "gap-4 sm:gap-6", drag && "cursor-grabbing select-none")}>
         {shown.map((item, index) => {
           const { entry, game, missable, unchecked, next, groups } = item;
           const held = drag?.id === game.appId;
@@ -134,7 +134,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
           );
           if (entry.compact) {
             return (
-              <li data-linha="jogo" data-acende data-ordem={game.appId} key={game.appId} className={cn("relative flex min-w-0 items-center gap-3 rounded-lg border border-line bg-panel p-2 pl-3 transition-colors hover:border-edge", held && "border-blue bg-raise opacity-80")}>
+              <li data-linha="jogo" data-acende data-ordem={game.appId} key={game.appId} className={cn("relative flex min-w-0 items-center gap-4 rounded-lg border border-line bg-panel p-3 pl-4 transition-colors hover:border-edge", held && "border-blue bg-raise opacity-80")}>
                 <Link href={gameHref(game.appId)} className={cn("salta shrink-0", wide ? (skin === "estacao" ? "w-24" : "w-16") : "w-9")} tabIndex={-1} aria-hidden="true">
                   {wide ? (
                     <WideCover game={game} className="rounded-sm" />
@@ -173,7 +173,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
             );
           }
           return (
-            <li data-acende data-ordem={game.appId} key={game.appId} className={cn("grid gap-x-4 rounded-lg border border-line bg-panel p-4", wide ? cn("grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-5", skin === "estacao" ? "sm:grid-cols-[18rem_minmax(0,1fr)]" : "sm:grid-cols-[13rem_minmax(0,1fr)]") : "grid-cols-[4rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-x-6 sm:p-6", held && "border-blue bg-raise opacity-80")}>
+            <li data-acende data-ordem={game.appId} key={game.appId} className={cn("grid gap-x-4 rounded-lg border border-line bg-panel p-4 sm:gap-x-6 sm:p-6", wide ? cn("grid-cols-[6rem_minmax(0,1fr)]", skin === "estacao" ? "sm:grid-cols-[18rem_minmax(0,1fr)]" : "sm:grid-cols-[13rem_minmax(0,1fr)]") : "grid-cols-[4rem_minmax(0,1fr)] sm:grid-cols-[6rem_minmax(0,1fr)]", held && "border-blue bg-raise opacity-80")}>
               <Link href={gameHref(game.appId)} className={cn("self-start rounded-md sm:row-span-2", !wide && "p-0.5", !wide && done && "metal")} tabIndex={-1} aria-hidden="true">
                 {wide ? <WideCover game={game} className="rounded-sm" /> : <GameCover game={game} small />}
               </Link>
@@ -201,7 +201,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                 </p>
                 <ProgressBar unlocked={game.unlocked} total={game.total} label={`Progresso em ${game.name}`} className="mt-4" />
               </div>
-              <div className="col-span-2 mt-4 grid content-start gap-4 sm:col-span-1 sm:col-start-2">
+              <div className="col-span-2 mt-5 grid content-start gap-5 sm:col-span-1 sm:col-start-2">
                 {missable.length > 0 && (
                   <p className="text-sm">
                     <span className="font-medium text-rose">{missable.length === 1 ? "Pode ser perdida" : `${missable.length} podem ser perdidas`}:</span>{" "}
@@ -256,8 +256,8 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                     </Link>
                   </p>
                 )}
-                <div className="flex flex-wrap items-end gap-2 border-t border-line pt-4">
-                  <label className="grid gap-1 text-xs text-ink-2">
+                <div className="flex flex-wrap items-end gap-x-3 gap-y-4 border-t border-line pt-5">
+                  <label className="grid gap-1.5 text-xs text-ink-2">
                     Prioridade
                     <Select
                       wrap="w-28"
@@ -272,7 +272,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                       ))}
                     </Select>
                   </label>
-                  <label className="grid gap-1 text-xs text-ink-2">
+                  <label className="grid gap-1.5 text-xs text-ink-2">
                     Prazo
                     <Input
                       type="date"
@@ -285,7 +285,7 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
                     />
                   </label>
                   {/* Guardar e tirar são coisas diferentes: cada uma com o nome escrito e longe uma da outra. */}
-                  <span className="ml-auto flex flex-wrap gap-4">
+                  <span className="flex flex-wrap gap-3 max-sm:w-full sm:ml-auto">
                     <Button variant={done ? "primary" : "outline"} disabled={pending} onClick={() => archive(item)}>
                       <Archive /> Arquivar
                     </Button>
@@ -300,11 +300,11 @@ export function JourneyBoard({ items }: { items: JourneyItem[] }) {
         })}
       </ol>
       {archived.length > 0 && (
-        <details className="mt-10">
+        <details className="mt-12">
           <summary className="cursor-pointer text-ink-2">Arquivados ({archived.length})</summary>
           <ul className="mt-4">
             {archived.map(({ game }) => (
-              <li key={game.appId} className="flex items-center gap-4 border-b border-line py-2">
+              <li key={game.appId} className="flex items-center gap-4 border-b border-line py-3">
                 {wide ? <WideCover game={game} className="w-16 shrink-0 rounded-sm" /> : <GameCover game={game} small className="w-9" />}
                 <Link href={gameHref(game.appId)} className="min-w-0 flex-1 truncate">
                   {game.name}

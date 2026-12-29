@@ -76,7 +76,7 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
           </p>
         </div>
       </header>
-      <div className="mt-6 flex flex-wrap gap-2" data-chrome>
+      <div className="mt-6 flex flex-wrap gap-3" data-chrome>
         {!a.unlocked && <FocusToggle appId={appId} apiName={apiName} name={a.name} active={game.activeApiName === apiName} />}
         <ClassifyDialog a={a} />
       </div>

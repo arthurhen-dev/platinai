@@ -13,8 +13,8 @@ export function CineHeader({ game, mine = true, info, tags, actions, note, side 
         <h1 className="display max-w-[32ch] text-3xl text-title">{game.name}</h1>
         {info}
         {tags}
-        <div className={cn("mt-6 grid gap-4", side ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)]" : "lg:grid-cols-[minmax(0,40rem)]")}>
-          <section className={cn("cine-vidro flex flex-col gap-5 p-5", !mine && "w-fit")} aria-label={mine ? "Progresso" : "Loja"}>
+        <div className={cn("mt-8 grid gap-6", side ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)]" : "lg:grid-cols-[minmax(0,40rem)]")}>
+          <section className={cn("cine-vidro flex flex-col gap-6 p-6", !mine && "w-fit")} aria-label={mine ? "Progresso" : "Loja"}>
             {mine && game.total > 0 && (
               <div>
                 <div className="nums mb-3 flex items-baseline justify-between gap-4">
@@ -26,7 +26,7 @@ export function CineHeader({ game, mine = true, info, tags, actions, note, side 
                 <ProgressBar unlocked={game.unlocked} total={game.total} label="Progresso nas conquistas" />
               </div>
             )}
-            <div className="mt-auto flex flex-wrap gap-2">{actions}</div>
+            <div className="mt-auto flex flex-wrap gap-3">{actions}</div>
             {note}
           </section>
           {side}

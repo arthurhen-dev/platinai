@@ -29,14 +29,14 @@ export function DeskNow({ last, inside }: { last: Game | null; inside: boolean }
   const minutes = last && last.appId === game.appId ? last.playtimeMinutes : 0;
   const left = game.total - game.unlocked;
   return (
-    <section aria-label={live ? "Jogando agora" : "Último jogo"} className="desk-panel grid gap-4 p-3 sm:grid-cols-[17rem_minmax(0,1fr)] sm:gap-5 sm:p-4">
+    <section aria-label={live ? "Jogando agora" : "Último jogo"} className="desk-panel grid gap-4 p-4 sm:grid-cols-[17rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
       <WideCover game={game} eager className="rounded-sm" />
       <div className="flex min-w-0 flex-col">
         <p className="text-xs font-medium text-blue-ink">{live ? "Jogando agora" : "Último jogo"}</p>
-        <h2 className="display mt-0.5 truncate text-2xl">{game.name}</h2>
+        <h2 className="display mt-1 truncate text-2xl">{game.name}</h2>
         {game.total > 0 && (
-          <div className="mt-3">
-            <p className="nums mb-1.5 flex justify-between gap-4 text-sm text-ink-2">
+          <div className="mt-4">
+            <p className="nums mb-2 flex justify-between gap-4 text-sm text-ink-2">
               <span>
                 {game.unlocked} de {game.total} conquistas{left > 0 && `, ${left === 1 ? "falta 1" : `faltam ${left}`}`}
               </span>
@@ -46,10 +46,10 @@ export function DeskNow({ last, inside }: { last: Game | null; inside: boolean }
           </div>
         )}
         {minutes > 0 && <p className="nums mt-2 text-xs text-ink-3">{hours(minutes)} jogadas</p>}
-        <div className="mt-4 flex flex-wrap gap-2 sm:mt-auto sm:pt-4">
+        <div className="mt-5 flex flex-wrap gap-3 sm:mt-auto sm:pt-5">
           {inside && !live && <PlayButton appId={game.appId} name={game.name} />}
           <Button asChild variant={inside && !live ? "outline" : "primary"}>
-            <Link href={gameHref(game.appId)}>{left > 0 || game.total === 0 ? "Ver o que falta" : "Ver conquistas"}</Link>
+            <Link href={gameHref(game.appId)}>Ver conquistas</Link>
           </Button>
         </div>
       </div>

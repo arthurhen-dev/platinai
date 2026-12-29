@@ -32,7 +32,7 @@ export function DeskCard({ game: g, note }: { game: Game; note?: string }) {
   return (
     <Link href={gameHref(g.appId)} className="desk-card flex h-full min-w-0 flex-col">
       <WideCover game={g} />
-      <span className="flex flex-1 flex-col p-3">
+      <span className="flex flex-1 flex-col p-3.5">
         <span className="truncate text-[0.9375rem] font-semibold leading-snug" title={g.name}>
           {g.name}
         </span>

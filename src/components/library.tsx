@@ -43,7 +43,7 @@ function Platinums({ games }: { games: Game[] }) {
   const done = games.filter((g) => gameState(g) === "completed").sort((a, b) => (b.completedAt ?? "").localeCompare(a.completedAt ?? ""));
   if (!done.length) return null;
   return (
-    <section className="showcase mt-6 rounded-lg px-4 pb-6 pt-4 sm:px-6" aria-labelledby="platinados">
+    <section className="showcase mt-8 rounded-lg px-4 pb-6 pt-5 sm:px-6" aria-labelledby="platinados">
       <div className="relative z-10 mb-4 flex items-center justify-between gap-4">
         <h2 id="platinados" className="display flex items-center gap-3 text-xl">
           <Medal className="size-6 text-blue-ink" /> Platinados
@@ -65,8 +65,8 @@ function Platinums({ games }: { games: Game[] }) {
                 </span>
               </span>
               <span className="legenda">
-                <span className="mt-2 block truncate text-sm font-semibold">{g.name}</span>
-                <span className="nums block text-xs text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
+                <span className="mt-3 block truncate text-sm font-semibold">{g.name}</span>
+                <span className="nums mt-0.5 block text-xs text-ink-2">{plural(g.total, "conquista", "conquistas")}</span>
               </span>
             </Link>
           </li>
@@ -173,7 +173,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
     </div>
   );
   const further = list.length > limit && (
-    <div className="mt-10 text-center">
+    <div className="mt-12 text-center">
       <Button onClick={() => set({ ate: String(limit + PAGE) })}>Mostrar mais {Math.min(PAGE, list.length - limit)}</Button>
     </div>
   );
@@ -183,11 +183,11 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
     const done = shown.filter((g) => gameState(g) === "completed");
     return (
       <>
-        <div className="desk-panel flex flex-wrap items-center gap-2 p-2.5">
-          <div className="scroll-hide flex gap-2 max-sm:-mx-2.5 max-sm:overflow-x-auto max-sm:px-2.5 sm:flex-wrap" role="group" aria-label="Filtrar jogos">
+        <div className="desk-panel flex flex-wrap items-center gap-3 p-3">
+          <div className="scroll-hide flex gap-2 max-sm:-mx-3 max-sm:overflow-x-auto max-sm:px-3 sm:flex-wrap" role="group" aria-label="Filtrar jogos">
             {chips}
           </div>
-          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 max-sm:w-full sm:ml-auto sm:flex">
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 max-sm:w-full sm:ml-auto sm:flex">
             {byTag("max-sm:col-span-2 sm:w-44")}
             {bySort("sm:w-52")}
             {views}
@@ -208,13 +208,13 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
                   <DeskGrid games={list.slice(0, limit)} />
                 </Shelf>
               ) : (
-                <div className="mt-4">
+                <div className="mt-6">
                   <DeskGrid games={list.slice(0, limit)} />
                 </div>
               ))}
           </>
         ) : (
-          <div className="desk-panel mt-4">
+          <div className="desk-panel mt-6">
             <TableHead sort={sort} order={order} />
             <ul>
               {list.slice(0, limit).map((g) => (
@@ -232,7 +232,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
 
   return (
     <>
-      <div className="grid grid-cols-[1fr_auto] gap-2 sm:flex sm:items-center">
+      <div className="grid grid-cols-[1fr_auto] gap-3 sm:flex sm:items-center">
         <label className="relative col-span-2 sm:w-72 lg:w-80">
           <span className="sr-only">Buscar jogo</span>
           <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
@@ -249,7 +249,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
 
       {vitrine &&
         (cine ? (
-          <section className="cine-previa dupla mt-8" aria-labelledby="platinados">
+          <section className="cine-previa dupla mt-10" aria-labelledby="platinados">
             <div className="mb-4 flex items-baseline justify-between gap-4">
               <h2 id="platinados" className="display text-xl">
                 Platinados
@@ -264,7 +264,7 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
           <Platinums games={games} />
         ))}
 
-      <div className={vitrine ? "mt-10" : "mt-6"}>
+      <div className={vitrine ? "mt-12" : "mt-8"}>
         {vitrine && list.length > 0 && <h2 className="display mb-4 text-xl">Outros jogos</h2>}
         {shown.length === 0 ? (
           nothing
@@ -295,8 +295,8 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
 
 function Shelf({ title, count, more, children }: { title: string; count: number; more?: string; children: React.ReactNode }) {
   return (
-    <section className="mt-6 first-of-type:mt-5">
-      <div className="mb-3 flex items-center gap-3">
+    <section className="mt-8 first-of-type:mt-6">
+      <div className="mb-4 flex items-center gap-3">
         <h2 className="text-xl font-semibold">{title}</h2>
         <span className="nums text-sm text-ink-3">{count}</span>
         <span className="h-px flex-1 bg-line" aria-hidden="true" />

@@ -249,7 +249,7 @@ html:has([data-mesa]) {
 @media (min-width: 40rem) {
   .desk-grid {
     grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
-    gap: 0.875rem;
+    gap: 1rem;
   }
 }
 .desk-card,
@@ -329,10 +329,10 @@ html:has([data-mesa]) {
   }
 }
 [data-mesa] [data-secao] {
-  margin-top: 1.5rem;
+  margin-top: 2rem;
 }
 [data-mesa] [data-secao] > div:first-child {
-  margin-bottom: 0.75rem;
+  margin-bottom: 1rem;
 }
 [data-theme="vapor"] .hover\:bg-panel:hover {
   background: #263445;
@@ -341,7 +341,7 @@ html:has([data-mesa]) {
 [data-mesa] [data-estatisticas] {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
+  gap: 1.25rem;
   & > * {
     margin-block: 0;
   }
@@ -363,13 +363,13 @@ html:has([data-mesa]) {
 }
 [data-mesa] [data-numeros] {
   display: grid;
-  gap: 0.75rem;
+  gap: 1rem;
   border: 0;
   & > div {
     border: 1px solid var(--color-line);
     border-radius: 6px;
     background: #202c3a;
-    padding: 0.75rem 1rem;
+    padding: 1rem 1.25rem;
   }
   & dt {
     color: var(--color-ink-3);
@@ -385,24 +385,24 @@ html:has([data-mesa]) {
 }
 /* Ajustes: um painel por parte, em uma coluna só. */
 [data-mesa] [data-ajustes] {
-  gap: 1rem;
+  gap: 1.25rem;
 }
 /* Conquista: cada bloco em um painel. */
 [data-mesa] [data-detalhe] {
   & > .mt-6 {
-    margin-top: 1rem;
+    margin-top: 1.25rem;
   }
   & > .mt-10 {
-    margin-top: 1rem;
+    margin-top: 1.25rem;
   }
   & .gap-y-10,
   & .gap-10 {
-    gap: 1rem;
+    gap: 1.25rem;
   }
 }
 [data-mesa] .conquista {
-  gap: 0.75rem;
-  padding: 0.75rem 0.5rem;
+  gap: 1rem;
+  padding: 1rem 0.5rem;
   & .leitura {
     max-width: 110ch;
   }
@@ -410,7 +410,7 @@ html:has([data-mesa]) {
 /* Enquanto carrega: os cartões já no formato em que vão aparecer. */
 [data-theme="vapor"] [data-esqueleto] {
   grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
-  gap: 0.875rem;
+  gap: 1rem;
   & > * {
     aspect-ratio: 1 / 1;
     background: #202c3a;
@@ -526,9 +526,9 @@ html:has([data-mesa]) {
 }
 /* Abas do jogo: sublinhadas, na largura do painel. */
 [data-mesa] div:has(> [data-abas]) {
-  margin: 0 -1rem 1rem;
+  margin: 0 -1.25rem 1.25rem;
   border-bottom: 1px solid var(--color-line);
-  padding-inline: 1rem;
+  padding-inline: 1.25rem;
 }
 [data-mesa] [data-abas] {
   gap: 1.5rem;

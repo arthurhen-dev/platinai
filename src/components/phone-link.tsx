@@ -21,7 +21,7 @@ export function PhoneLink() {
   if (!inside)
     return (
       <>
-        <p className="text-ink-2">Celular conectado. É necessário estar na mesma rede Wi-Fi e com o app aberto no PC.</p>
+        <p className="group-box p-5 text-ink-2 sm:p-6">Celular conectado. É necessário estar na mesma rede Wi-Fi e com o app aberto no PC.</p>
         {/* No navegador do Android. Dentro do aplicativo, o endereço do navegador traz "wv". */}
         {/Android/.test(navigator.userAgent) && !/; wv\)/.test(navigator.userAgent) && <GetApp className="mt-4" />}
       </>
@@ -33,28 +33,28 @@ export function PhoneLink() {
   };
   return (
     <>
-      <div className="group-box flex items-center justify-between gap-6 px-4 py-3.5">
+      <div className="group-box flex items-center justify-between gap-6 px-5 py-4 sm:px-6">
         <label htmlFor="celular" className="min-w-0">
           Conectar celular
-          <span className="block text-sm text-ink-2">É necessário estar na mesma rede Wi-Fi e com o app aberto</span>
+          <span className="mt-1 block text-sm text-ink-2">É necessário estar na mesma rede Wi-Fi e com o app aberto</span>
         </label>
         <Switch id="celular" checked={Boolean(phone?.on)} disabled={busy || !phone} onCheckedChange={(v) => void change(v ? "on" : "off")} />
       </div>
       {phone?.error && <p className="mt-3 text-sm text-rose">{phone.error}</p>}
       {phone?.on && phone.address && (
-        <div className="mt-6 flex flex-wrap items-center gap-6">
+        <div className="group-box mt-4 flex flex-wrap items-center gap-6 p-5 sm:gap-8 sm:p-6">
           <Code text={phone.link!} />
           <div className="min-w-0 flex-1 basis-64">
             <p>Aponte a câmera do celular para o código</p>
-            <p className="mt-5 font-medium">Aplicativo para Android</p>
-            <dl className="nums mt-2 grid grid-cols-[auto_1fr] items-baseline gap-x-4 gap-y-1">
+            <p className="mt-6 font-medium">Aplicativo para Android</p>
+            <dl className="nums mt-2 grid grid-cols-[auto_1fr] items-baseline gap-x-4 gap-y-2">
               <dt className="text-sm text-ink-2">Endereço</dt>
               <dd className="break-all font-semibold">{phone.address}</dd>
               <dt className="text-sm text-ink-2">Código</dt>
               <dd className="text-2xl font-semibold tracking-widest">{phone.code!.replace(/(\d{4})(\d{4})/, "$1 $2")}</dd>
             </dl>
-            <p className="mt-3 text-sm text-ink-2">Se o Windows solicitar, permita o acesso em redes privadas</p>
-            <div className="mt-4 grid justify-items-start gap-2">
+            <p className="mt-4 text-sm text-ink-2">Se o Windows solicitar, permita o acesso em redes privadas</p>
+            <div className="mt-4 grid justify-items-start gap-3">
               <GetApp />
               <Button
                 disabled={busy}

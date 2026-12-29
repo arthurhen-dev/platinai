@@ -15,9 +15,9 @@ const more = "shrink-0 text-sm text-ink-2 underline-offset-4 hover:text-ink hove
 /** Números em painéis, um ao lado do outro. */
 export function DeskFigures({ items }: { items: { label: string; value: string }[] }) {
   return (
-    <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+    <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
       {items.map((i) => (
-        <div key={i.label} className="desk-panel flex flex-col-reverse px-4 py-3">
+        <div key={i.label} className="desk-panel flex flex-col-reverse gap-0.5 px-5 py-4">
           <dt className="text-xs text-ink-3">{i.label}</dt>
           <dd className="nums text-xl font-semibold">{i.value}</dd>
         </div>
@@ -35,7 +35,7 @@ export function DeskHome({ games, wanted, recent, missable, inside }: { games: G
   const others = played.length ? played : sortGames(games, "recent").filter((g) => !shown.has(g.appId));
   const side = recent.length > 0 || missable.length > 0;
   return (
-    <div className="grid gap-4">
+    <div className="grid gap-5">
       <h1 className="sr-only">Início</h1>
       <DeskFigures
         items={[
@@ -45,7 +45,7 @@ export function DeskHome({ games, wanted, recent, missable, inside }: { games: G
           { label: "Horas jogadas", value: hours(o.minutes) },
         ]}
       />
-      <div className={side ? "grid items-start gap-4 min-[84rem]:grid-cols-[minmax(0,1fr)_20rem]" : undefined}>
+      <div className={side ? "grid items-start gap-5 min-[84rem]:grid-cols-[minmax(0,1fr)_20rem]" : undefined}>
         <div className="min-w-0">
           <DeskNow last={current} inside={inside} />
           {closest.length > 0 && (
@@ -77,10 +77,10 @@ export function DeskHome({ games, wanted, recent, missable, inside }: { games: G
           )}
         </div>
         {side && (
-          <aside className="grid min-w-0 gap-4 md:grid-cols-2 min-[84rem]:grid-cols-1" aria-label="Resumo">
+          <aside className="grid min-w-0 gap-5 md:grid-cols-2 min-[84rem]:grid-cols-1" aria-label="Resumo">
             {recent.length > 0 && (
               <section className="desk-panel self-start" aria-labelledby="ultimas">
-                <div className="flex items-baseline justify-between gap-3 border-b border-line px-4 py-3">
+                <div className="flex items-baseline justify-between gap-3 border-b border-line px-5 py-4">
                   <h2 id="ultimas" className="text-lg font-semibold">
                     Últimas conquistas
                   </h2>
@@ -91,7 +91,7 @@ export function DeskHome({ games, wanted, recent, missable, inside }: { games: G
                 <ul>
                   {recent.map((u) => (
                     <li key={`${u.appId}/${u.apiName}`} className="border-b border-line last:border-b-0">
-                      <Link href={achievementHref(u.appId, u.apiName)} className="desk-row flex items-center gap-3 px-4 py-2.5">
+                      <Link href={achievementHref(u.appId, u.apiName)} className="desk-row flex items-center gap-4 px-5 py-3">
                         <AchievementIcon achievement={u} className="size-9" />
                         <span className="min-w-0 flex-1">
                           <span className="block truncate text-sm font-medium">{u.name}</span>
@@ -106,10 +106,10 @@ export function DeskHome({ games, wanted, recent, missable, inside }: { games: G
             )}
             {missable.length > 0 && (
               <section className="desk-panel self-start" aria-labelledby="perdiveis">
-                <h2 id="perdiveis" className="border-b border-line px-4 py-3 text-lg font-semibold">
+                <h2 id="perdiveis" className="border-b border-line px-5 py-4 text-lg font-semibold">
                   Perdíveis
                 </h2>
-                <div className="grid gap-2 p-3">
+                <div className="grid gap-3 p-4">
                   {missable.slice(0, 4).map((m) => (
                     <Link key={m.appId + m.apiName} href={achievementHref(m.appId, m.apiName)} className="block rounded-sm hover:brightness-125">
                       <Warning>

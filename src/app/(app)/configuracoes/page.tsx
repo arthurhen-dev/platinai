@@ -25,6 +25,8 @@ export const metadata: Metadata = { title: "Ajustes" };
 
 /** Botões, um embaixo do outro. */
 const stack = "grid justify-items-start gap-3";
+/** Parte sem linhas: o mesmo painel das outras. */
+const box = "group-box p-5 sm:p-6";
 
 export default async function SettingsPage() {
   const repo = await requireRepo();
@@ -37,7 +39,7 @@ export default async function SettingsPage() {
       <PageHeader title="Ajustes" />
       {/* Pedido do usuário: tudo em uma coluna só, na vertical. Programa fica sempre no fim. */}
       <WithIndex>
-      <div data-ajustes className="grid gap-10">
+      <div data-ajustes className="grid gap-12">
         <SettingsRow title="Aparência">
           <ThemePicker initial={parseTheme(store.get(THEME_COOKIE)?.value)} />
           <MotionToggle initial={store.get(MOTION_COOKIE)?.value !== "nao"} />
@@ -49,17 +51,19 @@ export default async function SettingsPage() {
 
         {!demo && (
           <SettingsRow title="Steam" icon={<SteamLogo className="size-7 shrink-0" />}>
+            <div className={box}>
             <div className="flex items-center gap-4">
               <Avatar name={profile.name} url={profile.avatarUrl} className="size-12 text-lg" />
               <div className="min-w-0 flex-1">
                 <p className="truncate font-medium">{profile.name}</p>
-                <p className="nums text-sm text-ink-2">Última atualização: {ago(profile.achievementsSyncedAt)}</p>
+                <p className="nums mt-1 text-sm text-ink-2">Última atualização: {ago(profile.achievementsSyncedAt)}</p>
               </div>
             </div>
             {profile.libraryPublic === false && <PrivacyNotice className="mt-6" />}
-            <div className={cn(stack, "mt-6")}>
+            <div className={cn(stack, "mt-5 border-t border-line pt-5")}>
               <FullSync />
               {local && <GameList />}
+            </div>
             </div>
           </SettingsRow>
         )}
@@ -118,7 +122,7 @@ export default async function SettingsPage() {
         )}
 
         <SettingsRow title="Privacidade">
-          <div className={stack}>
+          <div className={cn(stack, box)}>
             {!demo && (
               <Button asChild>
                 <a href="/api/dados" download>
@@ -127,7 +131,7 @@ export default async function SettingsPage() {
               </Button>
             )}
             <DeleteAccount local={local} />
-            <Link href="/privacidade" className="mt-1 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:decoration-ink">
+            <Link href="/privacidade" className="mt-2 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:decoration-ink">
               Política de privacidade
             </Link>
           </div>

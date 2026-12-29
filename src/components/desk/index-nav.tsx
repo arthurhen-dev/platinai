@@ -45,7 +45,7 @@ export function WithIndex({ children }: { children: React.ReactNode }) {
   }, [desk]);
   if (!desk) return children;
   return (
-    <div className="grid items-start gap-4 lg:grid-cols-[13rem_minmax(0,58rem)]">
+    <div className="grid items-start gap-5 lg:grid-cols-[13rem_minmax(0,58rem)]">
       <nav aria-label="Partes de Ajustes" className="desk-panel sticky top-[calc(var(--top)+var(--barra)+1.5rem)] p-2 max-lg:hidden">
         <ul className="grid gap-0.5">
           {items.map((i) => (

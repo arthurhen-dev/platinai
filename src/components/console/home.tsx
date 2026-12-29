@@ -77,7 +77,7 @@ const pick = (chosen: boolean) => (e: React.MouseEvent<HTMLElement>) => {
   e.preventDefault();
   e.currentTarget.focus();
 };
-const action = (g: Game) => (unread(g) || gameState(g) === "completed" ? "Ver conquistas" : "Ver o que falta");
+const action = "Ver conquistas";
 const spoken = (g: Game) => (unread(g) ? `${g.name}, ${remaining(g).toLowerCase()}` : `${g.name}, ${percent(g.unlocked, g.total)}%, ${remaining(g).toLowerCase()}`);
 
 /**
@@ -158,7 +158,7 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
                 onFocus={() => select(i)}
                 onClick={click(i)}
                 data-jogo="palco"
-                aria-label={i === at ? `${spoken(g)}. ${action(g)}` : spoken(g)}
+                aria-label={i === at ? `${spoken(g)}. ${action}` : spoken(g)}
                 className="group/capa relative block h-full rounded-lg"
               >
                 <span className="salta h-full">
@@ -168,7 +168,7 @@ function Stage({ items, games, at, select, go, current: { game } }: View) {
                 </span>
                 {i === at && (
                   <span className="absolute inset-x-0 bottom-0 rounded-b-lg bg-linear-to-t from-black/85 to-transparent pb-4 pt-16 text-center text-sm font-semibold text-white opacity-0 transition-opacity duration-200 group-hover/capa:opacity-100" aria-hidden="true">
-                    {action(g)}
+                    {action}
                   </span>
                 )}
                 <span data-shade className="absolute inset-0 rounded-lg bg-black will-change-[opacity]" style={{ opacity: shade }} aria-hidden="true" />
@@ -401,9 +401,9 @@ function Cabinet({ items, games, at, select, current: { game, why } }: View) {
             <span key={i} className={cn("h-5 flex-1", i < lit ? (p === 100 ? "plate" : "bg-blue") : "bg-raise")} />
           ))}
         </div>
-        <div className="mt-7 flex items-center gap-5">
+        <div className="mt-8 flex items-center gap-6">
           <Button asChild variant="primary" size="lg">
-            <Link href={gameHref(game.appId)}>{action(game)}</Link>
+            <Link href={gameHref(game.appId)}>{action}</Link>
           </Button>
           {!unread(game) && <span className="nums text-ink-2">{plural(game.total, "conquista", "conquistas")} no total</span>}
         </div>
@@ -428,32 +428,32 @@ function Station({ items, games, at, select, current: { game, why } }: View) {
           <p className="text-sm font-medium text-blue-ink">{why}</p>
           <h1 className="display mt-2 line-clamp-2 max-w-[28ch] text-3xl text-title">{game.name}</h1>
         </div>
-        <div className="cine-vidro mt-6 flex w-fit items-center gap-7 py-3.5 pl-5 pr-3.5">
+        <div className="cine-vidro mt-6 flex w-fit items-center gap-8 p-4 pl-6">
           {unread(game) ? (
             <span className="text-ink-2">{remaining(game)}</span>
           ) : (
             <>
-              <span className="nums text-xl font-semibold">{p}%</span>
-              <span className="cine-trilha relative block w-52 overflow-hidden xl:w-64">
+              <span className="nums text-2xl font-semibold leading-none">{p}%</span>
+              <span className="cine-trilha relative -ml-4 block w-52 overflow-hidden xl:w-64">
                 <span className={cn("cine-cheio block h-full", p === 100 && "plate")} style={{ transform: `translateX(${p - 100}%)` }} />
               </span>
               <span className="nums text-ink-2">
                 <span className="font-medium text-ink">{remaining(game)}</span>
-                <span className="block text-xs">
+                <span className="mt-0.5 block text-xs">
                   {game.unlocked} de {game.total}
                 </span>
               </span>
               {game.playtimeMinutes > 0 && (
                 <span className="nums text-ink-2">
                   <span className="font-medium text-ink">{hours(game.playtimeMinutes)}</span>
-                  <span className="block text-xs">Tempo de jogo</span>
+                  <span className="mt-0.5 block text-xs">Tempo de jogo</span>
                 </span>
               )}
             </>
           )}
-          <Button asChild variant="primary" className="ml-2">
+          <Button asChild variant="primary">
             <Link href={gameHref(game.appId)} tabIndex={-1}>
-              {action(game)}
+              {action}
             </Link>
           </Button>
         </div>
@@ -483,7 +483,7 @@ function Station({ items, games, at, select, current: { game, why } }: View) {
                   onFocus={() => select(i)}
                   onMouseDown={hold}
                   onClick={pick(on)}
-                  aria-label={on ? `${spoken(g)}. ${action(g)}` : spoken(g)}
+                  aria-label={on ? `${spoken(g)}. ${action}` : spoken(g)}
                   className="cine-quadro"
                 >
                   <WideCover game={g} named eager={Math.abs(i - at) < 5} />

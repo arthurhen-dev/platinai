@@ -38,7 +38,7 @@ export default async function CompletedPage() {
           action={
             closest && (
               <Button asChild variant="primary">
-                <Link href={gameHref(closest.appId)}>Ver o que falta</Link>
+                <Link href={gameHref(closest.appId)}>Ver conquistas</Link>
               </Button>
             )
           }

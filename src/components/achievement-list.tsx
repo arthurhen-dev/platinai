@@ -46,7 +46,7 @@ type FilterId = (typeof FILTERS)[number]["id"];
 
 export function AchievementRow({ a, base, dense, active }: { a: Achievement; base: string | null; dense?: boolean; active?: string | null }) {
   return (
-    <li data-linha className="conquista group relative flex items-start gap-4 border-b border-line py-4 hover:bg-panel sm:px-2">
+    <li data-linha className="conquista group relative flex items-start gap-4 border-b border-line py-5 hover:bg-panel sm:px-2">
       <AchievementIcon achievement={a} className={dense ? "size-10" : undefined} />
       <div className="min-w-0 flex-1">
         {base ? (
@@ -56,15 +56,15 @@ export function AchievementRow({ a, base, dense, active }: { a: Achievement; bas
         ) : (
           <span className="font-medium">{a.name}</span>
         )}
-        <p className="leitura text-sm text-ink-2">{describe(a)}</p>
+        <p className="leitura mt-1 text-sm text-ink-2">{describe(a)}</p>
         {a.how && !a.unlocked && (
-          <p className="mt-2 leitura line-clamp-2 border-l-2 border-blue pl-3 text-sm">
+          <p className="mt-3 leitura line-clamp-2 border-l-2 border-blue pl-3 text-sm">
             <span className="sr-only">Como desbloquear: </span>
             {a.how}
           </p>
         )}
         {a.missable && a.missableWhen && !a.unlocked && <Deadline>{a.missableWhen}</Deadline>}
-        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
           <AchievementTags a={a} />
           <span className="nums text-xs text-ink-3">
             {a.percent !== null && `${rarity(a.percent)} dos jogadores`}
@@ -121,7 +121,7 @@ export function AchievementList({
 
   return (
     <div className={dense ? undefined : desk ? "@container" : "lista"}>
-      <div className={cn("flex flex-col gap-3", !dense && (desk ? "@min-[77rem]:flex-row @min-[77rem]:items-center @min-[77rem]:justify-between" : "xl:flex-row xl:items-center xl:justify-between"))}>
+      <div className={cn("flex flex-col gap-4", !dense && (desk ? "@min-[77rem]:flex-row @min-[77rem]:items-center @min-[77rem]:justify-between" : "xl:flex-row xl:items-center xl:justify-between"))}>
         <div className={cn("scroll-hide -mx-4 flex gap-2 overflow-x-auto px-4", dense ? "-my-4 py-4" : "sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0")} role="group" aria-label="Filtrar conquistas">
           {FILTERS.filter((f) => f.id === filter || f.id === "all" || f.id === "missable" || counts[f.id] > 0).map((f) => (
             <button
@@ -135,7 +135,7 @@ export function AchievementList({
             </button>
           ))}
         </div>
-        <div className={desk ? "flex shrink-0 gap-2 max-sm:flex-col" : "contents"}>
+        <div className={desk ? "flex shrink-0 gap-3 max-sm:flex-col" : "contents"}>
           <label className={cn("relative block", desk ? "sm:w-64" : "xl:w-64")}>
             <span className="sr-only">Buscar conquista</span>
             <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
@@ -152,9 +152,9 @@ export function AchievementList({
           )}
         </div>
       </div>
-      {!desk && filter === "locked" && shown.length > 1 && <p className="mt-4 text-sm text-ink-2">Ordenadas da mais comum à mais rara.</p>}
+      {!desk && filter === "locked" && shown.length > 1 && <p className="mt-6 text-sm text-ink-2">Ordenadas da mais comum à mais rara.</p>}
       {filter === "missable" && (
-        <p className="leitura mt-4 border-l-2 border-rose pl-3 text-sm text-ink-2">
+        <p className="leitura mt-6 border-l-2 border-rose pl-3 text-sm text-ink-2">
           {!known
             ? "Não há informações sobre conquistas perdíveis neste jogo."
             : shown.length
@@ -171,7 +171,7 @@ export function AchievementList({
         </p>
       )}
       {shown.length ? (
-        <ul className="mt-4 border-t border-line">
+        <ul className="mt-5 border-t border-line">
           {shown.map((a) => (
             <AchievementRow key={a.apiName} a={a} base={base} dense={dense} active={active} />
           ))}

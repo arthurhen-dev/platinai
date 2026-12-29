@@ -120,7 +120,7 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
         </p>
       )}
       {children}
-      <ol className="mt-6">
+      <ol className="mt-8">
         {stages.map((s, i) => (
           <li key={i} className="grid grid-cols-[2.25rem_1fr]">
             <span className="flex flex-col items-center">
@@ -134,19 +134,19 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
               </span>
               {i < stages.length - 1 && <span className={cn("w-px flex-1", s.done ? "bg-done-2" : "bg-line")} />}
             </span>
-            <details open={i === current} className="min-w-0 pb-6 pl-3">
+            <details open={i === current} className="group/etapa min-w-0 pb-6 pl-4 open:pb-10">
               <summary className="cursor-pointer list-none pointer-coarse:pb-4 [&::-webkit-details-marker]:hidden">
                 <span className={cn("display text-lg leading-7", s.done && "text-ink-2")}>{s.title}</span>
                 <span className="nums ml-3 text-sm text-ink-3">
                   {s.items.length > 0 && `${s.items.filter((a) => a.unlocked).length}/${s.items.length}`}
                 </span>
               </summary>
-              <div className="mt-2 grid gap-3">
+              <div className="mt-3 grid gap-4">
                 {s.warnings.map((w) => (
                   <Warning key={w}>{w}</Warning>
                 ))}
                 <p className="leitura text-ink-2">{s.body}</p>
-                <ul className="lista grid gap-1">
+                <ul className="lista -mt-1 grid gap-1">
                   {s.items.slice(0, LIMIT).map((a) => {
                     const row = (
                       <>
@@ -157,10 +157,10 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                             {a.missable && !a.unlocked && <Tag tone="rose">Perdível</Tag>}
                           </span>
                           {a.unlocked ? (
-                            <span className="nums block text-sm text-done-2">Desbloqueada{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
+                            <span className="nums mt-0.5 block text-sm text-done-2">Desbloqueada{a.unlockedAt && ` em ${dateTime(a.unlockedAt)}`}</span>
                           ) : (
                             <>
-                              <span className="leitura block text-sm text-ink-2">{a.how ?? describe(a)}</span>
+                              <span className="leitura mt-1 block text-sm text-ink-2">{a.how ?? describe(a)}</span>
                               {a.missable && a.missableWhen && <Deadline>{a.missableWhen}</Deadline>}
                             </>
                           )}
@@ -172,13 +172,13 @@ export function PlatinumGuideView({ guide, achievements, base, active, children 
                       <li key={a.apiName} className="flex min-w-0 items-center gap-1">
                         {base ? (
                           <>
-                            <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} className="flex min-w-0 flex-1 items-start gap-3 rounded-md py-2 hover:bg-raise">
+                            <Link href={`${base}/${a.appId}/${encodeURIComponent(a.apiName)}`} className="flex min-w-0 flex-1 items-start gap-4 rounded-md py-2.5 hover:bg-raise">
                               {row}
                             </Link>
                             {a.unlocked ? <span className="w-10 shrink-0" aria-hidden="true" /> : <FocusToggle appId={a.appId} apiName={a.apiName} name={a.name} active={active === a.apiName} compact />}
                           </>
                         ) : (
-                          <span className="flex min-w-0 flex-1 items-start gap-3 py-2">{row}</span>
+                          <span className="flex min-w-0 flex-1 items-start gap-4 py-2.5">{row}</span>
                         )}
                       </li>
                     );

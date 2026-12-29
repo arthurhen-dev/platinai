@@ -143,7 +143,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
     <>
       <Backdrop game={game} />
       <div>
-        <div className="flex flex-col gap-6 pb-8 pt-[clamp(7rem,100dvh-37rem,34dvh)] sm:flex-row sm:items-end lg:pt-(--art-head)">
+        <div className="flex flex-col gap-6 pb-10 pt-[clamp(7rem,100dvh-37rem,34dvh)] sm:flex-row sm:items-end sm:gap-8 lg:pt-(--art-head)">
           <span className={cn("hidden w-40 shrink-0 rounded-md p-1 sm:block", done && "metal")}>
             <GameCover game={game} large />
           </span>
@@ -165,7 +165,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
                   </div>
                 )}
                 <GameTags tags={game.tags.slice(0, 4)} className={cn("max-lg:order-2", next ? "mt-4 max-lg:mt-6" : "mt-4")} />
-                <div className="mt-6 flex flex-wrap gap-2 max-lg:order-2">
+                <div className="mt-6 flex flex-wrap gap-3 max-lg:order-2">
                   {actions}
                 </div>
                 {done && game.completedAt && <p className="mt-3 text-sm text-done-2 max-lg:order-2">Platinado em {dateTime(game.completedAt)}</p>}
