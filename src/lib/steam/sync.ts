@@ -180,7 +180,7 @@ async function localUnlocks(db: Admin, userId: string, steamId: string, appId: n
     db.from("user_games").select("playtime_minutes, last_played_at, unlocked_count").eq("user_id", userId).eq("app_id", appId).maybeSingle(),
     db.from("user_achievements").select("api_name, unlocked_at").eq("user_id", userId).eq("app_id", appId).gte("unlocked_at", new Date(Date.now() - DAY).toISOString()),
   ]);
-  const found = await publicUnlocks(steamId, appId, Boolean(game && (game.playtime_minutes || game.last_played_at || game.unlocked_count)), { lastPlayed: game?.last_played_at ?? null, first });
+  const found = await publicUnlocks(steamId, appId, Boolean(game && (game.playtime_minutes || game.last_played_at || game.unlocked_count)), { lastPlayed: game?.last_played_at ?? null, first, had: Boolean(game?.unlocked_count) });
   const names = new Set(found.map((f) => f.api_name));
   return [...found, ...((mine ?? []) as { api_name: string; unlocked_at: string }[]).filter((m) => !names.has(m.api_name))];
 }

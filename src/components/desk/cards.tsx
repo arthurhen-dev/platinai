@@ -17,7 +17,7 @@ const STATUS: Record<GameState, { label: string; mark: string }> = {
 };
 
 export function Status({ game, className }: { game: Game; className?: string }) {
-  const { label, mark } = STATUS[gameState(game)];
+  const { label, mark } = gameState(game) === "unread" && game.achStatus !== "pending" ? { ...STATUS.unread, label: "Não carregado" } : STATUS[gameState(game)];
   return (
     <span className={cn("inline-flex min-w-0 items-center gap-1.5", className)}>
       <span className={cn("size-2 shrink-0 rounded-[2px]", mark)} aria-hidden="true" />

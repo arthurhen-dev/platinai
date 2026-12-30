@@ -1,4 +1,7 @@
 {
+  "1.7.8": [
+    "Correção de jogos que não carregavam as conquistas da Steam"
+  ],
   "1.7.7": [
     "Pequenas mudanças na UI"
   ],

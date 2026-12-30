@@ -91,8 +91,11 @@ export function Library({ games, view: initialView, sort: savedSort }: { games: 
   const [query, setQuery] = useUrlText("busca", { ate: null });
   const q = useDeferredValue(query.trim());
 
-  const unread = games.filter((g) => gameState(g) === "unread").length;
-  const filters = unread ? [...FILTERS, { id: "unread" as const, label: "Carregando" }] : FILTERS;
+  const missing = games.filter((g) => gameState(g) === "unread");
+  const unread = missing.length;
+  // Com a leitura terminada, o que sobrou não está carregando.
+  const waiting = missing.some((g) => g.achStatus === "pending");
+  const filters = unread ? [...FILTERS, { id: "unread" as const, label: waiting ? "Carregando" : "Não carregados" }] : FILTERS;
   const shown = useMemo(
     () => sortGames(games.filter((g) => (filter === "all" || gameState(g) === filter) && (!tag || g.tags.includes(tag)) && matches(g.name, q)), sort),
     [games, filter, sort, q, tag],

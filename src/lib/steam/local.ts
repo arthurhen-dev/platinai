@@ -3,6 +3,7 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { readSchema, readUnlocked } from "../../../desktop/src/unlocks.cjs";
 import { env, localMode } from "../env";
+import { readPublicPage } from "./pagina";
 import { call, dict, list, SteamError, storeItems, str, type OwnedGame, type SchemaItem } from "./api";
 
 /**
@@ -191,7 +192,7 @@ export async function countsHere(steamId: string): Promise<{ app_id: number; unl
 }
 
 /** `lastPlayed`: com o arquivo da Steam mais novo que a última partida, este PC já sabe tudo e a página não é consultada. */
-export async function publicUnlocks(steamId: string, appId: number, played: boolean, { lastPlayed = null as string | null, first = false } = {}): Promise<{ api_name: string; unlocked_at: string | null }[]> {
+export async function publicUnlocks(steamId: string, appId: number, played: boolean, { lastPlayed = null as string | null, first = false, had = false } = {}): Promise<{ api_name: string; unlocked_at: string | null }[]> {
   const items = await publicAchievements(appId);
   if (items.length === 0) throw new SteamError("no_stats", "Jogo sem conquistas.");
   const cached = await cachedUnlocks(steamId, appId);
@@ -203,14 +204,15 @@ export async function publicUnlocks(steamId: string, appId: number, played: bool
     try {
       const url = `${COMMUNITY}/profiles/${steamId}/stats/${appId}/achievements/?xml=1`;
       const text = await xml(url, first);
-      const problem = tag(text, "error");
-      if (problem && /private|privad/i.test(problem)) throw new SteamError("private", "Perfil privado.");
-      if (!text.includes("<achievements>")) throw new SteamError("unavailable", "A Steam não devolveu as conquistas deste jogo.");
-      // Este endereço escreve os nomes internos em minúsculas.
+      const page = readPublicPage(text);
+      if (page.status === "private") throw new SteamError("private", "Perfil privado.");
+      // Uma resposta vazia não apaga o que já foi lido antes.
+      if (page.status === "unknown" || (page.blank && had)) throw new SteamError("unavailable", "A Steam não devolveu as conquistas deste jogo.");
+      // O XML escreve os nomes internos em minúsculas.
       const real = new Map(items.map((i) => [i.api_name.toLowerCase(), i.api_name]));
-      for (const [, block] of text.matchAll(/<achievement closed="1">([\s\S]*?)<\/achievement>/g)) {
-        const name = real.get((tag(block, "apiname") ?? "").toLowerCase());
-        if (name) found.set(name, Number(tag(block, "unlockTimestamp")) || found.get(name) || 0);
+      for (const { apiName, at } of page.unlocks) {
+        const name = real.get(apiName.toLowerCase());
+        if (name) found.set(name, at || found.get(name) || 0);
       }
     } catch (error) {
       // Com o arquivo deste PC em mãos, a página da Steam é um complemento.

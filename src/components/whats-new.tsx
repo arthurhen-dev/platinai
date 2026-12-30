@@ -59,7 +59,7 @@ export function WhatsNew() {
       </ul>
     </section>
   );
-  const title = `Novidades da versão ${news[0].version.replace(/\.0$/, "")}`;
+  const title = `Changelogs ${news[0].version.replace(/\.0$/, "")}`;
   const invite = wasOff && (
     <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-lg border border-line bg-panel p-5">
       <p className="min-w-0" role="status">
