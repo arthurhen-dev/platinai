@@ -58,7 +58,7 @@ export default async function GamePage({ params, searchParams }: PageProps<"/jog
     </>
   );
   const times = (
-    <GameTimes name={game.name} estHours={guide?.estHours}>
+    <GameTimes estHours={guide?.estHours}>
       {game.playtimeMinutes > 0 && <span>{hours(game.playtimeMinutes)} jogadas</span>}
     </GameTimes>
   );

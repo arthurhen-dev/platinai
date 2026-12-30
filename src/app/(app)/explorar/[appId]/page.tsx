@@ -82,7 +82,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
   const asked = (await searchParams).aba;
   const guide = asked !== "conquistas";
   const times = (
-    <GameTimes name={game.name} estHours={roteiroGuide(appId)?.estHours}>
+    <GameTimes estHours={roteiroGuide(appId)?.estHours}>
       <span>{achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}</span>
     </GameTimes>
   );

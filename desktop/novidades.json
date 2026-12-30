@@ -1,7 +1,10 @@
 {
+  "1.7.10": [
+    "Pequenas mudanças na UI"
+  ],
   "1.7.9": [
     "Conquista desbloqueada: nova animação durante o jogo",
-    "Página do jogo: tempo da platina, com consulta ao HowLongToBeat",
+    "Página do jogo: tempo da platina",
     "Roteiros de Hell Let Loose, Counter-Strike: Source e PANICORE com mais detalhes",
     "Conquistas: a opção Seus passos foi removida",
     "Pequenas mudanças na UI"
