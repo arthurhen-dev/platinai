@@ -28,7 +28,7 @@ export function FocusToggle({ appId, apiName, name, active, compact, quiet }: { 
         run(
           () => setFocus({ appId, apiName: active ? null : apiName }),
           // O mesmo lugar para as duas mensagens: a nova troca a antiga.
-          () => toast.success(active ? "Conquista removida da tela do jogo." : `Conquista fixada. ${here ? "Pressione" : "No PC, pressione"} ${pin} durante o jogo para exibir.`, { id: "fixada" }),
+          () => toast.success(active ? "Conquista removida da tela do jogo." : `Conquista fixada. ${here ? "Pressione" : "No computador, pressione"} ${pin} durante o jogo para exibir.`, { id: "fixada" }),
         )
       }
     >

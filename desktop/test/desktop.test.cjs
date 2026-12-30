@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
-const { parseReg, parseRegistryVdf } = require("../src/steam.cjs");
+const { macAppId, parseReg, parseRegistryVdf } = require("../src/steam.cjs");
 const c = require("../src/config.cjs");
 
 test("lê o jogo aberto no registro do Windows", () => {
@@ -61,4 +61,20 @@ test("configuração corrompida volta ao padrão e salva de forma íntegra", () 
   assert.equal(next.shortcuts.pin, "Shift+F2");
   c.save(dir, next);
   assert.deepEqual(c.load(dir), next);
+});
+
+test("no Mac, acha o jogo aberto pela pasta dele, em qualquer biblioteca", async () => {
+  const steam = fs.mkdtempSync(path.join(os.tmpdir(), "steam-"));
+  const other = fs.mkdtempSync(path.join(os.tmpdir(), "outra-"));
+  for (const dir of [steam, other]) fs.mkdirSync(path.join(dir, "steamapps"));
+  fs.writeFileSync(path.join(steam, "steamapps/libraryfolders.vdf"), `"libraryfolders" { "0" { "path" "${steam}" } "1" { "path" "${other}" } }`);
+  fs.writeFileSync(path.join(steam, "steamapps/appmanifest_620.acf"), '"AppState" { "appid" "620" "installdir" "Portal 2" }');
+  fs.writeFileSync(path.join(other, "steamapps/appmanifest_413150.acf"), '"AppState" { "appid" "413150" "installdir" "Stardew Valley" }');
+  fs.writeFileSync(path.join(steam, "registry.vdf"), '"Steam" { "RunningAppID" "10" }');
+  const run = (...lines) => macAppId(steam, async () => lines.join("\n"));
+  assert.equal(await run("/sbin/launchd", `${other}/steamapps/common/Stardew Valley/Contents/MacOS/StardewValley`), 413150);
+  assert.equal(await run(`${steam}/steamapps/common/portal 2/portal2_osx`), 620);
+  // Sem jogo na lista, vale o registro da Steam, e só com ela aberta.
+  assert.equal(await run("/Applications/Steam.app/Contents/MacOS/steam_osx"), 10);
+  assert.equal(await run("/sbin/launchd"), null);
 });

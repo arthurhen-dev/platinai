@@ -12,6 +12,12 @@ O andamento é exibido na aba **Actions**. Um push sem nova versão não publica
 
 O instalador tem cerca de 190 MB, mas os programas a partir da 1.7.5 baixam somente as partes que mudaram. O `Platin.apk` anexado é o de `android/Platin.apk`.
 
+## Mac
+
+O app para Mac é montado em uma máquina macOS do GitHub e entra na mesma release, alguns minutos depois do Windows, em dois arquivos: `Platin.ai.Mac.zip` e `Platin.ai.Mac.zip.aviso`, usado pelas atualizações. Se faltar máquina no GitHub, o Windows é publicado do mesmo jeito. Para completar, abra a execução em **Actions** e selecione **Re-run failed jobs**.
+
+O app não é certificado pela Apple, o que exige uma conta paga de desenvolvedor. Por isso o Mac pede confirmação na primeira abertura.
+
 ## Configuração inicial
 
 1. No repositório, acesse **Settings > Secrets and variables > Actions > New repository secret**.

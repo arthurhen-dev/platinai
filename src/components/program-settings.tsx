@@ -83,7 +83,7 @@ export function ProgramSection() {
       <div className="group-box px-5 sm:px-6">
         <div className="flex items-center justify-between gap-6 border-b border-line py-4">
           <label htmlFor="iniciar" className="min-w-0">
-            Inicializar ao ligar o Windows
+            {window.platifyApp?.mac ? "Inicializar ao ligar o Mac" : "Inicializar ao ligar o Windows"}
           </label>
           <Switch
             id="iniciar"

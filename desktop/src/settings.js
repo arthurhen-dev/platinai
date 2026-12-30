@@ -105,6 +105,7 @@ window.settings.onCard((card) => {
   refresh();
 });
 
+$("fn").hidden = !window.settings.mac;
 window.settings.get().then((c) => {
   $("serverUrl").value = c.serverUrl;
   $("serverRow").hidden = c.embedded;

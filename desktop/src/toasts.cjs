@@ -44,14 +44,17 @@ class Toasts {
       transparent: true,
       hasShadow: false,
       resizable: false,
+      fullscreenable: false,
       focusable: false,
       skipTaskbar: true,
       title: "Notificações do Platin.ai",
       icon: windowIcon,
+      // Por cima de um jogo em tela cheia no Mac.
+      ...(process.platform === "darwin" && { type: "panel" }),
       webPreferences: { preload: path.join(__dirname, "preload-toast.cjs"), sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false, backgroundThrottling: false },
     });
     this.window.setAlwaysOnTop(true, "screen-saver");
-    this.window.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+    this.window.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true, skipTransformProcessType: true });
     this.window.setIgnoreMouseEvents(true);
     this.window.on("page-title-updated", (e) => e.preventDefault());
     this.window.webContents.on("will-navigate", (e) => e.preventDefault());

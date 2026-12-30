@@ -75,7 +75,7 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
             onSelect={() => (window.platifyApp ? window.platifyApp.fullscreen() : void (full ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}))}
           >
             {full ? <Minimize className="size-5 text-ink-2" /> : <Maximize className="size-5 text-ink-2" />} {full ? "Sair da tela cheia" : "Tela cheia"}
-            <kbd className="ml-auto font-sans text-xs text-ink-3">F11</kbd>
+            <kbd className="ml-auto font-sans text-xs text-ink-3">{window.platifyApp?.mac ? "⌃⌘F" : "F11"}</kbd>
           </M.Item>
           {!me.local && (
             <>

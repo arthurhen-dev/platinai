@@ -1,7 +1,7 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.ai",
-  "version": "1.7.10",
+  "version": "1.8.0",
   "description": "Conquistas da Steam, com roteiros e overlay.",
   "author": "Platify",
   "private": true,
@@ -13,7 +13,8 @@
     "test": "node --test",
     "dist": "electron-builder --win dir",
     "instalador": "node installer/gerar.mjs",
-    "dist:linux": "electron-builder --linux AppImage"
+    "dist:linux": "electron-builder --linux AppImage",
+    "mac": "node installer/gerar.mjs --mac"
   },
   "build": {
     "appId": "app.platify.overlay",
@@ -32,6 +33,18 @@
       ],
       "icon": "assets/icon.png"
     },
+    "mac": {
+      "target": [
+        "dir"
+      ],
+      "icon": "installer/icon-mac.png",
+      "category": "public.app-category.games",
+      "identity": null,
+      "darkModeSupport": true,
+      "extendInfo": {
+        "NSLocalNetworkUsageDescription": "Usado somente para conectar o celular pela rede Wi-Fi, quando ativado em Ajustes."
+      }
+    },
     "linux": {
       "icon": "assets/icon.png",
       "category": "Game"
@@ -45,7 +58,9 @@
     },
     "electronLanguages": [
       "pt-BR",
-      "en-US"
+      "pt_BR",
+      "en-US",
+      "en"
     ]
   },
   "devDependencies": {

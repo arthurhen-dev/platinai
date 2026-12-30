@@ -14,11 +14,17 @@ App com roteiros e acompanhamento de conquistas para platinar jogos. Suporte par
 Baixe a versão mais recente em [**Releases**](https://github.com/arthurhen-dev/platinai/releases/latest):
 
 - **Windows:** `Instalar.Platify.exe`
+- **Mac:** `Platin.ai.Mac.zip` (macOS 13 ou mais recente, processador Apple ou Intel)
 - **Android:** `Platin.apk`
 
 Abra o programa e selecione **Conectar minha Steam**.
 
-Na primeira execução, o Windows exibe um aviso. Selecione **Mais informações** e, em seguida, **Executar assim mesmo**. O próprio app notifica as novas versões.
+Na primeira execução, o sistema exibe um aviso, porque o app não tem certificado pago:
+
+- **Windows:** selecione **Mais informações** e, em seguida, **Executar assim mesmo**.
+- **Mac:** abra o arquivo baixado e tente abrir o Platin.ai uma vez. Depois, em **Ajustes do Sistema > Privacidade e Segurança**, selecione **Abrir Mesmo Assim**. Quando o app perguntar, aceite movê-lo para a pasta Aplicativos.
+
+O próprio app notifica as novas versões.
 
 Na Steam, defina **Meu perfil** e **Detalhes dos jogos** como públicos em [Privacidade](https://steamcommunity.com/my/edit/settings).
 
@@ -41,7 +47,9 @@ No iPhone, use o Safari com o mesmo código. A conexão na rede local não é cr
 
 Os atalhos, a notificação de conquista e a posição da conquista fixada são definidos em **Configurações de overlay**.
 
-O jogo deve estar em janela ou em tela cheia sem bordas. O programa não altera o jogo nem lê a memória dele. Em jogos com anti-cheat, consulte as regras antes de usar.
+No Mac, mantenha a tecla `fn` pressionada para usar F1 a F12.
+
+No Windows, o jogo deve estar em janela ou em tela cheia sem bordas. O programa não altera o jogo nem lê a memória dele. Em jogos com anti-cheat, consulte as regras antes de usar.
 
 ## Controle
 
@@ -49,7 +57,7 @@ Compatível com controles de Xbox 360, One, Series, PS3, PS4 e PS5. Outros contr
 
 ## Seus dados
 
-- Os dados ficam somente no seu PC, em `%APPDATA%\Platify`. Não há conta nem servidor do Platin.ai.
+- Os dados ficam somente no seu PC, em `%APPDATA%\Platify` (no Mac, `~/Library/Application Support/Platify`). Não há conta nem servidor do Platin.ai.
 - O login é feito na página da Steam. O programa não tem acesso à senha e encerra a sessão da Steam em seguida.
 - O programa somente lê os dados da Steam. Ele não desbloqueia conquistas.
 - Em **Ajustes > Privacidade**, é possível baixar ou excluir os dados. A desinstalação não os remove.
@@ -75,6 +83,7 @@ npm test
 cd desktop
 npm install
 npm test
-npm run instalador     # gera o instalador em desktop/dist
+npm run instalador     # gera o instalador do Windows em desktop/dist
+npm run mac            # em um Mac, gera o Platin.ai.Mac.zip
 ```
 

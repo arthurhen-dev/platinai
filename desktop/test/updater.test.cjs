@@ -74,6 +74,7 @@ async function github(t, state) {
       store: path.join(dir, `g${Math.random()}`),
       current,
       publicKey: pub,
+      platform: "win32",
       onChange: () => {
         steps.push(u.ready ? "pronta" : u.coming ? (u.coming.failed ? "caiu" : u.coming.percent) : "nada");
         if (u.ready && !u.coming && seen.at(-1) !== u.ready.version) seen.push(u.ready.version);
@@ -398,4 +399,38 @@ test("servidor sem leitura por trechos: segue o caminho inteiro", async (t) => {
   };
   await u.olhar();
   assert.deepEqual(fs.readFileSync(u.ready.path), two);
+});
+
+/** No Mac: o .zip fica inteiro, e o aviso com a lista de partes vai em um arquivo ao lado. */
+const MAC = "Platin.ai.Mac.zip";
+const macRelease = (version, zip) => {
+  const map = mapOf(zip);
+  return { [MAC]: zip, [`${MAC}.aviso`]: seal(Buffer.alloc(0), sign({ version, file: `Platin.ai Mac ${version}.zip`, sha256: sha(zip), size: zip.length, map: { size: map.length, sha256: sha(map) }, notes: [] }), map) };
+};
+
+test("no Mac, baixa a versão do Mac, e depois só o que mudou", async (t) => {
+  const first = crypto.randomBytes(2_000_000);
+  const second = Buffer.concat([first.subarray(0, 900_000), crypto.randomBytes(50_000), first.subarray(900_000)]);
+  const state = { latest: "v1.1.0", releases: [{ tag: "v1.1.0", files: { ...macRelease("1.1.0", first), [ASSET]: release("1.1.0") } }] };
+  const { make } = await github(t, state);
+  const store = fs.mkdtempSync(path.join(os.tmpdir(), "mac-"));
+  const old = make("1.0.0", { store, platform: "darwin" });
+  await old.olhar();
+  assert.equal(path.basename(old.ready.path), "Platin.ai Mac 1.1.0.zip");
+  assert.ok(fs.readFileSync(old.ready.path).equals(first));
+  state.latest = "v1.2.0";
+  state.releases.unshift({ tag: "v1.2.0", files: macRelease("1.2.0", second) });
+  state.sent = 0;
+  const now = make("1.1.0", { store, platform: "darwin" });
+  await now.olhar();
+  assert.ok(fs.readFileSync(now.ready.path).equals(second));
+  assert.ok(state.sent < 400_000, `baixou ${state.sent}`);
+});
+
+test("um sistema não aceita o arquivo do outro", async (t) => {
+  const { make } = await github(t, { latest: "v1.1.0", releases: [{ tag: "v1.1.0", files: { [ASSET]: release("1.1.0") } }] });
+  const u = make("1.0.0", { platform: "darwin" });
+  await u.olhar();
+  assert.equal(u.ready, null);
+  assert.equal(readManifest(sign({ ...good, file: "Platin.ai Mac 0.10.0.zip" }), pub), null);
 });

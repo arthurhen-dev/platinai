@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BackFace } from "@/components/back-button";
 import { LooseControls } from "@/components/console/loose-controls";
 import { Logo } from "@/components/logo";
+import { COMPUTER, MAC } from "@/lib/computador";
 import { env } from "@/lib/env";
 
 export const metadata: Metadata = { title: "Política de privacidade" };
@@ -75,7 +76,7 @@ const LOCAL: Part[] = [
   },
   {
     title: "Armazenamento",
-    items: ["Somente neste PC, na pasta %APPDATA%\\Platify, com as imagens de fundo dos jogos.", "Não há conta nem cópia na internet."],
+    items: [`Somente neste ${COMPUTER}, na pasta ${MAC ? "~/Library/Application Support/Platify" : "%APPDATA%\\Platify"}, com as imagens de fundo dos jogos.`, "Não há conta nem cópia na internet."],
   },
   {
     title: "Serviços externos",
@@ -97,7 +98,7 @@ const LOCAL: Part[] = [
   {
     title: "Retenção e exclusão",
     items: [
-      "Os dados permanecem no PC até a exclusão.",
+      `Os dados permanecem no ${COMPUTER} até a exclusão.`,
       "Para baixar uma cópia ou excluir os dados, acesse Ajustes > Privacidade.",
       "A desinstalação não remove os dados. Exclua-os em Ajustes antes de desinstalar.",
     ],

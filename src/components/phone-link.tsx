@@ -21,7 +21,7 @@ export function PhoneLink() {
   if (!inside)
     return (
       <>
-        <p className="group-box p-5 text-ink-2 sm:p-6">Celular conectado. É necessário estar na mesma rede Wi-Fi e com o app aberto no PC.</p>
+        <p className="group-box p-5 text-ink-2 sm:p-6">Celular conectado. É necessário estar na mesma rede Wi-Fi e com o app aberto no computador.</p>
         {/* No navegador do Android. Dentro do aplicativo, o endereço do navegador traz "wv". */}
         {/Android/.test(navigator.userAgent) && !/; wv\)/.test(navigator.userAgent) && <GetApp className="mt-4" />}
       </>
@@ -53,7 +53,7 @@ export function PhoneLink() {
               <dt className="text-sm text-ink-2">Código</dt>
               <dd className="text-2xl font-semibold tracking-widest">{phone.code!.replace(/(\d{4})(\d{4})/, "$1 $2")}</dd>
             </dl>
-            <p className="mt-4 text-sm text-ink-2">Se o Windows solicitar, permita o acesso em redes privadas</p>
+            <p className="mt-4 text-sm text-ink-2">{window.platifyApp?.mac ? "Se o Mac solicitar, permita as conexões de entrada" : "Se o Windows solicitar, permita o acesso em redes privadas"}</p>
             <div className="mt-4 grid justify-items-start gap-3">
               <GetApp />
               <Button

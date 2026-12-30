@@ -1,4 +1,4 @@
-const { spawn } = require("node:child_process");
+const { execFile, spawn } = require("node:child_process");
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -22,12 +22,18 @@ const REST = 10 * 60_000;
 const RETRY = [30_000, 2 * 60_000, 10 * 60_000, 30 * 60_000];
 /** Internet parada por este tempo no meio do download: desiste e continua depois, de onde parou. */
 const STALL = 60_000;
-/** Nome que o publicar.yml dá ao instalador em toda release. */
-const ASSET = "Instalar.Platify.exe";
+/**
+ * Em cada sistema: o nome que o publicar.yml dá ao arquivo na release, o nome dele guardado aqui e onde vai o aviso assinado.
+ * O instalador do Windows leva o aviso no próprio fim. O .zip do Mac não pode ter nada depois do fim, então o aviso é um arquivo ao lado.
+ */
+const KINDS = {
+  win32: { asset: "Instalar.Platify.exe", name: (v) => `Instalar Platify ${v}.exe`, stored: /^Instalar Platify \d+\.\d+\.\d+\.exe$/, listed: /\.exe$/i, beside: "" },
+  darwin: { asset: "Platin.ai.Mac.zip", name: (v) => `Platin.ai Mac ${v}.zip`, stored: /^Platin\.ai Mac \d+\.\d+\.\d+\.zip$/, listed: /\.Mac\.zip$/i, beside: ".aviso" },
+};
+const kindOf = (platform) => KINDS[platform] ?? KINDS.win32;
 /** O instalador publicado leva o próprio aviso assinado no fim do arquivo: aviso, marca e tamanho do aviso. */
 const MARK = Buffer.from("PLATINAI-AVISO-1");
 const TAIL = 64 * 1024;
-const FILE = /^Instalar Platify \d+\.\d+\.\d+\.exe$/;
 /** Quantos trechos baixar ao mesmo tempo, o tamanho máximo de cada um e o buraco que não vale um pedido separado. */
 const LANES = 6;
 const STRETCH = 4 * 1024 * 1024;
@@ -41,13 +47,13 @@ function newer(a, b) {
 }
 
 /** Lê o aviso de versão e confere a assinatura. Devolve null para qualquer coisa fora do esperado. */
-function readManifest(text, publicKey = PUBLIC_KEY) {
+function readManifest(text, publicKey = PUBLIC_KEY, kind = KINDS.win32) {
   try {
     const { dados, assinatura } = JSON.parse(text);
     const key = crypto.createPublicKey({ key: Buffer.from(publicKey, "base64"), format: "der", type: "spki" });
     if (!crypto.verify(null, Buffer.from(dados), key, Buffer.from(assinatura, "base64"))) return null;
     const m = JSON.parse(dados);
-    if (!/^\d+\.\d+\.\d+$/.test(m.version) || m.file !== `Instalar Platify ${m.version}.exe` || !FILE.test(m.file) || !/^[0-9a-f]{64}$/.test(m.sha256)) return null;
+    if (!/^\d+\.\d+\.\d+$/.test(m.version) || m.file !== kind.name(m.version) || !/^[0-9a-f]{64}$/.test(m.sha256)) return null;
     const size = Number.isSafeInteger(m.size) && m.size > 0 ? m.size : null;
     // A lista de partes fica logo depois do programa. As versões antigas do app não a conhecem e baixam tudo.
     const map = size && Number.isSafeInteger(m.map?.size) && m.map.size > 0 && m.map.size < 4 * 1024 * 1024 && /^[0-9a-f]{64}$/.test(m.map.sha256) ? { size: m.map.size, sha256: m.map.sha256 } : null;
@@ -65,11 +71,11 @@ const seal = (exe, manifest, map = Buffer.alloc(0)) => {
   return Buffer.concat([exe, map, text, MARK, length]);
 };
 /** Acha o aviso no fim de um instalador. */
-function readSeal(tail, publicKey) {
+function readSeal(tail, publicKey, kind) {
   const mark = tail.length - 4 - MARK.length;
   if (mark < 0 || !tail.subarray(mark, mark + MARK.length).equals(MARK)) return null;
   const length = tail.readUInt32LE(tail.length - 4);
-  return length <= mark ? readManifest(tail.subarray(mark - length, mark).toString("utf8"), publicKey) : null;
+  return length <= mark ? readManifest(tail.subarray(mark - length, mark).toString("utf8"), publicKey, kind) : null;
 }
 
 async function digest(file) {
@@ -78,14 +84,48 @@ async function digest(file) {
   return hash.digest("hex");
 }
 
+/** Espera o programa fechar, põe a versão nova no lugar e abre. Se a troca falhar, a antiga volta. $1 processo, $2 app em uso, $3 app novo. */
+const SWAP = `
+while /bin/kill -0 "$1" 2>/dev/null; do /bin/sleep 0.2; done
+/bin/rm -rf "$2.antigo"
+if /bin/mv "$2" "$2.antigo"; then
+  if /bin/mv "$3" "$2"; then /bin/rm -rf "$2.antigo"; else /bin/rm -rf "$2"; /bin/mv "$2.antigo" "$2"; fi
+fi
+/usr/bin/open "$2"
+`;
+const run = (file, args) => new Promise((done, fail) => execFile(file, args, { timeout: 5 * 60_000 }, (error, stdout) => (error ? fail(error) : done(stdout))));
+
+/**
+ * No Mac não há instalador: o .zip já conferido é aberto ao lado e troca de lugar com o app em uso depois que ele fecha.
+ * Devolve a mensagem de erro, ou null. Tudo que pode falhar é feito antes de o programa fechar.
+ */
+async function swapMac(zip, version, bundle = path.resolve(process.execPath, "../../.."), pid = process.pid) {
+  const fresh = path.join(path.dirname(zip), "nova");
+  try {
+    if (!bundle.endsWith(".app") || bundle.includes("/AppTranslocation/")) return "Mova o Platin.ai para a pasta Aplicativos e tente novamente.";
+    await fs.promises.access(path.dirname(bundle), fs.constants.W_OK);
+    await fs.promises.rm(fresh, { recursive: true, force: true });
+    await run("/usr/bin/ditto", ["-x", "-k", zip, fresh]);
+    const app = path.join(fresh, "Platin.ai.app");
+    await run("/usr/bin/codesign", ["--verify", "--deep", "--strict", app]);
+    const found = (await run("/usr/bin/plutil", ["-extract", "CFBundleShortVersionString", "raw", path.join(app, "Contents/Info.plist")])).trim();
+    if (found !== version) throw Error(`Veio a versão ${found}`);
+    spawn("/bin/sh", ["-c", SWAP, "platin", String(pid), bundle, app], { detached: true, stdio: "ignore", cwd: "/" }).unref();
+    return null;
+  } catch (error) {
+    console.error("Atualização", error.message);
+    return error.code === "EACCES" || error.code === "EPERM" ? "Sem permissão para atualizar. Mova o Platin.ai para a pasta Aplicativos e tente novamente." : "Não foi possível atualizar. Tente novamente ou baixe a nova versão no GitHub.";
+  }
+}
+
 /** Vigia a página de versões do GitHub: todo mundo, o dono do app incluído, só recebe o que foi publicado lá. A versão nova é copiada para uma pasta do programa e só essa cópia, já conferida, é executada. */
 class Updater {
   /**
    * `releases`: página de versões do GitHub, de onde vem a atualização de quem baixou por lá. `api`: a mesma lista, para programas.
    * `onChange` é chamado quando aparece versão nova, a cada 1% baixado, quando ela fica pronta e se o download falha.
    */
-  constructor({ releases, api, store, current, publicKey, onChange = () => {}, visible = () => true }) {
-    Object.assign(this, { releases, api, store, current, publicKey, onChange, visible });
+  constructor({ releases, api, store, current, publicKey, onChange = () => {}, visible = () => true, platform = process.platform }) {
+    Object.assign(this, { releases, api, store, current, publicKey, onChange, visible, platform, kind: kindOf(platform) });
     /** Última pergunta curta e última lista completa */
     this.looked = 0;
     this.asked = 0;
@@ -148,7 +188,7 @@ class Updater {
     const fresh = tag !== null && tag !== this.tag;
     let found = null;
     if (fresh) {
-      const url = `${this.releases}/download/${encodeURIComponent(tag)}/${ASSET}`;
+      const url = `${this.releases}/download/${encodeURIComponent(tag)}/${this.kind.asset}`;
       const notice = await this.notice(url).catch(() => null);
       if (notice) {
         this.tag = tag;
@@ -170,7 +210,7 @@ class Updater {
    * O que ainda estiver aberto sai na próxima vez.
    */
   async tidy(keep) {
-    const stay = new Set([...keep, `Instalar Platify ${this.current}.exe`]);
+    const stay = new Set([...keep, this.kind.name(this.current)]);
     for (const name of await fs.promises.readdir(this.store).catch(() => [])) if (!stay.has(name)) await fs.promises.rm(path.join(this.store, name), { recursive: true, force: true }).catch(() => {});
   }
 
@@ -197,6 +237,12 @@ class Updater {
 
   /** O aviso assinado que vai no fim do instalador. Lê só esse pedaço do arquivo. */
   async notice(url, size) {
+    if (this.kind.beside) {
+      const res = await this.get(url + this.kind.beside);
+      if (res.ok) return readSeal(Buffer.from(await res.arrayBuffer()), this.publicKey, this.kind);
+      await res.body?.cancel();
+      return undefined;
+    }
     if (!size) {
       const first = await this.get(url, { headers: { range: "bytes=0-0" } });
       await first.body?.cancel();
@@ -208,7 +254,7 @@ class Updater {
       await part.body?.cancel();
       return undefined;
     }
-    return readSeal(Buffer.from(await part.arrayBuffer()), this.publicKey);
+    return readSeal(Buffer.from(await part.arrayBuffer()), this.publicKey, this.kind);
   }
 
   /** O caminho longo: basta o instalador na release, com qualquer nome e qualquer tag, porque o aviso assinado vai dentro dele. */
@@ -222,7 +268,7 @@ class Updater {
     if (tag && list.some((r) => r?.tag_name === tag)) this.tag = tag;
     const files = list
       .flatMap((r) => (Array.isArray(r?.assets) ? r.assets : []))
-      .filter((a) => /\.exe$/i.test(a?.name) && Number.isSafeInteger(a.size) && a.size > 0 && String(a.browser_download_url).startsWith(`${this.releases}/download/`))
+      .filter((a) => this.kind.listed.test(a?.name) && Number.isSafeInteger(a.size) && a.size > 0 && String(a.browser_download_url).startsWith(`${this.releases}/download/`))
       .slice(0, 5);
     let best = null;
     for (const { browser_download_url: url, size, updated_at } of files) {
@@ -351,7 +397,9 @@ class Updater {
     const { signal, alive, rest } = this.watch();
     let file = null;
     try {
-      const list = await this.get(url, { signal, headers: { range: `bytes=${found.size}-${found.size + found.map.size - 1}` } });
+      // A lista vem logo depois do instalador ou, no Mac, no começo do arquivo do aviso.
+      const from = this.kind.beside ? 0 : found.size;
+      const list = await this.get(url + this.kind.beside, { signal, headers: { range: `bytes=${from}-${from + found.map.size - 1}` } });
       if (list.status === 200 || list.status === 416) throw odd("O servidor não entrega trechos");
       if (list.status !== 206) throw Error(`O GitHub respondeu ${list.status}`);
       const map = Buffer.from(await list.arrayBuffer());
@@ -359,10 +407,10 @@ class Updater {
       const parts = readMap(map, found.size);
       if (!parts) throw odd("A lista de partes não fecha com o arquivo");
       // O GitHub manda para outro endereço. Ir direto a ele poupa uma ida e volta por trecho.
-      let direct = list.url || url;
+      let direct = (!this.kind.beside && list.url) || url;
 
       const index = new Map();
-      for (const name of await fs.promises.readdir(this.store)) if (FILE.test(name) && name !== found.file) await indexOf(path.join(this.store, name), index).catch(() => {});
+      for (const name of await fs.promises.readdir(this.store)) if (this.kind.stored.test(name) && name !== found.file) await indexOf(path.join(this.store, name), index).catch(() => {});
       const begun = (await fs.promises.stat(part).catch(() => null))?.size === found.size;
       file = await fs.promises.open(part, begun ? "r+" : "w+", 0o700);
       if (!begun) await file.truncate(found.size);
@@ -474,6 +522,7 @@ class Updater {
       void this.check(true);
       return "O arquivo da atualização está corrompido. Um novo download foi iniciado.";
     }
+    if (this.platform === "darwin") return swapMac(file, this.ready.version);
     const child = spawn(file, ["/S"], { detached: true, stdio: "ignore", cwd: path.dirname(file) });
     const failed = await new Promise((done) => {
       child.once("spawn", () => done(null));
@@ -488,4 +537,4 @@ class Updater {
   }
 }
 
-module.exports = { Updater, newer, readManifest, readSeal, seal };
+module.exports = { KINDS, Updater, newer, readManifest, readSeal, seal, swapMac };

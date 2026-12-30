@@ -7,6 +7,7 @@ import { Logo } from "@/components/logo";
 import { Notice } from "@/components/notice";
 import { Ring } from "@/components/progress-bar";
 import { Button } from "@/components/ui/button";
+import { COMPUTER } from "@/lib/computador";
 import { demoAllowed, env, localMode, missingConfig } from "@/lib/env";
 import { DemoRepo } from "@/lib/repo/demo";
 import { getRepo } from "@/lib/session";
@@ -40,7 +41,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       <main className="grid min-h-svh place-items-center p-6 text-center">
         <div>
           <Logo />
-          <h1 className="display mt-10 text-2xl">Abra o Platin.ai no PC</h1>
+          <h1 className="display mt-10 text-2xl">Abra o Platin.ai no {COMPUTER}</h1>
           <p className="mt-2 max-w-[40ch] text-ink-2">Seus dados ficam disponíveis somente no programa e nos celulares conectados.</p>
         </div>
       </main>

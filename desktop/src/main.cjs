@@ -1,7 +1,7 @@
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
-const { app, BrowserWindow, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, Notification, powerMonitor, screen, session, shell, Tray } = require("electron");
+const { app, BrowserWindow, dialog, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, Notification, powerMonitor, screen, session, shell, Tray } = require("electron");
 const store = require("./config.cjs");
 const { oldKeys } = require("./keys.cjs");
 const { parseLibrary } = require("./library.cjs");
@@ -20,6 +20,9 @@ const REPO = require("../package.json").platifyRepo;
 const RELEASES = `https://github.com/${REPO}/releases`;
 const RELEASES_API = `https://api.github.com/repos/${REPO}/releases`;
 const icon = path.join(__dirname, "../assets/icon.png");
+const MAC = process.platform === "darwin";
+/** No Mac, só um painel aparece por cima de um jogo em tela cheia, e sem tirar o foco dele. */
+const FLOATING = MAC ? { type: "panel", enableLargerThanScreen: true } : {};
 
 // O app já se chamou Platify. A pasta continua a mesma para a conta, as chaves e as preferências não se perderem.
 app.setPath("userData", path.join(app.getPath("appData"), "Platify"));
@@ -113,6 +116,8 @@ function showMain(to) {
     backgroundColor: nativeTheme.shouldUseDarkColors ? "#150f24" : "#e4dcf2",
     webPreferences: { preload: path.join(__dirname, "preload-app.cjs"), partition: PARTITION, sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
   });
+  // Os três botões são os do app, iguais nos dois sistemas.
+  if (MAC) main.setWindowButtonVisibility(false);
   main.once("ready-to-show", () => main?.show());
   for (const back of ["show", "focus", "restore"]) main.on(back, () => updater?.poke());
   main.on("page-title-updated", (e) => e.preventDefault());
@@ -155,12 +160,16 @@ function showMain(to) {
   main.on("close", (event) => {
     if (quitting) return;
     event.preventDefault();
-    main.hide();
+    // No Mac, esconder uma janela em tela cheia deixaria uma tela preta no lugar.
+    if (MAC && main.isFullScreen()) {
+      main.once("leave-full-screen", () => main?.hide());
+      main.setFullScreen(false);
+    } else main.hide();
     if (config.trayHint) return;
     config = { ...config, trayHint: true };
     store.save(app.getPath("userData"), config);
     if (Notification.isSupported()) {
-      new Notification({ title: "O Platin.ai continua em execução", body: `${config.shortcuts.toggle} abre o overlay durante o jogo. Para encerrar, use o ícone próximo ao relógio.`, icon }).show();
+      new Notification({ title: "O Platin.ai continua em execução", body: `${config.shortcuts.toggle} abre o overlay durante o jogo. ${MAC ? "Para encerrar, use o ícone na barra de menus." : "Para encerrar, use o ícone próximo ao relógio."}`, icon }).show();
     }
   });
   loadMain(to);
@@ -284,6 +293,7 @@ function createOverlay() {
     skipTaskbar: true,
     title: "Overlay do Platin.ai",
     icon,
+    ...FLOATING,
     webPreferences: {
       preload: path.join(__dirname, "preload.cjs"),
       partition: PARTITION,
@@ -297,7 +307,7 @@ function createOverlay() {
   });
   // Acima de janelas comuns e de jogos em janela ou tela cheia sem bordas.
   overlay.setAlwaysOnTop(true, "screen-saver");
-  overlay.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
+  overlay.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true, skipTransformProcessType: true });
 
   overlay.on("page-title-updated", (e) => e.preventDefault());
   const wc = overlay.webContents;
@@ -801,6 +811,65 @@ async function watchSteam() {
   setTimeout(watchSteam, 3000);
 }
 
+// ───────────── Mac ─────────────
+
+/** A barra de menus do Mac. Sem ela, copiar, colar e encerrar pelo teclado não funcionam. */
+const macMenu = () =>
+  Menu.buildFromTemplate([
+    {
+      label: "Platin.ai",
+      submenu: [
+        { label: "Configurações de overlay", click: () => overlay && openSettings() },
+        { type: "separator" },
+        { role: "hide", label: "Ocultar o Platin.ai" },
+        { role: "hideOthers", label: "Ocultar outros" },
+        { role: "unhide", label: "Mostrar tudo" },
+        { type: "separator" },
+        { role: "quit", label: "Encerrar o Platin.ai" },
+      ],
+    },
+    {
+      label: "Editar",
+      submenu: [
+        { role: "undo", label: "Desfazer" },
+        { role: "redo", label: "Refazer" },
+        { type: "separator" },
+        { role: "cut", label: "Recortar" },
+        { role: "copy", label: "Copiar" },
+        { role: "paste", label: "Colar" },
+        { role: "selectAll", label: "Selecionar tudo" },
+      ],
+    },
+    {
+      label: "Janela",
+      submenu: [
+        { label: "Tela cheia", accelerator: "Control+Command+F", click: toggleFull },
+        { role: "minimize", label: "Minimizar" },
+        { role: "close", label: "Fechar" },
+      ],
+    },
+  ]);
+
+/** Fora da pasta Aplicativos, o Mac pode abrir o app de um lugar temporário, e a atualização não teria o que trocar. Devolve true se ele vai reabrir de lá. */
+async function settleMac() {
+  if (!app.isPackaged || app.isInApplicationsFolder()) return false;
+  const { response } = await dialog.showMessageBox({
+    type: "question",
+    message: "Mover o Platin.ai para a pasta Aplicativos?",
+    detail: "Necessário para receber as atualizações.",
+    buttons: ["Mover", "Agora não"],
+    defaultId: 0,
+    cancelId: 1,
+  });
+  if (response !== 0) return false;
+  try {
+    return app.moveToApplicationsFolder({ conflictHandler: () => true });
+  } catch (error) {
+    console.error("Não foi possível mover", error.message);
+    return false;
+  }
+}
+
 // ───────────── Bandeja e início ─────────────
 
 function updateTray() {
@@ -809,7 +878,7 @@ function updateTray() {
   tray.setContextMenu(
     Menu.buildFromTemplate([
       { label: "Abrir o Platin.ai", click: () => showMain() },
-      { label: `Abrir overlay\t${config.shortcuts.toggle}`, click: () => setMode("panel") },
+      { ...(MAC ? { label: "Abrir overlay", accelerator: config.shortcuts.toggle, registerAccelerator: false } : { label: `Abrir overlay\t${config.shortcuts.toggle}` }), click: () => setMode("panel") },
       { label: "Configurações de overlay", click: openSettings },
       ...(updater?.ready ? [{ label: `Atualizar para a versão ${updater.ready.version}`, click: () => void install() }] : []),
       { type: "separator" },
@@ -823,6 +892,8 @@ app.commandLine.appendSwitch("force-prefers-no-reduced-motion");
 if (!app.requestSingleInstanceLock()) app.quit();
 else {
   app.on("second-instance", () => overlay && showMain());
+  // Clique no ícone do Dock.
+  app.on("activate", () => overlay && showMain());
   app.on("before-quit", () => {
     quitting = true;
     watcher.stop();
@@ -838,7 +909,8 @@ else {
   app.on("web-contents-created", (_e, contents) => contents.on("will-attach-webview", (event) => event.preventDefault()));
   app.whenReady().then(async () => {
     app.setAppUserModelId("app.platify.overlay");
-    Menu.setApplicationMenu(null);
+    Menu.setApplicationMenu(MAC ? macMenu() : null);
+    if (MAC && (await settleMac())) return;
     config = store.load(app.getPath("userData"));
     // Primeira vez neste PC: não há versão antiga com que comparar, então não há novidade para mostrar.
     if (store.isNew(app.getPath("userData"))) config = { ...config, lastVersion: app.getVersion() };
@@ -901,8 +973,9 @@ else {
     });
     createOverlay();
     try {
-      tray = new Tray(nativeImage.createFromPath(icon).resize({ width: 32, height: 32 }));
-      tray.on("click", () => showMain());
+      // Na barra de menus do Mac, o ícone tem uma cor só e segue o tema dela. O clique abre o menu.
+      tray = new Tray(MAC ? path.join(__dirname, "../assets/barraTemplate.png") : nativeImage.createFromPath(icon).resize({ width: 32, height: 32 }));
+      if (!MAC) tray.on("click", () => showMain());
     } catch (error) {
       console.error("Bandeja indisponível", error);
     }

@@ -1,6 +1,7 @@
 const { contextBridge, ipcRenderer } = require("electron");
 
 contextBridge.exposeInMainWorld("platifyApp", {
+  mac: process.platform === "darwin",
   settings: () => ipcRenderer.send("app:settings"),
   place: () => ipcRenderer.send("app:place"),
   phone: () => ipcRenderer.invoke("app:phone"),

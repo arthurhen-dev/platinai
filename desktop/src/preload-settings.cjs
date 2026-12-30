@@ -1,6 +1,7 @@
 const { contextBridge, ipcRenderer } = require("electron");
 
 contextBridge.exposeInMainWorld("settings", {
+  mac: process.platform === "darwin",
   get: () => ipcRenderer.invoke("settings:get"),
   save: (value) => ipcRenderer.invoke("settings:save", value),
   /** Escolher o lugar da conquista fixada direto na tela. */

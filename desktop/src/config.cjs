@@ -8,9 +8,9 @@ const PORT = 47615;
 /** Onde os celulares pareados entram, só pela rede de casa e só quando a pessoa liga. */
 const PHONE_PORT = 47616;
 
-/** Endereços trocados pelos testes automáticos. No Windows, onde o programa é usado de verdade, isto nunca vale. */
+/** Endereços trocados pelos testes automáticos. No Windows e no Mac, onde o programa é usado de verdade, isto nunca vale. */
 const TEST =
-  process.platform === "win32"
+  process.platform === "win32" || (process.platform === "darwin" && !process.defaultApp)
     ? {}
     : { steamApi: process.env.PLATIFY_TEST_STEAM, community: process.env.PLATIFY_TEST_COMMUNITY, steamDir: process.env.PLATIFY_TEST_STEAMDIR, updateKey: process.env.PLATIFY_TEST_UPDATE_KEY, releases: process.env.PLATIFY_TEST_RELEASES, releasesApi: process.env.PLATIFY_TEST_RELEASES_API, lan: process.env.PLATIFY_TEST_LAN };
 

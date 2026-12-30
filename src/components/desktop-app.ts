@@ -24,6 +24,8 @@ declare global {
   interface Window {
     /** Exposto só na janela principal do programa de PC (desktop/src/preload-app.cjs) */
     platifyApp?: {
+      /** O programa está em um Mac */
+      mac?: boolean;
       phone(): Promise<PhoneState>;
       setPhone(action: "on" | "off" | "renew"): Promise<PhoneState>;
       settings(): void;
