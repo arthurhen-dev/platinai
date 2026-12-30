@@ -49,7 +49,6 @@ export interface Repo {
   checklist(appId: number, apiName: string): Promise<ChecklistItem[]>;
   addChecklistItems(appId: number, apiName: string, bodies: string[]): Promise<void>;
   updateChecklistItem(id: string, patch: { done?: boolean; body?: string }): Promise<void>;
-  removeChecklistItem(id: string): Promise<void>;
 
   /** Capas já guardadas de jogos de fora da biblioteca. */
   covers(appIds: number[]): Promise<Map<number, string>>;

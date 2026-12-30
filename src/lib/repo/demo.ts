@@ -279,9 +279,6 @@ export class DemoRepo implements Repo {
       );
     }
   }
-  async removeChecklistItem(itemId: string) {
-    for (const [k, items] of this.s.checklist) this.s.checklist.set(k, items.filter((i) => i.id !== itemId));
-  }
 
   async covers() {
     return new Map<number, string>();

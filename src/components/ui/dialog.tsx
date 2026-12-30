@@ -6,7 +6,6 @@ import { cn } from "@/lib/utils";
 
 export const Dialog = D.Root;
 export const DialogTrigger = D.Trigger;
-export const DialogClose = D.Close;
 export const DialogTitle = D.Title;
 export const DialogDescription = D.Description;
 

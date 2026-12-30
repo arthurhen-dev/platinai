@@ -4,10 +4,13 @@ A publicação é feita pelo GitHub, em `.github/workflows/publicar.yml`. A cada
 
 ## Lançamento
 
-1. Aumente a versão em `desktop/package.json` e descreva as mudanças em `desktop/novidades.json`.
-2. Faça o commit e o push.
+1. Aumente a versão em `desktop/package.json` e descreva as mudanças em `desktop/novidades.json`. Correções só de texto dispensam a descrição: sem ela, o app abre direto no Início.
+2. Se o visual mudou, inclua as imagens em `src/content/novidades.ts` e `public/novidades/<versão>`.
+3. Faça o commit e o push.
 
 O andamento é exibido na aba **Actions**. Um push sem nova versão não publica nada.
+
+O instalador tem cerca de 190 MB, mas os programas a partir da 1.7.5 baixam somente as partes que mudaram. O `Platin.apk` anexado é o de `android/Platin.apk`.
 
 ## Configuração inicial
 

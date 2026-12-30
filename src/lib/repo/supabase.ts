@@ -406,10 +406,6 @@ export class SupabaseRepo implements Repo {
     check(await this.db.from("checklist_items").update(patch).eq("id", id).eq("user_id", this.uid).select("id"));
   }
 
-  async removeChecklistItem(id: string) {
-    check(await this.db.from("checklist_items").delete().eq("id", id).eq("user_id", this.uid).select("id"));
-  }
-
   async covers(appIds: number[]) {
     const found = new Map<number, string>();
     for (let i = 0; i < appIds.length; i += 300) {

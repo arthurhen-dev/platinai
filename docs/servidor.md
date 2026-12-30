@@ -49,7 +49,7 @@ Execute `npm run dev`, crie a conta, confirme o e-mail e conecte a Steam. A bibl
 
 ## Detecção de conquistas
 
-- **No PC:** o overlay lê os arquivos gravados pelo cliente da Steam em `appcache/stats` e exibe a notificação em seguida. O tempo e a posição na tela são definidos em Ajustes. Se o arquivo não for atualizado, o servidor detecta a conquista pela Steam em até 30 segundos.
+- **No PC:** o overlay lê os arquivos gravados pelo cliente da Steam em `appcache/stats` e exibe a notificação em seguida. O tempo e a posição na tela são definidos em **Configurações de overlay**. Se o arquivo não for atualizado, o servidor detecta a conquista pela Steam em até 30 segundos.
 - **No celular:** o servidor verifica a cada minuto quem está jogando e envia a notificação, mesmo com o app fechado e sem o overlay. O perfil da Steam deve estar público e online.
 - **Sessões:** as horas são contabilizadas a partir da conexão com a Steam. O tempo jogado sem acompanhamento é adicionado com o total informado pela Steam.
 

@@ -39,11 +39,13 @@ No iPhone, use o Safari com o mesmo código. A conexão na rede local não é cr
 | `Shift+F2` | Fixar conquista na tela |
 | `Shift+F3` | Concluir passo |
 
+Os atalhos, a notificação de conquista e a posição da conquista fixada são definidos em **Configurações de overlay**.
+
 O jogo deve estar em janela ou em tela cheia sem bordas. O programa não altera o jogo nem lê a memória dele. Em jogos com anti-cheat, consulte as regras antes de usar.
 
 ## Controle
 
-Compatível com controles de Xbox 360, One, Series, PS3, PS4 e PS5. O app exibe os botões do modelo conectado, que pode ser alterado em **Ajustes > Controle**. O controle funciona somente com a janela do Platin.ai em primeiro plano, nunca durante o jogo.
+Compatível com controles de Xbox 360, One, Series, PS3, PS4 e PS5. Outros controles de PC também funcionam: na primeira conexão, o app verifica os botões. O app exibe os botões do modelo conectado, que pode ser alterado em **Ajustes > Controle**. O controle funciona somente com a janela do Platin.ai em primeiro plano, nunca durante o jogo.
 
 ## Seus dados
 
@@ -55,7 +57,7 @@ Compatível com controles de Xbox 360, One, Series, PS3, PS4 e PS5. O app exibe 
 
 ## Roteiros
 
-Os roteiros de `src/content/roteiros` foram pesquisados por IA e passaram por revisão humana. Cada arquivo inclui as fontes; consulte-as antes de uma escolha definitiva no jogo.
+Os roteiros de `src/content/roteiros`, de 110 jogos, foram pesquisados por IA e passaram por revisão humana. Cada arquivo inclui as fontes; consulte-as antes de uma escolha definitiva no jogo.
 
 A Steam não informa quais conquistas podem ser perdidas. O app marca como perdíveis somente as que têm fonte e indica o prazo de cada uma. Nos demais jogos, o roteiro é gerado com os dados da Steam, da conquista mais comum à mais rara.
 
