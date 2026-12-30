@@ -438,10 +438,10 @@ function Station({ items, games, at, select, current: { game, why } }: View) {
                 <span className={cn("cine-cheio block h-full", p === 100 && "plate")} style={{ transform: `translateX(${p - 100}%)` }} />
               </span>
               <span className="nums text-ink-2">
-                <span className="font-medium text-ink">{remaining(game)}</span>
-                <span className="mt-0.5 block text-xs">
-                  {game.unlocked} de {game.total}
+                <span className="font-medium text-ink">
+                  {game.unlocked}/{game.total}
                 </span>
+                <span className="mt-0.5 block text-xs">Conquistas</span>
               </span>
               {game.playtimeMinutes > 0 && (
                 <span className="nums text-ink-2">

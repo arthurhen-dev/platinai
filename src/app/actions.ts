@@ -60,22 +60,6 @@ export async function setMark(input: { appId: number; apiName: string; category?
   );
 }
 
-export async function addSteps(input: { appId: number; apiName: string; bodies: string[] }) {
-  return run(z.object({ appId, apiName, bodies: z.array(z.string().trim().min(1).max(500)).min(1).max(50) }), input, (repo, i) =>
-    repo.addChecklistItems(i.appId, i.apiName, i.bodies),
-  );
-}
-export async function updateStep(input: { id: string; done?: boolean; body?: string }) {
-  return run(
-    z.object({ id: uuid, done: z.boolean().optional(), body: z.string().trim().min(1).max(500).optional() }),
-    input,
-    (repo, { id, ...patch }) => repo.updateChecklistItem(id, patch),
-  );
-}
-export async function removeStep(id: string) {
-  return run(uuid, id, (repo, i) => repo.removeChecklistItem(i));
-}
-
 export async function addToJourney(id: number) {
   return run(appId, id, (repo, i) => repo.addToJourney(i));
 }

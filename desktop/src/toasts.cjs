@@ -6,6 +6,8 @@ const HEIGHT = 116;
 const MARGIN = 12;
 const LIFE = 6000;
 const BUSY_LIFE = 3500;
+/** Tempo da saída, em toast.css, com uma folga */
+const LEAVE = 340;
 const ICON_HOSTS = /(^|\.)(steamstatic\.com|steamcdn-a\.akamaihd\.net|media\.steampowered\.com)$/;
 
 const text = (v, max) => (typeof v === "string" ? v.slice(0, max) : "");
@@ -46,7 +48,7 @@ class Toasts {
       skipTaskbar: true,
       title: "Notificações do Platin.ai",
       icon: windowIcon,
-      webPreferences: { preload: path.join(__dirname, "preload-toast.cjs"), sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false },
+      webPreferences: { preload: path.join(__dirname, "preload-toast.cjs"), sandbox: true, contextIsolation: true, nodeIntegration: false, spellcheck: false, backgroundThrottling: false },
     });
     this.window.setAlwaysOnTop(true, "screen-saver");
     this.window.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true });
@@ -103,7 +105,7 @@ class Toasts {
       .then((still) => !this.window.isDestroyed() && this.window.webContents.send("toast:show", { ...toast, corner, life, still }));
     setTimeout(() => {
       if (!this.window.isDestroyed()) this.window.webContents.send("toast:hide");
-      setTimeout(() => this.next(), 220);
+      setTimeout(() => this.next(), LEAVE);
     }, life);
   }
 

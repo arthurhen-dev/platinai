@@ -1,7 +1,7 @@
 {
   "appId": 2695940,
   "name": "PANICORE",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "summary": "Os 100% exigem fugir de sete mapas, repetir cada um na dificuldade PAINCORE e coletar todos os documentos. Nenhuma conquista é perdível: os mapas podem ser repetidos, e o Snowbound continua no jogo fora do Natal. O mais demorado são os 2.222 tapas em zumbis e a compra de todos os visuais.",
   "playthroughs": null,
   "estHours": null,
@@ -34,7 +34,7 @@
     },
     {
       "title": "Submarino, base militar, prisão e Snowbound",
-      "body": "Em cada mapa, faça uma visita no modo Exploration para conhecer as salas. Depois, em uma partida normal, colete tudo antes de fugir. A prisão só pode ser comprada a partir do nível 8: se ainda não chegou lá, volte a ela depois.",
+      "body": "Em cada mapa, faça uma visita no modo Exploration para conhecer as salas e os itens da rota de fuga. Depois, em uma partida normal, colete tudo antes de fugir. A prisão só pode ser comprada a partir do nível 8: se ainda não chegou lá, volte a ela depois.",
       "achievements": [
         "ACH_SUBMARINE_CODE",
         "ACH_SUBMARINE_FILES",
@@ -88,19 +88,23 @@
   ],
   "achievements": {
     "ACH_SCHOOL_FINISH": {
-      "how": "Na escola, saia pela escada improvisada, que costuma ser a rota mais rápida. A outra saída é o carro da garagem.",
+      "how": "Na escola, saia pela escada improvisada, que costuma ser a rota mais rápida. A outra saída é o carro da garagem, que pede a chave do carro, um pneu, a chave de roda e óleo de motor.",
       "steps": [
-        "Procure nos armários três tábuas, corda, serra e martelo.",
-        "Monte a escada na oficina, em frente ao ponto de início.",
-        "Quebre com o martelo o vidro da caixa vermelha na parede e pegue a chave da porta de emergência.",
-        "Abra a porta de emergência do andar de cima e encaixe a escada acima do ginásio.",
-        "Pelo carro: use a chave de emergência na porta da escadaria à direita do início, coloque óleo e pneu, aperte com a chave de roda e use a chave do carro."
+        "Monte a escada na bancada da sala 11.",
+        "Quebre a caixa de vidro com o martelo e pegue a chave de emergência.",
+        "No segundo andar, abra a saída de emergência com a chave.",
+        "Encoste a escada na parede de acesso ao telhado e suba."
       ],
       "missable": false,
       "online": false
     },
     "ACH_LADDER_BUILD": {
-      "how": "Na oficina da escola, em frente ao ponto de início, encaixe a corda, prenda as três tábuas no torno e corte todas com a serra. Serrar faz muito barulho.",
+      "how": "Reúna uma corda, três tábuas e uma serra e monte a escada na bancada da sala 11 da escola. Serrar faz muito barulho.",
+      "steps": [
+        "Recolha a corda, as três tábuas e a serra.",
+        "Na bancada da sala 11, coloque a corda e as tábuas.",
+        "Corte as tábuas com a serra."
+      ],
       "missable": false,
       "online": false
     },
@@ -125,13 +129,12 @@
       "online": true
     },
     "ACH_HOSPITAL_FINISH": {
-      "how": "No hospital, saia pelo elevador, que exige menos itens. A outra saída é o helicóptero do telhado.",
+      "how": "No hospital, saia pelo elevador, que exige menos itens. A outra saída é o helicóptero do telhado, que pede chave de fenda elétrica, cortador de metal, combustível e a chave do helicóptero.",
       "steps": [
-        "Encontre a chave do elevador, a parafusadeira elétrica e a chave inglesa.",
-        "Acione o interruptor de emergência do elevador, preso em uma parede aleatória.",
-        "Localize o único elevador sem faíscas. Conserte a caixa elétrica com a chave inglesa e o botão externo com a parafusadeira.",
-        "Use a chave no botão interno e aperte de novo.",
-        "Pelo helicóptero: leve parafusadeira, combustível, cortador de metal e chave do helicóptero, e acione o interruptor dele antes de subir."
+        "Abra as portas do elevador com a chave de fenda elétrica.",
+        "Conserte a caixa de fusíveis com a chave inglesa.",
+        "Encontre e acione o interruptor de emergência.",
+        "Use a chave do elevador no painel interno e aperte o botão."
       ],
       "missable": false,
       "online": false
@@ -142,13 +145,12 @@
       "online": false
     },
     "ACH_ASYLUM_FINISH": {
-      "how": "No hospício, saia pelo duto do sexto andar ou pela porta de quatro cartões ao lado do início.",
+      "how": "No hospício, saia pelo duto do último andar ou pela porta principal, que pede quatro cartões. O cartão programável é gravado em um computador, o do cofre depende de um código e o quebrado é consertado em uma caixa de bateria.",
       "steps": [
-        "Duto: reúna gazua, pé de cabra, válvula e a chave do portão antigo (Old Gate Key).",
-        "Use a gazua na alavanca do elevador e suba ao sexto andar.",
-        "Abra o portão, use a válvula no cano de vapor e arranque a grade branca com o pé de cabra.",
-        "Cartões: use o cartão verde em um computador e conserte o vermelho com os cabos.",
-        "Abra o cofre com o código do quadro-negro para pegar o azul, ache o amarelo nos armários e insira os quatro na porta."
+        "Abra o elevador com a gazua e suba ao último andar.",
+        "Abra o portão de grade com a chave antiga.",
+        "Gire as válvulas para cortar o vapor.",
+        "Abra o duto com o pé de cabra e entre."
       ],
       "missable": false,
       "online": false
@@ -159,11 +161,13 @@
       "online": false
     },
     "ACH_SUBMARINE_FINISH": {
-      "how": "No submarino, prepare a fuga pelo torpedo e saia por ele.",
+      "how": "No submarino, saia pelo torpedo, que exige só dois itens. A outra saída é a parede danificada, que pede três tanques, uma válvula, combustível e um isqueiro.",
       "steps": [
-        "Conserte a parte de trás do torpedo e serre a parte da frente.",
-        "Resolva o enigma do computador na mesma sala.",
-        "Digite a sequência de cores no gerador em frente ao torpedo. Chegue bem perto para os botões responderem."
+        "Encaixe a peça do torpedo no espaço destacado.",
+        "Corte a ponta do torpedo com o cortador de metal.",
+        "Resolva o enigma do computador no andar de cima.",
+        "No gerador, repita a sequência de cores mostrada no computador.",
+        "Entre no torpedo."
       ],
       "missable": false,
       "online": false
@@ -179,7 +183,15 @@
       "online": false
     },
     "ACH_MILITARY_FINISH": {
-      "how": "Conclua a fuga da base militar. Antes, conheça o mapa no modo Exploration, que retira o monstro e não libera conquistas. O monstro daqui age de forma diferente dos outros.",
+      "how": "Na base militar, saia pelo bombardeiro ou pela cerca. A cerca exige seis computadores, três engrenagens, quatro cabos e quatro geradores. Leve um pé de cabra para abrir as portas bloqueadas com tábuas.",
+      "steps": [
+        "Ative a bomba de combustível repetindo as sequências de cores.",
+        "Abra a jaula com a gazua, pegue a bateria e carregue-a na estação do prédio menor.",
+        "Instale a bateria no bombardeiro.",
+        "Quebre os blocos de madeira na frente do avião com o martelo.",
+        "Copie a senha do primeiro computador no segundo, até aparecer DONE.",
+        "Embarque no avião."
+      ],
       "missable": false,
       "online": false
     },
@@ -199,7 +211,14 @@
       "online": false
     },
     "ACH_SNOWBOUND_FINISH": {
-      "how": "Conclua a fuga do mapa Project Snowbound. Conheça antes o mapa no modo Exploration, que não libera conquistas.",
+      "how": "No Project Snowbound, saia pela porta da frente. A outra saída é a chaminé, que pede pé de cabra, martelo, isqueiro, cinco lenhas, balde de água e combustível.",
+      "steps": [
+        "No porão, abra os armários de vidro com o pé de cabra e pegue a pá e a alavanca.",
+        "Retire a neve do gerador, encaixe a alavanca e abasteça-o.",
+        "Aguarde as três luzes acenderem.",
+        "Acerte a combinação dos cinco disjuntores por tentativa.",
+        "Saia pela porta da frente."
+      ],
       "missable": false,
       "online": false
     },
@@ -219,7 +238,7 @@
       "online": false
     },
     "ACH_ZOMBIE_SLAPPER": {
-      "how": "Jogue no modo Outbreak, que espalha zumbis pelo mapa, e dê tapas em 2.222 deles.",
+      "how": "São 2.222 tapas em zumbis. Os zumbis da jaula do lobby também contam, portanto não é necessário estar em uma partida. No modo Outbreak, eles se espalham pelo mapa.",
       "missable": false,
       "online": false
     },
@@ -239,12 +258,12 @@
       "online": false
     },
     "ACH_SUBMARINE_PAINCORE": {
-      "how": "Na dificuldade PAINCORE, repita a fuga pelo torpedo. O monstro do submarino também reduz o oxigênio, por isso deixe o enigma do computador decorado antes.",
+      "how": "Na dificuldade PAINCORE, repita a fuga pelo torpedo, que exige só a peça e o cortador de metal. O monstro do submarino também reduz o oxigênio, por isso pratique antes o enigma do computador.",
       "missable": false,
       "online": false
     },
     "ACH_MILITARY_PAINCORE": {
-      "how": "Na dificuldade PAINCORE, repita a rota de fuga que você já concluiu na base militar.",
+      "how": "Na dificuldade PAINCORE, repita a rota que você já concluiu na base militar. O bombardeiro exige menos itens: bateria, gazua e martelo.",
       "missable": false,
       "online": false
     },
@@ -254,12 +273,12 @@
       "online": false
     },
     "ACH_SNOWBOUND_PAINCORE": {
-      "how": "Na dificuldade PAINCORE, repita a rota de fuga que você já concluiu no Project Snowbound.",
+      "how": "Na dificuldade PAINCORE, repita a fuga do Project Snowbound pela porta da frente, que exige menos itens do que a chaminé.",
       "missable": false,
       "online": false
     },
     "ACH_MASTER_ESCAPIST": {
-      "how": "Escolha a dificuldade PAINCORE+ e fuja de um mapa qualquer. A escola sozinho, com a morte instantânea desligada nas opções da partida, concede duas tentativas extras. O hospital é a outra opção indicada por jogadores.",
+      "how": "Escolha a dificuldade PAINCORE+ e fuja de um mapa qualquer. Jogadores relatam sucesso sozinhos na escola, no hospital (pelo helicóptero) e no submarino. Nas opções, permita mais de uma morte. A Banshee é o monstro mais lento: contorne-a e siga para o lado oposto do mapa.",
       "missable": false,
       "online": false
     },
@@ -331,6 +350,22 @@
     {
       "url": "https://steamcommunity.com/app/2695940/allnews/?l=indonesian",
       "title": "PANICORE: notas das versões 1.4 e 1.5"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3372647716",
+      "title": "Guia da comunidade Steam: fugas de todos os mapas"
+    },
+    {
+      "url": "https://ninewiki.com/walkthrough/panicore-walkthrough/",
+      "title": "NineWiki: PANICORE Walkthrough"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3356526805",
+      "title": "Guia da comunidade Steam: fuga em PANICORE+"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3354514981",
+      "title": "Guia da comunidade Steam: 2.222 tapas"
     }
   ]
 }

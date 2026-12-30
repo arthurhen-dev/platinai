@@ -1,5 +1,6 @@
 import { nextSteps } from "./roadmap";
 import type { Repo } from "./repo";
+import type { ChecklistItem } from "./types";
 
 export interface Focus {
   game: { appId: number; name: string; unlocked: number; total: number };
@@ -10,6 +11,14 @@ export interface Focus {
   /** Havia passos e todos foram marcados */
   finished: boolean;
 }
+
+/** Só os passos do roteiro. Os que a pessoa escrevia até a 1.7.8 continuam no banco, mas não aparecem mais. */
+const progress = (items: ChecklistItem[], guideSteps: string[]) =>
+  guideSteps.map((step) => {
+    const body = step.slice(0, 500);
+    const item = items.find((i) => i.body === body);
+    return { body, id: item?.id ?? null, done: item?.done ?? false };
+  });
 
 async function read(repo: Repo, appId: number) {
   const game = await repo.game(appId);
@@ -29,7 +38,7 @@ export async function getFocus(repo: Repo, appId: number): Promise<Focus | null>
   const r = await read(repo, appId);
   if (!r) return null;
   const { game, achievement: a, items, guideSteps } = r;
-  const steps = items.length ? items : guideSteps.map((body) => ({ body, done: false }));
+  const steps = progress(items, guideSteps);
   const index = steps.findIndex((s) => !s.done);
   return {
     game: { appId, name: game.name, unlocked: game.unlocked, total: game.total },
@@ -47,17 +56,19 @@ export async function getFocus(repo: Repo, appId: number): Promise<Focus | null>
   };
 }
 
-/** Conclui o passo atual. Se a lista ainda não existe, ela nasce com os passos do guia. */
+/** Conclui o passo atual. Os passos do roteiro só entram no banco na primeira vez que um deles é concluído. */
 export async function completeStep(repo: Repo, appId: number): Promise<string | null> {
   const r = await read(repo, appId);
   if (!r?.achievement) return null;
-  let { items } = r;
-  if (items.length === 0 && r.guideSteps.length) {
-    await repo.addChecklistItems(appId, r.achievement.apiName, r.guideSteps.map((s) => s.slice(0, 500)));
-    items = await repo.checklist(appId, r.achievement.apiName);
-  }
-  const next = items.find((i) => !i.done);
+  const { apiName } = r.achievement;
+  const next = progress(r.items, r.guideSteps).find((s) => !s.done);
   if (!next) return null;
-  await repo.updateChecklistItem(next.id, { done: true });
+  let { id } = next;
+  if (!id) {
+    await repo.addChecklistItems(appId, apiName, [next.body]);
+    id = (await repo.checklist(appId, apiName)).find((i) => i.body === next.body)?.id ?? null;
+  }
+  if (!id) return null;
+  await repo.updateChecklistItem(id, { done: true });
   return next.body;
 }

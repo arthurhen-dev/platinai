@@ -9,7 +9,6 @@ import type { Repo } from "@/lib/repo";
 import { cn } from "@/lib/utils";
 import { AchievementIcon } from "./art";
 import { Crumb } from "./desk/crumb";
-import { Checklist } from "./checklist";
 import { ClassifyDialog } from "./classify";
 import { GenerateGuide } from "./generate-guide";
 import { GuideView, SearchLinks } from "./guides";
@@ -20,11 +19,7 @@ import { TranslateNow } from "./translate-now";
 export async function AchievementDetail({ repo, appId, apiName, base, dense }: { repo: Repo; appId: number; apiName: string; base: string; dense?: boolean }) {
   const game = await repo.game(appId);
   if (!game) notFound();
-  const [achievements, guide, checklist] = await Promise.all([
-    repo.achievements(appId),
-    repo.guide(appId, apiName),
-    repo.checklist(appId, apiName),
-  ]);
+  const [achievements, guide] = await Promise.all([repo.achievements(appId), repo.guide(appId, apiName)]);
   const a = achievements.find((x) => x.apiName === apiName);
   if (!a) notFound();
 
@@ -107,12 +102,6 @@ export async function AchievementDetail({ repo, appId, apiName, base, dense }: {
           )}
         </section>
         <div className={cn("grid content-start gap-10", dense ? "order-1" : "max-lg:contents lg:order-2")}>
-          {!a.unlocked && (
-            <section data-painel className="order-1">
-              <h2 className="display mb-4 text-xl">Seus passos</h2>
-              <Checklist appId={appId} apiName={apiName} items={checklist} guideSteps={guide?.steps ?? []} />
-            </section>
-          )}
           <section data-painel className={dense ? "hidden" : "order-3"}>
             <h2 className="display mb-4 text-xl">Detalhes</h2>
             <dl>

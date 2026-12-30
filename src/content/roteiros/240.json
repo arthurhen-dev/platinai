@@ -1,14 +1,14 @@
 {
   "appId": 240,
   "name": "Counter-Strike: Source",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "summary": "São 147 conquistas, e quase todas podem ser feitas em servidor local com bots. Só uma tem prazo: a dos presentes, disponível apenas em dezembro. As mais demoradas são as 5.000 vitórias, os $50.000.000 e os 1.000 abates por arma. A de clã exige 10 jogadores.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
     {
       "title": "Servidor local com bots",
-      "body": "Crie um servidor local com bots na dificuldade fácil e a Steam conectada. Quase todas as conquistas liberam assim. Os comandos bot_knives_only, bot_pistols_only e bot_snipers_only limitam as armas dos bots e não dependem de sv_cheats. Comece pelas ações simples.",
+      "body": "Crie um servidor local com bots na dificuldade fácil, a Steam conectada e a opção Bots can go rogue desmarcada. Os comandos bot_knives_only, bot_pistols_only e bot_snipers_only limitam as armas dos bots e não dependem de sv_cheats. Comece pelas ações simples.",
       "achievements": [
         "KILL_ENEMY_LOW",
         "WIN_ROUNDS_LOW",
@@ -136,7 +136,7 @@
     },
     {
       "title": "100 rodadas em cada mapa",
-      "body": "São 18 mapas e 1.800 vitórias. Complete um mapa por vez e use, em cada um, a arma cuja contagem ainda está aberta.",
+      "body": "São 18 mapas e 1.800 vitórias. Complete um mapa por vez e use, em cada um, a arma cuja contagem ainda está aberta. No console, mp_round_restart_delay 0 elimina a espera entre as rodadas.",
       "achievements": [
         "WIN_MAP_CS_ASSAULT",
         "WIN_MAP_CS_COMPOUND",
@@ -240,12 +240,12 @@
       "online": false
     },
     "DECAL_SPRAYS": {
-      "how": "Aplique o spray 100 vezes em paredes ou no chão. Há um intervalo entre os usos, então repita durante as outras contagens.",
+      "how": "Aplique o spray 100 vezes em paredes ou no chão. Em servidor local, digite decalfrequency 0 no console para retirar o intervalo entre os usos.",
       "missable": false,
       "online": false
     },
     "DONATE_WEAPONS": {
-      "how": "No início da rodada, compre uma arma e largue-a para um aliado recolher. Com dinheiro cheio, repita mais de uma vez por rodada, até 100 doações.",
+      "how": "Compre uma arma e largue-a para um aliado recolher, até 100 doações. A doação só conta se o aliado não tiver dinheiro para comprar aquela arma. Uma submetralhadora, de cerca de $1.250, é suficiente.",
       "missable": false,
       "online": false
     },
@@ -255,7 +255,7 @@
       "online": false
     },
     "SURVIVED_HEADSHOT_DUE_TO_HELMET": {
-      "how": "Compre colete com capacete em toda rodada. Desbloqueada quando você sobrevive a um tiro na cabeça por causa do capacete.",
+      "how": "Compre colete com capacete em toda rodada. É necessário levar um tiro na cabeça e continuar vivo por causa do capacete. Se não desbloquear na hora, sobreviva até o fim da rodada.",
       "missable": false,
       "online": false
     },
@@ -265,12 +265,12 @@
       "online": false
     },
     "BOMB_PLANT_LOW": {
-      "how": "Como Terrorista, arme 100 bombas. A bomba não precisa explodir: o ato de armar já conta.",
+      "how": "Como Terrorista, arme 100 bombas. A bomba não precisa explodir. O modo mais rápido é uma partida local contra um único bot só com faca (bot_knives_only).",
       "missable": false,
       "online": false
     },
     "BOMB_DEFUSE_LOW": {
-      "how": "Como Contraterrorista, compre o kit de desarme em toda rodada e desarme 100 bombas. Contra bots, deixe que armem antes de eliminar o último.",
+      "how": "Como Contraterrorista, compre o kit e desarme 100 bombas. Jogue contra um único bot só com faca (bot_knives_only) e deixe que ele arme antes de eliminá-lo.",
       "missable": false,
       "online": false
     },
@@ -300,12 +300,12 @@
       "online": false
     },
     "RESCUE_HOSTAGES_LOW": {
-      "how": "Como Contraterrorista, leve 100 reféns à zona de resgate, em mapas com o prefixo cs_. O cs_havana tem mais de uma zona e reduz o trajeto.",
+      "how": "Como Contraterrorista, leve 100 reféns à zona de resgate, em mapas com o prefixo cs_. Jogue contra um único bot só com faca. O cs_havana tem mais de uma zona e reduz o trajeto.",
       "missable": false,
       "online": false
     },
     "RESCUE_HOSTAGES_MED": {
-      "how": "Continue a contagem até 500 reféns. Contra bots, elimine quase toda a equipe inimiga e leve todos os reféns antes do fim da rodada.",
+      "how": "Continue a contagem até 500 reféns. Jogue contra um único bot só com faca (bot_knives_only) e leve todos os reféns de uma vez.",
       "missable": false,
       "online": false
     },
@@ -330,7 +330,7 @@
       "online": false
     },
     "BOMB_MULTIKILL": {
-      "how": "Como Terrorista, arme a bomba e segure o local com um rifle de precisão contra bots fáceis. Deixe cinco inimigos perto dela na hora da explosão.",
+      "how": "Como Terrorista, arme a bomba e segure o local contra bots fáceis. Cinco inimigos precisam estar perto dela na explosão. Em servidor local, sv_maxspeed 0 no console os mantém parados quando o grupo se aproxima.",
       "missable": false,
       "online": false
     },
@@ -465,12 +465,12 @@
       "online": false
     },
     "KILL_ENEMY_IN_AIR": {
-      "how": "Mate um inimigo enquanto ele pula ou cai. Vigie pontos em que os bots precisam saltar ou descer de um nível.",
+      "how": "Mate um inimigo enquanto ele pula ou cai. Em servidor local, sv_gravity 100 no console prolonga os saltos.",
       "missable": false,
       "online": false
     },
     "KILLER_AND_ENEMY_IN_AIR": {
-      "how": "Pule de um ponto alto quando o inimigo também estiver no ar e atire com uma escopeta. Outra opção é cegar o alvo com uma granada de luz e mirar na cabeça durante o salto.",
+      "how": "Pule de um ponto alto quando o inimigo também estiver no ar e atire com uma escopeta. Em servidor local, sv_gravity 100 no console deixa os saltos mais longos e facilita a mira.",
       "missable": false,
       "online": false
     },
@@ -495,7 +495,7 @@
       "online": false
     },
     "DOMINATIONS_HIGH": {
-      "how": "Domine 10 inimigos no total. Cada domínio exige quatro abates seguidos no mesmo jogador. O total soma várias partidas.",
+      "how": "Domine 10 inimigos no total, o que leva cerca de 40 abates. Uma partida de 5 contra 5 só com facas (bot_knives_only) conclui a contagem rapidamente.",
       "missable": false,
       "online": false
     },
@@ -530,7 +530,7 @@
       "online": false
     },
     "REVENGES_HIGH": {
-      "how": "Repita 20 vezes: deixe um inimigo dominar você com quatro abates e mate-o em seguida.",
+      "how": "São 20 vinganças. Enfrente vários bots, deixe que cada um mate você quatro vezes seguidas e depois elimine todos. Com 20 bots, uma única partida pode bastar.",
       "missable": false,
       "online": false
     },
@@ -540,12 +540,12 @@
       "online": false
     },
     "WIN_PISTOLROUNDS_MED": {
-      "how": "Vença 25 rodadas de pistolas. Configure partidas curtas no servidor local para que a primeira rodada se repita mais vezes.",
+      "how": "Vença 25 rodadas de pistolas. No servidor local, contra um único bot, digite mp_restartgame 1 no console após cada vitória: a partida recomeça na rodada das pistolas.",
       "missable": false,
       "online": false
     },
     "WIN_PISTOLROUNDS_HIGH": {
-      "how": "Vença 250 rodadas de pistolas. Mantenha partidas curtas no servidor local e troque de mapa sempre para avançar também as vitórias por mapa.",
+      "how": "Vença 250 rodadas de pistolas. No servidor local, contra um único bot, digite mp_restartgame 1 após cada vitória. Atribua o comando a uma tecla com bind para repetir mais rápido.",
       "missable": false,
       "online": false
     },
@@ -580,12 +580,12 @@
       "online": false
     },
     "KILL_ENEMY_TEAM": {
-      "how": "Contra uma equipe de pelo menos 5 bots fáceis, mate todos sozinho na mesma rodada. Jogue sem bots aliados, se possível.",
+      "how": "Contra uma equipe de pelo menos 5 bots fáceis, mate todos sozinho na mesma rodada. Use mp_autoteambalance 0 e mp_limitteams 0 para jogar sem aliados.",
       "missable": false,
       "online": false
     },
     "UNSTOPPABLE_FORCE": {
-      "how": "Crie um servidor local com 10 ou mais bots inimigos na dificuldade fácil e mate 10 na mesma rodada. Uma M249 ou um rifle semiautomático reduz as recargas.",
+      "how": "Crie um servidor local com 10 bots inimigos fáceis, só com facas (bot_knives_only), e mate 10 na mesma rodada. Uma M249 reduz as recargas. Com bot_walk 1, os bots não correm.",
       "missable": false,
       "online": false
     },
@@ -762,7 +762,7 @@
       "online": false
     },
     "WIN_ROUNDS_HIGH": {
-      "how": "Vença 5.000 rodadas. Os 18 mapas somam 1.800; complete o restante enquanto acumula dinheiro e abates.",
+      "how": "Vença 5.000 rodadas. Os 18 mapas somam 1.800. Para o restante, use mp_round_restart_delay 0 e mp_freezetime 0 no console do servidor local, que eliminam as esperas.",
       "missable": false,
       "online": false
     },
@@ -777,12 +777,12 @@
       "online": false
     },
     "EARN_MONEY_MED": {
-      "how": "Some $2.500.000 ganhos. Vem durante as vitórias em cada mapa.",
+      "how": "Some $2.500.000 ganhos. Vem durante as vitórias em cada mapa. Vencer a rodada rende até $3.250, e o resgate de cada refém, $1.000.",
       "missable": false,
       "online": false
     },
     "EARN_MONEY_HIGH": {
-      "how": "Some $50.000.000 ganhos. É a contagem mais longa: depois das outras, continue vencendo rodadas e cumprindo objetivos, que pagam mais.",
+      "how": "Some $50.000.000 ganhos. É a contagem mais longa. Cada vitória de rodada rende até $3.250, cada refém resgatado, $1.000, e cada abate, $300. No servidor local, mp_round_restart_delay 0 elimina a espera entre as rodadas.",
       "missable": false,
       "online": false
     },
@@ -1004,6 +1004,14 @@
     {
       "url": "https://forums.alliedmods.net/showthread.php?p=2214349",
       "title": "AlliedModders: comandos de bots"
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3439743690",
+      "title": "Guia da comunidade Steam: 147 conquistas"
+    },
+    {
+      "url": "https://steamsolo.com/guide/bot-abuse-achievement-guide-counter-strike-source/",
+      "title": "SteamSolo: conquistas com bots"
     }
   ]
 }

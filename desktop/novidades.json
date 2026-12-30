@@ -1,4 +1,11 @@
 {
+  "1.7.9": [
+    "Conquista desbloqueada: nova animação durante o jogo",
+    "Página do jogo: tempo da platina, com consulta ao HowLongToBeat",
+    "Roteiros de Hell Let Loose, Counter-Strike: Source e PANICORE com mais detalhes",
+    "Conquistas: a opção Seus passos foi removida",
+    "Pequenas mudanças na UI"
+  ],
   "1.7.8": [
     "Correção de jogos que não carregavam as conquistas da Steam"
   ],

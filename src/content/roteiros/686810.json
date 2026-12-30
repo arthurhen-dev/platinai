@@ -1,8 +1,8 @@
 {
   "appId": 686810,
   "name": "Hell Let Loose",
-  "updatedAt": "2026-12-28",
-  "summary": "São 195 conquistas, quase todas em partidas on-line de 50 contra 50. Nenhuma é perdível, porque as contagens somam entre partidas, mas todas dependem de servidores ativos. A mais demorada é o nível 500 de carreira, com mais de 62 milhões de pontos de experiência. As mais difíceis são 100 eliminações sem morrer e 64 reanimações.",
+  "updatedAt": "2026-12-30",
+  "summary": "São 195 conquistas, quase todas em partidas on-line de 50 contra 50. Nenhuma é perdível, porque as contagens somam entre partidas, mas todas dependem de servidores ativos. A mais demorada é o nível 500 de carreira, com mais de 62 milhões de pontos de experiência: um jogador relatou estar no nível 240 após 1.400 horas. As mais difíceis são 100 eliminações sem morrer e 64 reanimações.",
   "playthroughs": null,
   "estHours": null,
   "stages": [
@@ -246,7 +246,7 @@
   ],
   "achievements": {
     "ACH_Level10": {
-      "how": "Alcance o nível 10 de carreira. Jogue partidas completas em qualquer função. Reanimar, construir e capturar pontos também rende experiência.",
+      "how": "Alcance o nível 10 de carreira. Jogue partidas completas em qualquer função: sair antes do fim reduz a experiência. Reanimar, construir e capturar pontos também pontua.",
       "missable": false,
       "online": true
     },
@@ -271,7 +271,7 @@
       "online": true
     },
     "ACH_Level60": {
-      "how": "Alcance o nível 60 de carreira. Continue até o fim de cada partida e evite trocar de servidor no meio.",
+      "how": "Alcance o nível 60 de carreira. Fique até o fim de cada partida: a equipe vencedora recebe 50% a mais de experiência, e a perdedora, 25%.",
       "missable": false,
       "online": true
     },
@@ -291,7 +291,7 @@
       "online": true
     },
     "ACH_Level100": {
-      "how": "Alcance o nível 100 de carreira. Mantenha a troca de funções e de mapas para avançar também nas outras contagens.",
+      "how": "Alcance o nível 100 de carreira. Use o chat e ajude o esquadrão: cada honraria recebida ao fim da partida soma 10% de experiência.",
       "missable": false,
       "online": true
     },
@@ -466,7 +466,7 @@
       "online": true
     },
     "ACH_Revive1": {
-      "how": "Jogue como Médico, aproxime-se de um aliado caído e segure o comando de reanimar.",
+      "how": "Somente o Médico reanima. Aproxime-se de um aliado caído marcado com uma seringa vermelha, selecione a seringa e aplique. Não é necessário usar a bandagem antes.",
       "missable": false,
       "online": true
     },
@@ -521,7 +521,7 @@
       "online": true
     },
     "ACH_KillVehicle10": {
-      "how": "Total acumulado de 10 veículos. Com o Antitanque, espere o veículo passar e atire na traseira.",
+      "how": "Total acumulado de 10 veículos. Com a bazuca ou o Panzerschreck do Antitanque, jipes e caminhões caem com um disparo, e tanques, com dois ou três na traseira.",
       "missable": false,
       "online": true
     },
@@ -536,7 +536,7 @@
       "online": true
     },
     "ACH_KillVehicle100": {
-      "how": "Total acumulado de 100 veículos. Alterne entre tanque, Antitanque e minas. A contagem é a soma de todas as partidas.",
+      "how": "Total acumulado de 100 veículos. Alterne entre tanque, Antitanque e minas. Os abates do tanque contam para toda a tripulação. Veículos estacionados na base inimiga também contam.",
       "missable": false,
       "online": true
     },
@@ -611,7 +611,7 @@
       "online": true
     },
     "ACH_Ammo500": {
-      "how": "Continue com o Atirador e solte a caixa perto de metralhadoras e antitanques aliados. São 500 no total.",
+      "how": "Continue com o Atirador e solte a caixa perto de metralhadoras e antitanques aliados. A recarga, de cinco minutos, cai pela metade perto de um Nodo de Munição. São 500 no total.",
       "missable": false,
       "online": true
     },
@@ -626,7 +626,7 @@
       "online": true
     },
     "ACH_Supply5000": {
-      "how": "Cada caixa do Suporte vale 50, portanto são 100. A recarga, de cinco minutos, cai pela metade a menos de 50 metros de um Nodo de Pessoal.",
+      "how": "Cada caixa do Suporte vale 50, portanto são 100. A recarga, de cinco minutos, cai pela metade a menos de 50 metros de um Nodo de Pessoal. O Caminhão de Suprimentos leva duas caixas de 150 e acelera a contagem.",
       "missable": false,
       "online": true
     },
@@ -661,17 +661,17 @@
       "online": true
     },
     "ACH_BuildNode_Fuel": {
-      "how": "Como Engenheiro, coloque Nodos de Combustível em território aliado. Cada um custa 50 suprimentos. Há um limite por equipe, então construa logo no início. São 250 no total.",
+      "how": "Como Engenheiro, coloque Nodos de Combustível em território aliado. Cada um custa 50 suprimentos, e a equipe pode ter até três desse tipo. Construa no início: quando o inimigo toma a área, o nodo se perde e a vaga é liberada. São 250 no total.",
       "missable": false,
       "online": true
     },
     "ACH_BuildNode_Manpower": {
-      "how": "Como Engenheiro, coloque Nodos de Pessoal em território aliado. Cada um custa 50 suprimentos. Há um limite por equipe, então construa logo no início. São 250 no total.",
+      "how": "Como Engenheiro, coloque Nodos de Pessoal em território aliado. Cada um custa 50 suprimentos, e a equipe pode ter até três desse tipo. Construa no início: quando o inimigo toma a área, o nodo se perde e a vaga é liberada. São 250 no total.",
       "missable": false,
       "online": true
     },
     "ACH_BuildNode_Munitions": {
-      "how": "Como Engenheiro, coloque Nodos de Munição em território aliado. Cada um custa 50 suprimentos. Há um limite por equipe, então construa logo no início. São 250 no total.",
+      "how": "Como Engenheiro, coloque Nodos de Munição em território aliado. Cada um custa 50 suprimentos, e a equipe pode ter até três desse tipo. Construa no início: quando o inimigo toma a área, o nodo se perde e a vaga é liberada. São 250 no total.",
       "missable": false,
       "online": true
     },
@@ -681,17 +681,17 @@
       "online": true
     },
     "ACH_Sectors1000": {
-      "how": "Fique dentro do ponto quando ele for capturado. O modo Guerra troca de setores várias vezes por partida.",
+      "how": "Fique dentro do ponto quando ele for capturado. No modo Guerra, a área de quatro quadrados em volta também conta. São 1.000 no total.",
       "missable": false,
       "online": true
     },
     "ACH_Artillery500": {
-      "how": "Entre no esquadrão de Artilharia, o único que usa a peça fixa e os veículos de artilharia. Os abates contam para todo o esquadrão. São 500 no total. Ele não existe na Escaramuça nem no lado atacante da Ofensiva.",
+      "how": "Entre no esquadrão de Artilharia, o único que usa a peça fixa e os veículos de artilharia. Os abates contam para todo o esquadrão. São 500 no total. Mire em pontos recém-capturados e trincheiras. Não existe na Escaramuça nem no lado atacante da Ofensiva.",
       "missable": false,
       "online": true
     },
     "ACH_Headshots100": {
-      "how": "Use fuzis de tiro único a média distância e mire na cabeça de inimigos parados em janelas e trincheiras. São 100 no total.",
+      "how": "Use fuzis de tiro único a média distância e mire acima do peito, em inimigos parados em janelas e trincheiras. O som metálico no capacete confirma o acerto. São 100 no total.",
       "missable": false,
       "online": true
     },
@@ -711,7 +711,7 @@
       "online": true
     },
     "ACH_SelfGrenadeKill": {
-      "how": "Jogue uma granada nos próprios pés e fique ao lado dela até a explosão.",
+      "how": "Como Atirador, selecione a granada, solte-a nos próprios pés e fique ao lado dela até a explosão.",
       "missable": false,
       "online": true
     },
@@ -721,22 +721,22 @@
       "online": true
     },
     "ACH_StayingAlive": {
-      "how": "Quando os colegas de esquadrão caírem, afaste-se do combate e sobreviva enquanto eles esperam para voltar.",
+      "how": "Entre no esquadrão de Reconhecimento, que tem apenas dois jogadores. Quando o colega cair, afaste-se do combate e sobreviva enquanto ele espera para voltar.",
       "missable": false,
       "online": true
     },
     "ACH_KillVehicleWithMine": {
-      "how": "Como Engenheiro ou Antitanque com o equipamento de minas, coloque a mina antitanque perto de uma ponte ou em uma estrada na saída de uma cidade. Na Ofensiva, faça isso na defesa, antes do ataque inimigo.",
+      "how": "O Engenheiro leva uma mina antitanque, e o Antitanque, quatro a partir do nível 6. Coloque-as em estradas, cruzamentos e pontes. Caminhões e veículos de reconhecimento caem com uma; tanques exigem duas ou três. Veículo vazio também conta.",
       "missable": false,
       "online": true
     },
     "ACH_KillVehicleWithArtillery": {
-      "how": "No esquadrão de Artilharia, monte a peça fixa com 50 suprimentos em um dos dois primeiros setores, com visão livre. Atire em um veículo parado, na posição marcada pelo líder do esquadrão.",
+      "how": "No esquadrão de Artilharia, monte a peça fixa com 50 suprimentos em um dos dois primeiros setores. O alvo mais simples é um veículo parado ou abandonado: peça que o marquem no mapa e atire nessa posição.",
       "missable": false,
       "online": true
     },
     "ACH_TruckSupplies": {
-      "how": "Dirija o Caminhão de Suprimentos até a frente e solte as duas caixas. Volte à base para recarregar e repita até somar 250.",
+      "how": "O Caminhão de Suprimentos leva duas caixas por viagem. Solte-as além das duas primeiras colunas do mapa: perto da base, não contam. Volte para recarregar e repita até somar 250.",
       "missable": false,
       "online": true
     },
@@ -831,7 +831,7 @@
       "online": true
     },
     "ACH_ReconReveal20": {
-      "how": "Como Comandante, use o avião de Reconhecimento sobre o ponto mais disputado, quando a maior parte da equipe inimiga estiver reunida nele. É necessário revelar 20 soldados de uma vez.",
+      "how": "Como Comandante, use o avião de Reconhecimento, que custa 150 de munição, sobre o ponto mais disputado. É necessário revelar 20 soldados de uma vez. A habilidade recarrega em cinco minutos.",
       "missable": false,
       "online": true
     },
@@ -941,7 +941,7 @@
       "online": true
     },
     "ACH_HitMovingTargetPrecision": {
-      "how": "Como Comandante, escolha um tanque que siga por uma estrada reta e marque o ataque de precisão à frente dele, para que o impacto coincida com a passagem.",
+      "how": "Como Comandante, reserve 250 de munição para o ataque de precisão. Escolha um tanque que siga por uma estrada reta e marque à frente dele, para que o impacto coincida com a passagem.",
       "missable": false,
       "online": true
     },
@@ -961,7 +961,7 @@
       "online": true
     },
     "ACH_KillFlamethrowerWithFlamethrower": {
-      "how": "Use o Suporte no nível 8 pelos Estados Unidos, pela Alemanha ou pela União Soviética, com o equipamento do lança-chamas. Elimine um inimigo com o mesmo equipamento, reconhecível pelo tanque nas costas.",
+      "how": "Use o lança-chamas do Suporte no nível 8 e elimine um inimigo com o mesmo equipamento. As duas facções do mapa precisam ter lança-chamas: Estados Unidos, Alemanha e União Soviética têm.",
       "missable": false,
       "online": true
     },
@@ -1068,7 +1068,7 @@
       "online": true
     },
     "ACH_WinMatchSkirmish": {
-      "how": "Na Escaramuça há um único ponto, no centro. Vence a equipe que o controla ao fim do tempo, então concentre-se nele nos últimos minutos.",
+      "how": "Na Escaramuça há um único ponto, no centro. Vence a equipe que o controla ao fim do tempo, de 30 minutos, então concentre-se nele nos últimos minutos.",
       "missable": false,
       "online": true
     },
@@ -1093,7 +1093,7 @@
       "online": true
     },
     "ACH_TankKillSkirmish": {
-      "how": "Em Escaramuça, jogue como Antitanque e ataque o tanque pela traseira. Cada equipe tem um único esquadrão Blindado, e os tanques são no máximo médios.",
+      "how": "Em Escaramuça, jogue como Antitanque e ataque o tanque pela traseira. A carga explosiva também serve: Engenheiro no nível 3, Antitanque no 6 ou Assalto no 9. Cada equipe tem um único esquadrão Blindado.",
       "missable": false,
       "online": true
     },
@@ -1148,7 +1148,7 @@
       "online": true
     },
     "ACH_SatchelGarrison_EBR": {
-      "how": "Nas Montanhas de Elsenborn, use a carga explosiva do Antitanque ou do Engenheiro, liberada ao subir a função. Coloque-a ao lado da guarnição e afaste-se antes da explosão.",
+      "how": "Nas Montanhas de Elsenborn, use a carga explosiva: Engenheiro no nível 3, Antitanque no 6 ou Assalto no 9. Coloque-a ao lado da guarnição e afaste-se antes da explosão.",
       "missable": false,
       "online": true
     },
@@ -1316,6 +1316,22 @@
     {
       "url": "https://www.wargamer.com/hell-let-loose/update-melee",
       "title": "Wargamer: Melee Combat Update"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/13674-hell-let-loose-trophy-guide",
+      "title": "PSNProfiles: Hell Let Loose Trophy Guide"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/21044-hell-let-loose-elsenborn-ridge-dlc-trophy-guide",
+      "title": "PSNProfiles: Elsenborn Ridge Trophy Guide"
+    },
+    {
+      "url": "https://psnprofiles.com/guide/18962-hell-let-loose-skirmish-dlc-trophy-guide",
+      "title": "PSNProfiles: Skirmish Trophy Guide"
+    },
+    {
+      "url": "https://steamcommunity.com/app/686810/discussions/0/3085520348639208625",
+      "title": "Steam: tempo de jogo e nível de carreira"
     }
   ]
 }

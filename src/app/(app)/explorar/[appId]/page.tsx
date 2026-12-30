@@ -21,6 +21,7 @@ import { localMode } from "@/lib/env";
 import { plural } from "@/lib/format";
 import { allow } from "@/lib/limits";
 import { gameHref, storeHref } from "@/lib/links";
+import { roteiroGuide } from "@/lib/roteiros";
 import { requireRepo } from "@/lib/session";
 import { readSkin } from "@/lib/skin";
 import { getOffer, SteamError } from "@/lib/steam/api";
@@ -81,7 +82,7 @@ export default async function CatalogGamePage({ params, searchParams }: PageProp
   const asked = (await searchParams).aba;
   const guide = asked !== "conquistas";
   const times = (
-    <GameTimes name={game.name}>
+    <GameTimes name={game.name} estHours={roteiroGuide(appId)?.estHours}>
       <span>{achievements.length ? plural(achievements.length, "conquista", "conquistas") : "Sem conquistas na Steam"}</span>
     </GameTimes>
   );

@@ -99,7 +99,7 @@ export function ProgramSection() {
             <span className="nums">Versão {program.version}</span>
             {hasNews(program.version) && (
               <button type="button" onClick={() => showNews(program.version)} className="ml-3 text-sm text-ink-2 underline decoration-edge underline-offset-4 hover:text-ink hover:decoration-ink">
-                Ver novidades
+                Ver changelogs
               </button>
             )}
             {(message || status) && <span className="nums mt-1 block text-sm text-ink-2">{message || status}</span>}
