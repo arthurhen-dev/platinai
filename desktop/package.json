@@ -1,12 +1,13 @@
 {
   "name": "platify-overlay",
   "productName": "Platin.ai",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Conquistas da Steam, com roteiros e overlay.",
   "author": "Platify",
   "private": true,
   "platifyServer": "http://localhost:3000",
   "platifyRepo": "arthurhen-dev/platinai",
+  "discordApp": "1588227154049634528",
   "main": "src/main.cjs",
   "scripts": {
     "start": "electron .",

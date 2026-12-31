@@ -30,6 +30,8 @@ const DEFAULTS = {
   /** Segundos depois do aviso da Steam */
   toastDelay: 5,
   openAtLogin: false,
+  /** Mostrar o jogo e as conquistas no perfil do Discord */
+  discord: true,
   /** Já entrou alguma vez neste PC: abre em Entrar, não em Criar conta */
   returning: false,
   /** Já foi avisado de que fechar a janela deixa o programa na bandeja */
@@ -86,6 +88,7 @@ function normalize(input, base = DEFAULTS) {
     cardOpacity: clamp(i.cardOpacity ?? base.cardOpacity, 0.8, 1, base.cardOpacity),
     toasts: typeof i.toasts === "boolean" ? i.toasts : base.toasts,
     toastDelay: Math.round(clamp(i.toastDelay ?? base.toastDelay, 0, 15, base.toastDelay)),
+    discord: typeof i.discord === "boolean" ? i.discord : base.discord,
     returning: typeof i.returning === "boolean" ? i.returning : base.returning,
     trayHint: typeof i.trayHint === "boolean" ? i.trayHint : base.trayHint,
     phone: typeof i.phone === "boolean" ? i.phone : base.phone,

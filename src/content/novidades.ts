@@ -19,6 +19,13 @@ export interface News {
  * Tema ou tela que mudou de novo: apague a entrada antiga e a pasta dela, porque as imagens vão dentro do instalador.
  */
 const VISUAL: Record<string, Omit<News, "version">> = {
+  "1.9.0": {
+    changes: [
+      { title: "Discord Rich Presence", text: "O jogo atual, as conquistas e a próxima conquista fixada aparecem no seu perfil do Discord. Para desativar, acesse Ajustes > Discord.", image: "discord.webp" },
+      { title: "Perfil (beta)", text: "Seus jogos, sua biblioteca e suas platinas em uma página. Para abrir, selecione sua foto.", image: "perfil.webp" },
+    ],
+    more: [],
+  },
   "1.7.5": {
     changes: [
       { title: "40 roteiros novos", text: "Passo a passo de cada conquista, com as perdíveis e seus prazos.", image: "roteiros.webp" },

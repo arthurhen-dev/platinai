@@ -37,6 +37,10 @@ O celular acessa o Platin.ai do PC pela mesma rede Wi-Fi. O programa deve estar 
 
 No iPhone, use o Safari com o mesmo código. A conexão na rede local não é criptografada; use somente em redes confiáveis.
 
+## Discord
+
+Com o Discord aberto no mesmo computador, seu perfil exibe o jogo atual, as conquistas desbloqueadas e a próxima conquista, quando fixada na tela ou escolhida em **Mostrar no jogo**. Para desativar, acesse **Ajustes > Discord**.
+
 ## Overlay
 
 | Atalho | Função |

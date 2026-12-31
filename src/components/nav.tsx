@@ -1,20 +1,21 @@
 "use client";
 
-import { ChartNoAxesColumn, Compass, House, LibraryBig, ListChecks, Settings, Trophy } from "lucide-react";
+import { ChartNoAxesColumn, CircleUserRound, Compass, House, LibraryBig, ListChecks, type LucideIcon, Settings, Trophy } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { createContext, useContext } from "react";
 
 /** Nomes curtos, de uma palavra: é o que cabe em uma aba e se lê de relance. */
-export const ITEMS = [
+export const ITEMS: { href: string; label: string; icon: LucideIcon; also?: string; beta?: boolean }[] = [
   { href: "/painel", label: "Início", icon: House },
   { href: "/biblioteca", label: "Biblioteca", icon: LibraryBig, also: "/jogo/" },
   { href: "/jornada", label: "Lista", icon: ListChecks },
   { href: "/explorar", label: "Explorar", icon: Compass },
   { href: "/concluidos", label: "Platinas", icon: Trophy },
+  { href: "/perfil", label: "Perfil", icon: CircleUserRound, beta: true },
   { href: "/estatisticas", label: "Estatísticas", icon: ChartNoAxesColumn },
   { href: "/configuracoes", label: "Ajustes", icon: Settings },
 ];
-/** As que ficam no menu, iguais em todos os temas. Estatísticas e Ajustes abrem pela foto do perfil. */
+/** As que ficam no menu, iguais em todos os temas. Perfil, Estatísticas e Ajustes abrem pela foto. */
 export const TABS = ITEMS.slice(0, 5);
 
 export interface Me {

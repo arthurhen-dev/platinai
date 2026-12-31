@@ -8,6 +8,7 @@ import { gameHref } from "@/lib/links";
 import { SIDE_COOKIE } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { WideCover } from "../art";
+import { Beta } from "../beta";
 import { useBack } from "../back-button";
 import { Clock, ProfileMenu } from "../console/chrome";
 import { Mark } from "../logo";
@@ -95,6 +96,7 @@ function Sidebar({ data, open, over, toggle }: { data: DeskData; open: boolean; 
           <Link href={item.href} aria-label={item.label} aria-current={on ? "page" : undefined} className="desk-item">
             <item.icon className="size-[1.125rem] shrink-0" aria-hidden="true" />
             <span className="desk-label min-w-0 flex-1 truncate">{item.label}</span>
+            {item.beta && <Beta className="desk-label" />}
             {count ? <span className="desk-label nums text-xs font-normal text-ink-3">{count}</span> : null}
           </Link>
         </Tip>
@@ -124,7 +126,7 @@ function Sidebar({ data, open, over, toggle }: { data: DeskData; open: boolean; 
       </div>
       <nav aria-label="Principal" className="scroll-hide -mr-4 min-h-0 flex-1 overflow-y-auto py-3 pl-2 pr-6">
         <Group title="Jogos">{TABS.map(link)}</Group>
-        <Group title="Perfil">{ITEMS.slice(TABS.length).map(link)}</Group>
+        <Group title="Conta">{ITEMS.slice(TABS.length).map(link)}</Group>
         {data.recent.length > 0 && (
           <Group title="Jogados recentemente" className="desk-label">
             {data.recent.map((g) => {

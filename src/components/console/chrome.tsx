@@ -1,12 +1,13 @@
 "use client";
 
-import { ChartNoAxesColumn, LogOut, Maximize, Minimize, RefreshCw, Settings } from "lucide-react";
+import { ChartNoAxesColumn, CircleUserRound, LogOut, Maximize, Minimize, RefreshCw, Settings } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { DropdownMenu as M } from "radix-ui";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { cn } from "@/lib/utils";
 import { Avatar } from "../avatar";
+import { Beta } from "../beta";
 import { BackButton } from "../back-button";
 import { Mark } from "../logo";
 import { leave, type Me, TABS, useActive } from "../nav";
@@ -61,6 +62,10 @@ export function ProfileMenu({ me, className }: { me: Me; className?: string }) {
             <span className="nums block text-sm text-ink-2">{me.detail}</span>
           </M.Label>
           <M.Separator className="mx-3 mb-2 h-px bg-line" />
+          <M.Item className={item} onSelect={() => router.push("/perfil")}>
+            <CircleUserRound className="size-5 text-ink-2" /> Perfil
+            <Beta className="ml-auto" />
+          </M.Item>
           <M.Item className={item} onSelect={() => router.push("/estatisticas")}>
             <ChartNoAxesColumn className="size-5 text-ink-2" /> Estatísticas
           </M.Item>

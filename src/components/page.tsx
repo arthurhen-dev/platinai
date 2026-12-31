@@ -1,10 +1,13 @@
 import { cn } from "@/lib/utils";
 
-export function PageHeader({ title, children, action }: { title: string; children?: React.ReactNode; action?: React.ReactNode }) {
+export function PageHeader({ title, badge, children, action }: { title: string; /** Marcador ao lado do título */ badge?: React.ReactNode; children?: React.ReactNode; action?: React.ReactNode }) {
   return (
     <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
       <div className="min-w-0">
-        <h1 className="display text-3xl">{title}</h1>
+        <h1 className={cn("display text-3xl", badge && "flex items-center gap-3")}>
+          {title}
+          {badge}
+        </h1>
         {children && <p className="leitura mt-2 text-ink-2">{children}</p>}
       </div>
       {action}

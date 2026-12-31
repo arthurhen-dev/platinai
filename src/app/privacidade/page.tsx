@@ -86,6 +86,7 @@ const LOCAL: Part[] = [
       "Microsoft: imagens de fundo. Recebe também o nome do jogo.",
       "PlayStation: imagens de fundo.",
       "GitHub: verificação e download de novas versões.",
+      "Discord: recebe o jogo atual e as conquistas e os exibe no seu perfil. Para desativar, acesse Ajustes > Discord.",
     ],
   },
   {
@@ -117,7 +118,7 @@ export default function PrivacyPage() {
         <BackFace />
       </div>
       <h1 className="display mt-6 text-3xl">Política de privacidade</h1>
-      <p className="mt-2 text-ink-2">Última atualização: 25 de dezembro de 2026</p>
+      <p className="mt-2 text-ink-2">Última atualização: 31 de dezembro de 2026</p>
       <p className="mt-6">O Platin.ai é um projeto independente, sem vínculo com a Valve.</p>
       {(local ? LOCAL : SERVER).map((p) => (
         <section key={p.title} className="mt-12">

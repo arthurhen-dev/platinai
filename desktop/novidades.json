@@ -1,4 +1,8 @@
 {
+  "1.9.0": [
+    "Discord Rich Presence: o jogo atual, as conquistas e a próxima conquista fixada no seu perfil do Discord",
+    "Perfil (beta): seus jogos, sua biblioteca e suas platinas em uma página"
+  ],
   "1.8.0": [
     "Platin.ai para Mac, com processador Apple ou Intel"
   ],

@@ -10,7 +10,7 @@ import { PhoneLink } from "@/components/phone-link";
 import { PushToggle } from "@/components/push-toggle";
 import { InstallApp } from "@/components/pwa";
 import { DeleteAccount, FullSync, GameList, LeaveButton, LeaveEverywhere, PreferencesForm } from "@/components/settings";
-import { OverlaySettings, ProgramSection } from "@/components/program-settings";
+import { DiscordSettings, OverlaySettings, ProgramSection } from "@/components/program-settings";
 import { SteamLogo } from "@/components/steam-logo";
 import { MotionToggle, ThemePicker } from "@/components/theme-picker";
 import { Button } from "@/components/ui/button";
@@ -69,6 +69,7 @@ export default async function SettingsPage() {
         )}
 
         <OverlaySettings />
+        <DiscordSettings />
 
         <SettingsRow title="Controle" className="max-lg:hidden">
           <PadPicker initial={parsePad(store.get(PAD_COOKIE)?.value)} />

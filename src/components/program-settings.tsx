@@ -45,6 +45,31 @@ export function OverlaySettings() {
   );
 }
 
+/** O que os amigos veem no Discord. Vale na hora. */
+export function DiscordSettings() {
+  const inside = useInside();
+  const [on, setOn] = useState<boolean>();
+  useEffect(() => {
+    if (inside) void window.platifyApp!.program().then((p) => setOn(p?.discord));
+  }, [inside]);
+  if (on === undefined) return null;
+  const change = (value: boolean) => {
+    setOn(value);
+    void window.platifyApp?.discord?.(value).then((now) => now !== null && setOn(now));
+  };
+  return (
+    <SettingsRow title="Discord">
+      <div className="group-box flex items-center justify-between gap-6 px-5 py-4 sm:px-6">
+        <label htmlFor="discord" className="min-w-0">
+          Exibir no perfil do Discord
+          <span className="mt-1 block text-sm text-ink-2">Mostra o jogo atual, as conquistas e a próxima conquista fixada</span>
+        </label>
+        <Switch id="discord" checked={on} onCheckedChange={change} />
+      </div>
+    </SettingsRow>
+  );
+}
+
 /** Início com o Windows e versão. Tudo aqui vale na hora, sem botão de salvar. */
 export function ProgramSection() {
   const inside = useInside();

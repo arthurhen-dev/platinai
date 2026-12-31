@@ -4,6 +4,7 @@ const path = require("node:path");
 const { app, BrowserWindow, dialog, globalShortcut, ipcMain, Menu, nativeImage, nativeTheme, Notification, powerMonitor, screen, session, shell, Tray } = require("electron");
 const store = require("./config.cjs");
 const { oldKeys } = require("./keys.cjs");
+const { Presence, describe } = require("./discord.cjs");
 const { parseLibrary } = require("./library.cjs");
 const { PhoneDoor, newSecret } = require("./phone.cjs");
 const { LocalServer } = require("./server.cjs");
@@ -16,7 +17,7 @@ const PARTITION = "persist:platify";
 const STEAM_HOSTS = /^(steamcommunity\.com|([a-z0-9-]+\.)*steampowered\.com)$/;
 const CARD = { width: 420, height: 212, margin: 16 };
 const PEEK = 5000;
-const REPO = require("../package.json").platifyRepo;
+const { platifyRepo: REPO, discordApp: DISCORD } = require("../package.json");
 const RELEASES = `https://github.com/${REPO}/releases`;
 const RELEASES_API = `https://api.github.com/repos/${REPO}/releases`;
 const icon = path.join(__dirname, "../assets/icon.png");
@@ -120,6 +121,7 @@ function showMain(to) {
   if (MAC) main.setWindowButtonVisibility(false);
   main.once("ready-to-show", () => main?.show());
   for (const back of ["show", "focus", "restore"]) main.on(back, () => updater?.poke());
+  for (const change of ["show", "hide", "minimize", "restore"]) main.on(change, () => void share());
   main.on("page-title-updated", (e) => e.preventDefault());
   const wc = main.webContents;
   // É assim que o servidor sabe que a página está nesta janela e precisa da barra de cima.
@@ -385,6 +387,7 @@ function toggleCard() {
   // Espiando pelo atalho de concluir, fixar mantém o cartão na tela.
   resting = state.mode === "card" && resting === "card" ? "hidden" : "card";
   setMode(resting);
+  void share();
 }
 /** Sem nada na tela, o primeiro toque só mostra o cartão: nenhuma tecla age às cegas. */
 function step() {
@@ -730,7 +733,13 @@ ipcMain.handle("app:check", async (e) => {
   return { update: publicUpdate(), reached: updater.reached };
 });
 
-ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin, toasts: config.toasts, shortcuts: config.shortcuts } : null));
+ipcMain.handle("app:program", (e) => (isMain(e) ? { version: app.getVersion(), openAtLogin: config.openAtLogin, toasts: config.toasts, shortcuts: config.shortcuts, ...(presence && { discord: config.discord }) } : null));
+ipcMain.handle("app:discord", (e, on) => {
+  if (!isMain(e)) return null;
+  remember({ discord: on === true });
+  void share();
+  return config.discord;
+});
 /** A mesma chave da janela de overlay, também em Ajustes: desligada sem querer, ninguém achava. */
 ipcMain.handle("app:toasts", (e, on) => {
   if (!isMain(e)) return null;
@@ -773,6 +782,29 @@ ipcMain.handle("settings:save", (e, value) => {
   return { ok: true };
 });
 
+// ───────────── Discord ─────────────
+
+/** Só existe quando o pacote traz o número do app no Discord. */
+const presence = DISCORD ? new Presence({ clientId: DISCORD }) : null;
+const openedAt = Date.now();
+let shares = 0;
+/** Leva ao perfil do Discord o que está acontecendo agora: o jogo aberto ou, sem ele, o app na tela. Só na bandeja, não mostra nada. */
+async function share() {
+  if (!presence) return;
+  const turn = ++shares;
+  const { appId, since } = state;
+  if (!config.discord || (server && !server.ready) || (!appId && !watching())) return presence.set(null);
+  const info = await session
+    .fromPartition(PARTITION)
+    .fetch(`${config.serverUrl}/api/presenca${appId ? `?jogo=${appId}` : ""}`, { signal: AbortSignal.timeout(5000) })
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null);
+  // Enquanto isso, a pessoa pode ter aberto outro jogo ou desligado a chave.
+  if (turn !== shares) return;
+  if (info) presence.set(describe({ info, playing: Boolean(appId), pinned: resting === "card", since: since ?? openedAt }));
+  else if (!appId) presence.set(null);
+}
+
 // ───────────── Steam ─────────────
 
 /** O arquivo da Steam pode ter a conquista só em inglês. Se a tradução demorar, o aviso sai com o texto original. */
@@ -793,6 +825,8 @@ const watcher = new UnlockWatcher({
     void inPortuguese(unlock).then((known) => toasts.add(known));
     // A página pede ao servidor para conferir na Steam, o que atualiza o progresso e avisa o celular.
     if (fromServer(overlay.webContents.getURL())) overlay.webContents.send("overlay:unlock", { appId: unlock.appId, apiName: unlock.apiName });
+    // O servidor leva um instante para guardar a conquista nova.
+    setTimeout(share, 2500);
   },
 });
 
@@ -802,6 +836,7 @@ async function watchSteam() {
     state.appId = appId;
     state.since = appId ? Date.now() : null;
     publish();
+    void share();
     if (appId) void steamInfo().then((info) => state.appId === appId && watcher.start({ ...info, appId }));
     else {
       watcher.stop();
@@ -901,6 +936,7 @@ else {
     server?.stop();
     phone?.stop();
     updater?.stop();
+    presence?.stop();
     toasts?.close();
   });
   app.on("window-all-closed", () => {}); // continua na bandeja
@@ -981,6 +1017,8 @@ else {
     }
     registerShortcuts();
     void watchSteam();
+    // Conquista escolhida, passo novo ou progresso conferido: o perfil acompanha.
+    if (presence) setInterval(share, 15_000);
     void steamInfo().then((info) => watcher.startAll(info));
     // Aberto pelo usuário: mostra a janela. Aberto junto com o Windows: fica quieto na bandeja.
     if (!app.getLoginItemSettings().wasOpenedAtLogin) showMain();
