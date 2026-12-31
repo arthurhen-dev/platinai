@@ -74,16 +74,3 @@ A Steam não informa quais conquistas podem ser perdidas. O app marca como perd�
 Muitos jogos têm conquistas somente em inglês na Steam. As de `src/content/traducoes` foram traduzidas individualmente por IA. Nas demais, o app traduz a descrição no próprio PC, sem envio de dados, e mantém o nome original. A tradução automática pode conter erros.
 
 A tradução usa o motor [Bergamot](https://github.com/browsermt/bergamot-translator) e o modelo inglês-português do [Firefox](https://github.com/mozilla/translations), ambos sob a licença MPL-2.0.
-
-## Desenvolvimento
-
-```bash
-npm install
-npm test
-cd desktop
-npm install
-npm test
-npm run instalador     # gera o instalador do Windows em desktop/dist
-npm run mac            # em um Mac, gera o Platin.ai.Mac.zip
-```
-
